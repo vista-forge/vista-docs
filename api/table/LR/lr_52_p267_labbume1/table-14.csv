@@ -1,0 +1,12 @@
+Functional Area,Menu Option Name,Menu Option Abbrev,Type of Process Control,Brief Description of Control Function,Warning Message,Override Capability,Validation
+Inventory,[LRBLIDN],I-DN,Process Control,Prevents entry of future disposition dates,Yes,No,
+Inventory,[LRBLIDN],I-DN,Process Control,Restricts modification of components to specified components,Yes,No,
+Inventory,[LRBLIDN],I-DN,Process Control,Prevents modification of Autologous components to non- autologous components if testing is incomplete or positive,Yes,No,
+Inventory,[LRBLIDN],I-DN,Process Control,Checks volumes of modified (split/divided) units against maximum,Yes,No,
+Inventory,[LRBLIDN],I-DN,Process Control,Deletes modification if no new unit ID entered,Yes,No,
+Inventory,[LRBLIDN],I-DN,Process Control,Assigns ABO/Rh of pool,NA,No,
+Inventory,[LRBLIDN],I-DN,Process Control,Prevents multiple modifications to the same unit,No,No,
+Inventory,[LRBLIDN],I-DN,Process Control,Restricts access to units to those which are assigned to the same division,No,No,
+Inventory,[LRBLIDN],I-DN,Decision Support,Calculates and suggests new expiration date for modified components,Yes,Yes,
+Inventory,[LRBLIDN],I-DN,Decision Support,Identifies units which were released with incomplete testing results,Yes,Yes,
+Inventory,[LRBLIDR],I-DR,Process Control,Restricts access to units to those units which are assigned to the same division,Yes,No,

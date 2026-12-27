@@ -1,0 +1,19 @@
+Elements,Attributes
+category,
+dateTime,
+encounterName,
+encounterUid,
+facilityCode,
+facilityName,
+kind,
+localId,
+providers **\***,providerName
+,providerUid
+results **\***,localTitle
+,nationalTitle
+,uid
+statusName,
+summary,
+typeCode,
+typeName,
+uid,

@@ -1,0 +1,10 @@
+SEQ,LEN,DT,R/O,RP/#,TBL #,ELEMENT NAME,VistA ELEMENT NAME Patient (#2) File Field or Expression
+1,4,SI,R,,,SET ID,Sequential number
+2,2,ID,R,,,GUARDIAN TYPE,"1=VA Guardian, 2=Civil Guardian"
+3,35,ST,,,,GUARDIAN NAME,NAME of guardian (see note below)
+4,30,ST,,,,GUARDIAN INSTITUTION,INSTITUTION where guardian is located (see note below)
+5,30,ST,,,,GUARDIAN RELATIONSHIP,RELATIONSHIP TO PATIENT of guardian (see note below)
+6,106,AD,,,,GUARDIAN ADDRESS,ADDRESS of guardian (see note below)
+7,40,TN,,,,GUARDIAN PHONE NUMBER,PHONE NUMBER of guardian (see note below)
+8,8,DT,,,,DATE RULED INCOMPETENT,DATE RULED INCOMPETENT (see note below)
+"Data is returned from a different PATIENT file node depending on the GUARDIAN TYPE. If the GUARDIAN TYPE=1, data will be returned from the .29 node. If the GUARDIAN TYPE=2, data will be returned from the .291 node.",,,,,,,

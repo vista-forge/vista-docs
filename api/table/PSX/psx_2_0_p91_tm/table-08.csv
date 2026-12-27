@@ -1,0 +1,19 @@
+Segment,SEQ#,LEN,DT,R/O,RP,ELEMENT NAME
+ZX1,1,20,ST,R,,RX Number
+,2,48,CE,R,,Pharmacy Site ID
+,3,1,ST,R,,Mail Processing ID
+,4,3,NM,R,,RX count
+,5,8,ST,,,Refill text
+,6,30,ST,R,,Provider/Physician
+,7,1,NM,,,Registered Mail
+,8,12,ST,R,,Clerk/Verifying Pharmacist
+,9,8,TS,R,,Fill date (YYYYMMDD)
+,10,1,NM,,,Copayment ID
+,11,1,NM,,,Renewable
+,12,1,NM,,,Safety Cap
+,13,3,NM,R,,Days Supply
+,14,1,NM,,,Controlled Subs Indicator
+,15,20,ST,,,Barcode Data
+,16,11,ST,,Y/5,Warning Message Flag\*
+,17,20,ST,R,,Patient Status
+,18,20,ST,,,Clinic

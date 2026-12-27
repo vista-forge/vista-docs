@@ -1,0 +1,38 @@
+SEGMENT,SEQ#,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,EXAMPLE
+MSH,1,1,ST,R,,,Field Separator,|
+,2,4,ST,R,,,Encoding Characters,^~\&
+,3,180,HD,R,,0361,Sending Application,PSO DISPENSE
+,4,180,HD,R,,0361,Sending Facility,~XXX.XXX.VA.GOV:9300~DNS
+,5,180,HD,R,,0361,Receiving Application,PSO VISTA
+,6,180,HD,R,,0362,Receiving Facility,
+,7,26,TS,R,,,Date / Time of Message,200304050938
+,9,15,CM_MSG,R,,0076,Message Type,RRD~014
+,10,20,ST,R,,,Message Control ID,10001
+,11,3,PT,R,,0103,Processing ID,P
+,12,60,VID,R,,0104,Version ID,2.4
+,15,2,ID,O,,0155,Accept Acknowledgment,AL
+,16,2,ID,O,,0155,Application Acknowledgment Type,NE
+,,,,,,,,
+MSA,1,2,ID,R,,0008,Acknowledgment Code,AA
+,2,20,ST,R,,,Message Control ID,10001
+PID,3,250,CX,R,Y,,"Patient ID (will contain IEN, SSN, ICN, Claim #, etc., if exists)",218~~~USVHA&&0363~PI~VA FACILITY ID&500&L
+PID,4,250,CX,,,,Active Veteran’s Health Identification Card (VHIC) number(s),
+,5,250,XPN,R,,,Patient Name,OPPATIENT~ONE
+,7,26,TS,R,,,Date / Time of Birth,19280622
+,8,1,IS,,,0001,Administrative Sex,M
+,,,,,,,,
+ORC,1,2,ID,R,,0119,Order Control,OR
+,2,22,EI,C,,,Placer Order Number,12345
+,10,250,XCN,O,,,Entered By,114~OPPROVIDER2~THREE
+,11,250,XCN,O,,,Verified By,115~OPPROVIDER~TWO
+,,,,,,,,
+RXD,1,4,NM,R,,,Dispense Sub-ID Counter,1 (Fill Number)
+,2,250,CE,R,,0292,Dispense / Give Code,XH001~HEMATEST TAB (NOT FOR ORAL USE)~99PSNDF~3207.12039.4321~HEMATEST REAGENT TAB. 100/BTL~99PSD
+,3,26,TS,R,,,Date / Time Dispensed,20040405
+,7,20,ST,R,,,Prescription Number,100002202
+,9,25,ST,O,,,Dispense Notes NDC Code^Release Date time^Vendor dispense code,06505-5840-00^200312120915^1
+,10,200,XCN,O,,,Dispensing Provider (Verifying / Dispensing Pharmacist),1234567~OPPROVIDER1~ONE
+,13,200,CM,O,,,Dispense-To Location,123456789101112131415
+,18,20,ST,O,,,Substance Lot Number,45201
+,19,26,TS,O,,,Substance Expiration Date,20050405
+,20,250,CE,O,,0227,Substance Manufacturer Name,BAXTER

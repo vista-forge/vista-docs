@@ -1,0 +1,15 @@
+#,Description,Type
+1,Modified the Patients export to include a column to contain the patient's Service Branch. The Service Branch is displayed in the patient information panel at the top of the Lab Orders screen.,M
+2,"Assess Biomonitoring Questionnaire wizard for performance improvements, including the Fragment Form.",F
+3,Completed Fragment Collection Form not retaining data,F
+4,Exception occurred when more than 4000 characters are entered for “Reason for Contact” / “Textual Record of the contact Conversation” fields in Add Comment screen,F
+5,"Added OEF/OIF Indicator, Iraq Afghan Service Health Factor, and Service Separation Date to Referral screens; OEF/OIF and Service Separation Date to Patients export; Added Iraq/Afghan Service health factor as new column on Patients export. Updated all EFR referrals to include Iraq/Afghan Service health factor (just an ETL data conversion exercise)",E
+6,Added a new button and a screen to the Lab Tests of Interest Patient look up when a match is present; added a new export for Related Lab Tests,E
+7,VTA ICD9 code update,F
+8,Added ICD10 capabilities,M
+9,Filter by site number (or more than one site number),M
+10,Lookup patient by Lab Request (TEF) number,M
+11,Added a DoD Fragment Data message on the Referral screen; New buttons and new screens under Workflows in Patient Lookup for DoD Fragment Data; Display raw data from DoD lab(s); Enter DoD fragment data into EFR; New Export to reflect the frag data entered in 2(b).,E
+12,Allow creation of manual referral,E
+13,Create referral when only 2nd Clinical Reminder is completed in VistA,M
+14,Back button on referral screen loads wrong queue,F

@@ -1,0 +1,13 @@
+**FIELD NAME OR PROMPT**,**DESCRIPTION**
+PROFESSIONAL SERVICE DATE/TIME,Must have a date/time value between the date/time of admission and the date/time of discharge
+REFERRING OR ORDERING PROVIDER,Name of provider ordering the service
+RENDERING PROVIDER,Name of provider performing the service
+RENDERING LOCATION,Location where service is performed
+CPT MODIFIER,Used to indicate a service or procedure has been altered
+QUANTITY,Used to indicate the number of times the
+CPT,CPT/HCPCS codes used for a patient procedure was done
+PRIMARY DIAGNOSIS,Primary diagnosis for the CPT code used
+SECONDARY DIAGNOSIS,Secondary and succeeding diagnoses for the CPT code
+TREATED FOR SC/AO/IR/SWAC/MST/HEAD and/or NECK CA CONDITION,"Was this treatment for a service-connected condition or related to agent orange exposure, ionizing radiation exposure, SW Asia conditions exposure, military sexual trauma, or head and/or neck cancer? These will appear as separate prompts."
+COMBAT VET,Was this treatment related to combat?
+PROJ112/SHAD,Was this treatment related to Shipboard Hazard and Defense?

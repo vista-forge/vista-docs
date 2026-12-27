@@ -1,0 +1,17 @@
+col_1,col_2,col_3
+Entry,Action,Description
+23,Display Full 2319,This displays the 10-2319 Entitlement information.
+VR,View Request,View the detail of a suspense record.
+PI,Post Initial Action Note,Enter the first note on a suspense.
+OT,Post Other Note,Enter additional notes on a suspense.
+PC,Post Complete Note,Enter the final note on a suspense.
+AD,Add Manual Suspense,Add a manual suspense order in Prosthetics.
+ED,Edit Manual Suspense,Edit the description of the manual order.
+CD,CPRS Display,View the CPRS entry in Prosthetics.
+CG,Change Patient,Change the patient within the suspense module.
+CR,Cancel Request,Cancel a request that is in Open or Pending.
+FW,Forward Consult,Forward a consult to a provider via CPRS.
+PR,Print Consult,Prints only a consult to a printer or displays to your screen.
+AA,Auto Adaptive,New Suspense Entry with Patch RMPR\*3\*80.
+CC,Clone CPRS,Copy of a CPRS consult to create a new Suspense Entry with Patch RMPR\*3\*80.
+CA,Clothing Allowance,New Suspense Entry with Patch RMPR\*3\*80.

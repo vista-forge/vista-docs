@@ -1,0 +1,17 @@
+Task Category,Task,MORE INFO,col_4,Task Category_1,col_6,Task_1,MORE INFO_1
+Referrals,,11,,Lab Orders,,,0
+,New,11.1,,,,New,15.1
+,Accepted – Open Cases,11.2,,,,Awaiting Results,15.2
+,Accepted – Closed Cases,11.3,,,,Voided,15.3
+,Ineligible,11.5,,,,Closed,
+Lab Kits,,13,,Lab Results,,,16
+,New,13.1,,,,New,16.1
+,Tracking,13.2,,,,In Process,16.2
+,Received,13.3,,,,Accepted,0
+,Voided,13.4,,,,Voided,
+Questionnaires/Forms,,14,,Interpretation & Follow Up,,,17
+,New,14.1,,,,New,17.1
+,In Process,14.2,,,,In Process,17.2
+,Completed,14.3,,,,Interpreted,17.3
+,,,,Contact Logs,,,17.3.1
+,,,,,All Contacts,,17.5

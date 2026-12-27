@@ -1,0 +1,32 @@
+**^PSGAL5**,"Places entries into the orders’ activity logs. Called when any action is taken upon a verified order, either through the package or through the VA FileMan."
+**ENDEV^PSGTI**,Used by most of the cost reports to select a print device.
+**ENDTS^PSGAMS**,Used by most of the cost reports to select a range of dates over which the report is to run.
+**^PSGCT**,Adds or subtracts minutes from a date.
+**^PSGFILED**,Used at various entry points to edit the files used by the Inpatient Medications package.
+**ENDPT^PSGP**,"All individual patients are selected here. Will not allow the selection of patients who have never been admitted. Will allow the selection of patients, not currently admitted, only to print a profile or to enter returned meds. Also, checks to see if the patient selected has been transferred, discharged, etc."
+**^PSGNE3**,Calculates default values for an order’s start and stop dates during the order entry process. Sometimes called at ENFD entry point to calculate a new stop date.
+**^PSGO**,Prints the Unit Dose Medications orders for a patient.
+**EN^PSGOE1**,"Allows the user to take various actions on an order (edit, cancel, etc.). First determines the actions that are allowed for the order, depending on the status of the order (active, non-verified, etc.) and the type of user (pharmacist, nurse, or ward clerk)."
+**ENUNM^PSGOU**,"Goes through a patient’s orders, updating the status of the orders that have expired."
+**^PSGPLG**,"Used to select pick lists that have already been run, for reprinting, updating, etc."
+**^PSGPL0**,Calculates the number of units needed of a medication over a given date range.
+**^PSGSEL**,"Handles the ""WARD GROUP (G), WARD (W), OR PATIENT (P)"" prompt and the associated help text."
+**^PSGSET**,"Sets the variables necessary to run the Unit Dose Medications module. Also sets the variables into the ^XUTL(""OR"",""PSG"") global for use by the various Unit Dose options, to allow the option to be independent."
+**ENCV^PSGSETU**,"Used by the Unit Dose Medications options to set the package variables. If the ^XUTL(""OR"",""PSG"") global is found, this global is used to set the variables. If it is not found, the routine ^PSGSET is called."
+**ENIVKV^PSGSETU**,These are used by the IV Medications and Unit Dose Medications
+**ENKV^PSGSETU**,"Module, (respectively), to kill the package-wide variables when exiting options."
+**^PSGTI**,"The Unit Dose interface to TaskMan, using the ^%ZTLOAD routine."
+**EN2^PSGVW**,Prints the expanded view of an order. It calls the ^PSGVW0 routine to print the activity log if the order has one.
+**^PSIV**,"Used for patient selection, editing of administration schedules, and selection of IV orders from the IV profile."
+**^PSIVACT**,Called each time an IV order is addressed to update the order’s status and ward location.
+**^PSIVCAL**,Calculates the default Start and Stop times for an order during IV order entry.
+**^PSIVCHK**,Called after an IV order has been entered or edited to ensure the order is in the correct format for that IV type.
+**^PSIVHLP\***,"These routines contain help text to be displayed to the user during interactive sessions. When a PSIVHLP\* routine is invoked, the variable “HELP” is set to the name of a line label which begins the appropriate help text."
+**^PSIVLABL**,Prints IV labels (except hyperals) to the IV label device.
+**^PSIVHYPL**,Prints IV hyperal labels to the IV label device.
+**^PSIVOPT**,"Called each time an order entry option is invoked. When an order is chosen from the profile, this routine prompts the user on actions available on the order. When an action is chosen, the order is checked to be sure the action is allowed and to make sure another user is not currently editing the order. The orders activity log is also updated by this routine after an action has been taken on the order."
+**^PSIVSTAT**,"Creates “transaction nodes” in the IV STATS file (#50.8) each time an IV label is printed, or a “return/destroyed” item is entered. This routine is also called (at different entry points) by the PSJI BACKGROUND JOB (*Compile IV Costs in Background*) and PSJI COMPILE STATS (*COmpile IV Statistics (IV*)) options to compile these transactions into the file."
+**^PSIVVW**,Displays an IV order to the screen when one is selected for “viewing” through the order entry or patient profile options.
+**^PSIVXU**,"When the IV Medications module is entered, this routine calls the ^PSIVSET routine, which prompts the user for the IV site parameters to be used during that session. ^PSIVXU routine stores these variables in the ^XUTL global, so they can be reused during that session without prompting the user each time they are needed."
+**^PSJAC**,"Checks to see if the patient has been transferred, discharged, re-admitted, or has died and takes the appropriate action, depending on the site parameters."
+**^PSJO**,Prints Inpatient (IV and Unit Dose) Medications orders for a patient.

@@ -1,0 +1,7 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,1,ST,R,[1..1],,00001,Field Separator
+2,4,ST,R,[1..1],,00002,Encoding Characters
+3,180,HD,R,[1..1],0361,00003,Sending Application
+4,180,HD,R,[1..1],0362,00004,Sending Facility
+5,180,HD,R,[1..1],0361,00005,Receiving Application
+6,180,HD,R,[1..1],0362,00006,Receiving Facility

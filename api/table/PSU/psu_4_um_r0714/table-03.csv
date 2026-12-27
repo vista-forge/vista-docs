@@ -1,0 +1,21 @@
+AR/WS STATISTICS DATA FIELD SPECIFICATIONS
+DATA ELEMENT
+Sender (facility number)
+Breakdown by Outpatient Division or Inpatient Site not possible indicator
+Month & Year of Report
+VA Product Name
+VA Drug Class
+NDC
+Generic Drug Name
+Formulary/Non-Formulary Indicator
+National Formulary Indicator
+National Formulary Restriction
+Dispense Unit
+Cost Per Dispense Unit
+AMIS Category
+AMIS Conversion Number
+Total Quantity Dispensed (Net)
+VISN Formulary Indicator
+"DEA, Special Handling"
+Total Quantity Dispensed
+Total Quantity Returned

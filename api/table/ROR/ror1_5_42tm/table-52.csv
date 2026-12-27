@@ -1,0 +1,20 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,Field Name,CCR
+1,4,SI,O,,,Set ID - OBX,See Notes
+2,2,ID,C,,0125,Value Type,See Notes
+3,250,CE,R,,,Observation Identifier,See Notes
+4,20,ST,C,,,Observation Sub-ID,See Notes
+5,65536,\*,C,Y,,Observation Value,See Notes
+6,250,CE,O,,,Units,See Notes
+7,60,ST,O,,,Reference Ranges,See Notes
+8,5,IS,O,Y/5,0078,Abnormal Flags,See Notes
+9,5,NM,O,,,Probability,N/A
+10,2,ID,O,Y,0080,Nature of Abnormal Test,N/A
+11,1,ID,R,,0085,Observation Result Status,See Notes
+12,26,TS,O,,,Date Last Observation Normal Value,See Notes
+13,20,ST,O,,,User Defined Access Checks,See Notes
+14,26,TS,O,,,Date/Time of the Observation,See Notes
+15,250,CE,O,,,Producer's ID,See Notes
+16,250,XCN,O,Y,,Responsible Observer,See Notes
+17,250,CE,O,Y,,Observation Method,See Notes
+18,22,EI,O,Y,,Equipment Instance Identifier,N/A
+19,26,TS,O,,,Date/Time of the Analysis,N/A

@@ -1,0 +1,42 @@
+\#,Field Name,Value,Value Status,Description
+1,Segment ID,LIN,HC,Segment Identifier
+2,Segment ID,PVA,HC,Segment Identifier
+3,Line No,001,HC,Line \#
+4,Ref Trans Code,Null,HC,
+5,Ref Trans Number,Null,HC,
+6,Ref Trans Line,Null,HC,
+7,Accept Year,Null,HC,
+8,Accept Month,Null,HC,
+9,Accept Day,Null,HC,
+10,Vendor Invoice,Null,HC,
+11,Vendor Invoice Line,Null,HC,
+12,Line Description,Null,HC,
+13,Line Trans Type,Null,HC,
+14,Line Budget FY,2N,VAR,Fiscal Year
+15,Line End Budget FY,Null,HC,
+16,Line Fund,5014,HC,Appropriation
+17,XOrganization,3N,VAR,Station number
+18,Sat Station,Null\*,HC,"\*If these fields are activated, it will be necessary to undertake a major reconfiguration of the current AR software..."
+19,Cost Center,Null\*,HC,
+20,Cost Sat Station,Null\*,HC,
+21,XProgram,Null\*,HC,
+22,Budget Object Code,Null\*,HC,
+23,Sub BOC,Null\*,HC,
+24,Job Number,Null\*,HC,
+25,Reporting Category,Null\*,HC,
+26,GL Account,Null,HC,
+27,Quantity,Null,HC,
+28,Revenue Source,ARRV,HC,
+29,Sub Rev Source,Null\*,HC,
+30,Vendor Invoice Year,Null,HC,
+31,Vendor Invoice Month,Null,HC,
+32,Vendor Invoice Day,Null,HC,
+33,Int Reason Code,Null,HC,
+34,Line Amount,15N,VAR,
+35,Incr/Decr Indicator,I,HC,
+36,Partial Final IND,Null,HC,
+37,VI Log Year,Null,HC,
+38,VI Log Month,Null,HC,
+39,VI Log Day,Null,HC,
+40,Line Type,Null,HC,
+41,Related GBL,Null,HC,

@@ -1,0 +1,11 @@
+Option Name,Menu Text,Description
+ORCM ORDERABLES,Enter/edit orderable items,Let you enter or edit generic order items.
+ORCM PROMPTS,Enter/edit prompts,Let you add or edit prompts for generic order dialogs.
+ORCM ORDERS,Enter/edit generic orders,Let you add or edit free-text orders.
+ORCM QUICK ORDERS,Enter/edit quick orders,Let you create or modify quick orders.
+ORCM ORDER SETS,Enter/edit order sets,Let you create or modify order sets.
+ORCM ACTIONS,Enter/edit actions,Let you enter or edit entry and exit actions for order dialogs.
+ORCM MENU,Enter/edit order menus,Let you modify the current order menus or create new ones for your site.
+OR PARAM ADD MENU,Assign primary order menu,Let you assign ordering menus (including ones you might have created through options here).
+ORCM PROTOCOLS,Convert protocols,Let you convert any protocols that didn’t get automatically converted by the installation.
+ORCM SEARCH/ REPLACE,Search/Replace Components,Let you search for specific components on menus and replace them with new ones.

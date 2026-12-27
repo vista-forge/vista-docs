@@ -1,0 +1,25 @@
+Segment ID,Description,Comments
+BHS {,Batch Header,
+,MSH {,Message Header
+,,PID
+,,[ ZSP ]
+,,[ { ZRD } ]
+,,[ { PV1 } ]
+,,CSR [ {
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,} ]
+,},
+} BTS,Batch Trailer,

@@ -1,0 +1,18 @@
+**Name**,**Description**
+frmFrame,"Main CPRS window (contains tabs, menus, header bar)"
+frmODAllergy,Allergy ordering dialog
+frmODAuto,Auto-accept quick orders (normally not visible)
+frmODCslt,Consult ordering dialog
+frmODDiet,Diet ordering dialog
+frmODGen,Dynamically created generic order dialog
+frmODLab,Lab ordering dialog
+frmODMedIV,IV ordering dialog
+frmODMedIn,Inpatient medications ordering dialog
+frmODMedOut,Outpatient medications ordering dialog
+frmODMisc,Nursing orders dialog
+frmODRad,Imaging ordering dialog
+frmODVitals,Vitals ordering dialog
+frmOMNavA,Order menu window
+frmOMSet,Order set display
+frmOMVerify,Verify order dialog
+frmRemDlg,Reminders dialog

@@ -1,0 +1,12 @@
+Elements,Attributes,Content
+class,code,**N**
+,name,**NATIONAL**
+detail,,word-processing text
+due,value,"VA FileMan **date.time**, **DUE NOW**, **N/A**, or **CNBD**"
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+id,value,REMINDER DEFINITION (#811.9) ien
+lastDone,value,"VA FileMan **date.time**, or **UNKNOWN**"
+name,value,REMINDER DEFINITION (#811.9) Print Name
+status,value,"**DUE NOW**, **DUE SOON**, **NOT DUE**, **RESOLVED**, or **N/A**"
+summary,,word-processing text

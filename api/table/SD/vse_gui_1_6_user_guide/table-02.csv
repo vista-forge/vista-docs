@@ -1,0 +1,46 @@
+Term,Description
+Access Block,A color-coded representation of the amount of time allotted for a specific Access Type (or appointment).
+Access Groups,Categories of Access Types. Assigning Access Types to Access Groups makes it easier to schedule and search for certain types of appointments.
+Access Types,"The variety of different appointment types available in the Legacy VistA Scheduling package. Each type of appointment, such as routine physical, dental, walk-in, or other specific appointment type is an Access Type."
+AMIE,Automated Medical Information Exchange
+API,Application Program Interface
+APPT,"Appointment: A scheduled or unscheduled meeting between patient and healthcare professional.; an appointment can include several encounters with providers or clinics for tests, procedures, etc."
+CID,Clinically Indicated Date
+Clinic,A medical center location where patients receive care by a doctor or authorized provider.
+CPRS,Computerized Patient Record System
+Enh,Enhancement
+EWL,Electronic Wait List
+GUI,Graphical User Interface
+MUMPS,Massachusetts General Hospital Utility Multi-Programming System
+MRTC,Multiple Return To Clinic
+NSR,New Service Request
+OI&T,Office of Information and Technology
+OOS,Occasion of Service
+OT3,Optional Task \#3
+OT4,Optional Task \#4
+OVAC,Office For Veterans Access to Care
+PACT,Patient-Aligned Care Teams
+PII,Personally Identifiable Information
+PIMS,Patient Information Management System
+POC,Point of Contact
+PRF,Patient Record Flag
+Provider,A doctor or other authorized provider in the medical center who provides patient care.
+PT,Patient
+PWS,Performance Work Statement
+RM Grid,Request Management Grid
+RTC,Return to Clinic
+SDMOB,Scheduling Master Overbook
+SDOB,Scheduling Overbook
+Slot,"Number of appointments per defined appointment length that have been previously set up in VistA Scheduling. For example, if “Slots = 4” and the clinic (resource) appointment length is 30 minutes, then there are four available appointments for every 30 minutes."
+SSN,Social Security Number
+T4,Transformation Twenty-One Total Technology
+TAC,Technology Acquisition Center
+TCP/IP,Transmission Control Protocol/Internet Protocol
+VA,Department of Veterans Affairs
+VAR,Veteran Appointment Request
+VCL,Veterans Crisis Line
+VHA,Veterans Health Administration
+VistA,Veterans Health Information Systems and Technology Architecture
+VL,Variable Length
+VS,VistA Scheduling
+VSE,VistA Scheduling Enhancements

@@ -1,0 +1,13 @@
+Step,Actions/Menu Options for Templates,Actions/Menu Options for File Flows (Relationships between Files)
+1,VA FileMan,VA FileMan
+2,Print File Entries,Data Dictionary Utilities
+3,Output from what File: Print Template or Sort Template,Map Pointer Relations
+4,SORT BY: NAME// Name,Select PACKAGE NAME: DSS EXTRACTS
+5,START WITH NAME: FIRST// ECX,Remove FILE: <Enter>
+6,GO TO NAME: LAST// ECXZ,Add FILE: > Enter name or number for files to include in the output. Note: This prompt will repeat.
+7,"WITHIN NAME, SORT BY: <Enter>",Add FILE:<Enter>
+8,FIRST PRINT FIELD: Name,Enter name of file group for optional graph header: DSS EXTRACTS// <Enter>
+9,THEN PRINT FIELD: <Enter>,DEVICE: <Enter> HOME (CRT) <Enter>
+10,Heading (S/C): PRINT TEMPLATE LIST// <Enter>,Not Applicable (N/A)
+11,START AT PAGE: 1// <Enter>,N/A
+12,DEVICE: <Enter> HOME (CRT) Right Margin: 80// <Enter>,N/A

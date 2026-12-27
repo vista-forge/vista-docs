@@ -1,0 +1,7 @@
+SEQ,LEN,DT,OPT,RP#,TBL#,Item,Element Name,VistA Description
+1,250,CE,R,,0175,00658,Master File Identifier,TFL
+2,180,HD,O,,,00659,Master File Application Identifier,Passed but not used by MPI.
+3,3,ID,R,,,00660,File-Level Event Code,Type of update UPD or REP
+4,26,TS,O,,,00661,Entered Date/Time,Passed but not used by MPI.
+5,26,TS,O,,,00662,Effective Date/Time,Passed but not used by MPI.
+6,2,ID,R,,,00663,Response Level Code,Site Station Number~Name?

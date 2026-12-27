@@ -1,0 +1,40 @@
+NAME,col_2,col_3,Menu Text,col_5,col_6,col_7,Type
+,,Entry Action / Exit Action / Lock / Routine,,,,,
+DESCR:,,Description,,,,,
+PRCH DAILY CHARGE TRANS LOG,,,,Daily Charge Transmission Log,,,P
+DESCR:,Creates a daily credit card charge transmission log.,,,,,,
+PRCH DAILY PC CHARGE STATEMENT,,,,Daily Purchase Card Charges Statement,,,R
+ROUTINE:,EN^PRCH2A,,,,,,
+DESCR:,Prints daily purchase card charges sent from the Austin financial center.,,,,,,
+PRCH DEL ORDER TO 2237,,,,Convert Delivery Order to a 2237 Request,,,R
+ROUTINE:,CANDEL^PRCHRP3,,,,,,
+DESCR:,Converts a delivery order to a 2237.,,,,,,
+PRCH DEL ORDER TO P/C ORDER,,,,Convert Delivery Order To a Purchase Card Order,,,R
+ROUTINE:,DOPC^PRCHCNV,,,,,,
+DESCR:,Converts a delivery order to a purchase card order.,,,,,,
+PRCH DELIN APP,,,,Delinquent Approvals,,,P
+DESCR:,Creates a report listing purchase card orders which were approved more than 14 days after being reconciled.,,,,,,
+PRCH DELIN REC,,,,Delinquent Reconciliations,,,P
+DESCR:,Creates a report listing transactions which were reconciled more than 5 days after the charge was received.,,,,,,
+PRCH DELIVERY ORDER MENU,,,,Delivery Orders Menu,,,M
+DESCR:,Used to order contract items.,,,,,,
+PRCH DISPLAY,,,,Display/Print Menu,,,M
+DESCR:,Contains all the Purchasing Display/Print options.,,,,,,
+PRCH DISPLAY DELIVERY ORDER,,,,Display Delivery Order,,,R
+ROUTINE:,EN3^PRCHRPT,,,,,,
+ENTRY:,S PRCHDELV=1,,,,EXIT:,K PRCHDELV,
+DESCR:,Displays delivery orders.,,,,,,
+PRCH DISPLAY ITEM,,,,Item Display,,,R
+ROUTINE:,EN8^PRCHRPT,,,,,,
+DESCR:,"Displays, online, all data from the Item Master File for a selected item.",,,,,,
+PRCH DISPLAY PO,,,,Purchase Order Display,,,R
+ROUTINE:,EN3^PRCHRPT,,,,,,
+DESCR:,Displays Purchase Order information on the current device.,,,,,,
+PRCH DISPLAY VENDOR,,,,Vendor Display,,,I
+DESCR:,"Displays, on line, all data from the Vendor Master file for a selected Vendor.",,,,,,
+PRCH DRUG TYPE CODE EDIT,,,,Drug type code edit,,,R
+ROUTINE:,PRCHDRG,,,,,,
+DESCR:,Allows user to enter/edit the “DRUG TYPE CODE” field for items in the Item Master File.,,,,,,
+PRCH DSPL PO,,,,Display Purchase Order/Requisition,,,R
+ROUTINE:,EN3^PRCHRPT,,,,,,
+DESCR:,"Displays, on the current device, Purchase Order information.",,,,,,

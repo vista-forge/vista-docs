@@ -1,0 +1,11 @@
+SEQ,LEN,DT,R/O,RP/#,TBL #,ELEMENT NAME,VistA ELEMENT NAME Patient (#2) File Field or Expression
+1,4,SI,R,,,SET ID,SEQUENTIAL NUMBER
+2,2,ID,R,,,CONTACT TYPE,"1=NOK, 2=2nd NOK, 3=e-contact, 4=2nd e-contact, 5=designee"
+3,35,ST,,,,CONTACT NAME,NAME of contact person (see note below)
+4,30,ST,,,,CONTACT RELATIONSHIP,RELATIONSHIP TO PATIENT of contact person (see note below)
+5,106,AD,,,,CONTACT ADDRESS,ADDRESS of contact person (see note below)
+6,40,TN,,,,CONTACT PHONE NUMBER,PHONE NUMBER of contact person (see note below)
+7,40,TN,,,,CONTACT WORK PHONE NUMBER,WORK PHONE NUMBER of contact person (see note below)
+8,1,ID,,,VA01,CONTACT ADDRESS SAME AS NOK?,ADDRESS SAME AS PATIENT'S (see note - NOK and NOK2 only)
+9,1,ID,,,VA01,CONTACT PERSON SAME AS NOK?,SAME AS NOK? (see note - first e-contact and designee only)
+"Data is returned from various PATIENT file nodes based on the CONTACT TYPE: type=1, node=.21; type=2, node=.211; type=3, node=.33; type=4, node=.331; type=5, node=34.",,,,,,,

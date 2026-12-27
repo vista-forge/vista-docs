@@ -1,0 +1,23 @@
+**Windows XP 32-bit -- C:\Program Files\VistA\Imaging\\ Lib\Accusoft16.2 Windows 7 64-bit -- C:\Program Files(x86)\VistA\Imaging\\ Lib\Accusoft16.2**,col_2,col_3
+ACE.dll,ig_cmyk_profile.icm,igMED16a.ocxigMULTIMEDIA16
+AGM.dll,ig_rgb_profile.icm,a.ocx
+BIB.dll,igART16a.ocx,igPDF16a.ocxigPROCESSING16a.
+BIBUtils.dll,igartgui16d.dll,ocx
+DL81ACE.dll,igArtX16a.ocx,igtwain16a.ocx
+DL81AdobeXMP.dll,igArtX16d.dll,igtwain16d.dll
+DL81AGM.dll,IGArtXGUI16a.ocx,igVECT16a.ocxigVIEW16a.ocx
+DL81ARE.dll,igArtXGUI16d.dll,JP2KLib.dll
+DL81AXE8SharedExpa,igCORE16a.ocxigDISPLAY16,kdu_v52R.dll
+t.dll,a.ocx,mfc71.dll
+DL81BIB.dll,igDLGS16a.ocx,msvcp71.dll
+DL81BIBUtils.dll,igEFFECTS16a.ocx,msvcr71.dll
+DL81CoolType.dll,igFORMATS16a.ocx,nserver.dll
+DL81JP2KLib.dll,igguidlg16a.ocx,
+DL81PDFL.dll,igguidlg16a.dll,
+,igguiwin16a.dll,
+,igJBIG216a.ocx,
+,igJBIG216d.dll,
+,igJPEG2K16a.ocx,
+,igjpeg2k16d.dll,
+,igLZW16a.ocx,
+,iglzw16d.dll,

@@ -1,0 +1,16 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+Set ID- TXA,1,SI,4,NS,False,0,0,,,,,9.6.1.1
+Document Type,2,IS,2,NS,False,0,0,0270,,,,9.6.1.2
+Document Content Presentation,3,ID,4,R,False,1,1,0191,,,TEXT,9.6.1.3
+Activity Date/Time,4,TS,26,R,False,1,1,,,,,9.6.1.4
+HL7 Definition:,,,,,,,,,,,,
+"Required for all documents. Will be used as the Reference date in TIU and will be the date by which the documents will be referenced and sorted. For new documents, this date will be stored in TIU DOCUMENT file \#8925, field 1301 REFERENCE DATE.",,,,,,,,,,,,
+Discharge Summary: date of admission. (same date as PV1.44 Admit date/time),,,,,,,,,,,,
+Consult Note: date of the consult or the date patient data was added to the vendor system,,,,,,,,,,,,
+Progress Note: date of the visit or date that will be used as Reference data when creating historical visit,,,,,,,,,,,,
+"Surgery Report: date of the surgery. This date will be used to locate a Surgery document if the surgery case number is not in this HL7 message. If more than one surgery took place on this date, TIU will not be able to tell which case to update, so the HL7 record will be rejected and must be resubmitted with the surgery case number.",,,,,,,,,,,,
+Date/Time,1,NM,14,R,,1,1,,,,200501281130,
+Implementation Note:,,,,,,,,,,,,
+YYYYMMDD\[HHHMM\[SS\[.SSSS\]\]\]\[+-ZZZZ\],,,,,,,,,,,,
+degree of precision,2,ST,0,NS,,0,0,,,,,

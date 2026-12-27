@@ -1,0 +1,53 @@
+Segment,Seq \#,Usage,Field Element Name and Values
+PV1,1,X,Set ID – PV1
+,2,R,Patient Class
+,3,C,Assigned Patient Location
+,4,X,Admission Type
+,5,X,Preadmit Number
+,6,X,Prior Patient Location
+,7,CE,Attending Doctor
+,8,RE,Referring Doctor
+,9,X,Consulting Doctor
+,10,C,Hospital Service
+,11,C,Temporary Location
+,12,X,Pre-admit Test Indicator
+,13,X,Re-admission Indicator
+,14,X,Admit Source
+,15,RE,Ambulatory Status
+,16,RE,VIP Indicator
+,17,X,Admitting Doctor
+,18,X,Patient Type
+,19,RE,Visit Number
+,20,X,Financial Class
+,21,X,Charge Price Indicator
+,22,X,Courtesy Code
+,23,X,Credit Rating
+,24,X,Contract Code
+,25,X,Contract Effective Date
+,26,X,Contract Amount
+,27,X,Contract Period
+,28,X,Interest Code
+,29,X,Transfer to Bad Debt Code
+,30,X,Transfer to Bad Debt Date
+,31,X,Bad Debt Agency Code
+,32,X,Bad Debt Transfer Amount
+,33,X,Bad Debt Recovery Amount
+,34,X,Delete Account Indicator
+,35,X,Delete Account Date
+,36,X,Discharge Disposition
+,37,X,Discharge to Location
+,38,X,Diet Type
+,39,X,Servicing Facility
+,40,X,Bed Status
+,41,X,Account Status
+,42,X,Pending Location
+,43,X,Prior Temporary Location
+,44,RE,Admit Date/Time
+,45,X,Discharge Date/Time
+,46,X,Current Patient Balance
+,47,X,Total Charges
+,48,X,Total Adjustments
+,49,X,Total Payments
+,50,X,Alternate Visit ID
+,51,X,Visit Indicator
+,52,X,Other Healthcare Provider

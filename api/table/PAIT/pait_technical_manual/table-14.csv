@@ -1,0 +1,11 @@
+**SEQ**,**LEN**,**DT**,**R/O**,**RP/#**,**TBL#**,**VistA Element Name**
+1,4,SI,R,,,Set ID
+2,8,DT,,,,Not used
+3,1,ID,,,,Not used
+4,1,ID,,,,Not used
+5,1,ID,,,,Not used
+6,60,TX,,,,Not used
+7,7,ID,,,,Not used
+8,7,ID,,,,Not used
+9,1,ID,,,5-30,Enrollment Priority
+10,8,DT,,,,Not used

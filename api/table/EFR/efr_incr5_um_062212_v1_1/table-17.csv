@@ -1,0 +1,17 @@
+Term or Acronym,Description
+I,
+ICD-9,See International Statistical Classification of Diseases and Related Health Problems
+ICN,See Integration Control Number
+IDMC,See Information and Data Management Committee
+Information and Data Management Committee (IDMC),"IDMC is the advisory group to the Under Secretary for Health through the National Leadership Board (NLB) on Information Technology (IT) issues. The IDMC membership is comprised of a cross section of Veterans Health Administration (VHA) leadership representing VHA health care programs and operations, and helps ensure IT investments support corporate goals. The IDMC works collaboratively with other committees and groups concerned with IT-related issues."
+Information Resources Management (IRM),"The service which is involved in planning, budgeting, procurement and management-in-use of VA's information technology investments."
+Information Technology (IT),"Refers to applied computer systems (both hardware and software), and often including networking and telecommunications, usually in the context of a business or other enterprise. Often the name of the part of an enterprise that deals with all things electronic."
+Integration Control Number (ICN),The national VA patient record number.
+Interface,"An interface defines the communication boundary between two entities, such as a piece of software, a hardware device, or a user."
+Interim Solution,"Temporary registry solution being developed by the VSSC; includes referral page, application for TEFSC, and a Structured Query Language (SQL) Database (DB). This interim solution is under consideration for delivery. The development of EFRA, as described in this document, envisions a more mature product to replace the interim solution."
+International Statistical Classification of Diseases and Related Health Problems (ICD-9),"The International Statistical Classification of Diseases and Related Health Problems, Ninth Edition (commonly abbreviated as “ICD-9”) provides numeric codes to classify diseases and a wide variety of signs, symptoms, abnormal findings, complaints, social circumstances and external causes of injury or disease. Every health condition can be assigned to a unique category and given a code, up to six characters long. Such categories can include a set of similar diseases. The “-9” refers to the ninth edition of these codes; the tenth edition has been published, but is not in widespread use at this time. See also Current Procedural Terminology"
+Interpreted Lab Results,Lab results from either the Baltimore VAMC laboratory or from the AFIP laboratory that have been reviewed and interpreted by a TEFSC Provider.
+intranet,"Any network which provides similar services within an organization to those provided by the Internet outside it, but which is not necessarily connected to the Internet. The commonest example is the use by a company of one or more World-Wide Web servers on an internal TCP/IP network for distribution of information within the company. The VA intranet hosts EFRA as well as other programs and information."
+IRM,See Information Resources Management
+IT,See Information Technology
+BACK,to Glossary Contents

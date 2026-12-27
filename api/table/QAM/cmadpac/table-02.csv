@@ -1,0 +1,12 @@
+AN-1 => 5,AN-1 Perioperative CNS Complication AN-2 Perioperative Peripheral Neurologic Deficit AN-3 Perioperative Acute Myocardial Infarction AN-4 Perioperative Unplanned Cardiac Arrest AN-5 Perioperative Unplanned Respiratory Arrest
+Condition 1,PTF DIAGNOSIS/OPERATION CODES ICD Diagnosis group: Select AN-1 => 5 DIAG GROUP depending on the monitor you are building. ICD Procedure group: ANESTHESIA INDICATOR PROC LIST
+Fall Out Relationship,C1
+Condition for Date of Event,1 (Procedure date)
+,
+,
+AN-6,AN-6 Perioperative Death
+Condition 1,PTF DIAGNOSIS/OPERATION CODES ICD Diagnosis group: Leave blank ICD Procedure group: ANESTHESIA INDICATOR PROC LIST
+Condition 2,FALL OUT Fall Out Monitor: DEATH Look Back Time: Number of days between discharge and PTF data entry at your site Type of Date: Fall Out Date (Date of death)
+Fall Out Relationship,C1&C2
+Condition for Date of Event,2 (Date of death)
+,

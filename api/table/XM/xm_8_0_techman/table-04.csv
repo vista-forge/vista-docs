@@ -1,0 +1,23 @@
+**Option**,**Description**
+XMAUTOPURGE,Purge unreferenced messages.
+XMBLOBSEND,Send multimedia messages (Imaging software).
+XMDX,Diagnostics menu.
+XMMASTER,Master menu.
+XMMGR-BACKGROUND-FILER,Background filer submenu.
+XMMGR-BKFILER-WAIT,Runs Delivery Queues Wait Report.
+XMMGR-DIRECTORY-RECV,Server—Receives a directory.
+XMMGR-DIRECTORY-SEND,Server—Sends a directory.
+XMMGR-PURGE-MESSAGE,Purge a message.
+XMNET-TWIX-SEND,Sends a TWIX via PCTS.
+XMNET-TWIX-TRANSMIT,Transmits a TWIX over the network.
+XMOTHER-COMMUNICATIONS,Send and receive files.
+XMPOLL,Play scripts.
+XMPRECV,"PackMan menu to print, compare, and load PackMan messages."
+XMPSEND,"PackMan menu to load routines, files, globals, and data dictionaries."
+XMR-BROADCAST-VA-WIDE,"Server for messages broadcast to SHARED,MAIL."
+XMRONT,TCP/IP Listener for MailMan.
+XMSCRIPTRES,Resume processing a script.
+XMSHARE,"Assume the identity of SHARED,MAIL."
+XMSUGGESTION,"Send anonymous mail to the SUGGESTION BOX of SHARED,MAIL."
+XMTALK,TalkMan communications tool.
+XMYB-BROADCAST-VA-WIDE,Server for message broadcast to all users.

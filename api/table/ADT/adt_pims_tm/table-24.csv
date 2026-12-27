@@ -1,0 +1,17 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,Element Name,VistA Description
+1,4,SI,R,,,Set ID ‑ Diagnosis,Sequential Number.
+2,2,ID,R,,0053,Diagnosis Coding Method,I9 = ICD-9-CM I10 = ICD-10-CM
+3,8,ID,,,0051,Diagnosis Code,Diagnosis code from OUTPATIENT DIAGNOSIS (#409.43) and ICD DIAGNOSIS (#80) files. REF: See Table 0051—Diagnosis Code (User Defined) for sample listing of possible values.
+4,40,ST,,,,Diagnosis Description,Corresponding diagnosis description from ICD DIAGNOSIS (#80) file. REF: See Table 0051—Diagnosis Code (User Defined) for sample listing of possible values.
+5,26,TS,,,,Diagnosis Date/Time,Date/time of encounter.
+6,2,ID,,,0052,Diagnosis Type,Not used.
+7,60,CE,,,0118,Major Diagnostic Category,Not used.
+8,4,ID,,,0055,Diagnostic Related Group,Not used.
+9,2,ID,,,,DRG Approval Indicator,Not used.
+10,2,ID,,,0056,DRG Grouper Review Code,Not used.
+11,60,CE,,,0083,Outlier Type,Not used.
+12,3,NM,,,,Outlier Days,Not used.
+13,12,NM,,,,Outlier Cost,Not used.
+14,4,ST,,,,Grouper Version And Type,Not used.
+15,2,NM,,,,Diagnosis Priority,Contains 1 if this is the primary diagnosis for the episode.
+16,60,CN,,,,Diagnosing Clinician,Not used.

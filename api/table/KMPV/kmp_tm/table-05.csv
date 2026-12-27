@@ -1,0 +1,19 @@
+URL Path,Method,Purpose
+/GetNode,GET,Returns the node receiving the request.
+/GetConfiguration,GET,Returns configuration information from the CPF file and individual Monitors.
+/GetHttpMetrics,GET,Returns the status and timings of HTTP posts from VistA.
+/KillData,GET,Provides a means to stop monitors and delete data in case of an emergency.
+/StartMonitor,GET,Provides a means to start monitors remotely.
+/GetRetryData,GET,Provides visibility into the “**retry**” node in **^KMPTMP**.
+/GetConfig,POST,Returns configuration information from the CPF file and individual Monitors.
+/SetConfig,POST,Provides means to update monitor configuration.
+/GetError,POST,Returns data from the VistA error trap.
+/GetCtmLog,POST,Returns entries from the VSM CACHE TASK LOG (#8969.03) file for debugging.
+/GetPatientList,POST,Returns data for use in synthetic transactions.
+/Retry,POST,Triggers a resend of any data that failed to transmission in l**ast seven days**.
+/GetPackages,POST,Returns a list of packages from the Package file.
+/GetHttpMetrics,POST,Returns the status and timings of HTTP posts from VistA.
+/ImAlive,POST,Returns **OK** (ping).
+/SynthRcmd,POST,Runs a VSM synthetic transaction – gets timing of action.
+/SynthFile,POST,Runs a VSM synthetic transaction – gets timing of action.
+/SynthVpr,POST,Runs a VPR synthetic transaction – gets timing of action.

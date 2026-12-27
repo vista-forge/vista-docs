@@ -1,0 +1,35 @@
+col_1,Can-celled,Waiting for Exam,Called for Exam,Exam-ined,Tran-scribed,Com-plete
+Data Requirements for this Status,-----,-----,-----,-----,-----,-----
+Technologist Required,,,Y,Y,Y,Y
+Resident or Staff Required,,,,,Y,Y
+Detailed Procedure Required,,,,Y,Y,Y
+Film Entry Required,,,,Y,Y,Y
+Diagnostic Code Required,,,,,Y,Y
+Camera/Equip/RM Required,,,,,Y,Y
+Radiopharms & Dosages required,,,,,,
+Activity Drawn required (Radiopharm),,,,,,
+Drawn Dt/Time and Person required (Radiopharm),,,,,,
+Admin Dt/Time/Person required (Radiopharm),,,,,,
+Route/Site required (Radiopharm administered),,,,,,
+Lot No. required (Radiopharm),,,,,,
+Volume/Form required (Radiopharm),,,,,,
+Report Entered required,,,,,Y,Y
+Impression required,,,,,,Y
+Verified Report required,,,,,,Y
+To Move to this Status,-----,-----,-----,-----,-----,-----
+Ask for Technologist,,,Y,Y,,
+Ask for Interpreting Physician,,,,,Y,
+Ask for Procedure,,,,Y,,
+Ask for Film Data,,,,Y,,
+Ask for Diagnostic Code,,,,,Y,
+Ask for Camera/Equip/RM,,,,Y,,
+Ask for User Code,,,,,,
+Ask Medications & Dosages,,,,,,
+Ask Medication Admin Dt/Time & Person,,,,,,
+Ask Radiopharmaceuticals and Dosages,,,,Y,,
+Ask Activity Drawn (Radiopharmaceutical),,,,,,
+Ask Drawn Dt/Time & Person (Radiopharm),,,,,,
+Ask Admin Dt/Time & Person (Radiopharm),,,,,,
+Ask Route/Site of Admin (Radiopharm),,,,,,
+Ask Lot No. (Radiopharm),,,,,,
+Ask Volume/Form (Radiopharm),,,,,,

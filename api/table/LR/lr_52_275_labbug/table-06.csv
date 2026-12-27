@@ -1,0 +1,10 @@
+STEP,ACTION,EXPECTED RESULT,OUTCOME,COMMENTS
+18,Enter “04210” at the prompt,mm/dd/yyyy hh:mm Acc # BB mmdd 5 mm/dd/yyyy hh:mm Acc # BB mmdd 4 mm/dd/yyyy hh:mm Acc # BB mmdd 3 mm/dd/yyyy hh:mm Acc # BB mmdd 2 mm/dd/yyyy hh:mm Acc # BB mmdd 1 Select patient blood sample (1-5): Note: mm/dd/yyyy represents the date of specimen receipt. hh:mm represents the time of specimen receipt. mmdd represents the date associated with the BB accession number. Note: the displayed data is site specific and will differ if additional specimens are available for the patient. Select patient blood sample (1-5):,,
+19,Enter “2” at the prompt Note: the input must reflect the 4th specimen received during setup.,Select UNIT:,,
+20,Enter “??” at the prompt,PMD002 A NEG mm/dd/yy PMD003 A NEG mm/dd/yy PMD004 A NEG mm/dd/yy PMD005 A NEG mm/dd/yy PMD006 A NEG mm/dd/yy Note: mm/dd/yy represents the expiration date of the unit,,
+21,Enter “PMD002” at the prompt,"UNIT OK for DOE,JOHN 111-11-1111 ? YES//",,
+22,Enter <CR> at the prompt,Select UNIT:,,
+23,Enter <CR> at the prompt,Blood component for unit selection:,,
+24,Enter <CR> at the prompt,Select Patient Name:,,
+25,Enter <CR> at the prompt,CR Blood component requests CT Unit CAUTION tag labels US Select units for patients XM Enter crossmatch results Select Request/select/xmatch blood components Option:,,
+26,Select XM [Enter crossmatch results],"Enter crossmatch results REGION 7 ISC,TX (DEMO) Select Patient Name: Note: division is site specific.",,

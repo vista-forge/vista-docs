@@ -1,0 +1,18 @@
+IEN,Status,VA Code,NUCC X12 Code,Provider Type,Classification,Area of Specialization,CMS Specialty Code
+1951,Active,V020100,111NI0900X,Chiropractic Providers,Chiropractor,Internist,35
+1961,Active,V020200,111NN0400X,Chiropractic Providers,Chiropractor,Neurology,35
+1971,Active,V020300,111NN1001X,Chiropractic Providers,Chiropractor,Nutrition,35
+"1981,3",Active,V020400,111NX0100X,Chiropractic Providers,Chiropractor,Occupational Health,35
+1991,Active,V020500,111NX0800X,Chiropractic Providers,Chiropractor,Orthopedic,35
+2001,Active,V020600,111NR0200X,Chiropractic Providers,Chiropractor,Radiology,35
+2011,Active,V020700,111NS0005X,Chiropractic Providers,Chiropractor,Sports Physician,35
+3691,Active,V010600,104100000X,Behavioral Health and Social Service Providers,Social Worker,,80
+3701,Active,V010100,1041C0700X,Behavioral Health and Social Service Providers,Social Worker,Clinical,80
+"6691,2",Active,V170100,374T00000X,Nursing Service Related Providers,Religious Nonmedical Nursing Personnel,,
+8361,Active,V182401,207ZP0101X,Allopathic and Osteopathic Physicians,Pathology,Anatomic Pathology,22
+8371,Active,V182402,207ZP0102X,Allopathic and Osteopathic Physicians,Pathology,Anatomic Pathology and Clinical Pathology,22
+8641,Active,V182604,2081S0010X,Allopathic and Osteopathic Physicians,Physical Medicine and Rehabilitation,Sports Medicine,25
+9044,Active,V183107,2086S0129X,Allopathic and Osteopathic Physicians,Surgery,Vascular Surgery,77
+9051,Active,V183105,2086X0206X,Allopathic and Osteopathic Physicians,Surgery,Surgical Oncology,91
+9101,Active,V180900,208M00000X,Allopathic and Osteopathic Physicians,Hospitalist,,01
+9141,Active,V181100,209800000X,Allopathic and Osteopathic Physicians,Legal Medicine,,11

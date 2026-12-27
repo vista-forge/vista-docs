@@ -1,0 +1,11 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+4,The following is displayed: Enter TEST COMMENT(s) ? NO//<CR>,Select <CR> at the prompt.,,
+5,The following is displayed: Enter by invoice# (batch) Entry by unit ID Select 1 or 2: 2,Enter “2” at prompt.,,
+6,The following is displayed: UNIT ID: W123400053817 B NEG AS-3 APHERISIS RED BLOOD CELLS AS-3 APHERISIS RED BLOOD CELLS NEG B NEG AS-3 APHERISIS RED BLOOD CELLS ABO: B Rh: NEG,Enter a valid ISBT 128 Unit ID (W123400053817) at the prompt.,,
+7,The following is displayed: ABO INTERPRETATION: B B,Enter “B” at the prompt.,,
+8,The following is displayed: RH INTERPRETATION: NEG NEGATIVE,Enter “NEG” at the prompt.,,
+9,"The following is displayed: Date/time work completed: NOW// <CR> (DEC 22, 2000@13:42) note: current date is displayed.",Select <CR> at the prompt.,,
+10,The following is displayed: UNIT ID: W123400053818 B NEG AS-3 APHERISIS RED BLOOD CELLS AS-3 APHERISIS RED BLOOD CELLS NEG B NEG AS-3 APHERISIS RED BLOOD CELLS ABO: B Rh: NEG,Enter a valid ISBT 128 Unit ID (W123400053818) at the prompt.,,
+11,The following is displayed: ABO INTERPRETATION: B B,Enter “B” at the prompt.,,
+12,The following is displayed: RH INTERPRETATION: NEG NEGATIVE,Enter “NEG” at the prompt.,,
+13,"The following is displayed: Date/time work completed: NOW// <CR> (DEC 22, 2000@13:42) note: current date is displayed.",Select <CR> at the prompt.,,

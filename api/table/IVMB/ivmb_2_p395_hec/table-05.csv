@@ -1,0 +1,4 @@
+SEQ,LEN,DT,R/O,RP/#,TBL #,ELEMENT NAME,VistA ELEMENT NAME Annual Means Test (#408.31) File Field or Expression
+1,4,SI,R,,,SET ID,Sequential number
+2,8,ID,,,105,SOURCE OF COMMENT,Not used at this time.
+3,120,TX,,,,COMMENT,COMMENT (50)

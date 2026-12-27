@@ -1,0 +1,14 @@
+col_1,col_2
+print manager,The print manager is a utility used to define the reports and encounter forms that should be printed for clinics. It will then print the reports and forms in packets for each appointment specified.
+,
+scannable,A form or marking area that is designed to be scanned and formatted; and defined to the scanning software.
+,
+selection,A component of a selection list. It is a single entry on the list. It is stored with the form and usually consists of data taken from a file in V*IST*A such as a CPT code with its description.
+,
+selection group,A component of a selection list. It is a named group of selections on the list. Attributes include a header and the print order.
+,
+selection list,"A block component whose purpose is to contain a list; for example, a list of CPT codes. The list contains subcolumns for marking areas, which are areas meant to be marked to indicate selections being made from the list. Attributes include headers, subcolumns, subcolumn width, subcolumn type, package interface (the routine used to fill the list), and many attributes for the appearance of the list."
+,
+selection rule,"There are a set of rules on the number of items that can be accepted for each list. For example, exactly one primary diagnosis and any number of secondary diagnoses can be specified."
+,
+subcolumn,"A component of a selection list. It can contain either text, such as a CPT code, or a marking area."

@@ -1,0 +1,13 @@
+691.9,Atrial Study,This file stores data for Atrial studies done for a particular EP procedure. Data is entered into this file through EP options.
+692,Ventricular Study,This file stores data for Ventricular studies associated with a particular EP. Data to this file is entered through the EP options.
+693,Medical Description,This file stores a list of allowable Echo conclusions for use in the Echo option and of Hematology Bone Marrow descriptions.
+693.2,Interpretation,This file holds interpretations for Cardiac Catheterization and PFT studies.
+693.3,ECG Interpretation,This file holds the interpretations for ECG procedures.
+693.5,Recording Site,This file holds the placement sites for use in cardiac catheterization.
+693.6,EP Intervention,This file holds the allowable interventions for EP procedures.
+694,Hematology,This file stores results of Bone Marrow Aspirates and Bone Marrow Biopsies.
+694.1,Indication,This file holds the indication for procedures for the various medical procedures.
+694.5,Cardiac Surgery Risk Assessment,This file holds data for use on the Surgical Risk Assessment form.
+694.8,Procedure Term,This file provides linkage between Medicine procedures and various standard coding schemes. It also allows procedures to be called by the term of the users choice.
+695,Medicine,This file stores the medications used in the various Medicine procedures.
+695.1,Regional Wall Motion,This file stores the regional wall motions associated with ECHO procedures.

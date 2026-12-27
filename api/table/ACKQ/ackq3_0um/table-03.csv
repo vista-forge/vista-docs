@@ -1,0 +1,30 @@
+Formatting Codes,Examples,Explanations
+C,Column Assignment,SORT BY: DATE;C30
+S,Skip Lines,SORT BY: DATE;S2
+L,Left Justify,SORT BY: PRIMARY PROVIDER;L10
+""" """,Print Your Header,"SORT BY: PRIMARY PROVIDER;""Provider: """
+@,Suppress Sub-Header,SORT BY: @DATE
+Sort Functions,Examples,Explanations
+!,Ranking Numbers,SORT BY: !DATE
++,Sub Totals,SORT BY: +NAME
+#,Form Feed,SORT BY: #PRIMARY PROVIDER
+-,Reverse Order,SORT BY: -DATE
+',Select Entries,SORT BY: 'DATE
+Special Features,Examples,Explanations
+@,at START WITH prompt,SORT BY: DATE SIGNED START WITH DATE SIGNED: @
+@,at the START WITH and GO TO prompt,SORT BY: DATE SIGNED START WITH DATE SIGNED: @ GO TO DATE SIGNED: @
+Templates,Examples,Explanations
+],Forces FileMan to offer a template prompt,SORT BY: ] FIRST PRINT FIELD: ]
+[,Used to call a template,SORT BY: [A&SP ... FIRST PRINT FIELD: [A&SP ...
+[?,Will show all templates available to the user,SORT BY: [? FIRST PRINT FIELD: [?
+^,Inserts,THEN PRINT FIELD: PATIENT NAME//^SSN THEN PRINT FIELD: PATIENT NAME//
+@,Deletes,THEN PRINT FIELD: SSN//@
+Boolean Logic,Examples,Explanations
+=,Equal,SORT BY: PROCEDURE CODE=92507
+>,Greater Than,SORT BY: TIME SPENT>30
+<,Less Than,SORT BY: TIME SPENT<30
+[,Contains,"SORT BY: PATIENT NAME[""AR"""
+],Follows,"SORT BY: PATIENT NAME]""ST"""
+!,OR,SORT BY: TIME SPENT<10!(TIME SPENT>60)
+&,AND,"SORT BY: PRIMARY PROVIDER=""ACKQ,PROVIDER1""&(TIME SPENT>120)"
+',NEGATE,SORT BY: 'TIME SPENT>30

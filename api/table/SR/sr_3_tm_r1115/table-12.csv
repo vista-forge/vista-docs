@@ -1,0 +1,15 @@
+**Security Key**,**Description**
+SR CODER,This key should be given to those responsible for entering CPT and ICD codes for operations and non-OR procedures. This key is used to lock the Surgery *CPT/ICD Update/Verify Menu* \[SRCODING UPDATE/VERIFY MENU\] option.
+SR REQ OVERRIDE,This key allows users to make operation requests beyond the site selected cutoff times. The SR REQ OVERRIDE key should only be given to those users that are permitted to make this type of last minute request.
+SR RISK ASSESSMENT,This key is used to lock the *Surgery Risk Assessment Menu* \[SROA RISK ASSESSMENT\] option and all the options it contains. The SR RISK ASSESSMENT key should be given to the Surgery Risk Data Manager and Surgery Application Coordinator.
+SR STAFF SURGEON,This key is used to determine whether a person is a staff surgeon.
+SRCOORD,This key is used to lock the *Surgery Package Management Menu* \[SRO PACKAGE MANAGEMENT\] *option* and the options it contains. The SRCOORD key should be given to the Surgery Application Coordinator.
+SROAAMIS,This key is required when accessing the *Anesthesia AMIS* \[SROAMIS\] option and should be given to only those users that will need to print the Anesthesia AMIS Report.
+SROANES,"This key is required when accessing any anesthesia related option, with the exception of the *Anesthesia AMIS* \[SROAMIS\] option, which has its own unique key."
+SROCHIEF,"This key is required when accessing the *Chief of Surgery Menu* \[SROCHIEF\] option and the options it contains. The SROCHIEF key should be given to the Surgery Application Coordinator, Chief of Surgery, and his or her designee."
+SROCOMP,"This key is used to lock the *Perioperative Occurrences Menu* \[SRO COMPLICATIONS MENU\] option. It should be given to those users permitted to enter, edit, and delete surgical complications."
+SROEDIT,"This key is required when entering or editing Surgery related data. Users that do <u>not</u> have this key are limited to viewing access, rather than editing access, on all Surgery screens."
+SROPER,This key is required to access the *Operation Menu* \[SROPER\] option and all of the options it contains.
+SROREP,This key is required when accessing the *Surgery Reports* \[SRORPTS\] option. Options in this menu cannot be accessed without this key.
+SROREQ,"This key is required when accessing the *Request Operations* \[SROREQ\] option, and is given only to those users responsible for making requests."
+SROSCH,This key is required when accessing the *Schedule Operations* \[SROSCHOP\] option and is given only to users responsible for scheduling operations.

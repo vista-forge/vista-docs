@@ -1,0 +1,20 @@
+Segment,Seq \#,Usage,Field Element Name and Values
+OBX,1,R,Set – ID OBX
+,2,R,Value Type
+,3,R,Observation Identifier
+,4,X,Observation Sub-ID
+,5,R,Observation Value
+,6,X,Units
+,7,X,Reference Range
+,8,X,Abnormal Flags
+,9,X,Probability
+,10,X,Nature of Abnormal Test
+,11,R,Observation Result Status
+,12,X,Date Last Observation Normal Value
+,13,X,User Defined Access Checks
+,14,X,Date/Time of the Observation
+,15,X,Producer’s ID
+,16,X,Responsible Observer
+,17,X,Observation Method
+,18,X,Equipment Instance Identifier
+,19,X,Date/Time of Analysis

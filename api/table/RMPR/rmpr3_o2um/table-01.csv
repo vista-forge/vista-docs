@@ -1,0 +1,43 @@
+1358,The computerized record of obligations during a set time frame. This form allows a financial obligation to be set up in the system.
+2319,The computerized form on which a patient's Prosthetics data is accepted.
+Accept,The act of marking a patient’s monthly home oxygen bill as having been checked and correct.
+Activation Date,Date the patient began home oxygen treatment. If patient becomes inactivated (see Inactivation Reason) this may also be the date the patient is reactivated.
+AMA,American Medical Association.
+Concentrator,A device that extracts the nitrogen from the air we breathe and outputs 88 to 93% pure oxygen for patients to breathe.
+Contract Location,The site that administers the contract.
+Cost,Charge per unit in dollars and cents.
+CPT,Current Procedural Terminology codes published by the AMA.
+Default Days to Expiration,The expiration date of the prescription will default to the contents of this field by adding this number of days to the Prescription Date when the user initially enters a new prescription.
+Eligibility,Home Oxygen eligibility is one of the following: 1 = SC/OP 2 = SC/IP 3 = NSC/IP 4 = NSC/OP
+"Eligibility, Special Category",A subcategories of the NSC/OP: 1 = Special Legislation 2 = A & A 3 = PHC 4 = Eligibility Reform
+FCP,Fund Control Point.
+HCPCS,Healthcare Financing Administration Common Procedure Code System. A code that represents and item or service. Can also be PSAS HCPCS code created by the Data Validation Committee.
+H.O.,Home Oxygen (From Section 3.1.3).
+ICD9 and ICD10 Code,International Classification of Diseases code. A code that represents the primary diagnosis for which oxygen treatment is prescribed for the patient.
+IEN,Internal Entry Number (From Section 3.5.2.1 – Purchase Order field).
+IFCAP,"The financial system in VISTA that records information about obligations, purchase cards, etc."
+Inactivation Date,The date the patient's home oxygen treatment is discontinued.
+Inactivation Reason,Why the treatment is cancelled or not started: D = Discontinued by Patient R = Rx Expired M = MD Discontinued P = Patient Deceased I = Inpatient Status E = Entered in Error
+Item,Something that can be issued to a patient. Multiple items may be associated with one HCPCS.
+"Item, Primary",The item that is most important to the patient's care; denotes what kind of treatment the patient is getting. The main component of the equipment.
+Item Type,"A first time issue of the item, replacement of the item, or repair of the item: I = Initial issue R = Replace X = Repair"
+JCAHO,Joint Committee on the Accreditation of Healthcare Organizations
+Liquid system,A tank of oxygen gas in liquid form.
+PCO,Purchase Card Order.
+PHC,Sub-category of NSC/OP Eligibility.
+PO,Purchase Order.
+Post,"This process creates and updates a 2319. It also sends home oxygen patient billing transactions to the IFCAP system so that they will be officially recorded and paid, reducing the obligated amount available to be spent."
+Prescription,A physician order for treatment/service/medication for the patient.
+Prescription Date,Date that the prescription is written.
+Prescription Expiration Date,Date that the prescription is no longer valid.
+Prescription Sequence Number,"This is the internal identification number of a prescription. Each prescription in sequence will have a different life-time. The 1st prescription may expire in 6 months, the 2nd in another 6 months, the 3rd in 12 months, the 4th in 24 months. As users enter prescriptions for patients, the system will try to calculate the correct expiration date for it based on the ""Default Days to Expiration"" field value."
+Prosthesis,A man-made device that replaces functionality that was originally a natural capability of the body.
+Quantity,The number of units issued.
+SRS,Software Requirements Specification.
+Suspensed,"When a Home Oxygen provider bills the VAMC for services or supplies and the VAMC does not recognize the charges as liquidated and does not pay them, such charges are said to be suspensed."
+Unit of Issue,"How the item is issued, e.g., box, each, bottle, liter, etc."
+VA,Department of Veterans Affairs.
+VAMC,VA Medical Center.
+Vendor,The company from which the item is purchased.
+VISN,Veterans Integrated Services Network.
+VistA,Veterans Integrated Services Technical Architecture

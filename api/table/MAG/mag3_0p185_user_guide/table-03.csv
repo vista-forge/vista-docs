@@ -1,0 +1,24 @@
+Extension,Description,Associated Viewer
+756,Historical 756,Radiology Viewer or Full Resolution Viewer depending on image type.
+ABS,Abstract file,Abstract area
+ASC,ASCII text file,Not Supported
+AVI,Motion video,Video Player
+BIG,X-ray file 2000K,Radiology Viewer
+BMP,Bitmap,Full Resolution Viewer
+BW,Black and white,Radiology Viewer or Full Resolution Viewer depending on image type.
+DCM,DICOM,Radiology Viewer
+DOC,MS Word document,Microsoft Word
+DOCX,MS Word document,Microsoft Word
+HTM,Web HTM document,Not Supported
+HTML,Web HTML document,Not Supported
+JPG,JPEG full color,Full Resolution Viewer
+MHT,MIME HTML web page archive,Not Supported
+MHTML,MIME HTML web page archive,Not Supported
+MP3,Motion video MPEG-3,Not Supported
+MP4,Motion video MPEG-4,Not Supported
+MPEG,Motion video MPG,Not Supported
+MPG,Motion video MPG,Not Supported
+PAC,X-ray PAC image,Radiology Viewer
+PDF,Adobe PDF,Full Resolution Viewer
+RTF,Rich text format,MS Word
+TGA,TARGA image,Radiology Viewer

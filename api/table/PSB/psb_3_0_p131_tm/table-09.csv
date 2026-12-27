@@ -1,0 +1,23 @@
+SEG,SEQ,Field Name,Example,HL7 Type
+,,,,
+RXC,1,RX Component Type,A,table 0166
+,2,Component Code,20~5-FLUOURACIL,coded element
+,3,Component Amount,5-FLUOURACIL,numeric
+,4,Component Units,,coded element
+RXC,1,RX Component Type,B,table 0166
+,2,Component Code,8~AMINO ACID SOLUTION 8.5%,coded element
+,3,Component Amount,AMINO ACID SOLUTION 8.5%,numeric
+,4,Component Units,,coded element
+RXA,1,Give Sub-ID Counter,0,number
+,2,Administration Sub-ID Counter,1,number
+,3,Date/Time Start of Administration,20030530075514-0600,HL7 format timestamp (yyyymmddhhnnss-0600)
+,5,Administered Code,20~5-FLUOURACIL,coded element
+,6,Administered Amount,450 MG,number
+,7,Administered Unit,,
+,9,Administration Notes,,coded element
+,18,Substance/Treatment Refusal Reason,~Elevated Blood Sugar,coded element
+,19,Indication,~,coded element
+,20,Completion Status,C,user table
+NTE,2,Source of Comment,,table 105
+,3,Comment,This is a comment …,free text
+,4,Comment Type,BCMANURSE~ONE~20030530075514-0600~Date Entered,coded element (includes HL7 format timestamp [yyyymmddhhnnss-0600])

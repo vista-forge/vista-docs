@@ -1,0 +1,36 @@
+Canned Comment Category Type,Message Text
+ABO Incompatible Issue,Blood shortage Issued to ER Massive transfusion Trauma Other
+Automated Testing Review,"Control NEG Control POS Post-transfusion reaction Remote Data Record reviewed, history Remote Data Record reviewed, no history Results confirmed with tube testing Rh (D) control negative Other"
+Crossmatch,Other
+Incoming Shipment,Prolonged storage outside of monitored storage area Spiked or damaged Unit returned unused Visual inspection unsatisfactory Other
+Justify ABO/Rh Change,Other
+Order Cancellation,Inappropriate blood component ordered Inappropriate test ordered Max time for active orders exceeded Patient deceased Patient discharged or transferred Patient refuses treatment Patient unavailable Other
+Order Processing,Verbal order Other
+Outgoing Shipment,Other
+Parameter Setting Change,No longer applies Resetting due to policy change Other
+Patient Testing,"Lab equipment failure New lot numbers in use New specimen required Specimen ruined during test process Test cancelled Test complete, results inconclusive Test compromised Testing inconclusive Testing interrupted Other"
+Post-Transfusion Specimen Checks,Incomplete label Incorrectly labeled Specimen and paperwork do not match Specimen misplaced Other
+Pre-Transfusion Specimen Checks,Incomplete label Incorrectly labeled Specimen and paperwork do not match Specimen misplaced Other
+Quarantine/Discard,ABO inconclusive Disposition for research Expired Incinerated Incomplete donor screening tests Positive donor screening test(s) Prolonged storage outside of monitored storage area Punctured Ruptured during thaw Visual inspection unsatisfactory Other
+Reagent and Supply,"Broken upon receipt Contaminated Improperly stored Product shortage Spilled Unsatisfactory, return to supplier Updated inventory Other"
+Reason for Release,24-hour post-op Biohazardous Counts or levels exceed transfusion trigger For use by another patient Order cancelled Patient deceased Patient discharged or transferred Specimen expired Transfusion reaction Unit expired Other
+Release from Quarantine,Other
+Special Instruction Inactivation,No longer applies Other
+Special Instructions,"Check the patient’s blood counts before selecting units, use often exceeds original order Patient has rouleaux; saline replacement crossmatches are needed Split units for transfusion today Volume reduce platelet pools over 300 mL"
+Specimen Extension,Pre-op Workup Surgery rescheduled Other
+Specimen General,Patient eligible for specimen extension Specimen recollected Other
+Specimen Unacceptable,Broken during processing Incomplete label Incomplete or unreadable Phlebotomist ID Incorrectly labeled No phlebotomist ID QNS (quantity not sufficient) Specimen and paperwork do not match Specimen hemolyzed Specimen misplaced Specimen not received Wrong specimen type collected Other
+Symptom Details,Other
+Transfusion Blood Bag Not Returned,Other
+Transfusion Clerical Checks Failed,Other
+Transfusion Processing,Other
+Transfusion Reaction Workup,Other
+Transfusion Requirement Inactivation,Clerical error No longer applied Order cancelled Typographical error Other
+Unit Inactivation,Clerical error Typographical error Other
+Unit Issue,Blood shortage Critical need Incomplete donor screening tests Issued to ER Massive transfusion Positive donor screening test(s) Remote storage cooler A Trauma Visual inspection unsatisfactory Other
+Unit Modification,Contaminated Punctured Ruptured during thaw Other
+Unit Restriction,No longer applied Other
+Unit Return,"Blood shortage Broken during processing Broken upon receipt Expired Improperly stored Massive transfusion Patient deceased Patient discharged or transferred Patient refuses treatment Patient unavailable Punctured Ruptured during thaw Spiked or damaged Surgery rescheduled Trauma Unsatisfactory, return to supplier Other"
+Unit Selection,Blood shortage Critical need Massive transfusion Rh mismatch selection necessary Trauma Other
+Unit Status Removal,Other
+Unit Testing,Incomplete donor screening tests Lab equipment failure Positive donor screening test(s) Unit test cancelled Other

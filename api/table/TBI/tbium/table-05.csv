@@ -1,0 +1,37 @@
+**FIELD**,**SUBFIELD**,**DESCRIPTION**
+**Facility:**,,The facility where the TBI screen was completed.
+**Name/SSN# of Patient with Positive Screen and Desiring Eval:**,,Patient identifier for the OEF/OIF Veteran that had a positive TBI screen and agreed to a comprehensive TBI evaluation.
+**Date of Screening (mm/dd/yyyy):**,,Date the TBI Screening was completed. The value is listed as a date range from April 2007 (04/01/2007) to the present date.
+**Date of Consult/Referral (mm/dd/yyyy):**,,Date when a consultation was submitted/referral made for the comprehensive TBI evaluation. The value is listed as a date range from April 2007 (04/01/2007) to the present date.
+**Not Applicable:**,,This is a check box that should be selected when a consultation or referral was not submitted. Selection of this check box will activate the “Other Consult/Referral Status” field for further clarification.
+**Other Consult/Referral Status:**,,
+,**Consult Not Submitted:**,This option should be selected when a consult was not submitted or a referral was not made for the comprehensive TBI evaluation. Selection of this field will prompt for the user to take follow up action. The status of this case cannot be moved to “Completed” until appropriate action has been taken and indicated on the Web application.
+,**Evaluation without Referral/Consult:**,This option should be selected when the comprehensive TBI evaluation was completed without submission of a consultation or the making of a referral due to facility practice patterns.
+**Attempts to Contact Patient for Scheduling Purposes:**,,
+,**Unable:**,"The initial attempt to contact the patient for scheduling needs to occur within 5 days of the receipt of the consultation/referral for a comprehensive TBI evaluation. Two additional attempts must occur within 14 days from the positive screen. If all three attempts to contact the patient within the first 14 days of the positive screen are unsuccessful, a certified letter is sent to the patient providing contact information should they desire to call for an appointment. This letter must be sent within 14 days of the positive screen. All efforts to contact the patient should be documented in the patient’s health record."
+,**Scheduled: Date Offered by Facility:**,The patient was successfully contacted and the patient agreed to an appointment scheduled on the date offered by the facility.
+,**Scheduled: Date Requested by Patient:**,The patient was successfully contacted and the appointment was made on a date requested by the patient.
+,**Refused:**,"The patient was successfully contacted for scheduling purposes, but the patient refused the offer of a comprehensive TBI evaluation."
+,**Unavailable:**,"The patient is not available for scheduling due to reasons beyond their control (e.g., incarceration, death, or redeployment)."
+**Date Scheduled with TBI Evaluation Team (mm/dd/yyyy)**,,Corresponds with appointment date for comprehensive TBI evaluation that is scheduled in CPRS/VistA. Value reflects date range from April 2007 (04/01/2007) to the present date.
+**Time to Scheduled Appointment with TBI Evaluation Team:**,,Calculated value that is the difference in days between the date of the positive TBI screen and the date of the scheduled appointment with the TBI evaluation team.
+**Delay in Completing Evaluation:**,,Delays in completing a scheduled appointment can occur for a number of reasons. The tracking application defines these delays as:
+,**No Show:**,The patient did not show for their scheduled appointment for the comprehensive evaluation.
+,**Cancellation by Patient:**,The patient cancelled their scheduled appointment for the comprehensive TBI evaluation.
+,**Cancellation by Clinic:**,The clinic cancelled the scheduled appointment for the comprehensive TBI evaluation. (Note that this response does not justify not completing the evaluation and will create a new entry beginning with the “Contact” fields.)
+,**Delay in Consult/Referral Submission:**,The time delay in completing the TBI evaluation was impacted by a delay in submission of the consultation or referral to the TBI evaluation team.
+,**No Delay in Completing an Evaluation:**,This option is selected if the TBI evaluation process fell within 30 days of the positive TBI screening.
+,**Clinic Capacity:**,This option is selected if your available clinic does not have sufficient appointment time slots to meet the demand.
+,**Delay in Successful Patient Contact:**,This option is selected when the clinic makes multiple attempts to contact the patient before successfully establishing contact and scheduling the appointment.
+**Date Evaluation Completed (mm/dd/yyyy)**,,"Entry of date when the comprehensive TBI evaluation was completed by the TBI evaluation team. The calendar provides a date range from April 2007 (04/01/2007) to the present date.. From this entry, the Time to Completed Evaluation value is calculated as the difference in days between the date of the positive TBI screen and the date the TBI evaluation was completed."
+**Time to Completed Evaluation:**,,Calculated value that is the difference in days between the date of the positive TBI screen and the date the TBI evaluation was completed.
+**Definitive TBI Diagnosis:**,,
+,**Yes**,Response indicating positive results of the comprehensive TBI evaluation resulting in a definitive diagnosis of TBI.
+,**No**,Response indicating negative results of the comprehensive TBI evaluation resulting in a definitive diagnosis of no TBI.
+**Responsible TBI Evaluation Team (Service/Clinic):**,,Response represents the Service/Clinic responsible for completing the TBI evaluation.
+,**PM&R**,
+,**Neurology**,
+,**Behavioral Health**,
+,**Primary Care With Specialty Training in TBI**,
+,**Other**,
+**Status:**,,New

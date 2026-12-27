@@ -1,0 +1,11 @@
+Item #'s,Coding Error,Cross Check Message,Yes/No OK,Cursor movement
+,,,,
+G19 and G20,"G19>1, and G20=0,00, or N","In the last question (G19), you recorded that the patient has been in a controlled environment in the past 30 days, this question, (G20) how many days, should be greater than 0.",OK,Pop-up after G20 is entered. Cursor doesn't move.
+,,,,
+G19 and M1,"G19=4, and M1=0, 00, N.","You recorded in the general information section (G19), that the patient had been hospitalized for medical problems in the past 30 days. This hospitalization would usually be coded in this question. Do you want to recode M1?",Yes/No,"Pop-up after M1 is entered. If ""Yes"", the cursor doesn't move. If ""No"", cursor moves to M3."
+,,,,
+G19 and M2,"G19=4 and M2 years or months >0, 00, or N.","In the general information section (G19), you recorded that the patient had been hospitalized this month for medical problems. The correct coding in M2 is usually 00 00 in this case. Do you want to recode M2?",Yes/No,"After M2 is entered. If ""Yes"", the cursor doesn't move. If ""No"", cursor moves to M3."
+,,,,
+M6 and M7,"M6>0, and M7=0.","In the last question, you recorded that the patient experienced some medical problems in the past 30 days. If this were true, then we would expect that the patient would be at least slightly bothered by these problems. Do you want to recode M7?",Yes/No,"After M7 is entered. If ""Yes"", the cursor doesn't move. If ""No"", cursor moves to M8."
+,,,,
+"M6, M7 and M8","M6=0 or 00, and M7 or M8>0.","In question M6, you recorded that the patient experienced no medical problems in the past 30 days, since they report being troubled or wanting treatment (M7 or M8), it is fair to expect that they had some problem days. Go back to M6 and identify the number of days the problem has bothered them.",OK,After M8 is entered. Cursor moves back to M6.

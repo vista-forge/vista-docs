@@ -1,0 +1,13 @@
+Field,Description
+RUM Dly Bckgrnd Last Start,Indicates the most recent date and time at which the RUM Background Driver option [KMPR BACKGROUND DRIVER] last daily run started RUM data collection.
+RUM Dly Bckgrnd Last Stop,Indicates the most recent date and time at which the RUM Background Driver option [KMPR BACKGROUND DRIVER] last daily run stopped RUM data collection.
+RUM Dly Bkgrnd Total Time,Indicates the total time at which the RUM Background Driver option [KMPR BACKGROUND DRIVER] took in its most recent daily run of RUM data collection.
+RUM Wkly Backgrnd Last Start,Indicates the most recent date and time at which the RUM Background Driver option [KMPR BACKGROUND DRIVER] last weekly run started RUM data collection.
+RUM Wkly Bckgrnd Last Stop,Indicates the most recent date and time at which the RUM Background Driver option [KMPR BACKGROUND DRIVER] last weekly run stopped RUM data collection.
+RUM Wkly Bckgrnd Total Time,Indicates the total time at which the RUM Background Driver option [KMPR BACKGROUND DRIVER] took in its most recent weekly run of RUM data collection.
+RUM Purge Data After,"Indicates the total time at which the RUM Background Driver option [KMPR BACKGROUND DRIVER] should purge RUM data in the RESOURCE USAGE MONITOR file (#8971.1) (e.g., 2 weeks)."
+RUM Transmit Data to,Indicates the mail groups to which the RUM Background Driver option [KMPR BACKGROUND DRIVER] transmits RUM data.
+RUM Routines,"Number of RUM routines and any problems, if any."
+File Entries,"Number of entries within the RESOURCE USAGE MONITOR file (#8971.1). This file is populated when the data collection is started. The report also includes the date range of data in this file from the oldest date to the most recent date. REF: For more information on this file, see the Chapter 3, “Files,” in the Capacity Management Tools Technical Manual."
+Node/CPU Data,List of nodes and CPU data. If sites believe this information is incorrect they should contact the Capacity Planning Team.
+KMP-CAPMAN Mail Group Members,List of KMP-CAPMAN mail group members. Sites should review this list and adjust membership in this mail group as necessary.

@@ -1,0 +1,22 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,4,SI,R,[1..1],,00237,Set ID - OBR
+2,22,EI,R,[1..1],,00216,Placer Order Number
+3,22,EI,R,[1..1],,00217,Filler Order Number
+4,250,CE,R,[1..1],,00238,Universal Service Identifier
+5,2,ID,R,[1..1],,00239,Priority - OBR
+6,26,TS,X,[0..0],,00240,Requested Date/Time
+7,26,TS,X,[0..0],,00241,Observation Date/Time
+8,26,TS,X,[0..0],,00242,Observation End Date/Time
+9,20,CQ,X,[0..0],,00243,Collection Volume
+10,250,XCN,X,[0..0],,00244,Collector Identifier
+11,1,ID,X,[0..0],0065,00245,Specimen Action Code
+12,250,CE,X,[0..0],,00246,Danger Code
+13,300,ST,X,[0..0],,00247,Relevant Clinical Information
+14,26,TS,X,[0..0],,00248,Specimen Received Date/Time
+15,300,CM,RE,[0..1],0070 0163 0369,00249,Specimen Source
+16,250,XCN,R,[1..1],00226,Ordering Provider,
+17,250,XTN,RE,[0..8],,00250,Order Callback Phone Number
+18,60,ST,R,[1..1],,00251,Placer Field 1
+19,60,ST,R,[1..1],,00252,Placer Field 2
+20,60,ST,X,[0..0],,00253,Filler Field 1
+21,60,ST,R,[1..1],,00254,Filler Field 2

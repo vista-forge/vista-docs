@@ -1,0 +1,10 @@
+Software,Version,Patch Information
+Computerized Patient Record System (CPRS) GUI Order Entry/Results Reporting (OE/RR),23.0 3.0,"Fully patched. CAUTION: The CM Tools software loads without CPRS GUI 23 and OE/RR 3.0; however, in order to start collecting timing data and enable the data collection and report-related CM Tools software options, Patch OR*3.0*209 must also be installed."
+Health Level Seven (HL7),1.6,"Fully patched. CAUTION: The CM Tools software loads without HL7 Patch #79 (i.e., HL*1.6*79); however, in order to start collecting HL7 statistics, HL7 Patch #79 must also be installed. HL*1.6*79 installs the $$CM^HLUCM API. The $$CM^HLUCM API contains code that enables the collection of HL7 usage information from the VistA environment."
+Resource Usage Monitor (RUM),2.0,Fully patched.
+Statistical analysis of Global Growth (SAGG),1.8,Fully patched.
+Kernel,8.0,Fully patched.
+Kernel Toolkit,7.3,Fully patched.
+MailMan,8.0,Fully patched.
+"RPC Broker Client Agent (i.e., CLAGENT.exe)",1.0,Fully patched. NOTE: The CLAGENT.exe must be running in the background. This software is distributed with the CPRS GUI software.
+VA FileMan,22.0,Fully patched.

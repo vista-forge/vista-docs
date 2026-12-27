@@ -1,0 +1,36 @@
+Direct Mode Utility,Description,Reference Documentation
+D ^%G,List Global option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Miscellaneous: Developer Tools
+(obsolete) D ^%INDEX Use: D ^XINDEX,To run %INDEX,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Routine Tools and Toolkit: Developer Tools
+D ^%RR,Input Routines option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Developer Tools
+D ^%RS,Output Routines option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Developer Tools
+D ^XQ1,Test an Option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Menu Manager: Programmer Tools
+D ^XTER,Display Error Trap,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Error Processing: Developer Tools
+D ^XTERPUR,Purge Error Log,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Error Processing: Developer Tools
+D ^XTFCR,Flow Chart from Entry Point option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Routine Tools
+D ^XTRCMP,Compare Two Routines option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Developer Tools
+D TAPE^XTRCMP,Compare Routines on Tape to Disk option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Developer Tools
+D ^XTRGRPE,Group Routine Edit option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Developer Tools
+D CHCKSUM^XTSUMBLD,Integrity checking utility,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Developer Tools
+D ^XTVCHG,Variable Changer option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Developer Tools
+D ^XTVNUM,Version Number Update option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Developer Tools
+D ENABLE^XUFILE3,Enable File Access Security System,Kernel 8.0 Management: Signon/Security User Guide; File Access Security
+D ^XUINCON,Run File Access Security Conversion,Kernel 8.0 Management: Signon/Security User Guide; File Access Security
+D ^XUP,Programmer Sign-On,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Signon/Security: Programmer Tools
+D ^XUS,"User Sign-On, No Error Trapping",Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Signon/Security: Programmer Tools
+D H^XUS,Programmer Halt,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Signon/Security: Programmer Tools
+D ^XUSCLEAN,Programmer Halt,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Signon/Security: Programmer Tools
+X ^%Z,Routine Edit option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Miscellaneous: Developer Tools
+D ^%ZTBKC,Global Block Count,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Operating System Interface: Developer Tools
+D ^ZTEDIT,Install ^%Z editor,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Miscellaneous: Developer Tools
+D ^%ZTER,Record an error,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Developer Tools
+D ^ZTMB,Start TaskMan,Kernel 8.0 Systems Management: TaskMan User Guide; TaskMan: System Management—Configuration
+D RESTART^ZTMB,Restart TaskMan,Kernel 8.0 Systems Management: TaskMan User Guide; TaskMan: System Management—Configuration
+D ^ZTMCHK,Check TaskMan’s Environment,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Developer Tools
+D ^ZTMGRSET,Update ^%ZOSF Nodes,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Operating System Interface: Developer Tools
+D RUN^ZTMKU,Remove TaskMan from a WAIT state,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; TaskMan Developer Tools
+D STOP^ZTMKU,Stop TaskMan,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; TaskMan Developer Tools
+D WAIT^ZTMKU,Place TaskMan in a WAIT state,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; TaskMan Developer Tools
+D ^ZTMON,Monitor TaskMan,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; TaskMan Developer Tools
+D ^%ZTPP,List Routines option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Developer Tools
+D ^%ZTRDEL,Delete Routines option,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Toolkit: Developer Tools
+D ^ZU,User Sign-On,Kernel 8.0 and Kernel Toolkit 7.3 Developer’s Guide; Signon/Security: Developer Tools

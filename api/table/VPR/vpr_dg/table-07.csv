@@ -1,0 +1,22 @@
+Elements,Attributes,col_3,Content
+company,id,,INSURANCE COMPANY (#36) ien
+,name,,INSURANCE COMPANY (#36) Name
+,address,streetLine1,INSURANCE COMPANY (#36) Street Address \[1\]
+,,streetLine2,INSURANCE COMPANY (#36) Street Address \[2\]
+,,streetLine3,INSURANCE COMPANY (#36) Street Address \[3\]
+,,city,INSURANCE COMPANY (#36) City
+,,stateProvince,INSURANCE COMPANY (#36) State
+,,postalCode,INSURANCE COMPANY (#36) Zip
+,telecom,,INSURANCE COMPANY (#36) Phone Number
+effectiveDate,value,,VA FileMan **date.time**
+expirationDate,value,,VA FileMan **date.time**
+facility,code,,INSTITUTION (#4) Station Number
+,name,,INSTITUTION (#4) Name
+groupName,value,,GROUP PLAN (#355.3) Group Name
+groupNumber,value,,string
+id,value,,DFN;company id;Group Plan (#355.3) ien
+insuranceType,code,,TYPE OF PLAN (#355.1) ien
+,name,,TYPE OF PLAN (#355.1) Name
+relationship,value,,"**PATIENT**, **SPOUSE**, **NATURAL CHILD**, **EMPLOYEE**, **ORGAN DONOR**, **INJURED PLAINTIFF**, **MOTHER**, **FATHER**, **SIGNIFICANT OTHER**, **LIFE PARTNER**, or **OTHER RELATIONSHIP**"
+subscriber,id,,string
+,name,,string

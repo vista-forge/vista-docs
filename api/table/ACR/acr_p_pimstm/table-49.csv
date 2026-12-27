@@ -1,0 +1,34 @@
+ID,FIELD NAME,DATA TYPE,Format/Valid Values,Description,Examples of Returned Data
+1,APPOINTMENT DATE/TIME,DATE/TIME,YYYMMDD.HHMM,The scheduled Appointment Date/Time,3031215.113 3031201.0815
+2,CLINIC IEN and NAME,TEXT,ID^name,Clinic IEN and name,150;CARDIOLOGY 32;BLOOD DONOR
+3,APPOINTMENT STATUS,TEXT,"R (Scheduled/Kept) I (Inpatient) NS (No-Show) NSR (No-Show, Rescheduled) CP (Cancelled by Patient) CPR (Cancelled by Patient, Rescheduled) CC (Cancelled by Clinic) CCR (Cancelled by Clinic, Rescheduled) NT (No Action Taken)",The status of the appointment.,R;SCHEDULED/KEPT I;INPATIENT NS;N0-SHOW NSR;NO-SHOW & RESCHEDULED CP;CANCELLED BY PATIENT CPR;CANCELLED BY PATIENT & RESCHEDULED CC;CANCELLED BY CLINIC CCR;CANCELLED BY CLINIC & RESCHEDULED NT;NO ACTION TAKEN
+4,PATIENT DFN and NAME,TEXT,DFN;name,Patient DFN and Patient Name.,"34877;JONES,BOB 455;SCHILSON,BRIAN"
+5,LENGTH OF APPOINTMENT,TEXT,NNN,"The scheduled length of appointment, in minutes.",20 60
+6,COMMENTS,TEXT,free text,Any comments associated with the appointment.,PATIENT NEEDS WHEELCHAIR Note: Comments shall be located on the “C” subscript.
+7,OVERBOOK,TEXT,Y or N,“Y” if appointment is an overbook else “N”.,Y N
+8,ELIGIBILITY OF VISIT IEN and NAME,TEXT,Local IEN; Local Name; National IEN; National Name,Local & National Eligibility codes and names associated with the appointment.,2;AID & ATTENDANCE;2;AID & ATTENDANCE 7;ALLIED VETERAN;7;ALLIED VETERAN 12; COLLATERAL OF VET.; 13; COLLATERAL OF VET.
+9,CHECK-IN DATE/TIME,DATE/TIME,YYYMMDD.HHMM,Date/time the patient checked in for the appointment.,3031215.113
+10,APPOINTMENT TYPE IEN and NAME,TEXT,IEN;name,Type of Appointment IEN and name.,1;COMPENSATION & PENSION 3;ORGAN DONORS 7; COLLATERAL OF VET.
+11,CHECK-OUT DATE/TIME,DATE/TIME,YYYMMDD.HHMM,Date/time the patient checked out of the appointment.,3031215.113
+12,OUTPATIENT ENCOUNTER IEN,TEXT,NNN,The outpatient encounter IEN associated with this appointment.,4578
+13,PRIMARY STOP CODE IEN and CODE,TEXT,IEN;code,Primary Stop code IEN and code associated with the clinic.,301;350
+14,CREDIT STOP CODE IEN and CODE,TEXT,IEN;code,Credit Stop code IEN and code associated with the clinic.,549;500
+15,WORKLOAD NON-COUNT,TEXT,Y or N,“Y” if clinic is non-count else “N”.,Y N
+16,DATE APPOINTMENT MADE,DATE,YYYMMDD,Date the appointment was entered into the Scheduling system.,3031215
+17,DESIRED DATE OF APPOINTMENT,DATE,YYYMMDD,The date the clinician or patient desired for the scheduling of this appointment.,3031215
+18,PURPOSE OF VISIT,TEXT,"Code (1, 2, 3, or 4) and short description (C&P, 10-10, SV, or UV)",The Purpose of Visit.,1;C&P 2;10-10 3;SV 4;UV
+19,EKG DATE/TIME,DATE/TIME,YYYMMDD.HHMM,The scheduled date/time of the EKG tests in conjunction with this appointment.,3031215.083
+20,X-RAY DATE/TIME,DATE/TIME,YYYMMDD.HHMM,The scheduled date/time of the X-RAY in conjunction with this appointment.,3031215.083
+21,LAB DATE/TIME,DATE/TIME,YYYMMDD.HHMM,The scheduled date/time of the Lab tests in conjunction with this appointment.,3031215.083
+22,STATUS,TEXT,"Status Code, Status Description, Print Status, Checked In Date/Time, Checked Out Date/Time, and Admission Movement IFN",Status Information for the Visit.,8;INPATIENT APPOINTMENT;INPATIENT/CHECKED OUT;;3030218.1548;145844
+23,X-RAY FILMS,TEXT,Y or N,“Y” if x-ray films are required at clinic else “N”.,Y N
+24,AUTO-REBOOKED APPOINTMENT DATE/TIME,DATE/TIME,YYYMMDD.HHMM,The date/time that the appointment was Auto-Rebooked (rescheduled) to.,3031215.083
+25,NO-SHOW / CANCEL DATE/TIME,DATE/TIME,YYYMMDD.HHMM,The date/time that the appointment was No-Showed or Cancelled.,3031215.083
+26,RSA APPOINTMENT ID,TEXT,NNN,The unique numeric Oracle ID that identifies a specific RSA appointment. This field will be null for appointments in legacy VistA.,34983
+28,DATA ENTRY CLERK,TEXT,DUZ;Name,The DUZ and name of the clerk who scheduled the appointment.,"24569;PERSON,NEW A"
+29,NO-SHOW / CANCELED BY,TEXT,DUZ;Name,The DUZ and name of the clerk who no-showed or canceled the appointment.,"24569;PERSON,NEW A"
+30,CHECK IN USER,TEXT,DUZ;Name,The DUZ and name of the clerk who checked in the appointment.,"24569;PERSON,NEW A"
+31,CHECK OUT USER,TEXT,DUZ;Name,The DUZ and name of the clerk who checked out the appointment.,"24569;PERSON,NEW A"
+32,CANCELLATION REASON,TEXT,DUZ;Name,IEN and Name of Cancellation Reason.,11;OTHER
+33,CONSULT LINK,TEXT,NNN,The Consult Link IEN associated with the appointment.,23123
+Note: Field 27 is reserved for the 2507 Request IEN to be available in a future release.,,,,,

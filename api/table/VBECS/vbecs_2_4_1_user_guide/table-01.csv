@@ -1,0 +1,12 @@
+**Entry**,**VBECS Translation**,col_3
+H,Hemolysis,Positive
+W,Weak,Positive
+F,Mixed Field,Positive
+M,Microscopic,Positive
+1,1+,Positive
+2,2+,Positive
+3,3+,Positive
+4,4+,Positive
+X,Not Tested,Not Tested
+0,No Agglutination,Negative
+R,"Rouleaux, No Agglutination",Negative

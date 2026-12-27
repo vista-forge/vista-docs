@@ -1,0 +1,26 @@
+Elements,Attributes,Content
+assessment,value,**not done** or **nka (**only returned if no reactions)
+comment **\***,id,number
+,enteredBy,NEW PERSON (#200) Name
+,entered,VA FileMan **date.time**
+,commentType,**O** or **E** (observed or error)
+,commentText,string
+drugClass **\***,name,VA DRUG CLASS (#50.605) Classification
+,vuid,VA DRUG CLASS (#50.605) VUID
+drugIngredient **\***,name,DRUG INGREDIENTS (#50.416) Name
+,vuid,DRUG INGREDIENTS (#50.416) VUID
+entered,value,VA FileMan **date.time**
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+id,value,PATIENT ALLERGIES (#120.8) ien
+localCode,value,VA FileMan variable pointer
+mechanism,value,"**ALLERGY**, **PHARMACOLOGIC**, or **UNKNOWN**"
+name,value,string
+reaction **\***,name,string
+,vuid,number
+removed,value,boolean (**1** or **0**)
+severity,value,"**MILD**, **MODERATE**, or **SEVERE**"
+source,value,**O** or **H** (observed or historical)
+type,value,any combination of DFO
+verified,value,"any combination of DRUG, FOOD, OTHER"
+vuid,value,VUID number

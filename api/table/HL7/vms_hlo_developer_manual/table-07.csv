@@ -1,0 +1,61 @@
+col_1,col_2,col_3,**Name**,**Brief Description**,**Section**
+**Sending Messages**,,,,,
+,,,NEWMSG^HLOAPI,Begins a new individual message.,5.1.1
+,,,NEWBATCH^HLOAPI,Begins a new batch of messages.,5.1.2
+,,,ADDMSG^HLOAPI,Begins a new message within a batch of messages.,5.1.3
+,,,ADDSEG^HLOAPI,Adds a segment to a message.,5.1.4
+,,,MOVEMSG^HLOAPI,Moves a message built in the traditional style as an array of segments into an HLO message.,5.1.5
+,,,MOVESEG^HLOAPI,Moves a segment built in the traditional style into the HLO message under construction.,5.1.6
+,**Setting Data into Segments**,,,,
+,,,SET^HLOAPI,Sets a single atomic value into the segment. Use this if there is no specific API for the HL7 data type.,5.1.7.1
+,,,SETAD^HLOAPI4,Sets an address.,5.1.7.2
+,,,SETCE^HLOAPI4,Sets the CE data type (Coded Element).,5.1.7.3
+,,,SETCNE^HLOAPI4,Sets the CNE data type (Coded Element with No Exceptions).,5.1.7.4
+,,,SETCWE^HLOAPI4,Sets the CWE data type (Coded Value with Exceptions),5.1.7.5
+,,,SETDT^HLOAPI4,Sets a DT data type (Date).,5.1.7.6
+,,,SETHD^HLOAPI4,Sets the HD data type (Hierarchic Designator),5.1.7.7
+,,,SETTS^HLOAPI4,Sets the TS data type (Timestamp),5.1.7.8
+,,,SETXPN^HLOAPI4,Sets the XPN data type (Extended Person Name),5.1.7.9
+,**Addressing and Sending the Completed Message**,,,,
+,,,SENDONE^HLOAPI1,Sends a message to a single recipient.,5.1.8.1
+,,,SENDMANY^HLOAPI1,Sends a message to a list of recipients.,5.1.8.2
+,,,SENDSUB^HLOAPI1,Sends a message to a list of recipients based on the HLO Subscription Registry.,5.1.8.3
+,,,EN^HLOCNRT,Sends a message based on an Event/Subscriber Protocol setup.,5.1.8.4
+**Parsing Messages**,,,,,
+,,,STARTMSG^HLOPRS,Retrieves the message.,5.2.1
+,,,NEXTMSG^HLOPRS,Advance to the next message within a batch,5.2.2
+,,,NEXTSEG^HLOPRS,Advance to and parse the next segment,5.2.3
+,,,HLNEXT^HLOMSG,Advances to the next segment without parsing it.,5.2.4
+,,,MSGID^HLOPRS,Returns the message id from the message header.,5.2.5
+,**Parsing Data Types**,,,,
+,,,GET^HLOPRS,Gets a value of unspecified data type.,5.2.6.1
+,,,GETAD^HLOPRS2,Gets an AD data type (Address).,5.2.6.2
+,,,GETCE^HLOPRS2,Gets a CE data type (Coded Element).,5.2.6.3
+,,,GETCNE HLOPRS2,Gets a CNE data type (Coded Element With No Exceptions).,5.2.6.4
+,,,GETCWE^HLOPRS2,Gets an CWE data type (Coded Element With Exceptions).,5.2.6.5
+,,,GETDT^HLOPRS2,Gets a date.,5.2.6.6
+,,,GETHD^HLOPRS2,Gets an HD data type (Hierarchic Designator),5.2.6.7
+,,,GETTS^HLOPRS2,Gets a timestamp.,5.2.6.8
+,,,GETXPN^HLOPRS2,Gets an XPN data type (Extended Person Name),5.2.6.9
+**Returning Application Acknowledgments**,,,,,
+,,,ACK^HLOAPI2,Begins an application acknowledgment for an individual message.,5.3.1
+,,,BATCHACK^HLOAPI3,Begins an application acknowledgment for a batch of messages.,5.3.2
+,,,ADDACK^HLOAPI3,Adds an acknowledgment message to a batch of acknowledgment messages.,5.3.3
+,,,SENDACK^HLOAPI2,Sends the acknowledgment message.,5.3.4
+**Subscription Registry**,,,,,
+,,,CREATE^HLOASUB,Creates a new entry in the HLO SUBSCRIPTION REGISTRY file (#779.4).,5.4.1
+,,,ADD^HLOASUB,Adds a new subscriber.,5.4.2
+,,,END^HLOASUB,Terminates a subscriber.,5.4.3
+,,,ONLIST^HLOASUB,Validates a subscriber.,5.4.4
+,,,NEXT^HLOASUB,Loops through a subscriber list.,5.4.5
+,,,INDEX^HLOASUB1,Creates a lookup value for an entry.,5.4.6
+,,,FIND^HLOASUB1,Looks up an entry.,5.4.7
+**Miscellaneous APIs**,,,,,
+,,,RESEND^HLOAPI3,Queues a message for retransmission.,5.5.1
+,,,REPROC^HLOAPI3,Queues a message for reprocessing.,5.5.2
+,,,PROCNOW^HLOAPI3,Reprocesses a message immediately.,5.5.3
+,,,SETPURGE^HLOAPI3,Resets the scheduled purge time for a message.,5.5.4
+,,,QUECNT^HLOQUE,Returns a count of messages pending on each queue of all types.,5.5.5
+,,,OUT^HLOQUE,Returns a count of messages pending on each outgoing queue.,5.5.6
+,,,IN^HLOQUE,Returns a count of messages pending on each incoming queue.,5.5.7
+,,,SEQ^HLOQUE,Returns a count of messages pending on each sequence queue.,5.5.8

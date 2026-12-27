@@ -1,0 +1,13 @@
+col_1,col_2
+**Terms**,**Descriptions**
+,
+**OK COMMAND BUTTON:**,Adds the new entry after the data has been entered.
+,
+**OPTION BUTTON:**,"A small round button that appears in a dialog box. Within a group of related option buttons, you can select only one button at time."
+**PACKAGE:**,"An icon that represents an embedded or linked object. When you choose the package, the application that was used to create the object either plays the object (such as sound file) or opens and displays the object."
+,
+**PASSWORD:**,"A unique string of characters that must be entered before a logon or an access is authorized. A password is a security measure used to restrict logons to user accounts and access to computer systems and resources. For Windows NT, a password for a user account can be up to 14 characters long and is case-sensitive."
+,
+**PATH:**,"Specifies the location of a file within the directory tree. For example, to specify the path of a file named README.WRI located in the WINDOWS directory on drive C, you would type **c:\windows\readme.wri.**"
+,
+**PID:**,Patient Identification

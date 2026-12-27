@@ -1,0 +1,110 @@
+Routine,Description
+**VPRD**,Main driver to serve VistA data as XML via RPC routine.
+**VPRDCRC**,Compute CRC32 for VistA data routine.
+**VPRDGMPL**,Problem extract routine for XML.
+**VPRDGMRA**,Allergy/Reaction extract routine for XML.
+**VPRDGMRC**,Consult extract routine for XML.
+**VPRDGMV**,Vitals extract routine for XML.
+**VPRDGPF**,Patient Record Flags extract routine for XML.
+**VPRDIB**,Integrated Billing (insurance) extract routine for XML.
+**VPRDJ**,Main driver to serve VistA data as JSON via RPC routine.
+**VPRDJ0**,Serve VistA data as JSON via RPC (continued) routine.
+**VPRDJ00**,Patient demographics extract routine for JSON.
+**VPRDJ01**,Orders extract routine for JSON.
+**VPRDJ02**,"Problems, Allergies, and Vitals extract routine for JSON."
+**VPRDJ03**,"Consults, Clin Procedures, and CLiO extract routine for JSON."
+**VPRDJ04**,Appointments and Visits extract routine for JSON.
+**VPRDJ04A**,Admissions and PTF extract routine for JSON.
+**VPRDJ05**,Medications by order extract routine for JSON.
+**VPRDJ05V**,IV/Infusions extract routine for JSON.
+**VPRDJ06**,Laboratory extract routine for JSON.
+**VPRDJ07**,Radiology and Surgery extract routine for JSON.
+**VPRDJ08**,Text Integration Utilities (TIU) extract routine for JSON.
+**VPRDJ08A**,TIU (continued) extract routine for JSON.
+**VPRDJ09**,Patient Care Encounter (PCE) extract routine for JSON.
+**VPRDJT**,Test VistA data JSON RPC routine.
+**VPRDLR**,Laboratory extract routine for XML.
+**VPRDLRA**,Laboratory extract by accession routine for XML.
+**VPRDLRO**,Lab extract by order/panel routine for XML.
+**VPRDMC**,Clinical Procedures (Medicine) extract routine for XML.
+**VPRDMDC**,CLiO extract routine for XML.
+**VPRDOR**,Orders extract routine for XML.
+**VPRDPROC**,Procedure extract routine for XML.
+**VPRDPS**,Pharmacy extract routine for XML.
+**VPRDPSI**,Inpatient Pharmacy extract routine for XML.
+**VPRDPSO**,Outpatient Pharmacy extract routine for XML.
+**VPRDPSOR**,Medication extract by order routine for XML.
+**VPRDPT**,Patient demographics extract routine for XML.
+**VPRDPXAM**,PCE V Exams extract routine for XML.
+**VPRDPXED**,PCE V Patient Education extract routine for XML.
+**VPRDPXHF**,PCE Health Factors extract routine for XML.
+**VPRDPXIM**,Immunizations extract routine for XML.
+**VPRDPXRM**,Reminders extract routine for XML.
+**VPRDPXSK**,PCE V Skin Tests extract routine for XML.
+**VPRDRA**,Radiology extract routine for XML.
+**VPRDRMIM**,Functional Independence Measurement (FIM) extract routine for XML.
+**VPRDSDAM**,Appointment extract routine for XML.
+**VPRDSR**,Surgical Procedures extract routine for XML.
+**VPRDTIU**,Text Integration Utility (TIU) extract routine for XML.
+**VPRDTST**,Test VistA data XML RPC routine.
+**VPRDVSIT**,Visit/Encounter extract routine for XML.
+**VPREHL7**,VPR HL7 Message Processor routine.
+**VPRENC**,VistA Encounter update routine.
+**VPREVNT**,VistA event listeners routine.
+**VPREVNT1**,VistA event listeners routine.
+**VPREVSND**,VistA order event listeners routine.
+**VPRHS**,HealthShare (HS) utilities routine.
+**VPRHST**,Test HS utilities routine.
+**VPRHST1**,XML or JSON test objects routine.
+**VPRHST2**,SDA upload global monitor routine.
+**VPRHSX**,HS utilities management Options routine.
+**VPRHSX1**,HS Mgt Options routine cont.
+**VPRHSX2**,Encounter Upload task monitor routine.
+**VPRIDX**,Create **AVPR** index post install routine.
+**VPRJSON**,Decode/Encode JSON routine.
+**VPRJSOND**,Decode JSON routine.
+**VPRJSONE**,Encode JSON routine.
+**VPRP10**,VPR\*1.0\*10 patch post install routine
+**VPRP11I**,VPR\*1.0\*11 patch post install routine.
+**VPRP12I**,VPR\*1.0\*12 patch post install routine.
+**VPRP13I**,VPR\*1.0\*13 patch post install routine.
+**VPRP14**,VPR\*1.0\*14 patch post install routine.
+**VPRP15**,VPR\*1.0\*15 patch post install routine.
+**VPRP16**,VPR\*1.0\*16 patch post install routine.
+**VPRP20**,VPR\*1.0\*20 patch post install routine.
+**VPRP24**,VPR\*1.0\*24 patch post install routine.
+**VPRP26**,VPR\*1.0\*26 patch post install routine.
+**VPRP27**,VPR\*1.0\*27 patch post install routine.
+**VPRP28**,VPR\*1.0\*28 patch post install routine.
+**VPRP29**,VPR\*1.0\*29 patch post install routine.
+**VPRP30**,VPR\*1.0\*30 patch post install routine.
+**VPRP31**,VPR\*1.0\*31 patch post install routine.
+**VPRP2I**,VPR\*1.0\*2 patch post install routine.
+**VPRP5I**,VPR\*1.0\*5 patch post install routine.
+**VPRP8I**,VPR\*1.0\*8 patch post install routine.
+**VPRPATCH**,VPR patch post install routine.
+**VPRPCMM**,PCMM interface routine.
+**VPRPI**,VPR package post install routine.
+**VPRPROC**,Clinical Procedures interface routine.
+**VPRSDA**,SDA general utilities routine.
+**VPRSDAB**,SDA Laboratory utilities routine.
+**VPRSDAC**,SDA Consult utilities routine.
+**VPRSDAD**,SDA DPT utilities routine.
+**VPRSDADG**,SDA DG utilities routine.
+**VPRSDAF**,SDA Patient Record Flag utilities routine.
+**VPRSDAG**,SDA General Medical Record utilities routine.
+**VPRSDAHX**,SDA Family/Social Hx utilities routine.
+**VPRSDAIB**,SDA Integrated Billing utilities routine.
+**VPRSDAL**,SDA Allergy utilities routine.
+**VPRSDAM**,SDA Scheduling utilities routine.
+**VPRSDAOB**,SDA Observation utilities routine.
+**VPRSDAOR**,SDA Order utilities routine.
+**VPRSDAP**,SDA Pharmacy utilities routine.
+**VPRSDAQ**,SDA queries routine.
+**VPRSDAR**,SDA Radiology utilities routine.
+**VPRSDASR**,SDA Surgery utilities routine.
+**VPRSDAT**,SDA TIU utilities routine.
+**VPRSDAV**,SDA Visit utilities routine.
+**VPRSDAVF**,SDA V-file utilities routine.
+**VPRSR**,Surgery interface routine.
+**VPRUTILS**,VPR utilities routine.

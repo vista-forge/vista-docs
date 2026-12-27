@@ -1,0 +1,16 @@
+Routine Name,Description,Version Supported
+HLCHK,"Validates data in the HL7 Message Header (MSH) segments of all incoming messages, and creates and sends “AR” error type acknowledgment messages.",V. 1.5
+HLCS,Communications Server Module routine.,V. 1.6
+HLCS1,Manage incoming and outgoing filers menu [HL MANAGE FILERS] options.,V. 1.6
+"HLCSDL, HLCSDL1, HLCSDL2",X3.28 Lower Layer Protocol (LLP) routines.,V. 1.6
+"HLCSDR, HLCSDR1, HLCSDR2",HL7 V. 2.2 Hybrid Lower Layer Protocol (HLLP) routines.,V. 1.6
+"HLCSFMN, HLCSFMN0, HLCSFMN1",Filer Monitor routines.,V. 1.6
+HLCSHDR,Creates an HL7 message header from an IEN in the MESSAGE TEST file (#772).,V. 1.6
+HLCSIN,Incoming background filer.,V. 1.6
+HLCSLNCH,Start LLP [HL START] and Stop LLP [HL STOP] options on the Communications Server [HL COMMUNI- CATIONS SERVER] menu.,V. 1.6
+"HLCSMM, HLCSMM1",MailMan LLP routines.,V. 1.6
+"HLCSMON, HLCSMON1, HLCSTERM",Systems Link Monitor routines.,V. 1.6
+"HLCSORA1, HLCSORA2, HLCSORAT",Custom report routine.,V. 1.6
+HLCSOUT,Outgoing background filer.,V. 1.6
+"HLCSQUE, HLCSQUE1, HLCSQUED",Logical Link Queue Management utility routines.,V. 1.6
+"HLCSRE1, HLCSREP, HLCSREQ, HLCSRES, HLCSRQ",Message Requeuer routines.,V. 1.6

@@ -1,0 +1,18 @@
+**VA Drug Class Code**,**Laboratory Test Name**,**Wkld code**
+AN500,Testosterone,83405.0000
+AN500,Testosterone Free,81062.0000
+CV200,Creatinine,82565.0000
+CV350,Cholesterol LDL,83017.0000
+CV350,Cholesterol HDL,83013.0000
+CV350,Triglycerides w o extract,84480.0000
+CV350,Cholesterol Total,82466.0000
+CV350,Transferase Aspartate (SGOT),84455.0000
+CV350,Transferase Alanine Amino (SGPT),84465.0000
+CV800,Creatinine,82565.0000
+CV800,Potassium,84140.0000
+GA301,Creatinine,82565.0000
+HS502,Glucose Quant,84330.0000
+HS502,Glycohemoglobin HbA 1c,85053.0000
+HS502,Glycohemoglobin HbA 1c,85052.0000
+HS502,Transferase Aspartate (SGOT),84455.0000
+HS502,Transferase Alanine Amino (SGPT),84465.0000

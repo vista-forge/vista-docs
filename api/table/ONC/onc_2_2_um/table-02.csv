@@ -1,0 +1,52 @@
+1,WARNING: REPORTING HOSPITAL = REFERRING FACILITY
+2,WARNING: REPORTING HOSPITAL = TRANSFER FACILITY
+3,"WARNING: CLASS OF CASE = 2 (Dx ew, 1st rx here) -REFERRING FACILITY may not be blank"
+4,"WARNING: CLASS OF CASE = 3 (Dx ew, 1st rx ew) REFERRING FACILITY may not be blank"
+5,"WARNING: CLASS OF CASE = 0 (Dx here, 1st rx ew)-DATE OF FIRST CONTACT..: later than SURGERY OF PRIMARY SITE DATE.:"
+6,"WARNING: CLASS OF CASE = 0 (Dx here, 1st rx ew) DATE OF FIRST CONTACT. later than RADIATION DATE...............:"
+7,"WARNING: CLASS OF CASE = 0 (Dx here, 1st rx ew) DATE OF FIRST CONTACT..: later than RADIATION THERAPY TO CNS DATE:"
+8,"WARNING: CLASS OF CASE = 0 (Dx here, 1st rx ew) DATE OF FIRST CONTACT..: later than CHEMOTHERAPY DATE............:"
+9,"WARNING: CLASS OF CASE = 0 (Dx here, 1st rx ew) DATE OF FIRST CONTACT..:"
+10,"WARNING: CLASS OF CASE = 0 (Dx here,  1st rx ew) DATE OF FIRST CONTACT..: later than IMMUNOTHERAPY DATE...........:"
+11,"WARNING: CLASS OF CASE = 0 (Dx here,  1st rx ew) DATE OF FIRST CONTACT..: later than OTHER TREATMENT DATE.........:"
+12,"WARNING: CLASS OF CASE = 2 (Dx ew, 1st rx here) DATE OF FIRST CONTACT..: earlier than DATE DX......................:"
+13,WARNING: TYPE OF REPORTING SOURCE = 6 (Autopsy only) CLASS OF CASE must be 5 (Dx at autopsy)
+14,WARNING: CLASS OF CASE = 5 (Dx at autopsy) TYPE OF REPORTING SOURCE must be 6 (Autopsy only)
+15,WARNING: TYPE OF REPORTING SOURCE = 6 (Autopsy only) DIAGNOSTIC CONFIRMATION must be 1 (Pos histology) or 6 (Direct visualization)
+16,WARNING: TYPE OF REPORTING SOURCE = 7 (Death certificate only) DIAGNOSTIC CONFIRMATION must be 9 (Unk if microscopically confirmed)
+17,WARNING: XXX is a paired site LATERALITY may not be 0 (Not a paired site) \*(this warning excluded for C44.4 melanoma cases)
+18,WARNING: XXX is an unpaired site LATERALITY must be 0 (Not a paired site) \*(this warning excluded for C44.4 melanoma cases)
+19,"WARNING: BONES, PELVIS, SACRUM, COCCYX is a paired site"
+20,WARNING: BEHAVIOR CODE = 2 (In situ) SUMMARY STAGE must be 0 (In situ)
+21,WARNING: BEHAVIOR CODE = 3 (Malignant) SUMMARY STAGE may not be  0 (In situ)
+22,"WARNING: HISTOLOGY =  8331 FOLLICULAR ADENOCA, WELL DIFF GRADE/DIFFERENTIATION must be 1 (Grade I)"
+23,"WARNING: HISTOLOGY =   8851 LIPOSARCOMA, WELL DIFFGRADE/DIFFERENTIATION must be 1 (Grade I)"
+24,"WARNING: HISTOLOGY = 9511 RETINOBLASTOMA, DIFFERENTIATED GRADE/DIFFERENTIATION must be 1 (Grade I)"
+25,"WARNING: HISTOLOGY =   9083 TERATOMA, INTERMEDIATE GRADE/DIFFERENTIATION must be 2 (Grade II)"
+26,"WARNING: HISTOLOGY =   8020 CARCINOMA, UNDIFFERENTIATED GRADE/ DIFFERENTIATION must be 4 (Grade IV)"
+27,"WARNING: HISTOLOGY =   8021 CARCINOMA, ANAPLASTIC NOS GRADE/DIFFERENTIATION must be 4 (Grade IV)"
+28,"WARNING: HISTOLOGY =   9062 SEMINOMA, ANAPLASTIC TYPE GRADE/DIFFERENTIATION must be 4 (Grade IV)"
+29,"WARNING: HISTOLOGY =   9082 TERATOMA, ANAPLASTIC GRADE/DIFFERENTIATION must be 4 (Grade IV)"
+30,WARNING: HISTOLOGY =   9390 CHOROID PLEXUS PAPILLOMA GRADE/DIFFERENTIATION must be 4 (Grade IV)
+31,"WARNING: HISTOLOGY =   9401 ASTROCYTOMA, ANAPLASTIC GRADE/DIFFERENTIATION must be 4 (Grade IV)"
+32,"WARNING: HISTOLOGY =   9451 OLIGODENDROGLIOMA, ANAPLASTIC GRADE/DIFFERENTIATION must be 4 (Grade IV)"
+33,"WARNING: HISTOLOGY =   9512 RETINOBLASTOMA, UNDIFFGRADE/DIFFERENTIATION must be 4 (Grade IV)"
+34,"WARNING: HISTOLOGY =   9696 LYMPHOMA, LYMPH. POOR DIFF. NOD GRADE/DIFFERENTIATION must be: 3 (Grade III) or 5 (T-cell) or 6 (B-cell)  or 7 (Null cell)"
+35,"WARNING: HISTOLOGY =   9694 LYMPHOMA, LYMPH. INT. DIFF. NOD GRADE/DIFFERENTIATION must be: -2 (Grade II) or 5 (T-cell) or 6 (B-cell) or7 (Null cell) or 9 (Unknown)"
+36,WARNING: HISTOLOGY =   9683 LYMPHOMA CENTROBLASTIC DIFFGRADE/DIFFERENTIATION must be: 4 (Grade IV) or5 (T-cell) or 6 (B-cell) or7 (Null cell)
+37,WARNING: GRADE/DIFFERENTIATION = 5 (T-cell) HISTOLOGY must be leukemia or lymphoma (9590-9941)
+38,WARNING: GRADE/DIFFERENTIATION = 6 (B-cell) HISTOLOGY must be leukemia or lymphoma (9590-9941)
+39,WARNING: GRADE/DIFFERENTIATION = 7 (Null cell) HISTOLOGY must be leukemia or lymphoma (9590-9941)
+40,WARNING: GRADE/DIFFERENTIATION = 8 (Natural killer cell) HISTOLOGY must be leukemia or lymphoma (9590-9941)
+41,WARNING: No TNM classification is available for LYMPHOMA SUMMARY STAGE cannot be blank
+41,WARNING: No TNM classification is available for KAPOSI'S SARCOMA SUMMARY STAGE cannot be blank
+43,WARNING: BEHAVIOR CODE = 3 (Malignant) EXTENSION may not be 00 (In situ)
+44,WARNING: ICDO-TOPOGRAPHY = XXX PATHOLOGIC EXTENSION = XXX
+45,PATHOLOGIC EXTENSION may only be coded for PROSTATE (C61.9) cases
+46,WARNING: NODES POSITIVE (REGIONAL) = 01-97 LYMPH NODES may not be 0 (No lymph nodes)
+47,WARNING: ICDO-TOPOGRAPHY = XXX HORMONE THERAPY = 2 (Endocrine surgery and/or radiation) Only BREAST and PROSTATE cases may be coded as receiving endocrine surgery or endocrine radiation
+48,WARNING: STATUS = Dead PLACE OF DEATH may not be blank
+49,WARNING: STATUS = Dead CAUSE OF DEATH and STATE DEATH CERT may not both be blank
+50,WARNING: For race combinations RACE 1 may not be 'White'
+51,WARNING: A specific race code may not occur more than once
+52,"If REGIONAL NODES EXAMINED is 99 (Unknown if nodes examined, NA), REGIONAL NODES POSITIVE must be 99 (Unk if nodes  + or  -, NA)"

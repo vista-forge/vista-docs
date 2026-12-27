@@ -1,0 +1,13 @@
+**Glossary of Terms**,**Definitions**
+,
+**HANDSHAKING:**,"An electronic method of granting permission to transmit data between two computers or devices. This can be done via software using a pair of ASCII characters sent over the data send and receive lines such as ACK/NAK or can be done via separate wires specially dedicated to the purpose such as Clear to Send (CTS) and Ready to Send (RTS). Lab instrument interfaces may provide hardware communications, but the DHCP computer does not utilize these so if present, they are disables by directly connecting the corresponding pins in the instrument cable connection."
+,
+**HL7 Standard:**,Set of written rules and specifications for computer programmers to use to format medical information in a uniform way so it can be transported from one computer system to another.
+,
+**HL7 VistA:**,"Package Software to manage, store and route HL7 formatted messages between VistA packages and other computer systems. It handles low level handshaking and physical delivery and receipt of messages between systems."
+,
+**HL7 Lab Interface:**,Software to encode data into the HL7 format and to decode HL7 messages into lab global for use by standard DHCP lab options.
+,
+**IIS:**,Information Infrastructure Systems
+,
+**Lab Data Name:**,"Field located within the LAB DATA file (#63), CHEM, HEM, TOX, RIA, SER, etc. multiple (#4) which specifies the storage location of a specific test result and the data characteristics associated with the result."

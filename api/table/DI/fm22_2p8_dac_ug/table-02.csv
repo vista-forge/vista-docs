@@ -1,0 +1,14 @@
+Variables,Description
+DIACT,Pointer to the APPLICATION ACTION (#1.61) file of the action that matches DIFN and DIACTN.
+DIACTN,"The API Name of the action the user is requesting to take on the records, as defined in an APPLICATION ACTION (#1.61) file entry for the file."
+DIENS,The IENS string passed into the API.
+DIERROR,"The closed root of an array in which to return errors instead of ^TMP(“DIERR”,$J)."
+DIFCN(),"Array holding the Result Function code for each policy in the form DIFCN(IEN)=code, where IEN is the pointer to the POLICY (#1.6) file of the policy being evaluated. The function’s default value for a null result is held in DIFCN(IEN,“NULL”)=P or D."
+DIFLDS,"The DR string holding the list of fields that can be accessed on this action; continuation strings or sub-file fields are returned as: DIFLDS(subfile#,n)=string"
+DIFN,The file or sub-file number where the record being evaluated resides.
+DIPOL,Pointer to the POLICY (#1.6) file of the primary policy being tested or evaluated.
+DIRESULT,The current result of the policy: P—Permit D—Deny -1—Error Null—Unknown
+DITXT,"The closed root of an array in which to return messages instead of ^TMP(“DIMSG”,$J)."
+DIUSR,Pointer to the NEW PERSON (#200) file of the user requesting to access the data.
+DIUSRNM,NAME (#.01) field in the NEW PERSON (#200) file of DIUSR.
+DIVAL(),Array holding record attributes as set by the policy’s Attribute Function in the form: DIVAL(“name”) = “value” For comparison to the policy’s Target attributes. It can also contain additional values passed into the API or defined during testing.

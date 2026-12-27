@@ -1,0 +1,16 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Element Name
+1,10,ST,R,\[1..1\],,ID Number
+2,250,ST,R,\[1..1\],,Family Name
+3,250,ST,R,\[1..1\],,Given Name
+4,250,ST,R,\[1..1\],,Middle Initial or Name
+5,250,ST,X,\[0..0\],,Suffix
+6,250,ST,X,\[0..0\],,Prefix
+7,10,IS,X,\[0..0\],,Degree
+8,10,IS,X,\[0..0\],,Source Table
+9,250,HD,X,\[0..0\],,Assigning Authority
+10,10,ID,X,\[0..0\],,Name Type Code
+11,1,ST,X,\[0..0\],,Identifier Check Digit
+12,10,ID,X,\[0..0\],,Code Identifying the Check Digit Scheme Employed
+13,10,IS,X,\[0..0\],,Identifier Type Code
+14,250,HD,X,\[0..0\],,Assigning Facility
+15,10,ID,X,\[0..0\],,Name Representation Code

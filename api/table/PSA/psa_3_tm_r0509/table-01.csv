@@ -1,0 +1,35 @@
+**Routine Names**,**Routine Descriptions**
+,
+PSABRKU1,Upload and Process Prime Vendor Invoice Data
+PSABRKU2,Automatic processing of invoices
+PSABRKU3,Upload and Process Prime Vendor Invoice Data - CONT'D
+PSABRKU4,Upload and Process Prime Vendor Invoice Data - CONT'D
+PSABRKU5,Upload and Process Prime Vendor Invoice Data - CONT'D
+PSABRKU6,Upload and Process Prime Vendor Invoice Data - CONT'D
+PSABRKU8,Upload and Process Prime Vendor Invoice Data Utility
+PSACON,Display Connected Drug and Procurement History
+PSACON1,Display Connected Drug and Procurement History - CONT'D
+PSACON2;,Display Connected Drug and Procurement History - CONT'D
+PSACONW,Display Connected Drug and Procurement History - CONT'D
+PSACOST,Invoice Cost Summary
+PSACREDO,Outstanding Credits
+PSACREDR,Credit Resolution
+PSADA,Pharmacy Location Lookup Utility
+PSADAI,Drug Balances by Location
+PSADJ,Balance Adjustments
+PSADJI,Balance Initialization
+PSADJR,Balance Adjustments History
+PSADRU,Drugs Not Found in Linked Inventory
+PSADRUG,Add/edit Pharmacy Location drugs
+PSADRUGP,Enter/Edit a Drug
+PSAENT,Set Up/Edit a Pharmacy Location
+PSAENTO,Set Up/Edit a Pharmacy Location - CONT'D
+PSAENVIR,Environment Check
+PSAGIP,DA receiving from GIP
+PSAGIP1,DA receiving from GIP - CONT'D
+PSAHIS,Drug Transaction History
+PSAHIS1,Drug Transaction History - CONT'D
+PSALEVEL,Enter/Edit Stock and Reorder Levels
+PSALEVRP,Stock and Reorder Report
+PSALFA,Automated DRUG/ITEM MASTER file Link by Federal Stock Number (FSN)
+PSALFM,Controlled Connection by FSN Match

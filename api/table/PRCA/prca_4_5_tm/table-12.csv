@@ -1,0 +1,13 @@
+Data Elements,From File \#
+Veteran’s Name,\#2 (Patient File)
+SSN (last 4 digits),\#2
+Claim Number (CXXXXXXXX),\#2
+Claim Location (Station Number),\#2
+Eligibility/Effective Date,\#2
+Bill Number,\#430 (Accounts Receivable)
+RX Fill/Re-Fill Date,File \#52 pointed to by File \#350
+Outpatient Visit Date,File \#409.68 pointed to by file \#350
+Discharge Date,File \#405 pointed to by file \#350
+AR Status (Open/Active/Suspended),\#430
+DMC Referral Date,\#430
+DMC Debt Valid (Null/PENDING),\#430

@@ -1,0 +1,13 @@
+TRACKED ACTION TYPE,New V.3.0,Update Actions,Review Actions,RELATED OE/RR STATUS,Comment
+Added Comment,,X,X,,Review users can add a comment.
+Addendum Added To,X,X,,,Based on adding a signed and released addendum to a completed note via the Complete/Update or Make Addendum action or through TIU actions.
+Cancelled,X,X,,CANCELLED,This is used in 3.0 replacing the 2.5 Deny action.
+Complete/ Update,,X,,COMPLETE or PARTIAL RESULTS,Changed title to imply Complete can be chosen multiple times by clinicians entering results. TIU actions can also cause this tracking action. Includes the one-time Administrative Complete.
+Disassociate Result,X,,,,Currently done through TIU actions. In the future will be used to remove an incorrectly associated note.
+Discontinued,,X,,DISCONTINUED,No longer includes Denied.
+Edit Before Release,Obso-lete,,,UNRELEASED,Moved unreleased consults to Order Entry in CPRS conversion.
+Edit/Resubmitted,X,,,PENDING,The originating provider can edit and resubmit a consult from either an alert or the Consult Tracking screen. An update user may also use this action.
+CPRS Released Order,,,,PENDING,Used in 3.0 to represent a signed/released Consult order from CPRS.
+Forwarded From,,X,,PENDING,
+Incomplete RPT,,,,PARTIAL RESULTS,"Status name has changed from Incomplete RPT. Based on Complete/Update action, and/or TIU actions, if the first consult note is not completed."
+New Note Added,X,,,PARTIAL RESULTS/ COMPLETE,Based on Complete/Update action and/or TIU actions.

@@ -1,0 +1,15 @@
+Sequence,Header,Description/Comment
+,HEADER(“SEGMENT TYPE”)= “BHS”,
+SEQ-1,HEADER(“FIELD SEPARATOR”),First character field separator
+SEQ-2,HEADER(“COMPONENT SEPARATOR”) HEADER(“SUBCOMPONENT SEPARATOR”) HEADER(“REPETITION SEPARATOR”) HEADER(“ESCAPE CHARACTER”),"The four encoding characters,"
+SEQ-3,HEADER(“SENDING APPLICATION”),
+SEQ-4 (See Note),"HEADER(“SENDING FACILITY”,1) HEADER(“SENDING FACILITY”,2) HEADER(“SENDING FACILITY”,3)",First Component Second Component Third Component
+SEQ-5,HEADER(“RECEIVING APPLICATION”),
+SEQ-6 (See Note),"HEADER(“RECEIVING FACILITY”,1) HEADER(“RECEIVING FACILITY”,2) HEADER(“RECEIVING FACILITY”,3)",First Component Second Component Third Component
+SEQ-7,HEADER(“DT/TM OF MESSAGE”),Converted to FileMan Format.
+SEQ-8,HEADER(“SECURITY”),
+SEQ-9,"HEADER(“BATCH NAME/ID/TYPE”) The below fields are not defined by the standard within the BHS segment, but they are needed and are encoded in SEQ 9 by the VistA HL7 package: HEADER(“PROCESSING ID”) HEADER(“ACCEPT ACK TYPE”) HEADER(“APP ACK TYPE”)",
+SEQ-10,"HEADER(“BATCH COMMENT”) The VistA HL7 package, Version 1.6, Pre-HLO, requires that an application designate a batch message as being of a particular message type, event type, and version, and this information is encoded as components of SEQ10. This practice will be made obsolete with HLO, but for backwards compatibility, if SEQ10 contains components, the below three additional subscripts will be provided: HEADER(“MESSAGE TYPE”) HEADER(“EVENT”) HEADER(“VERSION”)",
+SEQ-11,HEADER(“BATCH CONTROL ID”),
+SEQ-12,HEADER(“REFERENCE BATCH CONTROL ID”),
+"Note: The HL7 Version 2.4 Standards Manual does not document this, but components 2 & 3 were added in an erratum to be compatible with the MSH segment. It is documented in version 2.5 of the standard.",,

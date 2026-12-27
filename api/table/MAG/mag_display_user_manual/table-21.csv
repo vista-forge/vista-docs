@@ -1,0 +1,17 @@
+Mouse Magnifier,"When button is clicked, you use your mouse and scroll on the image and the area on the image is magnified."
+Zoom in on Selected Area,You select this option and set a point on the image. The image point selected zooms in or out with the movement of the mouse.
+Pan Image with Mouse,With the mouse a user clicks on the image and the image scrolls with the mouse movement.
+Mouse Pointer,Changes the mouse back to a pointing device.
+Maximize Image,Button enables you to specify the image size and layout. A drop down list appears when selected with options for you to select.
+Tile all Images,Images are resized and are positioned in the viewer as tiles.
+Rotate Counter Clockwise 90,Rotates the Image 90 degrees counterclockwise each time the button is clicked.
+Rotate Clockwise 90,Rotates the Image 90 degrees clockwise each time the button is clicked.
+,
+Refresh Images,Refreshes the images.
+Remove Selected Image(s)(Not a Delete)),Removes only the selected images from the MUSE EKG Display Viewer pane.
+Remove All Images (Not a Delete)),Removes all of the images from MUSE EKG Display Viewer pane.
+Image Report + Print Copy Menu,"In the drop down menu there are three options to: Copy Image, Print Image, and Image Report."
+Goto First Page,Go to the first page of a multi-page image.
+Goto Previous Page,Go to the previous page of a multi-page image.
+Goto Next Page,Go to the next page of a multi-page image.
+GoTo Last Page,Go to the last page of a multi-page image.

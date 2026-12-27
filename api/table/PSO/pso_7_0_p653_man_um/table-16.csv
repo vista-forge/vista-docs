@@ -1,0 +1,33 @@
+Site Parameter,Description
+MAILING COMMENTS,"This field will be printed on the laser labels mailing address label. It can contain anything the site deems appropriate (i.e., whether mailing is ""Forwarding service requested"" or ""Address service requested"", etc.)"
+HOLD FUNCTION?,This site parameter is used to determine if the 'Hold' function will be used at the medical facility.
+SUSPENSE FUNCTION?,This site parameter will be used to determine if the 'Suspense' feature will be used at the medical facility.
+CANCEL DRUG IN SAME CLASS,Prescriptions with duplicate classes can only be discontinued if this site parameter is set to 'Yes' and if the Rx has not been put on hold through CPRS.
+REFILL INACTIVE DRUG RXS,This will be used to determine if inactive drugs will be used to refill active prescriptions.
+ASK METHOD OF PICKUP,This field will be used to determine if method of pickup will be asked for window prescriptions.
+PASS MEDS ON PROFILE,This field is used to determine if pass medication within specified date range will be listed on profiles.
+PROFILE `SORT BY' DEFAULT,This field will be used to determine the sort order of medications on profiles.
+COPIES ON NEW,This field will be used to determine the number of copies for labels to print.
+DRUG CHECK FOR CLERK,This field is used to determine if the duplicate drug warnings should be shown for non-pharmacist.
+FEE BASIS SUPPORT,This field is used to determine if fee basis prescriptions are processed.
+MULTI RX REQUEST FORM,This field is used to determine if the multiple prescription request forms are printed with medication labels.
+BARCODES ON REQUEST FORMS,"This field is used to determine if barcodes are printed on profiles, labels, and multi request forms."
+BARCODES ON ACTION PROFILES,This field is used to indicate if barcodes are to print with the action profiles. The printer used must be setup or have barcode capabilities for the barcodes to print. Contact IRM to help determine which printers have barcode capabilities.
+DISPLAY GROUP,This field is used to determine which bingo board display screen will be shown on the waiting room monitor.
+SCREEN PROFILES,This field is used to determine if profiles are displayed when refilling and renewing medications.
+EDIT PATIENT DATA,This field is used to determine if editing of patient data will be allowed.
+EDIT DRUG,This field will be used to determine if drugs can be changed during prescription edit.
+RENEWING RX'S ALLOWED,This field will be used to determine if renewing of medications will be allowed.
+PASS MEDS CANCEL,This field is used to determine if pass medications are to be cancelled.
+AUTO SUSPEND,This field is used to determine if medication that is refilled or renewed before the next possible fill date is to be placed in suspense automatically.
+SHALL COMPUTER ASSIGN RX #S,This field is used to determine if the computer will auto generate prescription numbers.
+PROFILE WITH NEW PRESCRIPTIONS,This field is used to determine if medication profiles are printed when new medication is ordered.
+SLAVED LABEL PRINTING,This field will be used to allow printing of RX labels without being able to queue to a printer. This parameter is primarily for slaved printing of RX labels. If 'yes' is the answer the prompt or action to be taken on the label will include the '/PRINT' action.
+METHADONE PROGRAM,This field will be used to determine if the site has a methadone program and if a particular drug should be prompted for.
+METHADONE DRUG,This field will be used to show what drug is being used if the site has a methadone program.
+DAYS TO PULL FROM SUSPENSE,This field defines the number of days to pull ahead (bundle) in addition to the NON-CS DAYS TO TRANSMIT field (#11) in the CMOP SYSTEM FILE (#550). It is used for both Non-CS CMOP transmissions and local suspense print. The range is 0 to 15 days.
+DAYS TO PULL SUSPENSE CMOP CS,This field is used in the tasked SCHEDULED CS TRANSMISSION [PSXR SCHEDULED CS TRANS] option to pull ahead (bundle) a patient's controlled substance prescriptions from suspense for CMOP transmission for the specified number of days in addition to the CS DAYS TO TRANSMIT field (#12) in the CMOP SYSTEM FILE (#550) . The range is 0 to 15 days.
+NEW LABEL STOCK,This field will be used to determine which medication label stock will be used.
+EXTERNAL INTERFACE,This field allows sites to alter the characteristics of the external interface. The Set of Codes field have the following values: 0 – the external interface is off 1 – send all drugs to the external interface; print labels locally 2 – send all drugs to the external inter face; don't print labels locally 3 – send only marked drugs to the external interface; don't print labels locally 4 – send only marked drugs to external interface and print labels through VistA.
+BLANK LABEL BETWEEN PATIENTS,This field will determine if a blank label should print between patients on the label printers.
+VERIFYING PHARMACIST ON LABELS,This site parameter will determine if the name of the verifying pharmacist or the name of the person who made the order request will print on the Rx label. If the parameter is set to Yes the verifying pharmacist name will print.

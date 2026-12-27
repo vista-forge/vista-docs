@@ -1,0 +1,36 @@
+Previously Supported SOP Classes,col_2
+SOP Class Name,SOP Class UID
+Computed Radiography Image Storage,1.2.840.10008.5.1.4.1.1.1
+Digital X-Ray Image Storage - For Presentation,1.2.840.10008.5.1.4.1.1.1.1
+Digital X-Ray Image Storage - For Processing,1.2.840.10008.5.1.4.1.1.1.1.1
+Digital Mammography X-Ray Image Storage - For Presentation,1.2.840.10008.5.1.4.1.1.1.2
+Digital Mammography X-Ray Image Storage - For Processing,1.2.840.10008.5.1.4.1.1.1.2.1
+Digital Intra-oral X-Ray Image Storage - For Presentation,1.2.840.10008.5.1.4.1.1.1.3
+Digital Intra-oral X-Ray Image Storage - For Processing,1.2.840.10008.5.1.4.1.1.1.3.1
+Encapsulated PDF Storage,1.2.840.10008.5.1.4.1.1.104.1
+X-Ray Angiographic Image Storage,1.2.840.10008.5.1.4.1.1.12.1
+X-Ray Radiofluoroscopic Image Storage,1.2.840.10008.5.1.4.1.1.12.2
+Positron Emission Tomography Image Storage,1.2.840.10008.5.1.4.1.1.128
+Standalone PET Curve Storage,1.2.840.10008.5.1.4.1.1.129
+CT Image Storage,1.2.840.10008.5.1.4.1.1.2
+Nuclear Medicine Image Storage,1.2.840.10008.5.1.4.1.1.20
+Ultrasound Multi-frame Image Storage (Retired),1.2.840.10008.5.1.4.1.1.3
+Ultrasound Multi-frame Image Storage,1.2.840.10008.5.1.4.1.1.3.1
+MR Image Storage,1.2.840.10008.5.1.4.1.1.4
+RT Image Storage,1.2.840.10008.5.1.4.1.1.481.1
+Nuclear Medicine Image Storage (Retired),1.2.840.10008.5.1.4.1.1.5
+Ultrasound Image Storage (Retired),1.2.840.10008.5.1.4.1.1.6
+Ultrasound Image Storage,1.2.840.10008.5.1.4.1.1.6.1
+Secondary Capture Image Storage,1.2.840.10008.5.1.4.1.1.7
+Multi-frame Grayscale Byte Secondary Capture Image Storage,1.2.840.10008.5.1.4.1.1.7.2
+Multi-frame Grayscale Word Secondary Capture Image Storage,1.2.840.10008.5.1.4.1.1.7.3
+Multi-frame True Color Secondary Capture Image Storage,1.2.840.10008.5.1.4.1.1.7.4
+VL Image Storage - Trial (Retired),1.2.840.10008.5.1.4.1.1.77.1
+VL Endoscopic Image Storage,1.2.840.10008.5.1.4.1.1.77.1.1
+VL Microscopic Image Storage,1.2.840.10008.5.1.4.1.1.77.1.2
+VL Slide-Coordinates Microscopic Image Storage,1.2.840.10008.5.1.4.1.1.77.1.3
+VL Photographic Image Storage,1.2.840.10008.5.1.4.1.1.77.1.4
+VL Multi-frame Image Storage - Trial (Retired),1.2.840.10008.5.1.4.1.1.77.2
+Ophthalmic Photography 8 Bit Image Storage,1.2.840.10008.5.1.4.1.1.77.1.5.1
+Ophthalmic Photography 16 Bit Image Storage,1.2.840.10008.5.1.4.1.1.77.1.5.2
+Encapsulated PDF Storage,1.2.840.10008.5.1.4.1.1.104.1

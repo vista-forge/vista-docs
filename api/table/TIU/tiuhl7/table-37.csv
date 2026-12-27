@@ -1,0 +1,15 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+Set ID - OBX,1,SI,4,R,False,1,1,,,,1,7.4.2.1
+HL7 Definition:,,,,,,,,,,,,
+This field contains the sequence number. For compatibility with ASTM.,,,,,,,,,,,,
+Value Type,2,ID,2,R,False,1,1,0125,,,TX,7.4.2.2
+HL7 Definition:,,,,,,,,,,,,
+"TX is the only allowed valued and is used to send large amounts of text. In the TX data type, the repeat delimiter can only be used to identify paragraph breaks.",,,,,,,,,,,,
+Value Type should be TX - string data meant for user display (on a terminal or printer). Leading spaces should be included. Trailing spaces should be removed.,,,,,,,,,,,,
+Observation Identifier,3,CE,88,RE,False,0,1,,,,,7.4.2.3
+HL7 Definition:,,,,,,,,,,,,
+Subject: This field will be used to pass an optional subject for the document. Non-standard use. Optional.,,,,,,,,,,,,
+identifier,1,ST,8,RE,,0,1,,,,Subject,
+text,2,ST,80,RE,,0,1,,,,My Special Subject for this & Document,
+name of coding system,3,IS,3,NS,,0,0,0396,,,,

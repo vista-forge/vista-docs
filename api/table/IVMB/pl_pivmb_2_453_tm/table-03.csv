@@ -1,0 +1,14 @@
+col_1,col_2,col_3,col_4
+Number,Name,Global Location,System
+27.16,Enrollment Group Threshold File,"^DGEN(27,16,",VAMC
+27.11,Patient Enrollment File,"^DGEN(27,11",VAMC
+2,Patient File,^DPT(,VAMC
+300.132,Enrollment File,IVMG(300.132,HEC
+300.13,IVM Client Income File,^IVMB(300.13,HEC
+300.12,IVM Master Client File,^IVM(300.12,HEC
+\#300.11,Veterans Identification & Verification Access File,^IVMD (301.11,HEC
+742027,Enrollment Correspondence File,"^AYCB(742027,",HEC
+742031,AAC Printing Transmission Control,^AYCB(742031,HEC
+742027.1,Letter Error Codes,^AYCB(742027.1,HEC
+742060,Enrollment Group Threshold File,"^IVMGA(742060,",HEC
+301.11,DCD Letters File,^IVMD(301.11,HEC

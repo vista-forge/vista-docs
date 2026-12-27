@@ -1,0 +1,12 @@
+Name,Description
+Date/Time,Actual time when the IMAGE record was processed.
+Message,Description of problem.
+IMAGE_PTR,IMAGE record currently being processed.
+FILE_NAME,Filename for the current IMAGE file (#2005) record being processed.
+FULL_JB_PTR,"The DISK & VOLUME, WORM (#2.2) value for the archive (jukebox) share in the IMAGE file (#2005) and\or IMAGE AUDIT file (#2005.1) where FULL image is located. Other extensions will be listed here except the BIG file. (It is listed in the JB Big column.)"
+BIG_JB_PTR,The BIG JUKEBOX PATH (#103) value for the archive (jukebox) share in the IMAGE file (#2005) and\or IMAGE AUDIT file (#2005.1) where BIG image is located. The extensions of all files on the archive (jukebox) will be listed.
+FULL_VC_PTR,"The DISK & VOLUME, MAGNETIC (#2) value for the share in the IMAGE file (#2005) and\or in IMAGE AUDIT file (#2005.1) where FULL image is located. (Other file extensions that are on this share are listed, also.)"
+ABS_VC_PTR,"The DISK & VOLUME, ABSTRACT (#2.1) value for the share in the IMAGE file (#2005) and\or IMAGE AUDIT file (#2005.1) where abstract image is located. (Other file extensions on this share are also listed.)"
+BIG_VC_PTR,The BIG MAGNETIC PATH (#102) value for the share in the IMAGE file (#2005) and\or IMAGE AUDIT file (#2005.1) where the BIG image is located.
+Current_Write_PTR,"Image share that is the current write location. This will change automatically if the AUTO WRITE LOCATION UPDATE option is selected. The check for space is done after 100 Writes to the share or after 20 minutes since the last check, whichever comes first."
+"JB_ALT_1 (2, 3, …)","The IEN for the Tier 2share in the NETWORK LOCATION (#2005.2) file. If a site has 2 or more archive devices (jukeboxes), then the second, third, etc. are the “alternate” archive devices (jukeboxes)."

@@ -1,0 +1,22 @@
+136,PT Cells+Anti D(mod) AHG,Field,Not,in,Use
+138,PT Cells(sal)+RH Ctrl(sal) IS,Field,Not,in,Use
+139,PT Cells(ser)+RH Ctrl(sal) IS,Field,Not,in,Use
+139.1,PT Cells+RH Ctrl(sal) 37,Field,Not,in,Use
+139.11,PT Cells+RH Ctrl(sal) AHG,Field,Not,in,Use
+141,PT CELLS(ser)+ANTI A IS,Field,Not,in,Use
+142,PT CELLS(sal)+ANTI A IS,Field,Not,in,Use
+143,PT CELLS+ANTI A SLIDE,Field,Not,in,Use
+144,PT CELLS(ser)+ANTI B IS,Field,Not,in,Use
+145,PT CELLS(sal)+ANTI B IS,Field,Not,in,Use
+146,PT CELLS+ANTI B SLIDE,Field,Not,in,Use
+147,"PT CELLS(ser)+ANTI A,B IS",Field,Not,in,Use
+148,"PT CELLS(ser)+ANTI A,B (RT)",Field,Not,in,Use
+149,"PT CELLS(sal)+ANTI A,B (IS)",Field,Not,in,Use
+149.1,"PT CELLS(sal)+ANTI A,B (RT)",Field,Not,in,Use
+149.11,"PT CELLS+ANTI A,B SLIDE",Field,Not,in,Use
+149.12,PT SERUM+A1 CELLS,Field,Not,in,Use
+149.13,PT SERUM+B CELLS,Field,Not,in,Use
+151,INTERPRETATION OF ABO TESTING,Field,Not,in,Use
+152,ABO TESTING COMMENT,Field,Not,in,Use
+153,INTERPRETATION ABO GROUP(cell),Field,Not,in,Use
+154,INTERPRETATION ABO GROUP(ser),Field,Not,in,Use

@@ -1,0 +1,38 @@
+Routine,Description
+XWB2HL7,This routine contains various functions and procedures that are used by the Broker for Remote Data Views (RDV) via HL7.
+XWB2HL7A,This routine contains various functions and procedures that are used by the Broker for Remote Data Views (RDV) via HL7.
+XWB2HL7B,This routine contains various functions and procedures that are used by the Broker for Remote Data Views (RDV) via HL7.
+XWB2HL7C,This routine contains various functions and procedures that are used by the Broker for Remote Data Views (RDV) via HL7.
+XWB45PO,"This post-install routine was released with BSE (i.e., RPC Broker Patch XWB*1.1*45). It contains REMOTE APPLICATION (#8994.5) file entries that are used for development and testing by BSE."
+XWBBRK,"This routine contains calls that are designed to parse the various attributes of the Broker messages. All of this information is used internally. In the case of large arrays sent by the client, the function BREAD is used to read in the variable length subscripts and values."
+XWBBRK2,"This routine is a continuation of XWBBRK. The main entry point (i.e., CAPI actually calls the application RPC."
+XWBCAGNT,"Server code for RPC Broker client agent application. NOTE: The Client Agent (CLAGENT.exe) on client workstations was used only for legacy Single Sign-On (SSO) functions. Because it is incompatible with 2-factor authentication, it was deprecated and no longer referenced in the RPC Broker Development Kit (BDK)."
+XWBDLOG,Debug Logging for Broker
+XWBDRPC,This routine contains various functions and procedures that are used for deferred RPCs by the Broker for Remote Data Views (RDV).
+XWBEXMPL,"This routine is used to support the Broker Example application. The Broker Example application is used to test the RPC Broker connectivity, actions, and RPCs. It is distributed with the Broker."
+XWBFM,This routine contains entry points used to interface to the VA FileMan database server.
+XWBLIB,This routine contains various functions and procedures used by the Broker. It is best described as a library or depository.
+XWBM2MC,M2M Broker Client APIs.
+XWBM2MEZ,"This routine was released with BSE (i.e., RPC Broker Patch XWB*1.1*45). It contains various functions and procedures for M-to-M Broker server connections that are used by BSE."
+XWBM2MS,M2M Broker Server.
+XWBM2MT,M2M Broker Example.
+XWBPRS,RPC Broker Message Parser.
+XWBRL,M2M Broker Link Methods.
+XWBRM,"M2M Broker Server Request Manager. This routine was enhanced with BSE (i.e., RPC Broker Patch XWB*1.1*45)."
+XWBRMX,M2M Broker Server Request Manager.
+XWBRPC,M2M Broker Server Message Request Handler (MRH).
+XWBRPCC,M2M Broker Client Utilities.
+XWBRW,Read/Write for Broker TCP.
+XWBSEC,This routine contains various functions and procedures used by the Broker. Calls in this routine are used for client/server security.
+XWBTCP,"This routine contains functions and procedures used to control the Broker TCP/IP Listener process. Systems personnel can use calls in this routine to start, stop, and debug the Broker process."
+XWBTCPC,"This job is started for each Broker request. The Listener process (i.e., XWBTCPL) will receive a connection request from a client and then dispatch, using the M JOB command, XWBTCPC to manage the rest of the interaction."
+XWBTCPL,"This is the Broker Listener process. System administrators start this job. It remains running on a system listening for TCP/IP connection requests. Once a request is received, this routine will start a separate process to manage the rest of the connection, then returns to “listening” for a new request."
+XWBTCPM,TCP/IP Process Handler.
+XWBTCPM1,Support for XWBTCPM.
+XWBTCPM2,"Test WEB Service. This routine was enhanced with BSE (i.e., RPC Broker Patch XWB*1.1*45)."
+XWBTCPMT,This routine was released with RPC Broker Patch XWB*1.1*43. Test a connection.
+XWBUTL,M2M Programmer Utilities.
+XWBVL,M2M Broker Server Link Utility.
+XWBVLC,M2M Broker Client.
+XWBVLL,M2M Broker Listener.
+XWBZ1,"Archive: This routine supports the RPC Broker 1.0 Echo application, which was originally used to test RPC Broker connectivity, actions, and APIs. NOTE: The Echo client application is not distributed with RPC Broker 1.1; it was replaced by the RPC Test application (i.e., rpctest.exe). It is listed here for historical purposes only."

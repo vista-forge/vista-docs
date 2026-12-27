@@ -1,0 +1,10 @@
+FILE -----------------,FIELD --------------------------,X-REF ------------,DESCRIPTION -----------------------------------------------------
+450,SSN,AC,Maintains pointers in both 200 and 450 files based on SSN.
+,,,
+450,COST CENTER/ ORGANIZATION,ACC,The COST CENTER/ORGANIZ-ATION value. Set for current employees only.
+,,,
+450,EMPLOYEE NAME,ATL1,"By T&L UNIT and by EMPLOYEE NAME within T&L UNIT with the letters ATL concatenated to the T&L value (e.g., ATL001). The ATL1 and ATL cross references create a single (ATL) cross reference. If either field value is changed, the ATL cross reference will be updated."
+,,,
+450,EMPLOYEE NAME,BS1,"First letter of EMPLOYEE NAME concatenated with the last four digits of SSN. The BS and BS1 cross references create a single (BS) cross reference. If either field value is changed, the BS cross reference will be updated."
+,,,
+450,T&L UNIT,ATL,By T&L UNIT and by EMPLOYEE NAME within T&L UNIT.

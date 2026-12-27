@@ -1,0 +1,10 @@
+**Fields Transferred**,**Format Information**,**Data Type**
+Treatment Status,"O (Outpatient), I (Inpatient), E (Long Term Care) or null",Char (1)
+Station Number,From SDSADM.STD_INSTITUTION table,String (3:7)
+Days to Resolution,Calculated (date_of_contact – date \_closed),Integer (between 1-999)
+VISN Number,From SDSADM.STD_INSTITUTION table,Integer (between 1-23)
+Is Clinical Appeal,"1=true, 0=false",Integer (0 or 1)
+Info Taken By Name,"Last,First Middle Suffix",String (3:60)
+Congressional Contact,,String (1:30)
+Was Comp Given,"1=true, 0=false",Integer (1 digit)
+Comp Name,,String (1:30)

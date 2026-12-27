@@ -1,0 +1,47 @@
+col_1,Routine Descriptions
+ENEQRP3,Produces a listing of discrete devices which have experienced more than a
+,user specified number of repairs within a user specified time frame. User may
+,"elect to examine all entries in the Equipment Inv. file, or only those belonging"
+,to a specific Equipment Category. User specifies whether or not vendor
+,service is to be counted.
+,Routine examines EQUIPMENT HISTORY field (node 6 of File 6914) of each
+,candidate device (SEARCH^ENEQPR3). If the number of repairs is found to
+,"exceed the user specified minimum, the internal entry number of the device is"
+,"stored in the ^TMP global. When all candidates have been examined,"
+,ENEQRP3 transfers execution to FAP^ENEQRP4 for report generation.
+ENEQRP4,Prints listing defined by routine ENEQRP3. Reads Equipment Inv. internal
+,"entry from the ^TMP global. Root used is ^TMP($J,""ENEQFA""."
+ENEQRP5,Performs gross analysis of preventive maintenance (PM) workload. For a user
+,"specified shop (ENGINEERING SECTION), the output of this routine will"
+,indicate how many devices are scheduled for PM inspections each month and
+,the approximate amount of time required (assuming standard hours have been
+,entered for each scheduled PM).
+,Variable ENA has 12 pieces (one for each month). It contains the scheduled
+,"PM workload distribution for each subject device, exclusive of WEEKLY and"
+,"BI-WEEKLY PMs which are reflected in variable ENA(""W""). ENA and"
+,"ENA(""WT"") are re-initialized with the selection of each new device."
+,Subscripted variables ENC and ENT (subscripts are integers from 1 to 12)
+,"contain running totals of device counts and scheduled hours, respectively, for"
+,each month.
+ENEQRPI,Uses FileManager (D EN1^DIP) to generate a listing of non-expendable
+,"equipment by CMR, EQUIPMENT CATEGORY, LOCATION, OWNING"
+,"SERVICE, RESPONSIBLE SHOP, or USE STATUS. Sites may elect to specify"
+,their own output by creating a print template called ENZEQ EQUIP. LIST
+,and setting the ENG SOFTWARE OPTION called INVENTORY TEMPLATE
+,"to ""L""."
+ENETRAN,Gathers inter nal entry numbers of pending Electronic Work Orders into the
+,^TMP global in preparation for screen display. If the site has defined an
+,"explicit TEMPORARY WORK ORDER SECTION, this is the ""shop"" that will"
+,"be processed. If not, all shops with SECTION NUMBERs between 90 and 99"
+,(inclusive) will be processed.
+ENETRAN1,Collects data elements from the work orders gathered by routine ENETRAN
+,and presents them to the user in the form of a screen. User is asked which (if
+,any) of these work orders should be transferred (assigned) to a working shop.
+,Users may pick individual work orders from the list; select a range of work
+,orders; or elect to process ALL candidate work orders.
+ENETRAN2,Actually transfers the work orders selected in routine ENETRAN1 from their
+,temporary receiving area to a working shop. User has the ability to
+,DISAPPROVE Electronic Work Orders as well as to transfer them. Uses input
+,template ENWOWARDXFER in transferring (unless ENZWOWARDXFER is
+,on file) and input template ENWODISAP in disapproving (unless
+,ENZWODISAP is on file).

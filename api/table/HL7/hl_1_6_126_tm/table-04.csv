@@ -1,0 +1,10 @@
+HLMSTATE,Required,Pass-by-Reference,Used by the HL7 package to track the progress of the message. The application MUST NOT directly modify any values in this array.
+"PARMS(""APP ACK RESPONSE"")",Optional,Pass-by Reference,\<tag^routine\> to call in response to app ack.
+"PARMS(""APP ACK TYPE"")",Optional,Pass-by-Reference,"\<AL,NE\> defaults to NE."
+"PARMS(""ACCEPT ACK RESPONSE"")",Optional,Pass-by-Reference,\<tag^routine\> to call in response to a commit ack.
+"PARMS(""ACCEPT ACK TYPE"")",Optional,Pass-by-Reference,"\<AL,NE\> defaults to AL."
+"PARMS(""FAILURE RESPONSE"")",Optional,Pass-by Reference,"\<tag^routine\> The sending application routine to execute when the transmission of the message fails, i.e., the message can not be sent or no commit ack is received."
+"PARMS(""QUEUE"")",Optional,Pass-by-Reference,"An application can name its own private queue - just a string under 20 characters, it should be namespaced."
+"PARMS(""SECURITY"")",Optional,Pass-by-Reference,"Security information to include in the header segment, SEQ-8"
+"PARMS(""SENDING APPLICATION"")",Required,Pass-by-Reference,Name of sending application (60 max-length).
+"WHOTO(""RECEIVING APPLICATION"")",Required,Pass-by Reference,"String, 60 char max, required. Specifies a single recipient."

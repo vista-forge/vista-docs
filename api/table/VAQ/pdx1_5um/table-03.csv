@@ -1,0 +1,22 @@
+Step,At this Prompt...,If User Answers with...,Then Step
+,"The PDX Manual Process screen is displayed showing all requests requiring manual processing: If there is more than one from which to select, you will be prompted to choose. If there are none, the message “No pending transactions queued for manual processing...” will appear.",,
+1,Select Action: Quit//,PM to process (patient found),3
+,,PM to process (patient not found),2
+,,<Enter> or caret <^>,8
+2,Requested patient not found...,<Enter> to accept default,4
+,Process as not found YES//,NO,1
+,The PDX Manual Release screen is displayed showing abbreviated information for the selected request.,,
+3,Select Action: Quit//,RL to release data with comment,4
+,,RJ to reject data with comment,4
+,,EE to display PIMS data,7
+,,<Enter> to quit,1
+,"Your signature code must be previously established through the Toolbox utility. If you have reached this step from Step 2, you will return to Step 1 after your signature code is entered.",,
+4,Enter your Signature Code:,Signature code,5
+5,Enter PDX {Release/Reject} Comment:,Optional comment,6
+,1>,<Enter> to not enter a comment,1
+6,EDIT Option:,Edit option if you wish to edit comment,6
+,,<??> For list of edit options,6
+,,<Enter>,1
+,The PDX Minimal screen is displayed showing PIMS data (PDX*MIN segment) for the selected request.,,
+7,Select Action: Quit//,<Enter>,3
+8,Return to the menu.,,

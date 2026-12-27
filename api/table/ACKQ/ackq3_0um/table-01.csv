@@ -1,0 +1,74 @@
+Field #,Label,Description
+.01,Name,The DATE field contains the encounter date or date and time.
+.07,Time Spent (minutes),The TIME SPENT field is used to record the TOTAL number of minutes that were used during this clinic visit.
+.08,Linked C&P Exam,"For C&P exams, the LINKED C&P EXAM field is automatically filled in by the QUASAR package. It provides a means of linking this QUASAR visit with a specific AMIE C&P request. If the visit is not a C&P exam this field is left blank."
+.09,C and P Status,"The C AND P STATUS field indicates the status of the C&P exam (if any). 0 stands for NOT A C&P EXAM, 1 stands for NOT SIGNED OFF, 2 stands for AWAITING ADEQUATION, and 3 stands for COMPLETE."
+.25,Secondary Provider,"This is a multiple. If more than one provider was involved in this exam, the name(s) of the SECONDARY PROVIDER should be entered here. The SECONDARY PROVIDER field can be left blank."
+.27,*Lead Role,This field is starred for deletion.
+1,Patient Name,The PATIENT NAME field contains the name of the patient seen during this clinic visit. This is a pointer to the Patient file #2.
+1.5,Age on Appointment,This is the patient's age.
+2,Patient Eligibility Code,This is the Primary Eligibility of the patient.
+2.5,C and P,The C AND P field contains 0 or NO if this is not a C&P exam. The field contains 1 or YES if this is a C&P exam.
+2.6,Clinic Location,The CLINIC LOCATION field is a pointer to the HOSPITAL LOCATION file (#44).
+2.7,Secondary Provider,This is the provider(s) not considered the primary provider.
+3,Diagnostic Code,The DIAGNOSTIC CODE field is a pointer to the A&SP DIAGNOSTIC CONDITION file (#509850.1).
+,.01 Diagnostic Code,
+,.12 Primary Diagnosis,YES or NO
+,.15 *Modifier,This field starred for deletion.
+4,Clinic Stop Code,"The CLINIC STOP CODE field contains A for Audiology, S for Speech Pathology, AT for an Audiology Telephone visit and ST for Speech Telephone visit."
+4.01,Tone R500,The TONE R500 field indicates the patient's pure tone threshold at 500Hz.
+4.02,Tone R1000,The TONE R1000 field indicates the pure tone threshold (Right) at 1000Hz for this patient.
+4.03,Tone R2000,The TONE R2000 field indicates the pure tone threshold (Right) at 2000Hz for this patient.
+4.04,Tone R3000,The TONE R3000 field indicates the pure tone threshold (Right) at 3000Hz for this patient.
+4.05,Tone R4000,The TONE R4000 field indicates the pure tone threshold (Right) at 4000Hz for this patient.
+4.06,Tone R Average,The TONE R AVERAGE field is the average pure tone threshold for this patient's right ear.
+4.07,Tone L500,The TONE L500 field indicates the patient's pure tone threshold at 500Hz.
+4.08,Tone L1000,The TONE L1000 field indicates the pure tone threshold (Left) at 1000Hz for this patient.
+4.09,Tone L2000,The TONE L2000 field indicates the pure tone threshold (Left) at 2000Hz for this patient.
+4.1,Tone L3000,The TONE L3000 field indicates the pure tone threshold (Left) at 3000Hz for this patient.
+4.11,Tone L4000,The TONE L4000 field indicates the pure tone threshold (Left) at 4000Hz for this patient.
+4.12,Tone L Average,The TONE L AVERAGE field is the average pure tone threshold for this patient's left ear.
+4.13,CNC R,The CNC R field contains the patient's (Right) word recognition score for Maryland CNC material. This score is a percentage between 0 and 100.
+4.14,CNC L,The CNC L field contains the patient's (Left) word recognition score for Maryland CNC material. This score is a percentage between 0 and 100.
+4.15,W22 R,The W22 R field contains the patient's (Right) word recognition score for CID W-22 material. This score is a percentage between 0 and 100.
+4.16,W22 L,The W22 L field contains the patient's (Left) word recognition score for CID W-22 material. This score is a percentage between 0 and 100.
+4.17,Signature,"For C&P exams, the SIGNATURE field contains the electronic signature of the audiologist who completed the exam. When the exam is signed, it is released for adequation by the supervisor."
+4.18,Date Signed,"For C&P exams, the DATE SIGNED field contains the date that the electronic signature was entered, thereby releasing the C&P exam for adequation."
+4.19,Adequated By,The ADEQUATED BY field contains the electronic signature of the audiologist who adequated the clinic visit.
+4.2,Date Adequated,The DATE ADEQUATED field contains the date that the electronic signature was entered for the adequation of this C&P exam.
+4.23,Date of Audiometric Testing,"When audiometric data are pulled from a past visit (i.e., testing is not done on the current date), the DATE OF AUDIOMETRIC TESTING field is filled with the date when actual testing was done."
+4.24,Completer Title,"For C&P exams, the COMPLETER TITLE field contains the title of the audiologist who completed the exam."
+4.25,Adequator Title,"For C&P exams, the ADEQUATOR TITLE field contains the title of the audiologist who adequated the clinic visit."
+5,CDR Account,The CDR ACCOUNT field contains the CDR account number to be credited with this clinic visit.
+6,Primary Provider,The PRIMARY PROVIDER field contains the name of the primary A&SP Provider who participated in this exam.
+6.5,PCE Error,This multiple contains any error messages returned by PCE when this visit was transmitted via the Interface to PCE.
+,.01 PCE Error,
+,.02 PCE Field Name,
+,.03 PCE Field Internal Value,
+,.04 PCE Field External Value,
+,1 PCE Error Message,
+7,Student,"If a student or trainee participated in this exam, the name of the STUDENT should be entered here."
+8,*Other Provider,This field is starred for deletion.
+8,*Disposition,This field is starred for deletion.
+10,Procedure Code,"The PROCEDURE CODE field contains CPT-4 procedure codes and modifiers, if any, for this exam."
+,.01 Procedure,
+,.02 *Modifier,Starred for deletion.
+,.03 Volume,
+,.04 CPT Modifier,
+,.05 Procedure Provider,
+20,Service Connected,This prompt allows the user to indicate if the visit is Service Connected or not.
+25,Agent Orange,Y or N indicates whether the visit is related to Agent Orange Exposure.
+30,Radiation,Y or N indicates whether the visit is related to Radiation Exposure.
+35,Environmental Contaminants,Y or N indicates whether the visit is related to Environmental Contaminants Exposure.
+55,Appointment Time,The time the visit took place.
+60,Division,This is the division at which the visit took place.
+80,Visit Eligibility,Only Eligibilities associated with the visit are valid for entry.
+100,Review of Medical Records,Word Processing field.
+101,Medical History,Word Processing field.
+102,Physical Examination,Word Processing field.
+103,Diagnostic and Clinical Tests,Word Processing field.
+104,Diagnosis,Word Processing field.
+125,PCE Visit IEN,This is the IEN of the PCE visit passed back by the send to PCE processing.
+135,Last Sent to PCE,The Date/Time that the system last attempted to send this data to PCE.
+140,Last Edited in QUASAR,This date is the date when the visit record was last edited in Quasar.
+900,Exception Date,Set to NOW whenever the system determines that the Visit has become a PCE Exception.

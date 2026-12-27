@@ -1,0 +1,11 @@
+Prefix,Message,Points to File
+PKG,Package,Package (9.4)
+SYS,System,Domain (4.2)
+DIV,Division,Institution (4)
+SRV,Service,Service/Section (49)
+LOC,Location,Hospital Location (44)
+TEA,Team,Team (404.51)
+CLS,Class,Usr Class (8930)
+USR,User,New Person (200)
+BED,Room-Bed,Room-Bed (405.4)
+OTL,Team (OE/RR),OE/RR List (101.21)

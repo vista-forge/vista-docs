@@ -1,0 +1,10 @@
+Term,Definition
+UNC,Acronym for Universal Naming Convention indicated by the format \\SERVER\SHARENAME
+Veterans Health Information System Technology Architecture,"VistA is built on a client-server architecture, which ties together workstations and personal computers with graphical user interfaces at Veterans Health Administration (VHA) facilities, as well as software developed by local medical facility staff."
+VistA,Acronym for Veterans Health Information System Technology Architecture
+VistA Imaging Cache,"Also called VistA Magnetic Cache, an alternative term for RAID. See RAID. Contrast with Caché."
+VistA Imaging shares,Same as VistA Imaging Cache. Contrast with Caché.
+VMC,"Acronym for VistA Magnetic Cache, an alternative term for RAID. See RAID. Contrast with Caché."
+Win32,The set Microsoft Windows operating systems internal function calls which support all operating system activity.
+WORM,Acronym for Write Once Read Many.
+Write Once Read Many,"Once written to the disc, data is only available for reading and cannot be altered. Jukeboxes should be: WORM-DG for Data General Jukeboxes under OpenNetware WORM-PDT for Pegasus Jukeboxes WORM-OTG for OTG DiskXtender Note: WORM-DG and WORM-PDT are for backward compatibility only."

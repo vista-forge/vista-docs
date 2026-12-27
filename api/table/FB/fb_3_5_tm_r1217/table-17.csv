@@ -1,0 +1,32 @@
+A-3 MRA Mapping C8,col_2
+,Pos
+1-1,Record Type Code
+2-2,Action Code
+3-8,Station Number
+9-18,IPAC Agreement ID
+19-31,Vendor ID
+32-35,Fiscal Year
+36-95,Short Description
+96-108,Sharing Agreement Number
+109-109,Status
+110-110,Delimiter (Block)
+1-8,Customer ALC
+9-35,Receiver TAS
+36-62,Sender TAS
+63-70,Agency Field Station Number
+71-87,Obligating Document Number
+88-88,Delimiter (Block)
+1-60,Station Contact Name
+61-77,Station Contact Phone
+78-177,Station Contact E-mail
+178-178,Delimiter (Block)
+1-60,Complete Line of Accounting
+61-61,Delimiter (Block)
+1-200,Description of Goods and Services
+201-201,Delimiter (Block)
+1-220,Miscellaneous Information (1)
+221-221,Delimiter (Block)
+1-100,Miscellaneous Information (2)
+101-101,Delimiter (Block)
+102-102,Delimiter (Record)
+,

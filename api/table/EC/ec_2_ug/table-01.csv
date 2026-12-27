@@ -1,0 +1,15 @@
+Element Name,Description
+DSS Unit Name,The name of the DSS Unit being created
+DSS Dept. and DSS Unit IEN,"The value used to identify the DSS Department to which the DSS Unit is associated (1 to 14 characters). The same DSS Department can be used for more than one DSS Unit The DSS Unit IEN is a unique number assigned by the server, and is not editable in this screen"
+Service,The service associated with this DSS Unit — from the SERVICE/SECTION file (#49)
+Medical Specialty,The medical specialty associated with this DSS Unit — from the MEDICAL SPECIALTY file (#723)
+Cost Center,"The cost center associated with this DSS Unit — from the COST CENTER file (#420.1). Cost centers are defined in MP4-Part V, Appendix B of the Fiscal Service cost manuals."
+DSS Unit Status,Active — Lists Active Event Code Screens Inactive — Lists Inactive Event Code Screens
+Event Code Screens,"Inactivate — When an active DSS Unit is changed to inactive, all Event Code Screens within the DSS Unit are also inactivated. Reactivate — When an inactive DSS Unit is changed to active, its Event Code Screens can either be reactivated or remain inactive."
+Default Date / Time,Now — The current date and time will populate during data entry None — No default date and time will be populated during data entry. The user is required to enter the date and time of the patient procedure.
+Allow Category Use,Yes — Use categories to group procedures during data entry No — Do not use categories to group procedures during data entry
+Allow Duplicate Override,Yes — Spreadsheet data for this DSS Unit can have duplicates overridden and uploaded No — Spreadsheet data for this DSS Unit will not allow duplicates to be overridden and uploaded
+Send to PCE,Defines the method used to send the user’s data to PCE for the DSS Unit being created. All Records — Send All Records No Records — Send No Records Occasion Of Service — For Occasion Of Service workload that is sent to PCE
+Associated Stop Code,This option will only appear when “No Records” or “Occasion Of Service” is selected for Send to PCE. Select the Stop Code associated with this DSS Unit. Be sure to select an active Stop Code.
+Credit Stop Code,"This option will only appear when “No Records” is selected for Send to PCE, and an Associated Stop Code has been selected. Select the Credit Stop Code associated with this DSS Unit."
+CHAR4 Code,"This option will only appear when “No Records” is selected for Send to PCE, and an Associated Stop Code has been selected. Select the CHAR4 Code associated with this DSS Unit."

@@ -1,0 +1,35 @@
+SEQ,LEN,DT,R/O,RP/#,TBL #,ELEMENT NAME,VistA ELEMENT NAME VistA File Field or Expression
+1,4,SI,R,,,SET ID-INSURANCE,Sequential number
+2,8,ID,,,,INSURANCE PLAN ID,Not used at this time.
+3,6,ST,,,,INSURANCE COMPANY ID,Not used at this time.
+4,45,ST,R,,,INSURANCE COMPANY NAME,NAME Insurance Company (#36) file. Field (.01)
+5,106,AD,,,,INSURANCE COMPANY ADDRESS,ADDRESS Insurance Company (#36) file. Fields (.111-.116)
+6,48,PN,,,,INSURANCE CO. CONTACT PERS,Not used at this time.
+7,40,TN,,,,INSURANCE CO. PHONE NUMBER,PHONE NUMBER Insurance Company (#36) file. Field (.131)
+8,12,ST,*R,,,GROUP NUMBER,GROUP NUMBER Health Insurance Policy (#355.3) file. Field (.04)
+9,35,ST,*R,,,GROUP NAME,GROUP NAME Health Insurance Policy (#355.3) file. Field (.03)
+10,12,ST,,,,INSURED'S GROUP EMP. ID,Not used at this time.
+11,45,ST,,,,INSURED'S GROUP EMP. NAME,Not used at this time.
+12,8,DT,,,,PLAN EFFECTIVE DATE,"EFFECTIVE DATE OF POLICY Patient (#2) file. (mult .312, field 8)"
+13,8,DT,,,,PLAN EXPIRATION DATE,"INSURANCE EXPIRATION DATE Patient (#2) file. (mult .312, field 4)"
+14,55,ST,,,,AUTHORIZATION INFORMATION,Not used at this time.
+15,2,ID,,,,PLAN TYPE,TYPE OF POLICY Health Insurance Policy (#355.3) file. Field (.09)
+16,48,PN,*R,,,NAME OF INSURED,"NAME OF INSURED Patient (#2) file. (mult. .312, field 17)"
+17,2,ID,R,,,INSURED'S RELATION TO PATIENT,"WHOSE INSURANCE Patient (#2) file. (mult .312, field 6)"
+18,8,DT,,,,INSURED'S DATE OF BIRTH,Not used at this time.
+19,106,AD,,,,INSURED'S ADDRESS,Not used at this time.
+20,2,ID,,,,ASSIGNMENT OF BENEFITS,Not used at this time.
+21,2,ID,,,,COORDINATION OF BENEFITS,Not used at this time.
+22,2,ST,,,,CORD. OF BENEFITS PRIORITY,Not used at this time.
+23,2,ID,,,,NOTICE OF ADMISSION CODE,Not used at this time.
+24,8,DT,,,,NOTICE OF ADMISSION DATE,Not used at this time.
+25,2,ID,,,,RPT OF ELIGIBILITY CODE,Not used at this time.
+26,8,DT,,,,RPT OF ELIGIBILITY DATE,Not used at this time.
+27,2,ID,,,,RELEASE OF INFORMATION CODE,Not used at this time.
+28,1,ID,,,VA01,PRE-ADMIT CERT. (PAC),IS PRE-CERT. REQ. Health Insurance Policy (#355.3) file. Field (9)
+29,8,DT,,,,VERIFICATION DATE,Not used at this time.
+30,60,CM,,,,VERIFICATION BY,Not used at this time.
+31,2,ID,,,,TYPE OF AGREEMENT CODE,Not used at this time.
+32,2,ID,,,,BILLING STATUS,Not used at this time.
+33,4,NM,,,,LIFETIME RESERVE DAYS,Not used at this time.
+34,4,NM,,,,DELAY BEFORE L. R. DAY,Not used at this time.

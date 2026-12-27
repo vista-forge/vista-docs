@@ -1,0 +1,12 @@
+col_1,col_2
+Value,Description
+L,Below low normal
+H,Above high normal
+LL,Below lower panic limits
+HH,Above upper panic limits
+For microbiology sensitivities only,
+S,Sensitive
+R,Resistant
+I,Intermediate
+MS,Moderately sensitive
+VS,Very sensitive

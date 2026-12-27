@@ -1,0 +1,26 @@
+ACoS,American College of Surgeons
+AJCC,American Joint Committee on Cancer
+API,Application Program Interface
+COC,Commission on Cancer
+CS,Collaborative Staging
+DOB,Date of Birth
+DOD,Date of Death
+EOD,Extent of Disease
+,
+,
+ICD-O,International Classification of Diseases for Oncology
+NAACCR,North American Association of Central Cancer Registries
+NCDB,National Cancer Data Base
+NCI,National Cancer Institute
+NCRA,National Cancer Registrars Association
+NPCR,National Program of Cancer Registries
+PID#,Patient Identification Number First initial of the last name plus the last four digits of the SSN: W9999
+PTF,Patient Treatment File
+Report 80C,Report contains 80 columns and requires a printer that prints 80 columns
+Report 132C,Report contains 132 columns and requires a printer that prints 132 columns; on screen the text wraps.
+SEER,"Surveillance, Epidemiology and End Results"
+SNOMED,Systematized Nomenclature of Medicine
+SSN,Social Security Number
+TNM,"Primary Tumor, Regional Lymph Nodes, Distant Metastasis"
+VACCR,VA Central Cancer Registry
+VISN,Veterans Integrated Service Network

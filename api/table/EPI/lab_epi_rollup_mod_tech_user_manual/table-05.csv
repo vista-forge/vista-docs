@@ -1,0 +1,18 @@
+SEGMENT,NUMBER,FIELD ELEMENT NAME,FIELD DESCRIPTION
+PID,1,Set ID,"Patient ID Sequence Number The Set ID field is used to identify the number of repetitions of the PID segment by HL7. The first PID segment would have a Set ID value of 1, the next would have a value of 2, etc."
+,2,Social Security Number,Patient’s Social Security Number NNN-NN-NNNN
+,3,VA Master Patient Index (MPI),Patient’s MPI
+,4,Patient Name,"Patient’s Name Last, First M"
+,5,Date of Birth,Patient’s Date of Birth
+,6,Sex,Patient’s Sex Refer to Table 0001.
+,7,RACE,Patient’s Race Refer to Table 0005.
+,8,Homeless,"If patient is homeless, then “Homeless” prints."
+,9,State,Patient’s State
+,10,Zip Code,Patient’s Zip Code
+,11,County,Patient’s County
+,12,Ethnicity,Patient’s Ethnicity Refer to table 0189.
+,13,Period of Service,Military Status assigned to a veteran. Refer to Table VA011.
+PV1,1,Set ID - Patient VisitA,"PV1 Sequence Number The Set ID field is used to identify the number of repetitions of the PV1 segment by HL7. The first PV1 segment would have a Set ID value of 1, the next would have a value of 2, etc."
+,2,Patient Class,Inpatient or Outpatient
+,3,Hospital Location,Assigned Patient Location-Treatment Location For inpatients only. WARD~ROOM~BED
+,4,Discharge Disposition,Type of Disposition For Inpatients Only Source VA File PTF (#45)

@@ -1,0 +1,19 @@
+1,Field Separator,| (the pipe character)
+2,Encoding Characters,~^\&
+3,Sending Application,PRCP_SS_VISTA or PRCP_SSTATION
+4,Sending Facility,
+5,Receiving Application,PRCP_SS_VISTA or PRCP_SSTATION
+6,Receiving Facility,
+7,Date/Time of Message,YYYYMMDDHHMMSS
+8,Security,
+9,Message Type,Message ~Event This denotes a type of activity or information contained in the message and implies the segments that will be included in the message
+10,Message Control ID,"System generated number, in VISTA this number is preceded with the site number"
+11,Processing ID,"P – Production Mode T –Test Mode D – Debug Mode (In Vista, pulled from Site Parameters unless overrode in event protocol)"
+12,Version ID,HL7 version to use (2.3)
+13,Sequence Number,
+14,Continuation Pointer,
+15,Accept Acknowledgement Type,AL – Always NE - Never
+16,Application Acknowledgement Type,AL – Always NE - Never
+17,Country Code,
+18,Character Set,
+19,Principal Language of Message,

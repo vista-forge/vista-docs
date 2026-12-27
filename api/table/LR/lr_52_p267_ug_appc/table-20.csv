@@ -1,0 +1,10 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+3,"The following is displayed: Select Patient Name: BBPATIENT,ONE BBPATIENT , ONE 2-2-34 000000001 NO NSC VETERAN BBPATIENT , ONE ID: 000-00-0001 Physician: BBPROVIDER ONE","Enter “BBPATIENT, ONE” at the prompt and then <CR> through the DEVICE prompt.",,
+,"ABO group: A Rh type: NEG AGE: 66 DATE OF BIRTH: FEB 2,1934 PATIENT LOCATION: 1E// <CR> 1 EAST",,,
+,Is this the patient ? YES//<CR>,,,
+,note: displayed data is specific to patient selected.,,,
+4,The following is displayed: DEVICE: HOME//<CR>,,,
+5,"The following is displayed: BBPATIENT , ONE 0001 A NEG Unit assigned/xmatched: Exp date Loc 1) W123400053813 RED BLOOD CELLS, LE A NEG Feb 13, 2001 BLOOD BANK",Select <CR> until you return to the Blood Bank menu.,,
+,"Component Requests Units Request date Date wanted Requestor By RED BLOOD CELLS, LEUKOCYTES 1 01/18 01/18 PMD PDB",,,
+,DI Single donor demographic information OR Order/test status PA Show list of accessions for a patient PH Patient Medication List PR Patient blood bank record SD Single donor information ST Single unit status SU Single unit information- display UA Units assigned/components requested VD Validation documentation VT Test description information,,,
+,Select Inquiries Option: <CR>,,,

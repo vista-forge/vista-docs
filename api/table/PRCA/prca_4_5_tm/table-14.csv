@@ -1,0 +1,15 @@
+Data Elements,From File \#
+Veteran’s Name,\#2 (Patient File)
+SSN (9 digits),\#2
+Combined SC Percentage,\#2
+VistA Last Status Update Date,\#430
+Rated Disability Name,\#390
+Original Rated Disability Date,\#390
+Bill Number,\#430 (Accounts Receivable)
+Charge Amount,\#430
+Medical Care Date (either Outpatient Visit or Inpatient Discharge),\#350 or \#409.68 or \#45 or \#405
+Medication Fill Date,\#52 pointed to be File \#350
+Prescription Number,\#52 pointed to be File \#350
+Prescription Name,\#52 pointed to be File \#350
+Bill Status,\#430 for AR Status
+,\#350 for IB Status

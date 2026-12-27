@@ -1,0 +1,31 @@
+Element,Attributes,Content
+acuity,code,**A** or **C**
+,name,**ACUTE** or **CHRONIC**
+codingSystem,value,ICD or 10D
+comment,id,number
+,enteredBy,NEW PERSON (#200) Name
+,entered,VA FileMan date
+,commentText,string
+entered,value,date
+exposure **\***,value,"**AO**, **IR**, **PG**, **HNC**, **MST**, **CV**, or **SHAD**"
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+icd,value,ICD code
+icdd,value,ICD Description
+id,value,PROBLEM (#9000011) ien
+location,value,HOSPITAL LOCATION (#44) name
+name,value,PROVIDER NARRATIVE (#9999999.27) Narrative
+onset,value,VA FileMan date
+provider,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+removed,value,boolean (**1** or **0**)
+resolved,value,VA FileMan date
+sc,value,boolean (**1** or **0**)
+sctc,value,SNOMED Concept Code
+sctd,value,SNOMED Designation Code
+sctt,value,SNOMED Preferred Text
+service,value,SERVICE (#49) Name
+status,code,**A** or **I**
+,name,ACTIVE or INACTIVE
+unverified,value,boolean (**1** or **0**)
+updated,value,VA FileMan date

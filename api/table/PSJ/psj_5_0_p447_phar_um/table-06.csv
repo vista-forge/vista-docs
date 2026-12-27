@@ -1,0 +1,10 @@
+Menu options for Pending Orders,"When the order originates in CPRS, the pharmacist processes the Pending Order from the following menu options: Inpatient Order Entry (PSJ OE) Non-Verified Pending Orders (PSJU VBW) Order Entry (PSJU NE)"
+,
+Menu options for written orders,"When the order originates from a written order, the pharmacist processes the written order from the following menu options: Inpatient Order Entry (PSJ OE) Order Entry (PSJU NE)"
+,
+Safety checks a second time for Pending Orders,Pending Orders from CPRS are required to pass the same safety checks a second time. The software validates that the patient is actively registered and the provider is authorized to prescribe/order Clozapine.
+,
+Safety check requirements for written orders,Written Clozapine orders in VistA Backdoor Pharmacy perform safety checks once.
+,
+Is patient actively registered?,"The patient must be actively registered. This is the first safety check. If the patient is not actively registered, the option to bypass registration is outlined in Emergency Registration Override – Overview."
+Is provider authorized?,"If the provider is not authorized, the pharmacist will receive the applicable message: Provider must have a DEA# or VA# to write prescriptions for this drug. --OR-- Provider must hold YSCL AUTHORIZED key to write prescriptions for clozapine"

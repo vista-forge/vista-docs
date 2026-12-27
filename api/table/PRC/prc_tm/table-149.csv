@@ -1,0 +1,12 @@
+Field Name,Optionality,Data Type,Value,Comments
+Segment ID,M,AN 3/3,‘G55’,Item Characteristics – Consumer Unit
+Field delimiter,M,AN 1,‘^’,
+Product/Service ID Qualifier,M,ID 2/2,‘IN’,Buyer’s Item Number
+Field delimiter,M,AN 1,‘^’,
+Product/Service ID,O,N0 1/9 values 1-999999999,,Item Master File Number IFCAP file #441 field #.01
+Field delimiter,M,AN 1,‘^’,
+Height,M but not used for height,R 3/3,‘0.0’,Populated to meet X12 requirements in order to populate UoM field
+Field delimiter,M,AN 1,‘^’,
+Unit or Basis for Measurement,M,ID 2/2,,Stock Keeping Unit (SKU) in DoD/IFCAP coding system IFCAP file #441 field #21 (See Appendix)
+Field delimiter,M,AN 1,‘^’,
+Segment Terminator,M,AN 1,‘|’,

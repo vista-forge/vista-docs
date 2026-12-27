@@ -1,0 +1,20 @@
+Field,Description,Valid Values
+Air Conduction,,250 Hz-8000 Hz
+Initial,"First data value obtained during testing for Air Conduction, unmasked.","-10 to 105dB +, NR, CNT, DNT, blank"
+Retest,"Only unmasked threshold for retested (second, third, fourth, and so on) frequencies.","-10 to 105dB +, NR"
+Masked1,Masked threshold.,"-10 to 105dB +, NR"
+Masking Level,Masking level value.,"0 to 105dB CNM, blank"
+,,
+Bone Conduction,Frequency 1500 is added to the Pure Tones tab.2,250 Hz-4000 Hz
+Initial,"First data value obtained during testing for Bone Conduction, unmasked.","-10 to 80dB +, NR, CNT, DNT, blank"
+Retest,"Only unmasked threshold for retested (second, third, fourth, and so on) frequencies.","-10 to 80dB +, NR"
+Masked,Masked threshold.,"-10 to 80dB +, NR"
+Masking Level,Masking level value.,"0 to 105dB CNM, blank"
+,,
+Inter Test Consistency,"Select a description from each drop-down list box, one for the right ear and one for the left ear.","Good, Fair, Poor"
+Pure Tone Averages,"Automatically calculated when sufficient information is entered. For more information, refer to Appendix F: Calculation of Pure Tone Averages on page 131.",Read-only fields
+SRT (Masking Level),,
+Initial,First data value obtained during testing for Speech Reception Threshold.,"-10 to 100dB CNT, DNT, blank"
+(Masking Level 1),Masking level value for initial SRT.,"0 to 105dB CNM, blank"
+Final,Last data value obtained during testing for Speech Reception Threshold.,-10 to 100dB
+(Masking level 2),Masking level value for final SRT.,"0 to 105dB CNM, blank"

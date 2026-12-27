@@ -1,0 +1,11 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+4,The following is displayed: Enter TEST COMMENT(s) ? NO//<CR>,Select <CR> at the prompt.,,
+5,The following is displayed: Enter by invoice# (batch) Entry by unit ID Select 1 or 2:,Enter “2” at prompt.,,
+6,The following is displayed: UNIT ID: ABC123DEF456 O POS CPDA-1 RED BLOOD CELLS CP DA-1 RED BLOOD CELLS POS O POS CPDA-1 RED BLOOD CELLS ABO: O Rh: POS,Enter a valid CODABAR Unit ID (ABC123DEF456) at the prompt.,,
+7,The following is displayed: ABO INTERPRETATION: O O,Enter “O” at the prompt.,,
+8,The following is displayed: RH INTERPRETATION: POS POSITIVE,Enter “POS” at the prompt.,,
+9,"The following is displayed: Date/time work completed: NOW//<CR> (DEC 22, 2000@13:42) note: current date is displayed.",Select <CR> at the prompt.,,
+10,The following is displayed: UNIT ID: Z1 O POS CPDA-1 RED BLOOD CELLS CP DA-1 RED BLOOD CELLS POS O POS CPDA-1 RED BLOOD CELLS ABO: O Rh: POS,Enter a valid CODABAR Unit ID (Z1) at the prompt.,,
+11,The following is displayed: ABO INTERPRETATION: O O,Enter “O” at the prompt.,,
+12,The following is displayed: RH INTERPRETATION: POS POSITIVE,Enter “POS” at the prompt.,,
+13,"The following is displayed: Date/time work completed: NOW// <CR> (DEC 22, 2000@13:42) note: current date is displayed.",Select <CR> at the prompt.,,

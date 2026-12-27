@@ -1,0 +1,13 @@
+Steps,Templates,File Flow (Relationships between Files)
+1,VA FileMan,VA FileMan
+2,Print File Entries,Data Dictionary Utilities
+3,OUTPUT FROM WHAT FILE: Print Template or Sort Template,Map Pointer Relations
+4,SORT BY: Name// Name,Select PACKAGE NAME: Event Capture
+5,START WITH NAME: FIRST//EC<Enter>,Remove FILE: <Enter>
+6,GO TO NAME: ECW// <Enter>,Add FILE: (Enter name or file number for files you want to include in the output. This prompt will repeat until the next step.)
+7,"WITHIN NAME, SORT BY: <Enter>",Add FILE: <Enter>
+8,FIRST PRINT FIELD: Name,Enter name of file group for optional graph header: EVENT CAPTURE// <Enter>
+9,THEN PRINT FIELD: <Enter>,DEVICE: HOME// <Enter> HOME (CRT)
+10,Heading (S/C): PRINT TEMPLATE LIST// <Enter>,
+11,START AT PAGE: 1 <Enter>,
+12,DEVICE: <Enter> HOME (CRT) Right Margin: 80// <Enter>,

@@ -1,0 +1,10 @@
+Message,Explanation,Action
+0^Accusoft Control creation error : < error message >,"The Import API uses the AccuSoft Image Gear Toolkit to create the watermarked image. If an error occurs during the creation of AccuSoft controls, the error message displays describing the error.","The AccuSoft controls are installed during MAG*3.0*135 installation. If this error message occurs, contact the VistA Imaging system manager."
+0^Image is missing from input data.,The image to be watermarked is not in the Import Queue Data.,Check the IMAGE file (#2005) to see if the data is corrupt.
+0^Watermark failure : <error message>,The process of burning the “Rescinded” watermark onto the image file failed.,The AccuSoft ToolKit could not create the watermarked image. Check if the rescinded bitmap exists in the image directory C:\Program Files\vista\Imaging\Bmp\MagRe scinded.bmp. You may need to reinstall MAG*3.0*135 to correct AccuSoft ImageGear problems.
+"An Abstract for this file is on the Jukebox, a JBTOHD is being queued",ABSTRACT - The abstract pointer on the Tier 1 is empty. The abstract will be copied from the jukebox,None
+Could not complete,DELETE - file could not be deleted,Check permissions on Tier 1 share
+Could not complete/Requeued,DELETE - file could not be deleted,Check permissions on Tier 1 share
+Current Tier 1 Shares^Exception: No RAID group Assigned,The Tier 1 share must be assigned to a RAID Group,"On the BP main window, use Edit > Network Location Manager to assign the Tier 1 share(s) to a RAID Group."
+"False Positive Copy filename(Source), filenames source file size, file size(jukebox)",File sizes on source and destination don’t match. File not copied.,Determine if images are for different patients
+File copied was of size zero,IMPORT - The file size is zero,Resend image from import source

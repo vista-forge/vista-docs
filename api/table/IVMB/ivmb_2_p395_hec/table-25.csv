@@ -1,0 +1,9 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA ELEMENT NAME Patient (#2) File Field or Expression
+1,4,SI,R,,,SET ID,Sequential number
+2,1,ID,,,VA01,Service Connected?,Service Connected? (.301)
+3,3,NM,,,,Service Connected Percentage,Service Connected Percentage (.302)
+4,2,ID,,,VA11,Period of Service,Period of Service (.323)
+5,1,ST,,,,VIETNAM SERVICE INDICATED?,VIETNAM SERVICE INDICATED? (.32101)
+6,1,ID,,,VA01,p&t,p&t (.304)
+7,1,ID,,,VA01,unemployable,unemployable (.305)
+8,19,TS,,,,sc award date,sc award date (.3012)

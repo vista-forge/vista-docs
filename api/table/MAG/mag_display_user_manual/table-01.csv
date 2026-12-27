@@ -1,0 +1,16 @@
+Date,Rev,Notes
+July 2024,15,"Made following edits to support MAG*3.0*334. Changed Options and System Manager menus with newly added screenshots. The diagram is on Figure 1: Menu Bar in the VistA Imaging Display Main Window. Changed Table 1 on the VistA Imaging main menu, added new Item: Set Workstation’s Alternate Video Viewer. Deleted Set Station Alternate Video Viewer from Appendix E: For System Managers. Deleted Set Station Alternate Video Viewer from Table 2 in the Appendix E for System Managers. Changed Table 2 to add a statement for default timeout value of ‘6’(six) minutes."
+Sept 2018,14,Changes for MAG*3.0*216 to remove help menu items that do not work under Windows 10. REDACTED
+April 2018,13,Changes in support of MAG*3.0*188. REDACTED
+Nov2017,12,"Changes in support of MAG*3.0*188 and MAG*3.0*191 to the MUSE EKG Viewer section and the Processing ROI Requests section. REDACTED , REDACTED , REDACTED"
+June 2017,11,"Added instructions for 2FA PIV/PIN that replace the previous access/verify login process. (Signing in to Clinical Display) REDACTED , REDACTED"
+Jan2017,10,"Added the Copy Image (before Delete) for ReIndex in Clinical Capture menu option and description in the Image Delete Window section in Appendix C. REDACTED , REDACTED"
+Aug 2016,9,"Changes were made to the MUSE EKG section and a new section, Annotating Images Captured with Clinical Capture Client, was added. The Main Window Help Menu Graphic was changed, due to the new link to display the user guide and in Appendix E, the menu for system managers has changed. The option to Open Image by Image ID is new. REDACTED , REDACTED"
+Mar 2015,8,"Made edits to pages 18, 25, 55, 65, 145 and 146 due to a menu wording change for Patch 149. Also, fixed two typos found on pages 37, 57 and in the Index. Several pictures needed to be replaced (as they were absent) and their alt-text was added. Table of contents was reformatted. REDACTED , REDACTED"
+Aug2013,7,Implemented comments from REDACTED . REDACTED
+Aug 2013,6,"Updated for Patch 131 New sections: Scout Menu, Using Scout Lines and XML Documents REDACTED , REDACTED ."
+Mar 2013,5,"Updated for Patch 130. Multiple minor edits for consistency and to enhance usability. Screenshots updated throughout the document to include the new Color Channel and MUSE EKG buttons. Updated content of all relevant sections: VistA Imaging Display Main Window, Toolbars in the Full Resolution Viewer, New sections: Viewing the Different Color Channels of an Image and Processing ROI Requests. REDACTED REDACTED ."
+Dec 2012,4,"Updated for Patch 122, Annotations. See the change pages for details about the changes, which are too numerous to list. REDACTED REDACTED , REDACTED ."
+Jan 2012,3,Updated for Patch 121: Added section Watermarked Images for Rescinded Advance Directives. REDACTED H. Suri. REDACTED .
+July 2011,2,Revision for Patch 117. REDACTED
+Aug 2010,1,Initial draft. Eddie Null. REDACTED

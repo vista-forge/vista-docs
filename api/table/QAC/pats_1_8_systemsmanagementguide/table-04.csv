@@ -1,0 +1,20 @@
+**Package Name**,**Description**
+REDACTED.pats.ui.bean,Used for storing data during posts to the server and subsequent responses from the server
+REDACTED.pats.ui.bean.helper,Called by filter classes to populate a form bean before passing it to the requested page
+REDACTED.pats.ui.command,Contains the *ControllerServlet* which is the central class where all server requests made by the client are routed to the responding *Commands*
+REDACTED.pats.ui.command.maintenance,Contains table maintenance functionality
+REDACTED.pats.ui.command.report,Contains reports functionality
+REDACTED.pats.ui.command.roc,Contains ROC functionality
+REDACTED.pats.ui.command.roc.notification,Contains notifications functionality
+REDACTED.pats.ui.command.user,Contains user maintenance functionality
+REDACTED.pats.ui.common,Contains searching and sorting functionality
+REDACTED.pats.ui.filter,"Filters to Verify a User, Add/Edit ROCs, and View/Update Notifications"
+REDACTED.pats.ui.filter.exception,Used when a user attempts to view a notification not intended for the
+REDACTED.pats.ui.taglib.maintenance,JSP tags to generate dynamic content on the table maintenance pages
+REDACTED.pats.ui.taglib.roc,JSP tags to generate dynamic content on the Add/Edit ROC pages
+REDACTED.pats.ui.taglib.support,JSP tags to generate dynamic content in general areas within the application
+**Package Name**,**Description**
+REDACTED.pats.ui.util,General utilities for the user interface
+jsp_servlet,WebLogic adds compiled JSP pages under this directory tree
+REDACTED.pats.pad,Contains PAD web service automatic ROC creation functionality
+REDACTED.pats.pad.tools,Contains mock SOAP implementations to use in local development/testing for PAD SOAP web service

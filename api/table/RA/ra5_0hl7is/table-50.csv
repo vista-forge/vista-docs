@@ -1,0 +1,11 @@
+OBX Segment,OBX Field Name,VistA File,VistA Field(s)
+OBX-2,VALUE TYPE,Field not mapped to a VistA File,
+OBX-3,OBSERVATION ID,Field not mapped to a VistA File,
+OBX-3.1,IDENTIFIER Field is populated with one of the values below: P I M D TCM C4 R,Field not mapped to a VistA File,
+OBX-3.2,TEXT Field is populated with one of the values below: PROCEDURE IMPRESSION MODIFIERS DIAGNOSTIC CODE TECH COMMENT CPT MODIFIERS REPORT,Field not mapped to a VistA File,
+OBX-3.3,NAME OF CODING SYSTEM Field is populated with a fixed value of L,Field not mapped to a VistA File,
+OBX-5,"OBSERVATION VALUE Field is populated with one of the values below, which map to the VistA files/fields at right: PROCEDURE IMPRESSION TEXT PROCEDURE MODIFIERS PRIMARY DIAGNOSTIC CODE",RAD/NUC MED PATIENT (#70) RAD/NUC MED REPORTS (#74) RAD/NUC MED PATIENT (#70) RAD/NUC MED PATIENT (#70),PROCEDURE (70.03;2) IMPRESSION TEXT (74; 300) PROCEDURE MODIFIERS (70.03;125) PRIMARY DIAGNOSTIC CODE (70.03;13)
+TECHNOLOGIST COMMENT,RAD/NUC MED PATIENT (#70),TECHNOLOGIST COMMENT (70.03;4),
+CPT MODIFIERS,RAD/NUC MED PATIENT (#70),CPT MODIFIERS (70.03;135),
+REPORT TEXT,RAD/NUC MED REPORTS (#74),REPORT TEXT (74; 200),
+OBX-11,OBSERVATION RESULT STATUS Field is populated with one of the values below: F for final results C for record correction (amended) R for results entered,Field not mapped to a VistA File,

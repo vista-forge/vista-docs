@@ -1,0 +1,14 @@
+Name:,Error: Your VERIFY Code Was Not Changed (Content or Formatting)
+Error,Prclogisticstools
+message / display:,
+Your VERIFY code was not changed.,
+,VERIFY CODE must
+,be a mix of alpha and
+,numerics and
+,punctuation.
+or:,"Your VERIFY code was not changed. Enter 8-20 characters mixed alphanumeric and punctuation (except ‘^’, ‘;’, ‘:’)."
+Possible cause:,"You indicated that you wished to change your Verify Code, but the new code you entered did not conform to the content or formatting rules."
+Action to take:,Click [ OK ] to return to the Change VERIFY Code dialog and then: Try again.
+,Click [ x Cancel ] to return to the Home Screen.
+,Click [ ? Help ] to see hints for composing a new code.
+Back to: Error Messages,

@@ -1,0 +1,12 @@
+FIELD NAME,FIELD DEFINITION,FIELD DATA TYPE,FIELD LENGTH,REQUIRED (Y/N),FIELD FORMAT VALUE(S) LEFT JUSTIFIED FOR EACH FIELD NAME,POSITION(S)
+VAFacilityID,Facility Identification,ALPHANUMERIC,6,Y,"VAFacilityID will contain three numerical values followed by zero to three alpha numeric characters (e.g., 999 or 9999AB or 999A4) VAFacilityID Min Length = 3 characters VAFacilityID Max Length = 6 characters",1-6
+RecordStatusField,VA field to communicate possible changes to a record in the data file.,CHARACTER,1,N,‘A’- Patient Name Change for SSN from last data file. ‘B’- Delete previously transmitted admission date record. ‘C’- Delete previously transmitted discharge date in record. ‘D’- Delete both admission and discharge record. ‘E’- Facility ID changed from previously transmitted record. ‘ ‘ – No change made to the record,7-7
+AdmitDate,Admission Date,DATE,10,Y,MM/DD/YYYY 2-digit month 2-digit day 4-digit year ‘ ‘ – No data available CAN HAVE SLASHES FOR DATE,8-17
+AdmitTime,Admission Time,NUMERIC,8,Y,"VA Facility Local time (Military Time, e.g. 1345); Admission time(s) prior to 1200 shall contain a leading zero (e.g. 0800) 0-24 hour(s) 0-59 minute(s) ‘ ‘ – No data available",18-21
+LastName,The last name of the patient/Active Duty Service Member (ADSM),CHARACTER,35,N,"Max Length = 35 characters, Upper Case LAST NAME All PUNCTUATION will be removed from ADSM name data ‘ ‘ = No data available",22-56
+FirstName,The first name of the patient/ Active Duty Service Member (ADSM),CHARACTER,35,N,Max Length = 35 characters Upper Case FIRST NAME All PUNCTUATION will be removed from ADSM name data ‘ ‘ = No data available,57-91
+MiddleInitial,The middle initial of the patient/ Active Duty Service Member (ADSM),CHARACTER,2,N,Max Length = 2 characters Upper Case MIDDLE INITIAL All PUNCTUATION will be removed from ADSM name data ‘ ‘ = No data available,92-93
+SSN,Active Duty Service Member (ADSM) Social Security Number,NUMERIC,9,Y,nnnnnnnnn SSN will contain leading zeros SSN will NOT contain hyphens,94-102
+PseudoSSNInd,Indicator for Pseudo Social Security Number (SSN),CHARACTER,1,N,‘P’ - Indicates that the SSN is a Pseudo SSN ‘ ‘ – Indicates that the SSN is NOT a Pseudo SSN,103-103
+DischargeDate,Discharge Date,DATE,10,N,MM/DD/YYYY 2-digit month 2-digit day 4-digit year ‘ ‘ – No data available,104-113
+DischargeTime,Discharge Time,NUMERIC,4,N,"VA Facility Local Time (Military Time, e.g. 1345); Discharge time(s) prior to 1200 shall contain a leading zero (e.g.0800) 0-24 hour(s) 0-59 minute(s) ‘ ‘ – No data available",114-117

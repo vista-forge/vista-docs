@@ -1,0 +1,12 @@
+Date,Revised Pages,Patch Number,Description
+,"34-38,",PSJ*5*160,for remote data interoperability performed when entering
+"41-42,",,patient’s chart; and list of remote allergies added to Patient,
+72-73,,Information screen.,
+,,REDACTED,
+07/2007,"79a-79b, 86a-86b, 92a-92b",PSJ*5*145,"On 24-Hour, 7-Day, and 14-Day MAR Reports, added prompt to include Clinic Orders when printing by Ward or Ward Group. Also added prompt to include Ward Orders when printing by Clinic or Clinic Group. REDACTED"
+05/2007,24,PSJ*5*120,"Modified Inpatient Medications V. 5.0 to consider the duration the same way as all other stop date parameters, rather than as an override. REDACTED"
+12/2005,"1,",PSJ*5*146,Remote Data Interoperability (RDI) Project: Removed document
+,73-74b,,"revision dates in Section 1. Introduction. Updated Section 4.9. Order Checks, to include new functionality for remote order"
+,,,checking.
+,,,REDACTED
+01/2005,All,PSJ*5*111,Reissued entire document to include updates for Inpatient Medications Orders for Outpatients and Non-Standard Schedules. REDACTED

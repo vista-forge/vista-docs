@@ -1,0 +1,10 @@
+**R**,col_2
+**Term**,**Definition / Discussion**
+**Receiving Report**,The VA document used to indicate the quantity and dollar value of the goods being received.
+**Reconciliation**,The comparing of two records to validate IFCAP Purchase Card orders. Purchase Card Users compare IFCAP generated purchase card order data with the CC transaction sent from the CCS system in Austin.
+**Reference Number**,Also known as the Transaction Number. The computer-generated number that identifies a request. It is comprised of the: Station Number-Fiscal Year-Quarter - Control Point – 4-digit Sequence Number.
+**Repetitive (PR Card) Number**,See **Item Master Number**.
+**Repetitive Item List (RIL)**,"A method the Control Point uses to order items in the Item File. The Control Point enters the Item Master Number, the quantity and vendor and IFCAP can sort and generate 2237 requests from the list. A RIL can be created by using the Auto-Generate feature within the Inventory portion of the package."
+**Requestor**,See **Control Point Requestor**.
+**Requisition**,An order from a government vendor.
+**Running Balance**,"A running record of all the transactions generated and approved for a Control Point. Provides information that shows the total amount of funds committed, obligated, and remaining to be spent for a specified fiscal quarter."

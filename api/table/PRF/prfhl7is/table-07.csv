@@ -1,0 +1,13 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION
+1,26,TS,R,,,Query Date/Time,Current Date/Time
+2,1,ID,R,,0106,Query Format Code,Always ‘R’ecord
+3,1,ID,R,,0091,Query Priority,Always ‘I’mmediate
+4,10,ST,R,,,Query ID,DFN (ex. ‘7171694’)
+5,1,ID,O,,0107,Deferred Response Type,Not used
+6,26,TS,O,,,Deferred Response Date/Time,Not used
+7,10,CQ,R,,0126,Quantity Limited Request,10~‘RD’ records
+8,60,XCN,R,Y,,Who Subject Filter,Integrated Control Number 2 Components: 1. ICN field 991.01/file 2 9. Assigning authority (‘USVHA&&L’)
+9,60,CE,R,Y,0048,What Subject Filter,Always ‘OTH~Other~HL0048’
+10,60,CE,R,Y,,What Department Data Code,Always ‘PRFA~Patient Record Flags~L’
+11,20,ST,O,Y,,What Data Code Value Qual.,Not used
+12,1,ID,O,,0108,Query Results Level,Not used

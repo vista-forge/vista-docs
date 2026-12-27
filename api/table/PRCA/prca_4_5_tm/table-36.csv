@@ -1,0 +1,32 @@
+#,Field Name,Value,Value Status,Description
+1,Segment ID,LIN,HC,Segment identifier
+2,Segment ID,BDA,HC,Segment identifier
+3,Line No,001,HC,Each payment will generate a separate document. SAME AS ORIGINAL
+4,Line Beg Budget FY,Null,HC,Fiscal year beginning
+5,Line End Budget FY,Null,HC,Fiscal year ending
+6,Line Fund,6A,VAR,Fund
+7,XOrganization,Null *7A,VAR,"*If revenue station required, prompt user for information"
+8,Sat Station,Null 2A,VAR,"*If revenue substation required, prompt user for information"
+9,XProgram,Null *9A,VAR,"*If revenue OCP required, prompt user for information"
+10,Revenue Source,Null *ARRV,VAR,"*If revenue source required, hard code ARRV"
+11,Sub Rev Source,Null *4A,VAR,"*If sub-revenue source required, prompt user for information"
+12,Budget Object Code,Null,HC,
+13,Sub BOC,Null,HC,
+14,Job Number,Null *8A,VAR,"*If job required, prompt user for information"
+15,Report Category,Null,HC,
+16,GL Account,Null,HC,
+17,Line Amount,15N,VAR,Bill amount or transaction amount
+18,Incr/Decr Indicator,1A,VAR,I for increase D for decrease
+19,Line Description,*,HC,*AR_INTERFACE
+20,Ref Trans Code,Null,HC,
+21,Ref Trans Line,Null,HC,
+22,Line Trans Type,02,HC,Reimbursement receivable
+23,Text Type,Null,HC,
+24,Interest Rate,Null,HC,
+25,Travel Type,Null,HC,
+26,Travel Advance Numb,Null,HC,
+27,Source of Overpayment,Null,HC,
+28,Overpayment Type,Null,HC,
+28,Action Out,Null,HC,
+29,Action Out,Null,HC,
+30,Cost Center,Null,HC,

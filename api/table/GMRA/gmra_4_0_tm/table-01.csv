@@ -1,0 +1,10 @@
+File \#,File Name,Data Dictionary (DD),Read (RD),Write (WR),Delete (DEL),Learn as You Go (LAYGO),AUDIT
+120.8,Patient Allergies,@,,@,@,@,@
+120.82,GMR Allergies,@,,@,@,,@
+2,National Allergy,,,^,^,,
+120.83,Sign/Symptoms,@,,@,@,,@
+1,National Sign/Symptoms,,,^,^,,
+120.84,GMR Allergy Site Parameters,@,@,@,@,@,@
+120.85,Adverse Reaction Reporting,@,,@,@,@,@
+120.86,Adverse Reaction Assessment,@,@,@,@,@,@
+120.87,GMRA Document,@,,@,@,@,@

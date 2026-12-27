@@ -1,0 +1,12 @@
+Routine Name,Description,Version Supported
+"HLNTEG, HLNTEG0",Integrity routines for the DHCP HL7 package. They provide checksums for the DHCP HL7 routines.,V. 1.6
+"HLONI001, HLONI002, HLONI003, HLONI004, HLONI005, HLONI006, HLONI007, HLONI008, HLONI009, HLONI010, HLONI011, HLONIT, HLONIT1, HLONIT2, HLONIT3",Omit routines for DHCP HL7.,V. 1.6
+"HLOPT, HLOPT1","Driver for all edit, print, and purge options in the DHCP HL7 package.",V. 1.5
+"HLPOST, HLPOST16, HLPOSTQ",Post-init routines for DHCP HL7.,V. 1.6
+HLPRE16,Pre-init routine for DHCP HL7.,V. 1.6
+HLSERV,Receives incoming HL7 messages from non-DHCP applications through DHCP MailMan and sends back acknowledgment messages.,V. 1.5
+HLTASK,Called to create a background task to start the HL7 Hybrid Lower Layer Protocol routine HLLP for a non-DHCP application ad purge HL7 transmissions.,Both
+"HLTF, HLTF0, HLTF1","Called by the HLLP, HLSERV, HLTRANS, and HLCHK routines to record various information in the HL7 MESSAGE TEXT file (#772) for incoming and outgoing HL7 messages.","Both: HLTF V. 1.6: HLTF0, HLTF1"
+"HLTP, HLTP0, HLTP01, HLTP1, HLTP2, HLTPCK1, HLTPCK1A",Transaction Processor Module routines.,V. 1.6
+HLTRANS,Called by DHCP applications to create messages to send to non-DHCP applications. It interfaces with DHCP MailMan and the HLLP routine to transmit HL7 messages that it creates. It also interfaces with the HLTF routine to record information in the HL7 MESSAGE TEXT file (#772).,V. 1.5
+"HLUOPT, HLUOPT1, HLUTIL1, HLUTIL2, HLUTIL3",HL7 utility routines.,V. 1.6

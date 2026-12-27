@@ -1,0 +1,12 @@
+LABORATORY EPI PARAMETERS INPUT SCREEN PROMPTS:,LABORATORY EPI PARAMETERS INPUT SCREEN PROMPTS DEFINITIONS:
+Selected Etiology:,"Consider synonymous with organism, final microbial diagnosis/isolate. Select from the ETIOLOGY FIELD file (#61.2)."
+Selected SNOMED codes:,"Answer with SNOMED CODES You may enter a new SNOMED CODE, if you wish. Answer must be 1-15 characters in length."
+Antimicrobial Susceptibility:,"Enter the Antimicrobial that will be used in screening out sensitive Etiologies (e.g., “Vancomycin” for Vancomycin Resistant Enterococcus). Select from the ANTIMICROBIAL SUSCEPTIBILITY file (#62.6)."
+NLT Code:,Displays the associated NLT code if linked. If no NLT Code is displayed use the Antimicrobial Link Update option.
+NLT Description:,Displays the Description of the linked NLT code.
+Topography Selection:,"Enter a date to screen out patients born before the date entered. Examples of Valid Dates: JAN 20 1957 or 20 JAN 57 or 1/20/57 or 012057 T (for TODAY), T+1 (for TOMORROW), T+2, T+7, etc. T-1 (for YESTERDAY), T-3W (for 3 WEEKS AGO), etc."
+Include:,Selection of Topography screens all others out except the ones selected. For “ALL” leave blank. Not to be used in conjunction with the exclude Topography selection. Select from the TOPOGRAPHY file (#61).
+Exclude:,Select the Topography to screen out. Not to be used in conjunction with the Include Topography selection. Select from the TOPOGRAPHY file (#61).
+First Encounter:,Limits the output to the first encounter for the patient. Otherwise list all encounters. Choose: ‘1’ FOR YES ‘0’ FOR NO
+Follow PTF:,Indicates if the PTF record will be followed until a discharge has been entered. Choose: ‘1’ FOR YES ‘0’ FOR NO
+Before Date Of Birth:,"Enter a date to screen out patients born before the date entered. Examples of Valid Dates: JAN 20 1957 or 20 JAN 57 or 1/20/57 or 012057 T (for TODAY), T+1 (for TOMORROW), T+2, T+7, etc. T-1 (for YESTERDAY), T-3W (for 3 WEEKS AGO), etc."

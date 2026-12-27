@@ -1,0 +1,12 @@
+SUBSCRIPT,DESCRIPTION,REQ/OPT,DATA FORMAT
+"“STD CODES”,i,”CODE”)",Code from the specified coding system,R,Text
+"“STD CODES”,i,”CODING SYSTEM”)",Coding system,R,Lexicon Standard Abbreviation SCT= SNOMED CT
+"“STD CODES”,i,”EVENT D/T”)",Date/Time code was recorded,O,FileManager Internal Format for date/time
+"“STD CODES”,i,”COMMENT”)",Comment,O,Free Text (1-245 characters)
+"""STD CODES"",i,""ORD PROVIDER"")",The provider who ordered the code,O,Pointer to New Person file (#200)
+"""STD CODES"",i,""ENC PROVIDER"")",The provider who documented the code or performed the procedure,O,Pointer to New Person file (#200)
+"“STD CODES”,i,”MAGNITUDE”)",The size of the measurement associated with the entry,O,Numeric
+"“STD CODES”,i,”UCUM CODE”)",The units for the measurement associated with this entry,O,Pointer to the UCUM Codes file (#757.5)
+"“STD CODES”,i,”PKG”)",Package,O,"A pointer to the Package file #(9.4), or the name of the package, or the Prefix. This only needs to be included if it is different than the Package stored with the Visit. Note that this field is uneditable, once it has been set, it cannot be changed"
+"“STD CODES”,i,”SOURCE”)",Source,O,"A pointer to the PCE Data Source file (#839.7) or a string of text (3-64 characters) identifying the source of the data. The text is the SOURCE NAME field (.01) of the PCE Data Source file (#839.7). If the SOURCE currently does not exist in the file, it will be added. This only needs to be included if it is different than the Data Source stored with the Visit. Note that this field is uneditable, once it has been set, it cannot be changed"
+"“STD CODES”,i,”DELETE”)",This is a flag that denotes deletion of the V Standard Codes entry,O,[ 1 | null ]

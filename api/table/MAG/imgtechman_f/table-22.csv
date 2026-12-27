@@ -1,0 +1,30 @@
+File,Description
+Bapi32_65_5.dll,"DLL for Broker ActiveX control; As part of the VistA Imaging SSOi effort, we will be upgrading this library and BDK, (expected version XWB*1.1*65 currently in development and beta testing), which has built-in integration to the IAM SSOi Secure Token Server (STS) authentication model including PIV/PIN prompt(s)."
+CCMBroker.dll,core DLL
+DimFileX.ocx,DLL for Dome ActiveX control
+Dimpl8.dll,DLL for Dome ActiveX control
+DimplX.ocx,DLL for Dome ActiveX control
+DXShared.dll,DLL for Dome ActiveX control
+FreeImage.dll,DLL for image processing
+Launcher.exe,utility executable to support monitored site auto-login function
+LayoutSelect.dll,VistARad core functionality DLL (core DLL)
+MAG_Vistarad.exe,VistARad main executable file
+MAG_Vistarad_Util.exe,VistARad teaching file support executable
+RPCBrokerCom.dll,DLL for Broker ActiveX control
+RpcDbAccessCom.dll,core DLL
+SliceCalc.dll,core DLL
+TargaFile.dll,core DLL
+VA_CaseManager.dll,core DLL
+VA_DelphiUtils.dll,DLL for password decryption to gain access to image share
+VA_DICOM.dll,DLL for accessing DICOM files
+VA_DxShared.dll,core DLL
+VA_GridCtrl.dll,core DLL
+VA_HPModule.dll,core DLL
+VA_ImgLdrCtrl.dll,core DLL
+VA_Manager.dll,core DLL
+VA_Shared.dll,core DLL
+VA_StackViewCtrl.dll,core DLL
+VA_TeachingFiles.dll,core DLL
+VA_Vistarad.dll,core DLL
+VergenceContextor.dll,DLL to support context management
+VIXBroker.dll,DLL for VistA Imaging Exchange broker

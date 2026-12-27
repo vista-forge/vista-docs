@@ -1,0 +1,4 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+Request Type,1,3,NM,R,,,,See Request Type table below.
+Requesting / Approving Official,2,45,ST,R,,,,Name of person requesting or approving the action. Format^LAST NAME^FIRST NAME^MI^SUFFIX.
+Reject Reason,4,80,ST,,,,,This is a free text rejection reason. This will only be present if the request was denied or rejected.

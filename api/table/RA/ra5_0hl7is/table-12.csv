@@ -1,0 +1,39 @@
+Segment,Seq \#,Usage,Field Element Name and Values
+PID,1,X,Set ID – PID
+,2,R,Patient ID
+,3,R,Patient Identifier List
+,4,R,Alternate Patient ID-PID
+,5,R,Patient Name
+,6,X,Mother’s Maiden Name
+,7,RE,Date/Time of Birth
+,8,RE,Sex
+,9,X,Patient Alias
+,10,RE,Race
+,11,RE,Patient Address
+,12,X,County Code
+,13,RE,Phone Number – Home
+,14,RE,Phone Number – Business
+,15,X,Primary Language
+,16,X,Marital Status
+,17,X,Religion
+,18,X,Patient Account Number
+,19,R,SS Number – Patient
+,20,X,Driver’s License Number – Patient
+,21,X,Mother’s Identifier
+,22,RE,Ethnic Group
+,23,X,Birth Place
+,24,X,Multiple Birth Indicator
+,25,X,Birth Order
+,26,X,Citizenship
+,27,X,Veterans Military Status
+,28,X,Nationality
+,29,X,Patient Death Date and Time
+,30,X,Patient Death Indicator
+,31,X,Identity Unknown Indicator
+,32,X,Identity Reliability Code
+,33,X,Last Update Date/Time
+,34,X,Last Update Facility
+,35,X,Species Code
+,36,X,Breed code
+,37,X,Strain
+,38,X,Production Class Code

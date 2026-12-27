@@ -1,0 +1,11 @@
+Global Node,Meaning
+"**^DD(filenumber,0,“ACT”)**",**Post**-Action
+"**^DD(filenumber,0,“DDA”)**",Data Dictionary Audit
+"**^DD(filenumber,0,“DIC”)**",Special Lookup
+"**^DD(filenumber,0,“ID”,field)**",Field identifiers
+"**^DD(filenumber,0,“ID”,”WRITE”)**",Write identifiers
+"**^DD(filenumber,0,“IX”,cross-reference name,(sub)filenumber,field)**",Cross-references
+"**^DD(filenumber,0,“SCR”)**",File Screen
+"**^DD(filenumber,0,“VR”)**",Version Number
+"**^DD(filenumber,0,“VRPK”)**",Distribution Package
+"**^DD(filenumber,0,“VRRV”)**",Package Revision Data

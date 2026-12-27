@@ -1,0 +1,20 @@
+Elements,Attributes,col_3,Content
+entered,value,,VA FileMan **date.time**
+facility,code,,INSTITUTION (#4) Station Number
+,name,,INSTITUTION (#4) Name
+location,code,,HOSPITAL LOCATION (#44) ien
+,name,,HOSPITAL LOCATION (#44) Name
+measurement **\***,id,,GMRV VITAL MEASUREMENT (#120.5) ien
+,vuid,,VUID number
+,name,,GMRV VITAL TYPE (#120.51) Name
+,value,,string
+,units,,string
+,metricValue,,number
+,metricUnits,,"**C**, **cm**, or **kg**"
+,high,,number
+,low,,number
+,bmi,,number
+,qualifier **\***,name,GMRV VITAL QUALIFIER (#120.52) Qualifier
+,,vuid,GMRV VITAL QUALIFIER (#120.52) VUID
+removed **\***,value,,"INCORRECT DATE/TIME, INCORRECT READING, INCORRECT PATIENT, INVALID RECORD"
+taken,value,,VA FileMan **date.time**

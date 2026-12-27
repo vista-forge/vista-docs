@@ -1,0 +1,11 @@
+**Column Heading**,**Description**
+Process,The job number of the task.
+Devices,"The devices that are being used by the process, typically an internal number that identifies a terminal, and the TCP/IP address and port-number when the device in question represents a Termial session."
+KB,The current amount of memory being used.
+Namespace,"The name of the environment in which the jobs are being processed (%SYS indicates a system-related task, DICOM indicates an application-related task."
+Routine,The name of the program that is currently running.
+CPU,The amount of MUMPS instructions that have been executed by the process.
+Glob,The number of accesses to global variables that have been executed by the process.
+PRI,The current priority of the process.
+UIC,"The User Identification Code of the process (for a Legacy DICOM Gateway, this will always be 0,0)."
+Location,The current status of the process.

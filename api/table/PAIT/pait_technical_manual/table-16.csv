@@ -1,0 +1,5 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,Element Name,Patient (2) File Field or Expression
+1,4,SI,R,,,Set ID – Military History,Sequential Number
+2,4,IF,R,,VA038 (also see table 5-17),Military History Type,Varies based upon Service. See Table 5-17.
+3,80,CE,R,,,Service Indicator,Varies based upon Service. See Table 5-17.
+4,29,DR,0,,,Service Entry Date and Service Separation Date,Varies based upon Service. See Table 5-17.

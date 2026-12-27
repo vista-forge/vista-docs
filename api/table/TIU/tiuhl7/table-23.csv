@@ -1,0 +1,20 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+Prior Temporary Location,43,PL,80,NS,False,0,0,,,,,3.4.3.43
+Admit Date/Time,44,TS,26,RE,False,0,1,,,,,3.4.3.44
+HL7 Definition:,,,,,,,,,,,,
+Represents an inpatient admission or an outpatient visit.,,,,,,,,,,,,
+Discharge Summary: Required when creating a TIU Discharge Summary document; used to identify the admission associated with the discharge.,,,,,,,,,,,,
+Progress note: Used to find an existing visit if TIU cannot find one using PV1.19 Visit Number.,,,,,,,,,,,,
+Date/Time,1,NM,14,RE,,0,1,,,,200501200814,"VISIT file \#9000010, field .01 VISIT/ADMIT DATE&TIME"
+HL7 Definition:,,,,,,,,,,,,
+"Admission date will be used to locate a visit if the IEN to the VISIT file is not provided. If the visit is located, the date/time will be stored in TIU DOCUMENT file \#8925, field .07 EPISODE BEGIN DATE/TIME. If this field is blank, a new historical visit could be created using today's date.",,,,,,,,,,,,
+degree of precision,2,ST,0,NS,,0,0,,,,,
+Discharge Date/Time,45,TS,26,NS,False,0,0,,,,,3.4.3.45
+Current Patient Balance,46,NM,12,NS,False,0,0,,,,,3.4.3.46
+Total Charges,47,NM,12,NS,False,0,0,,,,,3.4.3.47
+Total Adjustments,48,NM,12,NS,False,0,0,,,,,3.4.3.48
+Total Payments,49,NM,12,NS,False,0,0,,,,,3.4.3.49
+Alternate Visit ID,50,CX,250,NS,False,0,0,0203,,,,3.4.3.50
+Visit Indicator,51,IS,1,NS,False,0,0,0326,,,,3.4.3.51
+Other Healthcare Provider,52,XCN,250,NS,False,0,0,0010,,,,3.4.3.52

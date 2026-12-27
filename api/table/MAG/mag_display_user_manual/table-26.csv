@@ -1,0 +1,11 @@
+**Menu Option**,**Description**
+Refresh List,Refreshes the filtered image list.
+Clear all,Clears the form.
+Select Columns,Opens the columns select form. User can select which columns to view.
+Fit to Text,Fit the width of the columns to the longest text in each.
+Fit to Window,Space the columns so that all are visible in the image list.
+Preview Report,"If selected, the report pane will be visible and will display the associated report of the image if one exists."
+Preview Image Info,"If selected, the information pane will be visible and information on the selected image will be displayed."
+QA Review Report,Opens the QA report utility window. (see QA Report section)
+Shortcut Key legend,"Opens the Shortcut Key Legend window, which describes all shortcut keys that are in effect for VistA Imaging Display."
+Message Window,Opens the Imaging Session Message History window.

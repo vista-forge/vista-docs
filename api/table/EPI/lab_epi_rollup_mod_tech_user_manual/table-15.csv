@@ -1,0 +1,20 @@
+col_1,FIELD,Data,col_4,col_5
+SEGMENT,SEQUENCE,Type/Length,FIELD ELEMENT NAME,USER/HL7
+,NUMBER,HL/7,,DEFINED
+New Ethnic Group,22,80/CE,Ethnic Group,HL7
+,27,60/CE,Veteran’s Military Status,HL7 (Table Va011)
+PV1,1,4/SI,Set ID - Patient Visit,HL7
+,36,3/ID,Discharge Disposition (Type of Disposition {Code}~Type of Disposition {Text}~Source ID {VA45=VA File 45}),HL7
+Servicing Facility,39,2/SI,Servicing Facility,HL7
+,44,19/TS,Admit Date/Time (Event Date/Time),HL7
+,45,19/TS,Discharge Date/Time,HL7
+DSP,1,2/ID,Set ID,HL7
+,3,80/FT,Date~Text Term~Resolved Term~Result~Sourceid,USER
+,5,2/ID,Result ID (linking DSP and ZXE),HL7
+ZXE,1,20/FT,NDC,USER
+,2,75/FT,Drug Name~Coding System,USER
+,3,4/NM,Days Supply,USER
+,4,19/TS,Release Date/Time,USER
+,5,19/TS,Fill Date/Time,USER
+,6,19/TS,Stop Date/Time,USER
+,7,2/ID,Result ID (linking DSP and ZXE),USER

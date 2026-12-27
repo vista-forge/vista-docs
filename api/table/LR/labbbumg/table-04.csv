@@ -1,0 +1,14 @@
+Field #,Field Name,Description Of Use
+.04,ADDRESS LINE 2,Used for look-up and information purposes only.
+.08,ZIP CODE,Used for look-up and information purposes only.
+.09,PHONE,Used for look-up and information purposes only.
+.01,LOT #,Not currently used by the software.
+.02,Expiration Date,Not currently used by the software.
+5,"CRITERIA FOR USE Subfile (#66.05), Criteria For Use field (#.01)",Intended for use for display purposes in the future
+6,"TESTS TO CHECK Subfile (#66.04), Tests To Check field (#.01)",Used to identify/flag non pre-op requests that exceed the audit criteria (may enter more than one).
+.02,SPECIMEN,Type of specimen used for test.
+.03,> OR < TEST VALUE,Value to be used to identify/flag non pre-op component requests that exceed the audit criteria.
+7,"REQUISITION INSTRUCTIONS Subfile (#66.07), Requisition Instructions field (#.01)",Intended for use for display purposes in the future.
+8,"PRE-OP TESTS TO CHECK Subfile (#66.08), Pre-Op Tests To Check field (# .01)",Used to identify/flag pre-op component requests that exceed the audit criteria (may enter more than one).
+.02,SPECIMEN Type of specimen used for test .03 > OR < TEST VALUE,Value to be used to identify/flag pre-op component requests that exceed the audit criteria.
+.01,WKLD CODE,Used for workload captures by the Disposition -not transfused [LRBLIDN] option and the Collection disposition/ component preparation [LRBLDCP] option.

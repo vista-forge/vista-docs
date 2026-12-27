@@ -1,0 +1,59 @@
+MPIF Routine Name,Description
+MPIF001,"APIs for ICN, IEN, CMOR Information"
+MPIF002,"APIs for ICN, IEN, CMOR information, continued"
+MPIFA24,A24 processing routine—Process A24 resulting from A28 add to MPI message or from A40 Merge
+MPIFA24B,Build A24 ADD ME Messages
+MPIFA28,Build A28 ADD ME Messages
+MPIFA31B,Build A31 Messages
+MPIFA31I,Process ADT A31 message from API
+MPIFA37,Utility for processing an ADT-A37 Un-link ID
+MPIFA40,BUILD A40 Merge message
+MPIFA43,Utility for processing an ADT-A43 Un-link ID
+MPIFACHK,Acknowledgement check
+MPIFAPI,APIs for local ICNs
+MPIFAPI1,"APIS for local ICNs, continued"
+MPIFAREQ,This routine will automatically process any CMOR Change Request still pending review as approved.
+MPIFBT1,Batch query to MPI
+MPIFBT2,Batch response from MPI
+MPIFBT3,Batch response from MPI
+MPIFCMOR,Set and broadcast CMOR changes
+MPIFCMRP,Push CMOR for patient to another site
+MPIFD1,Potential duplicate on the MPI
+MPIFDEL,Delete Patient from MPI.
+MPIFDNL,"New Routine as of Patch MPIF\*1\*52, used to add or inactivate an entry on the MPI DO NOT LINK file (#985.28)."
+MPIFDUP,RESOLVE DUP ACTION
+MPIFDUPS,MPIF RPC APIS
+MPIFEDIT,Request a CMOR for patient
+MPIFEXT,EXTENDED PDAT - RPC
+MPIFEXT2,EXTENDED PDAT - RPC
+MPIFEXT3,EXTENDED PDAT 3 - RPC
+MPIFFULL,ALLOW ASSIGNMENT OF LOCAL ICNS FOR X PATIENTS
+MPIFHL7,Processing incoming HL7 messages
+MPIFMER,Merge patient ICN
+MPIFNEW,This routine adds a new request for change of CMOR to File \#984.9.
+MPIFNQ,Miscellaneous functions for CMOR
+MPIFP48,POST-INT for MPIF\*1\*48
+MPIFP54,BIRM/CMC-POST INIT FOR MPIF\*1\*54
+MPIFP60,MPI VISTA POST-INIT MPIF\*1\*60
+MPIFQ0,CIRN Query Handler top level
+MPIFQ1,"CIRN Query Handler, continued"
+MPIFQ3,QUERY List Manager functions
+MPIFQED,Add patient returned in query
+MPIFQUE3,Generate Batch message for comparison of CMOR score
+MPIFQUE4,Process the CMOR COMPARISON request
+MPIFQUE5,Process the RESULT from CMOR COMPARISON request
+MPIFRCMP,CMOR push to another site remotely via RPC
+MPIFREQ,Process a CMOR request from Event Queue
+MPIFRES,Batch processing to the MPI of locally assigned ICNs and patients added to the PATIENT file (#2) by means other than PIMS options.
+MPIFRESS,Process approve/disapprove CMOR change requests.
+MPIFREV,Review CMOR Request.
+MPIFRPC2,RPC to Single Patient Initialization on patient with SSN
+MPIFRPC3,RPC to return primary patient record
+MPIFRTC,This routine is used during the real-time connection with the MPI to send an HL7 message to add a patient to the MPI.
+MPIFSA2,Stand Alone Query Part 2
+MPIFSA3,Stand Alone Query Part 2
+MPIFSAQ,Stand-alone query
+MPIFSEED,Seeding of A31s to MPI and sub cleanup
+MPIFSPC,This routine computes the checksum for a given ICN.
+MPIFUTL,CMOR Utilities
+MPIFVTQ,Build data to query MPI response process (ADDPAT)

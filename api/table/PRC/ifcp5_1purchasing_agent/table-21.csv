@@ -1,0 +1,15 @@
+col_1,S
+Term,Definition / Discussion
+Section Request,A temporary request for goods and/or services entered by a Control Point Requestor. These requests may or may not be made permanent by the Control Point Clerk/Official.
+Service Balance,The amount of money on the on the original 1358 and any adjustments to that 1358 when created by that service in their Fund Control Point. This amount is reduced by any authorizations created by the service.
+SF-18,Request for Quotation.
+SF-30,Amendment of Solicitation/Modification of Contract.
+Short Description,"A phrase which describes the item in the Item Master file. It is restricted to 3 to 60 characters and consists of what the item is, the kind of item, and the size of item (e.g., GLOVE-SURGICAL MEDIUM)."
+Site Parameters,"Information (such as Station Number, Cashier’s address, printer location, etc.) that is unique to your station. All IFCAP uses a single Site Parameter file."
+Sort Group,An identifier a Control Point can assign to a project or group of like requests. It is used to generate a report that will tell the cost of requests.
+Sort Order,The order in which the budget categories will appear on the budget distribution reports.
+Special Remarks,A field on the Control Point Request that allows the CP Clerk to enter information of use to the Purchasing Agent or vendor. This field can be printed on the Purchase Order.
+Stacked Documents,"The purchase orders, receiving reports, and 1358s which are sent electronically to Fiscal and stored in a file for printing later rather than being printed immediately."
+Status of Funds,Fiscal’s on-line status report of the monies available to a Control Point. FMS updates this information automatically.
+Sub-control Point,A user defined assignment of all or part of a ceiling transaction to a specific category (sub-control point) within a Control Point. Transactions can then be posted against this sub-control point and a report can be generated to track use of specified funding within the overall control point.
+Sub-cost Center,A subcategory of Cost Center. IFCAP will not utilize a ‘sub-cost center’ field but will send FMS the last two digits of the cost center as the FMS ‘sub-cost center’ field.

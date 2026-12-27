@@ -1,0 +1,11 @@
+MSG,Required,Pass-by-Reference,Obtained by calling $$STARTMSG^HLOPRS when parsing the original message. The application MUST NOT directly modify any values in this array.
+PARMS Allowed subscripts:,Optional,Pass-by-Reference,Used to pass in various parameters.
+,"""ACCEPT ACK RESPONSE""",Optional,<tag^routine> to call in response to a commit ack.
+"""ACCEPT ACK TYPE""",Optional,"<AL,NE> which defaults to AL.",
+"""COUNTRY""",Optional,A three-character country code from the HL7 standard table.,
+"""ENCODING CHARACTERS""",Optional,"The four HL7 encoding characters; optional, defaults to ""^~\&"".",
+"""FAILURE RESPONSE""",Optional,"The <tag>^<routine> that the sending application routine should execute if the transmission of the message fails, i.e., the message cannot be sent or a requested commit ack is not received.",
+"""FIELD SEPARATOR""",Optional,"Field separator; optional, defaults to ""|"".",
+"""QUEUE""",Optional,"An application can name a private queue (a string under 20 characters, it should be namespaced). The default is the name of the queue of the original message.",
+"""SECURITY""",Optional,"Security information to include in the header segment, SEQ-8.",
+"""VERSION""",Optional,The HL7 Version ID which defaults to 2.4.,

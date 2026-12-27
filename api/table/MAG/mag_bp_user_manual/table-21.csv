@@ -1,0 +1,59 @@
+Term,Definition
+AA,Acronym for Archive Appliance
+Abstract,"A “thumbnail” version of an image, which requires less computer processing resources to display than the actual image. Abstract images typically have an *.abs extension. One of the queues of the BP queue processor is also called the ABSTRACT queue."
+Aggregate,To gather together as into a single referenced location. The parent term “aggregate function” is triggered by any action that causes a portion of an image set to be copied to the current jukebox location. The aggregate function ensures that the entire image set is copied to the same location.
+Archive,Long-term storage of data or images. A jukebox is the most common archive type presently used at sites.
+Archive Appliance,A brand of enterprise-level archival storage software.
+Auto Write update,"Process that checks each Image share and designates the share with the most free space as the current write location. The check for space is done after 100 Writes to the share or after 20 minutes since the last check, whichever comes first."
+BP,Acronym for the Background Processor in the VistA Imaging System.
+BPWS,"Former term for a Background Processor Workstation, now called a Background Processor Server."
+Cache,"Short name for the arcane term VistA Magnetic Cache or VistA Imaging Cache, alternative terms for RAID and Tier 1. See Raid. Contrast with Caché."
+Caché,Commercial product name of the software used to install and set up the VistA database. Contrast with Cache.
+CBOC,Acronym for community-based outpatient clinic.
+Critical low message,Email to alert key personnel that free space on an Image share has fallen below the %Server Reserve watermark.
+Current Queue pointer,"Queue type specific database reference to the next file copy, create, or destroy request."
+Current Write location (CWL),Reference to the network share where images and associated files are stored that are newly acquired or retrieved from Tier 2.
+DFN,Internal entry number (IEN) of a PATIENT file (#2) entry.
+DICOM,"Acronym for Digital Imaging and Communications in Medicine, a protocol for sharing and viewing medical images. DICOM has traditionally been used for radiology images, and recently has been used for images in other specialties such as cardiology, dental, gastrointestinal endoscopy, and ophthalmology."
+Directory hashing,"Process of storing files in multiple subdirectories based on the filename, as follows: If hashing is used, files are maintained in a 5-level deep subdirectory structure where no directory will contain more than 100 unique filenames with their various extensions. If hashing is not used, files are placed and retrieved from the root directory of the share. VistA Imaging recommends using hashing."
+EHR,Electronic Health Record
+File,"In the VistA database, the equivalent of a database table, as well as a file in the generic sense."
+File types,In VistA Imaging: ABS = Abstract or thumbnail image file BIG = Large image file that takes up a lot of storage space FULL = Full size/full resolution image file TXT = Site-specific installation or setting file
+Hash,See Directory Hashing.
+HIS,"Acronym for hospital information system, which is a comprehensive, integrated information system designed to manage a hospital’s administrative, financial and clinical information related to patient data (electronic patient records)."
+IEN,Acronym for Internal Entry Number.
+IMAGE file,File in the VistA database that contains entries of images.
+IMAGE AUDIT file,"File in the VistA database that keeps a record of any image entries that were deleted or missing. Also, used by the Verifier to ensure that a file set exists at the location(s) specified."
+Image Set,Includes the FULL/ABS/TXT files and possibly the BIG file.
+Imaging server,Server used to store the most recently acquired and accessed image files
+Internal Entry Number,"Unique record number for a specific entry in a FileMan file. Depending on the context, IENs can serve as identifiers for an image set, a single site, or other unique records in files in the VistA database."
+IRM,"Acronym for Information Resources Management, the Imaging support staff at a VA hospital."
+Jukebox,"Long-term storage device in VistA that holds multiple optical discs or platters and can load and unload them as needed. Also called Archive, and with version of the software it is now referred to as Tier 2."
+Magnetic cache,Same term as Tier 1. See Tier 1.
+Namespace,First three characters of the 14-character name given to image files captured at a site. Each VHA facility has its own unique 3-character namespace.
+Offline,VistA Imaging shares designation used to isolate shares from auto-write candidacy and the purge function.
+Online,"Connected to, served by, or available through a system and especially a computer or telecommunications system (as the Internet)."
+PACS,"Acronym for Picture Archiving and Communication System. If a site has integrated a commercially available PACS with VistA Imaging, images from that PACS are treated in a manner similar to images produced by modalities such as a CT or MR."
+Purge,"One of the three applications in the Background Processor used to process the removal of files from Tier 1 shares when the last access date exceeds the age specification within the local site parameters. The purge process will not delete a file if it cannot locate a copy of that file on the archive. If such a file is detected, purge will create a JUKEBOX queue entry for that file. See also Verifier and Queue Processor."
+Queue,"A request by the VistA Imaging System to create, move, or delete a clinical image file for the purpose of system efficiency."
+Queue pointer,Database file reference to the next queue to be processed within the queue file.
+Queue Processor,One of the three applications in the Background Processor used to handle requests by the VistA Imaging System to manage clinical Tier 1 files for the purpose of system efficiency. Managing the files involves processing multiple queues (tasks). See also Verifier and Purge.
+RAID or RAID shares,"Acronym for Redundant Array of Inexpensive Disks, the primary storage area for recently acquired and recently accessed clinical images. Also, the term used to identify a specific type of Network Location defined using the Background Processor Queue Manager. See Tier 1."
+Referenced network files,Image Tier 1 pointers to the network locations of each of the file types stored within the VistA Imaging System.
+Routers,Specific type of Network Location defined using the Background Processor Queue Manager.
+RPCs,Acronym for Remote Procedure Calls.
+RPC Broker,"Short name for the VA Kernel RPC Broker, the Client-Server interface component. RPC Broker 1.1 is required for interfacing with the hospital database."
+Site Parameters,A set of specifications that is configurable to meet the individual needs of each VistA Imaging System implementation.
+Tier 1,Primary storage shares where Images are first held at capture time and are available to Display applications; previously referred to as RAID.
+Tier 2,"Secondary storage, previously referred to as JUKEBOX, refers to the configured secondary storage shares."
+UNC,Universal Naming Convention indicated by the format \\SERVER\SHARENAME
+Verifier,One of the three applications in the Background Processor used to validate the VistA Imaging network file references in the IMAGE file (#2005) and to consolidate files on Tier 2. See also Purge and Queue Processor.
+Veterans Health Information System Technology Architecture,"VistA is built on a client-server architecture, which ties together workstations and personal computers with graphical user interfaces at Veterans Health Administration (VHA) facilities, as well as software developed by local medical facility staff."
+VIC,"Veteran ID card, one of several images that the IMPORT queue can import from external applications."
+VISN,Veterans Integrated Service Network(s)
+VistA,Acronym for Veterans Health Information System Technology Architecture.
+VistA Imaging Cache,"Also called VistA Magnetic Cache, an alternative term for Tier 1. See Tier 1. Contrast with Caché."
+VistA Imaging shares,Same as VistA Imaging Cache. Contrast with Caché.
+Win32,The set Microsoft Windows operating systems internal function calls which support all operating system activity.
+WORM,Acronym for Write Once Read Many.
+Write Once Read Many,"Once written to the disc, data is only available for reading and cannot be altered. Tier 2 should be: WORM-DG for Data General Jukeboxes under OpenNetware WORM-PDT for Pegasus Jukeboxes WORM-OTG for OTG Disk Extender Note: WORM-DG and WORM-PDT are for backward compatibility only."

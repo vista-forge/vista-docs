@@ -1,0 +1,30 @@
+**File Name**,**Description**
+BATCH_SEND_IMAGE.BAT,Batch file that takes a folder of DICOM objects and sends them to a storage provider.
+CTN_VERSION.EXE,Program that prints the current installed version of the Central Test Node software.
+DCF_LicenseInstaller.bat,Program that installs the DCF Toolkit license.
+DCM_DIFF.EXE,Program that compares two DICOM files.
+DCM_DUMP_ELEMENT.EXE,Program that dumps the content of a DICOM tag into a DICOM file.
+DCM_DUMP_FILE.EXE,Program that dumps the content of a DICOM file.
+DICOM_ECHO.EXE,Program that can be used to test network connectivity with DICOM modalities.
+DRIVES.EXE,Program that provides information on currently mounted disk drives.
+ERRLOOK.EXE,Program that can be used to display the meaning of an MS-Windows error code.
+MAG_AbstrTGA.EXE,Program that creates thumbnails of images.
+MAG_COMPRESSOR_AWARE.E XE,Program to compress image files before transmission.
+MAG_CSTORE.EXE,Program that runs on the DICOM Gateway to store images.
+MAG_DCM_COPY.EXE,Program that copies parts of DICOM files (used for modifying information in image headers).
+MAG_DCMABSTRACT.EXE,Program that creates abstracts (thumbnails of images) from DICOM objects.
+MAG_DCMTOTGA.EXE,Program that converts DICOM images to Targa Images.
+MAG_DCM_COPY.EXE,Program that copies parts of DICOM files (used for modifying information in image headers).
+MAG_MAKELINK.EXE,Program to create icons.
+MAG_RECON.EXE,Program to reconstruct a DICOM File from an existing DICOM file and a script file containing header-information.
+MAG_RECON.TXT,Sample script file to be used with MAG_Recon.exe.
+MAG_TELNET.CNT,Table of contents for Help file.
+MAG\_ TELNET.EXE,Help file for Telnet client application.
+MAG\_ TELNET.HLP,Telnet client application.
+MAG_TGATODCM.EXE,Program that converts Targa images to DICOM images.
+MAG_VISTA_SEND_IMAGE.EX E,Program that transmits image files.
+MSVCR71.DLL,Support library for executables compiled with Microsoft C Compiler.
+OD.EXE,Program that produces octal dumps of binary files.
+PATHMAN.EXE,Program that manipulates the default “path” lookup string.
+SEND_IMAGE.EXE,Program that transmits image files.
+SLEEP.EXE,Program that allows a batch file to “wait” for a couple of seconds.

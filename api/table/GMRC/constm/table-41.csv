@@ -1,0 +1,188 @@
+Routine,Description
+GMRC101,Create Protocol entries for OE/RR ADD orders screens
+GMRC101C,Create Protocol entries for OE/RR ADD orders screens (Continued)
+GMRC101H,Set up HL-7 message to update OERR orderable items file with new consult type.
+GMRC15EN,Environment check GMRC*3*15
+GMRC513U,Obsolete utility deleted with GMRC*3*4.
+GMRC7L,List Template Exporter.
+GMRC75P,"Add the ‘HCPS, APPLICATION PROXY’ user the NEW PERSON (#200) file."
+GMRCA1,Actions taken from Review Screens.
+GMRCA2,Select prompt for processing actions.
+GMRCAAC,Administrative Complete action consult logic.
+GMRCACMT,Comment Action and alerting.
+GMRCACTM,Set GMRCACTM with action menu based on Service.
+GMRCADC,Discontinue Action taken from List Manager.
+GMRCAFRD,Forward Req (FR) Action from Review Screen.
+GMRCALOR,Process a consult from an alert notification.
+GMRCALRT,List Manager alert action interface.
+GMRCAR,Associate Results (AR) Action taken from Review Screen.
+GMRCART,Result display logic.
+GMRCASF,Significant Findings Action.
+GMRCAST,Select OE/RR Status (ST) Action.
+GMRCASV,"Build ^TMP(""GMRCS"" of Svc(s)/Specialties."
+GMRCASV1,Hierarchy Mgmt cont'd.
+GMRCAU,Action Utilities.
+GMRCCA,Report Prompting for Configuration Tool
+GMRCCB,Data Gathering
+GMRCCC,Output Data
+GMRCCD,Interactive Consult Update
+GMRCCX,Configuration File Utilities
+GMRCCY,Consult Closure Tool: Date Range Selector
+GMRCCLR,Kill-off all variables used for consults tracking.
+GMRCCPRS,Routine To Give Actions For Consults From The OE/RR Menu's.
+GMRCDDX,"AC cross-reference logic for 123.5, field .01."
+GMRCDST,Retrieve decision from DST server
+GMRCDIS,LM routine to disassociate med results
+GMRCDPCK,"Check for a duplicate Consult/Request that has a status of active, pending or scheduled."
+GMRCDRFR,Default reason for request utils.
+GMRCEDIT,Edit cancelled consult-main driver.
+GMRCEDT1,Edit a consult and re-send as new.
+GMRCEDT2,Resubmit a cancelled consult.
+GMRCEDT3,For a Cancelled Consult - File edited data for tracking consult.
+GMRCEDT4,Utilities for editing fields.
+GMRCFP,GMRC FEE PARAM List Utilities
+GMRC FPA,GMRC FEE PARAM List Utilities
+GMRCFX23,Consult postinit file maintenance.
+GMRCGUIA,File Consult actions from GUI.
+GMRCGUIB,GUI actions for consults.3
+GMRCGUIC,GUI actions for editing consults.
+GMRCGUIU,Kill off variables from GUI routines.
+GMRCHK,GMRC check for programmer access.
+GMRCHL7,HL-7 formatting routine for consult information to be passed to OER.
+GMRCHL72,HL-7 formats OBX and NTE segments.
+GMRCHL7A,Receive HL-7 Message form OERR and break it into its components and store it in File 123.
+GMRCHL7B,Process order parameters from ^GMRCHL7A and place data into ^GMR(123 global.
+GMRCHL7H,Receive consult event messages. Called by GMRCACMT and GMRCGUIB.
+GMRCHL7I,Processes incoming messages from HCPS.
+GMRCHL7P,Generate HL7 v2.5 REF messages. Called by GMRCH7H.
+GMRCHL7U,Utilities associated with HL7 messages.
+GMRCHLP,List Manager help logic.
+GMRCIAC1,File IFC activities cont'd.
+GMRCIAC2,File IFC activities cont'd.
+GMRCIACT,Process actions on IFC.
+GMRCIBKG,IFC background error processor.
+GMRCIBKM,Monitor IFC background params.
+GMRCIERR,Process IFC message error alert.
+GMRCIEV1,IFC events cont'd .
+GMRCIEVT,Process events and build HL7 message.
+GMRCILKP,Look up IFC by remote consult number.
+GMRCIMSG,IFC message handling routine.
+GMRCINC,List incomplete IFC transactions.
+GMRCIR,IFC request data & statistics.
+GMRCISEG,Create IFC HL7 segments.
+GMRCISG1,Build IFC HL7 segments cont'd.
+GMRCITR,IFC transactions.
+GMRCITST,Test IFC setup.
+GMRCIUTL,Utilities for inter-facility consults.
+GMRCMCP,List Manager Format Routine To Collect Medicine Package Consults and format them for display by List Manager.
+GMRCMED,Medicine interface routines.
+GMRCMED1,Extract medicine results for consult tracking.
+GMRCMENU,Select List Manager menu for user characteristics.
+GMRCMER,Print Medicine Results in List Manager Format.
+GMRCMP,List Manager routine: Medical Service and sub-specialty consults.
+GMRCMSS,Setup Request Services.
+GMRCMU,Add protocols to GMRC protocol menus.
+GMRCNOTF,Notification recipient utilities.
+GMRCP,Message audit and status process.
+GMRCP5,Print Consult form 513 (main entry).
+GMRCP513,Print Consult form 513.
+GMRCP5A,Print Consult form 513 (Gather Data - TIU Results).
+GMRCP5B,"Print Consult form 513 (Gather Data - Footers, Provisional Diagnosis and Reason For Request)."
+GMRCP5C,Print Consult form 513 (Assemble Segments And Print).
+GMRCP5D,"Print Consult form 513 (Gather Data - Addendums, Headers, Service reports and Comments)."
+GMRCPC,List Manager Routine: Collect and display consults by service and status.
+GMRCPC1,List Manager Routine: Collect and display consults by service and status.
+GMRCPH,Process XQORM helps.
+GMRCPOR,"Get DOC,LOC,TS in interactive defaults."
+GMRCPOS,Consult postinit file maintenance.
+GMRCPOS1,"Post init to move Services from file 123.5 to the orderable items file, 101.43, and orderables in file 101 to file 101.43."
+GMRCPOS2,Consult postinit file maintenance.
+GMRCPOST,Post init driver routine.
+GMRCPP,Print GMRC consult/request tracking protocols - List Manager routine.
+GMRCPR,GMRC List Manager Routine - Get information for abbreviated print of GMRC protocols and format for List Manager.
+GMRCPR0,Data Entry Promptint actions.
+GMRCPREF,Setup package/procedure protocols.
+GMRCPROT,Consult postinit file maintenance.
+GMRCPRP,Set protocol information into ^TMP global for print and display by List Manager.
+GMRCPRPS,List Manager GMRC Routine -- List GMRC (Consults/Request) Protocols in abbreviated form.
+GMRCPS,Select Service/specialty to send Consult to.
+GMRCPSL1,"Main entry point for reports search by provider, location, or procedure."
+GMRCPSL2,Build ^TMP(“GMRCRPT) for GMRCPSL1.
+GMRCPSL3,Generate reports using ^TMP(“GMRCRPT”).
+GMRCPSL4,Generate reports using ^TMP(“GMRCRPT”).
+GMRCPSL1,Special Consult reports.
+GMRCPSL2,Special Consult reports.
+GMRCPSL3,Special Consult reports.
+GMRCPSEL,Select Range Of Items From List.
+GMRCPURG,Purge orders from the Order File 100.
+GMRCPX,Select a new pharmacy patient for list manager consult tracking display.
+GMRCPZ,GMRC List Manager Routine -- Main menu actions for Pharmacy consults request tracking.
+GMRCQC,GMRC List Manager routine to print Consults pending resolution for QC purposes.
+GMRCQCST,"Gather all consults for QC that do not have status of discontinued, complete, or expired."
+GMRCR,Driver for reviewing patient consult/requests - Used by Medicine Package to link Consults to Medicine results.
+GMRCR0,Add original consult via backdoor service.
+GMRCR06,Complete a consult/request.
+GMRCRA,"Build ^TMP(""GMRCR"",$J, array of consults."
+GMRCREXT,Clean-up all variables and ^TMP globals upon exit.
+GMRCRFIX,Consult postinit save GMRCR protocol file links.
+GMRCRPOS,Consult postinit save GMRCR protocol file links.2
+GMRCS,Review consults by Patient and Service.
+GMRCSL,Active Consults by Service.
+GMRCSLDT,Get a consults detailed tracking history formatted for List Manager.
+GMRCSLM,List Mgr routine for consult tracking list.
+GMRCSLM1,Gather data and format ^TMP global for consult tracking Silent call for use by List Manager and GUI.
+GMRCSLM2,List Manager routine - Detailed consult display and printing.
+GMRCSLM3,Extract medicine results for consult tracking.
+GMRCSLM4,List Manager routine - Activity Log Detailed Display.
+GMRCSLMA,"List Manager protocol entry, exit actions."
+GMRCSLMU,Utilities for displaying consults in List manager.
+GMRCSLMV,Set Video attributes for list manager screens.
+GMRCSPD,Change Date Range in CSLT Tracking Module.
+GMRCSRVS,Add/Edit services in File 123.5.
+GMRCSSP,List Manager Format Routine To Collect Pharmacy TPN Consults that are Not Completed Or Have Been Discontinued.
+GMRCST,Statistics on how long to complete consult/requests for a service.
+GMRCST0,Statistics on how long to complete consult/requests for a service.
+GMRCST00,Statistics on how long to complete consult/requests for a service.
+GMRCSTAT,List Manager Ancillary routine - Restrict display of consults to a given status or statuses on List Manager Screen.
+GMRCSTL1,"List Manager Format Routine - Get Active Consults by service - pending, active, scheduled, incomplete, etc."
+GMRCSTL2,"List Manager Format Routine - Get Active Consults by service - pending, active, scheduled, incomplete, etc."
+GMRCSTLM,"List Manager Format Routine - Get Active Consults by service - pending, active, scheduled, incomplete, etc."
+GMRCSTS,Group update status of consult and order.
+GMRCSTS1,Group update of consults cont'd.
+GMRCSTS2,Change status based on result activity.
+GMRCSTSI,Special processing to change status of selected consult and order
+GMRCSTSU,Change status based on current order status.
+GMRCSTSZ,"Loop ""AE"" and get entries, dump in ^TMP."
+GMRCSTU,Statistic Utilities for Consult/Request Package.
+GMRCSTU1,Statistic Utilities for Consult/Request Package.
+GMRCSUBS,Routine to check if a Service has more than one patient service.
+GMRCSVCU,Utility to put services from file 123.5 into file 101.43 when service exists in 123.5 but not.
+GMRCT,Get DUZ's of users for notification to service.
+GMRCTIU,TIU utilities for exchanging info with Consults.
+GMRCTIU1,More CT/TIU interface modules.
+GMRCTIU2,Enter TIU Browse with DFN and TIUDA.7
+GMRCTIU3,Extract medicine results for consults tracking.
+GMRCTIUA,Add the TIU note to the results multiple.
+GMRCTIUE,Complete/Update TIU notes.
+GMRCTIUL,Get list of existing results for consults.
+GMRCTIUP,TIU utilities for exchanging info with Consults.
+GMRCTU,Consults - Terminated users/remove pointers.
+GMRCTU1,Get DD Info.
+GMRCU,Consult/Request Utilities.
+GMRCUTIL,"Utilities for formatting word processing fields and setting into ^TMP(""GMRCR"" globals for use by List Manager routines."
+GMRCUTL1,General Utilities.
+GMRCUTL2,Secondary Printer for printing SF 513
+GMRCXQ,Routine to allow follow-up on legacy alerts.
+GMRCYP15,Convert procedures from 101 to 123.3
+GMRCYP16,PRE/POST INSTALL FOR GMRC*3*16.
+GMRCYP18,Post Install for patch 18 .
+GMRCYP23,Post Install for patch 23.
+GMRCYP7,Consult clean-up unreleased at test sites.
+GMRCYP8,Post Install for GMRC*3*8.
+GMRCCCRA,"Generates the appropriate HL7 messages when a community care consult is entered into the system. ( Modified by patches 99, 106 and 123)"
+POST^GMRCP99,Used during the installation process to set up the appropriate HL7 application protocols and logical links. (Patch 99)
+GMRCGUIB,"This existing routine is modified at the line tag CMT. A line of code was added to verify that a consult was created for community care; if so, it will trigger a new HL7 message to HSRM that includes the comment. (Patch 99)"
+GMRCACMT,"This existing routine is modified at the line tag COMMENT. A line of code was added to verify that a consult was created for community care; if so, it will trigger a new HL7 message to HSRM that will include the comment. (Patch 99)"
+GMRCCCR1,This is a subroutine from GMRCCCRA created in Patch 106 and updated for patch 123. It also contains subroutines used by the GMRCCCRI routine.
+GMRCCCRI,This routine is used by VistA to parse and process the consult update received from HSRM. This routine is new in patch 123.
+LINK^GMRC123P,"This is a pre-install routine used by patch 123. It checks to see if the CCRA-NAK logical link exists in the system. If not, it asks for the Health Connect Server IP Address and Port number, then creates the logical link in the VistA system. This link is required to receive consult updates from HSRM to VistA."

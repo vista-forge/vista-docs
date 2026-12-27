@@ -1,0 +1,10 @@
+PackMan Menu Function,Description
+ROUTINE LOAD,Loads routines into a message.
+GLOBAL LOAD,Loads global information into a message.
+PACKAGE LOAD,Loads a software package as defined in the PACKAGE file (#9.4).
+SUMMARIZE MESSAGE,Summarizes the message content.
+PRINT MESSAGE,"Prints message, but recognizes content and sets it into a more readable format than the standard message print."
+INSTALL/CHECK MESSAGE,Checks the message for changes prior to installation.
+INSTALL SELECTED ROUTINE(S),"Installs the routines and globals. Creates a backup message of any routines that will be over-written, if you request it."
+TEXT PRINT/DISPLAY,Prints or displays the text.
+COMPARE,Compares routines in a PackMan message to those that are currently in use.

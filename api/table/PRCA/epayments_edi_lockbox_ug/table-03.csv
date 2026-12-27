@@ -1,0 +1,19 @@
+Field,Description
+EEOB Seq \# on ERA,"This shows the line item order as the payer sent it. Remember, the Worklist can be sorted with Zero Payments First or Zero Payments Last, so the sequence number may not match the line item list on the far left of the screen."
+Net Payment Amt,The payment amount plus or minus the adjustment amount will equal the net payment amount for this claim number.
+Claim \#,"The claim number associated with this payment. This may or may not be the correct claim number. Research each claim carefully verify if the amount being paid is appropriate for the claim in AR. If the line item is marked (V), the system has already done a verification match between bill number and the patient’s name, date of service, and original billed amount."
+Patient/Last 4,The patient’s name and last four digits from the SSN. Used to help identify this payment is for the correct Claim.
+Claim Balance,Current balance from AR.
+Billed Amt,Original billed amount from AR.
+Amount to Post,The payment amount plus or minus the adjustment amount will equal the amount to post for this claim number.
+Service Date,Beginning Service Date for this Claim.
+COB,Coordination of Benefits information that indicates whether a secondary payer has been identified for this claim.
+Rx Copay,Current Rx Copay status of the patient.
+Means Test,Indicates if this patient may be responsible for Means Test co-payments.
+Payment Amt,Amount of money paid for this claim on this ERA.
+Total Adjustments,Net total of all adjustments for this line item.
+Net,The payment amount plus or minus the adjustment amount.
+ECME \#,ECME number generated when the NCPDP claim is submitted for a pharmacy prescription. This field only displays for a pharmacy claim.
+Rx/Fill/Release Status,"The prescription number fill number and release status (released, non-released). This field only displays for a pharmacy claim."
+DOS,The date of service submitted on the NCPDP claim. This field only displays for a pharmacy claim.
+APAR Reason,The reason the EEOB is on the APAR list.

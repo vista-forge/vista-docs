@@ -1,0 +1,12 @@
+**Font**,**Use**,**Example**
+"Blue text, underlined",Hyperlink to another document or URL,"For further instructions, refer to the following link: <http://www.va.gov/vdl>"
+Courier New,Menu options,MDRO Tools Parameter Setup
+,Screen prompts,Want KIDS to INHIBIT LOGONs during the install? YES//
+,VistA filenames,XYZ file \#798.1
+,VistA field names,"“In the Indicator field, enter the logic that is to be used to determine if the test was positive for the selected MDRO.”"
+"Courier New, bold",User responses to screen prompts,**NO**
+"Courier New, bold",Keyboard keys,"\< F1 \>, \< Alt \>, \< L \>, \<Tab\>, \<Enter\>"
+Courier New,Report names,Procedures report
+Times New Roman,Body text (Normal text),“There are no changes in the performance of the system once the installation process is complete.”
+Times New Roman Bold,Emphasis,"**Note**: You can also type the access code, followed by a semicolon, followed by the verify code."
+Times New Roman Bold,Very Important,"<img src=""f213ed95488e0d5706b48f58b7e650080942028338512c8345630aa920ab61ef.wmf"" style=""width:0.27083in;height:0.47917in"" /> symbol"

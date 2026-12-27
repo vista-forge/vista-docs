@@ -1,0 +1,10 @@
+FIELD,DESCRIPTION
+Record Flag Name,Locally assigned name of the flag.
+Status of the Flag,Active or Inactive
+Type of Flag,"Clinical, Research, etc. Entries are distributed with the software."
+Principal Investigator,This prompt will only appear if the flag type is RESEARCH. Enter the investigator(s) associated with this research flag.
+Review Frequency Days,Number of days that may elapse between reviews of this flag assignment. Flags must be reviewed at least every two years. A value of zero indicates that NO automatic review will occur.
+Notification Days,Number of days prior to this flag assignment's review date that a notification is sent to the review group. A value of zero indicates that NO prior notification is required.
+Review Mail Group,Name of the mail group that will receive notification that this flag assignment is due for review. Mail group name must begin with DGPF. It is further recommended that locally-defined mail groups begin with DGPFZ.
+Progress Note Title,Name of TIU Progress Note linked with the flag.
+Description of the Flag,A brief description of this patient record flag.

@@ -1,0 +1,44 @@
+SEQ,LEN,DT,OPT,RP/#,ELEMENT NAME,COMMENTS
+1,4,SI,C,,Set ID ‑ OBR,NV
+2,75,EI,C,,Placer Order Number,NV
+3,75,EI,C,,Filler Order Number +,NV
+4,200,CE,R,,Universal Service ID,See Notes
+5,2,ID,B,,Priority,NV
+6,26,TS,B,,Requested Date/time,NV
+7,26,TS,C,,Observation Date/Time \#,See Notes
+8,26,TS,O,,Observation End Date/Time \#,NV
+9,20,CQ,O,,Collection Volume \*,NV
+10,60,XCN,O,Y,Collector Identifier \*,NV
+11,1,ID,O,,Specimen Action Code \*,NV
+12,60,CE,O,,Danger Code,NV
+13,300,ST,O,,Relevant Clinical Info.,See Notes
+14,26,TS,C,,Specimen Received Date/Time \*,NV
+15,300,CM,O,,Specimen Source \*,NV
+16,80,XCN,O,Y,Ordering Provider,NV
+17,40,XTN,O,Y/2,Order Callback Phone Number,NV
+18,60,ST,O,,Placer field 1,NV
+19,60,ST,O,,Placer field 2,NV
+20,60,ST,O,,Filler Field 1 +,NV
+21,60,ST,O,,Filler Field 2 +,NV
+22,26,TS,C,,Results Rpt/Status Chng - Date/Time +,NV
+23,40,CM,O,,Charge to Practice +,NV
+24,10,ID,O,,Diagnostic Serv Sect ID,NV
+25,1,ID,C,,Result Status +,NV
+26,400,CM,O,,Parent Result +,NV
+27,200,TQ,O,Y,Quantity/Timing,NV
+28,150,XCN,O,Y/5,Result Copies To,NV
+29,150,CM,O,,Parent,NV
+30,20,ID,O,,Transportation Mode,NV
+31,300,CE,O,Y,Reason for Study,NV
+32,200,CM,O,,Principal Result Interpreter +,NV
+33,200,CM,O,Y,Assistant Result Interpreter +,NV
+34,200,CM,O,Y,Technician +,NV
+35,200,CM,O,Y,Transcriptionist +,NV
+36,26,TS,O,,Scheduled Date/Time +,NV
+37,4,NM,O,,Number of Sample Containers \*,NV
+38,60,CE,O,Y,Transport Logistics of Collected Sample \*,NV
+39,200,CE,O,Y,Collector’s Comment \*,NV
+40,60,CE,O,,Transport Arrangement Responsibility,NV
+41,30,ID,O,,Transport Arranged,NV
+42,1,ID,O,,Escort Required,NV
+43,200,CE,O,Y,Planned Patient Transport Comment,NV

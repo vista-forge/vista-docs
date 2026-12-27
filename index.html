@@ -1,62 +1,39 @@
 <!doctype html>
 <html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>VistA manuals: browser search trial</title>
-<style>
-  body { font: 16px/1.5 system-ui, sans-serif; max-width: 40rem; margin: 0 auto; padding: 1rem; color: #222; background: #fff; }
-  h1 { font-size: 1.3rem; }
-  table { border-collapse: collapse; width: 100%; }
-  td { border-top: 1px solid #ddd; padding: .4rem .3rem; vertical-align: top; }
-  td:last-child { text-align: right; white-space: nowrap; }
-  #verdict { font-weight: 600; }
-  .note { color: #555; font-size: .9rem; }
-</style>
-<h1>VistA manuals: browser search trial</h1>
-<p>This is a test, not the VistA Docs site. It downloads a search index of
-VA's published VistA manuals (27 MB) and searches it in your browser, with no
-server doing the searching.</p>
-<p id="verdict" role="status">Starting…</p>
-<table><tbody id="rows"></tbody></table>
-<p class="note" id="ua"></p>
-<script type="module">
-  const $ = (id) => document.getElementById(id);
-  const row = (label, value) => { const r = $('rows').insertRow(); r.insertCell().textContent = label; r.insertCell().textContent = value; };
-  const secs = (ms) => (ms / 1000).toFixed(1) + ' s';
-  $('ua').textContent = navigator.userAgent;
-  try {
-    const { default: init } = await import('./sqlite/index.mjs');
-    const s = await init({ print() {}, printErr() {} });
-    const open = async (url, onBytes) => {
-      const res = await fetch(url);
-      if (!res.ok) throw new Error(`${url}: ${res.status}`);
-      let got = 0;
-      const count = new TransformStream({ transform(c, ctl) { got += c.length; onBytes?.(got); ctl.enqueue(c); } });
-      const bytes = new Uint8Array(await new Response(res.body.pipeThrough(count).pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
-      const db = new s.oo1.DB();
-      const rc = s.capi.sqlite3_deserialize(db.pointer, 'main', s.wasm.allocFromTypedArray(bytes), bytes.length, bytes.length, s.capi.SQLITE_DESERIALIZE_READONLY);
-      if (rc) throw new Error(`${url}: SQLite error ${rc}`);
-      return db;
-    };
-    const list = await open('starter.db.gz');
-    row(`List of ${list.selectValue('SELECT count(*) FROM documents WHERE is_latest = 1')} manuals ready after`, secs(performance.now()));
-    const db = await open('search.db.gz', (n) => { $('verdict').textContent = `Downloading the search index: ${(n / 1e6).toFixed(0)} of 27 MB`; });
-    row('Search index ready after', secs(performance.now()));
-    let good = true;
-    for (const want of await (await fetch('expect.json')).json()) {
-      const t = performance.now();
-      const got = db.selectArrays('SELECT doc_key, bm25(chunks_fts) FROM chunks_fts WHERE chunks_fts MATCH ? ORDER BY rowid', [want.q]);
-      const ms = performance.now() - t;
-      const text = new TextEncoder().encode(got.map((x) => x[0] + ' ' + x[1].toFixed(8)).join('\n'));
-      const hash = [...new Uint8Array(await crypto.subtle.digest('SHA-256', text))].map((x) => x.toString(16).padStart(2, '0')).join('');
-      const same = got.length === want.n && hash === want.h;
-      good &&= same;
-      row(`${want.q}: ${got.length} passages, ${same ? 'correct' : 'WRONG'}`, `${ms.toFixed(0)} ms`);
-    }
-    $('verdict').textContent = good ? 'Passed: every search gave the right answer.' : 'Failed: a search gave a wrong answer.';
-  } catch (e) {
-    $('verdict').textContent = `Failed: ${e.message ?? e}`;
-  }
-</script>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VistA Docs: search and read the VA’s VistA manuals</title>
+    <link href="./_app/immutable/entry/start.EwgabyLE.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DUTjbZNf.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BXejKci6.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BNodK29P.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BcP6YKFK.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/app.CZi2rpgL.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/0.D5iXYnhk.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/2.CldqJb_T.js" rel="modulepreload">
+		
+		<link href="./_app/immutable/assets/2.DOkNMnb8.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents">
+			<script>
+				{
+					__sveltekit_w7092y = {
+						base: new URL(".", location).pathname.slice(0, -1),
+						version: "vista-atlas"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("./_app/immutable/entry/start.EwgabyLE.js").then(async (kit) => {
+						kit.init(__sveltekit_w7092y);
+						const app = await import("./_app/immutable/entry/app.CZi2rpgL.js");
+						kit.start(app, element);
+					});
+				}
+			</script>
+		</div>
+  </body>
 </html>

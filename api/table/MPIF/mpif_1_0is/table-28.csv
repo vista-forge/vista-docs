@@ -1,0 +1,7 @@
+SEQ,LEN,DT,OPT,RP,TBL,Item,Element Name,MPI Description
+1,32,ST,C,,,00696,Query Tag,Local/Missing ICN Resolution job or real-time query (VQQ): DFN of patient sent to MPI for ICN assignment RSP/K22: Original Query Message ID
+2,2,ID,O,,0208,00708,Query Response Status,Local/Missing ICN Resolution job or real-time query (VQQ): NO DATA NO DATA – POTENTIAL MATCHES FOUND OK RSP/K22: Refer to Table 0208
+3,250,CE,O,,,01375,Message Query Name,Local/Missing ICN Resolution job or real-time query (VQQ): (Not used) RSP/K22: Q22^Find Candidates^HL72.4
+4,10,NM,O,,,01434,Hit Count,Local/Missing ICN Resolution job or real-time query (VQQ): (not used) RSP/K22: 0 or 1 for DFN/Site query.
+5,10,NM,O,,,01622,This payload,Passed but not used by the MPI.
+6,10,NM,O,,,01623,Hits remaining,Passed but not used by the MPI.

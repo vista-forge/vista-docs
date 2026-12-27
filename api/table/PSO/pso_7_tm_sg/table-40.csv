@@ -1,0 +1,35 @@
+Additional Information Reporting (AIR) 5.0
+Data Element
+AIR – Additional Information Reporting Segment
+AIR01 - Jurisdiction Issuing Rx Serial Number
+AIR02 - Jurisdiction Issued Rx Serial Number
+AIR03 - Jurisdiction Issuing ID of Person Picking Up Rx
+AIR04 - ID Qualifier of Person Picking Up Rx
+AIR05 - ID of Person Picking Up Rx
+AIR06 - Relationship of Person Picking Up Rx
+AIR07 - Last Name of Person Picking Up Rx
+AIR08 - First Name of Person Picking Up Rx
+AIR09 - Last Name or Initials of Pharmacist
+AIR10 - First Name of Pharmacist
+AIR11 - Dropping Off/Picking Up Identifier Qualifier
+AIR12 - Date of Birth of Person Picking Rx
+AIR13 - Address Information - 1 of Person Picking Up Rx
+AIR14 - Address Information - 2 of Person Picking Up Rx
+AIR15 - Person Picking Up City Address
+AIR16 - Person Picking Up State Address
+AIR17 - Person Picking Up Zip Code Address
+AIR18 - Phone Number of Person Picking Up Rx
+AIR19 - Picking Up Method of Delivery
+AIR20 - Jurisdiction Issuing ID of Person Dropping Off Rx
+AIR21 - ID Qualifier of Person Dropping Off Rx
+AIR22 - ID of Person Dropping Off Rx
+AIR23 - Relationship of Person Dropping Off Rx
+AIR24 - Last Name of Person Dropping Off Rx
+AIR25 First Name of Person Dropping Off Rx
+AIR26 - Date of Birth of Person Dropping Off Rx
+AIR27 - Address Information - 1 of Person Dropping Off Rx
+AIR28 - Address Information - 2 of Person Dropping Off Rx
+AIR29 - Person Dropping Off City Address
+AIR30 - Person Dropping Off State Address
+AIR31 - Person Dropping Off ZIP Code Address
+AIR32 - Phone Number of Person Dropping Off Rx

@@ -1,0 +1,30 @@
+Abbreviation or Acronym,Description
+API,Application Programmer Interface
+AITC,Austin Information Technology Center
+ARTS,Adverse Reaction Tracking
+CPRS,Computerized Patient Record System
+DBMS,Database Management System
+DFN,Internal entry number of a record in the PATIENT file (#2). DFN is the name of a local variable.
+DVA,Department of Veterans Affairs
+FDA,Food and Drug Administration
+GUI,Graphical User Interface
+HL7,Health Level 7 (a data-transmission protocol).
+HSD&D,Health System Design and Development
+ICN,"Integration Control Number, or national VA patient record number"
+IEN,Internal Entry Number (of a record in a FileMan file).
+IMG,Information Management Group
+IRM,Information Resource Management
+KIDS,Kernel Installation and Distribution System
+M,Alternate name for MUMPS
+MHA,Mental Health Assistant
+MUMPS,Massachusetts General Hospital Utility Multiprogramming System
+OINT,Office of Information National Training and Education Office
+PCE,Patient Care Encounter
+PIMS,Patient Information Management Systems
+PMO,Project Management Office
+PTF,Patient Treatment File
+SI,System Implementation
+SPP,Suicide Prevention Project
+VA,Department of Veteran Affairs
+VERA,Veterans Equitable Resource Allocation
+VHA,Veterans Health Administration

@@ -1,0 +1,13 @@
+Field Name,Field Number,Format,Description
+Name,"702.09,.01",Free Text 3-30 characters in length,Name or mnemonic of instrument. Used by vendor in HL7 message header.
+Notification Mailgroup,"702.09,.02",Pointer to Mail Group (#3.8) file,Mail group that will receive error messages and other notifications dealing with this device from the interface routines.
+Description,"702.09,.03",Free Text 1-50 characters in length,This field contains a short informational description for the instrument.
+Delete when Submitted,"702.09,.05",Set: 0 - No 1 - Yes,Select Yes if you want files created by this instrument deleted once they are successfully copied to the VistA Imaging RAID. Deletion will be performed by the VistA Imaging application.
+Printable Name,"702.09,.06",Free Text 3-30 characters in length,"Name of instrument that is printed on the reports, etc."
+Default File Ext,"702.09,.07","Free Text (e.g., .txt)","Default file extension for vendor instrument reports (e.g., .doc, .pdf)."
+Serial Number,"702.09,.08",Free Text 1-50 characters in length,Vendor serial number of the instrument (for reference only).
+Active,"702.09,.09",Set: 0 - No 1 - Yes,Whether or not the instrument is active on the network.
+Processing Routine,"702.09,.11",Free Text 1-8 characters in length,MUMPS routine used to process interface information.
+Processing Code,"702.09,.12",Set: M - Medicine C - CP V. 1.0 B - Both,Where data is to be processed: M - Medicine C - Clinical Procedures B - Both
+Bi-directional,"702.09,.13",Set: 0 - No 1 - Yes,This field indicates whether or not this device can accept HL7 messages from VistA.
+IP Address,"702.09,.14",Free Text 7-15 characters in length,This field contains the IP address of this instrument.

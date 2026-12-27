@@ -1,0 +1,11 @@
+**FIELD NAME**,**BRIEF DESCRIPTION**
+,
+AGREED \# OF HOURS,The number of hours that the part-time physician agreed to work during their 364 day memorandum. This number must be equally divisible by 26.
+,
+TOTAL HOURS WORKED,The total hours worked by the part-time physician since the beginning of their memorandum. This includes both scheduled tour hours and extra hours worked.
+,
+AVE HRS/PP TO COMPLETE MEM,The average number of hours that the part-time physician will have to work to meet the Agreed Hours in their Memorandum of Service Level Expectations.
+,
+AGREED \# OF HOURS,The number of hours that the part-time physician agreed to work during their 364 day memorandum. This number must be equally divisible by 26 (the number of pay periods in a calendar year).
+,
+% OF HOURS COMPLETED,The percentage of scheduled hours completed since the beginning of the memorandum. This percentage reflects any AWOL (Absent Without Leave) hours that might have occurred during the memorandum. This field would also include any Non Pay hours.

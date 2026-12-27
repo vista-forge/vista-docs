@@ -1,0 +1,18 @@
+col_1,col_2
+**Value**,**Description**
+100,Patient DFN is not numeric or is missing
+150,Clinic IEN is not numeric or is missing
+200,BHS station number and station are not equal
+250,Invalid or missing BHS station number
+300,Invalid or missing station
+350,HL7 date is not in proper format or is missing
+400,DOB is missing or invalid
+450,Create date or appt date is missing
+500,"Creation date is before September 1, 2002"
+600,Rescheduled date and appt type are not in agreement - rescheduled date requires sch.8 appt type = ‘RS’ and vice versa
+650,Check out date and event reason are not in agreement - check out date requires either sch.6 event reason = ‘CO’ or ‘COE’
+700,Cancellation date and event reason are not in agreement - cancellation date requires sch.6 event reason = ‘CC’ or ‘CP’ or ‘NS’
+750,"Event reason and filler status are not in agreement - all sch.6 event reason codes, except ‘CI’ require sch.25 filler status to be ‘F’ Final and accordingly only ‘CI’ and null should have sch.25 filler status to be ‘P’ Pending"
+800,Filler status is missing or is invalid
+850,Admit type is invalid
+R,Whole batch rejected

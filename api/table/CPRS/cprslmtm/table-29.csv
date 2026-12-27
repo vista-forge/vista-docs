@@ -1,0 +1,203 @@
+Old Location,Old Name,New Location,New Name,Edit Thru Option
+200/100.11,Primary OE/RR Menu,No longer used,,
+200/100.12,Primary Order Menu,8989.51,OR ADD ORDERS MENU,\[OR PARAM ADD MENU\] Adding Primary Order Menu
+,,8989.51,OR ORDER REVIEW DT,No user interaction
+,,8989.51,OR PRINT NO ORDERS ON SUM,\[OR PARAM SUMMARY REPORTS\] Summary Report Parameters
+,,8989.51,OR SIGNED ON CHART,\[OR PARAM ORDER MISC\] Miscellaneous Parameters
+200/100.13,Primary Order Display Format,No longer used,,
+200/100.14,Ward List,8989.51,ORLP DEFAULT WARD,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+200/100.15,Patient List,No longer used,,
+200/100.16,Select Patient From,8989.51,ORLP DEFAULT LIST SOURCE,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+200/100.17,Clinic List,8989.51,ORLP DEFAULT CLINIC MONDAY,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+,,8989.51,ORLP DEFAULT CLINIC TUESDAY,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+,,8989.51,ORLP DEFAULT CLINIC WEDNESDAY,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+,,8989.51,ORLP DEFAULT CLINIC THURSDAY,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+,,8989.51,ORLP DEFAULT CLINIC FRIDAY,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+,,8989.51,ORLP DEFAULT CLINIC SATURDAY,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+,,8989.51,ORLP DEFAULT CLINIC SUNDAY,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+200/100.18,Clinic Appointment Start Date,8989.51,ORLP DEFAULT CLINIC START DATE,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+200/100.19,Clinic Appointment Stop Date,8989.51,ORLP DEFAULT CLINIC STOP DATE,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+,,8989.51,ORLP DEFAULT TEAM,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+200/100.21,Summary Default,No longer used,,
+200/100.22,Patient List Order,8989.51,ORLP DEFAULT LIST ORDER,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+200/100.23,Default Result Reporting Menu,No longer used,,
+200/100.24,Primary Profile Menu,No longer used,,
+200/100.25,Provider List,8989.51,ORLP DEFAULT PROVIDER,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+200/100.26,Specialty List,8989.51,ORLP DEFAULT SPECIALTY,\[ORLPSU DEFAULT USER MENU\] Patient Selection Preference Menu
+200/100.27,New Orders Default,No longer used,,
+79/.121,Ask Imaging Location,8989.51,RA SUBMIT PROMPT,\[RA SYSDIV\] Division Parameter Set-up/Division-wide Order Entry par
+79/.17,Detailed Procedure Required,8989.51,RA REQUIRE DETAILED,\[RA SYSDIV\] Division Parameter Set-up/Exam Entry/Edit Parameters
+69.9/9 Hospital Site/1,Max Days for continuous orders,8989.51,LR MAX DAY CONTINUOUS,\[LRXOSX1\] Edit HOSPITAL SITE PARAMETERS
+69.9/9 Hospital Site/2,Cancel on Ward transfer,No longer used,,
+69.9/9 Hospital Site/3,Cancel on Service transfer,69.9/150.5,CANCEL ON SPECIALTY TRANSFER,\[LRXOSX1\] Edit HOSPITAL SITE PARAMETERS
+,,69.9/150.1,DEFAULT NATURE OF ORDER,\[LRXOSX1\] Edit HOSPITAL SITE PARAMETERS
+,,69.9/150.2,DEFAULT DC REASON,\[LRXOSX1\] Edit HOSPITAL SITE PARAMETERS
+,,69.9/150.3,CANCEL ON ADMIT,\[LRXOSX1\] Edit HOSPITAL SITE PARAMETERS
+,,69.9/150.4,CANCEL ON DISCHARGE,\[LRXOSX1\] Edit HOSPITAL SITE PARAMETERS
+69.9/9 Hospital Site/4,Ask Urgency,8989.51,LR ASK URGENCY,\[LRXOSX1\] Edit HOSPITAL SITE PARAMETERS
+69.9/9 Hospital Site/5,Default for Quick Orders,8989.51,LR DEFAULT TYPE QUICK,\[LRXOSX1\] Edit HOSPITAL SITE PARAMETERS
+69.9/400,Phlebotomy Order Cut-off Time,8989.51,LR PHLEBOTOMY COLLECTION,FileMan Edit of file 69.9 then use Lab/OERR Update option
+69.9/500,Collect Thursday orders in,8989.51,LR COLLECT THURSDAY,FileMan Edit of file 69.9 then use Lab/OERR Update option
+69.9/501,Collect Fridays orders in,8989.51,LR COLLECT FRIDAY,FileMan Edit of file 69.9 then use Lab/OERR Update option
+69.9/506,Collect Wednesdays orders in,8989.51,LR COLLECT WEDNESDAY,FileMan Edit of file 69.9 then use Lab/OERR Update option
+69.9/505,Collect Tuesdays orders in,8989.51,LR COLLECT TUESDAY,FileMan Edit of file 69.9 then use Lab/OERR Update option
+69.9/504,Collect Mondays orders in,8989.51,LR COLLECT MONDAY,FileMan Edit of file 69.9 then use Lab/OERR Update option
+69.9/503,Collect Sundays orders in,8989.51,LR COLLECT SUNDY,FileMan Edit of file 69.9 then use Lab/OERR Update option
+69.9/502,Collect Saturdays orders in,8989.51,LR COLLECT SATURDAY,FileMan Edit of file 69.9 then use Lab/OERR Update option
+69.9/509,Excepted Locations,8989.51,LR EXCEPTED LOCATIONS,FileMan Edit of file 69.9 then use Lab/OERR Update option
+69.9/507,Ignore Holidays,8989.51,LR IGNORE HOLIDAYS,FileMan Edit of file 69.9 then use Lab/OERR Update option
+,,8989.51,OR ZIP CODE MESSAGE,Enter/Edit Missing ZIP Code Message Parameter \[OR ZIP CODE MESSAGE\]
+,,8989.51,OR ZIP CODE SWITCH,FileMan Edit
+,,8989.51,ORB ARCHIVE PERIOD,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB DELETE MECHANISM,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB FORWARD SUPERVISOR,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB FORWARD SURROGATES,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB ORDERABLE ITEM ORDERED,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB ORDERABLE ITEM RESULTS,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB PROCESSING FLAG,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB PROVIDER RECIPIENTS,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB URGENCY,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB SORT METHOD,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB FLAGGED ORDERS BULLETIN,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB DEFAULT RECIPIENTS,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB DEFAULT RECIPIENT DEVICES,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB STSTEM ENABLE/DISABLE,\[ORB NOT COORD MENU\] Notification Mgmt Menu
+,,8989.51,ORB LAST QUEUE DATE,No user interaction / \[OR PARAM IRM MENU\]
+,,8989.51,ORBC CONVERSION,No user interaction / \[OR PARAM IRM MENU\]
+,,8989.51,ORCH CONTEXT CONSULTS,Consults Tab - CV - Select Sort - Save
+,,8989.51,ORCH CONTEXT INPT LABS,Lab Tab - CV - Select Sort - Save
+,,8989.51,ORCH CONTEXT INPT MEDS,Meds Tab - CV - Select Sort - Save
+,,8989.51,ORCH CONTEXT NOTES,Notes Tab - CV - Select Sort - Save
+,,8989.51,ORCH CONTEXT ORDERS,Orders Tab - CV - Select Sort - Save
+,,8989.51,ORCH CONTEXT OUTPT LABS,Lab Tab - CV - Select Sort - Save
+,,8989.51,ORCH CONTEXT OUTPT MEDS,Meds Tab - CV - Select Sort - Save
+,,8989.51,ORCH CONTEXT PROBLEMS,Problem Tab - CV - Select Sort - Save
+,,8989.51,ORCH CONTEXT REPORTS,Reports Tab - CV - Select Sort - Save
+,,8989.51,ORCH CONTEXT SUMMRIES,D/C Summaries Tab - CV - Select Sort - Save
+,,8989.51,ORCH CONTEXT XRAYS,Imaging Tab - CV - Select Sort - Save
+,,8989.51,ORLPC CONVERSION,No user interaction / \[OR PARAM IRM MENU\]
+,,8989.51,ORQQLR DATE RANGE INPT,GUI Cover Sheet User Display Parameters
+,,8989.51,ORQQLR DATE RANGE OUTPT,GUI Cover Sheet User Display Parameters
+,,8989.51,ORQQRA SEARCH RANGE,
+,,8989.51,ORQQPX SEARCH ITEMS,GUI Cover Sheet User Display Parameters
+,,8989.51,ORQQAP SEARCH RANGE START,GUI Cover Sheet User Display Parameters
+,,8989.51,ORQQAP SEARCH RANGE STOP,GUI Cover Sheet User Display Parameters
+,,8989.51,ORQQVS SEARCH RANGE START,GUI Cover Sheet User Display Parameters
+,,8989.51,ORQQVS SEARCH RANGE STOP,GUI Cover Sheet User Display Parameters
+,,8989.51,ORQQCN DATE RANGE,GUI Cover Sheet User Display Parameters
+,,8989.51,ORK CLINICAL DANGER LEVEL,\[ORK ORDER CHECK MGMT MENU\] Order Checking Mgmt Menu
+,,8989.51,ORK PROCESSING FLAG,\[ORK ORDER CHECK MGMT MENU\] Order Checking Mgmt Menu
+,,8989.51,ORK DUP ORDER RANGE OI,\[ORK ORDER CHECK MGMT MENU\] Order Checking Mgmt Menu
+,,8989.51,ORK SYSTEM ENABLE/DISABLE,\[ORK ORDER CHECK MGMT MENU\] Order Checking Mgmt Menu
+,,8989.51,ORK CT LIMIT WT,\[ORK ORDER CHECK MGMT MENU\] Order Checking Mgmt Menu
+,,8989.51,ORK CT LIMIT HT,\[ORK ORDER CHECK MGMT MENU\] Order Checking Mgmt Menu
+,,8989.51,ORK MRI LIMIT WT,\[ORK ORDER CHECK MGMT MENU\] Order Checking Mgmt Menu
+,,8989.51,ORK MRI LIMIT HT,\[ORK ORDER CHECK MGMT MENU\] Order Checking Mgmt Menu
+,,8989.51,ORK DUP ORDER RANGE LAB,\[ORK ORDER CHECK MGMT MENU\] Order Checking Mgmt Menu
+,,8989.51,ORK DUP ORDER RANGE RADIOLOGY,\[ORK ORDER CHECK MGMT MENU\] Order Checking Mgmt Menu
+,,8989.51,ORK DEBUG ENABLE/DISABLE,\[ORK ORDER CHECK MGMT MENU\] Order Checking Mgmt Menu
+100.99/5/3,Setup Action,No longer used,,
+,,8989.51,ORPF LAST PURGE DATE,No user interaction / \[OR PARAM IRM MENU\]
+,,8989.51,ORPF LAST ORDER PURGED,No user interaction / \[OR PARAM IRM MENU\]
+,,8989.51,ORPF ERROR DAYS,\[OR PARAM ORDER MISC\] Miscellaneous Parameters
+,,8989.51,ORPF SHOW STATUS DESCRIPTION,\[OR PARAM ORDER MISC\] Miscellaneous Parameters
+,,8989.51,ORPF REVIEW ON PATIENT MVMT,\[OR PARAM ORDER MISC\] Miscellaneous Parameters
+,,8989.51,ORPF ACTIVE ORDERS CONTEXT HRS,\[OR PARAM ORDER MISC\] Miscellaneous Parameters
+,,8989.51,ORPF DEFAULT PROVIDER,\[OR PARAM ORDER MISC\] Miscellaneous Parameters
+,,8989.51,ORPF SHOW LAB \#,\[OR PARAM ORDER MISC\] Miscellaneous Parameters
+,,8989.51,ORPF CONFIRM PROVIDER,\[OR PARAM ORDER MISC\] Miscellaneous Parameters
+,,8989.51,ORPF RESTRICT REQUESTOR,\[OR PARAM ORDER MISC\] Miscellaneous Parameters
+,,8989.51,ORPF GRACE DAYS BEFORE PURGE,\[OR PARAM ORDER MISC\] Miscellaneous Parameters
+,,8989.51,ORPF AUTO UNFLAG,\[OR PARAM ORDER MISC\] Miscellaneous Parameters
+,,8989.51,ORPF INITIALS ON SUMMARY,\[OR PARAM PRINTS (HOSP)\] Print Parameters for Hospital
+,,8989.51,ORPF SUMMARY SORT FORWARD,\[OR PARAM SUMMARY REPORTS\] Summary Report Parameters
+,,8989.51,ORPF WORK SUMMARY SORT,\[OR PARAM SUMMARY REPORTS\] Summary Report Parameters
+,,8989.51,ORPF DAILY ORDER SUMMARY DEVC,\[OR PARAM PRINTS (LOC)\] Print Parameters for Wards/Clinics
+,,8989.51,ORPF PRINT CHART COPY SUMMARY,\[OR PARAM PRINTS (LOC)\] Print Parameters for Wards/Clinics
+,,8989.51,ORPF PRINT DAILY ORDER SUMMARY,\[OR PARAM PRINTS (LOC)\] Print Parameters for Wards/Clinics
+,,8989.51,ORPF SETUP ACTION,Not used / marked for deletion
+,,8989.51,ORPF EXPAND CONTINUOUS ORDERS,\[OR PARAM CHART COPY\] Chart Copy Parameters
+,,8989.51,ORPF CHART COPY HEADER,\[OR PARAM CHART COPY\] Chart Copy Parameters
+,,8989.51,ORPF CHART COPY FORMAT,\[OR PARAM CHART COPY\] Chart Copy Parameters
+,,8989.51,ORPF CHART COPY FOOTER,\[OR PARAM CHART COPY\] Chart Copy Parameters
+,,8989.51,ORPF CHART COPY PRINT DEVICE,\[OR PARAM PRINTS (LOC)\] Print Parameters for Wards/Clinics
+,,8989.51,ORPF PRINT CHART COPY WHEN,\[OR PARAM CHART COPY\] Chart Copy Parameters
+,,8989.51,ORPF PROMPT FOR CHART COPY,\[OR PARAM PRINTS (LOC)\] Print Parameters for Wards/Clinics
+,,8989.51,ORPF CHART SUMMARY SORT,
+,,,,
+,,8989.51,ORPF SERVICE COPY HEADER,\[OR PARAM SERVICE COPY\] Service Copy Parameters
+,,8989.51,ORPF SERVICE COPY FORMAT,\[OR PARAM SERVICE COPY\] Service Copy Parameters
+,,8989.51,ORPF SERVICE COPY FOOTER,\[OR PARAM SERVICE COPY\] Service Copy Parameters
+,,8989.51,ORPF SERVICE COPY DEFLT DEVICE,\[OR PARAM SERVICE COPY\] Service Copy Parameters
+,,8989.51,ORPF SERVICE COPY PRINT DEVICE,Not used / marked for deletion
+,,,,
+,,8989.51,ORPF PROMPT FOR LABELS,\[OR PARAM PRINTS (LOC)\] Print Parameters for Wards/Clinics
+,,8989.51,ORPF WARD LABEL FORMAT,\[OR PARAM REQ/LABEL\] Requisition/Label Parameters
+,,8989.51,ORPF LABEL PRINT DEVICE,\[OR PARAM PRINTS (LOC)\] Print Parameters for Wards/Clinics
+,,8989.51,ORPF LABEL SORT FIELD,
+,,,,
+,,8989.51,ORPF PROMPT FOR REQUISITIONS,\[OR PARAM PRINTS (LOC)\] Print Parameters for Wards/Clinics
+,,8989.51,ORPF WARD REQUISITION HEADER,\[OR PARAM REQ/LABEL\] Requisition/Label Parameters
+,,8989.51,ORPF WARD REQUISITION FORMAT,\[OR PARAM REQ/LABEL\] Requisition/Label Parameters
+,,8989.51,ORPF WARD REQUISITION FOOTER,\[OR PARAM REQ/LABEL\] Requisition/Label Parameters
+,,8989.51,ORPF REQUISITION PRINT DEVICE,\[OR PARAM PRINTS (LOC)\] Print Parameters for Wards/Clinics
+,,8989.51,ORPF REQUISITION SORT FIELD,
+,,,,
+,,8989.51,ORPF PROMPT FOR WORK COPY,\[OR PARAM PRINTS (LOC)\] Print Parameters for Wards/Clinics
+,,8989.51,ORPF WORK COPY HEADER,\[OR PARAM WORK COPY\] Work Copy Parameters
+,,8989.51,ORPF WORK COPY FORMAT,\[OR PARAM WORK COPY\] Work Copy Parameters
+,,8989.51,ORPF WORK COPY FOOTER,\[OR PARAM WORK COPY\] Work Copy Parameters
+,,8989.51,ORPF WORK COPY PRINT DEVICE,\[OR PARAM PRINTS (LOC)\] Print Parameters for Wards/Clinics
+,,8989.51,ORM TASKMAN QUEUE FREQUENCY,
+,,8989.51,ORCDLR URGENCIES,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORCD COMMON LAB MENU INPT,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD PTCARE RESP INPT,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD ACTIVITY INPT,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD PTCARE GENERAL INPT,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD PTCARE NURSING INPT,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD PTCARE SKIN INPT,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD PTCARE HEMODYNAMICS INPT,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD PTCARE TUBES INPT,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD PTCARE OXYGEN INPT,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD COMMON LAB INPT,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD COMMON MED INPT,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD COMMON MED OUTPT,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD CONSULT SERVICES,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWD COMMON CLINIC,for original GUI(16 bit) will be deleted when Tuscaloosa stops use
+,,8989.51,ORWRP HEALTH SUMMARY TYPE LIST,GUI Health Summary Types
+,,8989.51,ORWT TOOLS MENU,GUI Tool Menu Items
+,,8989.51,ORWCH BOUNDS,No user interaction
+,,8989.51,ORWCH WIDTH,No user interaction
+,,8989.51,ORWCH COLUMNS,No user interaction
+,,8989.51,ORWOR CATEGORY SEQUENCE,No user interaction
+,,8989.51,ORWUH WHATSTHIS,Not used / marked for deletion
+,,8989.51,ORWDQ ANI,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ CARD,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ CSLT,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ CT,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ DISPLAY NAME,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ IV RX,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ LAB,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ MAM,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ MRI,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ NM,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ O RX,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ PROC,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ RAD,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ UD RX,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ US,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ VAS,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ XRAY,Gui quick order params/no user access/\[OR PARAM IRM MENU
+,,8989.51,ORWDQ CATEGORY SEQUENCE,No user interaction / \[OR PARAM IRM MENU\]
+,,8989.51,ORWOR WRITE ORDERS LIST,No user interaction / \[OR PARAM IRM MENU\]
+,,8989.51,ORWOR COVER FRTRIEVAL,No user interaction / \[OR PARAM IRM MENU\]
+,,8989.51,ORWOR DISABLE ORDERING,No user interaction / \[OR PARAM IRM MENU\]
+200/125.1,PROBLEM SELECTION LIST,200/125.1,PROBLEM SELECTION LIST,\[GMPL USER LIST\] Preferred Problem Selection List
+,,,,
+Namespace key:,,,,
+ORLP=,TEAM LISTS,ORPF=,FROM 100.99,
+ORB\*,NOTIFICATIONS,ORK\*,ORDER CHECKS,
+LR =,LABORATORY,RA=,IMAGING,
+OR =,ORDER ENTRY,ORQQ=,GUI & LISTMANAGER,
+ORM =,MESSAGING SYSTEM,ORW=,GUI,
+ORCH=,LISTMANAGER TABS,,,

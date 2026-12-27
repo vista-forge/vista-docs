@@ -1,0 +1,6 @@
+"Enter Qtr/Yr: 1 94 Select SUNDAY Date: 10/17/93 (OCT 17, 1993)",col_2,col_3,col_4,col_5,col_6,col_7,col_8
+"OCT 17,1993 - OCT 23,1993",,,,,,,
+| X | M | T | W | | Sun | Mon | Tues | Wed |,R | Thur |,F Fri,| |,S Sat,| |,Total,
+"# Mod. Diets| 505| 505| 612| 606| 503| 594| 583| 4175 Total Diets | 793| 809| 822| 832| 808| 705| 779| 5638 Change Numbers of Modified Diets and Total Diets for that week? Y// Y Sun Mon Tues Wed Thur Fri Sat X M T W R F S Enter string of characters for desired days of week: e.g., MWF Select the Day of Week you wish to change the data on: X Change # of Modified Diets for Sun from 505 to: 505 Change # of Total Diets for Sun from 793 to: 793 OCT 17,1993 - OCT 23,1993 | X | M | T | W | R | F | S | | Sun | Mon | Tues | Wed | Thur | Fri | Sat | Total",,,,,,,
+# Mod. Diets| 505| 505| 612| 606| 503| 594| 583| 4175 Total Diets | 793| 809| 822| 832| 808| 705| 779| 5638,,,,,,,
+Change Numbers of Modified Diets and Total Diets for that week? Y// N,,,,,,,

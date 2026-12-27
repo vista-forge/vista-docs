@@ -1,0 +1,44 @@
+Number,Global Location,Name,Brief Description
+9002313.02,^BPSC(,BPS CLAIMS,Intermediate form of transmissions. Fields are stored in formatted form. Raw packet is also stored. Most fields are in Free Text format to accommodate NCPDP Standard formatting criteria and required field lengths. Fields other than those with decimals in the number correlate directly to the field numbers supplied in the NCPDP Data Dictionary.
+9002313.03,^BPSR(,BPS RESPONSES,This file stores the response information returned by the third-party payer. Most of the fields have 'raw' NCPDP data so it is formatted per the NCPDP specifications.
+9002313.12,"^BPS(9002313.12,",BPS LOG,"This is the ECME log, which is used to store an audit trail of ECME activity. There are currently two types of logs – one for transactions and another for purging."
+9002313.15,"^BPS(9002313.15,",BPS ASLEEP PAYERS,"This file is used to store payers that are asleep or should be ignored because they are asleep. Generally, there should be few or no entries in this file unless there are payers that are asleep."
+9002313.19,"^BPS(9002313.19,",BPS NCPDP PATIENT RELATIONSHIP CODE,Standard NCPDP Patient Relationship data to be used in submitting claims. The file and data should never be locally modified.
+9002313.2,"^BPS(9002313.2,",BPS NCPDP OTHER PAYER AMT PAID QUAL,Static file to store the codes and descriptions for NCPDP field 342-HC (Other Payer Amount Paid Qualifier). These codes are used for secondary electronic claim transmissions to third party payers. No local changes should ever be made to this file.
+9002313.21,"^BPS(9002313.21,",BPS NCPDP PROFESSIONAL SERVICE CODE,"Static file that is used to store the possible NCPDP PROFESSIONAL SERVICE CODE values, which are used for overriding DUR rejects. This file is populated by the installation and should not be edited by sites."
+9002313.22,"^BPS(9002313.22,",BPS NCPDP RESULT OF SERVICE CODE,"Static file used to store the possible NCPDP RESULT OF SERVICE CODE values, which are used for overriding DUR rejects. This file is populated by the installation and should not be edited by sites."
+9002313.23,"^BPS(9002313.23,",BPS NCPDP REASON FOR SERVICE CODE,"Static file that is used to store the possible NCPDP REASON FOR SERVICE CODE values, which are used for overriding DUR rejects. This file is populated by the installation and should not be edited by sites."
+9002313.24,"^BPS(9002313.24,",BPS NCPDP DAW CODE,"Static file used to store NCPDP DAW (Dispense as Written) codes, which are used for prescription electronic claim transmission to third party payers. This file is populated by the installation and should not be edited by sites."
+9002313.25,"^BPS(9002313.25,",BPS NCPDP CLARIFICATION CODES,"This file is used to store the possible NCPDP CLARIFICATION CODE values, which are used for overriding DUR rejects. No local changes should ever be made to this file. The data stored in this file are based on the NCPDP standards and are nationally distributed."
+9002313.26,"^BPS(9002313.26,",BPS NCPDP PRIOR AUTHORIZATION TYPE CODE,"This file comes with standard NCPDP prior authorization data to be used in submitting claims. The file and data should never be locally modified, edited or changed."
+9002313.27,"^BPS(9002313.27,",BPS NCPDP PATIENT RESIDENCE CODE,Standard NCPDP Patient Residence data used in submitting claims. The file and data should never be locally modified.
+9002313.28,"^BPS(9002313.28,",BPS NCPDP PHARMACY SERVICE TYPE,Standard NCPDP Pharmacy Service Type data used in submitting claims. The file and data should never be locally modified.
+9002313.29,"^BPS(9002313.29,",BPS NCPDP DELAY REASON CODE,Standard NCPDP Delay Reason Code data used in submitting claims. The file and data should never be locally modified.
+9002313.31,"^BPS(9002313.31,",BPS CERTIFICATION,This file holds data for development use in certifying software when required by clearinghouses and payers.
+9002313.32,"^BPS(9002313.32,",BPS PAYER RESPONSE OVERRIDES,"This file is used to store Payer Response Overrides. This file should not be populated on production systems, only on test systems."
+9002313.34,"^BPS(9002313.34,",BPS NCPDP PRESCRIBER PLACE OF SERVICE,"This file is used to store the possible NCPDP PRESCRIBER PLACE OF SERVICE CODES, that can be sent with a claim."
+9002313.35,"^BPS(9002313.35,",BPS NCPDP BENEFIT STAGE INDICATOR,"This file is used to store the possible NCPDP BENEFIT STAGE INDICATOR, that can be sent on a claim or returned by the payer."
+9002313.36,"^BPS(9002313.36,",BPS NCPDP LTPAC DISPENSE FREQUENCY,"This file is used to store the possible NCPDP LTPAC DISPENSE FREQUENCY, that can be sent on a claim."
+9002313.37,"^BPS(9002313.37,",BPS NCPDP PATIENT PAY COMPONENT QUALIFIER,"This file is used to store the possible NCPDP PATIENT PAY COMPONENT QUALIFIER, that can be returned by the payer."
+9002313.38,"^BPS(9002313.38,",BPS NCPDP OTHER PAYER PROGRAM TYPE,"This file is used to store the possible NCPDP OTHER PAYER ADJUDICATED PROGRAM TYPE, that can be returned by the payer."
+9002313.39,"^BPS(9002313.39,",BPS NCPDP COMPOUND PROD ID QUALIFIER,
+9002313.4,"^BPS(9002313.4,",BPS NCPDP OTHER PHARMACY ID QUALIFIER,
+9002313.41,"^BPS(9002313.41,",BPS NCPDP OTHER PRESCRIBER ID QUALIFIER,
+9002313.42,"^BPS(9002313.42,",BPS NCPDP INVALID PROVIDER DATA SOURCE,
+9002313.43,"^BPS(9002313.43,",BPS NCPDP OTHER PAYER ID QUALIFIER,
+9002313.44,"^BPS(9002313.44,",BPS NCPDP HELP DESK PHONE NUMBER QUALIFIER,
+9002313.45,"^BPS(9002313.45,",BPS NCPDP MEDICARE PART D COVERAGE CODE,
+9002313.511,"^BPS(9002313.511,",BPS NCPDP OVERRIDE,Contains values for override of specific NCPDP fields.
+9002313.56,"^BPS(9002313.56,",BPS PHARMACIES,"Pharmacy-specific data -- NCPDP #, NPI, default DEA #, etc. One BPS PHARMACY has a list of one or more OUTPATIENT SITES (file 59)"
+9002313.57,^BPSTL(,BPS LOG OF TRANSACTIONS,"This file contains a copy of the BPS Transaction (#9002313.59) record after it completes (reaches 99%) and thus, provides a historical record of all completed transactions."
+9002313.58,"^BPSECX(""S"",",BPS STATISTICS,Statistics; displayed by the BPS STATISTICS SCREEN option.
+9002313.59,^BPST(,BPS TRANSACTION,"This file stores the most recent transactions for an RX/Fill (Billing Request or Reversal) or Patient/Policy (Eligibility Verification). When complete (status 99), a copy of the record is placed in the BPS Log of Transactions file (#9002313.57)."
+9002313.77,"^BPS(9002313.77,",BPS REQUESTS,"This file is used to store data for queued requests before the ECME engine un-queues them during processing. The data stored in this file are used to create a record in BPS TRANSACTION file (#9002313.59) to build a claim request or reversal and send it to the insurer (payer). Generally, there should be few or no entries in this file unless there are stranded claims/reversal or requests that need to be un-stranded by the user."
+9002313.78,"^BPS(9002313.78,",BPS INSURER DATA,"This file is used to store insurers' details data returned by the Integrated Billing package to be used by the ECME engine to build claim requests and reversals and send them to insurers (payers). Generally, there should be few or no entries in this file unless there are stranded claims, reversal or requests that need to be un-stranded by the user."
+9002313.83,"^BPSF(9002313.83,",BPS RESULT CATEGORY,"A list of the possible result categories, as returned by CATEG^BPSOSUC(). This table is overwritten by the installation."
+9002313.89,"^BPSF(9002313.89,",BPS ERROR CODES,Obsolete.
+9002313.91,"^BPSF(9002313.91,",BPS NCPDP FIELD DEFS,The file of NCPDP Data Dictionary fields which are combined into formatted packets. Package installation updates this file.
+9002313.92,"^BPSF(9002313.92,",BPS NCPDP FORMATS,"Entries are commonly referred to as “payer sheets”. These are the formats for sending claims. This file was initially installed as part of the dormant release and updates are sent by the AITC via HL7. Never modify locally, except in cooperation with development."
+9002313.93,"^BPSF(9002313.93,",BPS NCPDP REJECT CODES,"Rejection codes as defined by NCPDP. Never edit this file. Installation overwrites this file, totally."
+9002313.95,"^BPSACR(,",BPS AUTO CLOSE REJECT CODES,"Stores reject codes defined as auto close. Specific criteria, defined in this file, will be used to determine if a claim should automatically be closed upon the pharmacist ignoring a reject on the prescription."
+9002313.99,"^BPS(9002313.99,",BPS SETUP,ECME system parameters. Contains only one entry called MAIN SETUP ENTRY with an IEN of 1.

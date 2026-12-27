@@ -1,0 +1,42 @@
+Elements,Attributes,Content
+category,value,"**PN**, **DS**, **CR**, **CP**, **SR**, **LR**, **C**, **W**, **A**, or **D**"
+clinician \[m\],code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,role,"**A**, **S**, or **C**"
+,dateTime,VA FileMan **date.time**
+,signatureBlock,string
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200) Service/Section
+content,,word-processing text
+documentClass,value,TIU DOCUMENT DEFINITION (#8925.1) Name
+encounter,value,VISIT (#9000010) ien
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+id,value,TIU DOCUMENTS (#8925) ien
+images,value,number
+localTitle,value,TIU DOCUMENT DEFINITION (#8925.1) Name
+loinc,value,LOINC code
+nationalTitle,code,TIU VHA ENTERPRISE STANDARD TITLE (#8926.1) VUID
+,name,TIU VHA ENTERPRISE STANDARD TITLE (#8926.1)
+nationalTitleRole,code,TIU LOINC ROLE (#8926.3) VUID
+,name,TIU LOINC ROLE (#8926.3) Role
+nationalTitleService,code,TIU LOINC SERVICE (#8926.5) VUID
+,name,TIU LOINC SERVICE (#8926.5) Service
+nationalTitleSetting,code,TIU LOINC SETTING (#8926.4) VUID
+,name,TIU LOINC SETTING (#8926.4) Setting
+nationalTitleSubject,code,TIU LOINC SUBJ MATTER DOMN (#8926.2) VUID
+,name,TIU LOINC SUBJECT MATTER DOMAIN (#8926.2)
+nationalTitleType,code,TIU LOINC DOCUMENT TYPE (#8926.6) VUID
+,name,TIU LOINC DOCUMENT TYPE (#8926.6) Doc Type
+parent,value,TIU DOCUMENTS (#8925) ien
+referenceDateTime,value,VA FileMan **date.time**
+status,value,"TIU STATUS (#8925.6) Name, in lowercase"
+subject,value,string
+type,value,"**PN**, **DS**, **CR**, **CP**, **SR**, **LR**, **C**, **W**, **A**, or **D**"

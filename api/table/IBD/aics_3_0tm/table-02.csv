@@ -1,0 +1,19 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7
+File,File,DD,RD,WR,DEL,LAYGO
+<u>Number</u>,<u>Name</u>,<u>Access</u>,<u>Access</u>,<u>Access</u>,<u>Access</u>,<u>Access</u>
+,,,,,,
+357,ENCOUNTER FORM,@,@,@,@,@
+"<span id=""ICDp25"" class=""anchor""></span>357.03",CODING SYSTEM UPDATES,@,@,@,@,@
+357.08,AICS PURGE LOG,@,,@,@,@
+357.09,ENCOUNTER FORM PARAM,@,,,@,@
+357.1,ENCOUNTER FORM BLOCK,@,@,@,@,@
+357.2,SELECTION LIST,@,@,@,@,@
+357.3,SELECTION,@,@,@,@,@
+357.4,SELECTION GROUP,@,@,@,@,@
+357.5,DATA FIELD,@,@,@,@,@
+357.6,PACKAGE INTERFACE,@,@,@,@,@
+357.69,TYPE OF VISIT,@,@,@,@,@
+357.7,FORM LINE,@,@,@,@,@
+357.8,TEXT AREA,@,@,@,@,@
+357.91,MARKING AREA TYPE,@,@,@,@,@
+357.92,PRINT CONDITIONS,@,@,@,@,@

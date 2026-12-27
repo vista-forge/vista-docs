@@ -1,0 +1,66 @@
+Date Range #,Date Fields,List Build,Rule Set Sequence,Finding Rule,Reminder Term Finding,Search Date Range for Finding
+1,BDT,"Sep 01, 2005",Blank,,,"Sep 01, 2005"
+,EDT,"Sep 30, 2005",Blank,,,"Sep 30, 2005"
+,,,,,,
+2,BDT,"Sep 01, 2005",T-2Y,,,"Sep 30, 2003"
+,EDT,"Sep 30, 2005","Blank, same as T or EDT",,,"Sep 30, 2005"
+,,,,,,
+3,BDT,"Sep 01, 2005",BDT-2Y,,,"Sep 01, 2003"
+,EDT,"Sep 30, 2005",T-1Y,,,"Sep 30, 2004"
+,,,,,,
+4,BDT,"Sep 01, 2005",BDT-6M,,,"Mar 01, 2005"
+,EDT,"Sep 30, 2005",BDT,,,"Sep 01, 2005"
+,,,,,,
+5,BDT,"Sep 01, 2005",0 (zero),,,No beginning date
+,EDT,"Sep 30, 2005","Mar 28, 2003",,,"Mar 28, 2003"
+,,,,,,
+6,BDT,"Sep 01, 2005","Apr 09, 2001",,,"Apr 09, 2001"
+,EDT,"Sep 30, 2005","Mar 28, 2003",,,"Mar 28, 2003"
+,,,,,,
+7,BDT,"Sep 01, 2005","Apr 09, 2001",,,"Apr 09, 2001"
+,EDT,"Sep 30, 2005",0 (zero),,,End of day on date the list is built.
+,,,,,,
+8,BDT,"Sep 01, 2005",,T-2Y,,"Sep 30, 2003"
+,EDT,"Sep 30, 2005",,T-1Y,,"Sep 30, 2004"
+,,,,,,
+9,BDT,"Sep 01, 2005",,BDT-2Y,,"Sep 01, 2003"
+,EDT,"Sep 30, 2005",,Blank or T,,"Sep 30, 2005"
+,,,,,,
+10,BDT,"Sep 01, 2005",,BDT-6M,,"Mar 01, 2005"
+,EDT,"Sep 30, 2005",,BDT,,"Sep 01, 2005"
+,,,,,,
+11,BDT,"Sep 01, 2005",,0 (zero),,No beginning date
+,EDT,"Sep 30, 2005",,"Mar 28, 2003",,"Mar 28, 2003"
+,,,,,,
+12,BDT,"Sep 01, 2005",,"Apr 09, 2001",,"Apr 09, 2001"
+,EDT,"Sep 30, 2005",,"Mar 28, 2003",,"Mar 28, 2003"
+,,,,,,
+13,BDT,"Sep 01, 2005",,"Apr 09, 2001",,"Apr 09, 2001"
+,EDT,"Sep 30, 2005",,0 (zero),,End of day on date the list is built.
+,,,,,,
+14,BDT,"Sep 01, 2005",,,T-2Y,"Sep 30, 2003"
+,EDT,"Sep 30, 2005",,,T-1Y,"Sep 30, 2004"
+,,,,,,
+15,BDT,"Sep 01, 2005",,,0 (zero),No beginning date
+,EDT,"Sep 30, 2005",,,BDT,"Sep 30, 2005"
+,,,,,,
+16,BDT,"Sep 01, 2005",,,"Apr 09, 2001","Apr 09, 2001"
+,EDT,"Sep 30, 2005",,,"Mar 28, 2003","Mar 28, 2003"
+,,,,,,
+17,BDT,"Sep 01, 2005",T-2Y,T-1Y,,"Sep 30, 2004"
+,EDT,"Sep 30, 2005",T-1Y,T-6M,,"Mar 28, 2005"
+,,,,,,
+18,BDT,"Sep 01, 2005","Jun 01, 2003",BDT,,"Sep 1, 2005 (BDT > EDT; no finding match will be found)"
+,EDT,"Sep 30, 2005","Jul 25, 2004",T-6M,,"March 30, 2005"
+,,,,,,
+19,BDT,"Sep 01, 2005",T-1Y,BDT-6M,T-1Y,"Sep 30, 2004"
+,EDT,"Sep 30, 2005",T,BDT,T-6M,"Mar 31, 2005"
+,,,,,,
+20,BDT,"Sep 01, 2005","Apr 09, 2001",,T-2Y,"Sep 30, 2003"
+,EDT,"Sep 30, 2005","Feb 28, 2002",,Blank or T,"Sep 30,2005"
+,,,,,,
+21,BDT,"Sep 01, 2005",T-2Y,,T-1Y,"Sep 30, 2004"
+,EDT,"Sep 30, 2005",0 (zero),,T-6M,"Mar 31, 2005"
+,,,,,,
+22,BDT,"Sep 01, 2005",,"Apr 09, 2001","Jun 01, 2003","Jun 01, 2003"
+,EDT,"Sep 30, 2005",,"Feb 28, 2002","Jul 25, 2004","Jul 25, 2004"

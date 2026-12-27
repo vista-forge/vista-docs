@@ -1,0 +1,10 @@
+Parameter,Value,Description
+FROM,U~,Starting location in the index
+DIR,1,"Direction to move through the index: 1 – forward, -1 -- backward"
+KEY,,Name of Security Key the user(s) must hold otherwise screen from selection
+DATE,,"FM Date used for evaluation of Person Class, Termination Date, etc."
+VIZ,,"If 1, allows visitors for selection"
+ALL,,"If 1, asks for all users selectable regardless of termination or DISUSER’d status"
+PDMP,,"If 1, asks for only PDMP Authorized users"
+SIM,,"If 1, asks for a list of similar provider names"
+EXCLDE,1,"If 1, uses OR CPRS USER CLASS EXCLUDE parameter definition value"

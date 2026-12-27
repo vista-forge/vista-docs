@@ -1,0 +1,18 @@
+Seq,Len,DT,OPT,RP/#,Element Name,Comments
+1,10,SI,O,,Set ID - OBX,NV
+2,2,ID,C,,Value Type,See Notes
+3,590,CE,R,,Observation Identifier,See Notes
+4,20,ST,C,,Observation Sub-ID,NV
+5,65536[^1],\*,C,Y[^2],Observation Value,See Notes
+6,60,CE,O,,Units,NV
+7,10,ST,O,,References Range,NV
+8,5,ID,O,Y/5,Abnormal Flags,NV
+9,5,NM,O,,Probability,NV
+10,2,ID,O,Y,Nature of Abnormal Test,NV
+11,1,ID,R,,Observ Result Status,See Notes
+12,26,TS,O,,Date Last Obs Normal Values,NV
+13,20,ST,O,,User Defined Access Checks,NV
+14,26,TS,O,,Date/Time of the Observation,NV
+15,60,CE,O,,Producer's ID,NV
+16,80,XCN,O,,Responsible Observer,NV
+17,60,CE,O,Y,Observation Method,NV

@@ -1,0 +1,10 @@
+**Error Message**,**Cause(s)/Solutions**
+"HP creation failed, error code xxxx",An application error prevented creation of the hanging protocol; record the error code and contact Customer Support.
+HP named xxx could not be read in correctly.,There was a problem processing the specified hanging protocol definition. Do not use the specified hanging protocol until the problem is resolved.
+"Insufficient memory; cannot load all text files, thumbnails and/or key images. Load aborted for case(s) XXX.",Exit and restart VistARad to clear any potential memory issues. Attempt to reload the exam in question. Contact your Imaging Coordinator if the error persists.
+Invalid Request (ListType=xxx),An attempt to compile an exam list failed. The exam list definition in MAG RAD LISTS DEFINITION file (#2006.631) may be corrupted. The exam list definition should be fixed or disabled.
+"Invalid transaction (TX=""\_TXID\_"") requested by MAGJ STUDYDATA RPC call.",Invalid request for key image and/or presentation state data was received on the VistA host; could indicate a database problem with the exam or images in the exam being looked at.
+Modality type xxx not found in the configuration file.,hpconfig.xml does not contain information for the modality associated with the active exam. Verify that modality for the exam in question is being correctly identified and that hpconfig.xml file stored in the VistARad application folder is present and not corrupt.
+"Modality xxx not found. Please contact your system administrator""",The hpconfig.xml file does not contain information for the modality associated with the active exam. Verify that modality for the exam in question is being correctly identified and that hpconfig.xml file stored in the VistARad application folder is present and not corrupt.
+No data supplied for History List update/delete.,The client software performed an invalid request to update the History list.
+No modality in this stack of images,The exam being opened does not contain modality information.

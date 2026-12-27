@@ -1,0 +1,29 @@
+\#,Field Name,Value,Value Status,Description
+1,Segment ID,DOC,HC,Segment identifier
+2,Segment ID,CR1,HC,Segment identifier
+3,Trans code,CR,HC,CR indicates a Cash Receipt document
+4,Trans Number,11A,VAR,Station(3) + Fiscal Year(1) + K + Sequential(5) + 0
+5,Header XDivision,4A,VAR,"VHA = 10, VBA = 20"
+6,IFCAP flag,N,HC,IFCAP update control point
+7,Segment ID,CR2,HC,Segment identifier
+8,Record Year,2N,VAR,Calendar year of receipt deposit
+9,Record Month,2N,VAR,Calendar month of receipt deposit
+10,Record Day,2N,VAR,Calendar day of receipt deposit
+11,Fisc Month,null,HC,
+12,Fisc Year,null,HC,
+13,Beg Budget FY,null,HC,
+14,End Budget FY,null,HC,
+15,Document Type,null,HC,
+16,Document Action,E,HC,E is for original entry document
+17,Acctg Trans Type,null,HC,
+18,Offset Cash Account,null,HC,
+19,Deposit Number,12A,VAR,
+20,Fund,null,HC,
+21,Document Total,15N,VAR,Payment amount (Each payment will generate a separate document)
+22,Billed Fund,null,HC,
+23,Accomplished Year,2N,VAR,Current calendar year
+24,Accomplished Month,2N,VAR,Current calendar month
+25,Accomplished Day,2N,VAR,Current day of current calendar month
+26,Disbursing Office,null,HC,
+27,HDR Ref Trans Code,null,HC,
+28,HDR Ref Trans Number,null,HC,

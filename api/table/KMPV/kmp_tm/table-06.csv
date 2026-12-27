@@ -1,0 +1,11 @@
+Field,Entry
+Task Name:,**KMPVRUN**
+Description:,**Start VSM Collection Drivers**
+Namespace to run task in:,"**Default routine namespace** - usually **3**-letter site acronym (e.g., CTX for Central Texas)"
+Task type:,**RunLegacyTask**
+ExecuteCode:,**D RUN^KMPVRUN**
+Task priority:,**Priority Normal**
+Run task as this user:,**Username** of person setting up task
+Open output file when task is running?,**No**
+Output file:,**Leave blank**
+Reschedule task after system restart?,**Yes**

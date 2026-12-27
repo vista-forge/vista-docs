@@ -1,0 +1,12 @@
+Prompt/User Response,Discussion
+Film Type Entry/Edit,
+Select FILM SIZES: 10X12 Are you adding '10X12' as a new FILM SIZES (the 46TH)? Y (Yes) FILM: 10X12// <RET>,Enter ?? if you want a list of film sizes already entered at your site. The entry should be 3-30 characters in length.
+IS THIS A 'CINE' FILM SIZE?: NO,"If this field contains a YES, it indicates that this is cine film. Cine film is treated differently in compiling the AMIS reports and the Film Usage Report."
+FLUORO ONLY?: <RET>,"If this field contains a YES, it indicates that this film is used for fluoro. Exams where this film size is entered are assumed to be fluoro not requiring the use of films. Leaving this field blank is the same as answering No."
+INACTIVATION DATE: <RET>,"If this film size entry should no longer be needed, enter a date here to inactivate it. That will remove it from the user selections. If the film type is active, there should be no entry in this field."
+WASTED FILM?: <RET>,"Bypass this field, as shown here, if this film size is NOT a wasted type. If this field contains a YES, it indicates that the film will be considered a wasted film type and will be excluded from the ""Film Usage Report"". Instead, it will be included on the ""Wasted Film Report"". If a film size is already associated with a wasted film size, the former cannot also be set to a wasted film size by answering ""YES"" at this prompt. Let's enter a wasted film for the 10X12."
+Select FILM SIZES: W-10X12,
+Are you adding 'W-10X12' as a new FILM SIZES (the 46TH)? Y (Yes) FILM: W-10X12// <RET>,"We suggest you distinguish all wasted film in the same way, such as using ""W-"" before the name of its counterpart."
+IS THIS A 'CINE' FILM SIZE?: NO FLUORO ONLY?: <RET> INACTIVATION DATE: <RET>,
+WASTED FILM?: Y YES ANALOGOUS UNWASTED FILM SIZE: 10X12,"Entering ""10X12"" here means that when a technician enters ""W-10X12"" on a case, it is the ""10X12"" size that has been wasted. Enter the corresponding film."
+Select FILM SIZES: <RET>,"When you exit this option, something similar to the following is displayed:"

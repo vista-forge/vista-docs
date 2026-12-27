@@ -1,0 +1,12 @@
+FA1,Send a Single FA Document
+FA2,Batch Send FA Documents (by CMR)
+FA3,Batch Send FA Documents (by Station)
+FB,Better An Equipment Record (FB Document)
+FC,Acquisition Data Edit (FC Document)
+FD,Disposition an Asset (FD Document)
+FR,Financial Data Edit (FR Document)
+V1,FAP Validity Check for A Single Item (FA Document)
+V2,FAP Validity Check by CMR (FA Documents)
+V3,FAP Validity Check by Station n (FA Documents)
+AV,Adjustment Voucher Entry
+,Recalculate FAP Balances

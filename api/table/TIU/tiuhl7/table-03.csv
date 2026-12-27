@@ -1,0 +1,19 @@
+col_1,col_2
+**Interface ID**,HL7 Generic Interface with TIU - rev
+**Organization**,HDS
+**HL7 Version**,2.4
+**Spec Version**,.0
+**Application Role**,Sender
+**Conformance Type**,Strict
+**Encodings**,ER7
+**Event Description**,Original document notification and content
+**Message Type**,MDM
+**Event Type**,T02
+**Order Control Code**,
+**Message Structure**,"MSH,EVN,PID,PV1,TXA,{OBX}"
+**Structure Type**,MDM_T02
+**Accept Ack**,NE
+**Application Ack**,AL
+**Ack Mode**,Deferred
+**Static Profile ID **,{ConfSig(1) HDS(1) 2.4(7) static-profile(1) MDM(23) T02(226) null(0) MDM_T02(51) .0(1) Sender(1)}
+**Dynamic Profile ID **,{ConfSig(1) HDS(1) 2.4(7) dynamic-profile(2) AccNE_AppAL(2) defer_mode_ack(1)}

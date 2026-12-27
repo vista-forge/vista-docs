@@ -1,0 +1,10 @@
+**DEFAULT LOCATION**,Can also be set by day of week.
+REVIEW SCREEN SORT FIELD,Not used.
+**REVIEW SCREEN SORT ORDER**,"Ascending or descending, by date."
+DISPLAY MENUS,Not used.
+PATIENT SELECTION PREFERENCE,Not used.
+ASK ‘Save changes?’ AFTER EDIT,Not used.
+**ASK SUBJECT FOR PROGRESS NOTES**,"When entering a new progress note, should the edit box for entering a subject be displayed to the user?"
+**NUMBER OF NOTES ON REV SCREEN**,"If the parameter ORCH CONTEXT NOTES does not contain a value for Occurrence Limit, as described above, this value will be used."
+SUPPRESS REVIEW NOTES PROMPT,Not used.
+Select DAY OF WEEK,Not used.

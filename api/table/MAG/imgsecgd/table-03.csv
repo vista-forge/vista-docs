@@ -1,0 +1,22 @@
+**Capture-related Security Keys**,col_2
+MAG CAPTURE,"Allow capture of images without an associated specialty (e.g., 'NONE' on the Imaging Capture configuration window)."
+MAG NOTE EFILE,User can electronically file notes without an electronic signature from the Imaging Capture workstation.
+MAGCAP ADMIN,Allow capture of images associated with the ‘Admin Document’ specialty.
+MAGCAP CP,Allow capture of Clinical Procedure images.
+MAGCAP LAB,User can capture Laboratory images from the Imaging Capture workstation.
+MAGCAP MED C,User can capture Cardiology images from the Imaging Capture workstation.
+MAGCAP MED G,User can capture GI images from the Imaging Capture workstation.
+MAGCAP MED GEN,User can capture Generic Medicine images from the Imaging Capture workstation.
+MAGCAP MED H,User can capture Hematology images from the Imaging Capture workstation.
+MAGCAP MED HI,User can capture Internal Medicine / Hematology images from the Imaging Capture workstation.
+MAGCAP MED I,User can capture Internal Medicine images from the Imaging Capture workstation.
+MAGCAP MED N,User can capture Neurology images from the Imaging Capture workstation.
+MAGCAP MED P,User can capture Pulmonary / Endoscopy images from the Imaging Capture workstation.
+MAGCAP MED PF,User can capture Pulmonary Function Test images from the Imaging Capture workstation.
+MAGCAP MED R,User can capture Rheumatology images from the Imaging Capture workstation.
+MAGCAP MED Z,User can capture Consult images from the Imaging Capture workstation.
+MAGCAP PHOTOID,User can capture Photo ID images from the Imaging Capture workstation.
+MAGCAP RAD,User can capture Radiology images from the Imaging Capture workstation.
+MAGCAP SUR,User can capture Surgery images from the Imaging Capture workstation.
+MAGCAP TIU,User can capture TIU images from the Imaging Capture workstation.
+MAGCAP TRC,"A user with this key can capture images associated with a ""TeleReader Consult"" from the Imaging Capture workstation."

@@ -1,0 +1,27 @@
+Term or Acronym,Description
+V,
+VA,See Veterans Affairs
+VA/DoD Information Repository (VADIR),"The VADIR database was established to support a One VA/DoD data-sharing initiative in order to consolidate data transfers between DoD and VA. The DoD Defense Manpower Data Center (DMDC) stage shared data as defined in a Memorandum of Understanding (MOU), and transmits data to VADIR. The VADIR data are used to assist in determining Veteran benefits. (Note: Health data is not collected in VADIR.)"
+VACO,See Veterans Affairs Central Office
+VADIR,See VA/DoD Information Repository
+VALU,Veteran's Affairs Learning University
+VAMC,Acronym for Veterans Affairs Medical Center
+VBA,Veterans Benefits Administration
+Veteran Tracking Application (VTA),"A VA version of the Joint Patient Tracking Application which provides clinicians access to medical records on combat wounded soldiers throughout the continuum of care, from the battlefield to a VA hospital."
+Veteran Tracking Application (VTA) data extract,This extract includes the following read-only data: Patient Last Name Patient First Name Social Security Number ICD-9 Codes (used by DoD in their case definition algorithm) Subjective Objective Assessment and Plan (SOAP) Note Keywords (used by DoD in their case definition algorithm) Patient Address Line1 Patient Address Line2 Patient City Patient State Patient Zip/Postal Code Patient Phone (primary) Patient email address
+Veterans Affairs Central Office (VACO),"The VA “headquarters” offices, located in Washington DC, which oversees field operations throughout the VA."
+"Veterans Affairs, Department of (VA)","The VA mission is to serve America's Veterans and their families with dignity and compassion and to be their principal advocate in ensuring that they receive medical care, benefits, social support, and lasting memorials promoting the health, welfare, and dignity of all Veterans in recognition of their service to this Nation. VA is the second largest Federal department and has over 278,000 employees. Among the many professions represented in the vast VA workforce are physicians, nurses, counselors, statisticians, architects, computer specialists, and attorneys. As advocates for Veterans and their families, the VA community is committed to providing the very best services with an attitude of caring and courtesy."
+Veterans Affairs Learning University (VALU),VALU supports all employee learning and performance improvement across VA.
+Veterans Benefits Administration (VBA),"VBA, in partnership with the Veterans Health Administration and the National Cemetery Administration, provides benefits and services to the Veterans and their families in a responsive, timely and compassionate manner in recognition of their service to the Nation."
+Veterans Health Administration (VHA),"VHA administers the United States Veterans Healthcare System, whose mission is to serve the needs of America’s Veterans by providing primary care, specialized care, and related medical and social support services."
+Veterans Health Information Systems and Technology Architecture (VistA),"VistA is a comprehensive, integrated health care information system composed of numerous software modules. See http://www.va.gov/VistA_monograph/docs/2008VistAHealtheVet_Monograph.pdf and http://www.virec.research.va.gov/DataSourcesName/VISTA/VISTA.htm."
+Veterans Integrated Service Network (VISN),"VHA organizes its local facilities into networks called VISNS (VA Integrated Service Networks). At the VISN level, VistA data from multiple local facilities may be combined into a data warehouse."
+VHA,See Veterans Health Administration
+VHA Support Service Center (VSSC),"The VHA Support Service Center (VSSC) was established in 1996 as an information and technical support arm for VHA healthcare operations. The VSSC delivers information, tools and technical and analytical services to support the management of field operations. The VSSC reports to the ADUSH/OM and is governed by an Advisory Board that sets organizational goals and priorities. The VSSC is structured as a decentralized, virtual organization that is customer driven and outcome oriented. The VSSC organization includes Network Services (Capital Assets, Planning and Data Analysis and Veteran Service and Advocacy), Information Management and Analysis."
+VISN,See Veterans Integrated Service Network
+VistA,See Veterans Health Information Systems and Technology Architecture
+VRAD,VA/DOD Reporting and Analysis Data Mart
+VSSC,See VHA Support Service Center
+VTA,Veteran Tracking Application
+BACK,to Glossary Contents
+,

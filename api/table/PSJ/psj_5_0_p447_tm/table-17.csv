@@ -1,0 +1,21 @@
+PSJSYSW,"IEN of an entry in the INPATIENT WARD PARAMETERS file (#59.6), defined by the ward on which the selected patient is found to reside, or by the ward on which the patient was last found to reside if the patient is not currently admitted to the medical center."
+PSJSYSW0,"The record (zero node) from the INPATIENT Ward Parameters file (#59.6), as determined by the PSJSYSW variable. This is another set of characteristics that define what the user can and cannot do with regards to the Inpatient Medications package, determined by the ward on which the selected patient is found to reside, or last found to reside. These parameters are set by an Inpatient Supervisor or ADPAC. A list of these characteristics can be obtained by printing the DD for the INPATIENT Ward Parameters file (#59.6)."
+PSJSYSL,"Defines how the package should act in regards to Unit Dose labels when the user takes actions on Unit Dose orders. 1st piece = 0 if labels are not to be created 1 if the first label is to be created when the order is entered or completed, but not on verification 2 if the label is to be created when the order is entered and when the order is verified 3 if the first label is not to be created until the order is verified If the setting for the first piece is 1 or 2, labels will be created when a non-verified Unit Dose order is edited. If the setting of the 1st piece is greater than 0, a label will be created on all actions taken on the order after it is verified. If the setting for the 1st piece is 0, the 2nd and 3rd pieces will be NULL. 2nd piece = device name (ION) to which labels are to be printed - can be NULL, in which case labels will be created but not printed 3rd piece = device (IO) to which labels are to be printed - will be NULL if 2nd piece is NULL PSJSYSL is defined when the user first enters an option but is redefined each time a patient is selected to reflect the settings in the INPATIENT Ward Parameters file (#59.6) for the ward on which the patient currently resides."
+PSGP,The IEN of the selected patient - the pointer to the Patient file (#2).
+PSGP(0),The zero node of the entry in the Patient file (#2) of the selected patient.
+PSJPAD,"The date of the selected patient’s current or last admission, in the form of internal^external."
+PSJPBID,"The short form of the selected patient’s identifier, as provided by the PIMS package."
+PSJPDD,"The date of the selected patient’s last discharge, in the form of internal^external. Will be NULL if the patient is currently admitted."
+PSJPDOB,"The date of the selected patient’s birth, in the form of internal^external."
+PSJPDX,The short diagnosis of the selected patient’s current or last admission.
+PSJPHT,"The selected patient’s height, in centimeters."
+PSJPRB,The selected patient’s current or last room-bed.
+PSJPSEX,"The selected patient’s sex, in the form of internal^external."
+PSJPSSN,The selected patient’s social security number.
+PSJPPID,"The selected patient’s identifier, as provided by the PIMS package."
+PSJPTD,"The date of the last transfer of the current or last admission for the selected patient, in the form of internal^external."
+PSJPTS,The selected patient’s current or last treating specialty.
+PSJPTSP,The selected patient’s current or last treating specialty provider.
+PSJPWD,The selected patient’s current or last ward. This is a pointer to the WARD LOCATION file (#42).
+PSJPWDN,The name of the selected patient’s current or last ward.
+PSJPWT,"The selected patient’s weight, in kilograms."

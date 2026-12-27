@@ -1,0 +1,18 @@
+Term or Acronym,Description
+A,
+AAC,See Corporate Data Center Operations.
+Access Code,"With each sign-on to VistA, the user must enter two codes to be recognized and allowed to proceed: the Access Code and Verify Code. The Access Code is assigned by IRM Service and is used by the computer to recognize the user. Each user has a unique access code. The only way this code can be changed is for the IRM Service to edit it. When the code is established by IRM, it is encrypted; that is, it is “scrambled” according to a cipher. The code is stored in the computer only in this encrypted form. Thus, even if the access code is viewed, the viewer cannot determine what the user actually types to tell the computer this code. See also Verify Code."
+Acquired Immunodeficiency Syndrome (AIDS),AIDS is a disease of the human immune system caused by the human immunodeficiency virus (HIV). This condition progressively reduces the effectiveness of the immune system and leaves individuals susceptible to opportunistic infections and tumors.
+ADPAC,See Automated Data Processing Application Coordinator.
+AIDS,See Acquired Immunodeficiency Syndrome.
+AIDS-defining Opportunistic Infection (AIDS-OI),Those illnesses said to be AIDS defining. “Opportunistic infections” are infections that take advantage of a weakened immune system.
+AIDS-OI,Acronym for AIDS-defining Opportunistic Infection
+AITC,See Austin Information Technology Center
+AMIS,See Automated Management Information System
+Antiretroviral (medications),"Medications for the treatment of infection by retroviruses, primarily HIV. See also Highly Active Antiretroviral Therapy."
+ARV,See Antiretroviral (medications).
+Austin Automation Center (AAC),See Corporate Data Center Operations
+Austin Information Technology Center (AITC),"AITC is a recognized, award-winning Federal data center within the Department of Veterans Affairs (VA). It provides a full complement of cost-efficient e-government solutions to support the information technology (IT) needs of customers within the Federal sector. AITC has also implemented a program of enterprise “best practice” initiatives with major vendor partners that ensures customers receive enhanced, value-added IT services through the implementation of new technologies at competitive costs."
+Automated Data Processing Application Coordinator (ADPAC),"The ADPAC is the person responsible for planning and implementing new work methods and technology for employees throughout a medical center. ADPACs train employees and assist users when they run into difficulties, and needs to know how all components of the system work. ADPACs maintain open communication with their supervisors and Service Chiefs, as well as their counterparts in Fiscal and Acquisitions and Materiel Management (A&MM), or Information Resource Management (IRM)."
+Automated Management Information System (AMIS),"The VHA Decision Support System (DSS) is a national automated management information system based on commercial software to integrate data from clinical and financial systems for both inpatient and outpatient care. The commercial software is utilized with interfaces developed to transport data into the system from the Veterans Health Information Systems and Technology Architecture (VistA), the National Patient Care Database (NPCD), the Patient Treatment File (PTF), and various VA financial information systems. The VHA began implementation of DSS in 1994. Full implementation was completed in 1999 and DSS is now used throughout the VA healthcare system."
+BACK,to Glossary Contents

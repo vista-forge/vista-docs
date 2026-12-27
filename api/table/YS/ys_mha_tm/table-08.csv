@@ -1,0 +1,10 @@
+EVN Field Name,Seq,DT,Len,Opt,Rep,Fixed Value,Code Tbl,Example Value,Implementation Notes
+Event Type Code,1,ID,3,NS,,,,,
+Recorded Date/Time,2,TS,26,R,False,,,,
+Time,1,DTM,24,R,,,,20170328134602-0500,YYYYMMDD[HHMM [SS]][+-ZZZZ]
+Degree of Precision,2,ID,0,NS,,,,,
+Date/Time Planned Event,3,TS,26,NS,,,,,
+Event Reason Code,4,IS,3,NS,,,,,
+Operator ID,5,XCN,2930,NS,,,,,
+Event Occurred,6,TS,26,NS,,,,,
+Event Facility,7,HD,241,NS,,,,,

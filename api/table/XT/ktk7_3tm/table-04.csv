@@ -1,0 +1,11 @@
+Field,X-ref ID,Description
+STATUS,#10,"This TRIGGER sets the WHO CHANGED field to the user number any time the status is changed from ""Verified Duplicate"" to any other value. The conditional logic on this TRIGGER was modified using ^%GEDIT to prevent firing during a RE-INDEX."
+,,
+MERGE DIRECTION,"""ALK2""","This cross-reference kills the existing ""ALK"" cross-reference for this entry and resets it to be in order ""from"" ""to"". See the ""ALK"" cross-reference on the STATUS field for more information."
+,,
+MERGE DIRECTION,"""AFR""","The ""AFR"" cross-reference is used by the INPUT TRANSFORMS on the .01 and .02 field to prevent entering a file entry that has already been merged away."
+,,
+MERGE DIRECTION,"""ATO""","The ""AFR"" cross-reference is used by the INPUT TRANSFORMS on the .01 and .02 field to prevent entering a file entry that has already been merged into."
+,,
+MERGE STATUS,"""AFR""","This cross-reference is permanent and exists for all merged entries. It indicates which file entry was the ""from"" entry. It is used by the INPUT TRANSFORMS on the .01 and .02 fields to prevent entering a file entry that has already been merged away. The form of this cross-reference, using File #2 as an example, is: ^VA(15,""AFR"",""DPT("",fe#,DA)="""" fe# is the ""from"" file entry. Note that the kill side of this cross-reference kills all possible combinations because deleting an entry in this file using ^DIK results in the MERGE DIRECTION field being NULL when this cross-reference is fired."
+,,

@@ -1,0 +1,21 @@
+ENEQPMP1,Controls display of PM schedules from both the Equipment Inv. and
+,Equipment Category files. Calls ENEQPMP3 for actual display generation.
+,Processes edits of Equipment Category file (line DTE). Allows user to assign a
+,new PM schedule to all existing equipment records in the subject Equipment
+,"Category via a call to PMSE3^ENEQPMP in line DTE5 (c.f., description of"
+,routine ENEQPMP). Line SKPCK is called by input transform of SKIP
+,MONTHS subfield of RESPONSIBLE SHOP field of both the Equipment
+,Category and the Equipment Inv. files.
+ENEQPMP2,"Controls entry, edit and printing of PM Procedures (File 6914.2)."
+ENEQPMP3,Displays PM schedule in screen-like format. Calls ENLIB1 for date
+,conversion. Expects values (escape sequences) for high and low intensity
+,"display (ENHI and ENLO, respectively)."
+ENEQPMR,Main driver for reporting (posting) completed PM inspections. Calls
+,"ENEQPMR1, ENEQPMR2 and ENEQPMR4."
+ENEQPMR1,Processes manual close-out of PM worklists. Asks user about automatic
+,"deletion of PM work orders after posting, unless the appropriate ENG INIT"
+,"PARAMETER has been set (c.f., Site Configurable Files and Fields). The"
+,"initial work order is selected via a call to routine DIC with variable DIC(""S"")"
+,"set to screen out all but PM work orders. Subsequently, work orders may be"
+,selected by entering the sequential portion only (for ease of use). Close out is
+,performed using template ENPMCLOSE.

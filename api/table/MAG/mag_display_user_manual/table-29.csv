@@ -1,0 +1,10 @@
+col_1,"Shows the internal information stored in the IMAGE file (#2005) for the Internal Entry Number (IEN) displayed in the edit box. When the window is opened, the selected Image's IEN is displayed. The IEN can be changed which gives you the option of viewing information for any Image. If the edit box is empty, then clicking the ^MAG(2005 button will display the information for the last Image entry in the IMAGE file (#2005)."
+,The IEN of the currently selected image.
+,Next: Loads the Next Image IEN in to the edit field and displays its Global List.
+,Previous: Loads the previous IEN values
+,Loads the Group IEN for the current IEN being displayed.
+,Displays internal information used by the application.
+,Displays the associated TXT file in the memo area
+,Displays the Image Information in the memo area
+,Displays all of the fields for the IEN.
+,Displays any flags that have been set for the IEN.

@@ -1,0 +1,21 @@
+Action Code,Description
+n,"Read message ""n,"" where ""n"" is a sequence number in this basket or an internal message ID of any message on the system."
+".n .n-m,a,c-d .*","Select one, many, or all messages in a list for subsequent group action (message number is preceded by a decimal point)."
+".-n .-n-m,a,c-d .-*","Deselect one, many, or all messages in a list for subsequent group action (message number is preceded by a decimal point and then a hyphen)."
+C,"Change this mail basket's name (except for the ""IN"" and ""WASTE"" baskets)."
+CD,Display a summary or detailed list of messages (Toggle).
+D,Delete messages from this basket.
+F,Forward messages from this basket.
+FI,Filter messages in this basket.
+H,Print messages without a header.
+L,"Make messages ""new"" at a later date and time."
+N,List all new messages in this basket.
+NT,"Make messages ""new"" or ""not new"" (Toggle)"
+O,Select or Deselect messages that were previously grouped (Toggle).
+P,Print messages with a header.
+Q,Query (Search for) messages in this basket.
+R,"Resequence the order of messages in this basket (remove the ""gaps"")."
+S,Save messages to another basket.
+T,Terminate messages from this basket.
+X,"Toggle the transmit priority in remote message queues (POSTMASTER only, Toggle)."
+Z,Zoom In or Out on messages that were previously grouped (Toggle).

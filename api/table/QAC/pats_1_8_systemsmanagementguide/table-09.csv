@@ -1,0 +1,11 @@
+**Project**,**Description**
+etc,"Base project containing master build scripts, runtime libraries, development libraries, deployment descriptors and configuration files"
+patscommon,"PATS domain object archive and generic utilities, depends on etc"
+patsdao,"PATS data access object archive, depends on patscommon"
+patsejb,"PATS ejb and notification archive, depends on patsdao"
+patsreport,"PATS reporting archive, depends on etc"
+patsdelegate,"PATS delegate archive, depends on patsejb"
+patsweb,"PATS web user interface archive and PAD servlet, depends on patsejb and patsreport"
+patstest,"PATS cactus tests, depends on patsdelegate"
+patstestclient,"Junit helper classes for running cactus tests from a remote client, depends on patstest"
+patsreporttest,"Junit tests for PATS reporting, depends on patsreport"

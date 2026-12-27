@@ -1,0 +1,13 @@
+Enter:,Choices presented:
+Date/Time (12-17-1992@02:00:00),Procedures performed on that date and time.
+Date (12-17-1992),Procedures performed on the date entered.
+Name (or part) (Vet or Veteran),Records for patients with names beginning with the entered characters.
+Last Initial and last 4 digits of the SSN,Record for particular patient
+? or ??,Records on file for the department.
+Space Bar,Last record viewed.
+D,Records which have Draft status.
+PD,Records which have Problem Draft status.
+RNV,Records which have been released not verified.
+ROV,Records which have been released off-line verified.
+RV,Records which have been released verified.
+S,Records which have been superseded.

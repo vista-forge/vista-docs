@@ -1,0 +1,38 @@
+A,LEN,DT,R/O,RP/#,TBL#,VistA Element Name
+1,4,SI,R,,,SET ID - PATIENT ID (always 1) (Passed but not used by MPI)
+2,60,ST,,,,REMARKS (Passed but not used by MPI)
+3,20,ST,,,,PLACE OF BIRTH [CITY] (Use the one passed in the PID segment—Passed but not used by MPI)
+4,2,ST,,,,PLACE OF BIRTH [STATE] (Use the one passed in the PID segment—Passed but not used by MPI)
+5,2,ID,,,,CURRENT MEANS TEST STATUS (Passed but not used by MPI)
+6,35,ST,,,,FATHER'S NAME (Passed but not used by MPI)
+7,35,ST,,,,MOTHER'S NAME (Passed but not used by MPI)
+8,1,ID,,,,RATED INCOMPETENT? (Passed but not used by MPI)
+9,19,TS,,,,DATE OF DEATH (use the one in the PID segment)
+10,48,PN,,,,COLLATERAL SPONSOR'S NAME (Passed but not used by MPI)
+11,1,ID,,,,Active Health Insurance? (Passed but not used by MPI) NOTE: This field comes from the Patient file (#2) looking at the values of a number of fields.
+12,1,ID,,,,ELIGIBLE FOR MEDICAID? (Passed but not used by MPI)
+13,19,TS,,,,DATE MEDICAID LAST ASKED (Passed but not used by MPI)
+14,1,ID,,,,"RACE (use the one in the PID segment—Passed but not used by MPI) NOTE: RACE is the old field, and not the RACE INFORMATION multiple."
+15,3,ID,,,,RELIGIOUS PREFERENCE (Passed but not used by MPI)
+16,1,ID,,,,Homeless Indicator (Passed but not used by MPI) name has been removed. NOTE: This is a computed field derived from VISTA Social Work package.
+17,1,ST,,,,POW STATUS INDICATED?
+18,2,ID,,,,TYPE OF INSURANCE (Passed but not used by MPI) NOTE: Derived from the MAJOR CATEGORY field (#.03) in the TYPE OF PLAN file (#355.1).
+19,1,ID,,,VA14,MEDICATION COPAYMENT EXEMPTION (Passed but not used by MPI) NOTE: This is a computed field derived from VISTA Integrated Billing package.
+20,22,CE,,,,POW CONFINEMENT LOCATION (Passed but not used by MPI)
+21,30,ST,,,,PRIMARY CARE TEAM NOTE: Derived from the NAME field (#.01) in the TEAM file (#404.51).
+22,3,IS,,,,"GI INSURANCE POLICY? (passed but not used by MPI) – Yes, No"
+23,10,NM,,,,AMOUNT OF GI INSURANCE (passed but not used by MPI)
+24,8,DT,,,,MOST RECENT DATE OF CARE (passed but not used by MPI)
+25,10,ST,,,,MOST RECENT LOCATION OF CARE (passed but not used by MPI)
+26,8,DT,,,,2ND MOST RECENT DATE OF CARE (passed but not used by MPI)
+27,10,ST,,,,2ND MOST RECENT LOCATION OF CARE (passed but not used by MPI)
+28,8,DT,,,,DATE RULED INCOMPETENT (CIVIL) (passed but not used by MPI)
+29,8,DT,,,,DATE RULED INCOMPETENT (VA) (passed but not used by MPI)
+30,3,ID,,,,SPINAL CORD INJURY (passed but not used by MPI)
+31,3,ST,,,,SOURCE OF NOTIFICIATION (passed but not used by MPI) [1:INPATIENT AT VAMC 2:NON-VA MEDICAL FACILITY 3:DEATH CERTIFICATE ON FILE 4:VBA 5:VA INSURANCE 6:SSA 7:NCA 8:NEXT OF KIN/FAMILY/FRIEND 9:OTHER]
+32,8,DT,,,,DATE OF DEATH LAST UPDATED (passed but not used by MPI)
+33,3,IS,,,VA048,FILIPINO VETERAN PROOF (passed but not used by MPI)
+34,1,ST,,,,Pseudo SSN Reason – 'R' FOR REFUSED TO PROVIDE 'S' FOR SSN UNKNOWN/FOLLOW-UP REQUIRED 'N' FOR NO SSN ASSIGNED
+35,15,ID,,,VA018,AGENCY/ALLIED COUNTRY (passed but not used by MPI)
+36-39,,,,,,NOT DEFINED
+40,1,IS,,R,,Emergency Response Indicator (Passed by not used by MPI) [K: Hurricane Katrina

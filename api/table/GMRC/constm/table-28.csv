@@ -1,0 +1,12 @@
+[SEQ](#_Toc144362940),[LEN](#_Toc144362940),[DT](#_Toc144362940),[R/O](#_Toc144362940),[TBL#](#_Toc144362940),[Element Name](#_Toc144362940),[VistA Description](#_Toc144362940)
+[1](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[O](#_Toc144362940),[0283](#_Toc144362940),[Referral Status](#_Toc144362940),[CA^CANCELLED DC^DISCONTINUED](#_Toc144362940)
+[2](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[O](#_Toc144362940),[0280](#_Toc144362940),[Referral Priority](#_Toc144362940),"[From File 123, Field 5 (Urgency). Values are: 1 WEEK, NEXT AVAILABLE, ROUTINE, STAT, TODAY, TOMORROW AM, WITHIN 1 MONTH, WITHIN 1 WEEK, WITHIN 24 HOURS, WITHIN 72 HOURS](#_Toc144362940)"
+[3](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[O](#_Toc144362940),,[Referral Type](#_Toc144362940),"[Service IEN^Service Name^^Template IEN ^Template Name Service IEN is pointer to File 123.5, Template IEN is pointer to File 8927.](#_Toc144362940)"
+[4](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[NS](#_Toc144362940),,[Referral Disposition](#_Toc144362940),[Not used.](#_Toc144362940)
+[5](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[O](#_Toc144362940),[0284](#_Toc144362940),[Referral Category](#_Toc144362940),"[I for Inpatient, O for Outpatient based on File 123, field 14 (Service Rendered as In or Out). This could be different than the PV1.1 current patient status.](#_Toc144362940)"
+[6](#_Toc144362940),[30](#_Toc144362940),[EI](#_Toc144362940),[R](#_Toc144362940),,[Originating Referral Identifier](#_Toc144362940),[IEN to File 123](#_Toc144362940)
+[7](#_Toc144362940),[26](#_Toc144362940),[TS](#_Toc144362940),[O](#_Toc144362940),,[Effective Date](#_Toc144362940),"[Referral Date of Request from File 123, field .01](#_Toc144362940)"
+[8](#_Toc144362940),[26](#_Toc144362940),[TS](#_Toc144362940),[NS](#_Toc144362940),,[Expiration Date](#_Toc144362940),[Not used](#_Toc144362940)
+[9](#_Toc144362940),[26](#_Toc144362940),[TS](#_Toc144362940),[NS](#_Toc144362940),,[Process Date](#_Toc144362940),[Not used](#_Toc144362940)
+[10](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[NS](#_Toc144362940),,[Referral Reason](#_Toc144362940),[Not used](#_Toc144362940)
+[11](#_Toc144362940),[30](#_Toc144362940),[EI](#_Toc144362940),[NS](#_Toc144362940),,[External Referral Identifier](#_Toc144362940),[Not used](#_Toc144362940)

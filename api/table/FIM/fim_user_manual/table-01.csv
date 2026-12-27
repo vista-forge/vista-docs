@@ -1,0 +1,35 @@
+col_1,col_2
+AAC,Austin Automation Center
+ADPAC,Automated Data Processing Application Coordinator
+API Interface,Application Program Interface
+CARF,Commission on the Accreditation of Rehabilitative Facilities
+CPRS,Computerized Patient Record System
+DBA,"Database Administrator, oversees package development with respect to DHCP/VistA Standards and Conventions (SAC) such as namespacing. Also, this term refers to the Database Administration function and staff."
+DBIA,"Database Integration Agreement, a formal understanding between two or more DHCP packages, which describes how data is shared or how packages interact. The DBA maintains a list of DBIAs."
+DBIC,"Database Integration Committee. Within the purview of the DBA, the committee maintains a list of DBIC approved callable entry points and publishes the list on FORUM for reference by application programmers and verifiers."
+DSCC,Documentation Standards and Conventions Committee. Package documentation is reviewed in terms of standards set by this committee.
+DUZ,A local variable holding the user number that identifies the signed-on user.
+DUZ(0),A local variable that holds the File Manager Access Code of the signed-on user.
+E3R,Electronic Error and Enhancement Report
+FIM,Functional Independence Measure
+FOIA,"The Freedom Of Information Act. Under the provisions of this public law, software developed within the VA is made available to other institutions, or the general public, at a nominal cost."
+FSOD,Functional Status and Outcomes Database
+GUI,Graphic User Interface
+HINQ,Hospital INQuiry. A system that permits medical centers to query the Veterans Benefits Administration systems via the VADATS network.
+HIS,Hospital Information Systems
+HL7,Health Level 7
+ICD,International Classification of Diseases
+IDCU,The Integrated Data Communications Utility which is a wide area network used by VA for transmitting data between VA sites.
+IFCAP,"Integrated Funds Distribution, Control Point Activity, Accounting, and Procurement"
+IHS,Indian Health Service
+IHS,Integrated Hospital System
+JCAHO,Joint Commission on the Accreditation of Health Care Organizations
+M (or MUMPS),Massachusetts University Multiple Programming System
+PCE,Patient Care Encounter
+PM&R,Physical Medicine and Rehab
+RPC,Remote Procedure Call
+SRS,Software Requirement Specifications
+TIU,Text Integration Utilities
+VA,"The Department of Veterans Affairs, formerly called the Veterans Administration."
+VistA,Veterans Health Information System and Technology Architecture
+WPB,West Palm Beach VA Medical Center

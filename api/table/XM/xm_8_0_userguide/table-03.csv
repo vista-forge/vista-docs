@@ -1,0 +1,18 @@
+**Action Code**,**Description**
+**B**,Backup—Back up to review the message you were just editing before you send it.
+**C**,"Confidential Toggle—Toggle whether or not a message can only be read by the designated recipient and *not* their surrogate(s), depending on the current setting."
+**D**,"Delivery Basket Set—Specify the delivery basket to send the message for all recipients; however, each recipient controls how they actually will receive the mail."
+**ER**,Edit Recipients—Edit just the recipients of your message.
+**ES**,Edit Subject—Edit just the text in the subject of your message.
+**ET**,Edit Text—Edit just the text in the body of your message.
+**I**,"Information Only Toggle—Toggle whether or not a message prevents recipients from replying, depending on the current setting."
+**IM**,Include Message—Include any combination of responses from another message in the new message being created.
+**L**,Transmit later—Send your message to all addressees at a specified date and time.
+**NS**,Network Signature—Append a Network Signature to the text of your message.
+**P**,Priority Delivery Toggle—Toggle whether or not a message is sent as priority mail.
+**R**,Confirm Receipt Toggle—Toggle whether or not a message will send you a notification message when a recipient has opened your message.
+**S**,"Scramble Text With Password—Scrambles your message text when passing sensitive or private information. Recipient(s) *must* be given a ""Scramble Hint"" to decipher the password to unscramble and read the message."
+**T**,Transmit Now—Immediately send your message to all addressees.
+**V**,"Vaporize date set—Automatically set your message for deletion from all recipients' mailboxes at a specified date and time; however, recipients can edit this date for themselves."
+**X**,"Closed Message Toggle—Toggle whether or not a message prevents recipients from forwarding your message, depending on the current setting."
+**^**,"Caret (""**^**"")—Cancel your message before sending it. (Available at any prompt during the send process.)"

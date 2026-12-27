@@ -1,0 +1,12 @@
+Piece,Description,Maximum Length / Type,Comments
+1,RECORD ID = ‘MDA’,4 ALPHA,None.
+2,Medicare Type,1 Alpha,Always equal to “A” for Part A
+3,HICN,19 ALPHANUM,Medicare assigned member ID number.
+4,Claim year,4 NUM,Year the claim deductible is applied against
+5,Patient account number,11 ALPHANUM,Claim tracking number assigned by the VA
+6,DCN,25 ALPHANUM,Document Control Number for VA claim
+7,Cash deductible submitted,6 NUM,
+8,Cash deductible available,6 NUM,
+9,Service start date,8 NUM,CCYYMMDD
+10,Service end date,8 NUM,CCYYMMDD
+11,Report date,8 NUM,Date report created by Medicare

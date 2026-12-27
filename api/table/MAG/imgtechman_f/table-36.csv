@@ -1,0 +1,12 @@
+Message,Explanation,Action
+"NetConError,'There is no password associated with this Network Location: share_name",GCC - The password field is empty for this Network Location,Enter a password for this GCC location
+No Image file entry was created!,IMPORT - an IEN was not created in the image file,Resend image from import source
+No Jukebox sourcefile available / Attempting Abstract Queue,JBTOHD - There is no abstract file on the jukebox. The abstract pointer in VistA is set. The Queue Processor will attempt to make on from the Full or BIG file.,None
+No Tracking ID IMPORT failed,IMPORT - unique Tracking ID parameter is missing from IMPORT,Resend image from import source
+No valid RAID share found,IMPORT - no RAID pointer is set in VistA for the image,Resend image from import source
+Problem renaming log file: filename,Could not rename log file to a versioned copy,Check permissions on the existing folder/files
+queue_pointer '^Size Mismatch queue_type copy not overwritten.,File sizes on source and destination don’t match. File not copied.,Determine if images are for different patients
+SetFileTime Failed,Could not set Access date on the log file.,None
+The jukebox copy: filename does not exist -- attempting a copy...,DELETE -Could not find the file on jukebox shares. Try to copy from RAID shares to jukebox,None
+The RAID share is not on- line,IMPORT - The Image share is not available,Check the permissions on the image share indicated
+The src_filename to dest_filename copy failed.,EXPORT - file could not be copied,Check for network connectivity. Check permissions.

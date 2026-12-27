@@ -1,0 +1,16 @@
+Routine Name,^SDMHAD1
+Enhancement Category,New
+SRS Traceability,
+Related Options,N/A
+Related Routines,Routines “Called By”
+^SDMHAD,C^%DTC $$GET1^DIQ ^DIR $$HLPHONE^HLFNC $$SDAPI^SDAMA301 HEAD^SDMHAD ^VADATE KVAR^VADPT OAD^VADPT PID^VADPT6
+Data Dictionary References,^DIC(40.7 CLINIC STOP ^DPT( PATIENT ^SC( HOSPITAL LOCATION ^TMP( ^TMP($J ^VA(200 NEW PERSON
+Related Protocols,N/A
+Related Integration Agreements,N/A
+Data Passing,Input
+Input Attribute Name and Definition,Name: Definition:
+Output Attribute Name and Definition,Name: Definition:
+Current Logic,
+,
+Modified Logic (Changes are in bold),
+"The code will loop through the ^TMP(“SDNS”, SORT ( clinic, reminder location or stop code) global - A header will print for each division (alphabetical) which will include the following information: the **The second line will designate how the report will be sorted and printed. This example, sorts by clinic. MENTAL HEALTH NO SHOW REPORT NOV 10,2010@09:34 PAGE 1 BY CLINIC PATIENT PT ID EVENT D/T CLINIC STOP CODE ***************************************************************************** DIVISION: ALBANY If the sort is by the reminder location the following will print: MENTAL HEALTH NO SHOW REPORT NOV 10,2010@09:34 PAGE 1 BY REMINDER LOCATION LIST PATIENT PT ID EVENT D/T CLINIC STOP CODE ***************************************************************************** DIVISION/REM LOC LIST: ALBANY/VA-MH QUERI PC CLINIC STOPS - The patient name , ID, date of no showed appointment, clinic and the stop code will print For each patient listed, the following information if available will print: Patient phone numbers for home, office, cell Next of Kin information, contact, relationship to patient and address and phone numbers Emergency contact information, contact, relationship to patient, address and phone numbers Default provider for the clinic they no showed for Mental Health Treatment Coordinator and Care team (in Parenthesis) Future scheduled appointments, clinic, date and location of the clinic The results of efforts to contact the patient. (information from clinical reminder API) If there are no patients the heading will print with no records available. MENTAL HEALTH NO SHOW REPORT NOV 10,2010@09:54 PAGE 1 BY CLINIC PATIENT PT ID EVENT D/T CLINIC STOP CODE ***************************************************************************** >>>>>> NO RECORDS FOUND <<<<<<",

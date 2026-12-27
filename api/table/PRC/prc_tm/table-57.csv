@@ -1,0 +1,68 @@
+NAME,Menu Text,Type
+,Entry Action / Exit Action / Lock / Routine,
+DESCR:,Description,
+PRCH ADJUSTMENT TO DEL ORDER,Adjustment Voucher To Delivery Order,R
+ROUTINE:,EN14^PRCHE,
+ENTRY:,S PRCHAUTH=2,EXIT:
+DESCR:,Used to enter an adjustment voucher to a delivery order.,
+PRCH ADJUSTMENT VOUCHER,Adjustment Voucher to Receiving Report,R
+ROUTINE:,EN14^PRCHE,
+DESCR:,Creates an Adjustment Voucher for a receiving report. You can only decrease the quantity received for any item on the receiving report.,
+PRCH ADUST VOUCH TO P/C ORDER,Adjustment Voucher To Purchase Card Order,R
+ROUTINE:,EN14^PRCHE,
+ENTRY:,S PRCHAUTH=1,EXIT:
+DESCR:,Used to add an adjustment voucher to a purchase card order.,
+PRCH AMENDMENT DELETE,Delete older than 7 days amendments,R
+ROUTINE:,PRCHDEL,
+DESCR:,Sends amendments with status = “PENDING FISCAL ACTION” back to Supply if the Accounting Technician has not signed the amendment within 7 days. Note: IFCAP will delete the amendment if it is not signed by the Purchasing Agent/Requisition Clerk within 7 days.,
+PRCH APPROVE,Approving Official Menu,M
+ENTRY:,D EN^PRCH0A,LOCK:
+DESCR:,Contains options for the purchase card approving official.,
+PRCH APPROVING OFFICIAL AUDIT,Official Charges Audit,P
+ENTRY:,,EXIT:
+DESCR:,Allows the Approving official to audit charges.,
+PRCH CANCEL DO ORDER,Cancel an Incomplete Delivery Order,R
+ROUTINE:,CANDO^PRCHPCAR,
+DESCR:,Used to cancel incomplete delivery orders.,
+PRCH CANCEL PC ORDER,Cancel An Incomplete PC Order,R
+ROUTINE:,CANPC^PRCHPCAR,
+DESCR:,Used to cancel incomplete purchase card orders.,
+PRCH CARD - INFO,Purchase Card Information List,P
+DESCR:,"Displays card holder, purchase card name, approving official, alternate approving official, and surrogate(s) for entries in the Purchase Card Information file (File 440.5).",
+PRCH CARD COORDINATOR MENU,Purchase Card Coordinator's Menu,M
+ENTRY:,,EXIT:
+DESCR:,Can only be used by a Purchase Card Coordinator.,
+PRCH CARD HOLDER DAILY CHARGES,Card Holder Daily Charge Statement,R
+ROUTINE:,EN1^PRCH2A,
+DESCR:,Prints the card holder's daily charge statement.,
+PRCH CARD REGISTRATION,Purchase Card Registration,R
+ROUTINE:,PRCHUSER,
+DESCR:,Used to assign purchase cards to the users on the IFCAP system.,
+PRCH CHARGE CARD REG. EXCEPT,Charge Card Reg. Exception,R
+ROUTINE:,EN3^PRCH2A,
+DESCR:,Creates a charge card registration exception list.,
+PRCHLO CLO PROCUREMENT,CLO Procurement Reports (CLRS),R
+ROUTINE:,ENT^PRCHLO5,
+DESCR:,"This option runs the procurement extracts associated with the CLRS and will be scheduled to run as directed by the Prosthetics & Clinical Logistics Office. As part of this process, the flat files for both the PO Activity and GIP extracts are created for FTP transmission. **NOTE: This option has been marked Out of Order with patch PRC*5.1*194.",
+PRCH CO APP. OFFICIAL AUDIT,Coordinator Approving Official Charge Audit,P
+DESCR:,Allows a Purchase Card coordinator to print a charge audit report for all approving officials.,
+PRCH COMNUM EDIT,Establish Common Number Series,R
+ROUTINE:,EN9^PRCHE,
+DESCR:,Allows A&MM to specify the Obligation number prefix to be established. This prefix is used when automatically generating a new purchase order.,
+PRCH CONV P/C ORDER TO A DEL,Convert P/C Order to a Delivery Order,R
+ROUTINE:,PCDO^PRCHCNV,
+DESCR:,Used to convert a purchase card order to a delivery order.,
+PRCH CONV TEMP,Convert Temporary 2237 to PC Request,R
+ROUTINE:,PRCHCON1,
+DESCR:,Converts a temporary 2237 request into a purchase card order,
+PRCH CONVERT P/C ORDER TO 2237,Convert P/C Order To 2237 Request,R
+ROUTINE:,CAN^PRCHRP3,
+DESCR:,Converts a purchase card order to a 2237.,
+PRCH CREATE DEL ORDER,Create Delivery Order From Repetitive Item List,R
+ROUTINE:,S1^PRCH442,
+ENTRY:,S PRCHDELV=1,EXIT:
+DESCR:,"Creates delivery orders from a repetitive item list. As each order is created, the delivery item is deleted from the repetitive item list.",
+PRCH CREATE PURCHASE CARD,Create P/C Order From Repetitive Item List,R
+ROUTINE:,S2^PRCH442,
+ENTRY:,S PRCHPC=2,EXIT:
+DESCR:,Creates a purchase card order from a Repetitive Item List (RIL).,

@@ -1,0 +1,13 @@
+Action,Description
+Reprint \[RP\],Reprints the label.
+Renew \[RN\],A continuation of a medication authorized by the provider.
+Refill \[RF\],A second or subsequent filling authorized by the provider.
+Reprint Signature \[RS\],Reprints the signature log.
+Discontinue \[DC\],Status used when an order was made inactive either by a new order or by the request of a physician.
+Release \[RL\],Action taken at the time the order is filled and ready to be given to the patient.
+Pull Rx \[PP\],Action taken to pull prescription(s) early from suspense.
+Inpat. Profile \[IP\],Action taken to view an Inpatient Profile.
+CM,Action taken to manually queue to CMOP.
+Fill/Rel Date Disply \[RDD\],Switch between displaying the FILL DATE column and the LAST RELD column.
+Display Remote \[DR\],Action taken to display a patient’s remote prescriptions.
+"<span id=""SpeedMailExemption"" class=""anchor""></span>Mail Exemption for Prescription \[EX\]",Action that adds a Mail Exemption to prescriptions which override the patient level mail preference.

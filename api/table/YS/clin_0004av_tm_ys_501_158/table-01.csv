@@ -1,0 +1,27 @@
+**RPC URL**,**Description**
+GET /api/mha/getconn,Response to an RPC connection test request
+GET /api/mha/patient/:dfn/identifiers,Get patient demographic information for the patient specified by the :dfn parameter
+GET /api/mha/persons/:match,Get a list of users from the NEW PERSON file that starts with the :match parameter
+GET /api/mha/users/Lmatch,Get a list of users from the NEW PERSON file that starts with the :match parameter
+GET /api/mha/instruments/active,Get a list of active instruments
+GET /api/mha/instrument/:instrumentName,Get the instrument definition specified by the :instrumentName parameter
+GET /api/mha/checks/:instrumentName,Get validation requirements for the instrument specified by the :instrumentName parameter
+GET /api/mha/assignment/:assignmentId,Get information regarding the patient instrument assignment specified by the :assignmentId parameter
+GET /api/mha/assignment/:assignmentId/:division,Get information regarding the patient instrument assignment specified by the :assignmentId parameter
+GET /api/mha/assignment/graph/:dfn/:instrument,Get the graph data for a patient specified by :dfn and instrument administrations specified by :instrument.
+GET /api/mha/instrument/admin/:adminId,Get the current state and details of an instrument administration in progress specified by the :adminId parameter.
+GET /api/mha/instrument/report/:adminId,Get the report text for the instrument administration specified by :adminId
+GET /api/mha/instrument/note/:adminId,Get the note text for the instrument administration specified by :adminId
+GET /api/mha/permission/cosign/:adminId/:userId,Get the cosigining permission for the instrument administration specified by :adminId and the user specified by :userId
+GET /api/mha/instrument/list/:dfn,Get a list of instrument administrations for a patient specified by :dfn
+GET /api/mha/location/list/:duz,Get a list of Hospital Locations available for a user specified by :duz
+GET /api/mha/category/list,Get a list of instruments available sorted by instrument type Category
+GET /api/mha/assignment/list/:dfn,Get a list of Assignments for a patient specified by :dfn
+GET /api.mha/consult/list/:dfn,Get a list of Consults for a patient specified by :dfn
+GET /api/mha/assignment/staff/:assignmentId,Get a Staff only assignment specified by :assignmentId
+POST /api/mha/assignment,Save a new Assignment
+POST /api/mha/assignment/edit/:assignmentId,Save the edited Assignment specified by :assignmentId
+POST /api/mha/instrument/admin,Save the status and details of an instrument administration in progress.
+POST /api/mha/instrument/note,Save the unsigned Note text for an instrument administration
+DELETE /api/mha/assignment/:assignmentID,Delete the Assignment specified by :assignmentId
+DELETE /api/mha/assignment/:assignmentID/:division,Delete the Assignment specified by :assignmentId

@@ -1,0 +1,13 @@
+Tab Element,Dialog Element,Field,Parameter(s),Note
+Date Range Defaults,Lab Results,Use Defaults (uses non-user defaults,ORQQLR DATE RANGE INPT,
+Date Range Defaults,Lab Results,Use Defaults (uses non-user defaults,ORQQLR DATE RANGE OUTPT,
+Date Range Defaults,Lab Results,Inpatient days,ORQQLR DATE RANGE INPT,
+Date Range Defaults,Lab Results,Outpatient day,ORQQLR DATE RANGE OUTPT,
+Date Range Defaults,Appointments and Visits,Use Defaults (uses non-user defaults,ORQQVS SEARCH RANGE START,When settings are stored: Both ORQQVS SEARCH RANGE START and ORQQAP SEARCH RANGE START store the same value.
+Date Range Defaults,Appointments and Visits,Use Defaults (uses non-user defaults,ORQQAP SEARCH RANGE STOP,When settings are stored: Both ORQQVS SEARCH RANGE START and ORQQAP SEARCH RANGE START store the same value.
+Date Range Defaults,Appointments and Visits,Start,ORQQAP SEARCH RANGE START,When settings are stored: Both ORQQVS SEARCH RANGE STOP and ORQQAP SEARCH RANGE STOP store the same value.
+Date Range Defaults,Appointments and Visits,Stop,ORQQAP SEARCH RANGE STOP,When settings are stored: Both ORQQVS SEARCH RANGE STOP and ORQQAP SEARCH RANGE STOP store the same value.
+Clinical Reminders,,Reminders not being displayed,,These are the entries from the REMINDER DEFINITION file (#811.9) except for entries that are used by the user (ORQQPX SEARCH ITEMS) or those that are not active.
+Clinical Reminders,,Reminders being displayed,ORQQPX SEARCH ITEMS,These are the entries from the REMINDER DEFINITION file (#811.9) except for entries that are used by the user (ORQQPX SEARCH ITEMS) or those that are not active.
+Other Parameters,Chart tabs,Initial tab,ORCH INITIAL TAB,
+Other Parameters,Chart tabs,Use last selected tab on patient change,ORCH USE LAST TAB,

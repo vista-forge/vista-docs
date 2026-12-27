@@ -1,0 +1,10 @@
+Parameter,Description,Values
+DFN,Internal entry number (IEN) of the desired patient.,Valid DFN
+TARGET,Return location of the medication data. Default is local variable OUTPUT. Global locations must be ^TMP(with at least 1 subscript. Applications are responsible for cleaning up returned data.,OUTPUT [default] Local variable name ^TMP(
+A,Active and/or recently expired medications.,0 Active & recently expired [default] 1 Active only 2 Recently expired only
+D,Display standard or detailed medication information.,0 Standard output [default] 1 Detailed output
+M,"Medication types: Inpatient, Outpatient & Non-VA, and Clinic medications. Non-VA medications will always be displayed with outpatient medications. The new parameter value supports the display of non-VA medications only.*","0 Inpatient or outpatient [default -- based on patient status] 1 Inpatient, outpatient, & clinic 2 Inpatient only 3 Outpatient only 4 Clinic only 5 Clinic & inpatient only 6 Clinic & outpatient only 7 Non-VA only*"
+O,"Display medications in one list or separated by status: Active, Pending, and Inactive.",0 Separate based on status [default] 1 Combines into one list per type
+SC,Sort medications by drug class.,"0 Sort alphabetically [default] 1 Sort by class, alphabetically 2 Sort by class and display drug class in header"
+SU,Include or exclude supplies.,0 Exclude supplies 1 Include supplies [default]
+MR,Med/Rec TIUDATE Fix,0 Exclude TIUDATE 1 Include TIUDATE [default]

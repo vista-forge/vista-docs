@@ -1,0 +1,18 @@
+Patch #,Release,Major Functionality Change(s)
+HL*1.6*10,8/30/96,Enhance purge functionality in message purging option.
+HL*1.6*13,11/7/96,Add ability to purge 'Awaiting Acknowledgment' status messages.
+HL*1.6*30,7/15/97,Improve performance by optimizing to reduce disk hits.
+HL*1.6*36,6/8/98,"Introduce new fields to allow a message to be flagged such that it will not be purged. This is so that applications can flag and process exceptions without the message in question being purged. Introduce new Exception Processing entry points to flag and un-flag messages' ""Don't Purge"" status, and to reprocess messages: $$DONTPURG^HLUTIL, $$TOPURG^HLUTIL, $$SETPURG^HLUTIL and $$REPROC^HLUTIL."
+HL*1.6*38,6/8/98,Revise the $$M10^HLFNC and $$M11^HLFNC check digit functions to comply with the HL7 standard. The predecessor functions are moved to $$OLDM10^HLFNC and $$OLDM11^HLFNC.
+HL*1.6*42,8/27/98,Add support to calculate check digits for alphanumeric (as well as numeric) IDs in $$M10^HLFNC and $$M11^HLFNC.
+HL*1.6*14,10/20/98,Introduce dynamic addressing of messages. Introduce a subscription registry. Provide APIs to map links to institutions. Provide new option to shut down all links at once. Introduce performance and locking improvements.
+HL*1.6*40,11/18/98,"Provide more information in the Systems Link Monitor. Send general messaging alerts and notifications to a local mail group. Add new site parameters for Current Domain, Current Institution, type of account (Production or Test), and Mail Group for Alerts. New entry point (GETAPP^HLCS2) to retrieve application-specific mail group for alerts and notifications about a particular transaction."
+HL*1.6*19,2/18/99,"Introduce TCP/IP as a new transport layer for VISTA HL7 (message delivery over TCP/IP was not supported in the original V. 1.6 release of VISTA HL7). Also, provide a new viewer for the transmission log (messages transmitted over TCP links only), and an Exception Processing API (again for messages transmitted over TCP links only). Optimize message delivery over TCP links (over 50% reduction in disk writes)."
+Patch #,Release,Major Functionality Change(s)
+HL*1.6*43,4/26/99,Provide support for CIRN to connect to Master Patient Index. Add support for auditing based on subscriber protocol (to prevent bypassing auditing when DUZ is undefined).
+HL*1.6*47,7/9/99,"Move purging parameters from the Task Parameters field in the Option Scheduling file into VISTA HL7's site parameters. Enhance ""View Transmission Log"" option's querying capabilities."
+HL*1.6*50,7/9/99,Enhancements to the View Transmission Log option.
+HL*1.6*49,9/30/99,Provide a new link manager for TCP links so that each TCP link no longer needs a continuously running process (150 links to other VA hospitals would otherwise require 150 running processes.)
+HL*1.6*39,10/13/99,Provide pre-defined TCP links for VISTA facilities. This patch is being continually updated as a test patch during the deployment of CIRN-PD.
+HL*1.6*56,12/99,Provide a complete refresh of the User and Technical manuals.
+HL*1.6*57,12/99,"Please see ""Package Overhaul Patch (HL*1.6*57)"" below."

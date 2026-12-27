@@ -1,0 +1,11 @@
+STEP,ACTION,EXPECTED RESULT,OUTCOME,COMMENTS
+11,Enter “3” at the prompt Note: the input must reflect the 3rd specimen received during setup.,Select UNIT:,,
+12,Enter “??” at the prompt,PMD003 A NEG mm/dd/yy PMD005 A NEG mm/dd/yy PMD006 A NEG mm/dd/yy Note: mm/dd/yy represents the expiration date of the unit. Select UNIT:,,
+13,Enter “PMD005” at the prompt,"UNIT OK for DOE,JOHN 111-11-1111 ? YES//",,
+14,Enter <CR> at the prompt,Select UNIT:,,
+15,Enter <CR> at the prompt,Blood component for unit selection:,,
+16,Enter <CR> at the prompt,Select Patient Name:,,
+17,Enter <CR> at the prompt,CR Blood component requests CT Unit CAUTION tag labels US Select units for patients XM Enter crossmatch results Select Request/select/xmatch blood components Option:,,
+18,Enter <CR> at the prompt,CD Change to new division DA Remove an accession DT Blood transfusion results ET Enter test data PR Previous records RS Request/select/xmatch blood components ... SI Special instructions SL Specimen log-in TA Add tests to a given accession. TD Delete test from an accession TL Test worklist WL Accession area worklist Select Blood bank patient Option:,,
+19,Enter ET [Enter test data],"BLOOD BANK Patient data entry for Sep 07, 2001 ? YES// Note: date and time is site specific. Note: Assumes setup and test case are performed on same day. Adjust as needed.",,
+20,Enter <CR> at the prompt,Enter TEST COMMENT(s) ? NO//,,

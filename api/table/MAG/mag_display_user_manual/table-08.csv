@@ -1,0 +1,10 @@
+Menu Option,Description
+List view,"List view has the following options: Show Image List – Show or Hide the List View. Select Columns – Opens the Column Selector window Fit to Text – Select to resize the columns so that they will display the longest entry. Fit to Window – Adjusts the columns to fit in the Image List window Show Grid – Display or hide the grid. The grid provides an easy way to measure and compare portions of the study. Studies can be displayed both with the grid on and off. To toggle the grid, select the Display/Hide Study. Preview Abstract – Previews the abstract of the selected image Preview Report – Previews the report of the selected image Refresh – Refreshes the list of images for the selected patient. Note: If both the Tree View and List View (and optionally the Abstracts) are visible, all data is updated when the patient images are refreshed."
+Explorer Style,Tree View to the left and the image on the right
+Explorer with List,Same as the Explorer style plus the list view on top of the image
+Explorer with Abstracts,Same as the Explorer style plus the abstracts displayed at the bottom of the Tree View
+Abstract strip,Abstracts at the bottom of the window and the Full Resolution image displayed at the top.
+Abstract strip left,Abstracts to the left of the window and the Full Resolution image displayed on the right.
+Abstract strip with List,Same as Abstracts strip left plus the list view to the top of the Full Resolution image.
+List with Previews,"List view is on the top with Abstracts, Image Information and Image Report panes visible as preview panes. The panes are updated when a new entry is selected in the list."
+Document Viewer in a separate window,If selected this will display the Full Resolution Image in the Full Resolution window.

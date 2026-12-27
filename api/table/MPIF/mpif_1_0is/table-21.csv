@@ -1,0 +1,39 @@
+SEQ,LEN,DT,OPT,RP,TBL,Item,Element Name,VistA Description
+1,4,SI,O,,,00104,Set ID - PID,Sequential Number
+2,20,CX,B,,,00105,Patient ID,"ICN, including V checksum for backwards compatibility"
+3,250,CX,R,Y,,00106,Patient Identifier List,"Integration Control Number (including V and checksum), Social Security Number, DFN, Claim Number, all entries in the ICN History Multiple, all alias SSNs which will correspond directly to the alias name in the name field (pid-5). The ID State for the primary ICN will be determined based upon the following: ID State for a deactivated ICN will have the expiration date only set; ID State for a temporary ICN will have neither the expiration nor effective date set; ID State for a permanent ICN will have the effective date only set."
+4,20,CX,B,Y,,00107,Alternate Patient ID - PID,Active Veteran’s Health Identity Card (VHIC) numbers
+5,250,XPN,R,Y,,00108,Patient Name,Patient Name and all Alias entries
+6,250,XPN,O,Y,,00109,Mother's Maiden Name,Mother's Maiden Name
+7,26,TS,O,,,00110,Date/Time of Birth,Date of Birth
+8,1,IS,O,,,00111,Administrative Sex,Sex
+9,250,XPN,B,Y,,00112,Patient Alias,Not used. Alias is passed in PID-5
+10,250,CE,O,Y,,00113,Race,Race Information
+11,250,XAD,O,Y,,00114,Patient Address,"Permanent: Street Address [Line 1] Street Address [Line 2] Street Address [Line 3] City State ZIP+4 County Code Country Code Provence Postal Code [incorporating foreign address] Bad Address Indicator (only for Permanent address) Place of Birth: Place of Birth [City] Place of Birth [State] Confidential Address: Street Address line 1 Street Address line 2 Street Address line 3 City State Zip+4 County Code Confidential Address Category Start And End Date Country Code Provender Post Code (incorporating confidential foreign address) NOTE: Foreign address information (province, postal code, and country) may be included in the PID segment in existing fields."
+12,4,IS,B,,0289,00115,County Code,County
+13,250,XTN,O,Y,,00116,Phone Number - Home,Phone Number [Residence] Work Number Cell Phone Pager Number E-Mail Address Confidential Phone Number
+14,250,XTN,O,Y,,00117,Phone Number - Business,Phone Number [Work] **only for backwards compatibility should use PID-13
+15,250,CE,O,,0296,00118,Primary Language,Not used.
+16,250,CE,O,,,00119,Marital Status,Marital Status
+17,250,CE,O,,,00120,Religion,Religious Preference
+18,250,CX,O,,,00121,Patient Account Number,Not used.
+19,16,ST,B,,,00122,SSN Number - Patient,SSN – for backwards compatibility
+20,25,DLN,O,,,00123,Driver's License Number - Patient,Not used.
+21,250,CX,O,Y,,00124,Mother's Identifier,Not used.
+22,250,CE,O,Y,0189,00125,Ethnic Group,Ethnicity Information
+23,250,ST,O,,,00126,Birth Place,Place of birth city and place of birth state – backwards compatibility
+24,1,ID,O,,,00127,Multiple Birth Indicator,Multiple Birth Indicator [Y for multiple birth]
+25,2,NM,O,,,00128,Birth Order,Populated if the Multiple Birth Indicator (field #PID-24) = Yes and if the Birth Order is sent by DoD.
+26,250,CE,O,Y,0171,00129,Citizenship,Not used.
+27,250,CE,O,,0172,00130,Veterans Military Status,Not used.
+28,250,CE,B,,0212,00739,Nationality,Not used.
+29,26,TS,O,,,00740,Patient Death Date and Time,Date of Death
+30,1,ID,O,,,00741,Patient Death Indicator,Only sent from the MPI in A31 message to PSIM
+31,1,ID,O,,,01535,Identity Unknown Indicator,Not used.
+32,20,IS,O,,0445,01536,Identity Reliability Code,Only sent from the MPI in A31 message. Used by PSIM.
+33,26,TS,O,,,01537,Last Update Date/Time,Not used.
+34,40,HD,O,,,01538,Last Update Facility,Not used.
+35,250,CE,C,,0446,01539,Species Code,Not used.
+36,250,CE,C,,0447,01540,Breed Code,Not used.
+37,80,ST,O,,,01541,Strain,Not used.
+38,250,CE,O,2,0429,01542,Production Class Code,Not used.

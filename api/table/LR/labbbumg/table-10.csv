@@ -1,0 +1,13 @@
+SCR#,Functionality,Description
+P11,Patient - General,"In order to provide appropriate clinical information to the patient’s MD, the patient’s physician should be notified of abnormal test results."
+P12,Patient - Old records,Patients with a previous history of a clinically significant antibody or a transfusion reaction should be identified so that appropriate blood components can be selected.
+P13,Patient - Specimen receipt and order entry,"Requests for blood components must contain sufficient order entry on for positive identification of the recipient, i.e. at least the first and last names and an identification number."
+P14,Patient - Specimen receipt and order entry,"Before a unit is released for transfusion, current test order entry results must be compared with the patient history to detect possible errors in ABO/Rh or a previous history of a clinically significant antibody."
+P15,Patient - Specimen receipt and order entry,"Before a specimen is used for pretransfusion testing, an order entry qualified person in the transfusion service must be confirm the identification information on the request form and the specimen label which includes at least the recipient’s first and last names, identification number and the date of the sample collection."
+P16,Patient - Specimen receipt and order entry,"If the patient has been transfused in the preceding three order entry months with a blood component containing red blood cells or if the history is uncertain or unavailable, the specimen used for pretransfusion testing must be obtained from the patient within three days of the scheduled transfusion."
+P17,Patient - Specimen receipt and order entry,"Because of the risks inherent to blood transfusion, order entry there needs to be an active blood usage review process."
+P18,Patient - Specimen receipt and order entry,Autologous and directed units should be made order entry available for patient before allogeneic (homologous) blood is selected.
+P19,Patient - Specimen receipt and order entry,Access to components which require further processing order entry should be limited.
+P20,Patient - Test result entry (other than crossmatching),Each blood sample must be tested for ABO/Rh and for (other than crossmatching) unexpected antibodies as part of the pre- transfusion testing.
+P21,Patient - Unit selection and pretransfusion testing,Access to units which are expired should be limited pretransfusion testing.
+P22,Patient - Unit selection and pretransfusion testing,Required ABO/Rh confirmatory testing must be done to pretransfusion testing permit detection of labeling errors.

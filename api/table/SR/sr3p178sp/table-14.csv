@@ -1,0 +1,18 @@
+col_1,col_2,col_3
+**APPENDIX A: DATA SOURCES Data**,**Segment/Sequence \#**,**V*IST*A Mapping**
+**Demographic Data:**,,
+Patient ID,PID-3,"SURGERY file (#130), .01 field: PATIENT"
+Patient SSN,PID-19,VAFHLPID call
+Alternate Patient ID,PID-4,VAFHLPID call
+"Patient Name (L, F, M)",PID-5,VAFHLPID call
+Mother's Maiden Name,PID-6,VAFHLPID call
+Sex,PID-8,VAFHLPID call
+Date of Birth,PID-7,VAFHLPID call
+Race,PID-10,VAFHLPID call
+Patient Address,PID-11,VAFHLPID call
+Home Phone Number,PID-13,VAFHLPID call
+Marital Status,PID-16,VAFHLPID call
+Religion,PID-17,VAFHLPID call
+Surgery Case Number,ZCH-2,"SURGERY file (#130), IEN"
+Operating Room,ZIL-1 and 2,Surgery field: OPERATING ROOM (#.09)
+Hospital Station Number,MSH-4 and 6,VISTA INSTITUTION file (#4) entry

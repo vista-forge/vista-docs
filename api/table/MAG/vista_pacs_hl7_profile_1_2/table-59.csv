@@ -1,0 +1,17 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+4,20,ST,X,[0..0],,00572,Observation Sub-ID
+5,65536**,,R,[1..4],,00573,Observation Value
+6,250,CE,CE,[0..1],,00574,Units
+7,60,ST,X,[0..0],,00575,Reference Range
+8,5,IS,X,[0..0],0078,00576,Abnormal Flags
+9,5,NM,X,[0..0],,00577,Probability
+10,2,ID,X,[0..0],,00578,Nature of Abnormal Test
+11,1,ID,R,[1..1],0085,00579,Observation Result Status
+12,26,TS,X,[0..0],,00580,Date Last Observation Normal Value
+13,20,ST,X,[0..0],,00581,User Defined Access Checks
+14,26,TS,X,[0..0],,00582,Date/Time of the Observation
+15,250,CE,X,[0..0],,00583,Producer’s ID
+16,250,XCN,X,[0..0],,00584,Responsible Observer
+17,250,CE,X,[0..0],,00936,Observation Method
+18,22,EI,X,[0..0],,01479,Equipment Instance Identifier
+19,26,TS,X,[0..0],,01480,Date/Time of the Analysis

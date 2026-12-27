@@ -1,0 +1,51 @@
+Step,At this Prompt...,If User Answers with...,Then Step
+**1**,Select Patient Name:,Patient from your PATIENT (#2) file,**2**
+,,**\<Enter\>** or caret **\<^\>**,**15**
+,The PDX Status screen is displayed listing any PDX transactions on file for the patient.,,
+**2**,Select Action: Quit//,**CR** to create PDX request,**3**
+,,"**DP** to display PDX, if one exists",**12**
+,,**\<Enter\>** to accept default,**1**
+,The PDX Unsolicited screen is displayed.,,
+**3**,Select Action: Quit//,**AE** to add/edit PDX request,**4**
+,,"**TR** to transmit PDX, if applicable",**9**
+,,"**CO** to copy PDX, if applicable",**14**
+,,**CP** to change to another patient,**1**
+,,**\<Enter\>** to accept default,**1**
+**4**,Enter Domain:,E-mail address of the facility or group to which you wish to send the PDX,**5**
+,,**\<Enter\>** (1st appearance of prompt),**3**
+,,**\<Enter\>** (subsequent appearance),**8**
+,,**\<??\>** For list of domain/group addresses,**4**
+,,**\<?\>** For list of choices you may enter at this prompt,**4**
+,The PDX\*MIN data segment will automatically be included in any transaction.,,
+**5**,Enter Segment:,Data segment or segment group you wish to send to selected domain,**6**
+,,**\<Enter\>**,**4**
+,,**\<??\>** for list of data segments/groups,**5**
+,,**\<?\>** for list of choices you may enter at this prompt,**5**
+,Steps 6 and 7 may/may not appear depending on the data segment selected.,,
+**6**,Time Limit:,Time limit to use for selected data segment,**7**
+,,**\<Enter\>** to not specify a limit,**7**
+**7**,Occurrence Limit:,Occurrence limit to use for selected date segment,**5**
+,,**\<Enter\>** to not specify a limit,**5**
+,"The PDX Unsolicited screen is redisplayed showing your domain and segment choices. Time and occurrence limits will be displayed with the segments, if applicable.",,
+**8**,Select Action: Quit//,**AE** to add/edit PDX request,**4**
+,,**TR** to transmit PDX,**9**
+,,**CO** to copy PDX,**14**
+,,**CP** to change to another patient,**1**
+,,**\<Enter\>** to accept default,**1**
+,Your signature code *must* be previously established through the Toolbox utility.,,
+**9**,Enter your Signature Code:,Signature code,**10**
+**10**,Enter PDX Unsolicited Request Comment:,Optional comment,**11**
+,1\>,**\<Enter\>** to not enter a comment,**1**
+**11**,EDIT Option:,Edit option if you wish to edit comment,**11**
+,,**\<??\>** for list of edit options,**11**
+,,**\<Enter\>** to not edit comment or when editing is complete,**1**
+,"The PDX Segments screen is displayed listing all known PDXs for the selected patient. If there is more than one entry to choose from and you enter DS, you will be asked to select the desired entry(s).",,
+**12**,Select Action: Quit//,**DS** to display a selected PDX,**13**
+,,**DA** to display all listed PDXs,**13**
+,,**\<Enter\>** to accept default,**1**
+,"You will be prompted for a device. If you choose to print to the screen, the PDX Data Display screen is displayed showing the patient data for the selected segment (s). If the transaction did not contain information for a segment, that message will be displayed. You will proceed to step 12 or 2 depending on the number of segments selected for display.",,
+**13**,Select Action: Quit//,**\<Enter\>** to accept default,**12 or 2**
+,You may now add another domain(s) for this PDX without going through all the steps again. This prompt will be repeated until no further entries are made and you press the Enter key.,,
+**14**,Copy to Domain:,Domain or domain group name,**8**
+,,**\<Enter\>**,**8**
+**15**,Return to the menu.,,

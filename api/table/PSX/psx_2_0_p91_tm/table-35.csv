@@ -1,0 +1,11 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,TBL,Description
+Quantity/Timing,1,200,TQ,R,N,,Quantity Requested.
+Give Code,2,100,CE,R,N,,This is a composite field that contains the unique VA product ID^VA Print Name^L.
+Give Amount – Minimum,3,20,NM,R,N,,Quantity Requested.
+Give Units,5,60,CE,R,N,,"This field contains the units for the Give Amount as encoded by the pharmacy or treatment application. Example: TAB, CAP, GM, OZ etc."
+Provider's Administration Instructions,7,200,CE,R,N,,This field will contain the first 80 characters of the provider's instructions (SIG).
+Number of Refills,12,60,NM,R,N,,This field contains the total original number of refills.
+Pharmacist Verifier ID,14,20,ST,R,N,,This is the pharmacist's id number on the sending station system. For the VA it will be the pharmacist's Local ID (DUZ) number.
+Prescription Number,15,20,ST,R,N,,This is the Rx Index number as assigned by the originating pharmacy. This number has to match the Placer Order Number field on the preceding ORC Segment.
+Number of Refills Remaining,16,20,NM,R,N,,Number of refills remaining for this prescription.
+D/T of Most Recent Refill,18,26,TS,R,N,,Date of the most recent fill dispensed.

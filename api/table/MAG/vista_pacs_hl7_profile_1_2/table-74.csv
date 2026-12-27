@@ -1,0 +1,5 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,4,SI,R,[1..1],,00237,Set ID - OBR
+2,22,EI,R,[1..1],00216,Placer Order Number,
+3,22,EI,R,[1..1],00217,Filler Order Number,
+4,250,CE,R,[1..1],00238,Universal Service Identifier,

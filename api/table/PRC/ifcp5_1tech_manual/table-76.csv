@@ -1,0 +1,30 @@
+NAME,col_2,col_3,Menu Text,col_5,col_6,col_7,col_8,col_9,Type
+,,Entry Action / Exit Action / Lock / Routine,,,,,,,
+DESCR:,,Description,,,,,,,
+PRCO AR SUPPLY VENDOR EDIT,,,,Setup AR selected vendors,,,,,R
+ROUTINE:,PRCOVL,,,,,,,,
+ENTRY:,S LOCAT=”S”,,,,,,EXIT:,N/A,
+DESCR:,"Handles the editing and creating of a VRQ for vendor records chosen by Accounts Receivable users. Once the VRQ is “created” it will be reviewed by Fiscal or sent directly to Austin. The “CAN FISCAL ADD VENDORS?” flag in File 411 will govern if Fiscal or Supply edits these vendor records: if the flag is set to “YES,” Fiscal will edit these records; otherwise, A&MM will edit.",,,,,,,,
+PRCO AR VENDOR EDIT,,,,Setup AR selected vendors,,,,,R
+ROUTINE:,PRCOVL,,,,LOCK:,PRCFA VENDOR EDIT,,,
+ENTRY:,D FIND^PRCHUTL S:STN411’=1 XQUIT=”” K STN411 S LOCAT=”F”,,,,,,EXIT:,N/A,
+DESCR:,"Handles the editing and creating of a VRQ for vendor records chosen by Accounts Receivable users. Once the VRQ is “created” it will be reviewed by Fiscal or sent directly to Austin. The “CAN FISCAL ADD VENDORS?” flag in File 411 will govern if Fiscal or Supply edits these vendor records: if the flag is set to “YES,” Fiscal will edit these records; otherwise, A&MM will edit.",,,,,,,,
+PRCO EDI REPORTS,,,,EDI/RFQ Reports,,,,,R
+ROUTINE:,PRCOER,,,,,,,,
+ENTRY:,D ^PRCODJM,,,,EXIT:,"K SENDER,USER",,,
+DESCR:,Allows user to monitor EDI/RFQ transactions sent to and from Austin.,,,,,,,,
+PRCO EDI RETRAN,,,,EDI Retransmit,,,,,R
+ROUTINE:,START^PRCOPHA,,,,,,,,
+DESCR:,Allows user to retransmit a PHA transaction to Austin.,,,,,,,,
+PRCO EDI VENDOR,,,,EDI Vendor Edit,,,,,E
+ROUTINE:,START^PRCOPHA,,,,,,,,
+DESCR:,"Allows the Application Coordinator to update the EDI VENDOR and the VENDOR ID NUMBER fields in the VENDOR file, File 440.",,,,,,,,
+PRCO VRQ REVIEW,,,,Review VENDOR REQUEST,,,,,R
+ROUTINE:,PRCORV,,,,LOCK:,PRCFA VENDOR EDIT,,,
+DESCR:,"Allows Fiscal to review VENDOR REQUESTS prior to being sent to Austin. This option was added to reduce the number of VRQ s going to Austin. It is expected that the user reviewing the VRQ s will check with the VENDOR file in FMS, get any information available, and edit the vendor locally rather than sending a VRQ to Austin.",,,,,,,,
+PRCOFMS,,,,FMS MESSAGE SERVER,,,,,S
+ROUTINE:,SERVER^PRCOSRV2,,,,,,,,
+DESCR:,This server is a clone of PRCOISM with changes to handle the FMS document delimiters and the different control segment in FMS.,,,,,,,,
+PRCOISM,,,,ISMS MESSAGE SERVER,,,,,S
+ROUTINE:,SERVER^PRCOSRV,,,,,,,,
+DESCR:,This option acts as the message server for messages coming back to IFCAP from the ISMS system. It forwards the message to the proper destination based on the message type.,,,,,,,,

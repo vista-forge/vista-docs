@@ -1,0 +1,24 @@
+Code,Description
+**1^0**,The Filegram global root was *not* passed in **DIFGLO**.
+**1.25^0**,The Filegram global root format is invalid.
+**1.5^0**,The Filegram global root is passed but the global does *not* exist.
+**2^1**,The first line of the Filegram does *not* contain a **\$DAT**.
+**3^#**,A line other than the first line has a **\$DAT** as its first colon-piece.
+**4^#**,The field does *not* exist within this file.
+**5^#**,**^%DT** was called and **Y** was returned equal to **-1**.
+**6^#**,"Line after a context switch, subfile; and any field that required a lookup was *not* a **BEGIN** condition."
+**7^#**,"**DINUM** variable exists, the mode is **A** or **L**, and the **INPUT** transform contains the word **DINUM** (files or subfiles only)."
+**8^#**,"**DINUM** or **DIADD** variables exist, and the mode is neither **A** nor **L** (files or subfiles only)."
+**9^#**,"File or subfile lookup failed and mode type does *not* permit addition of an entry to this file. In other words, the mode type was either **D** or **M**."
+**10^#**,"Lookup failed during a context or subfile shift, the **.01** field of the file or subfile is a **POINTER**, and **LAYGO** to the pointed-to file is *not* allowed. This code is also generated if lookup failed and **LAYGO** is *not* allowed for a **POINTER** that is an identifier or specifier."
+**11^#**,A lookup for a single valued **POINTER** field fails and **LAYGO** is *not* allowed.
+**12^#**,A lookup failed for a file or subfile and the mode is **M**.
+**13^#**,"There is a key for a given entry and the internal entry number was *not* found in the cross-reference, or the cross-reference did *not* exist."
+**14^#**,**^DIE** called for a **MODIFY** or **DELETE** Filegram and **Y** was returned defined.
+**15^#**,**^DIE** called for an entry that was an **ADD** and **Y** was returned as defined.
+**16^#**,Call to **^DIC** or **FILE^DICN** and **Y** was returned equal to **-1**. Error occurred during installation.
+**17^#**,Entry of a **WORD-PROCESSING** field failed.
+**18^#**,"Lookup failed when a “**B**” index lookup was specified, and the **B** cross-reference did *not* exist."
+**19^#**,"**DINUM** was passed to **DIFG**, the mode of the baseline file was **M** or **D**, and the entry did *not* exist in the baseline file."
+**20^#**,File does *not* exist.
+**21^#**,A field has a “**@link**” value that is unresolved and is *not* **LAYGO**ed to the pointed-to file during installation.

@@ -1,0 +1,48 @@
+**Directory Name**,**Description**
+boconfig.jar,BOEXI
+CAIP.jar,CAIP archive
+cecore.jar,BOEXI
+celib.jar,BOEXI
+ceplugins.jar,BOEXI
+**Directory Name**,**Description**
+cereports.jar,BOEXI
+cHSIssion.jar,BOEXI
+ceutils.jar,BOEXI
+cexsd.jar,BOEXI
+commons-beanutils.jar,Apache Jakarta Commons
+commons-collections-3.0.jar,Apache Jakarta Commons
+commons-digester.jar,Apache Jakarta Commons
+commons-discovery.jar,Apache Jakarta Commons
+commons-httpclient-2.0.1.jar,Apache Jakarta Commons
+commons-logging-1.0.3.jar,Apache Jakarta Commons
+commons-resources.jar,Apache Jakarta Commons
+commons-validator.jar,Apache Jakarta Commons
+CorbaIDL.jar,BOEXI
+ebus405.jar,BOEXI
+REDACTED.pats.common.jar,PATS
+REDACTED.pats.dao.jar,PATS
+REDACTED.pats.delegate.jar,PATS
+REDACTED.pats.report.jar,PATS
+hivemind-1.1.1.jar,Apache Jakarta HiveMind
+hivemind-jmx-1.1.1.jar,Apache Jakarta HiveMind
+hivemind-lib-1.1.1.jar,Apache Jakarta HiveMind
+jakarta-oro-2.0.8.jar,Apache Jakarta ORO
+**Directory Name**,**Description**
+javassist-3.0.jar,JBoss
+jrecom.jar,BOEXI
+jtools.jar,BOEXI
+NamingDirectoryService-client.jar,NDS
+PatientServiceR2.jar,PSC
+rasapp.jar,BOEXI
+rascore.jar,BOEXI
+ReportPrinter.jar,BOEXI
+ReportTemplate.jar,BOEXI
+rpoifs.jar,BOEXI
+Serialization.jar,BOEXI
+u211java.jar,BOEXI
+URIUtil.jar,Apache Jakarta Commons HttpClient
+vha-stddata-basic-18.0.jar,SDS
+vha-stddata-client-18.0.jar,SDS
+webi.jar,BOEXI
+webreporting.jar,BOEXI
+webreporting-core.jar,BOEXI

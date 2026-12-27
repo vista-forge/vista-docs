@@ -1,0 +1,14 @@
+FUNCTION FIELD File (#61.3) continued
+Field # and Name
+"5 JOURNAL REFERENCE (Subfile 61.32) .01 TITLE OF ARTICLE free text, 1-80 characters"
+"1 AUTHOR free text, 1-80 characters"
+2 MEDICAL JOURNAL pointer to LAB JOURNAL file (#95)
+"3 VOLUME free text, 1-6 characters"
+"4 STARTING PAGE free text, 1-6 characters"
+5 DATE date
+5 JOURNAL REFERENCE
+(Subfile 61.32)
+6 LIST ON PATIENT RECORD
+set; YES
+NO
+7 COMMENT

@@ -1,0 +1,31 @@
+Patient not actively registered,"When the patient is not actively registered, the system displays this message: *** This patient has no clozapine registration number ***"
+,
+Pharmacist not authorized,"If the pharmacist is not authorized with the PSOLOCKCLOZ key, the system displays this message: You Are Not Authorized to Override! See Clozapine Manager with PSOLOCKCLOZ key. The system issues a hard stop and the written order is deleted and not processed"
+,
+Prompt to register patient,The authorized pharmacist is prompted to register the patient with a temporary local authorization number: Do you want to register this patient with a temporary local authorization number in the Clozapine registry? Y/N
+,
+Pharmacist does not want to override,"In the event the pharmacist selects No and does not want to register the patient, the order is deleted and not processed."
+,
+Prompt to enter Provider,The system prompts the pharmacist to enter the name of the provider. Provider Responsible The pharmacist will continue to be prompted until an authorized provider name is entered or the pharmacist enters ^ to stop the order.
+,
+Provider not authorized,"If the selected provider is not authorized to prescribe Clozapine, this message displays to the pharmacist: Provider must have a DEA# or VA# to write prescription for clozapine. --OR-- Provider must hold YSCL AUTHORIZED key to write prescriptions for clozapine. Remember to check the license expiration date if the provider is not authorized."
+,
+Assign temporary local authorization number,"The authorized pharmacist is prompted to register the patient with a temporary local authorization number in the Clozapine registry. This message displays to the pharmacist: Would you like to override the registration requirement and assign a temporary local authorization number for <LASTNAME,FIRSTNAME> <last 4 digits of SSN> <Z224001>? Y/N"
+,
+Pharmacist does not want to override,"In the event the pharmacist selects No and does not want to override the registration requirement, the order is deleted and not processed."
+,
+Error message if conditions not met,"In the event any of the following are true: (1) the ANC result in the last seven days is less than 1500 cmm, (2) there is no ANC result, or (3) the ANC does not have a matching WBC, the system displays this message and the order is deleted and not processed: Emergency Registration Local Override for non-registered clozapine patients requires ANC levels greater than or equal to 1500."
+,
+Results display if ANC Normal and prompt to override,"When the pharmacist selects Yes to override, the new temporary local authorization number is accepted. This message displays when the ANC is 1500 cmm or greater: *** Most recent WBC and NEUTROPHILS ABSOLUTE (ANC) results *** performed on are: MonthXX,XXXX WBC: XXXX ANC: XXXX Override reason: REGISTER NON-DUTY HR/WEEKEND (MAX 4DAY) Do you want to override and issue this order? Y/N"
+,
+Pharmacist does not want to override,"In the event the pharmacist selects No and does not want to override the order, it is deleted and not processed."
+,
+Pharmacist prompted to enter Approving Member,The pharmacist is prompted to enter the name of an Approving Member of the Clozapine team. The list of authorized users with the PSOLOCKCLOZ key is retrieved by entering a partial name or entering ??. Approving member
+,
+Pharmacist enters Remarks/Special Instructions,The pharmacist is required to enter free text in the Remarks/Special Instructions field with a limit of 200 characters. Remarks/Special Instructions
+,
+Real-time notification of temporary local authorization number to NCCC MailMan Group,"Once the order is complete and dispensed, the system sends a real-time message to the NCCC MailMan Group which contains this information: Current date/time Add From Temporary local authorization number (e.g., Z442001) Station #. Social Security Number Dispense frequency (W) The only valid response for dispense frequency is W (Weekly)"
+,
+Auto-notification to Provider and Approving Member,"When the Clozapine order is complete, the system sends an auto notification to the provider and Approving Member via VistA Alerts that the order has been dispensed. See Auto-Notify Provider and Approving Member."
+,
+Store and transmit patient data,"Patient data is stored in the long-term temporary global and transmitted to the National Clozapine data files nightly, including the override reason code: (8) REGISTER NON-DUTY HR/WEEKEND (MAX4DAY) See VistA Daily Clozapine Transmission."

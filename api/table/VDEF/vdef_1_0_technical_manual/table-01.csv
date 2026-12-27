@@ -1,0 +1,12 @@
+col_1,col_2,col_3,col_4
+**Menu Name**,**Menu Text**,**Parent Option**,**Comments**
+VDEF STARTUP OPTION,VDEF STARTUP OPTION,No parent: queueable option.,This Scheduled Option is run at system startup. It initiates the individual Request Queue processor jobs.
+VDEF CONFIGURATION MENU,VDEF Configuration and Status,No parent: assign at IRM’s discretion.,Main VDEF menu
+VDEF Activate/Inac Requestor,Activate/INACTIVATE Requestor,VDEF Configuration and Status,Completely turns off VDEF messaging for a VDEF Requestor.
+VDEF Site-Wide Parameters,Site-Wide Parameters,VDEF Configuration and Status,Configures VDEF parameters for the whole VistA site.
+VDEF Request Queue Parameters,Request Queue Parameters,VDEF Configuration and Status,Configures parameters for a VDEF Request Queue.
+VDEF Suspend/Run Request Queue,Suspend/RUN Request Queue,VDEF Configuration and Status,Suspends generation of HL7 messages for a given VDEF Request Queue.
+VDEF Custodial Package Activate/Deactivate,VDEF Custodial Package,VDEF Configuration and Status,Completely turns off VDEF message queuing for all VDEF Events associated with a given custodial package.
+VDEF Request Processor Schedule,Request Processor Schedule,VDEF Configuration and Status,Tells the Request Processor for a given Request Queue when not to run.
+VDEF Status,Status of VDEF components,VDEF Configuration and Status,Displays the current status of VDEF messaging.
+VDEF Event API,VDEF Event API Activate/Inactivate,VDEF Configuration and Status,Completely turns off VDEF message queuing for all VDEF Events for a given VDEF Event.

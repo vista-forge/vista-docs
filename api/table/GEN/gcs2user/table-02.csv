@@ -1,0 +1,12 @@
+col_1,col_2
+**Global**,Either a simple global variable or global array stored on a disk. See Global Variable.
+**Global Variable**,"A variable which is stored on disk, usually as part of a global array."
+**MailMan**,"An electronic mail, teleconferencing, and networking system which is an integral part of the Kernel."
+**MUMPS**,Massachusetts General Hospital Utility Multiprogramming System. Also known as M. This is the computer language used by all VA DHCP applications.
+**Namespace**,A naming convention followed in the VA to identify various applications and to avoid duplication. The namespace is used as the prefix for all routines and globals used by the application.
+**Package**,"A set of MUMPS routines, files, documentation and installation procedures that support a specific function within DHCP."
+**Purging**,Purging is the process of removing old code sheets and batches from the system. This only removes the data associated with a code sheet or batch number and NOT the actual definition of the code sheets or batches.
+**Routine**,"A collection of lines, saved, loaded, called, or overlaid as a single unit. A set of computer instructions or symbolic statements combined to perform a task."
+**Security Key**,Functions very much like your house or office key. Certain options may be locked with a key and that key assigned only to authorized users.
+**Site Configurable**,A term used to refer to features in the system that can be tailored according to the needs of particular sites.
+**System Identifier**,"The system identifier is a three character code that identifies the code sheet type. For example, AMS represents Amis code sheets, NSY represents staffing management code sheets, WGE represents wage survey code sheets, etc."

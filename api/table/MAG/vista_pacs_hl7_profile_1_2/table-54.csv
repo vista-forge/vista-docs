@@ -1,0 +1,22 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+5,2,ID,R,[1..1],0038,00219,Order Status
+6,1,ID,X,[0..0],0121,00220,Response Flag
+7,200,TQ,R,[1..1],,00221,Quantity/Timing
+8,200,CM,RE,[0..1],,00222,Parent
+9,26,TS,R,[1..1],,00223,Date/Time of Transaction
+10,250,XCN,R,[1..1],,00224,Entered By
+11,250,XCN,X,[0..0],,00225,Verified By
+12,250,XCN,RE,[0..1],,00226,Ordering Provider
+13,80,PL,RE,[0..1],,00227,Enterer’s Location
+14,250,XTN,RE,[0..8],,00228,Call Back Phone Number
+15,26,TS,X,[0..0],,00229,Order Effective Date/Time
+16,250,CE,X,[0..0],,00230,Order Control Code Reason
+17,250,CE,RE,[0..1],,00231,Entering Organization
+18,250,CE,X,[0..0],,00232,Entering Device
+19,250,XCN,X,[0..0],,00233,Action By
+20,250,CE,X,[0..0],0339,01310,Advanced Beneficiary Notice Code
+21,250,XON,X,[0..0],,01311,Ordering Facility Name
+22,250,XAD,X,[0..0],,01312,Ordering Facility Address
+23,250,XTN,X,[0..0],,01313,Ordering Facility Phone Number
+24,250,XAD,X,[0..0],,01314,Ordering Provider Address
+25,250,CWE,X,[0..0],,01473,Order Status Modifier

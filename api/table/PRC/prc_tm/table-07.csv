@@ -1,0 +1,64 @@
+Routine,Description
+PRCF58A,Process 1358 Adjustment
+PRCF58A1,1358 Adjustment Continued
+PRCF826,826 Status Of Funds Rpt
+PRCFA8,Process Receiving Reports
+PRCFA921,Routine To Display 921.00 Obligation Transaction
+PRCFA924,Routine To Display 924.00 Receiving Report Transaction
+PRCFAC,Code Sheet Generator
+PRCFAC0,Routine To Process Obligations
+PRCFAC01,Continuation Of Obligation Processing
+PRCFAC02,Continuation Of PRCFAC01
+PRCFAC0J,Justification Display
+PRCFAC1,Code Sheet Generator (Cont)
+PRCFAC2,Process Receiving Reports
+PRCFAC3,Accounting Module
+PRCFAC31,Continuation Of Fiscal Vendor Edit
+PRCFAC32,Bulletin To Supply For Fiscal Vendor Add/Edit
+PRCFAC4,Print PO Obligation History
+PRCFAC5,Reprint A Batch Or Transmission
+PRCFACA,Routine To Process Amendments
+PRCFACB,Background Batch Print Code Sheets
+PRCFACBT,Background Release Of Code Sheets
+PRCFACD,Auto Purge Of Code Sheets
+PRCFACG,Grab A Batch Number
+PRCFACLD,Code Sheet Preload
+PRCFACP,Batch Print Code Sheets
+PRCFACP1,Batch Code Sheets
+PRCFACP2,Continuation Of PRCFACP1
+PRCFACPR,Purge Code Sheets System
+PRCFACPS,Purge Code Sheet Continuation
+PRCFACR,Release Code Sheets To Austin
+PRCFACR0,Continuation Of PRCFACR
+PRCFACR1,Print Transmission And Sent Messages To XM
+PRCFACR2,Miscellaneous Routines For Manipulating Batch Contents
+PRCFACR3,Keypunch A Code Sheet
+PRCFACR4,Edit Code Sheet Code
+PRCFACR5,Retransmit Code Sheets To Austin
+PRCFACS1,Bulletin For Returned Purchase Order
+PRCFACS2,Bulletin For Changed Delivery Date For PO
+PRCFACS3,Bulletin For Returned Purchase Order Amendment
+PRCFACX0,Code Sheet String Generator Continued
+PRCFACX1,Code Sheet String Generator
+PRCFACX2,Pass String To Code Sheet
+PRCFACX5,Build Output Map
+PRCFACXL,Log Code Sheet String Generator
+PRCFACXM,Code Sheet String Generator
+PRCFAES1,ESIG Maintenance Routine
+PRCFAES2,ESIG Maintenance Routine
+PRCFAIS,Pack Ism/EDI Transactions Into 32k Size Messages
+PRCFALCK,Check Fiscal Lock File
+PRCFALD,Routine To Create Current Year YALD Code
+PRCFALOG,Log Code Sheets
+PRCFARR,Build Receiving Report For Electronic Transmission To Austin
+PRCFARR0,Build Receiving Report For Electronic Transmission To Austin
+PRCFARR1,Continuation Of RR For Transmission
+PRCFARR2,Continuation Of RR For Transmission
+PRCFARR3,Continuation Of RR For Transmission
+PRCFARRA,Release Receiving Reports In 442.9 To Austin
+PRCFARRD,Routine To Display FMS Receiving Report Transaction
+PRCFARRQ,Queue Receiving Report For Transmission
+PRCFARRT,Send Receiving Report To Austin
+PRCFATM,Display Types/Counts Of Accounting Tech Documents
+PRCFAUTL,Utility Routine For PRCFA
+PRCFAV,Routine To Process Adjustment Vouchers

@@ -1,0 +1,29 @@
+Number,Name,DD,RD,WR,DEL,LAY
+660,Record of Pros Appliance/Repair,@,,,@,
+660.1,Pros Returned/Condemned,@,,,,
+661,Pros Item Master,@,,,@,
+661.1,Prosthetics HCPCS,@,,@,@,@
+661.2,Pros Stock Item Record,@,,,,
+661.3,Pros Item Location,@,,,@,
+662,Pros Disability Code,@,,@,@,@
+663,Pros AMIS Codes,@,,@,@,@
+663.2,Activities New/Repair Worksheet Totals,@,,,@,
+663.3,Prosthetic Disability Worksheet,@,,,@,
+663.4,Prosthetic Appointment Worksheet,@,,,,
+664,Prosthetic 1358,@,,,,
+664.1,Prosthetic 2529-3,@,,,,
+664.2,Prosthetic Work Order,@,,,,
+664.3,Prosthetic lab Hours Date,@,,,,
+664.4,Pros Laboratory/Restorations Worksheets,@,@,@,@,@
+665,Prosthetics Patient,@,,,@,
+665.1,Prosthetic Home/Liaison Visits,@,,,,
+665.2,Pros Letter,@,,,@,
+665.4,Pros Letter Transactions File,@,,,,
+665.72,Home Oxygen Transactions File,@,,,,
+667,Vehicle of Record,@,,,@,
+667.1,Pros Auto-Adaptive Equip,@,,,@,
+667.2,Auto-Adaptive Manufacturer,@,,,@,
+667.3,V.O.R. Transaction,@,,,,
+668,Prosthetic Suspense,@,,,,
+669.1,Prosthetic Lab W.O#,@,,@,@,@
+669.9,Prosthetics Site Parameters,@,,,,

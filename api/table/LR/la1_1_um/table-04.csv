@@ -1,0 +1,19 @@
+Term,Definition
+FIELD,"In an entry, a specified area used to hold values. The specifications of each VA FileMan field are documented in the file’s data dictionary."
+FIELD NUMBER,The unique number used to identify a field in a file. A field can be referenced by “#” followed by the field number.
+FILE,A set of related records (or entries) treated as a unit.
+FILE MANAGER (VA FILEMAN),VistA’s Database Management System (DBMS). The central component of Kernel that defines the way standard VistA files are structured and manipulated.
+FORM,"In ScreenMan, a group of one or more pages that comprise a complete transaction. Comparable to an INPUT template."
+FORUM,"The central E-mail system within VistA. Developers use FORUM to communicate at a national level about programming and other issues. FORUM is located at the OI Field Office—Washington, DC (162-2)."
+FREE TEXT,A DATA TYPE field value that can contain any printable characters.
+FULL-SCREEN EDITING,The ability to enter data in various locations on the two-dimensional computer display. Compare to scrolling mode.
+GLOBAL VARIABLE,Variable that is stored on disk (M usage).
+HELP PROMPT,The brief help that is available at the field level when entering one or more question marks.
+HISTOGRAM,A type of bar graph that indicates frequency of occurrence of particular values.
+IDENTIFIER,"In VA FileMan, a field that is defined to aid in identifying an entry in conjunction with the NAME field."
+INDEX,An ordered list used to speed retrieval of entries from a file based on a value in some field or fields. The term “simple index” refers to an index that stores the data for a single field; the term “compound index” refers to an index that stores the data for more than one field. Indexes are created and maintained via cross-references.
+INPUT TEMPLATE,A pre-defined list of fields that together comprise an editing session.
+INTEGRATION AGREEMENTS (IA),"Integration Agreements define agreements between two or more VistA software applications to allow access to one development domain by another. VistA software developers are allowed to use internal entry points (APIs) or other software-specific features that are not available to the general programming public. Any software developed for use in the VistA environment is required to adhere to this standard; as such, it applies to vendor products developed within the boundaries of DBA assigned development domains (e.g., MUMPS AudioFax). An IA defines the attributes and functions that specify access. The DBA maintains and records all IAs in the Integration Agreement database on FORUM. Content can be viewed using the DBA menu or the Health Systems Design & Development’s Web page."
+INTERNAL ENTRY NUMBER,The number used to identify an entry within a file. Every record has a unique internal entry number. Often abbreviated as IEN.
+INTERNAL ENTRY NUMBER (IEN),The number used to identify an entry within a file. Every record has a unique internal entry number.
+IRM,Information Resource Management. A service at VA medical centers responsible for computer management and system security.

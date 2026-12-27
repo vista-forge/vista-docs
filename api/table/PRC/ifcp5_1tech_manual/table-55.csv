@@ -1,0 +1,60 @@
+NAME,col_2,col_3,Menu Text,col_5,col_6,col_7,col_8,col_9,Type
+,,Entry Action / Exit Action / Lock / Routine,,,,,,,
+DESCR:,,Description,,,,,,,
+PRCFD ACCTG PAYMENT MENU,,,,Invoice Processing (ACCTG) Menu,,,,,M
+ENTRY:,"D INIT^PRCFQ1,VRQ S^PRCFQ1",,,,,EXIT:,D EX^PRCFQ1,,
+DESCR:,Contains the options used by accounting technicians for processing payments in accounting or returning invoices to voucher audit.,,,,,,,,
+PRCFD ADD NEW INVOICE,,,,New Invoice,,,,,R
+ROUTINE:,NEW^PRCFDE,,,,,,,,
+DESCR:,"This is the initial option used by the Voucher Examiner. It initially records the invoice into the tracking system, requests initial information regarding the invoice and payment and allows the user to either forward it to a service for certification or process the document for payment as appropriate.",,,,,,,,
+PRCFD APPROVE PAYMENT,,,,Approve Payment of Invoices Already Checked in,,,,,R
+ROUTINE:,CERT^PRCFDCI1,,,,,,,,
+DESCR:,"Allows the voucher auditor to approve payment (certify) on documents which have already been checked in using the Log in Payments option. When completed, invoice status is set to IN ACCOUNTING.",,,,,,,,
+PRCFD BULLETIN DUE,,,,Send CI's Due Bulletin,,,,,R
+ROUTINE:,PRCFDBL,,,,,,,,
+DESCR:,Generates a bulletin to CP Officials and CP Clerks to notify them that a CI (Certified Invoice) is due in Fiscal service on a specific date. The date selected will be for those Invoices due in 7 days from the date this option is run. This option will notify the service ONE time only.,,,,,,,,
+PRCFD CHECKIN INVOICE,,,,Log-in Certified Invoices from Services,,,,,R
+ROUTINE:,LOGIN^PRCFDE3,,,,,,,,
+DESCR:,"Allows user to log into Fiscal those invoices that have been certified by the Service and returned to Fiscal. Optionally, allows the user to approve these invoices for payment and forward them to accounting.",,,,,,,,
+PRCFD CREATE SUSPENSION LETTER,,,,Create/Reprint a Suspension Letter,,,,,R
+ROUTINE:,REP^PRCFDSUS,,,,,,,,
+DESCR:,"Allows user to create a suspension letter to a vendor. It assumes that the invoice number, amount of invoice and amount certified have already been entered into the invoice tracking file. ***These items may not be edited using this option***. It also allows user to reprint a letter that had previously been printed.",,,,,,,,
+PRCFD DELETE CI,,,,Delete Certified Invoice,,,,,R
+ROUTINE:,DE^PRCFDE,,,,,,,,
+DESCR:,Allows user to delete a certified invoice. Only records with a Status of Incomplete may be deleted.,,,,,,,,
+PRCFD EDIT INCOMPLETE INVOICE,,,,Incomplete Invoice Edit,,,,,R
+ROUTINE:,EDIT^PRCFDE1,,,,,,,,
+DESCR:,Allows user to complete the initial information on the invoice and forward the document to a service or process the document for payment as appropriate.,,,,,,,,
+PRCFD FMS ERROR PROCESSING,,,,FMS Payment Voucher Error Processing,,,,,R
+ROUTINE:,TPVR^PRCFDPV,,,,,,,,
+DESCR:,Allows Accounting Technician to turn around Payment Vouchers which have not been accepted by FMS. It permits the tech to either return the record to voucher audit for further processing or to make the corrections in accounting.,,,,,,,,
+PRCFD FMS PV INQUIRY,,,,Payment Voucher (PV) Inquiry,,,,,R
+ROUTINE:,TPVI^PRCFDPV,,,,,,,,
+DESCR:,Allows user to do a lookup on the Payment Voucher in the Generic Code Sheet Stack File and determine its status.,,,,,,,,
+PRCFD INVOICE CERT SOD RPT,,,,,Invoice Certification Seg Duties Violation Rpt,,,R,
+ROUTINE:,PRCFSDR,,,,,,,,
+DESCR:,"This report shows requestors, approvers, obligators, and certifiers in IFCAP's Invoice/Tracking module of 1358s and identifies violations of segregation of duties policy. This report identifies 1358s based on certified invoices in the IFCAP invoice/tracking module and does not present 1358s which are certified in other VistA packages or other systems.",,,,,,,,
+PRCFD LATE PAYMENT REPORT,,,,Print Certified Invoice Overdue Reports,,,,,R
+ROUTINE:,QUE^PRCFDCIP,,,,,,,,
+DESCR:,"Generates two reports: a list of all invoices by current location which are past the discount payment date, and a list of all invoices by current location which are past the net payment date.",,,,,,,,
+PRCFD OVERDUE BULLETINS,,,,Generate Overdue Invoice Bulletins,,,,,R
+ROUTINE:,EN^PRCFDBL2,,,,,,,,
+DESCR:,Generates a message to the Control Point Officials and Control Point Clerks of certified invoices that are due back in Fiscal for all dates before and including T+1.,,,,,,,,
+PRCFD PAYMENTS MENU,,,,Payment/Invoice Tracking Menu,,,,,M
+ENTRY:,D VRQ S^PRCFQ1,,,,,,,,
+DESCR:,"Contains options used by Voucher Audit to record an invoice into the system, track its whereabouts, and process it for payment.",,,,,,,,
+PRCFD PROCESS PAYMENT IN ACCTG,,,,Invoice Processing for Payment,,,,,R
+ROUTINE:,PRCFDA,,,,,,,,
+DESCR:,Allows Accounting Technician to enter liquidation information onto the payment file and release the data to FMS (and eventually to CAPPS) for payment.,,,,,,,,
+PRCFD RECHARGE AN INVOICE,,,,Recharge an Invoice,,,,,R
+ROUTINE:,RECHARGE^PRCFDE3,,,,,,,,
+DESCR:,Allows user to tell the system that an invoice has moved from one Service to another. ***It may not be used to indicate that an invoice has been returned to Fiscal.***,,,,,,,,
+PRCFD RETURN INV TO AUDIT,,,,Return Invoice to Voucher Audit,,,,,R
+ROUTINE:,PRCFDRET,,,,,,,,
+DESCR:,Allows Accounting Technician to return an invoice to voucher audit for correction.,,,,,,,,
+PRCFD VENDOR EDIT,,,,Edit FMS Vendor Payment Information,,,,,R
+ROUTINE:,E10^PRCFAC3,,,,,,,,
+DESCR:,Allows editing of the local vendor file and will generate a message to Austin requesting the update or addition of a vendor to the FMS vendor file.,,,,,,,,
+PRCFD VIEW CERTIFIED INVOICE,,,,View Certified Invoice,,,,,R
+ROUTINE:,VIEW^PRCFDCI1,,,,,,,,
+DESCR:,Allows user to view all data contained in the certified invoice file pertaining to a specific invoice.,,,,,,,,

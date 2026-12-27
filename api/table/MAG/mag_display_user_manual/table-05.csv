@@ -1,0 +1,11 @@
+Menu Option,Description
+Image List,Opens the Image List window.
+Abstracts,Opens the Abstracts window. (available as a button on the Toolbar)
+MUSE EKG Window,Opens the MUSE EKG viewer.
+Group Window,Enabled if a Group Abstracts window is open. It is used to bring the window into focus.
+Radiology Exams,Opens the Radiology Exam listing window.
+Progress Notes,Opens the Progress Notes window.
+Clinical Procedures,Opens the Clinical Procedures window.
+Consults,Opens the Consults window. The link to Consults is not available.
+Toolbar -Main,Toggles between displaying the Main Toolbar or not.
+Active Windows,Selecting an entry in the list enables transfer of focus to that window.

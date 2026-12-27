@@ -1,0 +1,13 @@
+Value,Description,VA Usage
+C,Record coming over is a correction and thus replaces a final result,Used
+D,Deletes the OBX record,Not Used
+F,Final results; can only be changed with a corrected result,Used
+I,Specimen in lab; results pending,Used
+N,Not asked,Not Used
+O,Order detail description only (no result),Not Used
+P,Preliminary results,Used
+R,Results entered – not verified,Not Used
+S,Partial results,Not Used
+X,Results cannot be obtained for this observation,Not Used
+U,Results status change to final without retransmitting results already sent as ‘preliminary’.,Not used
+W,Post original as wrong,Not Used

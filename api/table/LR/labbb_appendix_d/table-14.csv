@@ -1,0 +1,6 @@
+FUNC AREA,MENU ABBREV,OPTION NAME,MENU NAME,OPTION DESCRIPTION,Limited Access?,ACCEPTABILITY of TEST CASES
+Norma l,Excep t,Boun d,Invalid,,,
+Ward,W-PO,[LRUPT],Show list of accessions for a patient,Data inquiry only,,
+Ward,W-PR,[LRBLQDR],Patient blood bank record,Data inquiry only,,
+Ward,W-T I,[LREV],Test description information,Data inquiry only,,
+Ward,W-UA,[LRBLQPR],Units assigned/components requested,Data inquiry only,,

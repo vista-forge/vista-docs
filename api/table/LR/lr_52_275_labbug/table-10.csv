@@ -1,0 +1,11 @@
+STEP,ACTION,EXPECTED RESULT,OUTCOME,COMMENTS
+32,Enter <CR> at the prompt,CD Change to new division DA Remove an accession DT Blood transfusion results ET Enter test data PR Previous records RS Request/select/xmatch blood components ... SI Special instructions SL Specimen log-in TA Add tests to a given accession. TD Delete test from an accession TL Test worklist WL Accession area worklist Select Blood bank patient Option:,,
+33,Select RS [Request/select/xmatch blood components ...],CR Blood component requests CT Unit CAUTION tag labels US Select units for patients XM Enter crossmatch results Select Request/select/xmatch blood components Option:,,
+34,Select XM [Enter crossmatch results],Select Patient Name:,,
+35,"Enter “DOE,JOHN” at the prompt",Select units (1-7) to enter XMATCH results: Note: in this example there were multiple units available for xmatch and a list was displayed. This will vary from site to site.,,
+36,Select unit “PMD004”,Antibody screen results not entered. OK to continue ? NO// Note: this prompt will not appear if screen results have been previously entered.,,
+37,Enter “Y” at the prompt Note: see expected result associated with Step 36 above.,XMATCH RESULT:,,
+38,Enter “COMPATIBLE” at the prompt,Note: if a list displays select COMPATIBLE. Select CROSSMATCH COMMENT:,,
+39,Enter <CR> at the prompt,"DATE/TIME UNIT ASSIGNED: SEP 7,2001@07:56// Note: date and time is site specific.",,
+40,Enter “N” at the prompt,Select Patient Name:,,
+41,Enter “^” at the prompt,Do you want to print caution tag labels ? YES//,,

@@ -1,0 +1,13 @@
+col_1,col_2,col_3
+**Variable Name**,**Description**,**When Created**
+"HL(""PID"")","The HL7 processing ID for the message received. (Normally, P for production, T for Training, D for Debug.)",Sent and Received
+"HL(""Q"")","Two quotation marks (""""). This variable can be used to insert a null value in an HL7 field when building HL7 segments.",Sent and Received
+"HL(""RAN"")","The name of the receiving application from the HL7 APPLICATION PARAMETER file (#771) (e.g., Radiology).",Received
+"HL(""SAF"")",The name of the sending facility from the HL7 APPLICATION PARAMETER file (#771).,Sent
+"HL(""SAN"")","The name of the sending application (e.g., Radiology) from the HL7 APPLICATION PARAMETER file (#771) for the message received.",Sent and Received
+"HL(""VER"")",The version number of the HL7 protocol that was used to build the message being sent/received.,Sent and Received
+"HLA(""HLA"",I)","A local array consisting of HL7 segments that form an HL7 message where the variable I is a sequential, whole number starting with the number 1. This array is built by the DHCP application in order to send an HL7 message that is small enough to be built in the local partition space. Otherwise, the ^TMP(""HLA"") global array should be set.",Received
+"HLA(""HLS"",I)","A local array consisting of HL7 segments that form an HL7 message where the variable I is a sequential, whole number starting with the number 1. This array is built by the DHCP application in order to send an HL7 message that is small enough to be built in the local partition space. Otherwise, the ^TMP(""HLS"") global array defined below should be set.",Sent
+HLARYTYP,"This parameter specifies where the acknowledgment array is stored and whether it is a single message or batch acknowledgment. It must equal LM for Local/Single Message, LB for Local/Batch Message, GM for Global/Single Message or GB for Global/Batch Message.",Sent and Received
+HLDT,The parameter in which the message date/time in internal VA FileMan format will be returned. *This parameter must be passed by reference.*,Sent and Received
+HLDT1,The parameter in which the message date/time in HL7 format will be returned. *This parameter must be passed by reference.*,Sent and Received

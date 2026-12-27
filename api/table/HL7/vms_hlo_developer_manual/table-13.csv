@@ -1,0 +1,12 @@
+IEN,Required,Pass-by-Value,The IEN of the entry in the HLO SUBSCRIPTION REGISTRY File (#779.4).
+WHO,Required,Pass-by-Reference,Used to define a new subscriber.
+These subscripts are allowed:,,,
+"""RECEIVING APPLICATION""",Required,"String, 60 char max, required.",
+,ONE of the following four parameters MUST be provided to identify the Receiving Facility:,,
+"""FACILITY LINK IEN""",Optional,IEN of the logical link.,
+"""FACILITY LINK NAME""",Optional,Name of the logical link.,
+"""INSTITUTION IEN""",Optional,Pointer to the INSTITUTION File (#4).,
+"""STATION NUMBER""",Optional,Station number with suffix.,
+,"ONE of the following two parameters MAY be provided - optionally - to identify the middleware to route the message through, such as an interface engine:",,
+"“MIDDLEWARE LINK IEN"")",Optional,Pointer to a logical link for that is setup to communicate with the middleware.,
+"“MIDDLEWARE LINK NAME""",Optional,Name of the link to communicate with the middleware.,

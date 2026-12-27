@@ -1,0 +1,13 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,ITEM#,Element Name,VistA Description
+1,4,SI,R,,,890,Set ID - AIS,Segment Sequence Number.
+2,3,ID,C,,206,763,Segment Action Code,A—Add/Insert D—Delete U—Update Make appointment is A. Cancel appointment is D.
+3,250,CE,R,,,238,Universal Service Identifier,ICD Code^Provisional Diagnosis.
+4,26,TS,C,,,1202,Start Date/Time,Appointment start date time in UTC.
+5,20,NM,C,,,891,Start Date/Time Offset,Not used.
+6,250,CE,C,,,892,Start Date/Time Offset Units,Not used.
+7,20,NM,O,,,893,Duration,Length of appointment.
+8,250,CE,O,,,894,Duration Units,Not used.
+9,10,IS,C,,279,895,Allow Substitution Code,Not used.
+10,250,CE,C,,278,889,Filler Status Code,Not used.
+11,250,CE,O,Y,411,1474,Placer Supplemental Service Information,Not used.
+12,250,CE,O,Y,411,1475,Filler Supplemental Service Information,Not used.

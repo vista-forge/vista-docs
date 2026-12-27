@@ -1,0 +1,22 @@
+col_1,col_2,col_3,col_4
+**Event Code**,**Appt State**,**Event Reason**,**Appt Type**
+S12,Pending,Check-in (CI),Action Required (AR)
+S12,Pending,,No Action Taken (NAT)
+S12,Pending,,Future (F)
+S12,Pending,,Non-Count (NC)
+S12,Pending,,Inpatient (I)
+S12,Pending,,Non-Count Future (NCF)
+S26,Final,No Show (NS),
+S26,Final,No Show (NS),Auto Rebook (ABK)
+S15,Final,Cancelled by Clinic (CC),Re-schedule (RS)
+S 15,Final,Cancelled by Clinic (CC),
+S15,Final,Cancelled by Clinic (CC),Auto Rebook (ABK)
+S15,Final,Cancelled by Patient (CP),Re-schedule (RS)
+S15,Final,Cancelled by Patient (CP),
+S15,Final,Cancelled by Patient (CP),Auto Rebook (ABK)
+S12 or S14,Final,Check Out by Encounter (COE),Non-Count (NC)
+S12 or S14,Final,No Match (NM),Non-Count (NC)
+S12 or S14,Final,Check-out (CO),Action required (AR)
+S12 or S14,Final,Check-out (CO),Inpatient (I)
+S12 or S14,Final,Check-out (CO),Out patient (O)
+S15,Final,Cancelled Terminated (CT),

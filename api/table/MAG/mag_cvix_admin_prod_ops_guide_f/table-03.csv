@@ -1,0 +1,13 @@
+CVIX Transaction Log Fields (export only)
+Requesting Site
+Exception Class Name
+Time to First Byte
+Responding Site
+Command ID
+Parent Command ID
+Façade Image Format Sent
+Façade Image Quality Sent
+Data Source Image Format Received
+Data Source Image Quality Received
+Debug Information
+Thread ID

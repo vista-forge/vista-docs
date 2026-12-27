@@ -1,0 +1,161 @@
+Term,Description
+.001 Field,A field containing the internal entry number of the record.
+.01 Field,The one field that must be present for every file and file entry. It is also called the NAME field. At a file’s creation the .01 field is given the label NAME. This label can be changed.
+Abbreviated Response,This feature allows you to enter data by typing only the first few characters for the desired response. This feature will not work unless the information is already stored on the computer.
+Access Codes,"In VA FileMan, a string of codes that determines your security access to files, fields, and templates. In Kernel, you enter an Access Code to identify yourself during signon."
+Alerts,"Brief online notices that are issued to users as they complete a cycle through the menu system. Alerts are designed to provide interactive notification of pending computing activities, such as the need to reorder supplies or review a patient’s clinical test results. Along with the alert message is an indication that the View Alerts common option should be chosen to take further action."
+Alternate Editor,One of the text editors available for use from VA FileMan. Editors available vary from site to site. They are entries in the ALTERNATE EDITOR (#1.2) file.
+ANSI,American National Standards Institute.
+ANSI M,The M (formerly known as MUMPS) programming language is a standard recognized by the American National Standard Institute (ANSI). M stands for Massachusetts Utility Multi-programming System.
+API,"Program calls provided for use by application developers. APIs allow developers to carry out standard computing activities without needing to duplicate utilities in their own software. APIs also further DBA goals of system integration by channeling activities, such as adding new users, through a limited number of callable entry points. VistA APIs fall into the following three categories: “Supported API”—These are callable routines, which are supported for general use by all VistA applications. “Controlled Subscription API”—These are callable routines for which you must obtain an Integration Control Registration (ICR; formerly referred to as Integration Agreements [IAs]) to use. “Private API”—Where only a single application is granted permission to use an attribute/function of another VistA package. These ICRs are granted for special cases, transitional problems between versions, and release coordination."
+Array,An arrangement of elements in one or more dimensions. An M array is a set of nodes referenced by subscripts that share the same variable name.
+At-Sign (@),"A VA FileMan security Access Code that gives the user Programmer-level access to files and to VA FileMan’s developer features. Also, the character @ (i.e., at-sign) is used at VA FileMan field prompts to delete data. See also Programmer Access. CAUTION: Programmer access in VistA is defined as DUZ(0)=“@”. It grants the privilege to become a developer in VistA. Programmer access allows you to work outside many of the security controls enforced by VA FileMan, enables access to all VA FileMan files, access to modify data dictionaries, etc. It is important to proceed with caution when having access to the system in this way."
+Audit Trail,The record or log of an ongoing audit.
+Auditing,The monitoring and recording of computer use.
+Backward Pointer,A pointer to your current file from another file; used in the extended pointer syntax.
+Boolean Expression,"A logical comparison between values yielding a true or false result. In M, Zero means false and non-Zero (often one) means true."
+Callable Entry Point,An authorized developer call that can be used in any VistA application package. The DBA maintains the list of DBIC-approved entry points.
+Canonic Number,A number with no leading Zeroes and no trailing Zeroes after a decimal point.
+Caption,"In ScreenMan, a label displayed on the screen. Captions often identify fields that are to be edited."
+Checksum,The result of a mathematical computation involving the individual characters of a routine or file.
+Command Area,"In ScreenMan, the bottom portion of the screen, which is used to display help information and to accept user commands."
+Common Menu,"The Common menu consists of options that are available to all users. Entering two question marks at the menus select prompt displays any secondary menu options available to the signed-on user, along with the common options available to all users."
+Controlled Subscription Integration Control Registration,"This applies where the Integration Control Registration (ICR) describes attributes/functions that must be controlled in their use. The decision to restrict the IA is based on the maturity of the custodian package. Typically, these IAs are created by the requesting package based on their independent examination of the custodian package’s features. For the IA to be approved the custodian grants permission to other VistA packages to use the attributes/functions of the IA; permission is granted on a one-by-one basis where each is based on a solicitation by the requesting package. An example is the extension of permission to allow a package (e.g., Spinal Cord Dysfunction) to define and update a component that is supported within the Health Summary package file structures."
+Cross-Reference,"An attribute of a field or a file that identifies an action that should take place when the value of a field is changed. Often, the action is the placement of the field’s value into an index. A Traditional cross-reference is defined with a specific field. A New-Style cross-reference is a file attribute and can be composed of one or more fields. New-Style cross-references are stored in the INDEX (#.11) file."
+Cursor,"On your display terminal, the line or rectangle identifying where your next input is placed on the screen."
+Data,"A representation of facts, concepts, or instructions in a formalized manner for communication, interpretation, or processing by humans or by automatic means. The information you enter for the computer to store and retrieve. Characters that are stored in the computer system as the values of local or global variables. VA FileMan fields hold data values for file entries."
+Data Attribute,"A characteristic unit of data such as length, value, or method of representation. VA FileMan field definitions specify data attributes."
+Data Dictionary,"A record of a file’s structure, its elements (fields and their attributes), and relationships to other files. Often abbreviated as DD."
+Data Dictionary Access,A user’s authorization to write/update/edit the data definition for a computer file. Also known as DD Access.
+Data Integrity,This term refers to the condition of patient records in terms of completeness and correctness. It also refers to the process in which a particular patient’s data is synchronized at all the sites in which that patient receives care.
+Data Type,"The kind of data stored in a field. For example, the following are VA FileMan DATA TYPE field values: NUMERIC COMPUTED WORD-PROCESSING"
+Database,"An organized collection of data spanning many files. Often, all the files on a system constitute that system’s database."
+Database Management System (DBMS),"A collection of software that handles the storage, retrieval, and updating of records in a database. A Database Management System (DBMS) controls redundancy of records and provides the security, integrity, and data independence of a database."
+"Database, National",A database that contains data collected or entered for all VHA sites.
+DBA,"The Database Administrator (DBA) oversees software development with respect to VistA Standards and Conventions (SAC) such as namespacing. Also, this term refers to the Database Administration function and staff."
+DBIA,Database Integration Agreement. See also Integration Control Registration (ICR).
+Decentralized Hospital Computer Program (DHCP),"Decentralized Hospital Computer Program (now known as Veterans Health Information Systems and Technology Architecture [VistA]). VistA software, developed by VA, is used to support clinical and administrative functions at VA Medical Centers nationwide. It is written in M and, via the Kernel, runs on all major M implementations regardless of vendor. VistA is composed of packages that undergo a verification process to ensure conformity with namespacing and other VistA standards and conventions. See also VistA."
+Default,"A computer-provided response to a question or prompt. The default might be a value pre-existing in a file. Often, you can change a default."
+Department of Veterans Affairs (VA),The Department of Veterans Affairs (formerly known as the Veterans Administration.)
+Device,"Peripheral connected to the host computer, such as a printer, terminal, disk drive, modem, and other types of hardware and equipment associated with a computer. The host files of underlying operating systems may be treated like devices in that they may be written to (e.g., for spooling)."
+Device Prompt,A Kernel prompt at which you identify where to send your output.
+Dictionary,Database of specifications of data and information processing resources. VA FileMan’s database of data dictionaries is stored in the FILE of files (#1).
+Direct Mode Utility,"A developer call that is made when working in direct Programmer mode. A direct mode utility is entered at the MUMPS prompt (e.g., >D ^XUP). Calls that are documented as direct mode utilities cannot be used in application software code."
+Domain,A site for sending and receiving mail.
+Double Quotes (“”),"Symbol used in front of a Common menu option’s text or synonym to select it from the Common menu. For example, the five-character string “TBOX” selects the User’s Toolbox [XUSERTOOLS] option on the Common menu."
+DUZ,Local variable holding the user number that identifies the signed-on user.
+DUZ(0),Local variable that holds the File Manager Access Code of the signed-on user.
+Edit Window,"In ScreenMan, the area in which you enter or edit data. It is highlighted with either reverse video or an underline. In Screen Editor, the area in which you enter and edit text; the area between the status bar and the ruler."
+Entry,A record in a file. “Entry” and “record” are used interchangeably.
+EPMO,"Enterprise Program Management Office, now known as Product Delivery Service (PDS)."
+Error Trap,"A mechanism to capture system errors and record facts about the computing context such as the local symbol table, last global reference, and routine in use. Operating systems provide tools such as the %ER utility. The Kernel provides a generic error trapping mechanism with use of the ^%ZTER global and ^XTER* routines. Errors can be trapped and, when possible, the user is returned to the menu system."
+Extended Pointers,A means to reference fields in files other than your current file.
+Facility,Geographic location at which VA business is performed.
+Field,"In an entry, a specified area used to hold values. The specifications of each VA FileMan field are documented in the file’s data dictionary."
+Field Number,The unique number used to identify a field in a file. A field can be referenced by # followed by the field number.
+File,A set of related records (or entries) treated as a unit.
+File Manager (VA FileMan),VistA’s Database Management System (DBMS). The central component of Kernel that defines the way standard VistA files are structured and manipulated.
+Form,"In ScreenMan, a group of one or more pages that comprise a complete transaction. Comparable to an INPUT template. See also ScreenMan Forms."
+FORUM,"The central email system within VistA. Developers use FORUM to communicate at a national level about programming and other issues. FORUM is located at the OI Field Office—Washington, DC (162-2)."
+FREE TEXT,A DATA TYPE field value that can contain any printable characters.
+Full-Screen Editing,The ability to enter data in various locations on the two-dimensional computer display. Compare to scrolling mode.
+Global Variable,Variable that is stored on disk (M usage).
+Help Prompt,The brief help that is available at the field level when entering one or more question marks.
+Histogram,A type of bar graph that indicates frequency of occurrence of values.
+Identifier,"In VA FileMan, a field that is defined to aid in identifying an entry in conjunction with the NAME field."
+Index,An ordered list used to speed retrieval of entries from a file based on a value in some field or fields. Definitions: Simple Index—Refers to an index that stores the data for a single field. Compound Index—Refers to an index that stores the data for more than one field. Indexes are created and maintained via cross-references.
+INPUT Template,"A pre-defined list of fields that together comprise an editing session. Within INPUT templates, subfiles can now be edited in more than one place within the template, so that different subfields can be edited each time."
+Integration Control Registration (ICR),"Integration Control Registrations (ICRs) define agreements between two or more VistA software applications to allow access to one development domain by another. VistA software developers are allowed to use internal entry points (APIs) or other software-specific features that are not available to the general programming public. Any software developed for use in the VistA environment is required to adhere to this standard; as such, it applies to vendor products developed within the boundaries of DBA assigned development domains (e.g., MUMPS AudioFax). An ICR defines the attributes and functions that specify access. The DBA maintains and records all ICRs in the Integration Agreement database on FORUM. Content can be viewed using the DBA menu or the Product Delivery Service (PDS) VA Intranet website."
+Internal Entry Number (IEN),The number used to identify an entry within a file. Every record has a unique internal entry number. Often abbreviated as IEN.
+IRM,Information Resource Management; now referred to as system administrators. A service at VA medical centers responsible for computer management and system security.
+ISO,Information Security Officer.
+Kernel,"A VistA software package that functions as an intermediary between the host operating system and VistA applications. Kernel includes installation, menu, security, and device services."
+Key,"A group of fields that, taken collectively, uniquely identifies a record in a file or subfile. All fields in a key must have values. Definitions: Simple Key—Refers to keys that are composed of only one field. Compound Key—Refers to keys that are composed of more than one field. Keys are stored in the KEY (#.31) file."
+LAN,Local Area Network.
+LAYGO,A user’s authorization to create a new entry when editing a computer file. An acronym for Learn As You Go.
+Line Editor,The VA FileMan editor that lets you input and change text on a line-by-line basis. The Line Editor works in scrolling mode. See also Screen Editor.
+Lookup,To find an entry in a file using a value for one of its fields.
+MailMan,An electronic mail system (email) that allows you to send messages to and receive them from other users via the computer. It is part of VistA.
+Menu,A list that includes the names of options from which you can select an activity.
+Menu System,The overall Menu Manager logic as it functions within the Kernel framework.
+Menu Text,"The descriptive words that appear when a list of option choices is displayed. Specifically, the Menu Text field of the OPTION (#19) file. For example, User’s Toolbox is the menu text of the XUSERTOOLS option. The option’s synonym is TBOX."
+Multiple,A VA FileMan DATA TYPE field value that allows more than one value for a single entry. See also Subfile.
+MUMPS (M),Abbreviated as M. The American National Standards Institute (ANSI) computer language used by VA FileMan and throughout VistA. It is software that consists of a high-level programming language and a built-in database. The MUMPS acronym stands for Massachusetts General Hospital Utility Multi Programming System.
+Name Field,The one field that must be present for every file and file entry. It is also called the .01 field. At a file’s creation the .01 field is given the label NAME. This label can be changed.
+Namespace,"A convention for naming VistA package elements. The Database Administrator (DBA) assigns unique character strings for package developers to use in naming routines, options, and other package elements so that packages may coexist. The DBA also assigns a separate range of file numbers to each package."
+Navigation,Navigation meanings: Switching your reference point from one file to another. Moving your cursor around a terminal display or a document using cursor keys and other commands.
+Node,"In a tree structure, a point at which subordinate items of data originate. An M array element is characterized by a name and a unique subscript. Thus, the terms: node, array element, and subscripted variable are synonymous. In a global array, each node might have specific fields or “pieces” reserved for data attributes such as name."
+Non-Canonic Number,A number with either leading Zeroes or trailing Zeroes after a decimal point. M treats non-canonic numbers as text instead of as numbers.
+Non-NULLl,A value other than NULL. A space and Zero are non-NULL values.
+NULLl,Empty. A field or variable that has no value associated with it is NULL.
+NULL Response,"When replying to a prompt, pressing only the Enter key, abbreviated as <Enter>, to enter nothing."
+Numeric Expression,An expression whose value is a number. Compare to string expression.
+Numeric Field,Response that is limited to a restricted number of digits. It can be dollar valued or a decimal figure of specified precision.
+OIT,Office of Information and Technology
+OIFO,Office of Information Field Office.
+Operator,One of the processes that is done to the elements in an expression to create a value.
+Option,"A computing activity that you can select, usually a choice from a menu."
+Option Name,"Name field in the OPTION (#19) file (e.g., XUMAINT for the option that has the menu text “Menu Management”). Options are namespaced according to VistA conventions monitored by the DBA."
+Package (Software),"The set of programs, files, documentation, help prompts, and installation procedures required for a given application (e.g., Laboratory, Pharmacy, and PIMS). A VistA software environment is composed of elements specified via the PACKAGE (#9.4) file. Elements include files, associated templates, namespaced routines, and namespaced file entries from the OPTION, HELP FRAME, BULLETIN, and FUNCTION files. As public domain software, VistA software can be requested through the Freedom of Information Act (FOIA)."
+Pattern Match,"In M, an operator that compares the contents of a variable or literal to a specified pattern of characters or kinds of characters."
+PDS,Product Delivery Service (PDS).
+POINTER TO A FILE,A DATA TYPE field value that contains an explicit reference to an entry in a file. POINTER TO A FILE-type fields are used to relate files to each other.
+Popup Page,"In ScreenMan, a page that overlays the regular ScreenMan screen to present the contents of a selected Multiple."
+Preferred Editor,"The editor always entered when you access a WORD-PROCESSING-type field, which is your default editor. Kernel must be present to establish a Preferred Editor."
+Primary Key,"A Data Base Management System construct, where one or more fields uniquely define a record (entry) in a file (table). The fields are required to be populated for every record on the file, and are unique, in combination, for every record on the file."
+Primary Menu,The list of options presented at sign-on. Each user must have a primary menu to sign-on and reach Menu Manager. Users are given primary menus by system administrators. This menu should include most of the computing activities the user needs.
+PRINT Template,"The stored specifications of a printed report, including fields to be printed and formatting instructions."
+Private Integration Control Registration Number,"Where only a single application is granted permission to use an attribute/function of another VistA package. These ICRs are granted for special cases, transitional problems between versions, and release coordination. A Private ICR is also created by the requesting package based on their examination of the custodian package’s features. Example: one package distributes a patch from another package to ensure smooth installation."
+Programmer Access,"The ability to use VA FileMan features that are reserved for application developers. Referred to as “having the at-sign (@)” because the at-sign is the DUZ(0) value that grants Programmer access. Programmer access in VistA is defined as DUZ(0)=“@”. It grants the privilege to become a developer in VistA. Programmer access allows you to work outside many of the security controls enforced by VA FileMan, enables access to all VA FileMan files, access to modify data dictionaries, etc. It is important to proceed with caution when having access to the system in this way."
+Prompt,A question or message from the computer that requires the user’s response.
+Record,A set of data pertaining to a single entity in a file; an entry in a file.
+Record Number,See also Internal Entry Number.
+Relational Navigation,Changing your current (or primary) file reference to another file. Relational navigation is accomplished by using the extended pointer syntax without specifying a field in the referenced file.
+Required Field,A field that cannot be left NULL for an entry.
+Reverse Video,"The reversal of light and dark in the display of selected characters on a video screen. For example, if text is normally displayed as black letters on a white background, reverse video presents the text as white letters on a black background or vice versa."
+Routine,"Program or a sequence of instructions called by a program that may have some general or frequent use. M routines are groups of program lines, which are saved, loaded, and called as a single unit via a specific name."
+SAC,"Standards and Conventions. Through a process of quality assurance, all VistA software is reviewed with respect to SAC guidelines as set forth by the Standards and Conventions Committee (SACC)."
+SACC,VistA’s Standards and Conventions Committee. This Committee is responsible for maintaining the SAC.
+Scattergram,A graph in which occurrences of two fields are displayed on an X-Y coordinate grid to aid data analysis.
+Screen Editor,VA FileMan’s Screen-oriented text editor. It can be used to enter data into any WORD-PROCESSING field using full-screen editing instead of line-by-line editing. See also Line Editor.
+ScreenMan,The set of routines that supports Screen-oriented data editing and data display.
+ScreenMan Forms,"Screen-oriented display of fields, for editing or simply for reading. VA FileMan’s Screen Manager is used to create forms that are stored in the FORM (#.403) file and exported with a software application. Forms are composed of blocks (stored in the BLOCK [#.404] file) and can be regular, full screen pages or smaller, “popup” pages."
+Screen-Oriented,A computer interface in which you see many lines of data at a time and in which you can move your cursor around the display screen using screen navigation commands. Compare to Scrolling Mode.
+Scrolling Mode,The presentation of the interactive dialog one line at a time. Compare to Screen-oriented.
+SEARCH Template,"A SEARCH template contains the saved results of a search operation. Usually, the actual entries found are stored in addition to the criteria used to select those entries."
+Security Key,The purpose of Security Keys is to set a layer of protection on the range of computing capabilities available with a particular software package. The availability of options is based on the level of system access granted to each user.
+Sensitive Patient,"Patient whose record contains certain information, which may be deemed sensitive by a facility, such as political figures, employees, patients with a particular eligibility or medical condition. If a shared patient is flagged as sensitive at one of the treating sites, a bulletin is sent to the DG SENSITIVITY mail group at each subscribing site telling where, when, and by whom the flag was set. Each site can then review whether the circumstances meet the local criteria for sensitivity flagging."
+Server,"The computer where the data and the Business Rules reside. It makes resources available to client workstations on the network. In VistA, it is an entry in the OPTION (#19) file. An automated mail protocol that is activated by sending a message to a server at another location with the “S.server” syntax. A server’s activity is specified in the OPTION (#19) file and can be the running of a routine or the placement of data into a file."
+SET OF CODES,A DATA TYPE field value where a short character string is defined to represent a longer value.
+Simple Extended Pointers,An extended pointer that uses a pre-existing pointer relationship to access entries in another file.
+Site Manger/IRM Chief,"At each site, the individual who is responsible for managing computer systems, installing and maintaining new modules, and serving as a liaison to the CIO Field Offices."
+Software (Package),"The set of programs, files, documentation, help prompts, and installation procedures required for a given application (e.g., Laboratory, Pharmacy, and PIMS). A VistA software environment is composed of elements specified via the PACKAGE (#9.4) file. Elements include files, associated templates, namespaced routines, and namespaced file entries from the OPTION, HELP FRAME, BULLETIN, and FUNCTION files. As public domain software, VistA software can be requested through the Freedom of Information Act (FOIA)."
+Sort,"To place items in order, often in alphabetical or numeric sequence."
+SORT Template,"A SORT template contains the stored record of sort specifications. It contains sorting order, as well as restrictions on the selection of entries. Used to prepare entries for printing."
+Spacebar Return Spacebar Enter,You can answer a VA FileMan prompt by pressing the Spacebar and then the Enter (or Return key). This indicates to VA FileMan that you would like the last response you were working on at that prompt recalled.
+Special Queuing,Option attribute indicating that Task Manager should automatically run the option whenever the system reboots.
+Stuff,"To place values directly into a field, usually with no user interaction."
+Subentry,An entry in a Multiple; also called a Subrecord.
+Subfield,A field in a Multiple.
+Subfile,"The data structure of a Multiple. In many respects, a Subfile has the same characteristics as a File."
+Subscript,"A symbol that is associated with the name of a set to identify a particular subset or element. In M, a numeric or string value that: is enclosed in parentheses, is appended to the name of a local or global variable and identifies a specific node within an array."
+Supported Reference Integration Control Registration,This applies where any VistA application may use the attributes/functions defined by the Integration Control Registration (ICR); these are also called “Public”). An example is an IA that describes a standard API such as DIE or VADPT. The package that creates/maintains the Supported Reference must ensure it is recorded as a Supported Reference in the IA database. There is no need for other VistA packages to request an IA to use these references; they are open to all by default.
+Task Manager (TaskMan),Kernel module that schedules and processes background tasks (aka TaskMan)
+Template,"Means of storing report formats, data entry formats, and sorted entry sequences. A template is a permanent place to store selected fields for use later. Edit sequences are stored in the INPUT TEMPLATE (#.402) file, print specifications are stored in the PRINT TEMPLATE (#.4) file, and search or sort specifications are stored in the SORT TEMPLATE (#.401) file."
+Terminal Emulation,Using one kind of terminal or computer display to mimic another kind. Often used with PC remote communication applications.
+Terminal Type,"The designation of the kind of computer peripheral being used (e.g., the kind of video display or printer). Full terminal type functionality is supplied by Kernel."
+Trigger,"A type of VA FileMan cross-reference. Often used to update values in the database given certain conditions (as specified in the trigger logic). For example, whenever an entry is made in a file, a trigger could automatically enter the current date into another field holding the creation date."
+Truth Test,"An evaluation of an expression yielding a true or false result. In M, usually either of the following is returned from a truth test: 1—True. 0—False."
+UCI,"User Class Identification, a computing area. The MGR UCI is typically the Manager’s account, while VAH or ROU may be Production accounts."
+Up-Arrow,The ^ character (caret); used in VA FileMan for exiting an option or canceling a response. Also used in combination with a field name or prompt to jump to the specified field or prompt.
+Upload,Send a file from one computer system to another (usually using communications software).
+User Access,"This term is used to refer to a limited level of access, to a computer system, which is sufficient for using/operating a package, but does not allow programming, modification to data dictionaries, or other operations that require Programmer access. Any option, for example, can be locked with the XUPROGMODE security key, which means that invoking that option requires Programmer access. The user’s access level determines the degree of computer use and the types of computer programs available. The System Manager assigns the user an access level."
+VA,Department of Veterans Affairs (VA).
+VA FileMan (FileMan),VistA’s Database Management System (DBMS). The central component that defines the way standard VistA files are structured and manipulated.
+VAMC,Veterans Affairs Medical Center.
+Variable,"Character (or group of characters) that refers to a value. M (previously referred to as MUMPS) recognizes three types of variables: Local variables—Exist in a partition of main memory and disappear at sign-off. Global variables—Stored on disk, potentially available to any user. Global variables usually exist as parts of global arrays. The term “global” may refer either to a global variable or a global array. Special variables—Defined by systems operations (e.g., $TEST)."
+Verify Code,"The Kernel’s Sign-on/Security system uses the Verify Code to validate the user’s identity. This is an additional security precaution used in conjunction with the Access Code. Verify Codes shall be at least 8 characters in length and contain three of the following four kinds of characters: Letters (lowercase) Letters (uppercase) Numbers Characters that are neither letters nor numbers (e.g., #, @, or $). If entered incorrectly, the system does not allow the user to access the computer. To protect the user, both codes are invisible on the terminal screen."
+VHA,Veterans Health Administration.
+VISN,Veterans Integrated Service Network
+VistA,"The Veterans Health Information Systems and Technology Architecture (VistA), within the Department of Veterans Affairs, is the component of the Veterans Health Administration that develops software and installs, maintains, and updates compatible computer systems in VA medical facilities. (Previously known as the Decentralized Hospital Computer Program [DHCP].)"
+WAN,Wide Area Network.

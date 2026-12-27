@@ -1,0 +1,22 @@
+col_1,col_2
+Value,Description
+L,Below low normal
+H,Above high normal
+LL,Below lower panic limits
+HH,Above upper panic limits
+\<,Below absolute low-off instrument scale
+\>,Above absolute high-off instrument scale
+N,Normal (applies to non-numeric results)
+A,Abnormal (applies to non-numeric results)
+AA,"Very abnormal (applies to non-numeric results, analogous to panic limits for numeric results)"
+Null,"No range defined, or normal ranges don’t apply"
+U,Significant change up
+D,Significant change down
+B,Better—use when direction not relevant
+W,Worse—use when direction not relevant
+For microbiology susceptibilities only:,
+S,Susceptible
+R,Resistant
+I,Intermediate
+MS,Moderately susceptible
+VS,Very susceptible

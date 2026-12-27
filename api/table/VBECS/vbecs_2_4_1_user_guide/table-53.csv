@@ -1,0 +1,42 @@
+Orderable Reflex Tests
+CPRS Ordered Tests
+Orderable Reflex tests displayed in UC_45
+TAS (Type & Screen) May be configured as: ABS only ABS plus Autocontol ABS plus DAT
+Repeat ABS*
+Patient Antigen Typing
+"DAT (or Repeat DAT, if configured to ABS plus DAT)"
+DAT IgG
+DAT Comp
+ABID
+Repeat DAT*
+DAT IgG
+DAT Comp
+Patient Antigen Typing
+ABO/Rh
+DAT
+DAT IgG
+DAT Comp
+ABID
+Repeat DAT*
+DAT IgG
+DAT Comp
+Patient Antigen Typing
+ABS (Patient Antibody Screen) May be configured as: ABS only ABS plus Autocontol ABS plus DAT
+"DAT (or Repeat DAT, if configured to ABS plus DAT)"
+DAT Comp
+Repeat DAT*
+ABID
+Repeat DAT*
+DAT IgG
+DAT Comp
+Patient Antigen Typing
+Patient Antigen Typing
+DAT
+Patient Antigen Typing
+ABID
+DAT IgG (Patient lgG DAT)
+DAT Comp (Patient Complement DAT)
+TRW (Transfusion Reaction Workup)
+"May not order repeat tests as there are no original reaction result entries for comparison. For pre-transfusion specimen, repeats can be ordered. Post-transfusion specimen will need to have CPRS ordered tests to allow order of repeat tests."
+CPRS component order that autogenerates a crossmatch test
+"(RBC, WB, and when an individual unit has > 2 mL RBC contamination)"

@@ -1,0 +1,46 @@
+col_1,col_2,col_3
+**Error Code**,**Error Message**,**Reason**
+NAUC^\<LIN\>,"""No actual unit cost for this ITEM.""",There is no Actual Unit Cost entry for the \<LIN\> Item in the Procurement & Accounting Transactions file.
+NCNO^\<LIN\>,"""The type of order is not a P.O. and no contract number was entered for this ITEM in this P.O.""",The order is a Direct Order. There is no contract number entered for this \<LIN\> Item in the Procurement & Accounting Transactions file.
+NDD,"""No delivery date for this P.O. in file 442.""",There is no Delivery Date in the Procurement & Accounting Transactions file.
+NDP0,"""No entry in file 440.2 for direct delivery patient pointer.""",The Direct Delivery Patient entered in the Procurement & Accounting Transactions file for this purchase order cannot be found in file 440.2.
+NES,,There is no Electronic Signature entry in Procurement & Accounting Transactions file.
+NFT0^\<SITE\>,"""No entry in file 411.2 for facility type pointer from file 411.""",There is no entry in the Facility Type file (file 411.2) for the Facility Type field of the Admin. Activity Site Parameter file (file 411).
+NFT^\<SITE\>,"""No facility type pointer for site in file 411.""",The Admin. Activity Site Parameter file has no entry in it.
+NI2N^\<ITEM\>,"""No ITEM node 2 for this P.O.""",There are no ITEMS listed under the Item multiple in the Procurement & Accounting Transactions file (file 442).
+NMIC,"""No mail invoice city in file 411.""",The city listed for No Mail Invoice could not be found in the Admin. Activity Site Parameter file.
+NMIL,"""Node 4 in file 411 missing.""",No MAIL INVOICE LOCATION in Admin. Activity Site Parameter file (file 411).
+NMIS,"""No state file pointer in file 411.""",No Mail Invoice State pointer in Admin. Activity Site Parameter file.
+NMIZ,"""No mail invoice ZIP CODE entry in file 411.""",No Mail Invoice Zip in Admin. Activity Site Parameter file.
+NNET,"""No NET amount entry for this P.O.""",There is no Net Amount entry in the Procurement & Accounting Transactions file.
+NOPR,"""No PROPOSAL entry in file 442 for this P.O.""",There is no Proposal entry in Procurement & Accounting Transactions file.
+NOPT,"""No patient file entry for direct delivery patient pointer.""",There is no entry in the Patient file (file 2) for the Direct Delivery Patient entered for this P.O. in file 442.
+NP12,"""No node 12 in file 442 for this P.O.""",No electronic signature in Procurement & Accounting Transactions file (file 442).
+NP12,"""Node 12 missing in record.""",No invoice address in Procurement & Accounting Transactions file (file 442).
+NPH,"""No phone number for this PPM in the person file.""",The P&C user does not have a phone number entry in the Person File under his/her entry.
+NPH,"""No phone number for this PPM in the person file.""",The person file does not have a phone number listed for this PPM.
+NPHN,"""No phone number node in the person file for this PPM.""",The P&C user does not have a phone number node in the Person File under his/her record entry.
+NPIA,"""Invoice address missing.""",There is no Invoice Address in node 12 in the Procurement & Accounting Transactions file.
+NPO0,"""Zero node of record missing. Unable to check further.""",No Procurement & Accounting Transactions file (file 442) entry exists.
+NPO1,"""Label is missing in record.""","No VENDOR, SHIP TO or ACCOUNTING information found for the Procurement & Accounting Transactions file record."
+NPOD,"""No purchase order date for this P.O.""",There is no Purchase Order Date in the Procurement & Accounting Transactions file (file 442).
+NPPM,"""No purchasing agent entry in file 442 for this P.O.""",There is no Purchasing Agent/PPM Agent entry in the Procurement & Accounting Transactions file.
+NPPT,"""No prompt payment terms entered in P.O.""",There are no Prompt Payment Terms entries in Procurement & Accounting Transactions file (file 442).
+NQTY^\<LIN\>,"""No quantity listed for this ITEM.""",There is no Quantity listed for the Line Item Number (\<LIN\>) in the Procurement & Accounting Transactions file.
+NRL,"""No receiving location node in file 411.""",No Receiving Location node in Admin. Activity Site Parameter file.
+NSC,"""No Source Code for type of order for this P.O.""",No source code entry in the Procurement & Accounting Transactions file.
+NSIT,"""No site entry in file 442.""",No Site entry in Procurement & Accounting Transactions file.
+NSP0^\<SITE\>,"""No node zero in file 411.""",No FACILITY TYPE pointer in Admin. Activity Site Parameter file for SITE in Procurement & Accounting Transactions file.
+NST0,"""No state file node zero.""",No STATE entry in State file (file 5) for Vendor Address State pointer in Vendor file.
+NSTA,"""Abbreviation missing in state file entry.""",No Abbreviation in State file.
+NSTA,"""No Abbreviation in State file.""",There is no abbreviation in the state file for this state.
+NSTDP,"""No State file pointer in Direct Delivery Address in 440.2.""",No State file pointer in Direct Delivery Address field in Direct Delivery Patients file.
+NSTL,"""No Ship to pointer to entry in file 441.""",No Ship To pointer to Admin. Activity Site Parameter file.
+NSTP,"""No pointer from the Vendor Address to the State file.""",No Vendor Address State file pointer in the Vendor file.
+NSTS,"""Within file 411 there is no Ship To suffix for the receiving location for this EDI P.O.""",The Ship To entry for this purchase order in file 442 cannot be found in file 411 (Ship To Suffix). An EDI purchase order requires the Ship To suffix.
+NSTT,"""No State file pointer in Receiving Location in file 411.""",No State File pointer in Receiving Location multiple in Admin. Activity Site Parameter file.
+NUNI^\<LIN\>,"""No name entry in unit of purchase file for unit of purchase pointer in ITEM entry in P.O. file.""",No Name entry in the Unit of Issue file (file 420.5) for the Unit of Purchase entry for the \<LIN\> Item in the Procurement & Accounting Transactions file.
+NUOP^\<LIN\>,"""No unit of purchase pointer for this ITEM in this P.O.""",No Unit of Purchase pointer entered for the \<LIN\> Item in the Procurement & Accounting Transactions file.
+NUPN^\<LIN\>,"""No entry in unit of issue file for unit of purchase pointer in ITEM entry in P.O. file.""",No entry in the Unit of Issue file (file 420.5) for the Unit of Purchase entry for the \<LIN\> Item in the Procurement & Accounting Transactions file.
+NV0,"""No node zero in vendor file.""",No Vendor file (file 440) entry for the Vendor pointer from Procurement & Accounting Transactions file (file 442).
+NVID,"""Missing a vendor ID number for an EDI vendor.""",There is no Vendor ID Number for an EDI Vendor in the Vendor file.

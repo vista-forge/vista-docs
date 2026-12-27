@@ -1,0 +1,81 @@
+File#,File Name,Node,Fields (Keys In Boxes),Cross References
+1.521,SQLI_SCHEMA,"^DMSQ(""S"",D0,0)",(#.01) S_NAME [1F],S_NAME(B)
+,,,(#2) S_DESCRIPTION [2F],
+,,"^DMSQ(""S"",D0,1)",(#1) S_SECURITY [1F] *for future use,
+1.52101,SQLI_KEY_WORD,"^DMSQ(""K"",D0,0)",(#.01) KEY_WORD [1F],KEY_WORD(B)
+,,,,
+1.5211,SQLI_DATA_TYPE,"^DMSQ(""DT"",D0,0)",(#.01) D_NAME [1F],D_NAME(B)
+,,,(#1) D_COMMENT [2F],
+,,,(#3) D_OUTPUT_FORMAT [3P] *for future use,
+,,"^DMSQ(""DT"",D0,1)","(#2) D_OUTPUT_STRATEGY [E1,245K] *for future use",
+1.5212,SQLI_DOMAIN,"^DMSQ(""DM"",D0,0)",(#.01) DM_NAME [1F],DM_NAME(B)
+,,,(#1) DM_DATA_TYPE [2P],DM_DATA_TYPE(E)
+,,,(#2) DM_COMMENT [3F],
+,,,(#3) DM_TABLE [4P],DM_TABLE(C)
+,,,(#4) DM_WIDTH [5N],
+,,,(#5) DM_SCALE [6N],
+,,,(#6) DM_OUTPUT_FORMAT [7P] *for future use,
+,,,(#11) DM_FILEMAN_FIELD_TYPE [8S],DM_FILEMAN_FIELD_TYPE(D)
+,,"^DMSQ(""DM"",D0,1)","(#7) DM_INT_EXPR [E1,245K]",
+,,"^DMSQ(""DM"",D0,2)","(#8) DM_INT_EXEC [E1,245K]",
+,,"^DMSQ(""DM"",D0,3)","(#9) DM_BASE_EXPR [E1,245K]",
+,,"^DMSQ(""DM"",D0,4)","(#10) DM_BASE_EXEC [E1,245K]",
+1.5213,SQLI_KEY_FORMAT,"^DMSQ(""KF"",D0,0)",(#.01) KF_NAME [1F],KF_NAME(B)
+,,,(#1) KF_DATA_TYPE [2P],KF_DATA_TYPE(C)
+,,,(#2) KF_COMMENT [3F],
+,,"^DMSQ(""KF"",D0,1)","(#3) KF_INT_EXPR [E1,245K]",
+,,"^DMSQ(""KF"",D0,2)","(#4) KF_INT_EXEC [E1,245K]",
+1.5214,SQLI_OUTPUT_FORMAT,"^DMSQ(""OF"",D0,0)",(#.01) OF_NAME [1F],OF_NAME(B)
+,,,(#1) OF_DATA_TYPE [2P],
+,,,(#2) OF_COMMENT [3F],
+,,"^DMSQ(""OF"",D0,1)","(#3) OF_EXT_EXPR [E1,245K]",
+,,"^DMSQ(""OF"",D0,2)","(#4) OF_EXT_EXEC [E1,245K] *for future use",
+1.5215,SQLI_TABLE,"^DMSQ(""T"",D0,0)",(#.01) T_NAME [1F],T_NAME(B)
+,,,(#1) T_SCHEMA [2P],
+,,,(#2) T_COMMENT [3F],
+,,,(#3) T_MASTER_TABLE [4P],T_MASTER_TABLE(E)
+,,,(#4) T_VERSION_FM [5N],
+,,,(#5) T_ROW_COUNT [6N],
+,,,(#6) T_FILE [7N],T_FILE(C)
+,,,(#7) T_UPDATE [8D],
+,,"^DMSQ(""T"",D0,1)","(#8) T_GLOBAL [E1,245K]",T_GLOBAL(D)
+1.5216,SQLI_TABLE_ELEMENT,"^DMSQ(""E"",D0,0)",(#.01) E_NAME [1F],E_NAME(B)
+,,,(#1) E_DOMAIN [2P],E_DOMAIN(C)
+,,,(#2) E_TABLE [3P],E_TABLE(D)
+,,,(#3) E_TYPE [4S],E_TYPE(E)
+,,,(#4) E_COMMENT [5F],"E_TABLE,E_NAME(G)"
+,,,,"E_TABLE,E_TYPE(F)"
+1.5217,SQLI_COLUMN,"^DMSQ(""C"",D0,0)",(#.01) C_TABLE_ELEMENT [1P],C_TABLE_ELEMENT(B)
+,,,(#2) C_WIDTH [2N],
+,,,(#3) C_SCALE [3N],
+,,,(#16) C_OUTPUT_FORMAT [4P],C_OUTPUT_FORMAT(E)
+,,,(#1) C_FILE [5N],"C_FILE,C_FIELD(D)"
+,,,(#4) C_FIELD [6N],
+,,,(#5) C_NOT_NULL [7S],
+,,,(#6) C_SECURE [8S],
+,,,(#7) C_VIRTUAL [9S],
+,,,(#8) C_PARENT [10P],C_PARENT(C)
+,,,(#10) C_PIECE [11N],
+,,,(#11) C_EXTRACT_FROM [12N],
+,,,(#12) C_EXTRACT_THRU [13N],
+,,"^DMSQ(""C"",D0,1)","(#9) C_GLOBAL [E1,245K]",
+,,"^DMSQ(""C"",D0,2)","(#13) C_COMPUTE_EXEC [E1,245K]",
+,,"^DMSQ(""C"",D0,3)","(#14) C_FM_EXEC [E1,245K]",
+,,"^DMSQ(""C"",D0,4)","(#15) C_POINTER [E1,245K]",
+1.5218,SQLI_PRIMARY_KEY,"^DMSQ(""P"",D0,0)",(#.01) P_TBL_ELEMENT [1P],P_TBL_ELEMENT(B)
+,,,(#1) P_COLUMN [2P],P_COLUMN(D)
+,,,(#2) P_SEQUENCE [3N],"P_TBL_ELEMENT,P_ SEQUENCE(C)"
+,,,(#3) P_START_AT [4F],
+,,,(#5) P_ROW_COUNT [5N],
+,,,(#7) P_KEY_FORMAT [6P],
+,,"^DMSQ(""P"",D0,1)","(#4) P_END_IF [E1,245K]",
+,,"^DMSQ(""P"",D0,2)","(#6) P_PRESELECT [E1,245K] *for future use",
+1.5219,SQLI_FOREIGN_KEY,"^DMSQ(""F"",D0,0)",(#.01) F_TBL_ELEMENT [1P],F_TBL_ELEMENT(B)
+,,,(#1) F_PK_ELEMENT [2P],
+,,,(#2) F_CLM_ELEMENT [3P],
+1.52191,SQLI_ERROR_TEXT,"^DMSQ(""ET"",D0,0)",(#.01) ERROR_TEXT [1F],ERROR_TEXT (B)
+1.52192,SQLI_ERROR_LOG,"^DMSQ(""EX"",D0,0)",(#.01) FILEMAN_FILE [1N],FILEMAN_FILE(B)
+,,,(#1) FILEMAN_FIELD [2N],
+,,,(#2) ERROR [3P],ERROR(C)
+,,,(#3) ERROR_DATE [4D],ERROR_DATE(D)
+,,,(#4) FILEMAN_ERROR [5P],FILEMAN_ERROR(E)

@@ -1,0 +1,13 @@
+Restrict Patient List?,OE/RR Team List,Tabs Assigned,Result
+Left blank,None,None,No access to the CPRS GUI
+Left blank,XYZ Team,None,No access to the CPRS GUI
+Left blank,XYZ Team,RPT,No access to the CPRS GUI
+Yes,None/invalid,RPT,No access to the CPRS GUI
+Yes,XYZ Team,RPT,User can access only the CPRS GUI Reports tab. Patient Selection only options under the Tools | Options. User can select patients from the assigned team list.
+No,XYZ Team,RPT,User gets access to the Reports tab only. The full patient list is available.
+No,Any patient list or blank,"COR, RPT",User sees all tabs and can access all patients
+Yes,Any patient list,"COR, RPT",User sees all tabs but can access only patients in specified list
+Yes,None/Invalid,COR,No Access to CPRS GUI
+No,Any patient list or blank,COR,User sees all tabs and can access all patients
+Left blank,Any patient list or blank,COR,No access to the CPRS GUI
+Left blank,Any patient list or blank,"COR, RPT",No access to the CPRS GUI

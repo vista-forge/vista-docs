@@ -1,0 +1,11 @@
+col_1,col_2,col_3,col_4,col_5,col_6
+SEQ,DT,TBL#,Component Name,,CCR
+1,ST,0005,Identifier,,N/A
+2,ST,,Text,,
+3,ST,,Name of Coding System,,N/A
+4,ST,,Alternate Identifier,,N/A
+5,ST,,Alternate Text,,N/A
+6,ST,,Name of Alternate Coding System,,N/A
+Definition:,,This field is populated only in the following segments:,,,
+,,Laboratory Data:,,Infection Warning (value of the PAT. INFO. field (#.091) of the LAB DATA file (#63)),
+Format:,,Free Text,,,

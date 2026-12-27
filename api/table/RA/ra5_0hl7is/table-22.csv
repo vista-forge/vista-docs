@@ -1,0 +1,13 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Element Name
+1,250,CQ,X,\[0..0\],,Quantity
+2,250,CM,X,\[0..0\],,Interval
+3,250,CM,X,\[0..0\],,Duration
+4,26,TS,R,\[1..1\],,Start Date/Time
+5,26,TS,X,\[0..0\],,End Date/Time
+6,20,ST,R,\[1..1\],,Priority
+7,250,ST,X,\[0..0\],,Condition
+8,65535,TX,X,\[0..0\],,Text
+9,250,ST,X,\[0..0\],,Conjunction
+10,250,CM,X,\[0..0\],,Order Sequencing
+11,250,CE,X,\[0..0\],,Occurrence Duration
+12,10,NM,X,\[0..0\],,Total Occurrences

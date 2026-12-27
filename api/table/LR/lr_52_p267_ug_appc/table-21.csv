@@ -1,0 +1,10 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+7,"The following is displayed: Select Patient Name: BBPATIENT,ONE BBPATIENT , ONE 2-2-34 000000001 NO NSC VETERAN BBPATIENT , ONE ID: 000-00-0001 Physician: BBPROVIDER , ONE","Enter “BBPATIENT, ONE” followed by two <CR>.",,
+,"ABO group: A Rh type: NEG AGE: 66 DATE OF BIRTH: FEB 2,1934 PATIENT LOCATION: 1E// <CR> 1 EAST",,,
+8,"The following is displayed: Print component requests ? NO// Y (YES) DEVICE: HOME// <CR> TELNET Jan 24, 2001 12:34 REGION 7 ISC,TX (DEMO) Pg: 1 BLOOD BANK TEST REPORT","Enter “Y” at the prompt, followed by as many <CR> as required to reach the end of the report (two to four). Then enter ""4"" (Print all BB patient reports on print queue).",,
+,"Patient SSN Birth Date ABO Rh ------- --- ---------- --- -- BBPATIENT , ONE 000-00-0001 02/02/1934 A NEG",,,
+,"Unit assigned/xmatched: Exp date Loc 1) W123400053813 RED BLOOD CELLS, LE A NEG Feb 13, 2001 BLOOD BANK",,,
+,note: this is a partial representation of a multiple screen capture. The unit ID is the only data piece being confirmed.,,,
+,"Location: 1E Physician: BBPROVIDER , ONE CUMULATIVE BLOOD BANK TEST REPORT PERMANENT COPY (discard earlier copies)",,,
+,Add BB patient(s) to report queue Delete BB report print queue Print single BB patient report Print all BB patient reports on print queue Blood bank consultation reports,,,
+,Select Blood bank tests report Option: 4 Print all BB patient reports on print queue,,,

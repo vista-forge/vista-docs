@@ -1,0 +1,11 @@
+File Number,File Name,Global,Description
+113.2,FH VENDOR,^FH(113.2,"This file contains basic data on the various vendors supplying ingredients to the Dietetic Service. It contains address, telephone numbers and name of contacts."
+114,RECIPE,^FH(114,"This file contains all recipes necessary to build meals. Each recipe consists of basic data concerning the recipe, various ingredients, and may also contain 'embedded' recipes."
+114.1,RECIPE CATEGORY,^FH(114.1,This file contains a basic list of categorizations which may be applied to recipes. It is primarily used to sort and/or determine the order in which lists of recipes will print.
+114.2,PREPARATION AREA,^FH(114.2,This file contains a list of areas in which food is prepared. Recipes may be classified by preparation area and this file is used to sort recipes into the various preparation areas as well as determine the order in which various lists will print.
+114.3,SERVING UTENSIL,^FH(114.3,This file contains a list of basic serving utensils. Recipes use this file to indicate the most appropriate serving utensil. The utensil name is printed on various reports for use by serving personnel
+114.4,EQUIPMENTT,^FH(114.4,This file contains a list of basic equipment used in the preparation of recipes. A recipe may point to this list to indicate the primary type of equipment used in the recipe preparation.
+115.2,FOOD PREFERENCES,^FH(115.2,"This file contains the items which can be selected as patient preference items. It contains both items which can be selected, such as coffee or tea, as well as food preferences (such as no liver) which will result in certain recipes being excluded for the patient."
+115.3,NUTRITION CLASSIFICATION,^FH(115.3,This file contains site-specific nutrition classifications used in nutrition assessment and screening.
+115.4,NUTRITION STATUS,^FH(115.4,This file contains the four nutrition statuses of the established guidelines that are used in nutrition assessment and screening.
+115.5,DIETETIC NUTRITION PLAN,^FH(115.5,This file contains a list of nutrition plan actions which are listed on the Nutrition Screening form.

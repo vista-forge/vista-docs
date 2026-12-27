@@ -1,0 +1,15 @@
+Data Point,Displays…
+WARD,The VistA Ward the patient was on.
+PATIENT,"Patient’s last name, first name. An asterisk (*) before the patient’s name denotes that the patient was indicated for a nasal screen upon discharge from the unit based on the site’s business rules."
+SSN,Last 4 digits of the patient’s social security number
+DATE ENTERED WARD,Date patient was admitted to the unit
+ADM ADT,How the patient entered the ward: Admission or Transfer-In to the unit
+MAS MOVE TYPE,Type of admission movement
+NARES SCREEN 24H,Y (yes) if the patient received a nares screen within 24 hours of arriving on the unit. Only tests that follow the new MRSA laboratory standards will be picked up (the test names must be called ‘MRSA SURVL NARES AGAR’ or ‘MRSA SURVL NARES DNA’). Please see the Installation Manual for more information on setting up the new MRSA lab standards.
+NARES RESULT 48H,"POS (positive) if the patient’s nares screen or surveillance culture was positive within 48 hours of admission to the unit. Only tests that follow the new MRSA lab standards will be picked up (for nares screens, the test names must be called ‘MRSA SURVL NARES AGAR’ or ‘MRSA SURVL NARES DNA’; for surveillance cultures they must be called ‘MRSA SURVL OTHER AGAR’ or ‘MRSA SURVL OTHER DNA’). Please see the Installation Manual for more information on setting up the new MRSA lab standards."
+MRSA IN PAST YEAR,"Patient’s MRSA history going back one year prior to admission until 48 hours after admission. It will display a POS, if the patient ever had a positive nares screen, surveillance culture or clinical culture for MRSA in the past year. Begin time frame: (Admission – 365 days) or (report start date – 365 days), whichever is later End time frame: (Admission + 48 hours) or (report start date), whichever is later The program will determine a MRSA positive based on the parameter set-up (MRSA Tools Lab Parameter Setup) and national standards for laboratory reporting of MRSA."
+DATE LEFT WARD,Date the patient left the unit
+DIS ADT,How the patient left the unit: Discharge or Transfer-out
+DIS MAS MOVE TYPE,Type of discharge movement
+NARES SCREEN 24H,Y (yes) if the patient had a nares screen within 24 hours of being discharged from the unit. Only tests that follow the new MRSA lab standards will be picked up (the test names must be called ‘MRSA SURVL NARES AGAR’ or ‘MRSA SURVL NARES DNA’). Please see the Installation Manual for more information on setting up the new MRSA lab standards.
+NARES RESULT 48H,"POS (positive) if the patient’s nares screen or surveillance culture was positive within 48 hours of exiting the unit. Only tests that follow the new MRSA lab standards will be picked up (for nares screens, the test names must be called ‘MRSA SURVL NARES AGAR’ or ‘MRSA SURVL NARES DNA’; for surveillance cultures they must be called ‘MRSA SURVL OTHER AGAR’ or ‘MRSA SURVL OTHER DNA’). Please see the Installation Manual for more information on setting up the new MRSA lab standards."

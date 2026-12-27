@@ -1,0 +1,23 @@
+SUBSCRIPT,DESCRIPTION,REQ/ OPT,DATA FORMAT
+"“PROCEDURE”,i,”PROCEDURE”)",Procedure code,R,Code or Pointer to CPT file (81)
+"“PROCEDURE”,i,”MODIFIERS”, MODIFIER=””",Modifiers associated with procedure,O,External or pointer to CPT Modifier file (81.3)
+"“PROCEDURE”,i,”QTY”)",Number of times the procedure was performed,O If a value is not entered it will default to 1,Whole number > 0
+"“PROCEDURE”,i,”DIAGNOSIS”)",The first diagnosis that is associated with the identified procedure and is the primary diagnosis associated with this procedure,O,Pointer to ICD Diagnosis file (80)
+"“PROCEDURE”,i,”DIAGNOSIS 2”)",The second diagnosis that is associated with the identified procedure,O,Pointer to ICD Diagnosis file (80)
+"“PROCEDURE”,i,”DIAGNOSIS 3”)",The third diagnosis that is associated with the identified procedure,O,Pointer to ICD Diagnosis file (80)
+"“PROCEDURE”,i,”DIAGNOSIS 4”)",The fourth diagnosis that is associated with the identified procedure,O,Pointer to ICD Diagnosis file (80)
+"“PROCEDURE”,i,”DIAGNOSIS 5”)",The fifth diagnosis that is associated with the identified procedure,O,Pointer to ICD Diagnosis file (80)
+"“PROCEDURE”,i,”DIAGNOSIS 6”)",The sixth diagnosis that is associated with the identified procedure,O,Pointer to ICD Diagnosis file (80)
+"“PROCEDURE”,i,”DIAGNOSIS 7”)",The seventh diagnosis that is associated with the identified procedure,O,Pointer to ICD Diagnosis file (80)
+"“PROCEDURE”,i,”DIAGNOSIS 8”)",The eighth diagnosis that is associated with the identified procedure,O,Pointer to ICD Diagnosis file (80)
+"“PROCEDURE”,i,”NARRATIVE”)","The provider’s description of the procedure performed. *If NARRATIVE is not passed for a procedure, the Short Name from the CPT file (81) will be used as the default",*O,Free text (2-245 characters)
+"“PROCEDURE”,i,”CATEGORY”)","This field is the heading or category used to represent the provider narrative on the scanner form. It may be useful for understanding how providers are grouping data for use on the encounter form, and may help determine clinical data base definitions in the future",O,Free text (2-245 characters)
+"“PROCEDURE”,i,”ENC PROVIDER”)",Provider who performed the procedure,O,Pointer to New Person file (200)
+"“PROCEDURE”,i,”ORD PROVIDER”)",Provider who ordered the procedure,O,Pointer to New Person file (200)
+"“PROCEDURE”,i,”ORD REFERENCE”)",Order reference for the ordered procedure. This field is created to provide a place for the surgery package to place the pointer to the entry in the order file (#100) that is associated with this procedure,O,Pointer to Order file (100)
+"“PROCEDURE”,i,”EVENT D/T”)",Date/Time procedure was done,O,FileManager Internal Format for date/time
+"“PROCEDURE”,i,”DEPARTMENT”)","A 3-digit code that defines the service area. Missing Department Codes will be assigned a Department Code. The Department Code will be the Stop Code associated (in the HOSPITAL LOCATION file, #44) with the Hospital Location of the patient visit. This is stored only if the PFSS functionality is on. The value of the field Master Switch in file #372 determines whether it is on or off.",O,108::=Laboratory 160::=Pharmacy 419::=Anesthesiology 423::=Prosthetics 180::=Oral Surgery 401::=General Surgery 402::=Cardiac Surgery 401::=General Surgery 402::=Cardiac Surgery 403::=Otorhinolaryngology (ENT) 404::=Gynecology 406::=Neurosurgery 407::=Ophthalmology 409::=Orthopedics 410::=Plastic Surgery (inc. H&N) 411::=Podiatry 412::=Proctology 413::=Thoracic Surgery 415::=Peripheral Vascular 457::=Transplantation 105::=General Radiology 109::=Nuclear Medicine 109::=Cardiology Studies (Nuclear Med) 115::=Ultrasound 703::=Mammography 150::=CT Scan 151::=Magnetic Resonance Imaging 152::=Angio-Neuro-Interventional 421::=Vascular Lab
+"“PROCEDURE”,i,”COMMENT”)",Comment,O,Free Text (1-245 characters)
+"“PROCEDURE”,i,”PKG”)",Package,O,"A pointer to the Package file #(9.4), or the name of the package, or the Prefix. This only needs to be included if it is different than the Package stored with the Visit. Note that this field is uneditable, once it has been set it cannot be changed"
+"“PROCEDURE”,i,”SOURCE”)",Source,O,"A pointer to the PCE Data Source file (#839.7) or a string of text (3-64 characters) identifying the source of the data. The text is the SOURCE NAME field (.01) of the PCE Data Source file (#839.7). If the SOURCE currently does not exist in the file, it will be added. This only needs to be included if it is different than the Data Source stored with the Visit. Note that this field is uneditable, once it has been set it cannot be changed"
+"“PROCEDURE”,i,”DELETE”)",This is a flag that denotes deletion of the Procedure entry,O,[ 1 | null ]

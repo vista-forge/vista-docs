@@ -1,0 +1,23 @@
+Namespace,Description
+**RORAPI\***,Supported APIs
+**RORDD\***,Routines used by the Data Dictionary
+**RORERR\***,Error processing
+**ROREVT\***,Event protocols
+**ROREX\***,Regular data extraction & transmission
+**RORHDT\***,Historical data extraction
+**RORHIV\***,HIV Registry-specific routines
+**RORHL\***,HL7 utilities
+**RORKIDS\***,Low-level installation utilities (KIDS)
+**RORLOCK\***,Locks and transactions
+**RORLOG\***,Error recording
+**RORPnnn\***,Patch installation routines (KIDS) (nnn = patch number)
+**RORPUT\***,High-level installation utilities
+**RORREP\***,Roll-and-scroll reports
+**RORRP\***,Remote procedures
+**RORSET\***,Registry setup routines
+**RORTXT\***,Text resource routines
+**RORUP\***,Registry update
+**RORUTL\***,Utilities
+**RORVM\***,Entry points for VistA menu options
+**RORXnnn\***,XML reports (nnn = report code)
+**RORXU\***,Utilities for XML reports

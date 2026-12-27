@@ -1,0 +1,12 @@
+Additions/Change to the BLOOD BANK UTILITY File (#65.4) continued
+Field # and Name
+.03 FULL NAME characteristic/property
+1.1 ADDRESS LINE 1 characteristic/property **
+1.2 ADDRESS LINE 2 characteristic/property **
+1.3 ADDRESS LINE 3 characteristic/property **
+1.4 CITY characteristic/property**
+1.5 STATE characteristic/property **
+1.6 ZIP CODE characteristic/property**
+1.7 PHONE 1 characteristic/property**
+1.8 PHONE 2 characteristic/property**
+1.9 GROUP LEADER characteristic/property**

@@ -1,0 +1,10 @@
+col_1,col_2,col_3
+ORU,,Observational Results Unsolicited Message
+MSH,,Message Header
+{,\[PID\],Patient Identification
+,{OBR,Observations Report ID
+{\[NTE\]},,Anesthesia Notes or Comments
+{\[OBX\]},,Observation Segment
+},,
+},,
+**EXAMPLE:**,,

@@ -1,0 +1,7 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,TBL,Description
+Batch Field Separator,1,1,ST,R,N,,HL7 recommended field separator.
+Batch Encoding Characters,2,3,ST,R,N,,HL7 recommended encoding characters.
+Batch Sending Application,3,15,ST,R,N,,The name of the application creating the batch. In the VA this will always be VistA.
+Batch Receiving Application,5,15,ST,R,N,,The name of the receiving medical center.
+Batch Creation Date/Time,7,26,TS,R,N,,The date and time the batch was created on the sending station system.
+Batch Control ID,11,20,ST,R,N,,This is a unique number that identifies this batch of fulfillment data acknowledgements. It will be the same number as the batch it is acknowledging.

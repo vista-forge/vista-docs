@@ -1,0 +1,11 @@
+col_1,col_2,col_3,col_4,col_5
+,,,,
+L24 and L25,"L24=0, and L25\>0","You recorded the patient was not awaiting charges, trial or sentence (L24), yet you coded a charge in L25 (which would be not applicable). Do you want to recode L24?",Yes/No,"Pop-up after L25 is entered. If **""Yes""**, the cursor moves to L24. If **""No""**, cursor moves to L26."
+,,,,
+L26 and G19,G19=2 and L26=0 or 00,"In the general information section, you recorded that the patient had been in jail in the past 30 days, this is usually also represented in L26. Do you want to change your code on L26?",Yes/No,"Pop-up after L26 is entered. If **""Yes""**, the cursor does not move. If **""No""**, cursor moves to L27."
+,,,,
+L27 and E17,E17\>0 and L27=00,"In the employment section, you recorded that the patient had illegal income in the past 30 days, this is usually also documented in L27. Do you want to change your code on L27?",Yes/No,"Pop-up after L27 is entered. If **""Yes""**, the cursor does not move. If **""No""**, cursor moves to L28."
+,,,,
+"F30, F32, and F34",F30\>0 and F32 and/or F34=0,"In an earlier question (F30), you recorded that the patient had some family conflicts in the past 30 days. If this is true, then we would expect that the patient would be at least slightly bothered or slightly in need of treatment. Do you want to recode F32 or F34?",Yes/No,"Pop-up after F34 is entered. If **""Yes""**, the cursor moves to F32. If **""No""**, cursor moves to F31."
+,,,,
+"F30, F32, and F34",F30=0 or 00 and F32 and/or F34\>0.,"In an earlier question (F30), you recorded that the patient had no family conflicts in the past 30 days. Since they report being troubled or wanting treatment, it is fair to expect that they had some problem days. Do you want to go back to F30 and identify the number of days the problem has bothered them?",Yes/No,Pop-up after F34 is entered. Cursor moves to F30.

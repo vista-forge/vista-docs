@@ -1,0 +1,248 @@
+**Routine**,**Description**
+XM,MailMan Main Driver (top level).
+XMA,Read Mail Application Program Interface (API).
+XMA0,Print Message APIs.
+XMA03,Resequence Messages API.
+XMA11,"Edit Message ""Information Only"" API."
+XMA11A,Send/Answer a Message API.
+XMA1B,Save/Delete Message APIs.
+XMA1C,Server Basket APIs.
+XMA2,Create Message Stub API.
+XMA21,Address Lookup APIs.
+XMA21C,"Input Transform (3.7, .3) Mail Name."
+XMA2B,Send Binary Large Object (BLOB).
+XMA2R,Reply to/Answer a Message API.
+XMA3,"Purge Unreferenced Messages (XMCLEAN, XMAUTOPURGE)."
+XMA30,XMA3 (continued).
+XMA32,Purge Messages by Date.
+XMA32A,XMA32 (continued).
+XMA7,User Information.
+XMAD2,Basket Lookup/Create API.
+XMADGO,Start Background Message Delivery.
+XMAFTP,TCPIP-FTP Options.
+XMAH,List Message Responses API.
+XMAH1,Reply to a Message API.
+XMAI2,Send a Message if too Many Messages.
+XMAPBLOB,Display BLOBs.
+XMAPHOST,Print to Message (P-MESSAGE).
+XMASEC,Secure PackMan Message.
+XMB,Send Bulletin APIs.
+XMBBLOB,Add BLOBs to Bulletin.
+XMBGRP,Mail Group APIs.
+XMC,Network Programmer Options Menu.
+XMC1,Script Interpreter.
+XMC11,DECNET Communications Protocol Tools.
+XMC1A,Script Interpreter (Look).
+XMC1B,Script Interpreter (Open/Close). This routine is new with MailMan V. 8.0.
+XMCB,Batch Message Transmission. This routine is new with MailMan V. 8.0.
+XMCD,Communications Diagnostics.
+XMCDNT,NT communications diagnostics/testing routine (shareware).
+XMCE,Edit Scripts. This routine is new with MailMan V. 8.0.
+XMCP,Poll Domains. This routine is new with MailMan V. 8.0.
+XMCQ,Transmit Queue Status Report. This routine is new with MailMan V. 8.0.
+XMCQA,Transmit Queue Status Report (others). This routine is new with MailMan V. 8.0.
+XMCQH,Transmit Queue History. This routine is new with MailMan V. 8.0.
+XMCSIZE,Message Statistics Tool (shareware).
+XMCTLK,TalkMan.
+XMCTRAP,Error Trap.
+XMCU1,Encode/Decode String APIs.
+XMCX,Play a Script/Queue Transmit Task. This routine is new with MailMan V. 8.0.
+XMCXT,View Transcripts. This routine is new with MailMan V. 8.0.
+XMCXU,Select Domains/Scripts. This routine is new with MailMan V. 8.0.
+XMD,Send/Forward/Add Text to a Message APIs.
+XMDIR1,Load Veterans Affairs Central Office (VACO) Directories.
+XMDIR1A,Load VACO Directories (WANG).
+XMDIR1B,Load VACO Directories (Nationwide Office Automation for Veterans Affairs \[NOAVA\]).
+XMDIRQST,Request Email Directory.
+XMDIRRCV,Receive Email Directory.
+XMDIRSND,Send Email Directory.
+XMFAX,Fax.
+XMGAPI0,This routine provides the APIs to validate/get a message subject (IA \#1142).
+XMGAPI1,This routine provides the API to get next line of a message (IA \#1048).
+XMGAPI2,This routine provides the API to get message header information (IA \#1144).
+XMGAPI3,This routine provides the server API to deliver a broadcast message and mark the message for vaporization (server; no IA \#).
+XMGAPI4,This routine provides the private API to get new message information (private; IA \#1142).
+XMHIG,Mail Group Information.
+XMHIU,User Information.
+XMJBL,List Contents of User's Mailbox.
+XMJBM,Manage Mail in Mailbox.
+XMJBM1,XMJBM (continued).
+XMJBN,Access New Mail in Mailbox.
+XMJBN1,XMJBN (continued).
+XMJBU,Basket Utilities.
+XMJDIR,MailMan's DIR.
+XMJERR,Error Handling.
+XMJMA,Interactive Answer.
+XMJMBULL,Manual Bulletin.
+XMJMC,Copy Message.
+XMJMCODE,Message Encryption/Decryption.
+XMJMD,Later Messages.
+XMJMF,Find Messages Based on Criteria.
+XMJMF1,XMJMF (continued).
+XMJMF2,XMJMF (continued).
+XMJMFA,Find Message: Subject Starts with.
+XMJMFB,Find Message: Multiple Conditions.
+XMJMFC,Find message in the MESSAGE file (#3.9).
+XMJML,List Messages in Basket (cannot read).
+XMJMLN,List/Read New Messages.
+XMJMLR,List/Read Messages in Basket.
+XMJMLR1,XMJMLR (continued).
+XMJMOI,Options at Ignore Prompt.
+XMJMOI1,XMJMOI (continued).
+XMJMOIE,Edit Message that User has Sent to Self.
+XMJMOR,Message Range Actions.
+XMJMORX,Message Range Actions for ^TMP Message Lists.
+XMJMORX1,XMJMORX (continued).
+XMJMP,"Print, Back Up Messages."
+XMJMP1,XMJMP (continued).
+XMJMP2,XMJMP (continued).
+XMJMQ,"Query Recipients (Q, QD, and QN)."
+XMJMQ1,XMJMQ (continued).
+XMJMR,Interactive Reply.
+XMJMR1,XMJMR (continued).
+XMJMRO,"Options at ""reply"" Transmit Prompt."
+XMJMS,Interactive Send.
+XMJMSA,Send Anonymous User Suggestion Message.
+XMJMSO,"Options at ""send"" Transmit Prompt."
+XMJMT,Interactive Send to Whom.
+XMKP,Address and Post Message.
+XMKP1,XMKP (continued).
+XMKPL,Manage the Local Mail Posting Process.
+XMKPLQ,Post Local Messages to Correct Queues.
+XMKPO,"Post, Other Messages."
+XMKPR,"Post, Remote-network Messages. This routine is new with MailMan V. 8.0."
+XMKPR1,XMKPR (continued). This routine is new with MailMan V. 8.0.
+XMKPRD,DNS Interface. This routine is new with MailMan V. 8.0.
+XML,MailMan Physical Link.
+XML1CRC,Operating System (OS) Check Sum.
+XML4CRC,Block Mode Protocol.
+XML4CRC1,XML4CRC (continued).
+XMLPC,Protocol for PC Platforms.
+XMLSWP,Sliding Window Protocol.
+XMLSWP0,XMLSWP (continued).
+XMLSWP2,XMLSWP (continued).
+XMLTCP,TCP/IP to MailMan.
+XMM1,"Modem Control for VADIC 3451, MICROCOM PCS."
+XMM2,Modem Control for CERMATEK INFO MATE 212A.
+XMNTEG,XTSUMBLD KERNEL—Package Checksum Checker.
+XMNTEG0,XMNTEG (continued).
+XMP,PackMan.
+XMP2,PackMan Print/Install/Summarize/Compare.
+XMP2A,PackMan Install.
+XMP3,PackMan Build Backup Message.
+XMPC,PackMan Compare.
+XMPG,PackMan Global List/Load.
+XMPH,PackMan Load Routines/Print Message.
+XMPSEC,PackMan Security.
+XMR,Simple Mail Transfer Protocol (SMTP) Receiver (RFC 821).
+XMR0BLOB,BLOB Receive.
+XMR1,SMTP Receiver HELO/MAIL/RCPT (RFC 821).
+XMR2,SMTP Receiver (non-standard).
+XMR3,SMTP Receiver (RFC 822).
+XMR3A,XMR3 (continued). This routine is new with MailMan V. 8.0.
+XMR4,SMTP Help. This routine is new with MailMan V. 8.0.
+XMRENT,Message Network Header Information API.
+XMRFTP,SMTP Receiver (RFC 821).
+XMRFTPUX,SMTP Receiver (RFC 821).
+XMRINETD,Process MSM-NT TCP Request.
+XMRMSM,MSM TCP/IP Front End.
+XMRONT,OpenM-NT TCP/IP INETD and Front End.
+XMRPCTS,Steal TWIXs from PCTS Host \[RCVR\].
+XMRPCTS0,Send TWIXs to PCTS Host \[XMTR\] 2.
+XMRPCTS1,Simple PCTS Front End to MailMan.
+XMRPCTSA,Steal TWIXs from PCTS Host \[RCVR\].
+XMRPOP,POP3 Server (RFC 1939).
+XMRTCP,SMTP Receiver.
+XMRTCPGO,Start XMRTCP.
+XMRUCX,SMTP Receiver (RFC 821) for UCX.
+XMS,SMTP Send.
+XMS0BLOB,Send BLOBs (other body parts).
+XMS1,SMTP Send (RFC 821).
+XMS2,SMTP Send (non-standard).
+XMS3,SMTP Send (RFC 822).
+XMSFTP,TCP/IP-FTP Sender.
+XMSFTPUX,TCP/IP-FTP Sender.
+XMTDF,Filter Message: Multiple Conditions.
+XMTDL,Deliver Local Mail to Mailbox.
+XMTDL1,XMTDL (continued).
+XMTDL2,XMTDL (continued).
+XMTDO,"Deliver Other (server, device)."
+XMTDR,Transmit Messages in a Queue. This routine is new with MailMan V. 8.0.
+XMTDT,Deliver Latered Messages and Delete Inactive Messages.
+XMUCXPOP,POP3 Server for UCX (RFC 1939).
+XMUDCHK,Validate DOMAIN file (#4.2)). This routine is new with MailMan V. 8.0.
+XMUDCHR,Christen Site. This routine is new with MailMan V. 8.0.
+XMUDNC,Domain Name Change.
+XMUDTOP,Top-Level Domain Names. This routine is new with MailMan V. 8.0.
+XMUPIN,IN Basket Purge.
+XMUT1,Recover Messages for a User.
+XMUT1A,XMUT1 (continued).
+XMUT2,Large Message Report.
+XMUT4,Integrity Checker for the MAILBOX file (#3.7) and MESSAGE file (#3.9).
+XMUT41,XMUT4 (continued).
+XMUT4A,Integrity Checker for the MAILBOX file (#3.7).
+XMUT4C,Integrity Checker for the MESSAGE file (#3.9).
+XMUT5,Check Background Filer (local delivery queues).
+XMUT5B,Gather Delivery Queue Data.
+XMUT5C,Response Time Logger/Purge.
+XMUT5G,Validate Mail Group Members.
+XMUT5Q,Delivery Queue Analysis.
+XMUT5Q1,Delivery Queue Analysis (start/init).
+XMUT5R1,Mail Statistics Report.
+XMUT5R2,Daily Reports on Mail Deliveries.
+XMUT6,Check Delivery Queue.
+XMUT7,Send Message to Forwarding Address.
+XMUTCOM1,XMUSRCNT.COM Count Users (shareware).
+XMUTERM,Delete Mailbox/Delete Message.
+XMUTERM1,XMUTERM (continued).
+XMUTERM2,XMUTERM (continued).
+XMUTPUR0,"Purge ""AI"" Cross-reference."
+XMVGROUP,Group Creation/Enrollment.
+XMVGRP,Group Creation/Enrollment.
+XMVSURR,Surrogate Management.
+XMVVITA,Edit User's MailMan Variables.
+XMVVITAE,Initialize User's MailMan Variables.
+XMXADDR,Address Checker.
+XMXADDR1,XMXADDR (continued).
+XMXADDR2,XMXADDR (continued).
+XMXADDR3,XMXADDR (continued).
+XMXADDR4,XMXADDRG (continued).
+XMXADDRD,Domain Name Lookup.
+XMXADDRG,Expand Group.
+XMXANSER,Answer a Message.
+XMXAPI,Message APIs.
+XMXAPIB,Mailbox and Mail Basket APIs.
+XMXAPIG,Mail Group APIs.
+XMXAPIU,Interactive User APIs.
+XMXBSKT,Basket APIs.
+XMXBULL,Send Bulletin.
+XMXEDIT,Edit Message that User has Sent to Self.
+XMXGRP,Group Creation/Enrollment.
+XMXGRP1,XMXGRP (continued).
+XMXLIST,List Message: Multiple Conditions.
+XMXLIST1,XMXLIST (continued).
+XMXLIST2,XMXLIST (continued).
+XMXMBOX,Mailbox APIs.
+XMXMSGS,Message APIs.
+XMXMSGS1,XMXMSGS (continued).
+XMXMSGS2,XMXMSGS (continued).
+XMXPARM,Parameter Check.
+XMXPARM1,XMXPARM (continued).
+XMXPARMB,Parameter Check for XMXAPIB.
+XMXPRT,Print Messages.
+XMXREPLY,Reply to a Message.
+XMXSEC,Message Security and Restrictions.
+XMXSEC1,XMXSEC (continued).
+XMXSEC2,XMXSEC (continued).
+XMXSEC3,XMXSEC (continued).
+XMXSEND,Send a Message.
+XMXTO,Address a Message.
+XMXUTIL,Message & Mailbox Utilities.
+XMXUTIL1,Date and String Utilities.
+XMXUTIL2,Message information.
+XMXUTIL3,"List Addressees, Recipients, Message Network Header."
+XMXUTIL4,XMXUTIL3 (continued).
+XMYP18,MailMan Patch XM\*8.0\*18 post init routine.
+XMYP24,MailMan Patch XM\*8.0\*24 post init routine.
+XMYPRE,Pre- and Post- Initialization.
+XMYPRE1,Pre- and Post- Initialization.

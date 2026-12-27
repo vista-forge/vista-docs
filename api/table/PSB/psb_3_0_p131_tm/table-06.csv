@@ -1,0 +1,14 @@
+Acronym/Term,Definition
+PSB STUDENT,"The name of the security “key” that must be assigned to nursing students, supervised by nursing instructors, so they can access user options within BCMA V. 3.0. This key also requires that a nursing instructor sign on to BCMA."
+PSB UNABLE TO SCAN,The name of the security “key” that must be assigned to allow the user to run the Unable to Scan (Detailed and Summary) reports.
+Purge,"To delete a set of data, and all references to the data."
+Read-Only BCMA,"A mode in which BCMA can be accessed that provides non-medication administering users the ability to view a patient’s BCMA VDL and print reports, without performing any actions against a patient’s medical record."
+RPC,"Remote Procedure Call. A procedure stored on the VistA Server, which is executed to return data to the Client."
+RPC Broker,A Client/Server System within the VA’s Veterans Health Information Systems and Technology Architecture (VistA) environment. It enables client applications to communicate and exchange data with M Servers.
+Security Keys,Used to access specific options within BCMA V. 3.0 that are otherwise “locked” without the security key. Only users designated as “Holders” may access these options.
+Server,"An architecture in which one computer can get information from another. The Server, which can be anything from a personal computer to a mainframe, supplies the requested data or services to the Client."
+STAT Order,"A medication order given immediately to a patient, entered as a One-Time order by Providers and Pharmacists. This order type displays for a fixed length of time on the BCMA VDL, as defined by the order Start and Stop Date/Time."
+VDL,"Virtual Due List. An on-line “list” used by clinicians when administering active medication orders (i.e., Unit Dose, IV Push, IV Piggyback, and large-volume IVs) to a patient. This is the Main Screen in BCMA V. 3.0. Note: This is called BCMA VDL in this guide to eliminate confusion with the VA Software Document Library (VDL) also mentioned in this guide."
+VistA,Veterans Health Information Systems and Technology Architecture.
+Ward Stock,Unit Dose and IV medications that are “stocked” on an ongoing basis on wards and patient care areas. They are packaged in a ready-to-use form or compounded by the medication administrator.
+ZPL,Zebra Programming Language.

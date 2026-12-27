@@ -1,0 +1,13 @@
+Field #,Field Name,Description Of Use
+.01,NAME,Identifies product.
+.02,ABBREVIATION,Characteristic used to access/identify this specific component.
+.03,CAN BE MODIFIED,Determines whether this product can be modified into other products.
+.04,IDENTIFIER,Determines whether this file entry can be acc component/derivatives with IDENTIFIER = BB) should be accessible at any prompt which references component.
+.05,PRODUCT CODE,Characteristic used to by bar code reader or by manual entry to access this specific component.
+.055,DOD CODE,Used by the Department of Defense.
+.06,MODIFICATION CRITERIA,Determines the edit template used when this product is selected during modification of another product.
+.07,PATIENT/PRODUCT ABO,Determines whether units selected for a patient must be identical or must be red cell compatible.
+.08,PATIENT/PRODUCT RH,Determines whether units selected for a patient must be identical or must be red cell compatible.
+.09,PATIENT/PRODUCT REQUIREMENT,Determines whether units must be crossmatched or if the product contains large volumes of plasma that should be compatible with the patient’s red cells.
+1,VOLUME (ml),Characteristic
+.11,DAYS LEFT,Calculates the new expiration date required if this product is prepared from another product present in inventory.

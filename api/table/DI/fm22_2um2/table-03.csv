@@ -1,0 +1,68 @@
+Variable,Description
+**IOAWM0**,Auto wrap mode off
+**IOAWM1**,Auto wrap mode on
+**IOCOMMA**,Keypad’s comma key
+**IOCUB**,Cursor backward
+**IOCUD**,Cursor down
+**IOCUF**,Cursor forward
+**IOCUU**,Cursor up
+**IODCH**,Delete character
+**IODL**,Delete line
+**IODO**,Do key
+**IOEDALL**,Erase in display entire page
+**IOEDEOP**,Erase in display from cursor to end of page
+**IOELALL**,Erase in line entire line
+**IOELEOL**,Erase in line from cursor to end of line
+**IOENTER**,Keypad’s enter key
+**IOFIND**,Find key
+**IOHELP**,Help key
+**IOICH**,Insert character
+**IOIL**,Insert line
+**IOINHI**,High intensity
+**IOINLOW**,Low intensity
+**IOINORM**,Normal intensity
+**IOINSERT**,Insert key
+**IOIRM0**,Replace mode
+**IOIRM1**,Insert mode
+**IOKP0**,Keypad 0 key
+**IOKP1**,Keypad 1 key
+**IOKP2**,Keypad 2 key
+**IOKP3**,Keypad 3 key
+**IOKP4**,Keypad 4 key
+**IOKP5**,Keypad 5 key
+**IOKP6**,Keypad 6 key
+**IOKP7**,Keypad 7 key
+**IOKP8**,Keypad 8 key
+**IOKP9**,Keypad 9 key
+**IOKPAM**,Keypad application mode on
+**IOKPNM**,Keypad numeric mode on
+**IOMINUS**,Keypad’s minus key
+**IONEXTSC**,Next screen key
+**IOPERIOD**,Keypad’s period key
+**IOPF1**,Function key 1
+**IOPF2**,Function key 2
+**IOPF3**,Function key 3
+**IOPF4**,Function key 4
+**IOPREVSC**,Previous screen key
+**IOREMOVE**,Keypad’s remove key
+**IORI**,Reverse index
+**IORVOFF**,Reverse video off
+**IORVON**,Reverse video on
+**IOSGR0**,Turn off select graphic rendition attributes
+**IOSELECT**,Select key
+**IOSTBM**,Set top and bottom margins
+**IOUOFF**,Underline off
+**IOUON**,Underline on
+**IOBLC**,Bottom left corner
+**IOBRC**,Bottom right corner
+**IOBT**,Bottom “**T**”
+**IOG0**,Graphics off
+**IOG1**,Graphics on
+**IOHL**,Horizontal line
+**IOLT**,Left “**T**”
+**IOMT**,"Middle “**T**”, or cross hair (**+**)"
+**IORT**,Right “**T**”
+**IOTLC**,Top left corner
+**IOTRC**,Top right corner
+**IOTT**,Top “**T**”
+**IOVL**,Vertical line

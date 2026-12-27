@@ -1,0 +1,169 @@
+Protocol Name,Item Text
+PSJ ADT-A01 CLIENT,N/A
+PSJ ADT-A01 SERVER,N/A
+PSJ ADT-A01 ROUTER,N/A
+PSJ ADT-A02 CLIENT,N/A
+PSJ ADT-A02 SERVER,N/A
+PSJ ADT-A03 CLIENT,N/A
+PSJ ADT-A03 SERVER,N/A
+PSJ ADT-A08-SDAM CLIENT,N/A
+PSJ ADT-A08-SDAM ROUTER,N/A
+PSJ ADT-A08-SDAM SERVER,N/A
+PSJ ADT-A11 CLIENT,N/A
+PSJ ADT-A11 SERVER,N/A
+PSJ ADT-A12 CLIENT,N/A
+PSJ ADT-A12 SERVER,N/A
+PSJ ADT A13 SERVER,N/A
+PSJ DISPLAY DRUG ALLERGIES,Display Drug Allergies
+PSJ LM 14D MAR,14 Day MAR
+PSJ LM 24H MAR,24 Hour MAR
+PSJ LM 7D MAR,7 Day MAR
+PSJ LM AP1,Action Profile #1
+PSJ LM AP2,Action Profile #2
+PSJ LM BPI HIDDEN ACTIONS,Brief Patient Info Hidden Actions Menu
+PSJ LM BRIEF PATIENT INFO MENU,Brief Allergy Display
+PSJ LM BYPASS,Bypass
+PSJ LM CWAD,CWAD Information
+PSJ LM DC,Discontinue
+PSJ LM DETAILED ALLERGY,Detailed Allergy/ADR List
+PSJ LM DETAILED ALLERGY MENU,ALLERGY/ADR LIST MENU
+PSJ LM DIN,Drug Restriction/Guideline
+PSJ LM DRUG CHECK PSJ LM ECO HIDDEN ACTIONS PSJ LM ECO IM PR PSJ LM ECO MENU PSJ LM ECO RANGE PSJ LM ECO SELECT PSJ LM ECO START,Check Interactions Clinic Order Hidden Actions Menu Inpatient Medications Profile Clinic Order Edit Start Date/Time Date Range Edit Start Date Edit Start Date
+PSJ LM DRUG LOOK PSJ LM EDIT ALLERGY/ADR DATA,Disp Drug Lookup Enter/Edit Allergy/ADR Data
+PSJ LM EDIT NEW,
+PSJ LM EXTP,Patient Profile (Extended)
+PSJ LM FINISH,Finish
+PSJ LM FINISH MENU,
+PSJ LM FLAG,Flag
+PSJ LM HOLD,Hold
+PSJ LM INTERVENTION DELETE,Delete Pharmacy Intervention
+PSJ LM INTERVENTION EDIT,Edit Pharmacy Intervention
+PSJ LM INTERVENTION NEW ENTRY,Enter Pharmacy Intervention
+PSJ LM INTERVENTION PRINTOUT,Print Pharmacy Intervention
+PSJ LM INTERVENTION VIEW,View Pharmacy Intervention
+PSJ LM IV NEW SELECT ORDER,
+PSJ LM IV OE MENU,IV ORDER ENTRY MENU
+PSJ LM IV SELECT ORDER,Select Order
+PSJ LM LABEL PRINT/REPRINT MENU,Label Print/Reprint
+PSJ LM MAR MENU,MAR Menu
+PSJ LM MDWS,Medications Due Worksheet
+PSJ LM NEW CM ORDER,New Clinic Medication Entry
+PSJ LM NEW ORDER,New Order Entry
+PSJ LM NEW ORDER FROM PROFILE,New Order Entry
+PSJ LM NEW SELECT ALLERGY,
+PSJ LM NEW SELECT ORDER,
+PSJ LM OE MENU,ORDER ENTRY MENU
+PSJ LM ORDER VIEW HIDDEN ACTIONS,Order View Hidden Actions Menu
+PSJ LM OTHER PHARMACY OPTIONS,Other Pharmacy Options
+PSJ LM OVERRIDES,Overrides/Interventions
+PSJ LM PAT PR,Inpatient Medications Profile
+PSJ LM PATIENT DATA,Patient Record Update
+PSJ LM PATIENT INFO,Patient Information
+PSJ LM PENDING ACTION,Pending Order Actions
+PSJ LM PHARMACY INTERVENTION MENU,Pharmacy Intervention Menu
+PSJ LM PNV JUMP,Jump to a Patient
+PSJ LM PRINT OUTPATIENT PROFILE,Outpatient Prescriptions
+PSJ LM PROFILE HIDDEN ACTIONS,Profile Hidden Actions Menu
+PSJ LM PROFILE MENU,Patient Profiles
+PSJ LM RETURNS/DESTROYED MENU,Returns/Destroyed Menu
+PSJ LM SELECT ORDER,Select Order
+PSJ LM SHOW PROFILE PSJ LM VIEW ORDER DETAIL,View Profile View Order Detail
+PSJ LM VIEW PROVIDER PSJ OR MENU,Provider Lookup Inpatient Medications Ward Reports
+PSJ OR PAT ADT,Inpatient Medications Actions on Patient ADT
+PSJ OR PAT MENU,Inpatient Medications Patient Reports
+PSJ OR PAT OE,Inpatient Medications
+PSJ OR PAT OE MENU,Inpatient Medications
+PSJ OR PAT PR,Inpatient Medications Profile
+PSJ OR PAT PR MENU,Inpatient Medications Profiles
+PSJ OR PR,Inpatient Medications Profile
+PSJ PC IV AC/EDIT ACTION,IV ACCEPT EDIT ACTIONS
+PSJ PC IV ACCEPT,Accept
+PSJ PC IV CANCELLED,Cancelled
+PSJ PC IV DESTROYED,Destroyed
+PSJ PC IV LABELS ACTION,INDIVIDUAL IV LABEL ACTIONS
+PSJ PC IV LOG,Activity Logs
+PSJ PC IV NEW LABELS,PRINT NEW IV LABELS
+PSJ PC IV RECYCLED,Recycled
+PSJ PC IV REPRINT LABELS,Reprint IV label(s)
+PSJ PC RETURN IV LABELS ACTION,RETURN IV LABELS ACTIONS
+PSJ SELECT ALLERGY,Select Allergy
+PSJI LM ACTIVE MENU,IV Active Order Actions
+PSJI LM ACTIVITY LOG,View Activity Log
+PSJI LM ALIGNMENT,Align Labels (IV)
+PSJI LM DISCONTINUE,Discontinue
+PSJI LM EDIT,Edit
+PSJI LM FINISH,Finish
+PSJI LM LABEL LOG,View Label Log
+PSJI LM LBLI,Individual Labels (IV)
+PSJI LM LBLR,Reprint Scheduled Labels (IV)
+PSJI LM LBLS,Scheduled Labels (IV)
+PSJI LM LOG MENU,IV Profile Log Menu
+PSJI LM PAT PR,IV Medications Profile
+PSJI LM PENDING ACTION,IV Pending Order Actions
+PSJI LM RETURNS,Returns/Destroyed Entry (IV)
+PSJI OR PAT FLUID OE,IV Fluids
+PSJI OR PAT FLUID OE MENU,IV FLUIDS...
+PSJI OR PAT HYPERAL OE,IV Hyperal
+PSJI OR PAT PR,IV Medications Profile
+PSJI OR PR,IV Medications Profile
+PSJI PC HOLD,Hold
+PSJI PC ONCALL,On Call
+PSJI PC RENEWAL,Renew
+PSJU LM ACCEPT,Accept
+PSJU LM ACCEPT EDIT,Edit
+PSJU LM ACCEPT MENU,
+PSJU LM ACTIONS MENU,
+PSJU LM ACTIVITY LOG,Activity Logs
+PSJU LM AL,Align Labels (Unit Dose)
+PSJU LM COPY,Copy
+PSJU LM EDIT,Edit
+PSJU LM HIDDEN ACTIONS,UD Hidden Actions
+PSJU LM HIDDEN UD ACTIONS,Unit Dose Hidden Actions
+PSJU LM LABEL,Label Print/Reprint
+PSJU LM MARK INCOMPLETE,Mark Order As Incomplete
+PSJU LM MARK NOT GIVE,Mark Order Not To Be Given
+PSJU LM PAT PR,Unit Dose Medications Profile
+PSJU LM PL,Pick List
+PSJU LM PL MENU,Pick List Menu
+PSJU LM PLDP,Enter Units Dispensed
+PSJU LM PLEUD,Extra Units Dispensed
+PSJU LM PLRP,Reprint Pick List
+PSJU LM PLUP,Update Pick List
+PSJU LM RENEW,Renew
+PSJU LM RET,Report Returns (UD)
+PSJU LM SPEED DISCONTINUE,Speed Discontinue
+PSJU LM SPEED FINISH,Speed Finish
+PSJU LM SPEED RENEW,Speed Renew
+PSJU LM SPEED VERIFY,Speed Verify
+PSJU LM VERIFY,Verify
+PSJU OR 14D MAR,14 Day MAR (Unit Dose)
+PSJU OR 7D MAR,7 Day MAR (Unit Dose)
+PSJU OR AP-1,Action Profile #1
+PSJU OR AP-2,Action Profile #2
+PSJU OR DS,Authorized Absence/Discharge Summary (Unit Dose)
+PSJU OR PAT 14D MAR,14 Day MAR (Unit Dose)
+PSJU OR PAT 7D MAR,7 Day MAR (Unit Dose)
+PSJU OR PAT AP-1,Action Profile #1 (Unit Dose)
+PSJU OR PAT AP-2,Action Profile #2 (Unit Dose)
+PSJU OR PAT DS,Discharge Summary (Unit Dose)
+PSJU OR PAT PR,Unit Dose Medications Profile
+PSJU OR PAT VBW,Non-Verified Orders (Unit Dose)
+PSJU OR PR,Patient Profile (Unit Dose)
+PSJU OR VBW,Non-Verified Orders (Unit Dose)
+PSJU PLATCS,Send Pick List to ATC
+VALM DOWN A LINE,Down a Line
+VALM FIRST SCREEN,First Screen
+VALM GOTO PAGE,Go to Page
+VALM HIDDEN ACTIONS,Standard Hidden Actions
+VALM LAST SCREEN,Last Screen
+VALM LEFT,Shift View to Left
+VALM NEXT SCREEN,Next Screen
+VALM PREVIOUS SCREEN,Previous Screen
+VALM PRINT LIST,Print List
+VALM PRINT SCREEN,Print Screen
+VALM QUIT,Quit
+VALM REFRESH,Re-Display Screen
+VALM RIGHT,Shift View to Right
+VALM SEARCH LIST,Search List
+VALM TURN ON/OFF MENUS,Auto-Display (On/Off)
+VALM UP ONE LINE,Up a Line

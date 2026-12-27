@@ -1,0 +1,4 @@
+Lump,Sum,Units:,42 <RET>,col_5,New T&L Unit:,100,<RET>
+Lump,Sum,Units 2:,2 <RET>,,Payment Record?,Yes,<RET>
+Lump,Sum,Units 3:,12 <RET>,,Opt. W/H Tax?,Yes,<RET>
+Lump,Sum,Exp. Date:,T <RET> FE,"B 10,1993",Exclude Foreign,COLA? Yes,<RET>

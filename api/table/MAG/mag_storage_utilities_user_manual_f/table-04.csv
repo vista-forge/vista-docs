@@ -1,0 +1,14 @@
+Term,Definition
+Archive,Long-term storage of data or images. A jukebox is the most common archive type presently used at sites.
+Cache,"Short name for the VistA Magnetic Cache or VistA Imaging Cache, alternate terms for RAID. See Raid. Contrast with Caché."
+Caché,Commercial product name of the software used to install and set up the VistA database. Contrast with Cache.
+DICOM,"Acronym for Digital Imaging and Communications in Medicine, a protocol for sharing and viewing medical images. DICOM has traditionally been used for radiology images, and recently has been used for images in other specialties such as cardiology, dental, gastrointestinal endoscopy, and ophthalmology."
+Directory hashing,"Process of storing files in multiple subdirectories based on the filename., as follows: If hashing is used, files are maintained in a 5-level deep subdirectory structure where no directory will contain more than 100 unique filenames with their various extensions. If hashing is not used, files are placed and retrieved from the root directory of the share. VistA Imaging recommends using hashing."
+DiskXtender,Third-party data archiving software used to migrate inactive data from production storage to more cost-effective archive storage.
+DX,Acronym for DiskXtender.
+File,"In the VistA database, the equivalent of a database table, as well as a file in the generic sense."
+File types,In VistA Imaging: ABS = Abstract or thumbnail image file BIG = Large image file that takes up a lot of storage space FULL = Full size/full resolution image file TXT = Site-specific installation or setting file
+Hash,See Directory Hashing.
+IEN,Acronym for Internal Entry Number
+IMAGE file,File in the VistA database that contains entries of images
+IMAGE AUDIT file,"File in the VistA database that keeps a record of any image entries that were deleted or missing. Also, used by the Verifier to ensure that a file set exists at the location(s) specified."

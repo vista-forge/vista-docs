@@ -1,0 +1,11 @@
+VISTA user,option used,resulting status
+1line item,2,batch
+Pharmacy Fee Clerk,3Enter Pharmacy Invoice,Pending Pharmacy Determination
+Pharmacist,Review Fee Prescription,Pending MAS Completion
+Pharmacy Fee Clerk,Complete Pharmacy Invoice,Pending Payment Process
+Pharmacy Fee Clerk,4Closeout Pharmacy Invoice,Completed
+Pharmacy Fee Clerk,Close-out Batch,N/A
+Fee Supervisor,Release a Batch,N/A
+Fee Supervisor,Queue Data for Transmission,N/A
+Central Fee (Austin),Payment Batch Results message,N/A
+Fiscal Voucher Clerk,Finalize a Batch,N/A

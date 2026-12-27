@@ -1,0 +1,23 @@
+Date,Revised Pages,Patch Number,Description
+,"549, 549a, 551-556",,
+07/14,"i-iib, 212a, 212d- 212g, 238, 273, 405, 437, 480, 525, 526",SR*3*17 7,Updated examples to reflect ICD-10 Diagnosis Codes. Changed File Download Option 2 from “ICD9” to “ICD.”
+,,,Made ICD-9 references generic to ICD.
+,,,Added ICD-10-CM Diagnosis Code Search.
+,,,Updated Warning Message to Surgeon.
+,,,Updated MailMan Messages for ICD-9 and ICD- 10 codes.
+,,,REDACTED
+03/12,"i-iid, v, vii, 6-11, 81-",SR*3*17,"Updated definitions, added new data fields, made"
+,"83, 120, 120a-120b,",6,"changes to existing fields, data entry screens,"
+,"140, 144-145, 145a-",,"reports, surgery risk assessment transmissions"
+,"145b, 146, 151-152,",,and transplant components of the VistA Surgery
+,"152a, 178, 207-209,",,"application. For more details, see the Annual"
+,"212c, 212f, 213, 215,",,"Surgery Updates – VASQIP 2011, Increment 2,"
+,"217-219, 219a-219b,",,Release Notes.
+,"220, 222, 224, 226,",,
+,"228, 230, 232, 234, 236, 239, 241, 243, 245, 247, 276, 327c,",,Chapter Seven: “CoreFLS/Surgery Interface” has been removed.
+,"394c, 395-396, 397a,",,
+,"397c-397d, 411, 432, 449-450, 461, 464,",,REDACTED
+,"467-468, 474b, 482,",,
+,"484, 486, 486a, 523,",,
+,"525, 527, 549, 553-",,
+,554,,

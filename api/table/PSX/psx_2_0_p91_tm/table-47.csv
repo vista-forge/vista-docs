@@ -1,0 +1,3 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+Order Control,1,2,ID,R,N,,0119,This will always be OK for order complete or CA for Canceled.
+Placer Order Number,2,75,CM,C,N,,,This is the Rx Index. See definitions.

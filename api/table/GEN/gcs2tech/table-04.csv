@@ -1,0 +1,12 @@
+col_1,col_2
+"GECS(""BATCH"") and GECSBATC and GECSSYS",The name of the GENERIC CODE SHEET BATCH TYPE file (#2101.1) entry.
+"GECS(""BATDA"") and GECSBADA",The internal entry number of the GENERIC CODE SHEET BATCH file (#2101.1) entry.
+"GECS(""CSDA"")",The internal entry number of the code sheet stored in the GENERIC CODE SHEET file (#2100).
+"GECS(""CSNAME"")",The name of the code sheet stored in the GENERIC CODE SHEET file (#2100).
+"GECS(""EDIT"")",The name of the input template used to create the code sheet.
+"GECS(""FY"")",The fiscal year.
+"GECS(""PER"")",The user’s DUZ followed by an ^ followed by the user’s name.
+"GECS(""SITE"")",The 3 digit station number.
+"GECS(""SITE1"")",The 3 digit station suffix if applicable.
+"GECS(""SYSID"")",The 3 character system identifier for the batch type.
+"GECS(""TT"")",The name of the GENERIC CODE SHEET TRANSACTION TYPE/SEGMENT file (#2101.2 entry.

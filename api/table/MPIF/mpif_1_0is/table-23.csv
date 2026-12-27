@@ -1,0 +1,12 @@
+Value,Description
+N,"Birth (nee) (birth address, not otherwise specified)"
+P,Permanent
+VAB1,"VA - Bad Address, Undeliverable"
+VAB2,"VA Bad Address, Homeless"
+VAB3,"VA Bad Address, Other"
+VAB4,"VA Bad Address, Address Not Found"
+VACAA,VA - Confidential Address Appointment/Scheduling
+VACAC,VA - Confidential Address Copayments/Veteran Billing
+VACAE,VA - Confidential Address Eligibility/Enrollment
+VACAM,VA - Confidential Address Medical Records
+VACAO,VA - Confidential Address All Others

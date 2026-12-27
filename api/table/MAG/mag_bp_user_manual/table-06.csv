@@ -1,0 +1,12 @@
+Name,Description
+Import Tracking ID Lookup,Unique identifier for each IMPORT entry
+Import Queue Lookup,"IEN for IMPORT queue entry in the IMAGE BACKGROUND QUEUE file (#2006.03). This number is displayed in the Queue Processor GUI in the Process: Queue IEN column (e.g., IMPORT:1234)."
+ACQUISITION SESSION file (#2006.041),Logs all pertinent data when a queue entry is processed
+,IEN
+,QUEUE field (#.01)
+,TRACKING ID field (#.02)
+,ACTIVITY field (#1)
+,TIME field (#2)
+,QUEUE STATUS field (*#3)
+IMAGING WINDOW SESSIONS file (#2006.82),Displays error information when an attempt to queue an IMPORT failed.
+IMPORT QUEUE file (#2006.034),Displays parameter information that was initiated by the remote source.

@@ -1,0 +1,8 @@
+SEQ,LEN,col_3,DT,R/O,col_6,RP/#,col_8,TBL#,col_10,ELEMENT NAME
+2,12,ST,,,,,,,Transaction ID,
+4,8,DT,,,R,,,,Transaction Date,
+5,8,DT,,,,,,,Transaction Posting Date,
+6,8,ID,,,R,,,,Transaction Type,
+7,20,ID,,,R,,,,Transaction Code,
+10,4,NM,,,R,,,,Transaction Quantity,
+20,60,CN,,,R,,,,Performed By Code,

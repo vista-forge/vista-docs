@@ -1,0 +1,14 @@
+**Error Code**,**Description of Problem**
+100,Segment Sequence Error
+101,Required Field Missing
+102,Data Type Error
+103,Table Value Not Found
+200,Unsupported Message Type
+201,Unsupported Event Code
+202,Unsupported Processing ID
+203,Unsupported Version Id
+204,Unknown Key Identifier
+205,Duplicate Key Identifier
+206,Application Record Locked
+207,Application Internal Error
+208,Conflicting Processing Id

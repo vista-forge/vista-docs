@@ -1,0 +1,10 @@
+Variable,Description
+IO,"The device $I. If IO is NULL (“”), no input or output occurs."
+IOM,"The margin width (e.g., 80)."
+ION,The device name consists of 1 to 30 alphanumeric characters.
+IOSL,"The screen length (e.g., 24)."
+IOF,"The indirect argument of a WRITE statement to generate a top-of-page (e.g., #)."
+IOST,"The output device type (e.g., CRT): If IOST begins with the letter C, the Inquire, search, and print output programs wait until the user presses the Enter key after each screen’s worth of display. If IOST begins with a P, output terminates with a page feed. If IOST contains SINGLE, output stops after each page feed and waits for the Enter key to be pressed (<Enter>). If the output terminal is other than the terminal requesting the output, and IOST does not contain K, the <Enter> is read from the requesting terminal."
+IOPAR,"The parameter that should follow the first colon in the argument of the OPEN command. For most devices, this string should be NULL."
+IOT,"Equal to a string naming the device type (e.g., IOT=TRM). This variable must be returned equal to the string SDP, so VA FileMan’s multiple-copies feature is called."
+IOXY,"The executable M code that performs cursor positioning given the input variables DX and DY. DX and DY contain the column and row positions, respectively, to which to move the cursor."

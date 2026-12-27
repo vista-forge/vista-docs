@@ -1,0 +1,57 @@
+col_1,col_2
+Annotation,The ability to attach notes to images.
+Architecture,"The design of the components of a computer, network, or software system."
+Archive,The long-term storage of data or images.
+Audit trail,Record of activity on a particular file or computer.
+Background processing,"Simultaneous running of a job on a computer while working on another job. Examples would be printing one document while working on another, or the software may do automatic saves while you are working on something else."
+BLOB,Stands for Binary Large Object and refers to the non-textual elements of a mail message.
+Brightness,The balance of light and dark shades in an image.
+Composite video,"TV signal which sends all colors, and vertical and horizontal signals together."
+Contrast,Range between the lightest and darkest tones in an image.
+Density,The degree of darkness in an image.
+DHCP,"Decentralized Hospital Computer Program the earlier name of the VA's hospital information system, now called VistA."
+DICOM,"Digital Imaging and Communications in Medicine. A medical imaging standard, DICOM is standard for Radiology equipment and is being adopted by the other members of the medical imaging community."
+Digital camera,"A camera that transforms a picture into a system of numbers. The picture can then be manipulated pixel (dot) by pixel, and stored and transmitted in the manner as textual data."
+File,All the data that describes a document or image.
+File protection,Techniques for preventing files from being erased.
+File server,A machine where shared software is stored.
+Frame grabber,A device that changes a video picture into a digital computer language.
+Gray scale,"The range of shades of black in an image. The more shades recognized by the device, the clearer and sharper the image will be."
+High resolution,Refers to a better quality of display over the original achieved by increasing the number of pixels (dots) per inch.
+Hot spot,"The single pixel that is activated by selection using a mouse, light pen, or other means."
+Image,"The computerized representation of a picture, or graphic."
+Image abstract,"A thumbnail version of an image, which requires less computer processing resources to display than the actual image."
+Image group,A group of images associated with a medical examination.
+Image processing,"The translation of an image into a digital computer language so that it may be manipulated in size, color, clarity, or to enhance portions of it."
+Image resolution,The fineness or coarseness of an image.
+Imaging system,Collection of units that work together to capture and recreate images.
+IOD,Information Object Definition
+Jitter,The flickering of a displayed image.
+Jukebox,A device that holds multiple optical discs and can swap them in and out of the drive as needed.
+Login (Logon),Procedure for gaining access to the system or program.
+Modality,A term from the DICOM standard that denotes any equipment that produces images.
+Multimedia,"Combining more than one media for the dissemination of information (i.e., text, graphics, full video motion, audio)."
+On-line,Something that is available for access on the system.
+Optical disc,A direct access storage device that is written to and read by laser light. Optical discs have greater storage capacity than magnetic media. Many optical discs are Write Once Read Many (WORM).
+OTG,Stands for On-The-Go.
+Pan,To view different parts of the image that extend beyond the borders of the screen.
+Pixel,The individual dots that define a picture.
+RAID,"Stands for Redundant Array of Independent Disks -  a storage technology that combines multiple disk drive components into a logical unit. Data is distributed across the drives in one of several ways called ""RAID levels"", depending on the level of redundancy and performance required."
+Resolution,Measure of output quality (dpidots per inch) or halftone quality (lpilines per inch).
+Retrieval,"The ability to search for, select, and display a document or image from storage."
+RGB,"Red, Green, Blue. The colors used in varying combinations and intensities on monitors, TV screens, etc."
+Scaling,Uniformly changing the size of an image.
+Scanner,A device that converts a hardcopy image into machine-readable code.
+SCU,"Stands for Service Class User – a gateway or remote device is configured as a user of the services CSTORE, C-FIND, and C-MOVE."
+SCP,"Stands for Service Class Provider – a gateway or remote device is configured as a provider of the services CSTORE, C-FIND, and C-MOVE."
+Server,A computer which is dedicated to one task.
+Storage media,The physical device onto which data is recorded.
+TWAIN,"An interface standard for scanners, cameras and other input devices."
+User preferences,The preferences that each user sets in the User Preferences window that control the circumstances and ways in which the Imaging package displays images.
+Video camera,Camera which records full motion video.
+Video digitizer,A device that changes a video picture into a digital computer language.
+VistA,Stands for Veterans Health Information System Technology Architecture. VistA replaces DHCP.
+VISA,Stands for VistA Imaging Service Architecture - a web services based approach to processing that provides VistA Imaging with a more current underlying technology foundation that works with the existing legacy architecture.
+Workstation,A computer that is dedicated to a single type of task.
+Write Once Read Many (WORM),"Once written to the disc, data is only available for reading and cannot be altered."
+Zoom,To enlarge an image or a portion of an image.

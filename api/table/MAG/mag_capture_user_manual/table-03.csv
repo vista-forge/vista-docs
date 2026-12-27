@@ -1,0 +1,11 @@
+**Image Format**,**Description**
+Document (TIF G4 FAX),TIFF G4 compression
+Bitmap (uncompressed),BMP image
+Adobe,PDF Adobe Acrobat document
+Rich Text,RTF Rich Text Format document
+Motion Video,AVI motion video file
+Text File,TXT file
+Web Document,HTM Hypertext Markup file
+Web Document,XML Extensible Markup Language file
+Audio,WAV sound file
+X-ray,Used for scanned x-ray films of any sort: includes Lumisys; may be used for other black and white images where exact manipulation of the grayscale is necessary.

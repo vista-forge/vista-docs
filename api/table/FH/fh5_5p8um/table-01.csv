@@ -1,0 +1,27 @@
+Revision Date Patch #,Page,Description,Project Manager/ Technical Writer
+May 2007,11,The functionality of outpatient Standing Orders and Supplemental Feedings has been added to the following options: Supplemental Feeding Cost Report [FHNO11] Ward Supplemental Feeding Lists [FHNO3] Diet Activity Report/Labels [FHORD13] List Patient Events [FHORX2] Print Diet Cards [FHDCRP] Print Tray Tickets [FHMTKP] Nutrition Location Diet Order List [FHORD10] Supplemental Feeding Inquiry [FHNO1I] Run SF Labels/Consolid Ingred List [FHNO2] Change Patient Supplemental Feedings [FHNO1E] History of Supplemental Feedings [FHNO12] Print Bulk Feedings/Cost Report [FHNO10] Standing Order Inquiry [FHSP4] Consolidate Standing Orders [FHSP7] Enter/Edit Standing Orders [FHSP3] Print Standing Order Labels [FHSP8] Tabulate Standing Orders [FHSP5] Patient Data Log [FHDMP] Order/Edit Outpatient Meals [FHOMRO] Review Outpatient Meal [FHOMRR] Patient Profile [FHORD9],REDACTED
+FH*5.5*5,,REDACTED,
+,46,,
+,102,,
+,149,,
+,167,,
+,184,,
+,186,,
+,188,,
+,253,,
+,254,,
+,258,,
+,260,,
+,263,,
+,267,,
+,268,,
+,270,,
+,273,,
+,274,,
+,285,,
+,299,,
+,304,,
+,305,,
+,146,"Combined Outpatient Meals Report... [FHOMCBRP] This new report option lists all outpatient meals (whether Recurring, Special or Guest meals) within a specified date range, and is sorted by Location, Communication Office, or Production Facility",REDACTED
+,186,PT Print Tray Tickets [FHMTKP] This patch corrects the tray tickets printing of outpatient persons in File (#200).,REDACTED
+,137,"Patient Profile [FHORD9] New prompt, Correct? Y/ New prompt, How many monitors would you like to display?: ALL// The Patient Profile Report has the ability to restrict the number of monitors displayed.",REDACTED

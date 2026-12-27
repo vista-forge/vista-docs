@@ -1,0 +1,18 @@
+FILE NUMBER,FIELD NUMBER,CROSS REFERENCE,DESCRIPTION
+1702,.05,ACON,Used for searches when the user knows the Consult order number.
+,.3,ACONV,This cross reference is used to keep track of which CP transaction study was created during the Medicine report conversion and which Medicine record it is associated with.
+,.06,ATIU,Used for searches when the user knows the TIU Note title.
+,.01,B,"Regular B Cross Reference of the .01 field, the patient name."
+,.04,ACP,Used for searches when the user knows the CP definition.
+,.11,AINST,Used for searches when the user knows if the study was submitted to Imaging.
+,.12,AION,Used to quickly retrieve the study ien from the instrument order number.
+,.09,AS,It is a cross reference on the status of the CP study and it is used for quick look up.
+,.13,AVISIT,This cross reference is used to make sure that a Visit file entry is not deleted as long as there is an entry.
+,.13,AUPNV,This cross reference tells Visit Tracking how many file entries are using (point to) a Visit file entry.
+Subfile 702.091,.01,B,"Regular B Cross Reference of the .01 field, error messages."
+Subfile 702.1,.01,B,"Regular B Cross Reference of the .01 field, image."
+702.01,.02,ASPEC,Used for searches when the user knows the Treating Specialty.
+,.01,B,"Regular B Cross Reference of the .01 field, name of the procedure."
+,.01,UC,Used to validate a new entry as unique without case sensitivity.
+Subfile 702.011,.01,AINST,Used for searches when the user knows the name of the instrument.
+,.01,B,"Regular B Cross Reference of the .01 field, instrument."

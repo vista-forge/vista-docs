@@ -1,0 +1,23 @@
+**Routine**,**Release**,**Brief Description**
+LR462A,LR\*5.2\*462,Environment check and post install.
+LR7OAPKM,LR\*5.2\*462,Inbound CPRS Message Handler.
+LR7OB3,LR\*5.2\*462,"Build message, backdoor from Lab order number."
+LR7OF0,LR\*5.2\*462,Receive/Route MSG array from OE/RR; This routine invokes IA \#2187.
+LR7OFAO,LR\*5.2\*462,Setup file 69 for AP orders.
+LRAP,LR\*5.2\*462,Anatomic Path Utility; Called by many routines in AP package.
+LRAPDA,LR\*5.2\*462,Anatomic Path Data Entry.
+LRAPKLG,LR\*5.2\*462,Moves SP data from SURGICAL RECORD.
+LRAPKLG1,LR\*5.2\*462,Status of SURGICAL CASE.
+LRAPKOE,"LR\*5.2\*462, LR\*5.2\*483",CRPS AP LAB ORDER ENTRY and ACCESSION.
+LRAPKOE1,LR\*5.2\*462,AP LAB ORDER ENTRY continued.
+LRAPKOEU,LR\*5.2\*462,AP CPRS DIALOG UTILITIES routine.
+LRAPLG,LR\*5.2\*462,AP Log-in.
+LRAPLG1,LR\*5.2\*462,AP Log-in continued.
+LRAPRES1,LR\*5.2\*462; LR\*5.2\*482,AP ESIG Release Report/Alert.
+LROS,LR\*5.2\*462,Lab Order Status.
+LRUWLF,LR\*5.2\*462,File \#68 Utility.
+LR469A,LR\*5.2\*469,LAB Anatomic Pathology installation support.
+LRUDEL,LR\*5.2\*462,To delete an AP accession number.
+LROE,LR\*5.2\*479,AP LAB ORDER ENTRY and ACCESSION.
+LRXREF,LR\*5.2\*479,Builds cross references for the re-index.
+LR482,LR\*5.2\*482,Post install environment check.

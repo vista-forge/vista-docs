@@ -1,0 +1,50 @@
+Term or Acronym,Description
+,A
+,B
+,C
+Computerized Patient Record System (CPRS),"A Computerized Patient Record (CPR) is a comprehensive database system used to store and access patients’ healthcare information. CPRS is the Department of Veteran’s Affairs electronic health record software. The CPRS organizes and presents all relevant data on a patient in a way that directly supports clinical decision making. This data includes medical history and conditions, problems and diagnoses, diagnostic and therapeutic procedures and interventions. Both a graphic user interface version and a character-based interface version are available. CPRS provides a single interface for health care providers to review and update a patient’s medical record, and to place orders, including medications, special procedures, x-rays, patient care nursing orders, diets, and laboratory tests. CPRS is flexible enough to be implemented in a wide variety of settings for a broad spectrum of health care workers, and provides a consistent, event-driven, Windows-style interface."
+CPRS,See Computerized Patient Record System
+,D
+Database Integration Agreement (DBIA),"A formal understanding between two or more application packages which describes how data is shared or how packages interact. This agreement maintains information between package Developers, allowing the use of internal entry points or other package-specific features."
+DBIA,See Database Integration Agreement
+,E
+,F
+FileMan,"FileMan is a set of M utilities written in the late 1970s and early 1980s which allow the definition of data structures, menus and security, reports, and forms. Its first use was in the development of medical applications for the Veterans Administration (now the Department of Veterans Affairs). Since it was a work created by the government, the source code cannot be copyrighted, placing that code in the public domain. For this reason, it has been used for rapid development of applications across a number of organizations, including commercial products."
+File Transfer Protocol (FTP),"A client-server protocol which allows a user on one computer to transfer files to and from another computer over a TCP/IP network. Also the client program the user executes to transfer files. It is defined in Internet Standard 9, Request for Comments 959."
+FTP,See File Transfer Protocol
+,G
+Global,"M uses globals: variables which are intrinsically stored in files and which persist beyond the program or process completion. Globals appear as normal variables with the caret character in front of the name. For example, the M statement… SET ^A(“first_name”)=”Bob” …will result in a new record being created and inserted in the persistent just as a file persists in an operating system. Globals are stored, naturally, in highly structured data files by the language and accessed only as M globals. Huge databases grow randomly rather than in a forced serial order, and the strength and efficiency of M is based on its ability to handle all this flawlessly and invisibly to the programmer. For all of these reasons, one of the most common M programs is a database management system. FileMan is one such example. M allows the programmer much wider control of the data; there is no requirement to fit the data into square boxes of rows and columns."
+,I
+Indicated Value,"Code to determine how to compare data (e.g., “R” equals “resistant”)."
+Indicator,Code to determine how to match results/interpretations.
+Information Resources Management (IRM),"The service which is involved in planning, budgeting, procurement and management-in-use of VA's information technology investments."
+IRM,See Information Resources Management
+,K
+Kernel Installation and Distribution System (KIDS),"The Kernel system permits any VistA software application to run without modification to its base structure no matter what hardware or software vendor the application was built on. The Kernel contains a number of building management supplies which provide its foundation, including device, menu, programming, operations, security/auditing, task, user, and system management. Its framework provides a structurally sound computing environment that permits controlled user access, menus for choosing various computing activities, the ability to schedule tasks, application development tools, and numerous other management and operation tools."
+Keys,See Security Keys
+KIDS,See Kernel Installation and Distribution System
+,L
+Laboratory Information Manager,"The LIM manages the laboratory files in VistA. Additional duties include creation of new tests, interface set-up and maintenance of instruments, coordination with staff outside of lab to create quick orders, order sets and other Computerized Patient Record System (CPRS) functions."
+LIM,See Laboratory Information Manager
+,M
+M,"M is a procedural, interpreted, multi-user, general-purpose programming language designed to build and control massive databases. It provides a simple abstraction that all data values are strings of characters, and that all data can be structured as multiple dimensional arrays. MUMPS data structures are sparse, using strings of characters as subscripts. M was formerly (and is still commonly) called MUMPS, for Massachusetts General Hospital Utility Multiprogramming System."
+Massachusetts General Hospital Utility Multi-Programming System (MUMPS),See M
+MailMan,"MailMan is an electronic messaging system that transmits messages, computer programs, data dictionaries, and data between users and applications located at the same or at different facilities. Network MailMan disseminates information across any communications medium."
+MUMPS,See M
+,N
+Namespace,"A logical partition on a physical device that contains all the artifacts for a complete M system, including globals, routines, and libraries. Each namespace is unique, but data can be shared between namespaces with proper addressing within the routines. In VistA, namespaces are usually dedicated to a particular function. The MMMS namespace, for example, is designed for use by MRSA-PT."
+,P
+PackMan,A specific type of MailMan message used to distribute KIDS builds.
+,S
+Security Keys,"Codes which define the characteristic(s), authorization(s), or privilege(s) of a specific user or a defined group of users. The VistA option file refers to the security key as a “lock.” Only those individuals assigned that “lock” can use a particular VistA option or perform a specific task that is associated with that security key/lock. In MRSA-PT, keys are used to access specific options that are otherwise “locked” without the security key. Only users designated as “Holders” may access these options."
+Selected Etiology,Organism or final microbial diagnosis/isolate.
+,T
+Tasked Report,Reports that can be scheduled via TaskMan.
+TaskMan,The Kernel module that schedule and processes background tasks (aka Task Manager)
+TCP/IP,See Transmission Control Protocol over Internet Protocol
+Transmission Control Protocol over Internet Protocol (TCP/IP),"The de facto standard Ethernet protocols, TCP/IP was developed for internetworking and encompasses both network layer and transport layer protocols. While TCP and IP specify two protocols at specific protocol layers, TCP/IP is often used to refer to the entire Department of Defense protocol suite based upon these, including telnet, File Transfer Protocol (FTP), User Datagram Protocol (UDP), and Reliable Data Protocol (RDP)."
+,V
+Value,Code used to determine how to compare results.
+Veterans Health Information Systems and Technology Architecture (VistA),"VistA is a comprehensive, integrated health care information system composed of numerous software modules. See http://www.va.gov/VistA_monograph/docs/2008VistAHealtheVet_Monograph.pdf and http://www.virec.research.va.gov/DataSourcesName/VISTA/VISTA.htm."
+VistA,See Veterans Health Information Systems and Technology Architecture
+,W

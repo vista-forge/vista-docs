@@ -1,0 +1,11 @@
+Functional Area,Menu Option Name,Menu Option Abbrev,Type of Process Control,Brief Description of Control Function,Warning Message,Override Capability,Validation
+Donor,[LRBLDRR],D-DU-LR,Process Control,Generates bulletin if unit released with ABO discrepancy,Yes,No,
+Donor,[LRBLDRR],D-DU-LR,Process Control,Displays required transfusion transmitted testing for review based on entries in file 69.9 for ALT and HIV Antigen,No,No,
+Donor,[LRBLDRR],D-DU-LR,Process Control,Prevents release of homologous units with positive disease marker testing,Yes,No,
+Donor,[LRBLDRR],D-DU-LR,Process Control,Enters units into inventory if ‘released’,No,No,
+Donor,[LRBLDRR],D-DU-LR,Process Control,Verifies accuracy of labeling via barcode reader,Yes,No,
+Donor,[LRBLDRR],D-DU-LR,Process Control,Prevents same tech doing both labeling and release if barcode reader not used,Yes,No,
+Donor,[LRBLDRR],D-DU-LR,Process Control,Assigns the division of the user who is labeling/releasing the unit into inventory when it is moved from the Donor File into the Inventory File (#65),No,NA,
+Donor,[LRBLDRR],D-DU-LR,Process Control,Restricts access to changes in status from ‘quarantine’,Yes,Limited,
+Donor,[LRBLDRR],D-DU-LR,Process Control,Flags Autologous units released to inventory with Positive/Incomplete testing,No,NA,
+Donor,[LRBLDRR],D-DU-LR,Process Control,Flags homologous units released to inventory with incomplete testing,No,NA,

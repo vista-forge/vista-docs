@@ -1,0 +1,74 @@
+Patient Exam Data Field,Automatically Entered,Dx Code Edit,Asked in Case Edits,Asked in Case Edits only if already populated,"Asked in Status Tracking if ""Ask"" param is set to YES",Cannot be asked in Status Trking
+Visit:,,,,,,
+Exam Date,,,,,,X
+Type of Imaging,When registered,,,,,X
+Hospital Division,When registered,,,,,X
+Imaging Location,When registered,,,,,X
+Examinations:,,,,,,
+Case Number,When registered,,,,,X
+Procedure,,,X,,X,
+Exam Status,After each edit of case and report.,,,,,X
+Category of Exam,When registered,,X,,,X
+,,,,,,
+Ward,When registered if inpatient,,,X,,X
+Service,When registered if inpatient,,,X,,X
+Bedsection,When registered if inpatient,,,X,,X
+Principal Clinic,When registered if outpatient,,If category = opt,X,,X
+Contract/Sharing Source,When registered if entered on request,,,Also asked if category = contract/sharing,,X
+Research Source,When registered if entered on request,,,Also asked if category = research,,X
+1Contrast Media Used,"When registered procedure is associated with contrast media, this field will default to “YES.”",,X,Always Asked,Always Asked,
+2Contrast Media,"When Contrast Media Used is YES, the user can edit the contrast media used for the exam.",,Only Asked if ‘Contrast Media Used’ =”Yes”,Only Asked if ‘Contrast Media Used’ =”Yes”,Only Asked if ‘Contrast Media Used’ =”Yes”,
+Imaging Order,When registered,,,,,X
+Primary Interpreting Staff,,If NOT a printset,,,If NOT a printset,
+Secondary Interpreting Staff,,If NOT a printset,,,If NOT a printset,
+Primary Interpreting Resident,,If NOT a printset,,,If NOT a printset,
+Secondary Interpreting Residents,,If NOT a printset,,,If NOT a printset,
+Primary Diagnostic Code,,If NOT a printset,,,If NOT a printset,
+Secondary Diagnostic Codes,,If NOT a printset,,,If NOT a printset,
+Requesting Physician,When registered,,X,,,X
+Complication,,,X,,,X
+Complication Text,,,When a complication is entered,,,X
+Primary Camera/Equip/Rm,,,If division param = YES,,X,
+Requested Date,When registered,,,,,X
+Requesting Location,When registered,,,,,X
+Visit,When complete,,,,,X
+Dosage Ticket Printed?,When printed,,,,,X
+HL7 Examined Msg Sent?,When sent,,,,,X
+Film Size Data:,,,,,,
+Film Size,When registered if set up on procedure,,X,,X,
+Amount (#films),When registered if set up on procedure,,X,,X,
+Exam Status Times,,,,,,
+Status Change Date/Time,After each status change if division param = NO,,,,If division param = YES,
+New Status,X,,,,,X
+Computer User,X,,,,,X
+Activity Log,,,,,,
+Log Date,If division param = YES,,,,,X
+Type of Action,X,,,,,X
+Computer User,X,,,,,X
+3 Technologist Comment,,,X,,,
+Modifiers,"When registered, from request",,X,,,X
+Technologist,,X,X,,X,
+Medications,,,,,,
+Med Administered,If procedure defaults set up,,If procedure param for meds = YES,,If procedure param for meds = YES,
+Med Dose,,,If procedure param for meds = YES,,If procedure param for meds = YES,
+Date/Time Med Administered,,,,X,If procedure param for meds = YES,
+Person Who Administered Med,,,,X,If procedure param for meds = YES,
+Clinical History for Exam,"When registered, from request",,,,,
+Radiopharmaceuticals,,,,,,
+Radiopharms,"When registered, if procedure defaults set up",,If procedure param Suppress Radiopharm = NO,,If procedure param Suppress Radiopharm = NO,
+Fields below are asked only if a radiopharm is entered. Radiopharms and related fields only apply to procedures of Nuclear Medicine or Cardiology Studies.,,,,,,
+Prescribed Dose by MD Override,,,If procedure Rx param = YES,,"If not already entered, and if procedure Rx param = YES",
+Prescribing Physician,,,If procedure Rx param = YES,,"If not already entered, and if procedure Rx param = YES",
+Activity Drawn,,,,X,X,
+Date/Time Drawn,,,,X,X,
+Person Who Measured Dose,,,,X,X,
+Dose Administered,,,X,,X,
+Date/Time Dose Administered,,,X,,X,
+Person Who Administered Dose,,,X,,X,
+Witness to Dose Administration,,,If procedure Rx param = YES,,"If not already entered, and if procedure Rx param = YES",
+Route of Administration,,,,X,X,
+Site of Administration,,,,X,"X (unless no predefined sites for route, and Free Text site param is OFF)",
+Site of Admin Text,,,,X,X,
+Lot No.,,,,X,X,
+Volume,,,,X,X,
+Form,,,,X,X,

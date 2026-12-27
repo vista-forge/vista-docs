@@ -1,0 +1,89 @@
+col_1,col_2
+**Routine Names**,**Routine Descriptions**
+PSALFS,Report Potential FSN Matches
+PSALNA,Automated DRUG/ITEM MASTER file Link by NDC
+PSALND,Report Potential NDC Matches
+PSALNM,NDC Duplicates Report (ITEM MASTER file)
+PSALOC,Set Up/Edit a Pharmacy Location
+PSALOC1,Set Up/Edit a Pharmacy Location
+PSALOC2,Set Up/Edit a Pharmacy Location
+PSALOCO,Set Up/Edit a Pharmacy Location
+PSALOG,Unposted Procurement History
+PSALOG0,Unposted Procurement History - CONT'D
+PSALOG1,Unposted Procurement History - CONT'D
+PSALOG1H,Unposted Procurement History - CONT'D
+PSALOG2,Post Drug Procurement History
+PSALOG3,Post Drug Procurement History - CONT'D
+PSALOGON,Logon Utility
+PSAMON,Monthly Summary
+PSAMON1,Monthly Summary - CONT’D
+PSANAC,Populate Pharmacy Location with Inventory Items
+PSANDC,NDC Duplicates Report
+PSANDF,Process Uploaded Prime Vendor Invoice Data - CONT'D
+PSANDF1,Process Uploaded Prime Vendor Invoice Data - CONT'D
+"<span id=""P69_10"" class=""anchor""></span>PSANDCUT",Utility for handling NDC (National Drug Code)
+PSAOP,Outpatient Dispensing (Single Drug)
+PSAOP1,Outpatient Dispensing (Single Drug) & (All Drugs)
+PSAOP2,Outpatient Dispensing (All Drugs)
+PSAOP3,Nightly Background Job
+PSAOP4,Outpatient Dispensing (Single Drug) & (All Drugs) - CONT'D
+PSAORDP,Print Orders
+PSAORDP1,Print Orders - CONT'D
+PSAORDP2,Print Orders - CONT'D
+PSAOUT,Outdated Medications
+PSAP67,New Prime Vendor field checker/displayer
+PSAPOST,Post Init
+PSAPROC,Process Uploaded Prime Vendor Invoice Data
+PSAPROC1,Process Uploaded Prime Vendor Invoice Data - CONT'D
+PSAPROC2,Process Uploaded Prime Vendor Invoice Data - CONT'D
+PSAPROC3,Process Uploaded Prime Vendor Invoice Data - CONT'D
+PSAPROC4,Process Uploaded Prime Vendor Invoice Data - CONT'D
+PSAPROC5,Process Uploaded Prime Vendor Invoice Data - CONT'D
+PSAPROC6,Process Uploaded Prime Vendor Invoice Data - CONT'D
+PSAPROC7,Process Uploaded Prime Vendor Invoice Data - CONT'D
+PSAPROC8,Process Uploaded Prime Vendor Invoice Data - CONT'D
+PSAPROC9,Process Uploaded Prime Vendor Invoice Data - CONT'D
+**Routine Names**,**Routine Descriptions**
+PSAPSI,IV Dispensing (Single Drug)
+PSAPSI1,IV Dispensing (Single Drug) & (All Drugs)
+PSAPSI2,IV Dispensing (All Drugs)
+PSAPSI3,Nightly Background Job
+PSAPSI4,IV Dispensing (Single Drug) & (All Drugs)
+PSAPSI5,Nightly Background Job - CONT'D
+PSAPUR,Nightly Background Job - CONT'D
+PSAPV,Processor and Verifier
+PSARDCBA,Listman – Display Return Drug Batch
+PSARDCBL,Listman – Display Return Drug Batch List
+PSARDCIT,Listman – Display Return Drug Batch Item
+PSARDCRD,Return Drug Report (Detailed)
+PSARDCRP,Return Drug Report (Driver)
+PSARDCRS,Return Drug Report (Summary)
+PSARDCU1,Return Drug utility routine 2
+PSARDCUT,Return Drug utility routine 1
+PSAREC,Receiving Directly into Drug Accountability
+PSAREC1,Receiving Directly into Drug Accountability - CONT'D
+PSAREORD,Nightly Background Job - CONT’D
+PSAREPV,Invoice Review
+PSAREV,Purchase Order Review
+PSAREVC,Control Point Transaction Review
+PSAREVD,Drug Receipt History Review
+PSARIN,Loadable Inventory Items Report
+PSARWS,Collect Ward Stock Data
+PSASIG,Transfer Signature Sheet
+PSATI,Single Drug Match
+PSATRAN,Transfer Drugs between Pharmacies
+PSATRAN1,Transfer Drugs between Pharmacies - CONT’D
+PSAUDP,Nightly Background Job - CONT'D
+PSAUNI,Unlinked Drugs in the ITEM MASTER file
+PSAUNL,Connect Unlinked DRUG/ITEM MASTER file Entries
+PSAUNM,Report of Unlinked DRUG/ITEM MASTER file Entries
+PSAUP,Upload and Process Prime Vendor Invoice Data
+PSAUP1,Upload and Process Prime Vendor Invoice Data - CONT'D
+PSAUP2,Upload and Process Prime Vendor Invoice Data - CONT'D
+PSAUP3,Upload and Process Prime Vendor Invoice Data - CONT'D
+PSAUP4,Upload and Process Prime Vendor Invoice Data - CONT'D
+PSAUP5,Upload and Process Prime Vendor Invoice Data - CONT'D
+PSAUP6,Upload and Process Prime Vendor Invoice Data - CONT'D
+PSAUTL,GIP Utility
+PSAUTL1,Prime Vendor Invoice Data Utility
+PSAUTL2,Upload and Process Prime Vendor Invoice Data Utility

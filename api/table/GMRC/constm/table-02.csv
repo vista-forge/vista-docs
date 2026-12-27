@@ -1,0 +1,28 @@
+[Functionality Enabled](#_Toc144362940),[Related Fields That May Be Completed](#_Toc144362940),[Related Fields That May be Completed](#_Toc144362940)
+[Feature](#_Toc144362940),[Field \#](#_Toc144362940),[Field Name](#_Toc144362940)
+,,
+"[Ordering consults from the ""ALL SERVICES"" hierarchy in CPRS and Review of Consults via the Consults options distributed to users.](#_Toc144362940)",[.01](#_Toc144362940),[NAME](#_Toc144362940)
+,[2](#_Toc144362940),[SERVICE USAGE](#_Toc144362940)
+,[10](#_Toc144362940),[SUB-SERVICE/SPECIALTY (multiple)](#_Toc144362940)
+[Automatic print of a Consultation Form (SF 513) at the service receiving the consult when CPRS order entry releases the order.](#_Toc144362940),[123.09](#_Toc144362940),[SERVICE PRINTER](#_Toc144362940)
+[Service/Specialty update of Consults activity with automatic notification to the requesting service and to the original requester of the order upon resolution.](#_Toc144362940),[.06](#_Toc144362940),[UNRESTRICTED ACCESS](#_Toc144362940)
+,[123.03](#_Toc144362940),[NOTIFY SERVICE ON DC](#_Toc144362940)
+,[123.04](#_Toc144362940),[SERVICE INDIVIDUAL TO NOTIFY](#_Toc144362940)
+,[123.08](#_Toc144362940),[SERVICE TEAM TO NOTIFY (multiple)](#_Toc144362940)
+,[123.1](#_Toc144362940),[UPDATE USERS W/O NOTIFICATIONS (multiple)](#_Toc144362940)
+,[123.3](#_Toc144362940),[UPDATE TEAMS W/O NOTIFICATIONS (multiple)](#_Toc144362940)
+[Service/Specialty update of Consults activity with automatic notification to the requesting service and to the original requester of the order upon resolution.](#_Toc144362940),[123.35](#_Toc144362940),[UPDATE USER CLASSES W/O NOTIFS (multiple)](#_Toc144362940)
+"[Automatic notification to service individuals or teams when CPRS releases the order. Assuming these users have the ""NEW SERVICE CONSULT"" notification turned on.](#_Toc144362940)",[123.08](#_Toc144362940),[SERVICE INDIVIDUAL TO NOTIFY](#_Toc144362940)
+,[123.1](#_Toc144362940),[SERVICE TEAM(S) TO NOTIFY (multiple)](#_Toc144362940)
+,[123.2](#_Toc144362940),[NOTIFICATION BY PATIENT LOCATION (multiple)](#_Toc144362940)
+"[Ability to administratively complete consults, either singly or by date range.](#_Toc144362940)",[123.33](#_Toc144362940),[ADMINISTRATIVE UPDATE USER (multiple)](#_Toc144362940)
+,[123.34](#_Toc144362940),[ADMINISTRATIVE UPDATE TEAM (multiple)](#_Toc144362940)
+,[123.5](#_Toc144362940),[SPECIAL UPDATES INDIVIDUAL](#_Toc144362940)
+"[Ability to administratively complete consults, either singly or by date range.](#_Toc144362940)",[123.33](#_Toc144362940),[ADMINISTRATIVE UPDATE USER (multiple)](#_Toc144362940)
+,[123.34](#_Toc144362940),[ADMINISTRATIVE UPDATE TEAM (multiple)](#_Toc144362940)
+,[123.5](#_Toc144362940),[SPECIAL UPDATES INDIVIDUAL](#_Toc144362940)
+[Inter-Facility Service Configuration.](#_Toc144362940),[123.5134](#_Toc144362940),[IFC ROUTING SITE](#_Toc144362940)
+[IFC REMOTE NAME](#_Toc144362940),,
+[IFC SENDING FACILITY](#_Toc144362940),,
+[IFC COORDINATOR](#_Toc144362940),,
+[Secondary Consult Service Printer for Consultation Form (SF 513)](#_Toc144362940),[689](#_Toc144362940),[SECONDARY PRINTER](#_Toc144362940)

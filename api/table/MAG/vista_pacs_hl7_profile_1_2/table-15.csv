@@ -1,0 +1,2 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,80,CM,R,[1..999],,00024,Error Code and Location

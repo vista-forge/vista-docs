@@ -1,0 +1,20 @@
+col_1,col_2,col_3,**Current**
+"Baud Rate (9600, 4800, 1200)",,:,9600
+"Parity (S, M, E, O, N)",,:,O
+"Data Bits (7, 8)",,:,7
+"Stop Bits (1, 2)",,:,1
+STX,\(050\),:,050**\***
+PSOH,\(052\),:,052**\***
+PETB,\(053\),:,053**\***
+MSOH,\(054\),:,054**\***
+METB,\(055\),:,055**\***
+**ETX**,**(051)**,**:**,**013\* (most important)**
+ACK,\(048\),:,048**\***
+NACK,\(049\),:,049**\***
+"Lineterm (1=On, 0=Off)",,:,0
+"Drug Mnemonic Length (01, 02..., 15)",,:,04**\***
+"Drug Mnemonic Mode (1=True, 0=False)",,:,0
+"Response Timer-Control (0, 1, 2..., 9)",,:,0†
+"Response Timer-Data (0, 1, 2..., 9)",,:,0†
+"Wake-up (1=Yes, 0=No)",,:,0
+"Flag Fixed Lngth Records (1=Yes, 0=No)",,:,0

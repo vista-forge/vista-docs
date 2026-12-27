@@ -1,0 +1,123 @@
+1358,VA Form 1358 Estimated Obligation or Change in Obligation.
+2138,"VA Form 90-2138, Order for Supplies or Services. First page of a VA Purchase Order."
+2139,"VA Form 90-2139, Order for Supplies or Services (Continuation). This is a continuation sheet for the 2138 form."
+2237,"VA Form 90-2237, Request, Turn-in and Receipt for Property or Services. Used to request goods and services."
+A&MM,Acquisition and Materiel Management Service.
+AACS,Automated Allotment Control System--Central computer system developed by VHA to disburse funding from VACO to field stations.
+Accounting Technician,Fiscal employee responsible for obligation and payment of received goods and services. Accounting Technicians process accounting transactions and transmit them to FMS.
+Activity Code,The last two digits of the AACS number. It is defined by each station.
+ADP Security Officer,"The individual at your station who’s is responsible for the security of the computer system, both its physical integrity and the integrity of the records stored in it. Includes overseeing file access."
+ALD Code,Appropriation Limitation Department. A set of Fiscal codes that identifies the appropriation used for funding.
+Allowance table,"Reference table in FMS that provides financial information at the level immediately above the AACS, or sub-allowance level."
+Amendment,A document which changes the information contained in a specified Purchase Order. Amendments are processed by the Purchasing & Contracting section of A&MM and obligated by Fiscal Service.
+AMIS,Automated Management Information System.
+Application Coordinator,"The individuals responsible for the implementation, training and trouble-shooting of a software package within a service. IFCAP requires there be an Application Coordinator designated for Fiscal Service, Supply Service, and for the Control Points (Requesting Services)."
+Approve Requests,"The use of an electronic signature by a Control Point Official to approve a 2237, 1358 or other request form and transmit said request to Supply/Fiscal."
+Authorization,A charge to an obligated 1358. Each authorization represents a deduction from the balance of a 1358 to cover an expense. Authorizations are useful when you have expenses from more than one vendor for a single 1358.
+Authorization Balance,The amount of money remaining that can be authorized against the 1358. The service balance minus total authorizations.
+Batch Number,A unique number assigned by the computer to identify a batch (group) of Code Sheets. Code Sheets may be transmitted by Batch Number or Transmission Number.
+Breakout Code,"A set of A&MM codes which identifies a vendor by the type of ownership (e.g., Minority-owned, Vietnam Veteran Owned, Small Business Total Set Aside, etc.)."
+Budget Analyst,Fiscal employee responsible for distributing and transferring funds.
+Budget Object Code,"Fiscal accounting element that tells what kind of item or service is being procured. Budget object codes replace sub accounts in IFCAP 5.1. Budget object codes are listed in the left column of MP4 Part V, Appendix B-1."
+Budget Sort Category,Used by Fiscal Service to identify the allocation of funds throughout their facility.
+Ceiling Transactions,Funding distributed from Fiscal Service to IFCAP Control Points for spending. The Budget Analyst initiates these transactions using the Funds Distribution options.
+Classification of Request,"An identifier a Control Point can assign to track requests that fall into a category, e.g., Memberships, Replacement Parts, Food Group III."
+Common Numbering Series,"This is a pre-set series of Procurement and Accounting Transaction (PAT) numbers used by Purchasing and Contracting, Personal Property Management, Accounting Technicians and Imprest Funds Clerks to generate new Purchase Orders/Requisitions/Accounting Transactions on IFCAP. The Application Coordinators establish the Common Numbering Series used by each facility."
+Control Point,"Financial element, existing ONLY in IFCAP, which corresponds to the ACCS number in FMS. Also, the division of monies to a specified service, activity or purpose from an appropriation."
+Control Point Clerk,The user within the service who is designated to input requests (2237s) and maintain the Control Point records for a Service.
+Control Point Official,The individual authorized to expend government funds for ordering of supplies and services for their Control Point(s). This person has all of the options the Control Point Clerk has plus the ability to approve requests by using their electronic signature code.
+Control Point Official's Balance,"A running record of all the transactions generated and approved for a Control Point. Provides information that shows the total amount of funds committed, obligated and remaining to be spent for a specified fiscal quarter."
+Control Point Requestor,"The lowest level Control Point user, who can only enter temporary requests (2237s, 1358s) to a Control Point. This user can only view or edit their own requests. A Control Point Clerk or Official must make these requests permanent before they can be approved and transmitted to A&MM."
+Cost Center,"“Subsection” of a Fund Control Point. Cost centers allow fiscal staff to create total expense reports for a section or service, and allow requestors to assign requests to that section or service. Cost centers are listed in the left column of MP-4 Part V, Appendix B-1."
+Cost Center,"A subdivision of a Fund Control Point, which tells which service/section, is being charged for a request/order."
+Date Committed,The date that you want IFCAP to commit funds to the purchase.
+Default,A suggested response that is provided by the system.
+Deficiency,"When a budget has obligated and expended more than it was funded (see MP-4, Part V, Section C)."
+Delinquent Delivery Listing,A listing of all the Purchase Orders that have not had all the items received by the Warehouse on IFCAP. It is used to contact the vendor for updated delivery information.
+Direct Delivery Patient,A patient who has been designated to have goods delivered directly to him/her from the vendor.
+Discount Item,This is a trade discount on a Purchase Order. The discount can apply to a line item or a quantity. This discount can be a percentage or a set dollar value.
+eCMS,"The VA’s electronic Contract Management System hosted at the Austin Information Technology Center in Austin, Texas."
+EDI Vendor,A vendor with whom the VA has negotiated an arrangement to accept and fill orders electronically.
+Electronic Data Interchange (EDI),Electronic Data Interchange is a method of electronically exchanging business documents according to established rules and formats.
+Electronic Signature,The electronic signature code replaces the written signature on all IFCAP documents used within your facility. Documents going off-station will require a written signature as well.
+Expenditure Request,"A Control Point document that authorizes the expenditure of funds for supplies and/or services (e.g., 2237, 1358, etc.)."
+FCP,Fund Control Point (see Control Point).
+Federal Tax ID,A unique number that identifies your station to the Internal Revenue Service.
+Fiscal Balance,The amount of money on a 1358 and any adjustments to that 1358 that have been obligated by Fiscal Service. This amount is reduced by any liquidation submitted against the obligation.
+Fiscal Quarter,The fiscal year is broken into four three-month quarters. The first fiscal quarter begins on October 1.
+Fiscal Year,Twelve-month period from October 1 to September 30.
+FMS,"Financial Management System, which has replaced CALM as the primary accounting system for administrative appropriations. FMS has a comprehensive database that provides for flexible on-line and/or batch processing, ad-hoc reporting, interactive query capability and extensive security. FMS is concerned with budget execution, general ledger, funds control, accounts receivable, accounts payable and cost accounting."
+FOB,"Freight on Board. An FOB of ""Destination"" means that the vendor has included shipping costs in the invoice, and no shipping charges are due when the shipper arrives at the warehouse with the item. An FOB of ""Origin"" means that shipping charges are due to the shipper, and must be paid when the shipper arrives at the warehouse with the item."
+FPDS,Federal Procurement Data System.
+FTEE,"Full Time Employee Equivalent. An FTEE of 1 stands for 1 fiscal year of full-time employment. This number is used to measure workforces. A part-time employee that worked half days for a year would be assigned an FTEE of 0.5, as would a full-time employee that worked for half of a year."
+Fund Control Point,CALM accounting element that is not used by FMS.
+Funds Control,A group of Control Point options that allow the Control Point Clerk and/or Official to maintain and reconcile their funds.
+Funds Distribution,A group of Fiscal options that allows the Budget Analyst to distribute funds to Control Points and track Budget Distribution Reports information.
+GBL,Government Bill of Lading. A document that authorizes the payment of shipping charges in excess of $250.00.
+GL,General Ledger.
+Identification Number,A computer-generated number assigned to a code sheet.
+Imprest Funds,Monies used for cash or 3rd party draft purchases at a VA facility.
+Integrated Supply Management System (ISMS),ISMS is the system that replaced LOG I for Expendable Inventory.
+ISMS,Integrated Supply Management System.
+Item File,"A listing of items specified by A&MMS as being purchased repetitively. This file maintains a full description of the item, related stock numbers, vendors, contract numbers and a procurement history."
+Item History,Procurement information stored in the Item File. A history is kept by Fund Control Point and is available to the Control Point at time of request.
+Item Master Number,A computer generated number used to identify an item in the Item File.
+Justification,A written explanation of why the Control Point requires the items requested. Adequate justification must be given if the goods are being requested from other than a mandatory source.
+Liquidation,The amount of money on the invoice from the vendor for the authorization. They are processed through payment/invoice tracking.
+LOG I,LOG I is the name of the Logistics A&MM computer located at the Austin Data Processing Center. This system continues to support the Consolidated Memorandum of Receipt.
+Mandatory Source,"A Federal Agency that sells supplies and services to the VA. VA Supply Depot, Defense Logistics Agency (DLA), General Services Administration (GSA), etc."
+MSC Confirmation Message,A MailMan message generated by the Austin Message Switching Center that assigns an FMS number to an IFCAP transmission of CALM Code Sheets.
+Obligation,The commitment of funds. The process Fiscal uses to set aside monies to cover the cost of a Purchase Order.
+Obligation (Actual) Amount,The actual dollar figure obligated by Fiscal Service for a Purchase Order. The Control Point's records are updated with actual cost automatically when Fiscal obligates the document on IFCAP.
+Obligation Data,A Control Point option that allows the Control Point Clerk to enter data not recorded by IFCAP.
+Obligation Number,The C-prefix number that Fiscal Service assigns to the 1358.
+Organization Code,"Accounting element functionally comparable to Cost Center, but used to organize purchases by the budget that funded them, not the purposes for spending the funds."
+Outstanding 2237,A&MM report that lists all the IFCAP generated 2237s pending action in A&MM.
+PAID,Paid Accounting Integrated Data.
+Partial,A Receiving Report (VA document that shows receipt of goods) for only some of the items ordered on a Purchase Order.
+Partial Date,The date that a warehouse clerk created a receiving report for a shipment.
+PAT Number,Pending Accounting Transaction number - the primary FMS reference number.
+Personal Property Management,"A section of A&MM Service responsible for screening all requests for those items available from a Mandatory Source, VA Excess or Bulk sale. They also process all requisitions for goods from Federal Agencies and equipment requests. In addition, they maintain the inventory of Warehouse stocked items and all equipment (CMRs) at the facilities they support."
+PPM,Personal Property Management.
+Procurement Request Cards,VA Form 10-7142. Used to order items repetitively.
+Program Code,Accounting element that identifies the VA initiative or program that the purchase will support.
+Prompt Payment Terms,"The discount given to the VA for paying the vendor within a set number of days (e.g., 2% 20 days means the VA will save 2% of the total cost of the order if the vendor is paid within 20 days of receipt of goods)."
+Purchase History Add (PHA),Information about purchase orders which is automatically sent to Austin for archiving. This same transaction is also used to send a PO for EDI processing.
+Purchase Order,A government document authorizing the purchase of the goods or services at the terms indicated.
+Purchase Order Acknowledgment,"Information returned by the vendor describing the status of items ordered (e.g., 10 CRTs shipped, 5 CRTs backordered)."
+Purchase Order Status,"The status of completion of a purchase order (e.g., Pending Contracting Officer's Signature, Pending Fiscal Action, Partial Order Received, etc.)."
+Purchasing Agents,A&MM employees legally empowered to create purchase orders to obtain goods and services from commercial vendors.
+Quarterly Report,"A Control Point listing of all transactions (Ceilings, Obligations, Adjustments) made to a Control Point's Funds."
+Quotation for Bid,Standard Form 18. Used by Purchasing Agents to obtain written bids from vendors.
+Receiving Report,Report that Warehouse Clerk creates to record that the warehouse has received an item.
+Receiving Report,The VA document used to indicate the quantity and dollar value of the goods being received.
+Reference Number,Also known as the Transaction Number. The computer generated number that identifies a request. It is comprised of the: Station Number-Fiscal Year-Quarter - Control Point - 4 digit Sequence Number.
+Repetitive (PR Card) Number,See Item Master Number.
+Repetitive Item List,"A method the Control Point uses to order items in the Item File. The Control Point enters the Item Master Number, the quantity and vendor and IFCAP can sort and generate requests from the list."
+Requestor,See “Control Point Requestor.”
+Requisition,An order from a Government vendor.
+Running Balance,"A running record of all the transactions generated and approved for a Control Point. Provides information that shows the total amount of funds committed, obligated, and remaining to be spent for a specified fiscal quarter."
+Section Request,A temporary request for goods and/or services entered by a Control Point Requestor. These requests may or may not be made permanent by the Control Point Clerk/Official.
+Service Balance,The amount of money on the on the original 1358 and any adjustments to that 1358 when created by that service in their Fund Control Point. This amount is reduced by any authorizations created by the service.
+SF-18,Request for Quotation.
+SF-30,Amendment of Solicitation/Modification of Contract.
+Short Description,"A phrase that describes the item in the Item Master file. It is restricted to 3 to 60 characters and consists of what the item is, the kind of item, and the size of item (e.g., GLOVE- SURGICAL MEDIUM)."
+Site Parameters,"Information (such as Station Number, Cashier's address, printer location, etc.) that is unique to your station. All of IFCAP uses a single Site Parameter file."
+Sort Group,An identifier a Control Point can assign to a project or group of like requests. It is used to generate a report that will tell the cost of requests.
+Sort Order,The order in which the budget categories will appear on the budget distribution reports.
+Special Remarks,A field on the Control Point Request that allows the CP Clerk to enter information of use to the Purchasing Agent or vendor. This field can be printed on the Purchase Order.
+Stacked Documents,"The POs, RRs & 1358s that are sent electronically to Fiscal and stored in a file rather than being printed immediately."
+Status of Funds,Fiscal's on-line status report of the monies available to a Control Point. FMS updates this information automatically.
+Sub-control Point,"A specific budget within a Control Point, defined by a Control Point user."
+Sub-cost Center,"A subcategory of Cost Center. In IFCAP 5.1, the last two digits of the cost center, if anything other than ""00"" will be the 'sub-cost center' that is sent to FMS. IFCAP will not use a 'sub-cost center' field, but will send FMS the last two digits of the cost center as the FMS 'sub-cost center' field, unless the last two digits of the cost center are '00'."
+Tasked Job,"A job, usually a printout that has been scheduled to run at a predetermined time. Tasked jobs are set up to run without having a person watching over them."
+TDA,"See ""Transfer of Disbursing Authority."""
+Total Authorizations,The total amount of the authorizations created for the 1358 obligation.
+Total Liquidations,The total amount of the liquidation against the 1358 obligation.
+Transaction Number,The number of the transaction that funded a Control Point (See Budget Analyst User's Guide). It consists of the Station Number - Fiscal Year - Quarter - Control Point - Sequence Number.
+Transmission Number,A sequential number given to a data string when it is transmitted to the Austin DPC; used for tracking message traffic.
+Type Code,A set of A&MM codes that provides information concerning the vendor size and type of competition sought on a purchase order.
+Vendor file,"An IFCAP file of vendors solicited by the facility. This file contains ordering and billing addresses, contract information, FPDS information and telephone numbers. File 440 contains information about the vendors solicited by your station. The debtor's address may be drawn from this file, but is maintained separately. If the desired vendor is not in the file, contact A&MM Service to have it added."
+Vendor IDus Number,The ID number assigned to a vendor by FMS.
+VRQ,"FMS Vendor Request document. When users send vendor information to FMS, FMS sends a VRQ document to IFCAP with the vendor information, ensuring that the information in the IFCAP vendor file matches the information in the FMS vendor table."
+,

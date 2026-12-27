@@ -1,0 +1,16 @@
+Support,Production Environments
+Tier 1: NSD,N/A
+Tier 2: (local OI&T – FCIO/SL-ASL),PD
+Tier 3: HPS,HPS
+Tier 4: PD/Maintenance FO VistA Patching Responsibility Matrix,"PD, FCIO/SL-ASL"
+Application development,"NSD, FCIO, SL, HPS,"
+Release Management,Vendor
+Rollback Plan,N/A
+Application installation,N/A
+Application support,N/A
+Client/Server Update (where applicable),SL-Core
+OS Patching (where applicable),SL-Core
+Change Management,SL-ASL
+Application Administration (Operations and Maintenance),SL-ASL
+Local Training for Front Line Staff,VHA
+National Training (where applicable),DSO

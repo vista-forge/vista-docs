@@ -1,0 +1,14 @@
+LABORATORY SITE File (#69.9) continued
+Field # and Name
+8 BLOOD BANK DEFAULTS (Subfile 69.98) .11 SUBSECTION
+pointer to Accession File (#68)
+8.1 BLOOD BANK INSTITUTION (Subfile 69.981) .01 BLOOD BANK INSTITUTION
+pointer to Institution File (#4)
+8.1 BLOOD BANK INSTITUTION (Subfile 69.981) .02 INVENTORY MAJOR SECTION
+pointer to Accession File (#68)
+8.1 BLOOD BANK INSTITUTION (Subfile 69.981) .02 INVENTORY SUBSECTION
+pointer to Accession File (#68)
+8.1 BLOOD BANK INSTITUTION (Subfile 69.981) .04 DONOR MAJOR SECTION
+pointer to Accession File (#68)
+8.1 BLOOD BANK INSTITUTION (Subfile 69.981) .05 DONOR SUBSECTION
+pointer to Accession File (#68)

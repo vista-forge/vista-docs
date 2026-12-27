@@ -1,0 +1,15 @@
+Routine,Entry Point,ICR \#,Description
+**XWB2HL7**,DIRECT,3144,This call is used to make an RPC call on a remote facility. Users of this API should be prepared to modify their calls to support strong authentication when made available by Infrastructure.
+**XWB2HL7**,EN1,3144,CPRS Remote Data Views uses this entry point. It places the HL7 message into the HL7 message queue for deferred transfer.
+**XWB2HL7**,RPCCHK,3144,Use this entry point after a call to EN1^XWB2HL7 to check the status of the call.
+**XWBDRPC**,RTNDATA,3149,This call returns data retrieved from a remote site.
+**XWBDRPC**,CLEAR,3149,This call clears the data (in **^XTMP**) connected with the handle that is passed into the call.
+**XWBDRPC**,CLEARALL,3149,This call clears *all* Remote or Deferred data for the current job.
+**XWBLIB**,\$\$BROKER,2198,Use this function in the M code called by an RPC to determine if the current process is being executed by the Broker.
+**XWBLIB**,\$\$RTRNFMT,2238,Use this function in the M code called by an RPC to change the return value type that the RPC returns on-the-fly.
+**XWBLIB**,VARLST,3030,Access a tag in a Broker routine to extract a list of variables that the Broker needs protected when KILL^XUSCLEAN is called by a package in an RPC.
+**XWBSEC**,CHKPRMIT,4053,Check whether a user is permitted to execute an RPC.
+**XWBLIB**,CRCONTXT,4053,Create a valid RPC Broker context.
+**XWBLIB**,SET,4053,Store the value of **DUZ** in Broker “state” prior to calling CVC^XUSRB (which requires the value to be stored in Broker “state”).
+**XWBTCP**,STOPALL,4645,This entry point stops *all* Broker listeners defined by the RPC Broker site parameters. It does *not* stop listeners controlled by an operating system process.
+**XWBTCP**,RESTART,4645,This entry point restarts *all* Broker listeners defined by the RPC Broker site parameters. It does *not* start listeners controlled by an operating system process.

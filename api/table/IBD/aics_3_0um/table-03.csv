@@ -1,0 +1,62 @@
+anchor marks,Cross-hair or angle marks appearing on a scannable form. They are used by the commercial scanning engine to align the form.
+,
+block,"A form is composed of blocks. Blocks are a rectangular region on the form. Attributes include position, size, outline type, and header. All other form components are contained within a particular block, and their position is relative to the block's position."
+,
+bubbles,"Marking areas on a form. They are filled in to indicate a selection, and will be read by the scanner."
+,
+column,"A selection list contains one or more columns, a column being a rectangular area that contains a portion of the entries on a selection list. Attributes include position and height."
+,
+comb,Marking areas on a form to guide a user into entering one character per box.
+,
+conversion,Refers to the conversion of forms designed using IB V. 2.0 to forms that can be scanned.
+,
+CSV,"Code Set Versioning. This package is mandated under the Health Information Portability and Accountability Act (HIPAA). It contains routines, globals and data dictionary changes to recognize code sets for the International Classification of Diseases, Clinical Modification (ICD‑9‑CM), Current Procedural Terminology (CPT) and Health Care Financing Administration (HCFA) Common Procedure Coding System (HCPCS). When implemented, certain applications will allow users of these three code systems to select codes based upon a date that an event occurred with the Standards Development Organization (SDO)-established specific code that existed on that event date."
+,
+data field,"A block component that is the means by which data from VISTA is printed to the form, such as the patient's name. The data is obtained at the time the form is printed (i.e., it is not stored with the form) and can be particular to the patient. A data field can have subfields, which are conceptually a collection of related data fields. Attributes include label, label type (underline, bold, invisible), position, data area, data length and position (area on the form allocated to the data), item number, and package interface (the routine used to get the data)."
+,
+data qualifiers,"A selection list component. Example: with data qualifiers, a diagnosis can be designated as either primary or secondary."
+,
+dynamic selection lists,"Lists used to print the patient's active problems, insurance policies, providers assigned to the clinic, etc. Dynamic lists provide the capability of scanning data such as patient's active problems. They also provide an easier method of printing lists of data such as SC disabilities, as compared to using data fields."
+,
+encounter form,A paper form used to display data pertaining to an outpatient visit and to collect additional data pertaining to that visit.
+,
+entry action,An attribute of a package interface. It is MUMPS code that is executed before the interface's entry point is executed.
+,
+exit action,An attribute of a package interface. It is MUMPS code that is executed after the interface's entry point is executed.
+,
+form line,"A block component. A straight line that will be printed to the form. Attributes include orientation (horizontal, vertical), position, and length."
+,
+form tracking,"Tracks the processing status of forms. Each printed form will be assigned an ID, allowing it to be tracked while it's being processed. The lists of forms printed, their status, and statistics can be obtained from the Form Tracking option."
+,
+hand print field,Allow input of hand printing.
+,
+ICD-10 codes,Replace the ICD-9-CM code set with ICD-10-CM with dates of service or dates of discharge for inpatients that occur on or after the ICD-10 Activation Date.
+,
+intelligent character recognition,(ICR) The ability to read hand written characters (usually printed) in combs or boxes.
+,
+item number,"An attribute that must be specified when defining a data field if the data field's package interface returns a list. The item number is used to specify which item on the list should be printed to the data field. For example, there is a package interface for returning service connected conditions. The first data field created for a form for displaying a service connected condition would specify item number one."
+,
+operator fill field,A field that is completed by an operator once it’s scanned.
+optical character recognition,(OCR) The ability for scanning software to read characters printed by a printer on a form.
+,
+package interface,"A table that is the method by which AICS interfaces with other packages. Presently there are three types of package interfaces: for printing reports via the print manager, printing data to data fields, and for entering data to selection lists. Attributes include entry point, routine, entry action, exit action, protected variables, required variables, data type, data description, and custodial package."
+,
+Paper Keyboard,"A commercial scanning application, by Datacap, Inc., used to perform the scanning, recognition, and validation portions of the scanning process."
+,
+place holders,A component of a selection list. They can contain text and serve as subheaders for the selections that follow within a group.
+print manager,The print manager is a utility used to define the reports and encounter forms that should be printed for clinics. It will then print the reports and forms in packets for each appointment specified.
+,
+scannable,A form or marking area that is designed to be scanned and formatted; and defined to the scanning software.
+,
+selection,A component of a selection list. It is a single entry on the list. It is stored with the form and usually consists of data taken from a file in VISTA such as a CPT code with its description.
+,
+selection group,A component of a selection list. It is a named group of selections on the list. Attributes include a header and the print order.
+,
+selection list,"A block component whose purpose is to contain a list; for example, a list of CPT codes. The list contains subcolumns for marking areas, which are areas meant to be marked to indicate selections being made from the list. Attributes include headers, subcolumns, subcolumn width, subcolumn type, package interface (the routine used to fill the list), and many attributes for the appearance of the list."
+,
+selection rule,"There are a set of rules on the number of items that can be accepted for each list. For example, exactly one primary diagnosis and any number of secondary diagnoses can be specified."
+,
+subcolumn,"A component of a selection list. It can contain either text, such as a CPT code, or a marking area."
+subfield,"A component of a data field. It can display a single value, whereas a data field can be used to display a collection of related values. Attributes include those for the label and the area on the form to print the data. Also, for package interfaces that return records that have multiple values, the particular data must be specified."
+,
+text area,"A rectangular area in a block that is used to display a word-processing field. The text is automatically formatted to fit within the block. Attributes include the word-processing field, the position and size of the text area. The text is stored with the form."

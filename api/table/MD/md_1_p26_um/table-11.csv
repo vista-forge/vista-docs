@@ -1,0 +1,27 @@
+**Term**,**Description**
+**Package**,"Otherwise known as an application. A set of M routines, files, documentation and installation procedures that support a specific function within VistA."
+**page**,This term refers to a tab on a GUI screen or notebook.
+**Password**,"A protected word or string of characters that identifies or authenticates a user, a specific resource, or an access type (synonymous with Verify Code)."
+**PCE**,Patient Care Encounter.
+**Permission**,"Setting that can be used to allow access to particular views, flowsheets, etc. to one or more specific users and to control the type of access each user has."
+**PIMS**,Patient Information Management System.
+**Pivot**,Swap the axes of a table or chart. This causes the values that were displayed along the vertical axis to be displayed along the horizontal axis and the values that were displayed along the horizontal axis to be displayed along the vertical axis.
+**PM**,Project Manager.
+**Pointer**,A special data type of VA FileMan that takes its value from another file. This is a method of joining files together and avoiding duplication of information.
+**PRN**,As needed.
+**Procedure Request**,"Any procedure (EKG, Stress Test, etc.) which may be ordered from another service/specialty without first requiring formal consultation."
+**Program**,"A set of M commands and arguments, created, stored, and retrieved as a single unit in M."
+**Protocol**,A set of rules governing communication within and between computing endpoints.
+**PS**,Provider Systems.
+**PV**,Pulmonary Vascular.
+**QG**,Quality Gate.
+**Qualifiers**,"A word or phrase that provides specific information about an observation. For example, an observation could have qualifiers such as Unit (f=degrees Fahrenheit, c=degrees Celsius, bpm=beats per minute, rpm=respirations per minute, etc.), Method (Cu=cuff BP, Dop=Doppler BP, etc.), Position (Ly=lying, Si=sitting, St=standing, etc.), Location (La=left arm, LL=left leg, RA=right arm, RL=right leg, etc.), Quality (A=accurate, E=Estimated), etc."
+**Queuing**,The scheduling of a process/task to occur later. Queuing is normally done if a task is a heavy user of computer resources.
+**RAID**,Redundant Array of Inexpensive Disks. A data storage scheme using multiple hard drives to share or replicate data among the drives.
+**Result**,"A consequence of an order. Refers to evaluation or status results. When you use the Complete Request (CT) action on a consult or request, you are transferred to TIU to enter the results."
+**Routine**,"A set of M commands and arguments, created, stored, and retrieved as a single unit in M."
+**RPC**,Remote Procedure Call. A protocol that allows a computer program running on one host to cause code to be executed on another host.
+**Rx**,Prescription.
+**SAC**,Standards And Conventions.
+**Security Key**,A function which unlocks specific options and makes them accessible to an authorized user.
+**Sensitive Information**,Any information which requires a degree of protection and which should be made available only to authorized users.

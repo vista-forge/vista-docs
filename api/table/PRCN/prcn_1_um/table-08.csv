@@ -1,0 +1,29 @@
+2237,"VA Form 2237, used to request goods and services."
+AEMS-MERS,Name of the computer system located at each medical center
+,to support Consolidated Memorandum of Receipts.
+Application,"The individuals responsible for the implementation, training"
+Coordinator,and trouble-shooting of a software package within a service.
+,IFCAP requires that there be an Application Coordinator
+,designated for Fiscal Service and the Control Points
+,(Requesting Services).
+Category Stock,A number used to identify non-expendable types of
+Number,equipment.
+CSN,See Category Stock Number.
+Equipment,A section/division of A&MM Service or similar activity
+Management,responsible for screening all equipment requests. They are
+,accountable for all equipment (CMRs) at the facilities they
+,support.
+FMS,Financial Management System - System that replaced
+,CALM.
+Integrated Supply,System in which catalog information exists. You can query
+Management,for description and category stock number.
+System (ISMS),
+Item Master File,A data base of items specific to each A&MMS. This file
+,"maintains a full description of the item and costs, as well as"
+,"other related information, such as stock number, vendor,"
+,contract number and a procurement history.
+Item Master,A computer generated number used to identify an item in the
+Number,Item Master file.
+National Stock,A number used to identify expendable supply items.
+Number,
+NSN,See National Stock Number.

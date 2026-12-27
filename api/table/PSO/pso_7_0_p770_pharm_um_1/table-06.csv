@@ -1,0 +1,23 @@
+Field \#,Field Name,Field Description
+.01,DEA NUMBER,The Drug Enforcement Agency (DEA) number.
+.02,BUSINESS ACTIVITY CODE,The DEA code used to identify various categories of DEA registrants.
+.03,DETOX NUMBER,The ID number used to identify providers that are authorized to place an order for a Controlled Substance (CS) Detoxification drug.
+.04,EXPIRATION DATE,The expiration date of the DEA number.
+.06,USE FOR INPATIENT ORDERS?,A flag indicating the DEA number may be used for Inpatient Medications CS orders.
+.07,TYPE,Identifies the DEA number as an individual or Institutional DEA number.
+1.1,NAME (PROVIDER OR INSTITUTION),The name of the facility or person who is associated with this DEA Number.
+1.2,ADDITIONAL COMPANY INFO,The additional company information of the person or institution associated with this DEA Number.
+1.3,STREET ADDRESS 1,The first line of the street address of the permanent address of the person or institution associated with this DEA Number.
+1.4,STREET ADDRESS 2,The second line of the street address of the permanent address of the person or institution associated with this DEA Number.
+1.5,CITY,The city of the permanent address of the person or institution related to this DEA Number.
+1.6,STATE,The state of the permanent address of the person or institution associated with this DEA Number.
+1.7,ZIP CODE,The postal ZIP code of the person or institution associated with this DEA Number.
+2.1,SCHEDULE II NARCOTIC,Used to determine if the provider has privileges for Schedule II drugs.
+2.2,SCHEDULE II NON-NARCOTIC,Used to determine if the provider has privileges for Schedule II non-narcotic drugs.
+2.3,SCHEDULE III NARCOTIC,Used to determine if the provider has privileges for Schedule III drugs.
+2.4,SCHEDULE III NON-NARCOTIC,Used to determine if the provider has privileges for Schedule III non-narcotic drugs.
+2.5,SCHEDULE IV,Used to determine if the provider has privileges for Schedule IV drugs.
+2.6,SCHEDULE V,Used to determine if the provider has privileges for Schedule V drugs.
+10.1,LAST UPDATED BY,The person from the NEW PERSON file who last initiated an update to this DEA record.
+10.2,LAST UPDATED DATE/TIME,The date/time of the last update to this DEA record.
+10.3,LAST DOJ UPDATE DATE/TIME,The date/time the Department of Justice (DOJ) data was used to update this DEA record.

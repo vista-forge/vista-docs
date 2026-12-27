@@ -1,0 +1,16 @@
+Action,Description
+Activity Logs [AL],Displays the Activity Logs.
+Copy [CO],Allows the user to copy and edit an order.
+Check Interactions [CK],Allows a user to perform order checks against the patient’s active medication profile with or without a prospective drug.
+DIN,Displays available drug restriction/guideline information for the
+,Dispense Drug and Orderable Item associated with the selected medication order.
+Intervention Menu [IN],"Intervention menu allows the user to enter a new intervention or delete, edit, print, and view an existing intervention."
+Hold [HD],Places an order on a hold status.
+Other OP Actions [OTH],Allows the user to choose from the following sub-actions: Progress Note [PN] Action Profile [AP] Print Medication Instructions [MI] Display Orders' Statuses [DO] Non-VA Meds Report [NV]
+Patient Information [PI],"Shows patient information, allergies, adverse reactions, and pending clinic appointments."
+Pull Rx [PP],Action taken to pull prescription(s) early from suspense.
+BY,Bypass 3/4 Day Supply
+Reprint [RP],Reprints the label.
+View Reject [REJ],Allows the user to view and resolve the Refill Too Soon or Drug Utilization Review returned by the third party payer for a specific prescription/fill claim.
+Unhold [UH],Removes an order from a hold status.
+Verify [VF],Allows the pharmacist to verify an order a pharmacy technician has entered.

@@ -1,0 +1,10 @@
+**Table Name**,**Description**
+ROC_COMBO_DATA_VIEW,Supports ad hoc reporting. Contains the data used to support the WEBI Universe used for Ad Hoc reporting.
+ROC_CONTACTING_ENTITY_VIEW,Supports standard reports. Contains all contacting entity data associated with ROCs in the ROC_MAIN_DATA_VIEW.
+ROC_ISSUE_DATA_VIEW,Supports standard reports. Contains all issue cluster data associated with ROCs in the ROC_MAIN_DATA_VIEW.
+ROC_MAIN_DATA_VIEW,Supports standard reports. Contains all ROC data for ROCs with dates of contact in the current or prior two fiscal years.
+ROC_METHOD_OF_CONTACT_VIEW,Supports standard reports. Contains all method of contact data associated with ROCs in the ROC_MAIN_DATA_VIEW.
+ROC_NOTIFICATION_VIEW,Supports standard reports. Contains all notification data associated with ROCs in the ROC_MAIN_DATA_VIEW.
+ROC_PHONE_DATA_VIEW,Supports standard reports. Contains all phone/fax data associated with ROCs in the ROC_MAIN_DATA_VIEW.
+TREATMENT_STATUS_VIEW,"Supports standard reports. Contains a list of all Treatment Statuses. Created so that all Treatment Statuses can be reported on the spreadsheet reports, not just those that are referenced by ROCs."
+USER_STATION_LIST_FOR_AD_HOC,"Supports ad hoc reporting. Contains a list of station numbers and users within that station. When a user signs on to the PATS application, a procedure is called that replaces all current entries for that user matching on KAAJEE user identifier, with a current list of accessible station number(s) for that user. This is used to filter the data during ad hoc reporting so that the user can access only data for their station(s)."

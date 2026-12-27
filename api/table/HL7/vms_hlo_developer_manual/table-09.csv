@@ -1,0 +1,21 @@
+MSG,Required,Pass-by-Reference,The workspace where the message was built.
+PARMS These subscripts are allowed:,Required,Pass-by-Reference,Various parameters.
+,"""APP ACK RESPONSE""",Optional,<tag^routine> to call in response to app ack. (see Callbacks section 2.7)
+"""APP ACK TYPE""",Optional,"<AL,NE> defaults to NE.",
+"""ACCEPT ACK RESPONSE""",Optional,<tag^routine> to call in response to a commit ack. (See Callbacks section 2.7.),
+"""ACCEPT ACK TYPE""",Optional,"<AL,NE> defaults to AL.",
+"""FAILURE RESPONSE""",Optional,"<tag^routine> The sending application routine to execute when the transmission of the message fails, i.e., the message cannot be sent or no commit ack is received. (See Callbacks section 2.7.)",
+"""QUEUE""",Optional,An application can name its own private queue by entering a string under 20 characters. The queue name should be namespaced.,
+"""SECURITY”",Optional,"Security information to include in the header segment, MSH-8.",
+"""SENDING APPLICATION""",Required,The name of the sending application (60 characters max-length).,
+“SEQUENCE QUEUE”,Optional,"A sequence queue to place the message on, name up to 30 characters and must be namespaced. See section 2.8 Sequence Queues.",
+WHOTO These subscripts are allowed:,Required,Pass-by-Reference,"Used to specify the receiving application, receiving facility, and HL Logical Link over which to transmit."
+,"""RECEIVING APPLICATION""",Required,The name of the application that should receive the message (60 characters max-length).
+One of the following four parameters is required to identify the Receiving Facility.,,,
+"""FACILITY LINK IEN""",Optional,IEN of the logical link.,
+"""FACILITY LINK NAME""",Optional,Name of the logical link.,
+"""INSTITUTION IEN""",Optional,Pointer to the INSTITUTION File (#4).,
+"""STATION NUMBER""",Optional,Station number with suffix.,
+"One of the following two parameters MAY be provided, optionally, to identify the interface engine or other middleware to route the message through.",,,
+"MIDDLEWARE LINK IEN""",Optional,Pointer to a logical link for the interface engine or other middleware.,
+"""MIDDLEWARE LINK NAME""",Optional,Name of the logical link for the interface engine or other middleware.,

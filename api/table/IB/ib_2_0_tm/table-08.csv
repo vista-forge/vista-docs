@@ -1,0 +1,21 @@
+FILE#,TEMPLATE,DESCRIPTION
+2,"IBNOTVER, IBNOTVER1","Lists new, not verified insurance entries."
+36,IB INACTIVE INS CO,List of inactive insurance companies covering patients.
+335.93,IB PROVIDERS FROM FB,List of records that have been affected by FB PAID TO IB automatic interface (For Future Use to Validate Testing).
+350,IB INCOMPLETE,Integrated Billing Action List of entries with a status of INCOMPLETE.
+351.71,IBJD DM REPT SORT,"SORT BY: MONTH From: OCT 2003 To: OCT 2003 ASK range of values WITHIN MONTH, SORT BY: REPORT REPORT SUB-FIELD: STATUS From: 1 To: 2 ASK range of values"
+354,IB BILLING PAT W/INCOME,"List of patients with a ""No Income Data"" exemption."
+354,IB BILLING PATIENT BY REASON,List of currently exempt patients by reason.
+354,IB BILLING PATIENT BY STATUS,List of currently exempt patients by status.
+354,IB EXEMPT PATIENTS,List of exempt patients.
+354,IB EXEMPTION LETTER,Stores results of search when printing exemption letters.
+354.3,IB PRINT THRESHOLD,List of thresholds.
+356,IBT LIST VISITS,Lists visits in Claims Tracking by date and type. Primarily list random sample cases.
+357.6,IBD PRIM CARE SEARCH,List of new primary care interfaces for patch.
+357.96,IBD NO APPOINTMENT LIST,This template with list patients for a date range that have had encounter forms printed that are not related to appointments.
+359.3,IBD LIST ERRORS,"SORT BY: '@ERROR DATE/TIME From: To: WITHIN ERROR DATE/TIME, SORT BY: #USER From: To: WITHIN USER, SORT BY: PATIENT From: @ To: Do NOT ask range of values WITHIN PATIENT, SORT BY: ENCOUNTER DATE/TIME;S1 From: @ To: Do NOT ask range of values"
+362.1,IB AB COMMENTS,Automated Biller Error / Comments Report.
+364.6,IBCE LOCAL DATA ELEMENTS,This sort template will allow for the printing of local form override data.
+399,IB CLK PROD,Clerk Productivity Report.
+399.5,IB BILLING RATES,Billing Rates List.
+8994,IBD RPC LIST,AICS Remote Procedure List.

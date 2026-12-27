@@ -1,0 +1,36 @@
+Elements,Attributes,Content
+administered,value,VA FileMan **date.time**
+bodySite,code,IMM ADMINISTRATION SITE (#920.3) HL7 Code
+,name,IMM ADMINISTRATION SITE (#920.3) Site
+comment,value,string
+contraindicated,value,boolean (**1** or **0**)
+cpt,code,CPT Code
+,name,CPT Short Name
+cvx,value,CVX Code
+documentedBy,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+dose,value,string
+encounter,value,VISIT (#9000010) ien
+expirationDate,value,VA FileMan **date.time**
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+id,value,V IMMUNIZATION (#9000010.11) ien
+location,value,HOSPITAL LOCATION (#44) Name
+lot,value,IMMUNIZATION LOT (#9999999.41) Lot Number
+manufacturer,value,IMMUNIZATION LOT (#9999999.41) Manufacturer
+name,value,IMMUNIZATION (#9999999.14) Name
+orderingProvider,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+provider,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+reaction,value,string
+route,code,IMM ADMINISTRATION ROUTE (#920.2) HL7 Code
+,name,IMM ADMINISTRATION ROUTE (#920.2) Route
+series,value,"PARTIALLY COMPLETE, COMPLETE, BOOSTER, SERIES 1-8"
+source,code,IMMUNIZATION INFO SOURCE (#920) HL7 Code
+,name,IMMUNIZATION INFO SOURCE (#920) Source
+units,value,string
+vis \[m\],date,VA FileMan date
+,name,VACCINE INFORMATION STATEMENT (#920) Name
+,editionDate,VA FileMan date
+,language,string

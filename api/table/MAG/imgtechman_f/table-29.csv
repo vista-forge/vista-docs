@@ -1,0 +1,13 @@
+Message,Explanation,Action
+NetConError Using User credentials WIN32_Error,GCC - Could not logon to the remote location with the Username/Password in VistA,Correct the Username/Password for the GCC location in VistA
+"NetConError,'There is no password associated with this Network Location: share_name",GCC - The password field is empty for this Network Location,Enter a password for this GCC location
+No Image file entry was created!,IMPORT - an IEN was not created in the image file,Resend image from import source
+No Jukebox sourcefile available / Attempting Abstract Queue,JBTOHD - There is no abstract file on the jukebox. The abstract pointer in VistA is set. The Queue Processor will attempt to make on from the Full or BIG file.,None
+No Tracking ID IMPORT failed,IMPORT - unique Tracking ID parameter is missing from IMPORT,Resend image from import source. Use the Queue Manager to check the Import queue Properties for failed IMPORTS.
+Problem renaming log file: filename,Could not rename log file to a versioned copy,Check permissions on the existing folder/files
+queue_pointer '^Size Mismatch queue_type copy not overwritten.,File sizes on source and destination don’t match. File not copied.,Determine if images are for different patients
+SetFileTime Failed,Could not set Access date on the log file.,None
+The BP Queue executed a scheduled RAID Group Advance,The Queue Processor performed a the scheduled RAID Group Advance to the next group with adequate free space per the site parameter configuration,Verify that the tape backup schedule are synchronized with this Tier 1 write location update
+The BP Queue executed an automatic RAID Group Advance,The Queue Processor performed an automatic RAID Group to the next group with adequate free space per the site parameter watermark configuration,Verify that the tape backup schedule are synchronized with this Tier 1 write location update
+The jukebox copy: filename does not exist -- attempting a copy...,DELETE -Could not find the file on jukebox shares. Try to copy from Tier 1 shares to jukebox,None
+The RAID share is not on-line,IMPORT - The Tier 1 share is not available,Check the permissions on the image share indicated

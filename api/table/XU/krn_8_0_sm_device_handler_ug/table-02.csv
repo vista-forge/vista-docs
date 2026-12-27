@@ -1,0 +1,12 @@
+Type,Description
+**BAR**,Identifies the device as a bar code reader.
+**CHAN**,Network Channels are high speed devices that use network protocols (such as TCP/IP).
+**HFS**,"The **Host File Server** (**HFS**) type and the associated functionality provides the vehicle to **READ** and **WRITE** to host level files. Instead of directing reports to a printer, the results could be placed into an OpenVMS or UNIX/Linux file. This would allow non-M-based statistical software or spreadsheet to use data produced by the M-based application by simply extracting data from the host file."
+**IMPC**,Imaging work station device (reserved for VistA Imaging).
+**MT**,**Magtape** (**MT**) devices.
+**OTH**,**Other** (**OTH**) devices that do *not* fit a particular category.
+**RES**,**Resources** (**RES**) is a type used for special sequencing of tasks that do *not* require a particular device.
+**SDP**,(Obsolete) **Sequential Disk Processor** (**SDP**) is a predefined allocated disk space used for sequential processing; use HFS.
+**SPL**,"**Spool** (**SPL**) device is a predefined allocated disk space. It is like **SDP**; however, access to the spool device can be achieved from multiple users simultaneously."
+**TRM**,Terminal devices (such as most CRTs and printers) should be associated with a corresponding device entry with a type of **TRM**.
+**VTRM**,Virtual Terminal Server devices are those that are associated with a dynamically created M port identification (**\$I**). A generic device entry with a device type of **VTRM** can be established for users who log into the system through terminal servers or other network protocols.

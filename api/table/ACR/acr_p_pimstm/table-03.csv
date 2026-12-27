@@ -1,0 +1,43 @@
+\$\$GETACT^DGPFAPI,Obtain active Patient Record Flag assignments
+\$\$INSTPCTM^SCAPMC,Institution & team for pt's pc team
+\$\$PRCL^SCAPMC,Practitioners for a Clinic
+\$\$PRPT^SCAPMC,Practitioners for a Patient
+\$\$PRTM^SCAPMC,Practitioners for a Team
+\$\$PTTM^SCAPMC,Patients for a Team
+\$\$SITE^VASITE,Obtain Station Number Information
+\$\$TMPT^SCAPMC,Teams for a Patient
+DGINPW,Obtain Inpatient Status
+DGPMLOS,Obtain Length of Stay by Admission
+\$\$GETALL^SCAPMCA,Return assignment information
+\$\$OUTPTAP^SDUTL3,Return associate pc provider information
+\$\$OUTPTRP^SDUTL3,Return primary care provider information
+\$\$DATA2PTF^DGAPI,Send data to PTF
+CPTINFO^DGAPI,Get CPTs from PTF
+PTFINFOR^DGAPI,Delete CPTs from PTF
+\$\$DELCPT^DGAPI,Get Prof Serv Dates from PTF
+\$\$DELPOV^DGAPI,Delete POVs from PTF
+ICDINFO^DGAPI,"<span id=""ICDp9"" class=""anchor""></span>Get ICDs from PTF"
+\$\$SDAPI^SDAMA301,Get Appointments
+GETAPPT^SDAMA201,Get Appointments for a Patient
+NEXTAPPT^SDAMA201,Get Next Appointment (1 Appointment) for a Patient
+GETPLIST^SDAMA202,Get Appointments for a Clinic
+\$\$PATAPPT^SDAMA204,Does Patient Have Any Appointments?
+\$\$SDIMO^SDAMA203,Scheduling API for IMO
+SDOE,ACRP Interface Toolkit
+SDQ,ACRP Interface Toolkit
+SDUTL3,Utility to enter and view primary care fields
+\$\$COMMANUM^VAFCADT2,Build a list of numbers separated by comma
+VACPT,Display CPT Copyright Info
+VADATE,Generic Date Routine
+VADPT,Obtain Patient Information
+VALM,List Manager
+BLDPID^VAFCQRY,Builds the PID HL7 segment
+\$\$EVN^VAFHLEVN,Builds the EVN HL7 segment
+\$\$EN^VAFHLPD1,Builds the PD1 HL7 segment
+\$\$SITE^VASITE,Returns the institution and station numbers
+VAFMON,Obtain Income or Dependent Information
+VATRAN,Establish VADATS Transmission Variables
+VATREDIT,Enter/Edit TRANSMISSION ROUTERS File
+VAUQWK,Quick Lookup for Patient Data
+VAUTOMA,"Generic One, Many, All Routine"
+See the Package-Wide Variables section of this manual for entry points.,

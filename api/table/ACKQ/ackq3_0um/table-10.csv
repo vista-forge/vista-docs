@@ -1,0 +1,47 @@
+Window,Option/Text,Shortcut,Action/Opens
+,,,
+Audiogram Edit,File menu,"Alt, F",Opens the File menu
+,Get New Record,"Ctrl, G",
+,Save,"Ctrl, S",
+,Print,"Ctrl, P",
+,Retransmit Record,"Ctrl, T",
+,Delete Record,"Ctrl, D",
+,No Hints/Enable Hints,"Ctrl, N",
+,Hide Import Button/ Show Import Button,"Ctrl, B",
+,Flip Tabs,"Ctrl, F",
+,Exit,"Ctrl, E",
+,,,
+,Device menu,"Alt, D",Opens the Device menu
+,Configure Audiometer,"Ctrl, C",
+,Check Audiometer,"Ctrl, H",
+,Import Data,"F10 or Ctrl, I",
+,,,
+,Options/Graph menu,"Alt, O",Opens the Options/Graph menu
+,Overlap,"Ctrl, O",
+,Separate,"Ctrl, S",
+,VA form 10-2364,"Ctrl, V",
+,,,
+,Help menu,"Alt, H",Opens the Help menu
+,About,"Ctrl, A",
+,Page Help,"Ctrl, H",Click a tab and press F1
+,,,
+Audiogram Entry tab,,"Click Tab Ctrl, E Alt + E",
+,,Tab,Move from field to field
+,,,
+Pure Tones tab,,"Click Tab Ctrl, T Alt + T",
+,,Tab,Move from field to field
+,,,
+Speech Audiometry tab,,"Click Tab Ctrl, A Alt + A",
+,,Tab,Move from field to field
+,,,
+Acoustic Immittance tab,,Click Tab Ctrl + I Alt + I,
+,,Tab,Move from field to field
+,,,
+Graph Display tab,,"Click Tab Ctrl, G Alt + G",
+,,Tab,
+,,,
+,VA form 10-2364,Right-click mouse on form to access options,Opens the VA form 10-2364
+,Print,Ctrl + P,
+,Copy,Ctrl + C,
+,Exit,Ctrl + X,Close the VA form 10-2364
+,,,

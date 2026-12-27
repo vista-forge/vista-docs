@@ -1,0 +1,36 @@
+\#,Field Name,Value,Value Status,Description
+1,Segment ID,LIN,HC,Segment identifier
+2,Segment ID,CRA,HC,Segment identifier
+3,Line No,001,HC,Line \#
+4,Line Beg Budget FY,2N,,Current Fiscal Year
+5,Line End Budget FY,null,HC,
+6,Line Fund,6A,,Appropriation code: 5014(MCCR) 2431(CATC) 3220(ADMIN) 1435(INT) 0869(Judicial Fees)
+7,XOrganization,3N,,Station number
+8,Sat Station,null,HC\*,"\*If these fields are activated, it will be necessary to undertake a major reconfiguration of the current AR software..."
+9,XProgram,null,HC,
+10,Revenue Source,ARRV,HC\*,
+11,Sub Rev Source,null,HC\*,
+12,Budget Object Code,null,HC\*,
+13,Sub BOC,null,HC,
+14,Travel Type,null,HC\*,
+15,Job Number,null,HC\*,
+16,Reporting Category,null,HC,
+17,GL Account,null,HC,
+18,Vendor ID,null,HC,
+19,Vendor Address Code,null,HC,
+20,Line Amount,15N,VAR,Amount of collection for appropriation
+21,Incr/Decr Indicator,I,HC,I for increase
+22,Partial Final Ind,null,HC,
+23,Line Trans Type,23,HC,
+24,Ref Trans Code,null,HC,
+25,Ref Trans Number,null,HC,
+26,Ref Trans Line,null,HC,
+27,Check Number,null,HC,
+28,Advance Flag,null,HC,
+29,Line Description,null,HC,
+30,Agreement Numb,null,HC,
+31,Travel Advance Numb,null,HC,
+32,Action Out,null,HC,
+33,Cost Center,null,HC\*,
+34,Cost Sat Station,null,HC\*,
+35,Reclass Adv Ind,null,HC,

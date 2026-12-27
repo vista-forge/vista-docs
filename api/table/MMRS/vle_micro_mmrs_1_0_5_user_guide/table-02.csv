@@ -1,0 +1,10 @@
+MDRO Tools Lab Parameter Setup Screen Prompt,MDRO Tools Lab Parameter Setup Screen Help Prompt
+Laboratory Tests(s),Used only for Chemistry(CH) subscripted tests. This is the test name to identify MRSA nares or CDI CH subscripted tests. Select from the LABORATORY TEST file #60.
+Indicator (for Laboratory Test(s) only),Select the code that will determine how to match lab results: 1 = Use Reference Ranges 2 = Contains 3 = Greater Than 4 = Less Than 5 = Equal To
+Value,"Enter POS, Positive, or 1. This is a free text field that allows letters, numbers, punctuation, and spaces. It is not case-sensitive. Answers must be 1-30 characters in length."
+Selected Etiology,"Consider synonymous with organism, final microbial diagnosis/isolate. Select from the ETIOLOGY FIELD file #61.2."
+Antimicrobial Susceptibility,"Enter the antimicrobial that will be used in screening out sensitive Etiologies (e.g., “Oxacillin” for Staphylococcus aureus). Select from the ANTIMICROBIAL SUSCEPTIBILITY file #62.06."
+Indicator (for Antimicrobial Susceptibility only),Select the code that will determine how to match susceptibility interpretations: 1 = Contains 2 = Greater Than 3 = Less Than 4 = Equal To
+Indicated Value,Choose a code to report susceptibility to antimicrobial agents: For example: R for Resistant S for Susceptible
+Include (for Bacteriology Report Remarks),"Enter information pertaining to positive results. This is a free text field that allows letters, numbers, punctuation, and spaces. Answers must be 1-68 characters in length."
+Exclude (for Bacteriology Report Remarks),"Enter reporting information pertaining to negative results. This is a free text field that allows letters, numbers, punctuation, and spaces. Answers must be 1-68 characters in length."

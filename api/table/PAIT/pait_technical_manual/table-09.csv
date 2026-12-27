@@ -1,0 +1,51 @@
+**SEQ**,**LEN**,**DT**,**R/O**,**RP/#**,**TBL#**,**Element Name**,**VistA Description**
+1,4,SI,,,,Set ID - Patient Visit,Sequential Number
+2,1,ID,,,5-20,Patient Class,Patient Class
+3,12,CM,,,,Assigned Patient Location,Not used
+4,4,ID,,,5-21,Admission Type,Refer to Table 5-27 (Purpose of Visit)
+5,20,ST,,,,Pre-admit Number,Not used
+6,12,CM,,,,Prior Patient Location,Not used
+7,60,CN,,,,Attending Doctor,Not used
+8,60,CN,,,,Referring Doctor,Not used
+9,60,CN,,,,Consulting Doctor,Not used
+10,3,ID,,,,Hospital Service,Not used
+11,12,CM,,,,Temporary Location,Not used
+12,2,ID,,,,Pre-admit Test Indicator,Not used
+13,2,ID,,,,Readmission Indicator,Not used
+14,3,ID,,,,Admit Source,Not used
+15,2,ID,,,,Ambulatory Status,Not used
+16,2,ID,,,,VIP Indicator,Not used
+17,60,CN,,,,Admitting Doctor,Not used
+18,2,ID,,,,Patient Type,Not used
+19,15,NM,,,,Visit Number,Not used
+20,50,CM,,,,Financial Class,Not used
+21,2,ID,,,,Charge Price Indicator,Not used
+22,2,ID,,,,Courtesy Code,Not used
+23,2,ID,,,,Credit Rating,Not used
+24,2,ID,,,,Contract Code,Not used
+25,8,DT,,,,Contract Effective Date,Not used
+26,12,NM,,,,Contract Amount,Not used
+27,3,NM,,,,Contract Period,Not used
+28,2,ID,,,,Interest Code,Not used
+29,1,ID,,,,Transfer to Bad Debt Code,Not used
+30,8,DT,,,,Transfer to Bad Debt Date,Not used
+31,10,ID,,,,Bad Debt Agency Code,Not used
+32,12,NM,,,,Bad Debt Transfer Amount,Not used
+33,12,NM,,,,Bad Debt Recovery Amount,Not used
+34,1,ID,,,,Delete Account Indicator,Not used
+35,8,DT,,,,Delete Account Date,Not used
+36,3,ID,,,,Discharge Disposition,Not used
+37,25,CM,,,,Discharged to Location,Not used
+38,2,ID,,,,Diet Type,Not used
+39,7,ID,,,,Servicing Facility,Facility number or Facility number+ suffix
+40,1,ID,,,,Bed Status,Not used
+41,2,ID,,,,Account Status,Not used
+42,12,CM,,,,Pending Location,Not used
+43,12,CM,,,,Prior Temporary Location,Not used
+44,26,TS,,,,Admit Date/Time,Not used
+45,26,TS,,,,Discharge Date/Time,Not used
+46,12,NM,,,,Current Patient Balance,Not used
+47,12,NM,,,,Total Charges,Not used
+48,12,NM,,,,Total Adjustments,Not used
+49,12,NM,,,,Total Payments,Not used
+50,20,CM,,,,Alternate Visit ID,Not used

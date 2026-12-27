@@ -1,0 +1,24 @@
+Field Name,Optionality,Data Type,Value,Comments
+Segment ID,M,AN 3/3,‘SLN’,Subline Item Detail
+Field delimiter,M,AN 1,‘^’,
+Assigned Identification,M,N0 1/11,,Value from Assigned Identification LIN01
+Field delimiter,M,AN 1,‘^’,
+Assigned Identification,Not used,AN 1/11,,
+Field delimiter,M,AN 1,‘^’,
+Configuration Code,M,ID 1/1,‘I’,Included
+Field delimiter,M,AN 1,‘^’,
+Quantity,M,R,1.0,
+Field delimiter,M,AN 1,‘^’,
+Unit or Basis of Measurement,M,ID 2/2,,"Unit of Purchase in DoD/IFCAP Unit of Measure code IFCAP file #441, subfile #441.01 field #1.5 (see Appendix)"
+Field delimiter,M,AN 1,‘^’,
+Unit Price,M,R 1/12 value 0-9999999.9999,,"Unit Cost IFCAP file #441, subfile #441.01 field #1"
+Field delimiter,M,AN 1,‘^’,
+Basis of Unit Price Code,Not used,ID 2/2,,
+Field delimiter,M,AN 1,‘^’,
+Price Relationship Code,Not used,ID 1/1,,
+Field delimiter,M,AN 1,‘^’,
+Product/Service ID Qualifier,M,ID 2/2,‘CR’,Contract Number
+Field delimiter,M,AN 1,‘^’,
+Product/Service ID,O,AN 7/19,,"Contract IFCAP file #441, subfile #441.01 field #2"
+Field delimiter,M,AN 1,‘^’,
+Segment Terminator,M,AN 1,‘|’,

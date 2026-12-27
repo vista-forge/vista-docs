@@ -1,0 +1,32 @@
+Term,Definition
+Accession,A sequential identifier made up of a number and a monthdayyear
+ADPAC,Automated Data Processing Application Coordinator
+Bingo Board,"Nickname given to an electronic monitor display board within the phlebotomy waiting area It is used to notify patients that it is their turn to proceed to the phlebotomy lab Note: The bingo board process was validated using a printer to verify functionality. Using a display monitor for the bingo board functionality was not tested, but may be included in a future release."
+BOT,Cyber non-human proxy user
+CAC,Clinical Application Coordinator
+Class 1,Software produced inside of the Office of Enterprise Development (OED) organization.
+Class 3,Also known as Field Developed Software Refers to all VHA software produced outside of the Office of Enterprise Development (OED) organization
+CPRS,Computerized patient Record System
+DOB,Date of Birth
+GUI,Graphical User Interface
+HCW,Health Care Worker
+HIS,Hospital Information System
+IEN,Internal Entry Number – A patient-specific Identifier
+IRM,Information Resource Manager
+LRHY,Namespace assigned to Howdy Computerized Phlebotomy Login Process by the Database Administrator
+Phlebotomy,The process of drawing samples from patients for laboratory analysis
+PII,Personally Identifiable Information
+PPID,Positive Patient Identification
+PPOC,Print at Point of Collection
+Proxy User,A non-human user in the NEW PERSON file (#200) which is assigned to the user when a patient VIC card is scanned or SSN entered; it is used to limit the accessibility of the person logged in.
+RSD,Requirements Specification Document
+Section 508,"Under Public Law, agencies must provide employees and members of the public who have disabilities access to electronic and information technology that is comparable to the access available to employees and members of the public who are not individuals with disabilities."
+SSN,Social Security Number
+TAT,Turn Around Time (patient time spent in phlebotomy)
+UID,Unique Specimen Identifier
+VA,Department of Veterans Affairs
+VAMC,Department of Veterans Affairs Medical Center
+VHA,Veterans Health Administration
+VIC,Veteran’s Identification Card
+VistA,Veterans Health Information Systems and Technology Architecture An enterprise-wide information system built around an electronic health record used throughout the Department of Veterans Affairs medical system
+VistA Lab,The legacy Laboratory application into which Howdy is placed

@@ -1,0 +1,38 @@
+Term,Description
+**Adverse Reaction**,"Any condition precipitated by a drug that requires patient treatment, admission or transfer; prompts a specialty consultation; or causes injury or death. Every allergy is an adverse reaction, but every adverse reaction is not an allergy."
+**Adverse Reaction Only**,Something that is an adverse reaction but not an allergy.
+**Adverse Reaction Tracking**,The software package that stores and reports the patient allergy or adverse reaction data.
+**Allergy**,A state of hypersensitivity induced by exposure to a certain agent
+**Application**,A system of computer programs and files that have been specifically developed to meet the requirements of a user or group of users. Examples of **V***IST***A** applications are the MAS and Nursing modules
+**Application Coordinator**,"The person responsible for implementing a set of computer programs (application package) developed to support a specific functional area such as Nursing, MAS, etc."
+**ART**,See Adverse Reaction Tracking.
+**Causative Agent**,"The name of the item which caused the patient to have a reaction (e.g., penicillin)."
+**Data Standardization (DS)**,"The Data Standardization Program is the cornerstone of the VHA’s plan to share health information across the entire VHA system. Data standardization establishes a consistent way of defining data that enables all sites in the VA health system to speak the same language and will ensure that data not only crosses from system to system, but retains the same meaning."
+**Date/Time Chart Marked**,"In ART, this field indicates when the patient's chart has been marked to indicate this allergy or adverse reaction."
+**Date/Time ID Band Marked**,"In ART, this field indicates when the patient ID band or bracelet has been marked to indicate this allergy or adverse reaction"
+**Date/Time MD Notified**,A field in ART that indicates when the primary physician has been alerted about a patient allergy or adverse reaction.
+**Dechallenge**,Discontinuation/removal of allergen.
+**GMR Allergies File**,A file of allergies/adverse reactions that are used by ART. The file number is 120.82.
+"<span id=""Page66"" class=""anchor""></span>**GMRA MARK CHART bulletin**","This bulletin <span id=""GMRA_4_59c"" class=""anchor""></span>is generated when providers enter allergies or adverse reactions in the ART package or through the CPRS “Enter Allergy or Adverse Reaction” window, accessed from either the CPRS Orders tab or Cover Sheet."
+**GMRA MARK CHART mail group**,This is the group of people who are charged with the responsibility to see that all data entered into ART gets recorded in the patient's chart.
+**GMRA VERIFY ALLERGY bulletin**,Warning that an allergy or adverse reaction has been signed off (completed) by the originator and that it is ready for the verification process.
+**GMRA-VERIFY ALLERGY security key**,Should be given to all verifiers in ART. Allows a verifier access to the verification process
+**Historical**,An allergy or adverse reaction that has been stated by some source versus one that has actually been witnessed by some personnel at this facility before initiation of new therapy.
+**Ingredient file**,A file (#50.416) which contains generic drugs which are components of various drug products.
+**Likelihood**,A measure of the probability that an allergy or adverse reaction was the cause of the patient problems indicated by the signs/symptoms. This field is calculated via an FDA algorithm
+**Local Drug File**,The list of medications used at a particular VA facility. This file is also sent out by the **V***IST***A** Pharmacy developers. The file number is 50.
+**Mechanism**,"In the context of ART, this is an indicator of whether the data for a patient is an adverse reaction only, or an allergy."
+**National Drug File**,"This file is a list of drug products available which includes specific information for each product. Information included for the products are trade name, NDC number, manufacturer, VA Drug Class code, dosage form, route of administration, strength and units, ingredients, ingredient strength and units, package code, package size, package type, VA product name and VA generic name."
+**Observed**,"An allergy or adverse reaction that has actually been witnessed by some personnel at this facility or reported by the patient, or his or her caregiver after initiation of a new therapy."
+**Patient Allergies File**,The file where the patient allergy/adverse reaction data is stored in ART. The file number of this file is 120.8.
+"<span id=""Page67"" class=""anchor""></span>**Rechallenge**",Reintroduction of allergen after dechallenge.
+**Severity**,This is an index of how the allergy/adverse reaction affected the patient.
+**Sign/Symptom**,Something that could be subjectively or objectively measured that indicates an allergy or adverse reaction.
+**Sign/Symptoms File**,A list of signs/symptoms that can be selected for a patient allergy or adverse reaction. The file number is 120.83.
+**Top Ten Signs/Symptoms**,A site-configurable set of indicators of an allergy or adverse reaction that is used to expedite data entry of these indicators.
+**Treatment**,This is some lab test or drug intervention that was performed as a result of an allergy or adverse reaction.
+**True Allergy**,"A reaction triggered by the immune system; however, there are a vast number of symptoms or conditions caused by sensitivities that may or may not involve the immune system. A ‘true allergy’ COULD require patient treatment, admission or transfer, prompt a specialty consultation, or cause injury or death."
+**VA Drug Classification System file**,A file (#50.605) which contains the VA Drug Classification codes and their descriptions. Each drug product in the National Drug file is assigned a primary code which is part of the information stored for each drug product in the National Drug file.
+**Verification**,The process of reviewing and approving the data entered by some clinical user. This process is done by a verifier.
+**Verifier**,A person who has the GMRA-VERIFY ALLERGY security key. This person can perform verification of patient data in ART.
+**VHA Unique Identifier (VUID)**,A unique meaningless integer assigned to reference terms VHA-wide for data standardization.

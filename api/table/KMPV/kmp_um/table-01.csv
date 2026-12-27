@@ -1,0 +1,26 @@
+Field Name,Field Number,Description
+MONITOR KEY,"8969, .01",Four letter acronym used to identify specific monitor.
+ONOFF,"8969, .02",Flag used to stop or continue monitor collection.
+FULL NAME,"8969, .03","Descriptive name for specific monitor. Usually related to the Monitor Key. For example, VTCM = VistA Timed Collection Monitor."
+VERSION,"8969, .04",Current version of VSM software.
+INSTALL DATE,"8969, .05",Date current version of software was installed.
+DAYS TO KEEP DATA,"8969, 1.01","Number of days that unsent data is allowed to remain in ^KMPTMP(""KMPV"" before the purge routine kills it. Limited to 3-7 days. Data older than this value is deleted; regardless of reason it has not been sent to the national database, in order to assure global does not grow unchecked."
+COLLECTION INTERVAL,"8969, 1.02",The number in minutes used to gather or aggregate metrics. Monitors that collect metrics on a periodic basis use this value to wait between collections. Monitors that collect data continuously use this value for aggregation of metrics.
+CACHE DAILY TASK,"8969, 1.03","The name of the routine, if applicable, to start each day’s collection. The Caché Task Manager calls the RUN line tag of this routine at the start of every day. This allows collection tasks to run on each node of a VistA system: front-end and back-end."
+ALLOW TEST SYSTEM,"8969, 1.04","If set to YES, this allows the monitors to run on test systems. Otherwise, monitors exit if the current UCI is not set as PROD per ^%ZOSF(“UCI”)."
+HTTP REQUEST MAX LENGTH,"8969, 1.05",This number represents the maximum number of characters that can be sent in a single HyperText Transport Protocol (HTTP) Request body.
+MONITOR START DELAY,"8969, 1.06",This number represents the maximum number of seconds to delay starting the VSM monitors. The purpose is to lower the arrival rate of HTTP messages at the receiving application.
+TASKMAN OPTION,"8969, 1.07",Deprecated. The OPTION (#19) file entry used by TaskMan to schedule the daily background jobs.
+START PERFMON,"8969, 1.08","The KMPVRUN routine executes daily immediately after midnight: If START PERFMON is set to 1, then this routine attempts to start the Performance Monitor if it is not running. If START PERFMON is set to 0, this section of code is skipped."
+ENCRYPT,"8969, 1.09","If set to 1 (YES), then VSM HTTP requests are sent using Secure Socket Layer (SSL)/Transport Layer Security (TLS) encryption (HTTPS). If set to 0 (NO), then HTTP requests will be sent without SSL/TLS encryption (HTTP)."
+LAST START TIME,"8969, 2.01",Deprecated.
+LAST STOP TIME,"8969, 2.02",Deprecated.
+LAST RUN TIME,"8969, 2.03",Deprecated.
+NATIONAL DATA EMAIL ADDRESS,"8969, 3.01",Deprecated: Messages are now sent via HyperText Transport Protocol (HTTP).
+NATIONAL SUPPORT EMAIL ADDRESS,"8969, 3.02",Email address used to send messages to the CPE VistA CP mail group.
+VSM CFG EMAIL ADDRESS,"8969, 3.03",Deprecated: Messages are now sent via HTTP.
+LOCAL SUPPORT EMAIL ADDRESS,"8969, 3.04",Optional email address for local support personnel. If present any email that would be sent to the national support group also goes to the local support group.
+NATIONAL IP ADDRESS,"8969, 4.01",This field holds the IP address of the national system receiving VSM metric data transmissions.
+NATIONAL FQDN,"8969, 4.02",This field holds the fully qualified domain name of the service receiving metric data from VSM.
+NATIONAL PORT,"8969, 4.03",This field contains the port number of the national service receiving VSM metrics. This field is only used if the following ports are not to be used: HTTP: Standard port 80. HTTPS: Port 443.
+API KEY,"8969, 4.04",Header key for Amazon Web Services (AWS) API Gateway.

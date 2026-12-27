@@ -1,0 +1,111 @@
+Routine,Line Tag,Description
+KMPVCCFG,,VSM Configuration Functions.
+,"CFGARR(KMPVMKEY,KMPVCFG, KMPVFLAG",Return configuration by monitor in array.
+,"GETDEF(KMPVMKEY,KMPVDEF, KMPVFLAG)",Return default configuration in array.
+,"CFGSTR(KMPVMKEY,KMPVFLAG)",Return configuration in ^-delimited string.
+,"GETVAL(KMPVMKEY,KMPVFLD, KMPVFILE,KMPVFLAG)",Retrieve value from VSM CONFIGURATION (#8969) or VSM MONITOR DEFAULTS (#8969.02) files.
+,"SETONE(KMPVMKEY,KMPVFNAM,KMPVNVAL,KMPVERR,KMPVLOG)",Set a value into the VSM CONFIGURATION (#8969) file.
+,"SETVALS(KMPVMKEY,KMPVFVAL, KMPVERR,KMPVLOG)",Set multiple values into the VSM CONFIGURATION (#8969) file.
+,RESTCFG(KMPVMKEY),Restore default configuration to VSM CONFIGURATION (#8969) file.
+,"STRSTP(KMPVMKEY,KMPVSTIME)",Record run time values.
+,SYSCFG(),Return system configuration values.
+,MONSTAT(KMPVTEXT),Return status information for all configured monitors.
+,USERNAME(KMPVDUZ),Return users name from DUZ.
+,PROD(),"Return “Prod” if production; otherwise, return “Test”."
+,SITEINFO,"Returns the site’s name, domain, sitecode, and Production status."
+,"SLOT(KMPTIME, KMPSINT,KMPTFORM)",Determines the time “slot” based on how the monitor is configured.
+,ISBENODE(KMPNODE),Determines if the current node is a “back-end” or “front-end”.
+KMPVCBG,,VSM Background Utility Functions.
+,MONLIST(KMPVML),Return list of configured monitors.
+,STARTALL,Starts up all monitors – called by ZSTU.
+,STOPALL,Stops all monitors.
+,ALLOW(KMPVMKEY),Sets the value for ALLOW TEST for a given monitor.
+,STARTMON(KMPVMKEY),Schedule transmission task in TaskMan and set ONOFF (#.02) field to ON.
+,STOPMON(KMPVMKEY),Un-schedule transmission task in TaskMan and set ONOFF (#.02) field to OFF.
+,"RESCH(KMPVMKEY,KMPVERR)",Reschedule transmission task in TaskMan.
+,"DESCH(KMPVMKEY,KMPVERR)",De-schedule transmission task in TaskMan.
+,PURGEDLY(KMPVMKEY),Purge any data older than VSM CONFIGURATION (#8969) file specifies.
+,KMPVTSK,For legacy compatibility – calls TASK^KMPTASK.
+,ROUTCHK(KMPROUT),Determines if a routine is running.
+,"CANMESS(MTYPE,KMPVMKEY, KMPVSITE,KMPVD)","Repeatable, configured mail messages."
+,SUPMSG(KMPVTEXT),Send email to national and local support mail groups.
+,DBAMSG(KMPVTEXT),Send email to local support mail group.
+,CFGMSG(KMPVRQNAM),Send configuration data to update Location Table at National VSM Database.
+KMPVLM,,List Manager Functions.
+,EN,Main entry point for VSM MANAGEMENT menu option.
+,HDR,Header Code.
+,INIT,Initialize variables and list array.
+,BUILD,Build array with collector status information.
+,STARTMON,Supports List Manager protocol STRT Start Monitor.
+,STOPMON,Supports List Manager protocol STOP Stop Monitor.
+,TESTSYS,Allows the end user to change the value for ALLOW TEST SYSTEM.
+,CONTACT,Displays the CPE VSM email group name.
+,VIEWCFG,Supports List Manager protocol VIEW View CFG.
+,EDITCFG,Supports List Manager protocol EDIT Edit CFG.
+,RESTCFG,Supports List Manager protocol REST Restore CFG.
+,KILL(KMPVMKEY),Supports List Manager protocol DEL Delete Data.
+,PICKMON(),Supports selection of Monitor Type for List Manager functions.
+,REFRESH,Refresh display.
+,HELP,Help code.
+,EXIT,Exit code.
+,EXPND,Expand code.
+KMPVRUN,,VSM Caché Task Manager Driver.
+,RUN,Loop VSM CONFIGURATION (#8969) file and run collection routine for monitors set to ON.
+,CLEANUP,Purge old data in VSM CACHE TASK LOG (#8969.03) file and release lock.
+,KMPWEB,Creates SSL Configuration and Web Application classes if they do not exist.
+,ERREXIT,Error trap to ensure routine returns from %SYS namespace.
+,ZSTU,Called from ZSTU on startup. Checks that necessary classes exist and starts monitors on a failover event.
+KMPUTLW,,VSM Utility Routine.
+,POST,Sends the HTTP request to the national database.
+,INFOMSG(KMPVTEXT),Sends email to VSM support.
+,"CANMSG(MTYPE, KMPMKEY,KMPSITE,KMPD)",Sends pre-configured messages for specific cases.
+,CFGMSG,Sends configuration data to the national database.
+,RETRY,Executes the RETRY function of the specific monitors.
+,CTMLOG,Sends the contents of the VSM CACHE TASK LOG (#8969.03) file.
+,PACKAGES,Get data from the PACKAGE (#9.4) file.
+,SITE,Creates the SITE section of the JSON configuration message.
+,CPF,Creates the CPF section of the JSON configuration message.
+,MON,Creates the MONITOR section of the JSON configuration message.
+,"TSTAMP(KMPDAY, KMPFORMAT, KMPTZ)",Formats an ODBC timestamp string.
+,SHORTDATE,Formats an ODBC date string.
+,UTC,Creates a timestamp in Linux UTC format.
+,NODETYPE,Returns the type of node.
+KMPUTLW2,,VSM Utility Routine.
+,EVTPKG(KMPOPT),"Returns the Event Name, Parent Event Name, Event Type, and Event Source."
+,CALCEVT(KMPOPT),"Determines if the event is an RPC, Protocol, or Option."
+,CALCPKG(KMPENAMEZ),Determines the Package Name of the event.
+,RESERVED(KMPENAME),"Determines if the event is part of the RPC Broker, VistALink Handler, TaskMan, or Menu Driver."
+,RESPACK(KMPENAME),Returns the package information for reserved packages.
+,SETCFG(KMPCFG),Function to update the current configuration of a monitor.
+,"GETERR(KMPRET, KMPREQ)","Returns data from the Kernel Error Trap, ERROR LOG (#3.075) file."
+KMPTASK,,VSM Utility Routine.
+,TASK(KMPVNSP),"Creates task in the Cache Task Manager. If it exists, it reports on status."
+,SETRT,Manages requests to change real time status of monitors.
+,VTCMLEG,Sets values needed for legacy VTCM.
+,VTCMRT,Sets values needed for real time VTCM.
+,VSTMLEG,Sets values needed for legacy VSTM.
+,VSTMRT,Sets values needed for real time VSTM.
+,VBEMLEG,Sets values needed for legacy VBEM.
+,VBEMRT,Sets values needed for real time VBEM.
+,VMCMLEG,Sets values needed for legacy VMCM.
+,VMCMRT,Sets values needed for real time VMCM.
+,VHLMLEG,Sets values needed for legacy VHLM.
+,VHLMRT,Sets values needed for real time VHLM.
+,VCSMLEG,Sets values needed for legacy VCSM.
+,VCSMRT,Sets values needed for real time VCSM.
+,VETMLEG,Sets values needed for legacy VETM.
+,VETMRT,Sets values needed for real time VETM.
+,ENABLE,Edits the Out Of Order Message for legacy Options.
+,KMPOPTS,Creates array of options for ENABLE.
+,GLOSTATS(KMPDIRS),Drives collection of Global Size metrics.
+,GLOSET(KMPDIR),Collates Global Size metrics.
+,ZERO,Collects zero node data.
+KMPSYNTH,,Collection of callable Synthetic Transactions.
+,SYNRCMD,Synthetic transaction to execute routine commands.
+,ONE,Supports SYNRCMD.
+,TWO,Supports SYNRCMD.
+,SYNFILE,Synthetic transaction to write and read from a file.
+,SYNVPR,Synthetic transaction to execute the VPR GET PATIENT DATA function (does not return actual data).
+,PATLIST,Returns information of Patients to drive SYNVPR and CPRS Coversheet loads.
+,STATS,Calculates VBEM data for transactions.
+,LOREM,Lorem Ipsum text for the SYNFILE function.

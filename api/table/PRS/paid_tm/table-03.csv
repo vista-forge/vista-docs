@@ -1,0 +1,10 @@
+FILE # ---------------,NAME ---------------------,DESCRIPTION ------------------------------------,DATA COMES WITH FILE ---------------,MERGE OR OVER WRITE ------------
+452.3,PRSE MAN-DATORY TRAINING (MI) CLASS GROUP,"Contains groups of mandatory or required classes. For Nursing Service, this was known as Mandatory Inservice (MI). These groups can be for individual students or entire services.",NO,n/a
+452.4,PRSE EDU-CATION PROGRAM/ CLASS CATEGORY,Contains information used to categorize related programs/classes. Entries in this file are not to be edited.,YES,OVER WRITE
+452.5,PRSE EDUCATION PRESENTA-TION MEDIA,Contains methods of presenting a program/ class.,NO,n/a
+452.51,PRSE EMPLOYEE PURPOSE OF TRAINING,Contains reasons for attending a program/ class.,YES,OVER WRITE
+452.6,PRSE SVC REASONS FOR TRAINING,Contains the service's reasons for individuals attending a program/ class.,NO,n/a
+,,,,
+452.7,PRSE PARAME-TERS,Contains specific parameters used in the Education Tracking Application.,NO,n/a
+,,,,
+452.8,PRSE EDUCA-TION REGIS-TRATION,Contains information on employee/student registration.,NO,n/a

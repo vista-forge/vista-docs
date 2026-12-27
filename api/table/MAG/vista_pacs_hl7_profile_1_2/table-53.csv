@@ -1,0 +1,5 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,2,ID,R,[1..1],0119,00215,Order Control
+2,22,EI,R,[1..1],00216,Placer Order Number,
+3,22,EI,R,[1..1],00217,Filler Order Number,
+4,22,EI,X,[0..0],00218,Placer Group Number,

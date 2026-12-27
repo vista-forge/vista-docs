@@ -1,0 +1,22 @@
+HL7 Data Type,Function Call,VA FileMan Data Type,Conversion Function
+(ST) String,none needed,Free Text,None Needed
+(TX) Text,none needed,Word Processing,None Needed
+(FT) Formatted Text (See note below),none,no equivalent,None
+(NM) Numeric,none needed,Numeric,None Needed
+(DT) Date,$$HLDATE,Date Only,$$FMDATE
+(TM) Time,$$HLDATE,Time Only,$$FMDATE
+(TS) Time Stamp,$$HLDATE,Date/Time,$$FMDATE
+(PN) Person Name,$$HLNAME,Free Text,$$FMNAME
+(TN) Telephone No.,$$HLPHONE,Free Text,None Needed
+(AD) Address,$$HLADDR,Free Text,None Needed
+(ID) Coded Value,none needed,Set of Codes or Pointer,None Needed
+(SI) Sequence ID,none needed,Numeric,None Needed
+(CM) Composite,none needed,no equivalent,None Needed
+(CE) Coded Element,none needed,no equivalent,None Needed
+(CF) Coded Element with Formatted Value,none needed,no equivalent,None Needed
+(CK) Composite ID with Check Digit,"$$M10, $M11",no equivalent,None Needed
+(CN) Composite ID and Name,none needed,no equivalent,None Needed
+(CQ) Composite Quantity with Units,none needed,no equivalent,None Needed
+(MO) Money,none needed,no equivalent,None Needed
+(RP) Reference Pointer,none needed,no equivalent,None Needed
+(TQ) Timing Quantity,none needed,no equivalent,None Needed

@@ -1,0 +1,13 @@
+SRS#,Functionality,Description
+D1,Donor - General,Requires assignment of specific donor menu options and specific security keys in order to access/enter donor data.
+D2,Donor - General,Provides data dictionary for the files used by the donor menu options/routines. See Appendix G for a listing of the data elements in the BLOOD DONOR file (#65) and the BLOOD PRODUCT file (#66).
+D3,Donor - General,"Provides the ability to set up a site parameter. A site parameter would indicate whether the ABO/Rh results should be moved to the BLOOD INVENTORY file (#65) when the unit is labeled/released because the ABO/RH recheck is performed prior to release. (LABORATORY SITE file (#69.9)), FIRST DEFAULT for DONOR)."
+D4,Donor - General,"Provides the ability set up a site parameter to indicate whether the bag lot # should be included in the edit template for entering collection data. (LABORATORY SITE file (#69.9), THIRD DEFAULT for DONOR)."
+D5,Donor - General,"Provides the ability to set up a site parameter to indicate whether the Donor SSN should be included in the edit template for registering a donor. (LABORATORY SITE file (#69.9), FOURTH DEFAULT for DONOR)."
+D6,Donor - General,"Provides the ability to set up a site parameter. A site parameter is to indicate whether ALT testing should be included in the edit template for entering TTD marker results and for evaluation of results during labeling/release. (LABORATORY SITE file (#69.9), FIFTH DEFAULT for DONOR)."
+D7,Donor - General,"Provides the ability to set up a site parameter. A site parameter is to indicate whether the HIV Antigen testing should be included in the edit template for entering TTD marker results and for evaluation of the results during labeling/release. (LABORATORY SITE file (#69.9), SIXTH DEFAULT for DONOR)."
+D8,Donor - General,"Includes set of codes as choices of potential outcomes of each donation attempt (i.e., whole blood plasmapheresis, cytapheresis, and no donation)."
+D9,Donor- General,"Specifies donation type for each donation, (i.e., homologous, autologous, therapeutic, or directed)."
+D10,Donor - General,Creates a unique cumulative donor record for each individual blood donor/patient that includes a variety of identification and demographic information.
+D11,Donor - General,Creates a unique cumulative donation sub-record for each individual donation/deferral date.
+D12,Donor - General,Updates record immediately upon data entry.

@@ -1,0 +1,26 @@
+EN,Initializes Engineering System variables.
+ENAR,Driver (and Kernel entry point) for Engineering Archive module. This module
+,allows old Engineering Work Orders and old Accident Reports to be stored on
+,tape and then purged from disk.
+ENAR1,Checks appearance of Engineering archive global and sets up a few local
+,variables for use in the following archival operations:
+,1. Find and assemble records
+,2. Archive and verify records
+,3. Delete archive global
+,4. Recall archived records
+ENAR2,"Displays the identifier of the current ""archive data set""."
+ENARG,"Queries the user as to the criteria for archiving (e.g., All Electric Shop work"
+,orders completed in FY 90).
+ENARG1,Invokes routine ENARG2 to search for records subject to archiving and
+,"reports the count to the user for confirmation. If confirmation is given, an"
+,archival data set identifier is placed in permanent storage and the user is
+,invited to add a local description. This routine also controls the incorporation
+,of current data dictionaries onto the archive tape.
+ENARG2,Builds skeleton archive global (internal entry numbers of records to be
+,archived) and keeps a count.
+ENARG21,Extracts data from Work Order file and stores them in the archive global. All
+,pointers are resolved. Work Orders being archived are deleted from the Work
+,Order file at this point in order to reclaim disk space.
+ENARG22,Extracts data from the Accident Report file and stores them in the archive
+,global. Pointers are resolved. Accident Reports being archived are deleted from
+,the Accident Report file (#6924) at this point in order to reclaim disk space.

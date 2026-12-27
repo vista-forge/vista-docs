@@ -1,0 +1,10 @@
+Option,Description
+**XULM DISPLAY SYSTEM LOCKS**,"This List Template action protocol displays a list of the system locks. System locks are generally ignored within the Lock Manager. They are locks held by VASS software, such as the Kernel or HL7 package."
+**XULM LOCK MANAGER MENU**,This is the protocol menu for the Kernel Lock Manager List Manager screen.
+**XULM REFRESH LOCKS**,This List Manager action protocol re-builds the list of locks by reading the lock table.
+**XULM SELECT LOCK**,This action allows a user to select a lock from the list. It then displays a new screen with detailed information about the lock.
+**XULM GO TO**,This List Manager action asks the user where he wants to go to on the list and then shifts the display to that location.
+**XULM SORT/SCREEN LOCKS**,"This action provides the user with several options for how the list locks should be displayed. The options include sorting the list by patient name, sorting the list by the user name, sorting the list by the lock string, or screening the entries by lock reference, which means that only locks that relate to a specific file will be included in the display."
+**XULM SELECT NODE**,"This action allows the user to select either a single computer node or all the computer nodes. If the user selects a single node, then the display of locks will include only locks placed by processes running on that node."
+**XULM SINGLE LOCK MENU**,This is the protocol menu for the **XULM DISPLAY SINGLE LOCK** List Template.
+**XULM TERMINATE PROCESS**,This List Manager action protocol will terminate the process that is currently selected.

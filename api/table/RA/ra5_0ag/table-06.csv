@@ -1,0 +1,18 @@
+col_1,Can-celled,Waiting for Exam,Called for Exam,Exam-ined,Tran-scribed,Com-plete
+Exams in this Status should appear on these Reports,-----,-----,-----,-----,-----,-----
+Clinic Report,,Y,Y,Y,Y,Y
+PTF Bedsection Report,,Y,Y,Y,Y,Y
+Service Report (Workload),,Y,Y,Y,Y,Y
+Sharing/Contract Report (Workload),,Y,Y,Y,Y,Y
+Ward Report (Workload),,Y,Y,Y,Y,Y
+Film Usage Report (Workload),,Y,Y,Y,Y,Y
+Technologist Report (Workload),,Y,Y,Y,Y,Y
+AMIS Report (Workload),,Y,Y,Y,Y,Y
+Detailed Procedure Report (Workload),,Y,Y,Y,Y,Y
+Camera/Equip/Rm Report,,Y,Y,Y,Y,Y
+Physician Report,,Y,Y,Y,Y,Y
+Resident Report,,Y,Y,Y,Y,Y
+Staff Report,,Y,Y,Y,Y,Y
+Delinquent Status Report,,Y,Y,Y,Y,
+Radiopharmaceutical Dosage Ticket Print Control,-----,-----,-----,-----,-----,-----
+Print Dosage Ticket when exam reaches this status,,,,,,

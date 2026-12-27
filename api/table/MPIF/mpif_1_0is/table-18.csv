@@ -1,0 +1,11 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9
+**SEQ**,**LEN**,**DT**,**OPT**,**RP**,**TBL**,**Item**,**Element Name**,**VistA Description**
+1,4,SI,O,,,00096,Set ID - NTE,Passed but not used by MPI.
+2,8,ID,O,,,00097,Source of Comment,"""P"" sent always"
+3,65536,FT,O,Y,,00098,Comment,Phone number of person making request
+4,250,FT,,,,,Reviewer comments,This is from Reviewer comments field in File \#984.9
+5,,FT,,,,,,Status of request
+6,,FT,,,,,,Request number
+7,,FT,,,,,,Station Number of requestor
+,,,,,,,,
+9,,FT,,,,,,Current CMOR

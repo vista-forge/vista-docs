@@ -1,0 +1,43 @@
+|,| RAD,Import
+|,|,Radiology/NM
+|,|,Exams [WV IMPORT
+|,|,RAD/NM EXAMS]
+|,|,
+|,| PRD,Print
+|,|,Results/Diagnosi
+|,|,s File [WV PRINT
+|,|,RES/DIAG FILE]
+|,|,
+|,| ESR,Edit Synonyms
+|,|,for
+|,|,Results/Diagnose
+|,|,s [WV EDIT
+|,|,RES/DIAG
+|,|,SYNONYMS]
+|,|,
+|,| PSR,Print Synonyms
+|,|,for
+|,|,Results/Diagnose
+|,|,s [WV PRINT
+|,|,RES/DIAG
+|,|,SYNONYMS]
+|,|,
+|,| EDX,Edit Diagnostic
+|,|,Code Translation
+|,|,File [WV EDIT
+|,|,DIAG
+|,|,TRANSLATION]
+|,|,
+|,| PDX,Print Diagnostic
+|,|,Code Translation
+|,|,File [WV PRINT
+|,|,DIAG
+|,|,TRANSLATION]
+|,|,
+|,| RS,Add/Edit to
+|,,Referral Source
+|,,File [WV
+|,,ADD/EDIT
+|,,REFERRAL SOURCE]
+|,,
+|,,

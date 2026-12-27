@@ -1,0 +1,57 @@
+Term,Definition
+1358,"VA Form 1358, Estimated Obligation or Change in Obligation."
+2138,"VA Form 90-2138, Order for Supplies or Services."
+2139,"VA Form 90-2139, Order for Supplies or Services (Continuation). This is a continuation sheet for the 2138 form."
+2237,"VA Form 90-2237, Request, Turn-in and Receipt for Property or Services."
+A&MM,Acquisition and Material Management Service.
+AACS,Automated Allotment Control System--Central computer system developed by VHA to disburse funding from VACO to field stations.
+Accounting Technician,Fiscal employee responsible for obligation and payment of received goods and services.
+Activity Code,The last two digits of the AACS number. It is defined by each station.
+Allowance table,"Reference table in FMS that provides financial information at the level immediately above the AACS, or sub-allowance level."
+AMIS,Automated Management Information System.
+AITC,Austin Information Technology Center hosts many different VA systems.
+Authorization,A charge to an obligated 1358. Each authorization represents a deduction from the balance of a 1358 to cover an expense. Authorizations are useful when you have expenses from more than one vendor for a single 1358.
+Authorization Balance,The amount of money remaining that can be authorized against the 1358. The service balance minus total authorizations.
+Budget Analyst,Fiscal employee responsible for distributing and transferring funds.
+Budget Object Code,"Fiscal accounting element that tells what kind of item or service is being procured. Budget object codes replace sub accounts in IFCAP 5.1. Budget object codes are listed in the left column of MP4 Part V, Appendix B-1."
+Ceiling Transactions,Funding distributed from Fiscal Service to IFCAP Control Points for spending.
+Control Point,"Financial element, existing ONLY in IFCAP that corresponds to the ACCS number in FMS."
+Control Point Requestor,"The lowest level Control Point user, who can only enter temporary requests (2237s, 1358s) to a Control Point. The users can only view or edit their own requests. A Control Point Clerk or Official must make these requests permanent before they can be approved and transmitted to A&MM."
+Cost Center,"“Subsection” of a Fund Control Point. Cost centers allow fiscal staff to create total expense reports for a section or service, and allow requestors to assign requests to that section or service. Cost centers are listed in the left column of MP-4 Part V, Appendix B-1."
+Date Committed,The date that you want IFCAP to commit funds to the purchase.
+Deficiency,"When a budget has obligated and expended more than it was funded (see MP-4, Part V Section C)."
+eCMS,Electronic Contract Management System (eCMS) located at the Austin Information Technology Center (AITC).
+Fiscal Balance,The amount of money on a 1358 and any adjustments to that 1358 that have been obligated by Fiscal Service. This amount is reduced by any liquidation submitted against the obligation.
+Fiscal Quarter,The fiscal year is broken into four three-month quarters. The first fiscal quarter begins on October 1.
+Fiscal Year,Twelve-month period from October 1 to September 30.
+FMS,"Financial Management System, which has replaced CALM as the primary accounting system for administrative appropriations. FMS has a comprehensive database that provides for flexible on-line and/or batch processing, ad-hoc reporting, interactive query capability and extensive security. FMS is concerned with budget execution, general ledger, funds control, accounts receivable, accounts payable and cost accounting."
+FOB,"Freight on Board. An FOB of ""Destination"" means that the vendor has included shipping costs in the invoice, and no shipping charges are due when the shipper arrives at the warehouse with the item. An FOB of ""Origin"" means that shipping charges are due to the shipper, and must be paid when the shipper arrives at the warehouse with the item."
+FTEE,"Full Time Employee Equivalent. An FTEE of 1 stands for 1 fiscal year of full-time employment. This number is used to measure workforces. A part-time employee that worked half days for a year would be assigned an FTEE of 0.5, as would a full-time employee that worked for half of a year."
+Fund Control Point,CALM accounting element that is not used by FMS.
+Justification,A written explanation of why the Control Point requires the items requested. Adequate justification must be given if the goods are being requested from other than a mandatory source.
+ISMS,Integrated Supply Management System.
+Liquidation,The amount of money on the invoice from the vendor for the authorization. They are processed through payment/invoice tracking.
+OA&L,Office of Acquisitions and Logistics.
+Obligation Number,The C prefix number that Fiscal Service assigns to the 1358.
+Organization Code,"Accounting element functionally comparable to Cost Center, but used to organize purchases by the budget that funded them, not the purposes for spending the funds."
+PAID,Paid Accounting Integrated Data.
+Partial Date,The date that a warehouse clerk created a receiving report for a shipment.
+Program Code,Accounting element that identifies the VA initiative or program that the purchase will support.
+Purchase Order,A government document authorizing the purchase of the goods or services at the terms indicated.
+Purchasing Agents,A&MM employees legally empowered to purchase goods and services from commercial vendors.
+Receiving Report,Report that Warehouse Clerk creates to record that the warehouse has received an item.
+Requestor,See “Control Point Requestor.”
+Requisition,An order from a Government vendor.
+Service Balance,The amount of money on the on the original 1358 and any adjustments to that 1358 when created by that service in their Fund Control Point. This amount is reduced by any authorizations created by the service.
+SF-18,Request for Quotation.
+SF-30,Amendment of Solicitation/Modification of Contract.
+Sort Order,The order in which the budget categories will appear on the budget distribution reports.
+Sub-cost Center,"A subcategory of Cost Center. In IFCAP 5.1, the last two digits of the cost center, if anything other than ""00"" will be the 'sub-cost center' that is sent to FMS. IFCAP will not use a 'sub-cost center' field, but will send FMS the last two digits of the cost center as the FMS 'sub-cost center' field, unless the last two digits of the cost center are '00'."
+Sub-control Point,"A specific budget within a Control Point, defined by a Control Point user."
+TDA,"Transfer of Disbursing Authority. A sequential number Central Office assigns to each funding it gives to your station. The first funding they give you in the fiscal year is TDA number 1, the second funding they give you is TDA number 2, etc."
+Total Authorizations,The total amount of the authorizations created for the 1358 obligation.
+Total Liquidations,The total amount of the liquidation against the 1358 obligation.
+Transaction Number,The number of the transaction that funded a Control Point (See Budget Analyst User's Guide)
+Vendor file,"An IFCAP file of vendors solicited by the facility. This file contains ordering and billing addresses, contract information, FPDS information and telephone numbers. File 440 contains information about the vendors solicited by your station. The debtor's address may be drawn from this file, but is maintained separately. If the desired vendor is not in the file, contact A&MM Service to have it added."
+VRQ,FMS Vendor Request document. When users in IFCAP create a new Vendor record or edit an existing record a VRQ message is sent to the FMS system at the AITC.
+VUP,"Vendor Update document. FMS responds to a VRQ by sending a VUP message back to IFCAP. The VUP contains the FMS vendor information ( i.e. Address data, FMS Code and Alternate-Address-Indicator), ensuring that the information in the IFCAP vendor file matches the information in the FMS vendor table."

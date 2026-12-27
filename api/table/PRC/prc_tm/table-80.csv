@@ -1,0 +1,57 @@
+NAME,Menu Text,Type
+,Entry Action / Exit Action / Lock / Routine,
+DESCR:,Description,
+PRCP PURGE AUTOMATIC RUN,Inventory Automatic Purge Taskman Option,R
+ROUTINE:,DQ^PRCPXALL,
+DESCR:,This option is controlled by TaskManager. This option should be set up to run the first day of each month starting around 1:00am.,
+PRCP PURGE DISTRIBUTION HIST,History By Cost Center Purge,R
+ROUTINE:,PRCPXDIS,
+DESCR:,"Used to purge the Distribution/Usage History totals by cost center, for the month specified by the user. This file is used to create the month-end distribution report used by accounting.",
+PRCP PURGE MENU,Purge History Files Menu,M
+ENTRY:,"D DISPLAY^PRCPUSEL I '$G(PRCP(""I"")) S XQUIT=1 D NOMENU^PRCPUSEL",EXIT:
+DESCR:,"Contains options allowing the user to purge various history files, in order to free up disk space.",
+PRCP PURGE RECEIPTS HISTORY,Receipts History By Item Purge,R
+ROUTINE:,PRCPXREC,
+DESCR:,Used to purge the receipts history for items stored in the inventory point. This option should be run once a month and will purge stored data which is older than 13 months. The data is used in the report,
+PRCP PURGE TRANS REGISTER,Transaction Register Purge,R
+ROUTINE:,PRCPXTRA,
+DESCR:,Used to purge the transaction register for all transactions which affect the inventory point that are older than 13 months. This option should be run once a month in order to free up disk space. The data is used for printing the inventory transaction register report.,
+PRCP PURGE USAGE/DISTRIBUTION,Usage/Distribution Monthly Totals Purge,R
+ROUTINE:,PRCPXUSE,
+DESCR:,Used to purge the usage/distribution totals for items stored in the inventory point and are older than 13 months. This option should be run once a month in order to free up disk space. The data is used in the various “Usage Reports.”,
+PRCP QUANTITY DISTRIBUTION,Quantity Distribution Report,R
+ROUTINE:,PRCPRQDR,
+DESCR:,"Produces the Quantity Distribution Report. The report presents a comparison between the normal stock level (entered by the user) and the calculated average stock distributed for the past year. This report will help in making adjustments to the stock levels (temporary, emergency, and normal). Provides a breakout of the quantity distributed by month, which will help in determining usage trends for items. The report includes the item master number, description, NSN (for Warehouse), unit per issue, standard reorder point, optional reorder point, temporary stock level, emergency stock level, and normal stock level. The Warehouse will have the option to select specific item NSNs to display, and the report is sorted by NSN. The Primary will have the option to select specific item master numbers to display; that report is sorted by description. The secondary will have options similar to the primary but the report will display recipients instead of distribution points.",
+PRCP RECEIVE ISSUE BOOK ORDER,Receive Issue Book Order,R
+ROUTINE:,PRCPWPPL,
+DESCR:,"Used by the Primary inventory point to receive in issue book requests distributed by the warehouse. When receiving in the issue book request, the Primary on-hand quantity and due-in quantity is adjusted. The Warehouse quantities are not changed until the Warehouse posts the issue book request. If the Warehouse has posted the issue book request, the Primary will not be able to receive the order in since the Primary receiving process was done during Warehouse posting.",
+PRCP RECEIVE PURCHASE ORDER,Purchase Order Receiving To Inventory Point,R
+ROUTINE:,PRCPPOLM,
+DESCR:,"Used for receiving from any source other than Supply Warehouse (Issues). User enters a PO and the partial number received. For recurring items, the process updates inventory quantity. The process also recalculates the average unit cost for the item, based on a weighted average between the quantity on hand at the old average price, and the quantity received at a new price. It also updates the last unit cost, and the date last received, as well as receiving history showing the date and quantity received, and the percentage of normal stock level on hand before the receipt was posted to the inventory. If the user has specified that a detailed inventory transaction history should be kept, this file is also updated. For nonrecurring items, the process updates only the distribution history for the inventory point receiving the item.",
+PRCP RECEIVING/DISTR MENU,Receiving And Distribution Menu,M
+ENTRY:,"K:$G(PRCP(""DPTYPE""))'=""P"" PRCP S PRCP(""DPTYPE"")=""P"" D DISPLAY^PRCPUSEL I '$G(PRCP(""I"")) S XQUIT=1 D NOMENU^PRCPUSEL",EXIT:
+DESCR:,Contains all the options related to receiving and distribution in an inventory point.,
+PRCP REMOVE SS FROM DIST ORD,Remove Supply Station From Dist Order,R
+ROUTINE:,REMFLAG^PRCPOPR,
+DESCR:,This option will only be used when the interface between GIP and the supply stations is down for a long time. It allows the user to identify an individually orders that will be processed further in GIP and not by the supply stations.,
+PRCP REPLACE ON-HAND INVENTORY,Adjust Quantity to Supply Station Values,R
+ROUTINE:,PRCPSSQT,LOCK:
+DESCR:,This option enables an authorized user to request that the quantities of items in the inventory point are adjusted to the quantities reported by the linked supply station at the time the request is made.,
+PRCP REPORTS MENU,Reports Menu,M
+ENTRY:,"K:$G(PRCP(""DPTYPE""))'=""P"" PRCP S PRCP(""DPTYPE"")=""P"" D DISPLAY^PRCPUSEL I '$G(PRCP(""I"")) S XQUIT=1 D NOMENU^PRCPUSEL",EXIT:
+DESCR:,Contains reports which can be used by the primary inventory point to manage and track item data.,
+PRCP SS QTY DISCREPANCIES,Supply Station Quantity Discrepancies,R
+ROUTINE:,PRCPRDIS,
+DESCR:,This option will produce a report of all items whose on hand quantity differs from the on hand quantity last reported by the supply station. The option is only meant to be run by secondaries linked by supply stations.,
+PRCP STOCK STATUS REPORT,Stock Status Report,R
+ROUTINE:,PRCPPOLM,
+DESCR:,"Produces the Stock Status Report. The report provides a summary of all issues, receipts, and adjustments with the opening and closing balances by account codes. It will calculate the turnover rate, inactive item percent, long supply percent. All inventory points will have the option to select the specified month and year for the report. Also, users can enter the item inactivity cutoff month and year. Items which have not had activity after the specified cutoff date, will be used to calculate the inactive item percent on the report.",
+PRCP STORAGE LOCATION EDIT,Storage Location Enter/Edit,R
+ROUTINE:,PRCPESTO,
+DESCR:,Allows the manager of an inventory point to change or remove storage locations which have been set up for the inventory point.,
+PRCP SUBSTITUTE LISTING,Substitute Listing Report,R
+ROUTINE:,PRCPESTO,
+DESCR:,"Produces the Substitute Listing Report. The report includes the item master number, description, NSN, unit per issue, quantity on-hand, and substitute items. The warehouse will have the option to select specific item NSNs to display. The report is sorted by NSN.",
+PRCP SUPPLY STA ORDER BUILDER,Supply Station Order Builder,R
+ROUTINE:,SSS^PRCPAGSS,
+DESCR:,This option will be activated only through the Task Manager and will control the effort to automatically generate a distribution order for all secondary inventory points linked to a supply station.,

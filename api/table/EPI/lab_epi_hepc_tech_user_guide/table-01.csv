@@ -1,0 +1,29 @@
+col_1,FIELD,Data,col_4,col_5,Used
+SEGMENT,SEQUENCE,Type/ Length,FIELD ELEMENT NAME,USER/HL7,By
+,NUMBER,HL/7,,DEFINED,See Note #1
+DG1,1,4/SI,Set ID-Diagnosis (Sequence #),HL7,EPI/NCH
+,3,60/CE,Diagnosis Code (Code(id) ^Text (St.) ^ Name of coding system (st),HL7,EPI/NCH
+,4,19/TS,Admission Date,HL7,EPI
+,6,2/IS,Diagnosis Type (PR=DXLS),HL7,EPI
+MSH,1,1/ST,Field Separator,HL7,EPI/NCH
+,2,4/ST,Encoding Characters,HL7,EPI/NCH
+,3,180/HD,Sending Application,HL7,EPI/NCH
+,4,180/HD,Sending Facility,HL7,EPI/NCH
+,5,180/HD,Receiving Application,HL7,EPI/NCH
+,6,180/HD,Receiving Facility,HL7,EPI/NCH
+,7,19/TS,Date/Time of Message,HL7,EPI/NCH
+,8,40/SY,Security,HL7,EPI/NCH
+,9,7/CM,Message Type,HL7,EPI/NCH
+,10,20/ST,Message Control ID,HL7,EPI/NCH
+,11,3/PT,Processing ID,HL7,EPI/NCH
+,12,8/ID,Version ID,HL7,EPI/NCH
+OBR,1,4/SI,Set ID-Observation Request (Seq #),HL7,EPI/NCH
+,4,200/CE,Universal Service ID (identifier ~ text ~ name of coding system ~ alt id ~ alt text ~ alt coding system),HL7,EPI/NCH
+,7,19/TS,Observation Date/Time,HL7,EPI/NCH
+,15,300/CM,Specimen Source (Specimen source code (CE) ~~ text (TX) ),HL7 (Table 0070),EPI/NCH
+,26,400/CM,Parent Results (OBX observation id of parent ^OBX sub ID,HL7,EPI/NCH
+NTE,1,4/SI,Set ID (seq. #),HL7,EPI/NCH
+,3,64K/FT,"Comment (Four formats exist for this segment, see Note #2)",HL7,EPI/NCH
+OBX,1,4/SI,Set Id-Observational Simple (seq. #),HL7,EPI/NCH
+,2,2/ID,Value Type,HL7,EPI/NCH
+,3,80/CE,Observation Identifier (identifier ~ text ~ name of coding system ~ alt id ~ alt text ^ alt coding system),HL7,EPI/NCH

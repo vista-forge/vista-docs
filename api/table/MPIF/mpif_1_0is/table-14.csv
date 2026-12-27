@@ -1,0 +1,7 @@
+SEQ,LEN,DT,OPT,RP/#,TBL,Item,Element Name,VistA Desc
+1,2,ID,R,,,00018,Acknowledgement Code,Refer to Table
+2,20,ST,R,,,00010,Message Control ID,Message Control ID of message being acknowledged
+3,80,ST,O,,,00020,Text Message,Error condition returned from processing original message. NOTE: The error text is returned in the ERR segment ONLY with PSIM messaging. See ERR segment for more information.
+4,15,NM,O,,,00021,Expected Sequence Number,Not used.
+5,1,ID,B,,0102,00022,Delayed Acknowledgement Type,Not used.
+6,250,CE,O,,,00023,Error Condition,ICN or DFN associated with original message processed.

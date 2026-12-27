@@ -1,0 +1,26 @@
+SEQ,LEN,DT,R/O,TBL#,Element Name,VistA Description
+1,4,SI,R,,Set ID – PID,Sequential Number
+2,20,CX,R,,Patient ID,"ICN, including V checksum for backwards compatibility"
+3,250,CX,R,,Patient Identifier List (list is not in any specified order): Following are PID.3.5 Identifier Type Codes: NI=ICN PI=Patient DFN SS=SSN PN=Claim Number,"Integration Control Number (including V and checksum), Social Security Number, DFN, Claim Number, all entries in the ICN History Multiple, and all alias SSNs which will correspond directly to the alias name in the name field (pid-5)."
+4,20,CX,NS,,Alternate Patient ID – PID,Not used
+5,250,XPN,R,,Patient Name,Patient Name and all Alias entries
+6,250,XPN,O,,Mother’s Maiden Name,Mother’s Maiden Name
+7,26,TS,O,,Date/Time of Birth,Date of Birth
+8,1,IS,O,1,Administrative Sex,Sex
+9,250,XPN,NS,,Patient Alias,Not used. Alias is passed in PID-5
+10,250,CE,O,5,Race,Race Information. Example: 2106-3-SLF^^0005^2106-3^^CDC See Appendix A for coded values. 0005 and CDC are hardcoded.
+11,250,XAD,O,,Patient Address,P=Permanent Address~N=Place of Birth~Confidential Address
+12,4,IS,O,289,County Code,County
+13,250,XTN,O,,Phone Number – Home,Home Phone~Work Phone~Cell Phone~Pager^NET^INTERNET^email
+14,250,XTN,O,,Phone Number – Business,Work Phone (backward compatibility)
+15,250,CE,NS,296,Primary Language,Not used
+16,250,CE,O,2,Marital Status,Marital Status^^^^^^M
+17,250,CE,O,6,Religion,Religious Preference (code)
+18,250,CX,NS,,Patient Account Number,Not used
+19,16,ST,R,,SSN Number – Patient,SSN
+20,25,DLN,NS,,Driver’s License Number – Patient,Not used
+21,250,CX,NS,,Mother’s Identifier,Not used
+22,250,CE,O,189,Ethnic Group,Ethnicity Information. Example: 2186-5-SLF^^0189^2186-5^^CDC
+,,,,,,See Appendix A for coded values. 2186 and CDC are hardcoded.
+23,250,ST,O,,Birthplace,Place of birth city and place of birth state
+24,1,ID,O,136,Multiple Birth Indicator,Multiple Birth Indicator [Y for multiple birth]

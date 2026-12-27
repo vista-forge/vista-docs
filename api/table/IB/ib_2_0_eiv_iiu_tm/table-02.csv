@@ -1,0 +1,59 @@
+File #,File Name,Data Dictionary
+2,PATIENT,^DPT – contains all the patients followed by the medical center / Outpatient clinic.
+2.312,INSURANCE TYPE (sub-file),This multiple contains patient’s insurance information.
+2.322,ELIGIBILITY/BENEFIT (sub-file),This multiple contains all the eligibility and benefit data for a specific insured person returned from the Payer.
+36,INSURANCE COMPANY,"^DIC(36)- This file contains the names and addresses of insurance companies as needed by the local facility. The data in this file is NOT EDITABLE USING VA FILEMAN. If a new entry needs to be made or an existing entry changed, the user must be assigned the appropriate MAS or IB module option."
+350.9,IB SITE PARAMETERS,"^IBE(350.9) – This file contains the data necessary to run the IB package. It has been modified to store the parameters needed for the Insurance Identification and Verification Interface. All data elements for the Insurance Identification and Verification Interface will be numbered 51.nn with the exception of the “MANILA EIV IIU ENABLED” (#350.1, 51.33) which is shared with the IIU interface."
+350.9002,BATCH EXTRACTS (sub-file),This multiple contains site parameters related to batch extracts.
+353.1,PLACE OF SERVICE,^IBE(353.1) - This is a reference file containing the Place of Service codes that may be associated with a procedure. This is a set of codes specifically defined to be used on the CMS-1500.
+355.12,SOURCE OF INFORMATION,^IBE(355.12) – This file contains codes that represent the origination of the patient’s insurance information.
+355.33,INSURANCE VERIFICATION PROCESSOR,^IBA(355.33) – This file contains insurance information accumulated by various sources. The data is held in this file until an authorized person processes the information by either rejecting it or moving it to the Insurance files.
+355.36,CREATION TO PROCESSING TRACKING,"^IBA(355.36) - This file tracks transactions from creation until final processing. This file tracks insurance records that are processed through the INSURANCE VERIFICATION PROCESSOR (#355.33), in addition to records that are processed by eIV via auto update."
+365,IIV RESPONSE,^IBCN(365) – This file holds all responses to HL7 messages generated from the IIV TRANSMISSION QUEUE File (#365.1) for Insurance Identification and Verification.
+365.011,X12 271 ELIGIBILITY/BENEFIT,^IBE(365.011) – This contains the eligibility statuses of the individual or the benefit related categories from the corresponding X.12 271 EB01 codes.
+365.012,X12 271 COVERAGE LEVEL,^IBE(365.012) – This contains the level of coverage of benefits from the corresponding X.12 271 EB02 codes.
+365.013,X12 271 SERVICE TYPE,^IBE(365.013) – This contains the classification of services from the corresponding X.12 271 EB03 codes.
+365.014,X12 271 INSURANCE TYPE,^IBE(365.014) – This contains different types of insurance policies from the corresponding X.12 271 EB04 codes.
+365.015,X12 271 TIME PERIOD QUALIFIER,^IBE(365.015) – This contains the time period category when qualifying benefit availability from the corresponding X.12 271 EB05 codes.
+365.016,X12 271 QUANTITY QUALIFIER,^IBE(365.016) – This contains the type of units that are conveyed when describing a benefit quantity from the corresponding X.12 271 EB06 codes.
+365.017,X12 271 ERROR CONDITION,^IBE(365.017) – This file contains all the corresponding X.12 271 AAA03 codes. These values are returned because of an error in processing.
+365.018,X12 271 ERROR ACTION,^IBE(365.018) – This file contains the action that eIV should take as a result of an error encountered.
+365.02,ELIGIBILITY / BENEFIT (sub-file),This multiple contains eligibility / benefit information.
+365.021,X12 271 CONTACT QUALIFIER,^IBE(365.021) – This contains the different types of communications.
+365.022,X12 ENTITY IDENTIFIER CODE,This file contains all the corresponding X.12 codes which identify an eligibility / benefit entity.
+365.023,X12 271 IDENTIFICATION QUALIFIER,This file contains all the corresponding X.12 codes for identification qualifiers.
+365.024,X12 271 PROVIDER CODE,This file contains all the corresponding X.12 codes which identify a provider.
+365.025,X12 271 DELIVERY FREQUENCY CODE,This file contains all the corresponding X.12 codes for delivery frequency.
+365.026,X12 271 DATE QUALIFIER FILE,This file contains all the corresponding X.12 codes for date/time qualifiers.
+365.027,X12 271 LOOP ID,This file contains all the corresponding X.12 codes for loop IDS.
+365.028,X12 271 REF IDENTIFICATION,This file contains all the corresponding X.12 codes for ref identification.
+365.029,X12 271 UNITS OF MEASUREMENT,This file contains all the corresponding X.12 271 Units of measurement.
+365.031,X12 271 ENTITY RELATIONSHIP CODE,This file contains all the corresponding X.12 271 Entity Relationship codes.
+365.032,X12 271 DATE FORMAT QUALIFIER,This file contains all the corresponding X.12 271 date format qualifiers.
+365.033,X12 271 YES/NO RESPONSE CODE,This file contains the corresponding X.12 271 YES / NO condition or Response codes.
+365.034,X12 271 LOCATION QUALIFER,This file contains all the corresponding X.12 271 Location Qualifiers.
+365.035,X12 271 PROCEDURE CODING METHOD,This file contains all the corresponding X.12 271 procedure coding methods.
+365.036,X12 271 DELIVERY PATTERN,This file contains all the corresponding X12 271 Delivery Pattern codes.
+365.037,X12 271 PATIENT RELATIONSHIP,This file contains all the corresponding X.12 271 patient relationship codes.
+365.038,X12 271 INJURY CATEGORY,This file contains all the corresponding X.12 271 Nature of Injury Category codes.
+365.039,X12 271 MILITARY PERSONNEL INFO STATUS CODE,This file contains all the corresponding X.12 271 military personnel information status codes.
+365.041,X12 271 MILITARY GOVT SERVICE AFFILIATION,This file contains all the corresponding X.12 271 military personnel information government service affiliation codes.
+365.042,X12 271 MILITARY SERVICE RANK,This file contains all the corresponding X.12 271 military personnel information rank codes.
+365.043,X12 271 ENTITY TYPE QUALIFIER,This file contains all the corresponding X.12 271 Entity Type Qualifiers.
+365.044,X12 271 CODE LIST QUALIFIER,This file contains all the corresponding X.12 271 code list qualifiers.
+365.045,X12 271 NATURE OF INJURY CODES,This file contains all the corresponding X.12 271 NATURE OF INJURY CODES.
+365.046,X12 271 MILITARY EMPLOYMENT STATUS CODE,This file contains all the corresponding X.12 271 MPI employment status codes.
+365.1,IIV TRANSMISSION QUEUE,"^IBCN(365.1) – This file contains records, which have been selected based on specific criteria to generate an HL7 message. These messages will be sent to the Eligibility Communicator for processing."
+365.11,IIV AUTO MATCH,"^IBCN(365.11) – This file contains records, which have been entered by the users to assist with the identification of a valid insurance company names that are found in the INSURANCE COMPANY File (#36)."
+365.12,PAYER,"^IBE(365.12) – This file contains all payers, which can be communicated with electronically for insurance identification and verification."
+365.121,APPLICATION (sub-file),"This multiple contains application-related data for a given payer. IB*2.0*664 added auditing to the LOCAL ACTIVE (#365.121 , .03) field."
+365.1212,ACTIVE FLAG LOG (sub-file),This multiple contains log of changes to the “ACTIVE” flag.
+365.1213,TRUSTED FLAG LOG (sub-file),This multiple contains log of changes to the “TRUSTED” flag.
+365.13,PAYER APPLICATION,^IBE(365.13) – This file contains all the different applications that a payer could be contacted electronically for.
+365.14,IIV TRANSMISSION STATUS,^IBE(365.14) – This file contains all the possible message statuses that are found in the IIV TRANSMISSION QUEUE File (#365.1) and the IIV RESPONSE File (#365).
+365.15,IIV STATUS TABLE,"^IBE(365.15) – This file contains the possible eIV Status symbols, and in some cases the applicable error message, which is found in the Insurance Buffer entries."
+365.152,DESCRIPTION (sub-file),This is the explanation of what the eIV status means. This description will appear in the Expand Entry action of the Insurance Buffer application.
+365.17,CORRECTIVE ACTION (subfile),This is the set of steps a user needs to follow to resolve this eIV problem that is displayed on the Expand Entry screen in the Insurance Buffer.
+365.18,EIV EICD TRACKING FILE,This file allows VistA to track data associated with the Electronic Insurance Coverage Discovery (EICD) extract process. Both Identification and Verification EICD transactions (inquiries and responses) are detailed and tracked in this file.
+365.185,INSURANCE DISCOVERED (sub-file),"When an EICD Identification response returns with one or more discovered policies, they are detailed in this sub-file to be used when creating EICD Verification inquiries."
+365.2,IIV RESPONSE REVIEW,^IBCN(365.2) - This file holds the outcome of the reviews of MEDICARE (WNR) messages contained in the IIV RESPONSE file (#365). The file is populated when the user enters comments and statuses against selected messages using the Medicare Potential COB Worklist [IBCNE POTENTIAL COB LIST] option.

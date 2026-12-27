@@ -1,0 +1,8 @@
+**SEQ**,**LEN**,**DT**,**OPT**,**RP**,**TBL**,**Item**,**Element Name**,**VistA Description**
+1,250,CX,R,Y,,00211,Prior Patient Identifier List,"Integration Control Number of ""FROM"" record"
+2,250,CX,B,Y,,00212,Prior Alternate Patient ID,Not populated or used by the MPI.
+3,250,CX,O,,,00213,Prior Patient Account Number,Not populated or used by the MPI.
+4,250,CX,B,,,00214,Prior Patient ID,Not populated or used by the MPI.
+5,250,CX,O,,,01279,Prior Visit Number,Not populated or used by the MPI.
+6,250,CX,O,,,01280,Prior Alternate Visit ID,Not populated or used by the MPI.
+7,250,XPN,O,Y,,01281,Prior Patient Name,Patient's Name

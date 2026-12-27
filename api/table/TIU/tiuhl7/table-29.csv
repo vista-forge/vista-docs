@@ -1,0 +1,23 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+code identifying the check digit scheme employed,12,ID,3,NS,,0,0,0061,,,,
+identifier type code (IS),13,IS,30,NS,,0,0,,,,,
+assigning facility,14,HD,3,NS,,0,0,,,,,
+Name Representation code,15,ID,3,NS,,0,0,0465,,,,
+name context,16,CE,15,NS,,0,0,0448,,,,
+name validity range,17,DR,6,NS,,0,0,,,,,
+name assembly order,18,ID,3,NS,,0,0,0444,,,,
+Transcriptionist Code/Name,11,XCN,250,RE,False,0,1,,,,,9.6.1.11
+Implementation Note:,,,,,,,,,,,,
+The name of the transcriptionist in HL7,,,,,,,,,,,,
+format along with the appropriate ID,,,,,,,,,,,,
+NUMBER (SSN or IEN) and NAMESPACE,,,,,,,,,,,,
+ID (USSSA or USVHA).,,,,,,,,,,,,
+ID number (ST),1,ST,20,RE,,0,1,,,,666123456,8925; 1302 ENTERED BY (13:2) \[P200'O\]
+Implementation Note:,,,,,,,,,,,,
+Pointer to \#200 NEW PERSON File,,,,,,,,,,,,
+family name,2,FN,50,RE,,0,1,,,,,
+¦nbsp; surname,1,ST,30,RE,,0,1,,,,TRANSCRIBER,9.6.1.11
+¦nbsp; own surname prefix,2,ST,3,NS,,0,0,,,,,
+¦nbsp; own surname,3,ST,3,NS,,0,0,,,,,
+¦nbsp; surname prefix from partner/spouse,4,ST,3,NS,,0,0,,,,,

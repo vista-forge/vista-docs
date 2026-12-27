@@ -1,0 +1,89 @@
+SEGMENT,SEQ#,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,EXAMPLE
+MSH,1,1,ST,R,,,Field Separator,|
+,2,4,ST,R,,,Encoding Characters,~^\&
+,3,180,HD,R,,0361,Sending Application,PSO VISTA
+,4,180,HD,R,,0362,Sending Facility – station ID and station DNS name,521~XXX.XXX.VA.GOV~DNS
+,5,180,HD,R,,0361,Receiving Application,PSO DISPENSE
+,6,180,HD,R,,0362,Receiving Facility – DNS name and port of dispensing machine,~XXX.XXX.VA.GOV:9300~DNS
+,7,26,TS,,,,Date / Time of Message,20040405152416
+,9,15,CM,R,0076,,Message Type,RDS~013
+,10,20,ST,R,,,Message Control ID,10001
+,11,3,PT,R,0103,,Processing ID,P
+,12,3,VID,R,0104,,Version ID,2.4
+,15,2,ID,,,0155,Accept Ack. Type,AL
+,16,2,ID,,,0155,Application Ack Type,AL
+,,,,,,,,
+PID,3,250,CX,R,Y,,"Patient ID (will contain IEN, SSN, ICN, Claim #, etc., if exists)",218~~~USVHA&&0363~PI~VA FACILITY ID&500&L
+PID,4,250,CX,,,,Active Veteran’s Health Identification Card (VHIC) number(s),
+,5,250,XPN,R,,,Patient Name,OPPATIENT~ONE
+,7,26,TS,R,,,Date / Time of Birth,19280622
+,8,1,IS,,,0001,Administrative Sex,M
+,11,250,XAD,R,Y/3,,Patient Address,"164 Friendship DR~""""~REDACTED~XX~12180~~P~"""""
+,13,250,XTN,R,Y/3,,Phone Number-Home,(555)555-5555
+,,,,,,,,
+PV1,2,1,IS,R,,0004,Patient Class,O for Outpatient
+,,,,,,,,
+PV2,24,15,IS,R,Y,,Patient Status Code,SC~NO COPAY
+,,,,,,,,
+IAM,2,250,CE,O,Y,0127,Allergen Type Code,D~DRUG~LGMR120.8
+,3,250,CE,R,Y,,Allergen Code / Mnemonic / Description,128~ASPIRIN~LGMR120.8
+,4,250,CE,O,Y,0128,Allergy Severity Code,SV
+,5,15,ST,O,Y,,Allergy Reaction Code,ALLERGY
+,13,26,TS,O,Y,,Reported Date / Time,19961205
+,17,250,CE,O,Y,0438,Allergy Clinical Status Code,C
+ORC,1,2,ID,R,,0119,Order Control,NW
+,2,80,EI,C,,,Placer Order Number,402331~OP7.0
+,9,26,TS,O,,,Date / Time of Transaction,20040405
+,10,250,XCN,R,,,Entered By,10~OPPROVIDER~TWO
+,12,250,XCN,O,,,Ordering Provider,987~OPPROVIDER~ONE
+,13,80,PL,O,,,Enterer’s Location,_TNA1225:
+,15,26,TS,O,,,Order Effective Date,20030616
+,16,10,ST,R,,,Order Control Code Reason,NEW
+,17,250,CE,O,,,Entering Organization,57~7TH FLOOR~99PSC
+,19,250,XCN,O,,,Action By,65421~OPPROVIDER5~THREE
+,20,250,CE,O,,0339,Advanced Beneficiary Notice Code,VA5
+,21,250,XON,O,,,Ordering Facility Name,AL BANY~~500
+,22,250,XAD,O,,,Ordering Facility Address,101 CHURCH AVE~~REDACTED~XX~12208
+,23,250,XTN,O,,,Ordering Facility Phone #r,(518)555-5554
+,30,250,CNE,O,1,0483,Enterer Authorization Mode,EL
+,,,,,,,,
+NTE,1,1,SI,O,,,Set ID,1
+,3,65536,FT,O,,,Comment,USE 50 FOR TESTING BY MOUTH TWICE A DAY FOR 30 DAYS
+,4,250,RE,O,,,Comment Type – 1 = Medication Instructions 2 = Patient Instructions Narrative 3 = Drug Warning Narrative 4 = Profile Information 5 = Drug Interactions 6 = Drug Allergy Indications 7 = PMI Sheet 8 = Medication Instructions 9 = Privacy Notification,"Medication Instructions The separator value “\.sp\” has been added to NTE-3, 3 = Drug Warning Narrative, to separate the different warning labels."
+RXE,1,200,TQ,R,,,Quantity / Timing,Null
+,2,250,CE,R,,,Give Code,XH001~HEMATEST TAB (NOT FOR ORAL USE)~99PSNDF~3207.12039.4321~HEMATEST REAGENT TAB. 100/BTL~99PSD
+,3,20,NM,R,,,Give Amount-Minimum,Null
+,5,250,CE,R,,,Give Units,20~MG~99PSU
+,6,250,CE,O,,,Give Dosage Form,"165~TAB,TEST~99PSF"
+,8,200,CM,O,,,Deliver-To Location,WINDOW
+,9,25,ST,O,,,Substitution Status,(Trade name)
+,10,20,NM,O,,,Dispense Amount,30
+,11,250,CE,O,,,Dispense Units,~TAB
+,12,3,NM,O,,,Number of Refills,3
+,13,250,XCN,O,,,Ordering Provider’s DEA Number,EZ9278277
+,14,250,XCN,C,,,Pharmacist / Treatment Supplier’s Verifier ID,188~OPPROVIDER3~ONE
+,15,20,ST,R,,,Prescription Number,100002202
+,16,20,NM,O,,,Number of Refills Remaining,3
+,17,20,NM,O,,,Number of Refills / Doses Dispensed,0
+,18,26,TS,O,,,D/T of Most Recent Refill,200404050830
+,21,250,CE,R,,,Pharmacy / Treatment dispense instructions,^IBUPROFEN 400MG TAB
+,31,1,ID,R,,,"Supplementary Code = spec hdlg, ScripTalk, PMI language preference",N^0^N
+,,,,,,,,
+RXD,1,10,NM,R,,,Dispense Sub-ID Counter,0
+,2,250,CE,R,,,Dispense / Give Code,XH001~HEMATEST TAB (NOT FOR ORAL USE)~99PSNDF~3207.12039.4321~HEMATEST REAGENT TAB. 100/BTL~99PSD
+,3,26,TS,R,,,Date / Time Dispensed,20040405
+,7,20,ST,R,,,Prescription Number,100002202
+,8,20,NM,O,,,Number of Refills Remaining,3
+,9,25,ST,O,,,"Dispense Notes – DEA spec hdlg, NDC code",S^193-2426-21
+,10,200,XCN,O,,,Dispensing Provider,157~OPPROVIDER~TWO
+,12,10,CQ,O,,,Total Daily Dose,30
+,13,200,CM,O,,,Dispense-To Location,CERTIFIED MAIL
+,15,10,CE,O,,,Pharmacy / Treatment Supplier’s Special Dispensing Instructions,~NON-SAFETY
+,19,26,TS,O,,,Substance Expiration Date,20040615
+,25,250,CE,O,,,Supplementary Code,8~NO ALCOHOL
+,,,,,,,,
+NTE,1,4,SI,O,,,Set ID-Notes and Comments,7
+,3,6000,FT,O,Y,,Comment,PMI free text
+,4,250,CE,O,,,Comment Type – P MI,"Patient Medication Instructions The separator value “\.sp\” has been added to NTE-3, 3 = Drug Warning Narrative, to separate the different warning labels."
+,,,,,,,,
+RXR,1,250,CE,,,0162,Route,1~ORAL (BY MOUTH)~99PSR

@@ -1,0 +1,12 @@
+File 65 Field#,Field Name,col_3,Data Copied/Entered
+.02,SOURCE,,Assigns Self
+.03,INVOICE #,,Assigns 00
+.07,ABO GROUP,,Exact
+.08,RH TYPE,,Exact
+.1,COST,,Exact
+.16,DIVISION,,Exact
+2,PATIENT XMATCHED/ASSIGNED (Subfile,65.01),NA
+.01,PATIENT XMATCHED/ASSIGNED,*Exact if unit is assigned,
+.012,PARENT FILE,NA- Computed field,
+.02,DATE/TIME UNIT ASSIGNED,*Exact if unit is assigned,
+.03,LAST SPECIMEN DATE XMATCHED,*Exact if unit is assigned,

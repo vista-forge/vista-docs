@@ -1,0 +1,15 @@
+**PROCESS NAME**,FREE TEXT,A unique name for the type of process.
+**ACTIVE**,SET (YES or NO),"A flag that indicates whether or not this type of process is active under the HLO Process Manager. Some processes may not apply to some systems; for example, a particular site may not use the TaskMan multi-listener."
+**MINIMUM ACTIVE PROCESSES**,NUMERIC,"This field indicates the minimum number of concurrent processes of this type. The actual number of processes changes as the HLO Process Manager starts and stops processes in response to changes in workload, but there should always be at least as many as this field indicates."
+**MAXIMUM ACTIVE PROCESSES**,NUMERIC,"This field indicates the maximum number of concurrent processes of this type. The actual number of processes changes as the HLO Process Manager starts and stops processes in response to changes in workload, but it should never exceed the number specified in this field."
+**SCHEDULING FREQUENCY (minutes)**,NUMERIC,This is how long the Process Manager should wait between checks to see if another process of this type should be started.
+**DT/TM LAST STARTED OR STOPPED**,DATE/TIME,The date and time when a process of this type was last started or stopped.
+**HANG TIME (seconds)**,NUMERIC,This is how long a process should wait between attempts to find work to do.
+**GET WORK FUNCTION (TAG)**,FREE TEXT,The M entry point for the process’s GET WORK function.
+**GET WORK FUNCTION (ROUTINE)**,FREE TEXT,The routine in which the process’s GET WORK function is located.
+**DO WORK FUNCTION (TAG)**,FREE TEXT,The M entry point for the process's DO WORK function.
+**DO WORK FUNCTION (ROUTINE)**,FREE TEXT,The routine in which the process's DO WORK function is located.
+**MAX TRIES FINDING WORK**,NUMERIC,The number of times the process looks for work before quitting. It will hang between attempts the specified length of time.
+**PERSISTENT**,SET (YES or NO),Setting this field to YES results in the process being made persistent via the TaskMan persistent parameter.
+**DEDICATED LINK**,FREE TEXT,"The primary use of this field is for TCP/IP listener processes, and indicates on which port (via the HL Logical Link) the process should be listening. However, it could be used to dedicate a client link process to a particular link."
+**VMS TCP SERVICE**,SET (YES or NO),"VMS services are not started or stopped via the HLO Process Manager. However, on a VMS system, these services are an important part of the HLO system, and an entry in the HLO PROCESS REGISTRY File (#779.3) should be created for them. The Process Manager will verify that the listener is running."

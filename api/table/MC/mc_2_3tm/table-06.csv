@@ -1,0 +1,12 @@
+695.3,Cath Procedure,This file stores the various procedure types of cardiac catheterization.
+695.4,Past History and Risk Factor,File holds the various types of risk factors that can affect a procedure.
+695.5,Symptom,This file stores the various symptoms associated with the various medical procedures.
+695.6,Heart Catheter,This file stores the various types of catheters used in catheterization.
+695.8,Reason (Medicine),"This file stores the various reasons for stopping of Exercise Tolerance Tests, the reason for Generator/Lead changes for Pacemaker, and the reason for transmitting a Pacemaker report to the National Center."
+695.9,Normality of Coronary Vessel,This file stores the normality of the cardiac vessels for use by the CATHETERIZATION file.
+696,Segment of Coronary Arteries,This file stores the coronary artery segments for use by the CATHETERIZATION file.
+696.1,Percentage Lesion,This file stores the lesion percentage for various segments of the Cardiac Catheterization procedures.
+696.2,Lesion Morphology,This file holds the various morphologies pointed to by the Morphology sub-fields of the Cardiac Catheterization file.
+696.3,Morphology of Distal Vessel,This file stores the allowable morphologies for distal vessels. It is pointed to by the Cardiac Catheterization file.
+696.4,Bypass Graft Segment,This file contains the various locations for the bypass graft segment. It is pointed to by the Cardiac Catheterization file.
+696.5,Left Ventriculography,This file stores the left ventricular segments for use by the Cardiac Catheterization procedure.

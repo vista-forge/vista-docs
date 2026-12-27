@@ -1,0 +1,98 @@
+Acronym or Term,Definition / Explanation
+277 Claim Status Messages (277STAT),"Electronic messages returned to the VAMC providing status information on a claim from the Financial Service Center (FSC) in Austin, Texas. These messages can originate at FSC, at the payer or at the clearinghouse."
+277 Request for additional information (277RFAI),"HIPAA Standard Electronic Transaction ASC X12 277, Health Care Claim Request for Additional Information The HIPAA adopted standard for requesting additional information for health care claims submitted. Payers utilize this transaction for requesting additional information or missing information from providers on previously submitted health care claims."
+835 Health Care Claim Payment / Advice (835),The HIPAA adopted standard for electronic remittance advice to report the processing of all claim types (including retail pharmacy). The term “835” represents the data set that is sent from health plans to healthcare providers and contains detailed information about the processing of the claim. This includes payment information and reduction or rejection reasons. All health plans are required to use the same explanation of benefit codes (adjustment reason codes) and adhere to very specific reporting requirements. The term “835” is used interchangeably with Electronic Remittance Advice (ERA) and Medicare Remittance Advice (MRA).
+837 Health Care Claim,"The HIPAA adopted standard for electronic submission of hospital, outpatient, and dental claims. The term “837” represents the data set that is sent from healthcare providers to insurance companies (payers). The 837 standard includes the data required for coordination of benefits and is used for primary and secondary payer claims submission. The term “837” is used interchangeably with electronic claim."
+ACC Claims,Automated Community Care Claims
+ASC X12,(Also known as ANSI ASC X12) – This is the official designation of the U.S. National Standards Body for the development and maintenance of Electronic Data Interchange (EDI) standards. The HIPAA transactions are based upon these standards.
+BC/BS,Blue Cross / Blue Shield
+CARC,Claims Adjustment Reason Codes
+CBOC,Community Based Outpatient Clinic
+CC,Community Care
+CCN,Community Care Network. Claims for CCN is data from Community Care Reimbursement System (CCRS).
+CCNN,Community Care Non-network. Claims for CCNN is data from Payer EDI.
+CCRS,Community Care Reimbursement System
+CHAMPVA,Civilian Health and Medical Program of the Department of Veterans Affairs
+Clearinghouse,"A company that provides batch and real-time transaction processing services and connectivity to payers or providers. Transactions include insurance eligibility verification, claims submission processing, electronic remittance processing and payment posting for electronic claims."
+CLIA,Clinical Laboratory Improvement Amendment
+CLON,Copy and Cancel
+CMOP,Centralized Mail Out Pharmacy
+COB,Coordination of Benefits
+CPAC,Consolidated Patient Account Center
+CPT,Current Procedural Terminology (
+CSA,See Claims Status Awaiting Resolution
+DC,Diagnosis Codes
+DME,Durable Medical Equipment
+eClaim,A claim that is submitted electronically from the VA.
+EDI,See Electronic Data Interchange
+EEOB,Electronic Explanation of Benefits
+EFT,Electronic Funds Transfer
+EGHP,Employer Group Health Plan
+eIV,Electronic Insurance Verification. It is also the Insurance buffer entry source name in the Insurance Buffer List to signal entry processing by Electronic Insurance Verification.
+Electronic Data Interchange (EDI),"EDI is the process of transacting business electronically. It includes submitting claims electronically (paperless claims processing), as well as electronic funds transfer and electronic inquiry for claim status and patient eligibility."
+Electronic Payer,A payer that has an electronic connection with the clearinghouse.
+EOB,An Explanation of Benefits (EOB) reports the disposition of an individual claim. Many EOBs may be contained within a single 835 ERA file.
+ePayer,Payer that accepts electronic claim from the clearinghouse pays electronically. See Payer.
+ERA,Electronic Remittance Advice (ERA)
+Facility Fed Tax ID #,This is the number that will be the default for all providers for the ID type at the facility if the payer does not have specific requirements.
+FHIR,Fast Healthcare Interoperability Resources
+Fiscal Intermediary,"A fiscal intermediary performs services on behalf of healthcare payers. These services include claim adjudication, reimbursement, and collections. Trailblazer is an example of a fiscal intermediary that acts on behalf of Medicare. Trailblazer receives claims from the VA in the form of an 837 file and then adjudicates the claims to create an MRA/EOB 835 file."
+Form Types,"The UB-04, CMS-1500 or J430D billing form on which services will be billed."
+FRT,Facility Revenue Technician
+FSC,The VA Financial Services Center in Austin. The Financial Service Center translates claims into an industry-standard format (HIPAA 837) and forwards claims to the clearinghouse. The FSC is the single point for the exchange of data between VistA and the clearinghouse.
+HCCH,Health Care Clearing House
+HCPCS,Healthcare Common Procedure Coding System
+HCS,Health Care System
+Healthcare Company,See Payer
+Health Insurance Portability and Accountability Act (HIPAA),"In 1996 Congress passed into law the Health Insurance Portability and Accountability Act (HIPAA). This Act is comprised of two major legislative actions: Health Insurance Reform and Administrative Simplification. The Administrative Simplification provisions of HIPAA direct the federal government to adopt national electronic standards for automated transfer of certain healthcare data between healthcare payers, plans, and providers. This will enable the entire healthcare industry to communicate electronic data using a single set of standards thus eliminating all non-standard formats currently in use. Once these standards are in place, a healthcare provider will be able to submit a standard transaction for eligibility, authorization, referrals, claims, or attachments containing the same standard data content to any health plan. This will ""simplify"" many clinical, billing, and other financial applications and reduce costs."
+HIPPS,Health Insurance Prospective Payment System
+HPID,Health Plan Identifier
+IB,Integrated Billing
+ICN,Internal Control Number
+IIU,"Interfacility Insurance Update. This term refers to the automated push of active, verified insurance information in real time from the VistA instance used to verify the account to other VistA instances where the Veteran has received care."
+Insurance Company,See Payer
+IV,Insurance Verification
+Legacy IDs,This term refers to those payer-provided or users’ own IDs (individual and organizational) which eventually be made obsolete using National Provider Identifiers.
+M&ROC,Medical and Regional Office Center
+MAC,Medicare Administrative Contractor
+MCCF,Medical Care Collections Fund
+MORC,Mobile Outreach Clinic
+MRA,Medicare Remittance Advice
+MRW,Management Worklist
+MSE,Message Storage Error
+NPI,"National Provider Identifier - A standard, unique health identifier for healthcare providers, both individuals and organizations."
+Non-VA Facility,Any facility that provides services to a VA patient and subsequently bills the VA for those services.
+Non-VA Provider,Any individual provider who provides services to a VA patient and subsequently bills the VA for these services.
+NUCC,National Uniform Claims Committee
+OB,State License Number
+OC,Outpatient Clinic (Independent)
+OEID,Other Entity Identifier
+OIT,Office of Information and Technology
+OPC,Outpatient Clinic
+Parent,The top facility in a hierarchical domain.
+Payer,"The insured’s insurance company. Other terms that are used to denote Payer include ePayer, insurance company, healthcare company, etc."
+Payer Code,A code used for enrollment that uniquely identifies the payer.
+Payer List,"List of payers that consist of the payer category, claim type, payer code, and payer name."
+PBT,Pending Batch Transmission
+PHARM,Pharmacy
+POA,Present on Admission
+Provider,Provider of healthcare services
+Provider ID,A provider ID can represent a facility or an individual Physician / Provider.
+RARC,Remittance Advice Remark Codes
+RFAI,Request for Additional Information
+RO-OC,Regional Office – Outpatient Clinic
+RUG,Resource Utilization Group
+RUR,Revenue Utilization Review
+SNF,Skilled Nursing Facility
+SSN,Social Security Number
+TAS,Transaction Applications Suite (TAS)
+Taxonomy Code,"The Health Care Provider Taxonomy code set is a collection of unique alphanumeric codes, ten characters in length. The code set is structured into three distinct ""Levels"" including Provider Type, Classification, and Area of Specialization. The Health Care Provider Taxonomy code set allows a single provider (individual, group, or institution) to identify their specialty category."
+TPJI,Third Party Joint Inquiry
+UPIN,Unique Provider Identification Number
+URL,Uniform Resource Locator
+VA,Department of Veterans Affairs
+VAMC,Veterans Affairs Medical Center
+VHA,Veterans Health Administration
+VIP,Veteran-Focused Integration Process
+VISN,Veterans Integrated Service Network
+VistA,Veterans Health Information System and Technology Architecture

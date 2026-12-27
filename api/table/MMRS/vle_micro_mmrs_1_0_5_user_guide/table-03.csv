@@ -1,0 +1,11 @@
+Heading,Description
+WARD,The patient was admitted or transferred into this Ward location.
+PATIENT,"The patient’s last name, followed by first name. An asterisk (*) before the patient’s name denotes that the patient was indicated for a nasal screen upon admission to the unit based on the site’s business rules."
+SSN,The last 4 digits of the patient’s social security number
+DATE ENTERED WARD,The date patient was admitted or transferred into the unit.
+ADT,"How the patient entered the unit, either by: admission or transfer into the unit."
+MAS MOVE TYPE,The type of Medical Administration Service (MAS) movement.
+NARES SCREEN 24H,This will be a Y (yes) if the patient received a nares screen within 24 hours of arriving on the unit. Only tests that follow the new MRSA lab standards will be captured. Note: The test names must be called MRSA SURVL NARES AGAR or MRSA SURVL NARES DNA.
+NARES RESULT 48H,"This will be POS (positive) if the patient’s nares screen or surveillance culture was positive within 48 hours of admission/transfer into the unit. Only tests that follow the new MRSA lab standards will be captured. Note: For nares screens, the test names must be called MRSA SURVL NARES AGAR or MRSA SURVL NARES DNA; for surveillance cultures the test names must be called MRSA SURVL OTHER AGAR or MRSA SURVL OTHER DNA."
+CULTURE RESULT 48H,This will be POS (positive) if the patient had a clinical culture and it was positive within 48 hours of admission/transfer-in to the unit. Only cultures that were reported using the new MRSA lab standards will be captured. Note: The site must report positives cultures using the Etiology STAPHYLOCOCCUS AUREUS METHICILLIN RESISTANT (MRSA).
+MRSA IN PAST YEAR,"The patient’s MRSA history going back one year prior to admission/transfer into the unit until the date/time of admission/transfer in. It will display a POS, if the patient ever had a positive nares screen, surveillance culture or clinical culture for MRSA in the past year. The program will determine a MRSA positive based on the parameter setup and national standards for laboratory reporting of MRSA."

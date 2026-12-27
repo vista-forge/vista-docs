@@ -1,0 +1,4 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,ITEM#,Description
+Acknowledgement Code,1,2,ID,R,,,0008,00018,Acknowledgement Code.
+Message Control ID,2,20,ST,R,,,,,This is the Rx Index. See definition section.
+Text Message,3,80,ST,O,,,,,Text Message - This field will contain the reject reason code and the free text rejection reason. If the message was accepted this field will be null.

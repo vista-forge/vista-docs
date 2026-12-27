@@ -1,0 +1,34 @@
+Error Level,Error Message,Reason
+MOCHA v2.1 – Backdoor Pharmacy Order Level Errors,,
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,One or more required patient parameters unavailable: Age
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,Invalid or Undefined Dose Route
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,Invalid or Undefined Dose Type
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,Invalid or Undefined Dose Rate
+Order Level,Max Daily Dose Check could not be performed for Drug:<DRUG NAME>,Invalid or Undefined Frequency
+Order Level,Max Daily Dose Check could not be performed for Drug:<DRUG NAME>,Frequency greater than order duration.
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,Free Text Dosage could not be evaluated
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,FDB dosing information is not available for this drug.
+Order Level,Dosing Checks could not be performed for Drug:<DRUG NAME> Reason(s) for TOPICAL route: No dosing information is available from the database.,"No dosing information found in database. If the medication route is not valid for the drug, but is not contraindicated, the message will display the route and the message that no dosing information is available from the database."
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,Free Text Infusion Rate could not be evaluated.
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,An unexpected error has occurred
+FDB v4.5 – Backdoor Pharmacy Order Level Errors,,
+Order Level,Dosing Checks could not be performed for Drug <DRUG NAME>,"<DRUG NAME> has a management or monitoring precaution for this patient. The use of antineoplastic drugs in neonates, infants, and pediatric patients (age <18 years) is protocol specific; please check the protocol for appropriate dosing of this agent."
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,"Reason(s) for <ROUTE> route: Screening supports the ordered drug. However, the combination of patient and order information does not result in a match."
+Order Level,Max Daily Dose Check could not be performed for Drug: <DRUG NAME>,Dose threshold screening was not performed. This chemo drug screening record is coded as a single dose per cycle.
+Order Level,Max Daily Dose Check could not be performed for Drug: <DRUG NAME>,Dose threshold screening was not performed.
+Order Level,Maximum Single Dose Check could not be performed for Drug:<DRUG NAME>,Weight is required
+Order Level,Max Daily Dose Check could not be performed for Drug:<DRUG NAME>,Weight is required
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,Weight is required
+Order Level,Maximum Single Dose Check could not be performed for Drug:<DRUG NAME>,Body surface area is required
+Order Level,Max Daily Dose Check could not be performed for Drug:<DRUG NAME>,Body surface area is required
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,Body surface area is required
+MOCHA v2.1 CPRS Order Level Error,,
+Order Level,"Maximum Single Dose Check could not be done for Drug: <Drug Name>, please complete a manual check for appropriate Dosing",N/A
+Order Level,"Max Daily Dose Check could not be done for Drug:<Drug Name>, please complete a manual check for appropriate Dosing",N/A
+Order Level,"Dosing Checks could not be done for Drug:<Drug:<Drug Name>, please complete a manual check for appropriate Dosing",N/A
+Order Level,Maximum Single Dose Check could not be done for Drug:<DRUG NAME>,No weight documented for patient.
+Order Level,Max Daily Dose Check could not be done for Drug:<DRUG NAME>,No weight documented for patient.
+Order Level,Dosing Checks could not be done for Drug:<DRUG NAME>,No weight documented for patient.
+Order Level,Maximum Single Dose Check could not be done for Drug:<DRUG NAME>,No weight and/or height documented for patient.
+Order Level,Max Daily Dose Check could not be done for Drug:<DRUG NAME>,No weight and/or height documented for patient.
+Order Level,Dosing Checks could not be done for Drug:<DRUG NAME>,No weight and/or height documented for patient.

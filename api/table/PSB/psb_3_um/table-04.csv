@@ -1,0 +1,15 @@
+col_1,col_2
+Use This Shortcut:,To Make This Occur:
+**Ctrl+O**,"Depending on the mode, accesses the Scan Patient Wristband dialog box or the Patient Select dialog box (Read-Only, Limited Access, and after an Unable to Scan event) to open a Patient Record."
+Ctrl+F,Display the Patient Record Flag report.
+F1,"Access context-sensitive, on-line help for a command selected in the Menu Bar or Right Click drop-down menu, or for a button, feature, or option that you have “focused” on the VDL."
+F2,Select Inpatient Order Mode
+F3,Select Clinic Order Mode
+F4,"Display details of the selected medication order on the VDL, from Inpatient Medications V. 5.0."
+F5,"Load active medication orders onto the VDL, and refresh the information in the Status and Last Action columns."
+F6,Display Special Instructions/Other Print Info.
+F7,Display Body Site History.
+F9,Display Cover Sheet Tab.
+F10,Display active medication orders under the Unit Dose Medication Tab.
+F11,Display active medication orders under the IVP/IVPB Medication Tab.
+F12,Display active medication orders under the IV Medication Tab.

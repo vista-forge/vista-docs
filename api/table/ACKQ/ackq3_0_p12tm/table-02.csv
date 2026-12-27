@@ -1,0 +1,31 @@
+col_1,col_2
+ACKI,array subscript value
+ACKQ,number of graphs
+ACKQ1IEN,first record internal number
+ACKQ2IEN,second record internal number
+ACKQA1,air initial threshold
+ACKQA1L,air initial masking level
+ACKQA1T,air initial tag value
+ACKQA2,air repeat threshold
+ACKQA2L,air repeat masking level
+ACKQA2T,air repeat tag value
+ACKQARR,"array name, passed by reference"
+ACKQB1,bone initial threshold
+ACKQB1L,bone initial masking level
+ACKQB1T,bone initial tag value
+ACKQB2,bone repeat threshold
+ACKQB2L,bone repeat masking level
+ACKQB2T,bone repeat tag value
+ACKQDAT,FileMan date
+ACKQER,error message
+ACKQER1,error message
+ACKQERR,error message
+ACKQFA,file exist flag
+ACKQFMD,FileMan date loop holder
+ACKQHSSN,hold SSN value
+ACKQIEN,record internal number
+ACKQN,subscript/counter
+ACKQSTNU,station number
+ACKQT,flag & dummy text holder
+ACKQUSNM,User name
+ACKQUSSR,User service

@@ -1,0 +1,4 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+name assembly order,19,ID,3,NS,,0,0,0444,,,,
+Distributed Copies (Code and Name of Recipients),23,XCN,3,NS,False,0,0,,,,,9.6.1.23

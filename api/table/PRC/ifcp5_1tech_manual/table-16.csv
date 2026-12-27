@@ -1,0 +1,45 @@
+Routine,Description,col_3
+PRCHE,,Edit Routines For Supply System
+PRCHE1,,IFCAP Edit Vendor File
+PRCHE1A,,IFCAP Edit Vendor File
+PRCHE2,,Remove 2237 From PO/Put In File 443
+PRCHEA,,Edit Routines For Supply System
+PRCHEA1,,More Edit Routines For Supply System
+PRCHEB,,Edit Routines For Supply System
+PRCHEC,,Edit For Supply System—Log Code Sheets
+PRCHEC1,,Supplemental Routines Called From PRCHEC
+PRCHEC2,,Supplemental Routines Called From PRCHES
+PRCHED,,Edit Routines For Supply System—Log Code Sheets
+PRCHED10,,IFCAP Segment Dl —(Partial’s)
+PRCHEF,,Edit Routines For Supply System
+PRCHEI,,Edit Routines For Isms Code Sheets
+PRCHES0,,ESIG Maintenance Routine
+PRCHES1,,ESIG Maintenance Routine
+PRCHES10,,ESIG Maintenance Routine
+PRCHES11,,ESIG Maintenance Routine
+PRCHES12,,ESIG Maintenance Routine
+PRCHES14,,ESIG Maintenance
+PRCHES2,,ESIG Maintenance
+PRCHES3,,ESIG Maintenance Routine
+PRCHES4,,ESIG Maintenance Routine
+PRCHES5,,ESIG Maintenance Routine
+PRCHES6,,ESIG Maintenance Routine
+PRCHES7,,ESIG Maintenance
+PRCHES8,,ESIG Maintenance
+PRCHES9,,ESIG Maintenance Routine
+PRCHESE,,Estimated Shipping Edit
+PRCHFCY,,Entry Action For Final Charge Yes Report
+PRCHFGRP,,Updating Of Food Group Field In File 441
+PRCHFPD,,New FPDS Report \<25k
+PRCHFPD1,,FPDS Report From Template W/0 FPDS Data
+PRCHFPD2,,Prompt Whether FPDS Data Is To Be Entered
+PRCHFPD3,,FPDS Input Transform From File 420.6
+PRCHFPDE,,Edit FPDS Data On PO After Signed By P.A.
+PRCHFPDS,,FPDS Screens For FY89
+PRCHFPDT,,FPDS screens for FY89
+PRCHFPNT,,Print Free Form 2138
+PRCHFPT0,,Continuation—Print Free Form 2138
+PRCHFPT1,,Continuation Of Print
+PRCHFPT2,,Continuation Of Print
+PRCHFPT3,,Continuation Of Print
+PRCHFPT4,,Continuation Of Print

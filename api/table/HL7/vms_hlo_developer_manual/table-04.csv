@@ -1,0 +1,15 @@
+STARTMSG^HLOPRS,Begin parsing the message. Parsing a message always starts with a call to this API. The message header fields are returned to the application.
+NEXTMSG^HLOPRS,Moves the parser to the next message within the batch. Applies only to batch messages.
+NEXTSEG^HLOPRS,"Moves the parser to the next segment within the individual message. Applies to parsing both individual messages and batch messages. The individual values are parsed out from the segment, and escape sequences are automatically replaced with the original characters."
+"APIs for Parsing HL7 Data Types from a Segment These APIs are always invoked after a call to NEXTSEG^HLOPRS to obtain data from the returned segment. The application specifies the field, component, subcomponent, and repetition.",
+,GET^HLOPRS
+,GETAD^HLOPRS2
+,GETCE^HLOPRS2
+,GETCNE^HLOPRS2
+,GETCWE^HLOPRS2
+,GETDT^HLOPRS2
+,GETHD^HLOPRS2
+,GETXPN^HLOPRS2
+Miscellaneous APIs,
+HLNEXT^HLOMSG,"Returns the segment as an array of lines. Example: SEGMENT(1), SEGMENT(2), etc. This is different from NEXTSEG^HLOPRS in that HLNEXT^HLOMSG does not parse the segment into its individual pieces. If using this API, it is totally up to the application to parse the data from the segment. There are no HLO APIs to assist. Applications are responsible for replacing escape sequences with the original characters. If the segment fits within a single node, the array returned will have only one subscript=1. Example: SEGMENT(1)"
+MSGID^HLOPRS,"Given the IEN of the message, in the HLO MESSAGES file (#778), this API returns the Control ID found in the message header."

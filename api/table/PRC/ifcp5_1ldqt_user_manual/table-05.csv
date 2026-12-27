@@ -1,0 +1,13 @@
+Column # & Heading,Data Presented / Explanation
+3,Qty
+4,UOP
+5,BOC
+6,Contract BOA
+7,Actual Unit Cost
+8,FSC
+9,Vendor Stock #
+10,Unit Con
+11,Total Cost
+12,NIF #
+"Note: The horizontal slider that affects the application screen as a whole (at the bottom of the screen) can be used to see the far right-hand side of the display if needed. If you need to see the entire Short Description column, however, your only choice may be to collapse several of the earlier columns, then expand the Short Description column (see 4.9.7 below). See the second example immediately below, which shows the Short Description column after expansion.",
+13,Short Description

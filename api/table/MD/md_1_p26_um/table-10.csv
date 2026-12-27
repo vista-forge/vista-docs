@@ -1,0 +1,23 @@
+Term,Description
+Interpreter,"Interpreter is a user role exported with USR*1*19 to support the Clinical Procedures Class. The role of the Interpreter is to interpret the results of a clinical procedure. Users who are authorized to interpret the results of a clinical procedure are sent a notification when an instrument report and/or images for a CP request are available for interpretation. Business rules are used to determine what actions an interpreter can perform on a document of a specified class, but the interpreter themselves are defined by the Consults application. These individuals are ‗clinical update users‘ for a given consult service."
+IRM,Information Resource Management.
+IRMS,Information Resource Management Service.
+JCAHO,Joint Commission on Accreditation of Healthcare Organizations.
+Kernel,"A set of software utilities. These utilities provide data processing support for the application packages developed within the VA. They are also tools used in configuring the local computer site to meet the particular needs of the hospital. The components of this operating system include MenuMan, TaskMan, Device Handler, Log-on/Security, and other specialized routines."
+Key,A level of access assigned to a Flowsheets user that determines which Flowsheets functions the user may perform. Refer to ―User Role‖ in this Glossary.
+LAYGO,An acronym for Learn As You Go. A technique used by VA FileMan to acquire new information as it goes about its normal procedure. It permits a user to add new data to a file.
+LPES/CPS,Legacy Product Enterprise Support/Clinical Product Support. Enterprise Product Support (formerly Enterprise VistA Support).
+log,A list that provides the time and description of events as they occur.
+M,Formerly known as MUMPS or the Massachusetts (General Hospital) Utility Multi- Programming System. This is the programming language used to write all VistA applications.
+MailMan,"An electronic mail, teleconferencing, and networking system."
+MAP,Mean Arterial Pressure.
+Menu,"A set of options or functions available to users for editing, formatting, generating reports, etc."
+Module,A component of a software application that covers a single topic or a small section of a broad topic.
+MUMPS,"Massachusetts General Hospital Utility Multi-Programming System. Obsolete; now known as ""M"" programming language."
+Namespace,A naming convention followed in the VA to identify various applications and to avoid duplication. It is used as a prefix for all routines and globals used by the application.
+Network Server Share,A machine that is located on the network where shared files are stored.
+Notebook,This term refers to a GUI screen containing several tabs or pages.
+NTE,Not To Exceed.
+OI,"Office of Information. Formerly known as Chief Information Office Field Office, Information Resource Management Field Office, and Information Systems Center."
+option,"A functionality that is invoked by the user. The information defined in the option is used to drive the menu system. Options are created, associated with others on menus, or given entry/exit actions."
+optional page,"One of two special types of flowsheet views which provides a way to track a specific condition (e.g., a pacemaker) on its own flowsheet view. An Optional Page can display only once in a given flowsheet. If an optional page is closed and then redisplayed, any data previously entered still displays."

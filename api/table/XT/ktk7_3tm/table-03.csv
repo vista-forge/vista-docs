@@ -1,0 +1,11 @@
+Field,X-ref ID,Description
+STATUS,#5,"This TRIGGER sets the DATE VERIFIED field. It is not fired for a status of Potential Duplicate, Unverified. If the status is changed from verified, the DATE VERIFIED field is deleted and will be reset if appropriate."
+,,
+STATUS,#6,"This TRIGGER sets the WHO VERIFIED field. It is not fired for a status of Potential Duplicate, Unverified. If the status is changed from verified, the WHO VERIFIED field is deleted and reset as appropriate. The conditional logic on this TRIGGER was modified using ^%GEDIT to prevent firing during a RE-INDEX."
+,,
+STATUS,#7,"This TRIGGER deletes the MERGE DIRECTION field when the status is being changed from ""Verified Duplicate"" to any other value. The conditional logic on this TRIGGER was modified using ^%GEDIT to prevent firing during a RE-INDEX."
+,,
+STATUS,#8,"This TRIGGER sets the MERGE STATUS field to 0=NOT READY when the status is set to ""Verified Duplicate"". The MERGE STATUS field is deleted when the status is changed from ""Verified Duplicate"" to any other value. The conditional logic on this TRIGGER was modified using ^%GEDIT to prevent firing during a RE-INDEX."
+,,
+STATUS,#9,"This TRIGGER sets the DATE RESOLVED field when the status is set to ""Verified, Not A Duplicate"". The DATE RESOLVED field is deleted when the status is changed to any other value."
+,,

@@ -1,0 +1,12 @@
+Code,Description
+200,There is an error in one of the variables passed.
+202,Missing or invalid input parameter.
+301,Flags passed are unknown or incorrect.
+401,The specified file or subfile does not exist.
+403,The file lacks a Header Node.
+404,The file Header Node lacks a file \#.
+501,The field name or number does not exist.
+505,The field name passed is ambiguous.
+510,The data type for the specified field cannot be determined.
+520,An incorrect kind of field is being processed.
+537,Field has a corrupted pointer definition.

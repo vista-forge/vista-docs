@@ -1,0 +1,13 @@
+Term,Definition
+Category,Provides a common level to group associated procedures. Multiple procedures can be defined for each category.
+Cost Center,Reveals which service is using the specified DSS Unit. Cost centers are defined in the Fiscal Service cost manuals.
+DSS Unit,"Defines the lowest level segment used for tracking hospital resources. These units can be a small work unit within a service, or a large division within a service. Management at each facility is responsible for tailoring the DSS Units to fit its resource/cost reporting needs."
+DSS Unit Number,Four- to seven-character Department Cost Manager (DCM) department code. MCAO will be providing guidance to VAMCs regarding what they should enter.
+Event Capture,Software designed to provide management tools necessary to track procedures not tracked by other VistA software.
+Event Code Screen,"Unique combination of location, DSS Unit, category and procedure that defines patient procedures."
+FileMan,"This system implements the VistA database engine and is the basis for several patient safety controls, as well as fiscal integrity controls. It implements security, confidentiality, and privacy controls, and is a critical component in meeting the requirements of Enterprise Architecture."
+Kernel,"This system implements security, confidentiality, and privacy controls for VistA, including user authentication algorithms. It provides many tools for the safe construction of local software, and it implements many national control files, to include, but not limited to, New Person, Institution, State, etc. This system is a critical component in meeting the requirements of Enterprise Architecture."
+Location,Facility or division name as it appears in the INSTITUTION file (#4).
+Procedure,"A specific function performed on, or service provided to, a patient."
+Provider,The person performing the procedure.
+Remote Procedure Call (RPC),"This system supports client and/or server messaging used by CPRS, Bar Code Medication Administration (BCMA), and others, to access the MUMPS database through APIs. It provides a development kit for local development, and it implements security, confidentiality, and privacy controls. This system is a critical component in meeting the requirements of Enterprise Architecture."

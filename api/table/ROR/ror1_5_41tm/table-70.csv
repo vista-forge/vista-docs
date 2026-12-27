@@ -1,0 +1,12 @@
+Definition:,This field contains the…
+Inpatient:,Disposition Code of the patient at time of discharge
+Outpatient:,N/A
+Tables:,Value
+1,REGULAR
+2,NBC OR WHILE ASIH
+3,EXPIRATION 6 MONTH LIMIT
+4,IRREGULAR
+5,TRANSFER
+6,DEATH WITH AUTOPSY
+7,DEATH WITHOUT AUTOPSY
+Example:,4

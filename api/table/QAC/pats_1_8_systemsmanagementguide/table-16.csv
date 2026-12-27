@@ -1,0 +1,10 @@
+**Function**,**Description**
+Abbr_issue_text,Returns the first 80 characters of the issue_text field from the report_of_contact table.
+Calculate_roc_overdue,"Returns the date a ROC will become overdue, based on the date_of_contact for the ROC, and the number of days to process a ROC from the National PATS Parameter table."
+**Function**,**Description**
+Calendar_to_fiscal_year,Takes an incoming date and returns the fiscal year for that date as an integer.
+Displayable_name,"Takes the standard name parts (last, first, etc.) and depending on other input variables, returns a displayable name truncated to a requested length, in several formats."
+Displayable_time_zone,"Takes a timestamp as input and calculates the time zone for display (i.e., EDT, EST)."
+New_roc_number,"Takes a station number and date of contact, and returns the next available ROC number for that station and fiscal year."
+Return_id_table,"Takes a string containing a comma delimited list of integers, and returns an array."
+Standard_name,"Takes a name input by a user, puts it in upper case and removes punctuation and spaces to assist in searches by name."

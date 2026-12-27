@@ -1,0 +1,25 @@
+Date,Revision,Description,Author
+04/2021,Patch 668,"Corrected the “File Number Space”. The range does not change. Clarified routine descriptions. Removed components related to SSVI: routines (IBCNV*), files (#366, 366.1, 366.2) mail group (IB SSVI), option, and “SSVI” from the glossary. Option names -fixed typos. Changed option “Payer Edit (Activate/Inactivate)” to “Payer Edit”. Updated Appendix A. Removed domain name, IP address, and IP port # from Appendix C.",MCCF EDI TAS eInsurance
+11/2020,Patch 664,Updated the functional description area of the Introduction section to include EICD. Removed reference to the AUDIT file (found in global ^DIA) from the IMPLEMENTATION AND MAINTENANCE section as it belongs in the IB technical manual instead of this one. Updated the Namespace area within the TECHNICAL NOTES section. Added the new IBCNE EIV PAYER DOD REPORT. Added a routine (IBCNERPM),MCCF EDI TAS eInsurance
+04/2020,Patch 659,Updated Message for unresponsive “IIV EC” HL7 logical link to Appendix A.,MCCF EDI TAS eInsurance
+12/2019,Patch 652,No change required,MCCF EDI TAS eInsurance
+10/2019,Patch 631,Added a Routine (IBCNERTU) Added a new file [#355.36] CREATION TO PROCESSING TRACKING,MCCF EDI TAS eInsurance
+03/2019,Patch 602,Add automatic purge text in the Estimated Global Growth section that was missed with IB*2*595. Minor edits made at the request of the eInsurance eBusiness team.,MCCF EDI TAS eInsurance
+01/2019,Patch 621,Add Routine Add Protocols,MCCF EDI TAS eInsurance
+06/2018,Patch 595,Update the Purging section Add mailman msg from nightly job to Appendix A Add “Group Number” to column header in test grid in Appendix F,MCCF EDI TAS eInsurance
+03/2018,Patch 601,Add new program sub-namespace Add new routines Update File list Update Input Templates Add Protocol Update appendix F with new routine,MCCF EDI TAS eInsurance
+11/2017,Patch 582,"Only added this patch number to the cover page to track that it was eIV related; however, the patch did not require updates to the contents of this document.",MCCF EDI TAS eInsurance
+11/2017,Patch 593,Updated contents a result of IB*2*593.,MCCF EDI TAS eInsurance
+08/2016,Patch 549,Updated,REDACTED / REDACTED
+02/2016,"Patch 525, 528",Updated,Harris Team
+05/22/2014,Patch 506,Updated,FirstView Team
+08/26/2013,Patch 497,Updated,FirstView Team
+08/01/2011,Patch 438,Updated,REDACTED / REDACTED
+11/2010,Patch 444,No change required,N/A
+05/18/2010,Patch 416,Updated,REDACTED
+01/17/2006,Patch 300,Updated,REDACTED
+07/07/2005,Patch 300,Updated,REDACTED
+02/08/2005,Patch 271,Updated,REDACTED
+02/2004,Patch 252,No change required,N/A
+09/2003,Patch 246,No change required,N/A
+09/18/2003,Patch 184,Initial Version,REDACTED

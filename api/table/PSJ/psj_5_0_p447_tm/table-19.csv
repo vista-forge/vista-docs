@@ -1,0 +1,19 @@
+**Package**,**Minimum Version Needed**
+Adverse Reaction Tracking (ART),4.0
+BCMA,3.0
+Computerized Patient Record System (CPRS),3.0
+Controlled Substance,3.0
+Drug Accountability,3.0
+VA FileMan,22.0
+HL7,2.4
+Inpatient Medications (IP),5.0
+Kernel,8.0
+MailMan,7.1
+Master Patient Index/Patient Demographics (MPI/PD),1.0
+National Drug File (NDF),4.0
+Nursing Service,4.0
+Order Entry/Results Reporting (OERR),3.0
+Registration,5.3
+Pharmacy Data Management (PDM),1.0
+Remote Procedure Call (RPC) Broker,1.1
+Scheduling,5.3

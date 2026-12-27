@@ -1,0 +1,25 @@
+OPERATING ROOM,START TIME,END TIME,TOTAL TIME,col_5
+,,"** MAR 7, 1999 **",,
+OR3 OR4 OR5,07:00,** INACTIVE ** ** INACTIVE ** 17:00,10 hrs,
+,,"** MAR 8, 1999 **",,
+OR1,07:00,15:30,8 hrs and 30,mins
+OR2 OR3 OR4 OR5,07:00 07:00,15:30 ** INACTIVE ** ** INACTIVE ** 17:00,8 hrs and 30 10 hrs,mins
+,,"** MAR 9, 1999 **",,
+OR1,07:00,15:30,8 hrs and 30,mins
+OR2,07:00,15:30,8 hrs and 30,mins
+OR3 OR4 OR5,07:00 07:00,15:30 ** INACTIVE ** 17:00,8 hrs and 30 10 hrs,mins
+,,"** MAR 10, 1999 **",,
+OR1,07:00,15:30,8 hrs and 30,mins
+OR2,07:00,15:30,8 hrs and 30,mins
+OR3,07:00,15:30,8 hrs and 30,mins
+OR4 OR5,07:00 07:00,13:30 17:00,6 hrs and 30 10 hrs,mins
+,,"** MAR 11, 1999 **",,
+OR1,07:00,15:30,8 hrs and 30,mins
+OR2,07:00,15:30,8 hrs and 30,mins
+OR3,07:00,15:30,8 hrs and 30,mins
+OR4 OR5,07:00 07:00,13:30 17:00,6 hrs and 30 10 hrs,mins
+,,"** MAR 12, 1999 **",,
+OR1,07:00,15:30,8 hrs and 30,mins
+OR2,07:00,15:30,8 hrs and 30,mins
+OR3,07:00,15:30,8 hrs and 30,mins
+OR4 OR5,07:00 07:00,13:30 17:00,6 hrs and 30 10 hrs,mins

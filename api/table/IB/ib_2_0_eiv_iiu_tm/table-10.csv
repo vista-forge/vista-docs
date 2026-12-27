@@ -1,0 +1,19 @@
+IA #,Between IB and,Related to,FORUM Status
+950,INCOME VERIFICATION MATCH,"Direct global read and w/Fileman to fields at ^DPT(D0,.31), Write with Fileman to fields at ^DPT(D0,.312,D1)",Active
+1519,KERNEL,Use of XUTMDEVQ,Active
+2780,PATIENT DATA EXCHANGE,"Both R/W w/Fileman to fields at ^DPT(D0,.31), ^DPT(D0,.312,D1)",Active
+2782,MENTAL HEALTH,"Direct Global Read and w/Fileman to fields at ^DPT(D0,.312,D1)",Active
+3302,ENROLLMENT APPLICATION SYSTEM and INSURANCE CAPTURE BUFFER,$$BUFF^IBCNBES1,Active
+4238,REGISTRATION,$$MFE^VAFHLMFE,Active
+4239,REGISTRATION,$$MFI^VAFHLMFI,Active
+4240,PCE – PATIENT CARE ENCOUNTER,^AUPNVSIT direct references VISIT FILE,Active
+4242,REGISTRATION,^DG(43 direct access MAS PARAMETERS FILE (#43),Active
+4243,REGISTRATION,^DGPR(408.13 direct reference INCOME PERSON File (#403.13),Active
+4244,REGISTRATION,^DGPR(408.12 direct reference PATIENT RELATION File(#408.12),Active
+4785,REGISTRATION,Direct Global Read and w/Fileman to all fields stored at ^IBA(#355.33),Active
+419,REGISTRATION,"^DGPM(D0,0)",Active
+263,HL7,EN^VAFHLPID,Active
+2120,KERNAL,KCHK^XUSRB,Active
+5293,INSURANCE CAPTURE BUFFER and ADVANCED PROSTHETICS ACQ TOOL,"Read w/FileMan to fields at ^IBA(355.3,D0,0) and ^IBA(355.3,D0,6) FileMan read/write to fields at ^IBA(355.3,D0,11,D1,0)",Active
+5294,INSURANCE CAPTURE BUFFER,"FileMan read / write to fields at: ^IBA(355.33,D0,0) ^IBA(355.33,D0,20) ^IBA(355.33,D0,21) ^IBA(355.33,D0,40) ^IBA(355.33,D0,60) ^IBA(355.33,D0,61) ^IBA(355.33,D0,62) ^IBA(355.33,D0,90) ^IBA(355.33,D0,91) C cross reference (Patient) AEST cross reference (Status)",Active
+5304,INSURANCE CAPTURE BUFFER and ADVANCED PROSTHETICS ACQ TOOL,"Fileman read / write to fields at ^DPT(D0,.31) Read w/FileMan to fields at ^DPT(D0,.312,D1,0) ^DPT(D0,.312,D1,1) ^DPT(D0,.312,D1,2) ^DPT(D0,.312,D1,3) ^DPT(D0,.312,D1,4) ^DPT(D0,.312,D1,5) ^DPT(D0,.312,D1,7) ^DPT(D0,.312,D1,13,D2,0) ^DPT(D0,.312,D1,13,D2,1)",Active

@@ -1,0 +1,17 @@
+MSG,Required,Pass-by-Reference,Contains the original message. Its obtained by calling $$STARTMSG^HLOPRS.
+PARMS Allowed subscripts:,Required,Pass-by-Reference,Contains various parameters that may be set to configure the application acknowledgment message.
+,"""ACK CODE""",Required,"The value to return in MSA-1. Possible values are “AA”, “AE”, or “AR”."
+"""ERROR MESSAGE""",Optional,"An optional error message to return in MSA-3, should be used only if the return code is AE or AR.",
+"""ACCEPT ACK RESPONSE""",Optional,The <tag^routine> to call in response to a commit acknowledgment.,
+"""ACCEPT ACK TYPE""",Optional,Indicates whether or not to request a commit acknowledgment. Possible values are “AL” or “NE”. Defaults to “AL”.,
+"""CONTINUATION POINTER""",Optional,Indicates a fragmented message.,
+"""COUNTRY""",Optional,The three-character country code,
+"""EVENT""",Optional,The three-character event type which defaults to the event code of the original message.,
+"""ENCODING CHARACTERS""",Optional,"The four HL7 encoding characters which defaults to ""^~\&"".",
+"""FAILURE RESPONSE""",Optional,The <tag>^<routine> that the sending application routine should execute if the transmission of the message fails.,
+"""FIELD SEPARATOR""",Optional,"Field separator which defaults to ""|"".",
+"""MESSAGE TYPE""",Optional,"If not defined, ACK is used.",
+"""MESSAGE STRUCTURE CODE""",Optional,An optional code for the MSH-9 field.,
+"""QUEUE""",Optional,"An application can name its own private queue (a string under 20 characters, it should be namespaced). The default is the name of the queue of the original message",
+"“SECURITY""",Optional,"Security information to include in the header segment, SEQ-8.",
+"""VERSION""",Optional,The HL7 Version ID which defaults to 2.4.,

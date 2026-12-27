@@ -1,0 +1,10 @@
+col_1,col_2,"Patient Inquiry display. 6th value (e.g., 15388544) – Background color 7th value (e.g., 15388544) – Text color 8th value (e.g., ORWPT PTINQ) – RPC Name"
+DefaultTemplate,"547;VA(200,|full list","The input template selected by the user. In this example, the template belongs to user 547 in the NEW PERSON file (#200). The template name is ―full list‖."
+GRAPH OPTIONS VISIBLE,0 or 1,"1 means the ―Values‖, ―Time Scale‖, ―3D‖ and ―Allow Zoom‖ checkboxes are visible. 0 means they are hidden. This parameter is set from the Vitals Lite GUI."
+GRAPHCOLOR,16777215,The code for the background color for the data graph. There are too many colors to list.
+GRAPHOPTIONS,ON or OFF,"The ―Show/Hide Graph Option‖ controls a panel that contains the ―Values‖, ―3D‖, ―Allow Zoom‖ and ―Time Scale‖ checkboxes. ON means the panel will be displayed to the user. OFF means it will be hidden from view. Same as the GRAPH OPTIONS VISIBLE parameter but is set from the Vitals Standalone GUI."
+GRAPHOPTIONS-1,ON or OFF,ON means the ―Values‖ checkbox has a checkmark. OFF means it is blank.
+GRAPHOPTIONS-2,ON or OFF,ON means the ―3D‖ checkbox has a checkmark. OFF means it is blank.
+GRAPHOPTIONS-3,ON or OFF,ON means the ―Allow Zoom‖ checkbox has a checkmark. OFF means it is blank.
+GRAPHOPTIONS-4,ON or OFF,ON means the ―Time Scale‖ checkbox has a checkmark. OFF means it is blank.
+GRAPH_INDEX,0,A number to indicate the vital type(s) that appear on the data graph. – Temperature – Pulse – Respiration

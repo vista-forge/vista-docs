@@ -1,0 +1,10 @@
+col_1,col_2
+**Display/Print Menu**,
+23,Display/Print Patient 2319
+TI,Transaction Inquiry
+IP,Print All Prosthetic Items
+BI,Print Prosthetic Billings for MAS
+IH,Item History
+SE,Search for Recall by Lot/Serial Number
+SI,Site Parameter Inquiry
+VI,Vendor Inquiry

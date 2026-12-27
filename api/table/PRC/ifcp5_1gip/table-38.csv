@@ -1,0 +1,13 @@
+col_1,S
+Term,Definition / Discussion
+SF-18,Request for Quotation.
+SF-30,Amendment of Solicitation/Modiﬁcation of Contract.
+Short Description,"A phrase which describes the item in the Item Master ﬁle. It is restricted to 3 to 60 characters and consists of what the item is, the kind of item, and the size of item (e.g., GLOVE-SURGICAL MEDIUM)."
+Site Parameters,"Information (such as Station Number, Cashier’s address, printer location, etc.) that is unique to your station. All of IFCAP uses a single Site Parameter ﬁle."
+Sort Group,An identiﬁer a Control Point can assign to a project or group of like requests. It is used to generate a report that will tell the cost of requests.
+Sort Order,The order in which the budget categories will appear on the budget distribution reports.
+Special Remarks,A ﬁeld on the Control Point Request that allows the CP Clerk to enter information of use to the Purchasing Agent or vendor. This ﬁeld can be printed on the Purchase Order.
+Stacked Documents,"The purchase orders, receiving reports, and 1358s which are sent electronically to Fiscal and stored in a ﬁle for printing at a later time rather than being printed immediately."
+Standard Items,Items in the inventory which are routinely used and tracked. Items that do not meet the criteria of being On-Demand.
+Status of Funds,Fiscal’s on-line status report of the monies available to a Control Point. FMS updates this information automatically.
+Sub-control Point,"A user deﬁned assignment of all or part of a ceiling transaction to a speciﬁc category (sub-control point) within a Control Point, Transactions can then be posted against this sub-control point and a report can be generated to track use of speciﬁed funding within the overall control point.."

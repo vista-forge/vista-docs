@@ -1,0 +1,20 @@
+Func-,Menu,Menu_1,Type,Control Function,Warn-,Over-,col_8
+tional,Option,Option,of,Brief Description,ing,ride,Valid-
+Area,Name,Abbrev,Control,(see User Manual for details),Mess?,Capab?,ation
+Donor,[LRBLDLG],D-DR,Process control,Limits entry of pt. restrictions for auto units to pts in Patient File,Yes,No,
+Donor,[LRBLDLG],D-DR,Decision support,Checks age of donor to see if outside limits,Yes,Yes,
+Donor,[LRBLDLG],D-DR,Decision support,Checks for duplicate donors,Yes,Yes,
+Donor,[LRBLDUC],D-DU- DC,Process control,Compares recheck info to original processing results,Yes,Yes,
+Donor,[LRBLDUC],D-DU- DC,Process control,Prevents same tech from entering both original & recheck results,Yes,Limited,
+Donor,[LRBLDAT],D-DU- DT,Decision support,Checks current results against donor's historical record,Yes,Yes,
+Donor,[LRBLDT],D-DU- LA,Process control,"Controls the specific tests included, i.e. ALT and HIV Ag, based on entries in File 69.9 (LABORATORY SITE)",No,No,
+Donor,[LRBLDT],D-DU- LA,Process control,Generates bulletin if positive results entered after component released,Yes,No,
+Donor,[LRBLDT],D-DU- LA,Process control,Prevents editing of results after components are released,Yes,Limited,
+Donor,[LRBLDT],D-DU- LA,Decision support,Adds units needing repeat testing to worklist,Yes,Yes,
+Donor,[LRBLDRR],D-DU-LR,Process control,Checks current ABO/Rh results against historical record,Yes,Limited,
+Donor,[LRBLDRR],D-DU-LR,Process control,Generates bulletin if unit released with ABO discrep.,Yes,No,
+Donor,[LRBLDRR],D-DU-LR,Process control,"Displays required transfusion transmitted testing for review based on entries in File 69.9, i.e. for ALT and HIV Antigen",No,No,
+Donor,[LRBLDRR],D-DU-LR,Process control,Prevents release of homologous units with positive disease marker testing,Yes,Limited,
+Donor,[LRBLDRR],D-DU-LR,Process control,Enters units into inventory if 'released',No,No,
+Donor,[LRBLDRR],D-DU-LR,Process control,Verifies accuracy of labeling via bar code reader,Yes,No,
+Donor,[LRBLDRR],D-DU-LR,Process control,Prevents same tech doing both labeling & verifying if manual,Yes,No,

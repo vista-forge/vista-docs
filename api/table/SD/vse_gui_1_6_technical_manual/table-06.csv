@@ -1,0 +1,51 @@
+Acronym/Term,Description
+ANSI,American National Standards Institute
+APPT,Appointment
+Archiving,The storing of historical or little used data off-line (often on tape)
+ASCII,American Standard Code for Information Interchange
+Banner,A line of text with a user’s name and domain
+Browser,An interactive application that displays American Standard Code for Information Interchange (ASCII) text on a terminal that supports a scroll region; text can be in the form of a word-processing field or sequential local or global array and the user is allowed to navigate freely within the document
+Callable Entry Points,Places in a routine that can be called from an application program
+CID,Clinically Indicated Date
+CIT,Component Integration Testing
+Cross-reference,An indexing method whereby files can include pre-sorted lists of entries as part of the stored database; cross-references (x-refs) facilitate look-up and reporting
+CS,Clinical Scheduling
+Default Facility,A user selects a facility identification to work with patients registered to that facility
+Dev,Developer
+Entry Point,Entry point within a routine that is referenced by a “DO” or “GOTO” command from a routine internal to a package
+EWL,Electronic Wait List
+File,A set of related records or entries treated as a single unit
+FileMan,The database management system for VistA
+GB,Gigabyte
+Global,"In Massachusetts General Hospital Utility Multi-Programming System (MUMPS), global refers to a variable stored on disk (global variable) or the array to which the global variable may belong (global array)"
+GUI,Graphical User Interface
+INDEX (%INDEX),A Kernel utility used to verify routines and other MUMPS code associated with a package; checking is done according to current American National Standards Institute (ANSI) MUMPS standards and VistA programming standards – this tool can be invoked through an option or from direct mode (\>D^%INDEX)
+Init,Initialization of an application package; the initialization step in the installation process builds files from a set of routines (the init routines)
+IEN,Internal Entry Number: The number used to identify an entry within a file; every record has a unique IEN
+IOC,Initial Operating Capability
+IP,Internet Protocol
+Kernel,"The set of MUMPS software utilities that function as an intermediary between the host operating system and application packages, such as Laboratory and Pharmacy; Kernel provides a standard and consistent user and programmer interface between application packages and the underlying MUMPS implementation – these utilities provide the foundation for VistA"
+KIDS,Kernel Installation and Distribution System
+Menu,"A list of choices for computing activity; a menu is a type of option designed to identify a series of items (other options) for presentation to the user for selection – when displayed, menu options are preceded by the word “select” and followed by the word “option” (as in: select Menu Management option, the menu’s select prompt)"
+MS,Microsoft
+MUMPS,Massachusetts General Hospital Utility Multi-Programming System
+Namespace,A unique set of two to four alpha characters that are assigned by the database administrator to a software application
+Option,"An entry in the Option file; as an item on a menu, an option provides an opportunity for users to select it, thereby invoking the associated computing activity – options may also be scheduled to run in the background, non-interactively, by TaskMan"
+PIMS,Patient Information Management System
+Queuing,Requesting that a job be processed at a later time within the current session
+RAM,random access memory
+RPC,Remote Procedure Call: An entry in the REMOTE PROCEDURE file that points to specific M code to execute when called by an external Windows application
+Routine,"A program or sequence of instructions called by a program that may have some general or frequent use; MUMPS routines are groups of program lines that are saved, loaded, and called as a single unit via a specific name"
+SAC,Standards and Conventions
+SQA,Software Quality Assurance
+SSN,Social Security Number
+TW,Technical Writer
+UCI,User Class Identification: A computing area
+Up-Hat (^),"A circumflex, also known as a “hat” (or “caret”) that is used as a piece delimiter in a global; the up-hat is denoted as “^” and is typed by pressing Shift + 6 on the keyboard"
+Utility,A callable routine line tag or function; a universal routine usable by anyone
+VA,Department of Veterans Affairs
+Variable,"A character or group of characters that refers to a value. MUMPS recognizes three types of variables: local variables, global variables and special variables. Local variables exist in a partition of the main memory and disappear at sign off. A global variable is stored on disk, potentially available to any user, and usually exist as parts of global arrays. Special variables are defined by MUMPS and are used within the symbol table."
+VistA,Veterans Health Information System and Technology Architecture
+VSE,VistA Scheduling Enhancements
+WYSIWYG,What You See is What You Get
+X-refs,Cross-references

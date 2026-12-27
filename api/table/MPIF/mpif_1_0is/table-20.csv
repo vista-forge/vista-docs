@@ -1,0 +1,22 @@
+SEQ,LEN,DT,OPT,RP#,TBL,Item,Element Name,VistA Description
+1,2,IS,O,Y,0223,00755,Living Dependency,Passed but not used by MPI.
+2,2,IS,O,,0220,00742,Living Arrangement,Passed but not used by MPI.
+3,250,XON,O,Y,,00756,Patient Primary Facility,Coordinating Master of Record
+4,250,XCN,B,Y,,00757,Patient Primary Care Provider Name & ID No.,Passed but not used by MPI.
+5,2,IS,O,,0231,00745,Student Indicator,Passed but not used by MPI.
+6,2,IS,O,,0295,00753,Handicap,Passed but not used by MPI.
+7,2,IS,O,,0315,00759,Living Will Code,Passed but not used by MPI.
+8,2,IS,O,,0316,00760,Organ Donor Code,Passed but not used by MPI.
+9,1,ID,O,,,00761,Separate Bill,Passed but not used by MPI.
+10,250,CX,O,Y,,00762,Duplicate Patient,Passed but not used by MPI.
+11,250,CE,O,,0215,00743,Publicity Code,Passed but not used by MPI.
+12,1,ID,O,,,00744,Protection Indicator,Passed but not used by MPI.
+13,8,DT,O,,,01566,Protection Indicator Effective Date,Passed but not used by MPI.
+14,250,XON,O,Y,,01567,Place of Worship,Passed but not used by MPI.
+15,250,CE,O,Y,0435,01548,Advance Directive Code,Passed but not used by MPI.
+16,1,IS,O,,0441,01569,Immunization Registry Status,Passed but not used by MPI.
+17,8,DT,O,,,01570,Immunization Registry Status Effective Date,Passed but not used by MPI.
+18,8,DT,O,,,01571,Publicity Code Effective Date,Passed but not used by MPI.
+19,5,IS,O,,0140,01572,Military Branch,Passed but not used by MPI.
+20,2,IS,O,,0141,00486,Military Rank/Grade,Passed but not used by MPI.
+21,3,IS,O,,0142,00487,Military Status,Passed but not used by MPI.

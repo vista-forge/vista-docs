@@ -1,0 +1,14 @@
+Sequence,Subscript,Description/Comment
+0,“SEGMENT TYPE”,“BHS”
+1,“FIELD SEPARATOR”,The field separator
+2,“COMPONENT SEPARATOR” “SUBCOMPONENT SEPARATOR” “REPETITION SEPARATOR” “ESCAPE CHARACTER”,The message delimiters
+3,“SENDING APPLICATION”,The name of the sending application
+4 See Note,"“SENDING FACILITY”,1 “SENDING FACILITY”,2 “SENDING FACILITY”,3",First Component Second Component Third Component
+5,“RECEIVING APPLICATION”,The name of the receiving application
+6 See Note,"“RECEIVING FACILITY”,1 HEAD “RECEIVING FACILITY”,2 “RECEIVING FACILITY”,3",First Component Second Component Third Component
+SEQ-7,“DT/TM OF MESSAGE”,Converted to FileMan Format
+SEQ-8,“SECURITY”,Specific to the application
+SEQ-9,"“BATCH NAME/ID/TYPE” These fields are not defined by the standard within the BHS segment, but they are needed and are encoded in BHS-9 by the VistA HLO software: “PROCESSING ID” “ACCEPT ACK TYPE” “APP ACK TYPE”",
+SEQ-10,“BATCH COMMENT”,
+SEQ-11,“BATCH CONTROL ID”,A unique ID for the message
+SEQ-12,“REFERENCE BATCH CONTROL ID”,"If this batch message contains application acknowledgments from another batch, this will be the BATCH CONROL ID of the original batch."

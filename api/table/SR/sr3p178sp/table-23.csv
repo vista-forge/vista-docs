@@ -1,0 +1,13 @@
+col_1,col_2,col_3
+**Data**,**Segment/Sequence \#**,**V*IST*A Mapping**
+**Observation Results:**,,
+Non-OR Occurrence Category,OBX-5,Surgery field: OCCURRENCE CATEGORY (#5 of Subfile \#130.0126)
+Treatment Instituted to the Non-OR Occurrence,OBX-5,Surgery field: TREATMENT INSTITUTED (#3 of Subfile \#130.0126)
+Outcome to date of the Non-OR Occurrence,OBX-5,Surgery field: OUTCOME TO DATE (#1 of Subfile \#130.0126)
+Occurrence not related to the Surgery,OBR-4,Surgery field: NON­OPERATIVE OCCURRENCE (#.01 of Subfile \#130.053)
+Date that the Non-Operative Occurrence was Noted,OBX-5,Surgery field: DATE OCCURRENCE NOTED (#2 of Subfile \#130.053)
+Non-Operative Occurrence Category,OBX-5,Surgery field: OCCURRENCE CATEGORY (#5 of Subfile \#130.053)
+Treatment Instituted to the Non-Operative Occurrence,OBX-5,Surgery field: TREATMENT INSTITUTED (#3 of Subfile \#130.053)
+Outcome to date of the Non-Operative Occurrence,OBX-5,Surgery field: OUTCOME TO DATE (#1 of Subfile \#130.053)
+Intraoperative Occurrence,OBR-4,Surgery field: INTRAOPERATIVE OCCURRENCES (#.01 of Subfile \#130.13)
+Intraoperative Occurrence Category,OBX-5,Surgery field: OCCURRENCE CATEGORY (#3 of Subfile \#130.13)

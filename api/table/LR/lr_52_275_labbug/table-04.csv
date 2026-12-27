@@ -1,0 +1,11 @@
+STEP,ACTION,EXPECTED RESULT,OUTCOME,COMMENTS
+11,Enter “1” at the prompt Note: the input must reflect the 5th specimen received during setup.,Select UNIT:,,
+12,Enter “??” at the prompt,PMD001 A NEG mm/dd/yy PMD002 A NEG mm/dd/yy PMD003 A NEG mm/dd/yy PMD004 A NEG mm/dd/yy PMD005 A NEG mm/dd/yy PMD006 A NEG mm/dd/yy Note: mm/dd/yy represents the expiration date of the unit,,
+13,Enter “PMD001” at the prompt,"UNIT OK for DOE,JOHN 111-11-1111 ? YES//",,
+14,Enter <CR> at the prompt,Select UNIT:,,
+15,Enter <CR> at the prompt,Blood component for unit selection:,,
+16,Enter <CR> at the prompt,Select Patient Name:,,
+17,Enter <CR> at the prompt,CR Blood component requests CT Unit CAUTION tag labels US Select units for patients XM Enter crossmatch results Select Request/select/xmatch blood components Option:,,
+18,Select US [Select units for patients],"Selection of units for a patient REGION 7 ISC,TX (DEMO) Accession Area: BLOOD BANK To use BAR CODE READER Pass reader wand over a GROUP-TYPE (ABO/Rh) label => Note: division is site specific.",,
+19,Enter <CR> at the prompt,Select only unassigned/uncrossmatched units ? YES//,,
+20,Enter <CR> at the prompt,Select Patient Name:,,

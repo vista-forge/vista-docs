@@ -1,0 +1,10 @@
+Data Type,Description
+DATE/TIME,"The internal value is a numeric code, while the external is readable text. For example, the internal value of: 2940214.085938 Has an external value of: FEB 14,1994@ 08:59:57"
+NUMERIC,The internal and external values are identical.
+SET OF CODES,"The full external value is decoded from abbreviated internal value. Each SET OF CODES field defines which codes are allowed and what they mean. For example, the internal value of F can have the external value of FEMALE for a certain field."
+FREE TEXT,The internal and external values are identical.
+WORD-PROCESSING,$$EXTERNAL^DILFD does not handle this data type.
+COMPUTED,"This data type does not have an internal value, so $$EXTERNAL^DILFD does not handle this data type."
+POINTER TO A FILE,"The internal value of this field is the internal entry number of one record in the pointed-to file. The external format of a POINTER value is the external format of the .01 field of the record identified by the POINTER’s internal value. The definition of a POINTER must always identify the pointed-to file. For example, if 1 is the internal value of a POINTER to the STATE (#5) file, then the external value is ALABAMA, because the .01 of the STATE (#5) file is defined as FREE TEXT (needing no transform) and the .01 field of record #1 in the STATE (#5) file is ALABAMA."
+VARIABLE POINTER,"Unlike the DATA TYPE field with a value of POINTER, the internal value of a VARIABLE POINTER identifies the pointed-to file. Like the POINTER, the VARIABLE POINTER’s external format is the external value of the .01 field of the pointed-to record. The Prefix.Value notation many users are familiar with is not the external format of a VARIABLE POINTER; that is merely a user interface convention. For example, the internal value: 1;DIC(5, It has the external format of: ALABAMA (It is the VARIABLE POINTER equivalent of the previous example.)"
+MUMPS,The internal and external values are identical.

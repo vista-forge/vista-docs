@@ -1,0 +1,15 @@
+Internal Entry Name,Option Name,Action,Description
+ANRVJ_BLINDREHAB,BLIND REHAB/VIST 5.1,Send to Site,Added to VistA this option allows access to the RPC’s at the local site for Blind Rehabilitation 5.1
+ANRV DELETE REFERRAL,Delete VIST Referral Roster,Delete At Site,Removed from VistA
+ANRV DELETE ROSTER,Delete VIST Patient Record,Delete At Site,Removed from VistA
+ANRV EDIT VIST OPTIONS,Edit VIST Options Menu,Delete At Site,Removed from VistA
+ANRV ENTER/EDIT CHECKLIST,Enter/Edit VIST Benefits Checklist,Delete At Site,Removed from VistA
+ANRV ENTER/EDIT INACTIVE VIST,Enter/Edit Inactive VIST Roster,Delete At Site,Removed from VistA
+ANRV ENTER/EDIT REFERRAL,Enter/Edit VIST Referral Roster,Delete At Site,Removed from VistA
+ANRV ENTER/EDIT VARO CLAIMS,Enter/Edit VARO Claims Roster,Delete At Site,Removed from VistA
+ANRV ENTER/EDIT VIST LETTER,Edit VIST Letter,Delete At Site,Removed from VistA
+ANRV ENTER/EDIT VIST PARAMETER,Enter/Edit VIST Parameter,Delete At Site,Removed from VistA
+ANRV ENTER/EDIT VIST PATIENT,Enter/Edit VIST Patient Record,Delete At Site,Removed from VistA
+ANRV EYE DIAG NARRATIVE,Eye Diagnosis Narrative,Delete At Site,Removed from VistA
+ANRV LETTER MENU,VIST Letter Menu,Delete At Site,Removed from VistA
+ANRV PATIENT REVIEW,ANRV PATIENT REVIEW RPC’S,,

@@ -1,0 +1,13 @@
+Message,Explanation,Action
+No Image Ptr in AP,The Clinical Association Report (AP) for this image does not contain an image entry that points back to this image.,Future utility patch
+GP has no images,Image series that does not contain any images. Group Parents (GP) are containers for an Image series. A group parent with NO group objects (GO) is an invalid condition.,Future utility patch
+Conflicting AP & Image DFNs,The patient file reference (DFN) in the Clinical Association Report (AP) does not match the DFN in the IMAGE file (#2005).,Future utility patch
+Invalid Image Ptr to AP,The Clinical Association Report (AP) has image references that are not in the IMAGE file (#2005).,Future utility patch
+Conflicting GP and GO DFN,The patient file reference (DFN) in the Group Parent (GP) is not the same as the DFN in the Image entry.,Future utility patch
+GP & GO AP Mismatch,The Group Parent and Group Object pointer references to a Clinical Association Report (AP) do not match.,Future utility patch
+GP Missing GO Ptr,The Group Object multiple of the referenced Group Parent does not reference this group object.,Future utility patch
+No AP Mult Ptr,This Image entry does not have the clinical application (AP) image multiple entry number specified. The IMAGE file (#2005).record is missing the PARENT DATA FILE IMAGE POINTER (#17) for a Clinical Association Report (AP).,Future utility patch
+GO DFN mismatches,Some image file Group Objects have different PATIENT references (DFN).,Future utility patch
+Image entry is structurally abnormal,"The normal structure that distinguishes Image entry Group Parents (GP), Group Objects (GO), and Non-Group image (NG) is corrupt.",Future utility patch
+Missing Group Objects,The Group Parent has Group Object references that are missing.,Future utility patch
+DFN Mismatches in AP Image Mult,The Clinical Association Report (AP) references a Group Parent that has image files with a different PATIENT reference (DFN) than the report.,Future utility patch

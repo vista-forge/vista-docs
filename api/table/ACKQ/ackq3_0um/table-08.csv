@@ -1,0 +1,68 @@
+Word/Acronym,Definition
+API,Application Programmer Interface
+Application/Package,"Computer programs, files, and documentation developed specifically to meet the requirements of a user or a group of users and support a specific function within VistA: software and documentation that support the automation of a service, such as ROES."
+AC,Air Conduction
+AR,Acoustic Reflex
+ARD,Acoustic Reflex Decay
+ASPS/A&SP,Audiology and Speech Pathology Service
+BBN,Broad Band Noise
+BC,Bone Conduction
+Black Box Audiometer,"Audiometer that requires proprietary software for conducting audiometric measurements. It lacks physical buttons, sliders, and dials. It relies on proprietary software to accomplish control and interfacing tasks."
+C&P,Compensation and Pension
+CAPRI,Compensation and Pension Records Interchange
+CAR,Contralateral Acoustic Reflex
+cc,Cubic Centimeter
+CDR,Cost Distribution Report
+CNC,Consonant Nucleus Consonant
+CNM,Could Not Mask
+CNT,Could Not Test
+CPRS,Computerized Patient Record System
+CPT Codes,Codes listed in the Physicians Current Procedural Terminology Handbook
+daPa,decaPascal
+dB,Decibel
+Denver ALC,"Denver Acquisition & Logistics Center A part of the Department of Veteran's Affairs, Office of Acquisition and Logistics, located in Denver, Colorado."
+DFN,The internal number of the patient in the PATIENT file (#2).
+DLL,Dynamic Link Library
+DNT,Did Not Test
+DSS,Decision Support System
+EM,Effective Masking
+FA,Frequency Average
+GUI,Graphical User Interface A Windows environment that allows users to interact using a mouse or keyboard.
+HCFA,Health Care Financing Administration
+HCPCS,HCFA Common Procedure Coding System
+HL,Hearing Level
+Hz,Hertz
+IAR,Ipsilateral Acoustic Reflex
+ICD-9-CM,"International Classification of Diseases, Ninth Edition, with Clinical Modifications"
+ICD-10-CM,"International Classification of Diseases, Tenth Edition, with Clinical Modifications"
+IRM,Information Resource Management
+KERNEL,"A set of VistA software routines that function as an intermediary between the host operating system and the VistA application package, such as ROES."
+Listener,"In ROES, it is the RPC Broker on the workstation and the server."
+MCL,Most Comfortable Loudness
+ML,Masking Level
+MMHO,Millimho mho is a measure of acoustic admittance
+Module,"GUI part of QUASAR, covering a single topic."
+NR,No Response
+Package/Application,"Computer programs, files, and documentation developed specifically to meet the requirements of a user or a group of users and support a specific function within VistA: software and documentation that support the automation of a service, such as ROES."
+PB,Phonetically Balanced
+pc,Piece
+PCE,Patient Care Encounter
+PCMM,Patient Care Management Module
+PI/PB,Performance Intensity-Phonetically Balanced
+Pr-L,Probe Left
+Pr-R,Probe Right
+PSAS,Prosthetics and Sensory Aids Service
+PTA,Pure Tone Average
+QUASAR,Quality: Audiology and Speech Analysis and Reporting
+RI,Rollover Index
+ROES,Remote Order Entry System A package for ordering various supplies from the Denver ALC.
+SAT,Speech Awareness Threshold
+SRT,Speech Reception Threshold
+SSN,Social Security Number
+UCL,Uncomfortable Loudness
+UNC,Universal Naming Convention
+VACO,Veterans Affairs Central Office
+VARO,Veterans Affairs Regional Office
+Vea,Acoustic Equivalent Volume Same as Equivalent Ear Canal Volume Vec)
+VHA,Veterans Health Administration
+VistA,Veterans Health Information Systems and Technology Architecture

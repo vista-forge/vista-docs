@@ -1,0 +1,10 @@
+Options / Programs Locked by a Security Key,Security Key
+\[IBCNE EICD REQUEST\],IBCNE EICD REQUEST
+Request Electronic Insurance Inquiry \[IBCNE REQUEST INQUIRY\] option,IBCNE IIV SUPERVISOR
+Payer Edit \[IBCNE PAYER EDIT\] option,IBCNE EIV IIU MAINTENANCE
+Link Insurance Companies to Payers \[IBCNE PAYER LINK\] option,IBCNE EIV IIU MAINTENANCE
+"The Auto Match routines programmatically check for the existence of this security key before allowing a user to add, delete, or update an entry in the Auto Match File. Users without the key may still view existing entries in the Auto Match File.",IBCNE EIV IIU MAINTENANCE
+Update Subscriber Info \[IBCN UPDATE SUBSCRIBER INFO\] option,IB SUPERVISOR
+Insurance Company Entry/Edit \[IBCN INSURANCE CO EDIT\],IB INSURANCE COMPANY EDIT
+Payer Maintenance \[IBCNE PAYER MAINTENANCE\] option,IBCNE EIV IIU MAINTENANCE
+Payer Action (PA) on the \[IBCN INSURANCE CO EDIT\] option,IBCNE EIV IIU MAINTENANCE

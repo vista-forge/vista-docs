@@ -1,0 +1,10 @@
+col_1,col_2
+**Value**,**Description**
+CI,Check-in
+CO,Check-out
+NS,No Show
+CC,Cancel by clinic
+CP,Cancel by patient
+COE,Check-out by encounter
+NM,No Match
+CT,Cancelled Terminated

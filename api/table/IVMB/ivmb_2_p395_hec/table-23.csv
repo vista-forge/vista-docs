@@ -1,0 +1,11 @@
+SEQ,LEN,DT,R/O,RP/#,TBL #,ELEMENT NAME,VistA ELEMENT NAME Annual Means Test (#408.31) File Field or Expression
+21,1,IS,,,VA01,REFUSED TO SIGN,REFUSED TO SIGN (.26)
+22,7,IS,,,VA0115,SITE CONDUCTING TEST,SITE CONDUCTING TEST (2.05)
+23,7,IS,,,VA0115,SITE GRANTING HARDSHIP,SITE GRANTING HARDSHIP (2.04)
+24,8,DT,,,,HARDSHIP EFFECTIVE DATE,HARDSHIP EFFECTIVE DATE (2.01)
+25,19,TS,,,,DATE/TIME LAST EDITED,DATE/TIME LAST EDITED (2.02)
+26,2,IS,,,VA02,TEST-DETERMINED STATUS,TEST-DETERMINED STATUS (2.03)
+Notes:,,,,,,,
+* Deletion of a Test: SEQ 1 indicates the type of test to delete. SEQ 2 will be used to indicate which income year test to delete. The income year is the year prior to the date of the means test. SEQ 3 = HLQ will indicate that the test should be deleted.,,,,,,,
+** Deletion of a Hardship Determination: SEQ 24 = HLQ will indicate that the hardship determination should be deleted. SEQ 2 will be used to indicate for which income year to delete the hardship determination . The income year is the year prior to the date of the means test.,,,,,,,
+,,,,,,,

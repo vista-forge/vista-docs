@@ -1,0 +1,49 @@
+#,Field Name,Value,Value Status,Description
+1,Segment ID,LIN,HC,Segment identifier
+2,Segment ID,SVA,HC,Segment identifier
+3,Line No,001,HC,Each payment will generate a separate document
+4,Acctg Trans Type,21,HC,Summary receivables
+5,Budget FY,2N,HC,Fiscal year beginning
+6,End Budget FY,null,HC,
+7,Fund,6A,VAR,MCCR = 5014 Medical Service = 2431
+8,XDivision,null,HC,
+9,XOrganization,3N,VAR,Station number
+10,Sat Station,null,HC*,"*If these fields are activated, it will be necessary to undertake a major reconfiguration of the current AR software."
+11,Cost Center,null,HC*,
+12,Cost Sat Station,null,HC*,
+13,XProgram,null,HC*,
+14,OBJ Rev Srce,ARRV,HC*,
+15,Sub OBJ Sub Rev Srce,null,HC*,
+16,Job Number,null,HC*,
+17,Reporting Category,null,HC*,
+18,Vendor ID,null,HC,
+19,Vendor Address Code,null,HC,
+20,Vendor Name,null,HC,
+21,Quantity,null,HC,
+22,Voucher Schedule Type,null,HC,
+23,Agency Schedule No,null,HC,
+24,Disbursing Office,null,HC,
+25,Guest Symbol,null,HC,
+26,Ref Trans Code,null,HC,
+27,Ref Trans Number,null,HC,
+28,Ref Trans Line,null,HC,
+29,Document Type,null,HC,
+30,Vendor Invoice,null,HC,
+31,Vendor Invoice Year,null,HC,
+32,Vendor Invoice Month,null,HC,
+33,Vendor Invoice Day,null,HC,
+34,Vendor Invoice Line,null,HC,
+1,Segment ID,SVB,HC,Segment identifier
+2,Line Amount,15N,HC,Accrual amount
+3,Incr/Decr Indicator,I,HC,“I” for original entry
+4,Line Description,null,HC,
+5,EXP Rev Gl Ind,R,HC,“R” for revenue
+6,Treasury Schedule No,null,HC,
+7,Accomplished Year,2N,VAR,Current calendar year
+8,Accomplished Month,2N,VAR,Current calendar month
+9,Accomplished Day,2N,VAR,Current calendar day (last day of month)
+10,Agreement Number,null,HC,
+11,Advance Flag,null,HC,
+12,Voucher Schedule Cat,null,HC,
+13,Agency Schd Fisc YR,null,HC,
+14,Obligation Fiscal YR,null,HC,

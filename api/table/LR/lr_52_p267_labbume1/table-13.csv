@@ -1,0 +1,2 @@
+Functional Area,Menu Option Name,Menu Option Abbrev,Type of Process Control,Brief Description of Control Function,Warning Message,Override Capability,Validation
+Patient,[LRBLPLOGIN],P-SL,Decision Support,"Evaluates request against MSBOS audit criteria regardless of division, if CPT code of surgery is entered during Request for Surgery in Surgery package",Yes,Yes,

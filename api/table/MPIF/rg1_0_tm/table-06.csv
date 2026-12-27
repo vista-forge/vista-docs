@@ -1,0 +1,85 @@
+RG Routine Name,Description
+RGACTIV,MPI/PD patient activity information
+RGADT,ADT message processing/routing
+RGADT1,TFL file seeding routine (PD-MPI LOAD)
+RGADT2,TFL file seeding routine (PD-MPI LOAD)
+RGADTP,ADT processor to retrigger A08 or A04 messages with AL/AL (Commit/Application) Acknowledgements
+RGADTP1,"ADT processor to retrigger A08 or A04 messages with AL/AL (COMMIT/APPLICATION) Acknowledgements, continued"
+RGADTP2,"ADT processor to retrigger A08 or A04 messages with AL/AL (COMMIT/APPLICATION) Acknowledgements, continued"
+RGADTP3,"RGADTP2, continued"
+RGADTPC,Continuation of RGADTP routine
+RGADTUT,Utility; determine patient subscriptions (A01/A03)
+RGEQDMN,Dequeue processor
+RGEQDMN1,"Dequeue processor, continued"
+RGEQEXC,Error processor
+RGEQSTAT,Statistics
+RGEQSUB,Dequeue processor
+RGEVPRG,Options to purge MPI/PD exceptions
+RGEX01,List Manager for MPI/PD exceptions
+RGEX03,List Manager for MPI/PD exceptions
+RGEX04,List Manager routine for MPI/PD Exception PDAT Query
+RGEX05,List Manager routine for Remote PDAT in Exception Handler
+RGEX06,List Manager routine for remote PMI Primary View PDAT
+RGEX07,List Manager routine for remote Primary View display
+RGEXHND1,MPI/PD Exception Handling utility
+RGFIACK,Process Application Acknowledgment
+RGFIBM,Send facility integration message
+RGFICLN,MPI/PD NDBI site cleanup utility
+RGFIPM,Process facility integration message
+RGFIPM1,Process Facility Integration Message
+RGFIRM,Route Facility Integration Message
+RGFIU,"MPI/PD NDBI Merge Utility, continued"
+RGHLLOG,Log message processing information
+RGHLLOG1,Send exception to MPI Exception Handler
+RGHLUT,HL7 message processing utilities
+RGJCREC,MPI/PD subscription processor
+RGJCSTAT,CIRN interface receiver of QRY message
+RGJCSUB,MPI/PD subscription generator
+RGJCTS01,Subscription Control Startup Utility To CMOR
+RGJUSITE,Routine to hold API for the CIRN PARAMETER file (#991.8)
+RGMTAUD,CIRN Audit file Print for a Specified Patient
+RGMTAUDP,CIRN Audit file Print of Patient Data
+RGMTDPCT,Count Entries for ^DPT in Dup Record file
+RGMTDPSC,Count duplicate record entries by CMOR score range
+RGMTETOT,Compile totals for site exceptions
+RGMTHFS,Build HFS file for capturing report data
+RGMTHL2,Compile MPI/PD HL7 data for bi-directional TCP
+RGMTHLDB,MPI/PD HL7 ACTIVITY by patient/single protocol
+RGMTHLDP,MPI/PD HL7 ACTIVITY by patient/all protocols
+RGMTHLP,MPI/PD HL7 Message Status Report
+RGMTHLPD,MPI/PD HL7 Message Status Report (detailed)
+RGMTMONT,MPI/PD Monitor HL7 Messaging/Filers and Setups
+RGMTMONX,MPI/PD Monitor HL7 Messaging/Filers and Setups (CONT)
+RGMTRUN,SCAN TaskMan running HL7 tasks
+RGMTSTAT,MPI/PD maintenance query
+RGMTUT01,MPI/PD Compile and Correct Data Validation Data for Local Sites
+RGMTUT02,MPI/PD Compile and Correct Data Validation Data for Local Sites (CON'T)
+RGMTUT03,MPI/PD Compile and Correct Data Validation Data for Local Sites (CON'T)
+RGMTUT98,Misc. MPI Load COUNTER Utilities
+RGP62PST,POST-INIT TO RETIRE \#234 EXCEPTIONS
+RGPOC,ADD/EDIT POINT OF CONTACT OPTION
+RGPOC1,ADD/EDIT POINT OF CONTACT OPTION - CONTINUED
+RGPRSSN,CIRN Pseudo/Missing SSN Report
+RGPVMPI,Remote Primary View display from MPI
+RGPVREJ,Remote Primary View reject (patient)
+RGRAS,CIRN PRE-SEEDING REPORT FOR TREATING FACILITY UPDATE
+RGRPC,RG RPC API
+RGRPDAT,ROUTINE TO CALL REMOTE PDAT
+RGRSBULL,RGRSTEXT Bulletin routine
+RGRSBULL1,RGRSTEXT BULLETIN ROUTINE (PART 2)
+RGRSDYN,Build dynamic link list for a patient
+RGRSDYN1,Build dynamic link list for a TFU
+RGRSDYN2,Build dynamic link list for sensitivity
+RGRSENS,Pt sensitivity parser/filer
+RGRSMSH,Registration message parser for CIRN
+RGRSPAR1,Registration message parser for CIRN TFU
+RGRSPAR2,Sensitivity message parser for CIRN
+RGRSPARM,Edit SEND/STOP/SUSPEND parameter
+RGRSPARS,Registration message parser for CIRN
+RGRSPT,High level routine for parsing and filing
+RGRSUTIL,CIRN Utilities
+RGRSUTL2,Utilities for CIRN
+RGRSZZPT,Utility for CIRN
+RGSYSTAT,MPI/PD status display
+RGVCCMR1,CIRN CMOR activity score generator (part 1)
+RGVCCMR2,CIRN CMOR activity score generator (part 2)

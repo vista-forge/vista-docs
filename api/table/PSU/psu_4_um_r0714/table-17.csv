@@ -1,0 +1,13 @@
+DATA ELEMENT,HL7 SEGMENT,SOURCE,FORMAT,FIELD LENGTH (UL),COMMENTS
+Facility,OBX-15,INSTITUTION field (#.01) within the ACCESSION AREA multiple (#60.11) within the LABORATORY TEST file (#60),Internal number Example: ‘578’,3,
+Patient SSN,PID-19,SOCIAL SECURITY NUMBER field (#.09) of PATIENT file (#2),Internal format Example: ‘123456789’,10,
+Patient ICN,PID-12,INTEGRATION CONTROL NUMBER field (# 991.01) ICN CHECKSUM field (#991.02) of PATIENT file (#2) (Values in both fields are concatenated with a ‘V’.),Free Text Example: ‘1010185893V199552’,12,If ICN does not exist send null
+Local Laboratory Test Name,OBX-3,NAME field (#.01) of LABORATORY TEST file (#60),Internal format Example: ‘Potassium’,Up to 40 characters,
+LOINC Code,OBX-3 .,CODE field (#.01) of LAB LOINC file (#95.3) pointer by LOINC CODE field (#95.3) within the SITE/SPECIMEN multiple (#60.1) within the LABORATORY TEST file (#60),Internal format Example: ‘269’,Up to 9 characters,
+National Lab test (NLT) Code,OBX-3,"ORDERED TEST field (#.35) within the CHEM, HEM, TOX, RIA, SER, etc. multiple (#63.04) within the LAB DATA file (#63)",Internal format,Up to 10 characters,
+Site/Specimen,OBX-3,NAME field (#.01) within the TOPOGRAPHY FIELD file (#61) pointer by SITE/SPECIMEN field (#.01) within the SITE/SPECIMEN multiple (#60.01) within the LABORATORY TEST file (#60),Internal format,Up to 80 characters,
+Results,OBX-5,Field is dependent on test.,Internal format Example: ‘5.0’,,Field is dependent on test
+Units,OBX-6,UNITS field (#6) within the SITE/SPECIMEN multiple (#60.01),Internal format Example: ‘mg/dl’,,
+High Range,OBX-7,REFERENCE HIGH field (#2) within the SITE/SPECIMEN multiple (#60.01) within the LABORATORY TEST file (#60),Internal format Example: “200” or “REACTIVE”,Up to 50 characters,
+Low Range,OBX-7,REFERENCE LOW field (#1) within the SITE/SPECIMEN multiple (#60.01) within the LABORATORY TEST file (#60),Internal format Example: “60” or “NEGATIVE”,Up to 50 characters,
+Date/time Specimen Collected,OBR-7,"DATE/TIME SPECIMEN TAKEN field (#.01) within the CHEM, HEM, TOX, RIA, SER, etc. multiple (63.04) within the multiple LAB DATA file (#63)",Internal format Example: 2970814.1400,12 characters,

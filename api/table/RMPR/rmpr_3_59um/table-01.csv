@@ -1,0 +1,13 @@
+Column,Description
+Dlyd,The Delayed column will display either a Yes or No as to whether the record is delayed or not. You can sort on this column by all “Yes” records or all “No” records by clicking on the column.
+Status,"The Status of the record is either Open, Pending, Closed or Cancelled. Records with an Open status are shown in blue."
+Type,"This is the Type of record - Manual Suspense entry or Routine Consult (electronic orders via CPRS including Eyeglass, Contact Lens and Home Oxygen orders)."
+Station,This is the Station Identifying number.
+Create,The Create date is the date that the record was created.
+1st Action,The First Action date is the date that initial action was taken on the request and the status changed from Open to Pending.
+0-5,The number of days (0-5) that an order record is not delayed.
+6-9; 10-29; 30-89; 90+,These columns of number ranges designate the number of Workdays within these ranges that a request has been delayed. This does NOT include Saturdays and Sundays nor Holidays. This also designates that the record is in a Pending status. Any record over 5 days is highlighted in red with yellow numbers. Note: The numbers listed in each row for a record designate the number of days NOT the number of record instances.
+Lnk,"The Link column designates how many items that were linked to that record. It could be a zero or a number. Note that if the status is Closed, and there is a zero in the Link column, then those records were never linked."
+Description,This is the description of the request.
+Patient,The patient name is displayed.
+SSN,The Social Security Number for the patient is displayed.

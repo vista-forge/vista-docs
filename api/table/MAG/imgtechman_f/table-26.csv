@@ -1,0 +1,111 @@
+Entry Name,Description
+Site,The name of the medical center for which the message was generated.
+Reporting Period,"The time period covered by the report. Note that for Ad-Hoc reports, the date range specified by the user is indicated (which may be greater than the date range of the available data)."
+Date,The date the message was generated.
+Domain,The VistA mail domain name where the message was generated.
+2005 Entries,"The number of entries in the IMAGE file (#2005), based on the value in the IMAGE File header."
+2006.81 Entries,"The total number of Clinical Display and Clinical Capture workstations, as indicated in the IMAGING WINDOWS WORKSTATIONS file (#2006.81)."
+Production Account,"The value is equal to ""1"" if the message is generated from the site's production database environment."
+WS DIS VERS,"An array showing installations of the VistA Imaging Clinical Display software. The array contains the following values: VERSION ^ OPERATING_SYSTEM ^ #INSTALLED An entry will be generated for each unique combination of VERSION and OPERATING_SYSTEM, for all Display workstations that have been accessed in the last 180 days."
+WS CAP VERS,"An array showing installations of the VistA Imaging Clinical Capture software. The array contains the following values: VERSION ^ OPERATING_SYSTEM ^ #INSTALLED An entry will be generated for each unique combination of VERSION and OPERATING_SYSTEM, for all Capture workstations that have been accessed in the last 180 days."
+WS VR VERS,"An array showing installations of the VistARad workstation software. The array contains the following values: VERSION ^ OPERATING_SYSTEM ^ #INSTALLED An entry will be generated for each unique combination of VERSION and OPERATING_SYSTEM, for all VistARad workstation that have been accessed in the last 180 days."
+VistARad Version,"The most recently installed version of VistARad. For the installation history of all instances of VistARad, refer to the “Imaging Package Installation HX” field."
+DICOM Error Log,The total number of unresolved DICOM errors present in the DICOM Error Log (#2006.599) on the date the report was generated.
+DICOM Failed Images,The total number of entries in the DICOM FAILED IMAGES file (#2006.575) on the date the report was generated.
+Queue File Count,"The total number of entries in the IMAGE BACKGROUND QUEUE file (#2006.03), including failed entries that will not be processed without user intervention. (Successfully processed entries are deleted from the file.)"
+Unprocessed Queue Entries,The total number of unprocessed entries currently in the IMAGE BACKGROUND QUEUE file (#2006.03).
+N day Image Workstation Sessions,"The number of login sessions that occurred on all workstations (Display, Capture, and VistARad) for the period of the report."
+N day Image Workstation Patients,The number of patient lookups performed on Display and Capture workstations for the period of the report.
+N day Image Workstation Images,The total number of images accessed from all Clinical Display and Capture workstations for the period of the report.
+N day Image Workstation Captures,The number of images acquired using Capture workstations for the period of the report.
+N day VistARad WS Display,"An array containing information for studies displayed on all VistARad workstations for the period of the report. The array contains the following values: STUDIES ^ IMAGES ^ PATIENTS ^ RAD/NONRAD ^ ROUTED/LOCAL ^ STUDIES_PER_MODALITY STUDIES: The number of studies displayed. IMAGES: The number of images displayed. PATIENTS: The number of patient records accessed. RAD/NONRAD: The number of studies displayed by radiologists and non-radiologists, respectively. ROUTED/LOCAL: The number of routed and non-routed exams displayed, respectively. STUDIES_PER_MODALITY: An array of modalities and the numbers of displayed studies for each modality."
+N day VistARad WS Interpretations,"An array containing information for studies interpreted using all VistARad workstations for the period of the report. The array contains the following values: STUDIES ^ IMAGES ^ PATIENTS ^ RAD/NONRAD ^ ROUTED/LOCAL ^ STUDIES_PER_MODALITY STUDIES: The number of studies interpreted. IMAGES: The number of images interpreted. PATIENTS: The number of patient records accessed. RAD/NONRAD: The number of studies interpreted by radiologists and non-radiologists, respectively (the value for non-radiologist interpretations should always be 0). ROUTED/LOCAL: The number of routed and non-routed exams interpreted, respectively. STUDIES_PER_MODALITY: An array of modalities and the numbers of interpreted studies for each modality."
+N day average daily routed images,The average number of studies routed per day.
+BP Vers. Num. Date,An array showing installations of the Background Processor client software. The array contains the following values: CLIENT_VERSION ^ OPERATING_SYSTEM ^ #INSTALLED ^ BUILD_DATE An entry will be generated for each unique combination of VERSION and OPERATING_SYSTEM for all Background Processor workstations.
+VistA Image Version/Build,"The most recent VistA Imaging KIDS installation, presented in an array with the following values: RELEASE ^ PATCH ^ INSTALL_DATE"
+DICOM Gateway Version,"An array showing installations of the DICOM Gateway workstation software. The array is based on the contents of the DICOM WORKSTATION file (#2006.83), and contains the following values: VERSION;PACKAGE_NAME;PATCHES;BUILD_DATE ^ #_INSTALLED"
+Image file namespace(s),"The unique 1-, 2-, or 3-character filename prefix used for images stored at this site. If multiple prefixes are used by a site, each prefix will be shown."
+From FileMan Date Until FileMan Date,Fields that provide information which may be helpful to support staff when the report contains unexpected values.
+Resolution,Reports the number of workstations and the resolutions being used by their monitors. CLASS ^ COLUMNS ^ ROWS ^ BITS ^ TYPE ^ COUNT CLASS: Indicates if the monitors in this group have acceptable or unacceptable display capabilities. COLUMNS^ROWS: The number or vertical and horizontal pixels. BITS: The bit-depth. TYPE : The workstation type (PC or Thin Client (TC)). COUNT: The number of workstations.
+DICOM Capture,An array showing the modality and number of images acquired by all DICOM Image Gateways during the reporting period. The array contains the following values. MODALITY_ABBR ^ IMAGES_ACQUIRED ^ MODALITY_NAME ^ GROUPS_ACQUIRED An entry will be generated for each modality that images are acquired from.
+Import API,"Provides a count of images and image groups that were acquired by the Import API, broken down by sending application (origin). SOURCE_APP ^ #IMAGES ^ #GROUPS Only present for sites that use the Import API."
+Clin Capture,"An array showing the PROCEDURE Field (#2005,6) and number of images acquired by all Capture workstations during the reporting period. The array contains the following values. PROC_FIELD ^ IMAGES_CAPTURED An entry will be generated for each procedure field entry that images are captured for."
+Other Consents,"An array showing the number of captured consent forms , based on the contents of the SHORT DESCRIPTION field (#2005,10) for the report period. SHORT_DESC_FIELD^ IMAGES An entry will be generated for each SHORT DESCRIPTION field value containing the word “consent”. (For example, CONSENT and INFORMED CONSENT would be shown in two different entries)."
+Consent Forms,The number of consent forms captured for the report period.
+Image file group parents,The number of image group parent entries added to the IMAGE file (#2005) during the report period.
+Image file objects,The number of entries (excluding group parent entries) added to the IMAGE file (#2005) during the report period.
+Image file deletes,The number of entries deleted from the IMAGE file (#2005) during the report period. Note that this value indicates only those entries that were both added AND deleted within the report period.
+Document Images (TIF),The number of scanned document images acquired during the reporting period.
+Document Groups (TIF),The number of scanned document groups acquired during the reporting period.
+Total Image Objects for Place,The count for entire institutional database
+Total Group Parents for Place,The count for entire institutional database
+Total Image Entry Deletes for Place,The count for entire institutional database
+Unique Image Patients Captured,The number of individual patients that had new images added (using VistA Imaging) during the report period.
+Unique Image Patients Display,The number of individual patients that had images displayed using Clinical Display or VistARad during the report period.
+Unique Image Patients All,The total number of individual patients that had images displayed or captured during the report period.
+Total Non-Verified Images for Place,Count for reporting period
+Total Verified Images for Place,Count for reporting period
+Total Duplicate Images for Place,Count for reporting period
+TLR SPECIALITY,TeleReader reporting period count
+TLR PROCEDURE,TeleReader reporting period count
+TLR LOCAL STUDIES,TeleReader reporting period count
+TLR REMOTE STUDIES,TeleReader reporting period count
+TLR LOCAL IMAGES,TeleReader reporting period count
+TLR REMOTE IMAGES,TeleReader reporting period count
+TLR LOCAL READING TIME,TeleReader reporting period count
+TLR REMOTE READING TIME,TeleReader reporting period count
+TLR RESULTED LOCALLY BY TELEREADER,TeleReader reporting period count
+TLR RESULTED LOCALLY BY CPRS,TeleReader reporting period count
+TLR RESULTED REMOTELY BY TELEREADER,TeleReader reporting period count
+TLR RESULTED REMOTELY BY CPRS,TeleReader reporting period count
+TLR LOCAL ACQUISITION TIME,TeleReader reporting period count
+TLR REMOTE ACQUISITION TIME,TeleReader reporting period count
+Advance Directive Scanned Administrative Closure,<for future use>
+Advance Directive Unscanned Manual Closure,The number of signed Advance Directive notes that do not have attached scanned documents.
+Advance Directive – UNC - title,"The number of Advance Directive notes without attached scanned documents, broken down by TIU note title."
+Advance Directive Scanned Manual Closure,The number of signed Advance Directive notes that have attached scanned documents.
+Advance Directive – SMC - title,"The number of Advance Directive notes with attached scanned documents, broken down by TIU note title."
+Imaging Package Installation HX,"An array showing the installation history of the VistA Imaging KIDS software. The array is based on the PACKAGE file (#9.4), and contains the following values: SEQ_NUM ^ PACKAGE ^ VERSION ^ DATE ^ INSTALLER SEQ_NUM: Installation sequence. PACKAGE: The package being installed. “Imaging” is used for the VistA Imaging KIDS packages; “MAGJ Radiology” refers to pre-3.0 Imaging installations of the VistARad software. VERSION: The version number of the software. DATE: The date the software was installed. INSTALLER: The user account used to install the software. Entries will be generated both for current and pre-existing software versions."
+Local Network Locations,Each line shows information about a NETWORK LOCATION file (#2005.2) entry defined at the site. The first line (the one that begins with 0) is a header line that show the names of the values reported in subsequent lines. Subsequent lines show 2005.2 entries that: Have a Storage Type other than ‘Export’ or ‘Diagram’ Are on-line Are not ‘Routing’ shares.
+Associated Institutions,"This is the list of institutions whose designated users will use the imaging resources, Images, and shares associated with this this Imaging configuration while logged in to the primary host system. This is a function of the multiple platform design necessary to implement the consolidated Imaging system."
+ACCESS TYPE(1),Clinical care for the patient whose images are being downloaded
+ACCESS TYPE(2) ACCESS TYPE(B),Clinical care for other VA patients
+ACCESS TYPE(A),"DICOM transmit to SITE_NAME for reason 1,Clinical care for the patient whose images are being transmitted"
+ACCESS TYPE(3) ACCESS TYPE(C),For use in approved research by VA staff
+ACCESS TYPE(4),For approved teaching purposes by VA staff
+ACCESS TYPE(D),"DICOM transmit to SITE_NAME for reason 4,Approved teaching purposes by VA staff"
+ACCESS TYPE(5) ACCESS TYPE(E),For use in approved VA publications
+ACCESS TYPE(6) ACCESS TYPE(R),Authorized release of medical records or health information
+ACCESS TYPE(F),DICOM transmit to SITE for reason 6: Copy to HIPAA Compliant Storage
+ACCESS TYPE(16),For use in Veterans Benefits Administration claims processing
+ACCESS TYPE(17),Prints from a Display Client.
+ACCESS TYPE(18),Prints from a Display Client.
+ACCESS TYPE(AWIVTC),VistA Web Sessions
+ACCESS TYPE(CAP),Clinical Captures
+ACCESS TYPE(DELETE),Clinical Display Deletes
+ACCESS TYPE(EXPORT->..),GCC queue export events
+ACCESS TYPE(IMGVW),Imaging Displays
+ACCESS TYPE(IMGMM),?? We may need to examine the Windows Session file entry
+ACCESS TYPE(INDEX- 42),IMAGE INDEX field sets
+ACCESS TYPE(INDEX- ALL),All INDEX type field sets
+ACCESS TYPE(INDEX- 45),Package Index updates
+ACCESS TYPE(INDEX- CR),Procedure/ Event Index updates
+ACCESS TYPE(INDXCHG),Image Index fields updates
+ACCESS TYPE(LABRPT),Lab Reports
+ACCESS TYPE(LONGDES),Parent Record Descriptions
+ACCESS TYPE(MAG ANNOT),Imaging Annotation using CLINICAL_DISPLAY
+ACCESS TYPE(MAG UTIL),Storage Utility Updates
+ACCESS TYPE(MEDRPT),Medicine Reports
+ACCESS TYPE(NOIMAGE),Capture failure/corrupt records
+ACCESS TYPE(QFAIL),Failed Setting JukeBox Queues
+ACCESS TYPE(P17CV),Image Index Commits
+ACCESS TYPE(RADRPT),Radiology reports
+ACCESS TYPE(RESCIND),Rescinded IMPORT Images
+ACCESS TYPE(RVDODVA),VIX / VistA Rad Remote View DOD view of VA images
+ACCESS TYPE(RVVADOD),VIX / VistA Rad Remote View VA view of DOD images
+ACCESS TYPE(RVVAVA),VIX / VistA Rad Remote View VA view of VA image
+ACCESS TYPE(SURGRPT),Surgical Reports
+ACCESS TYPE(TIURPT),TIU Reports
+ACCESS TYPE(VR-INT),VistA Rad Interpretation
+ACCESS TYPE(VR-VW),VistARad Display
+ACCESS TYPE(VR- VW/REM),Remote VistARad Displays

@@ -1,0 +1,14 @@
+col_1,col_2,col_3
+Definition:,This field is populated only in the following segments:,
+,Autopsy:,Reactant
+,Immunization:,Comments
+,IV:,Schedule
+,Microbiology:,Site Specimen
+,Problem List:,Diagnosis Code (ICD-9)
+,Skin Test:,Comments
+Example:,Autopsy:,ONION
+,Immunization:,HISTORY OF ALLERGY
+,IV:,ONCE
+,Microbiology:,PERITONEAL
+,Problem List:,097.1
+,Skin Test:,positive 9.9cm

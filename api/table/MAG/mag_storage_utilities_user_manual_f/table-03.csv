@@ -1,0 +1,12 @@
+Log Message,Explanation,Action
+"Error occurred, clearing RAID pointer for image IEN #IEN",The attempt to clear a RAID pointer in VistA failed. It contains the source location.,Log a Remedy ticket.
+"Image IEN #IEN image entry had been deleted, will be skipped",The pointer in VistA to the FULL file is empty.,No action is required.
+Index out of bounds,An application error occurred.,Check the application log file (or VistA error log file) for details and log a VA Remedy support call.
+Out of memory,The most likely problem is that either the system ran out of memory and prevented the task from continuing or the system disk drive ran out of space.,Verify that there is enough system memory/disk space for the operation before logging a VA Remedy support call.
+Set image IEN #IEN with new #IEN2 reference ',The file was copied and a 2005 VistA update was done to match the new location.,No action is required.
+"Source_dir directory is empty, however it could not be removed",An empty directory was found and it could not be deleted.,Check permissions on the folder.
+Source_dir directory was removed because it was empty,An empty directory was found and deleted.,No action is required.
+The source file was not found - FilePath,There was no file on RAID for the pointer in VistA.,Run the Verifier to validate the pointers in VistA.
+The source file was not found source_filename,The source folder/file did not exist at the location specified in VistA.,No action is required.
+The task paused at time by username,The Pause button was pressed. Processing has been suspended.,No action is required.
+The task resumed at time by username,The Resume button was pressed. Processing has been restarted.,No action is required.

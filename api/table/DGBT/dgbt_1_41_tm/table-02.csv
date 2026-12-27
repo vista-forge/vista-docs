@@ -1,0 +1,32 @@
+Term,Definition
+A&A,Aid and Attendance
+Beneficiary,"The party to whom the mileage reimbursement is owed. In most cases, the beneficiary is the same as the patient. There are some exceptions. For instance, when the patient is under anesthesia and the caretaker presents the appointment documentation to the Travel Office."
+Bing™ Maps API,"Microsoft 3rd party application used with BT Dashboard. Bing Maps provides directions, mileage, and a visual map for the travel office personnel to use when determining the correct mileage between the beneficiary’s home and the treating VHA facility Also provides the Application Programming Interface (API)"
+BT,Beneficiary Travel
+BTD,Beneficiary Travel Dashboard
+CBO,Chief Business Office
+Class 1,Software produced and supported inside of the Product Development (PD) organization
+Class 3,Also known as Field Developed Software Refers to all VHA software produced and supported outside of the Product Development (PD) organization
+C&P,Compensation & Pension
+Consults,"Consultations are used by care providers (doctors, nurses, pharmacists, and therapists, as well as their Clerical Staff) to make or service requests for consults on patients Examples of Consults are: Radiology exams, appointment with a Social Worker, a request for a vision exam, etc."
+CSP,Cache Server Pages
+Gateway,"Gateway is a computer system that transfers data between normally incompatible applications or networks or which allows users of one system or network to gain access to another network or system Also, provides protocol translations as needed"
+CSP Gateway,"Caché Server Pages (CSP) technology allows you to build and deploy Web applications. CSP lets you dynamically generate Web pages, typically using data from a Caché database. These pages are dynamic; that is, the same page may deliver different content each time it is requested"
+GUI,Graphical User Interface
+InterSystems,The 3rd party vendor that provides a product known as InterSystems Cache
+KIDS,Kernel Installation and Distribution System
+MAS,Medical Administration Service
+MT,Means Test
+OIG,Office of Inspector General
+PIMS,Patient Information Management System
+REST-API,"The Bing™ Maps REST Services Application Programming Interface is a Representational State Transfer (REST) API used to find an address, retrieve a map with a pushpin, and a label, or get driving directions. Users do these tasks by constructing a URL."
+Rx,Prescription
+SACC,Standards and Conventions Committee
+SC%,Service Connected disability % determines the amount of VA benefits for which a veteran qualifies based on a service-connected injury(ies) or illness(es).
+Section 508,A Public Law that agencies must provide employees and members of the public who have disabilities access to electronic and information technology that is comparable to the access available to employees and members of the public who are not individuals with disabilities.
+SSN,Social Security Number
+VA,Veterans Affairs
+VACO,Veterans Affairs Central Office
+VHA,Veterans Health Administration
+VistA,Veterans Health Information Systems Technology Architecture
+VMS,Virtual Memory System

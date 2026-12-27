@@ -1,0 +1,37 @@
+Routine,Description,col_3
+PRCHDAM,,Display An Amendment
+PRCHDAM0,,Display An Amendment Continued
+PRCHDAM1,,Print Amendment
+PRCHDAM2,,"Print Amendment, Routine \#2"
+PRCHDAM3,,"Print Amendment, Routine \#3"
+PRCHDAM4,,"Print Amendment, Routine \#4"
+PRCHDAM5,,"Print Amendment, Routine \#5"
+PRCHDAM6,,"Print Amendment, Routine 65"
+PRCHDAR,,Delinquent Approvals Report
+PRCHDEL,,Checking Older Amendments
+PRCHDEP2,,Edit Depot Log Code Sheets
+PRCHDEP3,,Depot Edit For Supply System--Log Code Sheets
+PRCHDEP4,,Supplemental Routines Called From Prchdep3
+PRCHDIS,,X-Ref Of Discount Field In File 442
+PRCHDIS1,,X-Ref Of Discount Field In File 443.6
+PRCHDIS2,,Enter New Purchase Order/Requisition
+PRCHDP1,,Display A P.O
+PRCHDP2,,Display PO
+PRCHDP3,,Display Partials Receiving Of PO
+PRCHDP4,,Display PO(Cont.)
+PRCHDP5,,Print Amendment
+PRCHDP6,,"Print Amendment, Routine \#2"
+PRCHDP7,,"Print Amendment, Routine \#3"
+PRCHDP8,,"Print Amendment, Routine \#4"
+PRCHDP9,,"Print Amendment, Routine \#5"
+PRCHDR,,Display Request
+PRCHDRG,,Updating Of Drug Type Code Field In File
+PRCHDSP,,Display Amendment
+PRCHDSP1,,Display Amendment
+PRCHDSP2,,Display Amendment
+PRCHDSP3,,Display Amendment
+PRCHDSP4,,Print Amendment
+PRCHDSP5,,"Print Amendment, Routine \#2"
+PRCHDSP6,,"Print Amendment, Routine \#3"
+PRCHDSP7,,"Print Amendment, Routine \#4"
+PRCHDSP8,,"Print Amendment, Routine \#5"

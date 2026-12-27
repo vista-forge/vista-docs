@@ -1,0 +1,15 @@
+**Security Key**,**Access**
+,
+**LRLAB** security key:,Allows access to the main Laboratory \[LRMENU\] menu.
+,
+**LRANAT** security key:,Allows access to the main Anatomic Pathology \[LRAP\] menu where the new *Turn Electronic Signature On/Off* \[LRAP ESIG SWITCH\] and *Modify released pathology report* \[LRAPMRL\] options reside.
+,
+**LRAPSUPER** security key:,"Gives an authorized user access to the Supervisor, anat path \[LRAPSUPER\] submenu where the new *Turn Electronic Signature On/Off* \[LRAP ESIG SWITCH\] option is located."
+,
+**LRLIASON** security key:,Gives an authorized user access to the new *Turn Electronic Signature On/Off* \[LRAP ESIG SWITCH\] option.
+,
+**LRAPMOD** security key: **(NEW)**,This **new** security key gives an authorized user access to the **new** *Modify released pathology report* \[LRAPMRL\] option.
+,
+**LRVERIFY** security key:,"Gives an authorized user access to anatomic pathology setup tasks and gives authorization to electronically sign Autopsy Protocol, SF 515, and supplementary released reports."
+,
+**PROVIDER** security key:,"Gives an authorized user access to anatomic pathology setup tasks and gives authorization to electronically sign Autopsy Protocol, SF 515, and supplementary released reports. It also enables the authorized signer to be listed as the Provider of the pathology case in the TIU report document. Without this key, the authorized signer is not allowed to sign or release a report."

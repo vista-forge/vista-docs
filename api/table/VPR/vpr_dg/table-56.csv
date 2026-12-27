@@ -1,0 +1,21 @@
+SDA Data Type,Source File,Entity
+CreditStopCode,Clinic Stop (#40.7),VPR AMIS
+CPTModifier,CPT Modifier (#81.3),VPR CPT MODIFIER
+DocumentClass,TIU Document Definition (#8925.1),VPR DOCUMENT CLASS
+EligibilityCode,Eligibility Code (#8),VPR ELIGIBILITY
+MovementType,Facility Movement Type (#405.1),VPR MAS MOVEMENT TYPE
+NationalTitle,TIU VHA Enterprise Std Title (#8926.1),VPR DOCUMENT TITLE
+NationalTitleRole,TIU LOINC Role (#8926.3),VPR DOCUMENT ROLE
+NationalTitleService,TIU LOINC Service (#8926.5),VPR DOCUMENT SERVICE
+NationalTitleSetting,TIU LOINC Setting (#8926.4),VPR DOCUMENT SETTING
+NationalTitleSubject,TIU LOINC Subject Matter Domain (#8926.2),VPR DOCUMENT SUBJECT
+NationalTitleType,TIU LOINC Doc Type (#8926.6),VPR DOCUMENT TYPE
+Package,Package (#9.4),VPR PACKAGE
+Service,Service/Section (#49),VPR SERVICE
+StopCode,Clinic Stop (#40.7),VPR AMIS
+SurgicalSpecialty,Specialty (#42.4),VPR MAS SPECIALTY
+SurgicalSpecialty,Medical Specialty (#723),VPR MED SPECIALTY
+SurgicalSpecialty,Surgical Specialty (#45.3),VPR SURG SPECIALTY
+TransactionType,MAS Mvt Transaction Type (#405.3),VPR MAS TRANSACTION TYPE
+VAStatus,Order Status (#100.01),VPR ORDER STATUS
+WardLocation,Ward Location (#42),VPR WARD LOCATION

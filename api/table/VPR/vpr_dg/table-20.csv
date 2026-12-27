@@ -1,0 +1,41 @@
+Elements,Attributes,Content
+case,value,number
+category,value,**RA**
+dateTime,value,VA FileMan **date.time**
+document **\***,id,TIU DOCUMENT (#8925) ien
+,localTitle,TIU DOCUMENT DEFINITION (#8925.1) Name
+,nationalTitle,TIU VHA ENTERPRISE STANDARD TITLE (#8926.1)
+,vuid,VUID number
+,status,"**Verified**, **Released/NotVerified**, or **Electronically Filed**"
+,content,word-processing text
+encounter,value,VISIT (#9000010) ien
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+hasImages,value,boolean (**1** or **0**)
+id,value,EXAMINATIONS (#70.03) subfile ien string
+imagingType,code,IMAGING TYPE (#79.2) Abbreviation
+,name,IMAGING TYPE (#79.2) Type of Imaging
+interpretation,value,string
+location,code,HOSPITAL LOCATION (#44) ien
+,name,HOSPITAL LOCATION (#44) name
+modifier **\***,code,CPT Modifier
+,name,CPT Modifier Name
+name,value,RAD/NUC MED PROCEDURES (#71) Name
+order,code,ORDER (#100) ien
+,name,ORDERABLE ITEMS (#101.43) Name
+provider,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200) Service/Section
+radOrderID,value,RAD/NUC MED ORDERS (#75.1) ien
+status,value,"COMPLETE, CANCELLED, EXAMINED, WAITING FOR EXAM, or CALLED FOR EXAM"
+type,code,CPT Code
+,name,CPT Description
+urgency,value,"**STAT**, **ASAP**, or **ROUTINE**"

@@ -1,0 +1,11 @@
+#,Description,Type
+1,This patch adds the following new medications: VA Product: ABC/DOL/3TC VA Generic: ABACAVIR/DOLUTEGRAVIR/LAMIVUDINE VA Product: LED/SOF VA Generic: LEDIPASVIR/SOFOBUVIR VA Product: OBV/PTV/r+DSV VA Generic: DASABUVIR/OMBITASVIR/PARITAPREVIR/RITONAVIR These new medications have been added to the ROR GENERIC DRUG (#799.51) file and can now be selected on reports to provide information about the patients who are taking the new medications.,E
+2,Modifications to the Potential DAA Candidate report to remove exclusion of patients who received Boceprevir or Telaprevir.,M
+3,Modifications to the Potential DAA Candidate report to remove exclusion of patients who do not have genotype 1.,M
+4,Correct the definition of Sustained virologic response (SVR) by removing the criteria that patients whose lab results starts with “>” have SVR.,F
+5,Correct the List of Patients Report selection screen by disabling the Registry Status Pending Comment check box if Pending is not checked. (GUI),F
+6,Update Help Files Copied to Local Drive for Network Installations (GUI),M
+7,This patch brings the Clinical Case Registries (CCR) application into Section 508 compliance in many areas.,E
+8,Modified the global lock logic in routine RORLOCK to utilize the minimum default lock time system variable DILOCKTM rather than 3 seconds. This is a correction for a SACC violation reported in Remedy ticket #968114 (DILOCKTM not being utilized).,F
+9,Resolved a problem involving a maxstring error occurring in the nightly job. This was reported in Remedy tickets # 1228316 and 1227499,F
+10,"The post-initialization routine for this patch will: Reactivate any of the 8 registries added in patch ROR*1.5*24 that have been marked as inactive. Add entries to the ROR LIST ITEM file (#799.1) for each of the 8 registries added in patch ROR*1.5*24 and the VA APNEA registry that are needed to allow the proper display of the Result Ranges panels on the BMI by Range, Liver Score by Range and Renal Function by Range reports.",F

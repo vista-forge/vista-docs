@@ -1,0 +1,35 @@
+Property Name,Example
+activedirectory.ICFACTORY,com.sun.jndi.ldap.LdapCtxFactory
+activedirectory.DOMAIN,Vhamaster
+activedirectory.SERVER,ldap://vhaisfxxxx.vha.med.REDACTED:%ADSERVER_PORT%
+activedirectory.PRINCIPAL,username
+activedirectory.PRINCIPAL.CREDENTIAL,%password%
+activedirectory.SEARCH.RESULTSIZE,500
+activedirectory.SEARCH.CONTEXT,"DC=va, DC=gov"
+mail.smtp.timeout,2000
+Property Name,Example
+mail.RELAY,Vhaishxxxx.vha.med.REDACTED
+notification.FROMADDRESS,PATS@donotreply.REDACTED
+notification.FROMPERSONAL,PATS Notification
+notification.URL.HOST,http://Vhaishxxxx.vha.med.REDACTED:portnumber
+notification.URL.CONTEXT,/PATS/
+notification.FOOTER1,At the login page select
+notification.FOOTER2,From the institution drop down list
+notification.FOOTER3,"Note: If you have trouble accessing the notification, return to this email and click on the link again."
+Notification.FOOTER4,"If the problem continues, contact the Help Desk at 1.888.596.4357."
+notification.IN.SUBJECT,PATS Notification – Informational
+notification.IN.BODY_TEXT1,A Patient Advocate has logged an Informational Notification in PATS.
+Notification.IN.BODY_TEXT2,"For more information, click the following link:"
+notification.IN.ACTION,jsp/notifications/viewINRcpt.jsp?qs=
+notification.ARN.RCPT.SUBJECT,PATS Notification – Action Request
+notification.ARN.RCPT.BODY_TEXT1,A Patient Advocate has logged an Action Request Notification.
+Notification.ARN.RCPT.BODY_TEXT2,"For more information and to reply to the notification, click the following link:"
+notification.ARN.RCPT.UPDATED.SUBJECT,PATS Notification – Updated Action Request
+notification.ARN.RCPT.UPDATED.BODY_ TEXT1,The Patient Advocate has updated an Action Request Notification.
+Property Name,Example
+notification.ARN.RCPT.UPDATED.BODY_ TEXT2,"For more information and to reply to the notification, click the following link:"
+notification.ARN.RCPT.ACTION,jsp/notifications/viewARNRcpt.jsp?qs=
+notification.ARN.SRCU.SUBJECT,PATS Notification - Action Request
+notification.ARN.SRCU.BODY_TEXT1,An Employee has replied to an Action Request Notification.
+notification.ARN.SRCU.BODY_TEXT2,"For more information or to reply to the notification, click the following link:"
+notification.ARN.SRCU.ACTION,jsp/notifications/viewARNAdv.jsp?qs=

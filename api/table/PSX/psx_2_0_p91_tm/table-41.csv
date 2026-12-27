@@ -1,0 +1,4 @@
+Field Name,SEQ#,LEN,DT,R/O,QTY,TBL,ITEM#,Description
+Acknowledgement Code,1,2,ID,R,,0008,00018,Acknowledgement Code.
+Message Control ID,2,20,ST,R,,,,This is the Station Number and transmission date/time.
+Text Message,3,80,ST,O,,,,"This field will contain the reject reason code, the order sequence number, and Rx sequence number for any errors detected. Format will be Reason Code~Order Sequence Number~Rx Sequence Number. Field may repeat."

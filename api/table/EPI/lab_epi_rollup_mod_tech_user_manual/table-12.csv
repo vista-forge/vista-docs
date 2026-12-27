@@ -1,0 +1,10 @@
+**HL7 segments**,**Exchange of Data**
+**DG1**,Diagnosis
+**DSP**,Display Data
+**MSH**,Message Header
+**NTE**,Notes and Comments
+**OBR**,Observation Request
+**OBX**,Observation Results
+**PID**,Patient Identification
+**PV1**,Patient Visit
+**ZXE**,Pharmacy Prescription Order

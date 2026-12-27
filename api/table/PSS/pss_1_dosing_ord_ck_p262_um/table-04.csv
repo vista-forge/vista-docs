@@ -1,0 +1,16 @@
+Error Level,Error Message,Reason
+MOCHA v2.1 – Backdoor Pharmacy System Level Errors,,
+System,No Enhanced Order Checks can be performed.,Vendor Database cannot be reached.
+System,Please perform a manual PGx Order check by using the check Pharmacogenomic Interaction option for Drug: <DRUG NAME> Reason(s): Pharmacogenomic Lab Data could not be retrieved at this time.,"The Health Data Repository (HDR) could not be reached to retrieve the patient’s Pharmacogenomic lab data and the VA product the dispense drug is matched to is PGx eligible. If the PGx action is Interruptive, the Action Text Long and the Monitoring Text Long will display to the user. If it is informative, that information will not display to the user."
+System,No Enhanced Order Checks can be performed.,The connection to the vendor database has been disabled.
+System,No Enhanced Order Checks can be performed,Vendor database updates are being processed
+System,No Enhanced Order Checks can be performed,An unexpected error has occurred
+System,Dosing Checks could not be performed,Vendor Database cannot be reached.
+System,Dosing Checks could not be performed,The connection to the vendor database has been disabled.
+System,Dosing Checks could not be performed,Vendor database updates are being processed
+System,"Dosing Checks are not available, please complete a manual check for appropriate Dosing",Dosing Order Checks have been disabled*
+System,Dosing Checks could not be performed.,An unexpected error has occurred.
+MOCHA v2.1– CPRS System Level Errors,,
+System,These checks could not be completed for this patient: Drug Interactions Duplicate Therapy Dosing,N/A
+System,Pharmacogenomic lab data could not be retrieved at this time. <ORDERABLE ITEM NAME> and <GENE>.,"The Health Data Repository (HDR) could not be reached to retrieve the patient’s Pharmacogenomic lab data and the VA product the dispense drug is matched to is PGx eligible. If the PGx action is Interruptive, the Action Text Long and the Monitoring Text Long will display to the user. If it is informative, that information will not display to the user."
+System,These checks could not be completed for this patient: Dosing,An unexpected error has occurred* or Dosing Order Checks have been disabled.*

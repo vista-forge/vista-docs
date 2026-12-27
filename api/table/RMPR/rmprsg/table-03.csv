@@ -1,0 +1,13 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7
+**File**,**Number**,**DD Access**,**RD Access**,**WR Access**,**DEL Access**,**LAYGO Access**
+REC PROS APPL/REP,660,@,,,@,
+PROS RTN/ CONDEMN,660.1,@,,,,
+PROS ITEM MASTER,661,@,,,@,
+PROS DISAB CODE,662,@,,@,@,@
+PROS AMIS CODES,663,@,,@,@,@
+ACT NEW/REP WS TOT,663.2,@,,,@,
+PROS DISAB W.S.,663.3,@,,,@,
+PROS APPT W.S.,663.4,@,,,,
+PROS 1358,664,@,,,,
+PROS 2529-3,664.1,@,,,,
+PROS WORK ORDER,664.2,@,,,,

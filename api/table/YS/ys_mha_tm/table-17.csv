@@ -1,0 +1,59 @@
+OBX(6) Field Name,Seq,DT,Len,Opt,Rep,Fixed Value,Code Tbl,Example Value,Implementation Notes
+Set ID - OBX,1,SI,4,R,False,True,,6,This is always “6” to indicate the 6<sup>th</sup> OBX instance
+Value Type,2,ID,2,R,False,True,0125,CE,This is always “CE” in the 6<sup>th</sup> OBX instance
+Observation Identifier,3,CE,478,R,False,,,,
+Identifier,1,ST,0,NS,,,,,
+Text,2,ST,20,R,,True,,SITELOC,This is always “SITELOC” in the 6<sup>th</sup> OBX instance
+Name of Coding System,3,ID,0,NS,,,,,
+Alternate Identifier,4,ST,0,NS,,,,,
+Alternate Text,5,ST,0,NS,,,,,
+Name of Alternate Coding System,6,ID,0,NS,,,,,
+Observation Sub-ID,4,ST,20,NS,,,,,
+Observation Value,5,ST,50,R,False,,,22,"Pointer to QUIC SORT DATA FILE (#736), that is the pointer to the Hospital Location (file \#44) which is associated with the Ward Location (file \#42)"
+Units,6,CE,483,NS,,,,,
+References Range,7,ST,60,NS,,,,,
+Abnormal Flags,8,IS,5,NS,,,,,
+Probability,9,NM,5,NS,,,,,
+Nature of Abnormal Test,10,ID,2,NS,,,,,
+Observation Result Status,11,ID,1,R,False,True,0085,F,This is always “F”
+Effective Date of Reference Range Values,12,TS,26,NS,,,,,
+User Defined Access Checks,13,ST,20,NS,,,,,
+Date/Time of the Observation,14,TS,26,NS,,,,,
+Producer's Reference,15,CE,483,NS,,,,,
+Responsible Observer,16,XCN,2930,NS,,,,,
+Observation Method,17,CE,483,NS,,,,,
+Equipment Instance Identifier,18,EI,427,NS,,,,,
+Date/Time of the Analysis,19,TS,26,NS,,,,,
+Reserved for harmonization with V2.6,20,varies,1,NS,,,,,
+Reserved for harmonization with V2.6,21,varies,1,NS,,,,,
+Reserved for harmonization with V2.6,22,VARIES,567,NS,,,,,
+Performing Organization Name,23,XON,179,R,False,,,,
+Organization Name,1,ST,50,R,,,,VAMC Name,Site Name
+Organization Name Type Code,2,IS,0,NS,,,,,
+ID Number,3,NM,0,B,,,,,
+Check Digit,4,NM,0,NS,,,,,
+Check Digit Scheme,5,ID,0,NS,,,,,
+Assigning Authority,6,HD,0,NS,,,,,
+Identifier Type Code,7,ID,0,NS,,,,,
+Assigning Facility,8,HD,0,NS,,,,,
+Name Representation Code,9,ID,0,NS,,,,,
+Organization Identifier,10,ST,20,R,,,,402,Site Number
+Performing Organization Address,24,XAD,631,R,False,,,,
+Street Address,1,SAD,134,R,,,,,
+Street or Mailing Address,1,ST,120,R,,,,123 Main St.,The 1st Line of the street address of the VAMC where patient has been treated
+Street Name,2,ST,0,NS,,,,,
+Dwelling Number,3,ST,12,O,,,,,
+Other Designation,2,ST,120,RE,,,,2nd line of street address,"The 2nd Line of the street address of the VAMC where patient has been treated, if available"
+City,3,ST,50,R,,1,,North Palm Beach address,City where the VAMC is located
+State or Province,4,ST,50,R,,1,,FL,VACM state
+Zip or Postal Code,5,ST,12,R,,1,,33408,VAMC zip code
+Country,6,ID,0,NS,,,,,
+Address Type,7,ID,0,NS,,,,,
+Other Geographic Designation,8,ST,0,NS,,,,,
+County/Parish Code,9,IS,0,NS,,,,,
+Census Tract,10,IS,0,NS,,,,,
+Address Representation Code,11,ID,0,NS,,,,,
+Address Validity Range,12,DR,0,NS,,,,,
+Effective Date,13,TS,0,NS,,,,,
+Expiration Date,14,TS,0,NS,,,,,
+Performing Organization Medical Director,25,XCN,3002,NS,,,,,

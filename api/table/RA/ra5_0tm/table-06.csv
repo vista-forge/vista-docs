@@ -1,0 +1,15 @@
+**FILE**,**NAME**,**DESCRIPTION**
+70,RA DAILY LOG,This template is used to sort exams by exam date and hospital division.
+70,RA OUTSIDE LIST,This template is used to sort the outside film registry.
+71,RA ALPHA LIST OF ACTIVES,This template is used to determine which procedures are active and put them in alphabetical order.
+71,RA PROCEDURES BY AMIS,This template is used to sort procedures by major AMIS code.
+71,RA PROCEDURES BY AMIS CODES,This template sorts procedures by AMIS code and then by CPT code.
+71,RA SERIES ONLY,"This template is used to sort procedures by ""Series"" type only."
+74.4,RA ALL UNPRINTED,This template is used to sort the Unprinted Reports List for the report distribution queue.
+74.4,RA CLINIC BY PRINT DATE,"This template sorts the distribution queue by clinic location. Also, it sorts reports by print status."
+74.4,RA WARD BY PRINT DATE,This template sorts reports in the ward distribution queue by print date.
+75.1,RA REQ REJECTED SORT,This template sorts orders by date desired.
+78.2,RA FLASH PRINT,This template sorts the print formats by name for printing label set-ups.
+79.1,RA EXAM ROOM LIST,This template sorts examination rooms by Radiology/Nuclear Medicine location.
+79.1,RA IMAGE LOC LIST,This template is used to sort location parameters by imaging location.
+200,RA PERSONNEL LIST,"This template sorts Radiology/Nuclear Medicine personnel by classification (e.g., technologist)."

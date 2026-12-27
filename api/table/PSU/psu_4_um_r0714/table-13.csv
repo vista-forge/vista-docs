@@ -1,0 +1,15 @@
+ALLERGIES/ADVERSE EVENTS INFORMATION STATISTICS DATA FIELD SPECIFICATIONS
+DATA ELEMENT
+Allergy/Adverse Event ID = Facility station number + IEN in Patient Allergies File
+Patient SSN
+Patient ICN
+Reactant
+Reactant File
+Allergy Type
+Origination Date/time
+Originator’s Service/Section
+Observed/Historical Flag
+Mechanism
+Event Date/Time
+Observed – Severity
+Sign/Symptom(s)

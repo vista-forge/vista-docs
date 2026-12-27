@@ -1,0 +1,26 @@
+Application Name,Minimum Version
+Automated Information Collection System (AICS),V 3.0
+Adverse Reaction Tracking (ART),V 4.0
+Authorization/Subscription Utility (ASU),V 1.0
+Consult/Request Tracking,V 3.0
+Gen. Med. Rec.-Vitals,V 4.0
+Health Summary,V 2.7
+HL7,V 1.6
+Inpatient Medications (IM),V 5.0
+Kernel,V 8.0
+Laboratory,V 5.2
+Lexicon Utility,V 2.0
+National Drug File (NDF),V 4.0
+Order Entry/Results Reporting (OE/RR),V 3.0
+Outpatient Pharmacy,V 7.0
+Patient Care Encounter (PCE),V 1.0
+Pharmacy Data Management (PDM),V 1.0
+Problem List,V 2.0
+Radiology/Nuclear Medicine,V 5.0
+RPC Broker,V 1.1
+Registration,V 5.3
+Scheduling,V 5.3
+Text Integration Utilities (TIU),V 1.0
+ToolKit,V. 7.3
+VA FileMan,V 22.0
+Visit Tracking,V 2.0

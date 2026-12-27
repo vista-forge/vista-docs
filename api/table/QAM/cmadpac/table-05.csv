@@ -1,0 +1,20 @@
+Question:,What is a group?
+,
+Answer:,"A group is made up of one or more or all of the entries from a file. The file might contain wards, patient names, services, treating specialties, etc."
+,______________
+Question:,When should I build a group?
+,
+Answer:,"First, review the description of each of the conditions you are going to use. If any of the descriptions mention a group, then you must decide if you want every entry in that file or only a subset of the file entries. If you want a subset, you must use the Group Edit option to build the group. If you want all the entries, respond by striking the <RET> key in the monitor edit (not group edit) to any of the group prompts."
+,______________
+Question:,What if I don't know what members are in the group?
+,
+Answer:,"If you know what members you want but do not know if a group has already been built, use the Group File Inquire option. If you do not know the contents of the file you need, check Appendix B of this Guide to see if a list of members is provided along with the condition. If not, then the list is most likely specific to the site. Either ask IRM for a print out of the members or query the file (enter ??) in the Group Edit option."
+,______________
+Question:,I sometimes need to leave in the middle of building a monitor and when I return don't remember where I left off.
+,
+Answer:,"At the ""Select CONDITION:"" prompt, enter one question mark. If you have already entered conditions, your list should appear numbered after the statement ""ANSWER WITH CONDITION NUMBER:"". You may choose each condition and view the responses already entered by moving down through the prompts by striking the <RET> key."
+,______________
+Question:,How can I use the same condition twice in a monitor?
+,
+Answer:,"Enter the condition in quotes (e.g., ""LAB""). The entire name of the condition does not have to be entered, just enough to single it out."
+,______________

@@ -1,0 +1,43 @@
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Tbl**,**Ex Val**
+Transaction Type,1,IS,35,R,False,VA481,V
+Dispensing System,2,ST,10,R,False,,PYX12
+Device Name,3,ST,10,R,False,,PYX12
+Drawer Number,4,ST,2,R,False,,10
+Pocket Descriptor,5,ST,5,RE,False,,15B
+Item ID,6,CE,107,R,False,,
+identifier,1,ST,15,R,,,12345
+text,2,ST,30,R,,,ASPIRIN
+name of coding system,3,ST,5,RE,,,99PSD
+alternate identifier,4,ST,15,RE,,,98767
+alternate text,5,ST,30,RE,,,ASPIRIN
+name of alternate coding system,6,ST,7,RE,,,99PSP
+Item Class,7,ST,1,RE,False,,1
+Expected Begin Count,8,NM,8,RE,False,,20
+Actual Begin Count,9,NM,8,R,False,,19
+Transaction Amount,10,NM,8,R,False,,2
+User ID,11,XCN,60,R,False,,
+ID number (ST),1,ST,10,R,,,12345
+family name,2,FN,24,R,,,
+�  surname,1,ST,22,R,,,LASTNAME
+given name,3,ST,22,R,,,FIRSTNAME
+second and further given names or initials thereof,4,ST,1,RE,,,
+Witness ID,12,XCN,60,R,False,,
+ID number (ST),1,ST,10,R,,,12345
+family name,2,FN,24,R,,,
+�  surname,1,ST,24,R,,,LASTNAME
+given name,3,ST,24,R,,,FIRSTNAME
+Total Item Count,13,NM,8,RE,False,,20
+Facility Code,14,XON,28,RE,False,,
+organization name,1,ST,15,RE,,,ALBANY
+organization name type code,2,IS,1,RE,,0204,D
+ID Number,3,NM,10,RE,,,500
+Ward,15,CE,26,RE,False,,
+identifier,1,ST,10,RE,,,12345
+text,2,ST,15,R,,,GENMED3E
+Subdrawer,16,ST,2,RE,False,,A1
+Pocket Capacity,17,NM,8,RE,False,,50
+Pocket Reorder Level,18,NM,8,RE,False,,25
+Transaction Date/Time,19,TS,12,R,False,,
+Transaction Date,1,ST,12,R,,,200506151336
+Lot Number,20,ST,30,NS,False,,123456789A
+Serial Number,21,ST,30,NS,False,,123456789

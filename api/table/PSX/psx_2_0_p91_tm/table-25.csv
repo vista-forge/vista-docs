@@ -1,0 +1,5 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+Order Control,1,2,ID,R,N,,0119,"This will always be a new order, NW."
+Order Facility Name,21,60,XON,O,Y,,,This field will contain the pharmacy division name and unique pharmacy division number.
+Ordering Facility Address,22,106,XAD,O,Y,,,This field contains the return mailing address for the sending pharmacy division.
+Ordering Facility Phone Number,23,48,XTN,O,Y,,,This is the phone number for the sending pharmacy division.

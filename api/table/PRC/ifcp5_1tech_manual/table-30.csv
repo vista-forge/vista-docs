@@ -1,0 +1,26 @@
+File \#,File Name
+,Contents/Description
+421,FUND DISTRIBUTION
+,Contains the transaction used to distribute funds to control points.
+421.1,MULTIPLE DISTRIBUTION
+,This file is used by the Funds Distribution module to multiply distribute funds to control points.
+421.2,CALM/LOG TRANSMISSION RECORD
+,Contains a history of the CALM/LOG Transactions that have been transmitted to Austin. This information is stored by Batch Number and Transaction Number.
+421.3,CALM ERROR MESSAGES
+,Contains a listing of all the CALM Error Messages specified in MP4 Part V. This file is used by Accounting to look up these messages.
+421.4,FISCAL LOCK
+,This file is used to “mark” a record while it is being edited. It serves to ensure that simultaneous editing of financial/procurement records does not occur.
+421.5,INVOICE TRACKING
+,This file is used to record payment invoices that require Control Point sign-off.
+421.6,FUND DISTRIBUTION (TEMP TRANS)
+,This file is used by the Funds Distribution module to distribute funds to Control Point.
+421.7,INVOICE DLN COUNTER
+,This file is used to generate sequential tracking numbers for Invoice Tracking.
+421.8,FISCAL STACKED DOCUMENTS
+,This file will hold the printouts that are automatically generated within IFCAP. The user may then select to print from this file at a later date/time.
+421.9,INVOICE PARTIAL COUNTER
+,This is a file of partial number counters in which each obligation has its own counter. It is used to get the next available partial number for a payment voucher associated with a given obligation.
+422,CALM/LOG TEMPLATE MAPS
+,This file is used to construct code sheets for CALM and LOG I.
+422.2,COUNTER
+,This file is just a collection of counters.

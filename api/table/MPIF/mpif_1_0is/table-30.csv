@@ -1,0 +1,13 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,Item,Element Name,MPI Description
+1,26,TS,R,,,00025,Query Date/Time,Date/Time query built
+2,1,ID,R,,,00026,Query Format Code,R – for record orientated response
+3,1,ID,R,,,00027,Query Priority,I for immediate
+4,10,ST,R,,,00028,Query ID,Integration Control Number
+5,1,ID,O,,0107,00029,Deferred Response Type,No value passed by the MPI
+6,26,TS,O,,,00030,Deferred Response Date/Time,No value passed by the MPI
+7,10,CQ,R,,,00031,Quantity Limited Request,1<component separator> RD
+8,250,XCN,R,Y,,00032,Who Subject Filter,"repeat patient ID list including ICN,SSN AND site/DFN"
+9,250,CE,R,Y,,00033,What Subject Filter,DEM for demographics GID for Generate new identifier
+10,250,CE,R,Y,,00034,What Department Data Code,No value passed by the MPI
+11,20,CM,O,Y,,00035,What Data Code Value Qual,No value passed by the MPI
+12,1,ID,O,,0108,00036,Query Results Level,No value passed by the MPI

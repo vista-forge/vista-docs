@@ -1,0 +1,53 @@
+File #,File Name,Description
+44,HOSPITAL LOCATION,This file contains information about hospital locations.
+100,ORDER,This is the file of orders/requisitions made for any package through the Order Entry Option (OR).
+100.01,ORDER STATUS,This file contains the possible statuses that may be associated with an order.
+100.02,NATURE OF ORDER,This file should not be added to or deleted from. It determines the actions that are to be taken based on the nature of an order or change to an order. The file is initially populated with data that seems the most appropriate. Sites may find it necessary to change some of the fields for entries in this file.
+100.03,ORDER REASON,"This file is used to define the possible reasons for DC/ing/canceling an order. The entries are identified by package so that each package can have its own set of reasons. Sites may wish to modify the entries in this file to fit their needs. It is important to maintain the correct links to the Radiology Reason file if modifications are made. These links are maintained in the CODE field. For Radiology Reasons, the code field is the internal # of the Radiology Reason file, followed by the characters RA. This file points to the Nature of Order file. This relationship is what identifies the appropriate actions to take for any DC reason."
+100.04,ORDER CHECK OVERRIDE REASONS,"This file contains pre-defined override reasons that can be used when order checks are overridden. Note: Although an option to edit this file was not provided, there aren’t any known restrictions to sites adding override reasons. Sites that can add a new entry to ORDER CHECK OVERRIDE REASONS via FileMan may do to. However, the original list of override reasons should NOT be edited or deleted."
+100.05,ORDER CHECK INSTANCES,This file contains records of order checks that were presented to the user at the time of accepting or signing an order.
+100.2,OE/RR PATIENT EVENT FILE,"This file is used by CPRS to track what happened to a patient's orders as a result of an event, such as an MAS movement or returning from the OR."
+100.22,OE/RR PRINT FIELDS,"Entries in this file with an internal number >1000 have been exported with the OE/RR package. Every time a new version of OE/RR is installed, the entries above are removed and overwritten. If you want to use one of these exported entries, transfer the entry to a number less than 1000 and give it a new name so that it can be differentiated from the exported entry."
+100.23,OE/RR PRINT FORMATS,"Entries in this file with an internal number >1000 have been exported with the OE/RR package. Every time a new version of OE/RR is installed the entries above 1000 are removed and overwritten. If you want to use one of these exported entries, transfer the entry to a number less than 1000 and give it a new name so that it can be differentiated from the exported entry."
+100.24,OE/RR PT SEL COMBO,"This file is used by CPRS to store a user's ""Combination"" default patient selection settings. It operates behind the scenes, and direct user access is neither provided nor provided."
+100.4,OE/RR ERRORS,This file contains a record of events that failed or errored out during the use of OE/RR. This file is not to be edited. It is for debugging purposes. Entries in this file are automatically purged. The life of an entry depends on the parameter ERROR DAYS in the Parameters file.
+100.5,OE/RR RELEASE EVENTS,This file contains the locally-defined events that can release delayed orders within each division. It is strongly recommended that this file not be edited with File Manager. Please use the edit options provided within CPRS.
+100.6,OE/RR AUTO-DC RULES,This file contains the locally-defined rules that control if and when active orders are automatically discontinued within each division. It is strongly recommended that this file not be edited using File Manager. Please use the edit options provided in CPRS.
+100.7,OE/RR EPCS PARAMETERS,This file stores the electronic Prescribing of Controlled Substances (e-PCS) parameters used by CPRS.
+100.8,ORDER CHECKS,This file contains the Order Checks used in CPRS.
+100.9,OE/RR NOTIFICATIONS,"This file contains data used to generate notifications. Packages determine if a notification should be sent, then send the patient ID and notification ID (IEN in this file) to order entry routines. Based on the notification IEN, data from this file is used to generate the notification and help determine its recipients."
+100.98,DISPLAY GROUP,This file allows orders to be clustered in groups other than by package. It is similar in structure to the OPTION File (19). This allows display groups to be arranged in a hierarchy. The main entry in this file should be ALL SERVICES. Other entries should be logically subordinate to the ALL SERVICES entry.
+100.99,ORDER PARAMETERS,"This file contains site specific parameters for OE/RR. It has only one entry, Hospital."
+101,PROTOCOL,This file contains the orderables and methods for accomplishing orders (protocols) within CPRS.
+101.41,ORDER DIALOG,"This file contains the information needed to define how to prompt for each order, what values are acceptable, etc."
+101.42,ORDER URGENCY,This file contains the urgencies to assign to an order.
+101.43,ORDERABLE ITEMS,This file contains the orderable items to use in CPRS.
+101.45,AP DIALOG CONFIG,"This file contains the information for the configuration of the AP Dialog for CPRS for AP ordering. There is one AP Dialog form which can be reused for any orderable item for AP. This configuration will allow for control over default values, the ability to find controls/prompts, and to build prompt assistance elements (builder blocks) that aid the user in populating the specimen description or word processing fields such as clinical history."
+101.52,ORDER DEA ARCHIVE INFO FILE,This file contains the Drug Enforcement Agency (DEA) required prescription information for outpatient controlled substances at the time of signature. This file must reflect the exact information at the time the provider signed the prescription. Sites MUST NOT edit this file manually or through FileMan because it is information that CPRS is required to maintain by the DEA.
+101.62,PDMP QUERY LOG,This file is used to log Prescription Drug Monitoring Program (PDMP) queries initiated from within CPRS/VistA.
+860.1,ORDER CHECK PATIENT ACTIVE DATA FILE,This file temporarily holds patient data that is used to trigger rules. This file is only edited by the compiled inferencing routine.
+860.2,ORDER CHECK RULE,"This file holds the rules that determine the conditions necessary for a notification or some other action to be performed. Rules consist of a set of Conditional Elements and a set of Element relationship expressions. When an element is found to be TRUE for a patient, it is compared to the other TRUE elements for the patient by evaluating all the Element relation expressions that contain it. If an expression is found to be TRUE then all of the actions defined for that relation are performed."
+860.3,ORDER CHECK ELEMENT,This file holds the definitions for the rule elements. A rule element consists of a set of Boolean expressions. This takes the form of Data Field -> Comparison Operator -> 1 or 2 Comparison fields depending on the Operator.
+860.4,ORDER CHECK DATA FIELD,"This file holds a list of all data fields known to the order check system. It is also the link to the metadictionary, where the Order check system goes to get navigation and data type information."
+860.5,ORDER CHECK DATA SOURCE,This file is just for documentation so the rule editor can keep data fields manageable.
+860.6,ORDER CHECK DATA CONTEXT,This file keeps a list of data contexts. A rule event/element can only compare data fields from the same context. A context may involve several data sources. For example the data context of 'HL7' has a data source for each hl7 segment.
+860.7,ORDER CHECK PATIENT RULE EVENT,This is a short term data archive that holds historical information about triggered rules.
+860.8,ORDER CHECK COMPILER FUNCTIONS,
+860.9,ORDER CHECK NATIONAL TERM,This file holds names of national terms used for order checking; these must be matched to local terms from the Orderable Item or Laboratory Test files.
+861,ORDER CHECK RAW DATA LOG,This file is used primarily by developers and IRM staff to troubleshoot HL7 and other related problems.
+863,OCX MDD CLASS,Metadictionary classes
+863.1,OCX MDD APPLICATION,Metadictionary file
+863.2,OCX MDD SUBJECT,Metadictionary
+863.3,OCX MDD LINK,Metadictionary
+863.4,OCX MDD ATTRIBUTE,Metadictionary
+863.5,OCX MDD VALUES,Metadictionary
+863.6,OCX MDD METHOD,Metadictionary
+863.7,OCX MDD PUBLIC FUNCTION,Metadictionary
+863.8,OCX MDD PARAMETER,Metadictionary
+863.9,OCS MDD CONDITION/FUNCTION,Metadictionary
+864,OCX MDD SITE PARAMETERS,Metadictionary control file used by developers
+864.1,OCX MDD DATATYPE,Metadictionary
+8989.5,PARAMETERS,
+8989.51,PARAMETER DEFINITION,
+8989.52,PARAMETER TEMPLATE,
+8989.53,PARAMETER ENTITY,

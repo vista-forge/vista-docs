@@ -1,0 +1,22 @@
+Segment,Seq \#,Usage,Field Element Name and Values
+MSH,1,R,Field Separator (determined by VistA HL7 package set-up)
+,2,R,Encoding Characters (determined by VistA HL7 package set-up)
+,3,R,Sending Application (determined by VistA HL7 package set-up or by vendor)
+,4,R,Sending Facility (determined by VistA HL7 package set-up or by vendor)
+,5,R,Receiving Application (determined by VistA HL7 package set-up)
+,6,R,Receiving Facility (determined by VistA HL7 package set-up)
+,7,R,Date/Time of Message
+,8,X,Security
+,9,R,Message Type and Event Code
+,10,R,Message Control ID (determined by VistA HL7 package or by vendor)
+,11,R,Processing ID (determined by VistA HL7 Package set-up)
+,12,R,Version ID (determined by VistA HL7Package set-up)
+,13,X,Sequence Number
+,14,X,Continuation Pointer
+,15,X,Accept Acknowledgment Type
+,16,X,Application Acknowledgment Type
+,17,R,Country Code (determined by VistA HL7 Package set-up)
+,18,X,Character Set
+,19,X,Principal Language of Message
+,20,X,Alternate Character Set Handling Scheme
+,21,X,Conformance Statement ID

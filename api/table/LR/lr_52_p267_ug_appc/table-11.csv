@@ -1,0 +1,11 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+4,The following is displayed:,Scan the CODABAR Unit ID,,
+,"Select UNIT ID FOR DISPOSITION: (Bar code)UNIT ID: 49LZ02268 BPOS PLATELETS,20-24 C, 5 DAY EXP. PLATELETS,20-24 C, 5 DAY EXP. POS B POS PLATELETS,20-24 C, 5 DAY EXP.",barcode label identifying unit 49LZ02268.,,
+,DISPOSITION:,,,
+5,The following is displayed: DISPOSITION: MODIFY,Enter “MO” at the prompt.,,
+6,"The following is displayed: DISPOSITION DATE: NOW// <CR> (FEB 02, 2001@9:10) VOLUME (ml): 55//<CR> Note: the displayed date will be current.",Select <CR> at both prompts.,,
+7,The following is displayed: Select MODIFY TO: POOLED PLATELETS 12091 PLTS Unit ID ABO/Rh Selection 1 (unit ID to pool): 49LZ02268 B POS,1,Enter “POOL” at the prompt.,
+8,"The following is displayed: Selection 2 (Unit ID to pool): (Bar code) UNIT ID: 49LZ02269 B POS PLATELETS,20-24 C, 5 DAY EXP. PLATELETS,20-24 C, 5 DAY EXP. POS B POS PLATELETS,20-24 C, 5 DAY EXP.",Scan the CODABAR Unit ID barcode label identifying unit 49LZ02269.,,
+9,"The following is displayed: Selection 3 (Unit ID to pool): (Bar code) UNIT ID: 49LZ02270 B POS PLATELETS,20-24 C, 5 DAY EXP. PLATELETS,20-24 C, 5 DAY EXP. POS B POS PLATELETS, 20-24 C, 5 DAY EXP.",Scan the CODABAR Unit ID barcode label identifying unit 49LZ02270.,,
+10,"The following is displayed: Selection 4 (Unit ID to pool): <CR> Pool will contain the following PLATELETS,20-24 C, 5 DAY EXP. units: ID # Expiration date 1 49LZ902268 B POS Feb 07, 2001 2 49LZ02269 B POS Feb 07, 2001 3 49LZ02270 B POS Feb 07, 2001",Select <CR> at the prompt and confirm ALL OK.,,
+,ALL OK ? YES//<CR>,,,

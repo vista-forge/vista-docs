@@ -1,0 +1,13 @@
+Piece,Description/Field Name,Data,Data Type
+1,SEGMENT NAME,DATAN,Text
+2,IEN for VA GENERIC file (#50.6),50.68,Pointer
+3,Sequence Number,1,Number
+1,"IEN to the file, IEN to the multiple fields.","5217,129",Pointer
+2,Date.Time,3150427.29014,Date
+3,"Multiple field number, field number within the multiple. In this example, its ACTIVE INGREDIENTS multiple field (#14) and ACTIVE INGREDIENTS field (#.01).","14,.01",Number
+4,PPS-N user ID,360,Number
+5,A = Addition to the file,A,Text
+1,Segment Name,DATAN,Text
+2,File,50.68,Number
+3,Sequence,2,Number
+1,"Data Value. In this case, it’s the",129,Free Text

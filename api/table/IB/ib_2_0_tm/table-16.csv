@@ -1,0 +1,123 @@
+Acronym or Term,Definition / Explanation
+ACC,Automated Community Care
+Action Type,The type of event that an application passes to Integrated Billing.
+Admission Sheet,(a.k.a. Attestation Sheet) This is a worksheet commonly used in front of inpatient charts with a workspace available for concurrent reviews.
+ADPAC,Automated Data Processing Applications Coordinator
+ADT,"Admit, Discharge, and Transfer"
+AITC,Austin Information Technology Center
+ALOS,Average Length of Stay
+AMIS,Automated Management Information System
+Annual Benefits,The amount or percentages of coverage for specific types of care under an insurance plan.
+API,Application Programming Interface
+"AR, A/R",Accounts Receivable. This is a system of bookkeeping necessary to track VAMC debt collection.
+Automated Biller,This is a new utility introduced in IB v2.0 for the purpose of establishing third party bills with no user intervention.
+Background Filer,A background job that accumulates charges and causes adjustment transactions to a bill.
+BASC,Billable Ambulatory Surgical Code
+Benefits Used,"The amounts or portions of a patient's insurance policy that have been used (i.e., deductibles, annual or lifetime maximums)."
+Billing Clock,"A 365-day period, usually beginning when a patient is Means Tested and is placed in Category C, through which a patient's Means Test charges are tracked. An inpatient's Medicare deductible co-payment entitles the patient to 90 days of hospital / nursing home care. These 90 days must fall within the 365-day billing clock."
+Block,"A rectangular region on an encounter form. Attributes include position, size, outline type, and header. All other form components are contained within a block, and the position is relative to the block's position."
+Category C,Category C patients are responsible for making co-payments as a result of Means Test legislation.
+Check-off Sheet,"A site configurable printed form containing CPT codes, descriptions, and dollar amounts (optional). Each check-off sheet may be assigned to an individual clinic or multiple clinics."
+Claims Tracking,This is a new module in Integrated Billing that allows for the tracking of an episode of care from scheduling through final disposition of a bill.
+CMN,Certificate of Medical Necessity
+Collateral Visit,A visit by a non-veteran patient whose appointment is related to or associated with a service-connected patient's treatment.
+Column,"A selection list contains one or more columns, a column being a rectangular area that contains a portion of the entries on a selection list. Attributes include position and height."
+Community Care,Medical care received outside of a VA facility.
+Concurrent Reviews,Review of patients by the hospital Utilization Review performed during the patient's hospital stay.
+Consistency Checker,Review of patients by the hospital Utilization Review performed during the patient's hospital stay.
+Continuous Patient,"Patients continuously hospitalized at the same level of care since July 1, 1986."
+Converted Charges,"During the conversion, the BILLS/CLAIMS file (#399) is checked to ensure that each outpatient visit has been billed. For each visit without an established bill, one is established and given a status of CONVERTED."
+Co-payment,"The charges required by legislation, that a patient is billed for services or supplies."
+CPT,"Current Procedural Terminology. A coding method developed by the American Hospital Association to assign code numbers to procedures that are used for research, statistical, and reimbursement purposes."
+Data Field,"A block component that is the means by which data from DHCP is printed to the form. The data is obtained at the time the form is printed (i.e., it is not stored with the form) and can be particular to the patient. A data field can have subfields, which are conceptually a collection of related data fields. Attributes include label, label type (underlined, bold, and invisible), position, data area, data length and position (area on the form allocated to the data), item number, and package interface (the routine used to get the data)."
+DHCP,Decentralized Hospital Computer Program
+Diagnosis Code,"A numeric or alpha-numeric classification of the terms describing medical conditions, causes, or diseases."
+Discharge Summary,An admission summary usually completed by the clinician upon the patient's discharge from the hospital.
+DSS,Document Storage Solutions
+ECME,Electronic Claims Management Engine
+EDI,Electronic Data Interchange
+EICD,Electronic Insurance Coverage Discovery – this refers to the added functionality IB*2*621 delivered to identify patient insurance through an electronic transaction sent to a contracted clearinghouse.
+eIV,electronic Insurance Verification
+Encounter Form,A paper form used to display data pertaining to an outpatient visit and to collect additional data pertaining to that visit.
+Entry Action,An attribute of a package interface. It is MUMPS code that is executed before the interface's entry point is executed.
+EP,Expert Panel
+Exit Action,An attribute of a package interface. It is MUMPS code that is executed after the interface's entry point is executed.
+Form Line,"A block component. A straight line that will be printed to the form. Attributes include orientation (horizontal, vertical), position, and length."
+Form Locator,A block on the UB or HCFA bill form.
+FSC,Financial Services Center
+Group Plan,A specific health insurance plan that an insurance company offers.
+GUI,Graphical User Interface
+HCFA,Health Care Finance Administration
+HCFA-1500,AMA approved health insurance claim form used for outpatient third party billings.
+HCSR,Health Care Service Review
+HINQ,Hospital Inquiry
+HL7,Health Level 7
+Hospital Review,The application of Utilization Review criteria to determine if admissions or continued stay in the hospital meets certain guidelines. Refers to QM mandated reviews.
+HPID,Health Plan Identifier
+IB,Integrated Billing
+ICD-10,"International Classification of Diseases, the Tenth Modification. A coding system designed by the World Health Organization to assign code numbers to diagnoses and procedures for statistical, research, and reimbursement purposes."
+ICD-9,"International Classification of Diseases, the Ninth Modification. A coding system designed by the World Health Organization to assign code numbers to diagnoses and procedures for statistical, research, and reimbursement purposes."
+ICR,Integration Control Registration replaces DBIA (Database Integration Agreement)
+IdM,Identity Management Service
+IIU,Interfacility Insurance Update
+Insurance Data Capture,This is a new module in Integrated Billing that is used to capture and store insurance company and patient insurance information.
+Insurance Review,The input of UR information about insurance company contact and insurance company action.
+Integrated Billing Action,The billing record created when an application passes an event to Integrated Billing that may cause a charge adjustment (increase or decrease) in the amount a debtor may owe; or a supporting event to document an event that causes a charge adjustment to a debtor.
+InterQual Criteria,A method of evaluating appropriateness of care.
+IRM,Information Resources Management
+Item Number,"An attribute that must be specified when defining a data field if the data field's package interface returns a list. The item number is used to specify which item on the list should be printed to the data field. For example, there is a package interface for returning service-connected conditions. The first data field created for a form for displaying a service-connected condition would specify item number one."
+KIDS,Kernel Installation and Distribution System
+Locality Rate,The Geographic Wage Index that is used to account for wage differences (modifiers) in different localities when calculating the ambulatory surgery charge. It is multiplied by the wage component to get the final geographic wage component of the charge.
+Marking Area,"The areas on a selection list that the user marks to indicate selections from the list (e.g., ( ), [ ], { })."
+MAS,Medical Administration Service
+MCCF,Medical Care Collection Fund
+MCCR,Medical Care Cost Recovery The collection of monies by the Department of Veterans Affairs (VA).
+Means Test,A financial report used to determine if a patient may be required to make co-payments for care.
+MIRMO,Medical Information Resources Management Office
+NCPDP,National Council for Prescription Drug Programs
+NHIN,National Health Information Network
+NIF,National Insurance File
+Non-MCCF,Refers to VA Facility staff whose Funds are collected for the Medical Services 360160.
+OEID,Other Entity Identifier
+OIT,Office of Information and Technology
+Options,The different functions within menus.
+Package Interface,"A table that is the method by which the Encounter Form Utilities interface with other packages. Presently there are three types of package interfaces: for printing reports via the Print Manager, printing data to data fields, and for entering data to selection lists. Attributes include entry point, routine, entry action, exit action, protected variables, required variables, data type, data description, and custodial package."
+PBM,Pharmacy Benefits Manager
+PDX,Patient Data Exchange
+Per Diem,The daily co-pay charge for hospital or nursing home care.
+PIMS,Patient Information Management System
+Policy,The specific patient information about a health insurance policy. A policy may reference a group plan.
+Principal Diagnosis,Condition established after study to be chiefly responsible for the patient's admission.
+Print Manager,A utility used to define the reports and encounter forms that should be printed for clinics. It will then print the reports and forms in packets for each appointment specified.
+Problem List,This is a clinical software package used to track a patient's problems across clinical specialties.
+Protected Variable,"An attribute of a package interface. It is a variable that should be ""new'ed"" before calling the interface's entry point."
+Provider,"A person, facility, organization, or supplier that furnishes health care services."
+QM,Quality Management
+Reimbursable Insurance,Health insurance that will reimburse VA for the cost of medical care provided to its subscribers.
+Required Variable,An attribute of a package interface. It is a variable that must exist for the interface's entry point to be called.
+Revenue Code,A code identifying the type of care provided on a third-party bill.
+RFAI,Request For Additional Information
+RPC,Remote Procedure Calls
+SACC,Standards and Conventions Committee
+Security Code,A code assigned to each user identifying him / her specifically to the system and allowing him/her access to the functions / options assigned to him / her.
+Security Key,Used in conjunction with locked options or functions. Only holders of this key may perform these options/functions. Used for options that perform a sensitive task.
+Selection,A component of a selection list. It is a single entry on the list. It is stored with the form and is usually data taken from a file in DHCP such as a CPT code with its description.
+Selection Group,A component of a selection list. It is a named group of selections on the list. Attributes include a header and the print order.
+Selection List,"A block component whose purpose is to contain a list (e.g., a list of CPT codes). The list contains sub columns for marking areas, which are areas meant to be marked to indicate selections being made from the list. Attributes include headers, sub columns, sub column width, sub column type, package interface (the routine used to fill the list), and many attributes for the appearance of the list."
+SSVI,System Shared Verified Insurance A component that moves insurance data between multiple sites that are used by a single patient.
+Stop Code,A three-digit number corresponding to an additional stop/service a patient received in conjunction with a clinic visit. Stop code entries are used so that medical facilities may receive credit for the services rendered during a patient visit.
+Sub-column,"A component of a selection list. It can contain either text such as a CPT code, or a marking area."
+Subfield,"A component of a data field. It can display a single value, whereas a data field can be used to display a collection of related values. Attributes include those for the label and the area on the form to print the data. Also, for package interfaces that return records that have multiple values, the data must be specified."
+TAS,Transaction Application Suite
+Text Area,"A rectangular area in a block that is used to display a word-processing field. The text is automatically formatted to fit within the block. Attributes include the word-processing field, the position, and size of the text area. The text is stored with the form."
+Third Party Billings,Billings where a party other than the patient is billed.
+Tool Kit,A set of pre-configured encounter forms and blocks to facilitate sites' use of the Encounter Forms package.
+UB-82,AMA approved health insurance claim form used for Third Party billings.
+UB-92,AMA approved health insurance claim form used for Third Party billings.
+UR,Utilization Review. A review carried out by allied health personnel at pre-determined times during the hospital stay to assess the appropriateness of care.
+Urgent Care,"Urgent care is a category of walk-in clinic focused on the delivery of ambulatory care in a dedicated medical facility outside of a traditional emergency department (emergency room). Urgent care centers primarily treat injuries or illnesses requiring immediate care, but not serious enough to require an emergency department (ED) visit."
+VACO,VA Central Office
+VHA,Veterans Health Administration
+VISN,Veterans Integrated Service Network
+VistA,Veterans Health Information System and Technology Architecture
+Wage Percentage,The percentage of the rate group unit charge that is the wage component to be used in calculating the HCFA charge for ambulatory surgical procedures.

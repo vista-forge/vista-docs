@@ -1,0 +1,32 @@
+FILE,NAME,DESCRIPTION
+70,RA DIAGNOSTIC BY CASE,This template is used by the Diagnostic Code Entry by Case No. option.
+70,RA EXAM EDIT,This template is used to edit exams.
+70,RA LAST PAST VISIT,This template is used when adding the last visit prior to implementing the VistA Radiology/Nuclear Medicine package.
+70,RA NO PURGE SPECIFICATION,This template is used to set the no purge flag for an exam in the Indicate No Purging of an Exam/report option. Patch RA*5.0*198 set out of order both the ‘Purge Data Function’ [RA PURGE] & ‘Indicate No Purging of an Exam/report’ [RA PURGE] options.
+70,RA OUTSIDE ADD,This template is used to enter outside films for tracking purposes.
+70,RA OUTSIDE EDIT,This template is used to edit information on outside film tracking.
+70,RA OUTSIDE SUPEROK,This template is used to flag an outside film as needing a supervisor's concurrence in order to be released.
+70,RA OVERRIDE,This template is used to override the status of an exam and set it to Complete.
+70,RA REGISTER,This template is used to register patients for exams. It is compiled into the RACTRG* routines.
+70,RA STATUS CHANGE,This template is used for the Status Tracking of Exams option.
+71,RA PRO MAP,Used in mapping the file 71 to file 71.99
+71,RA PROCEDURE EDIT,This template is used to enter and edit procedures. There is an option to select a Master Radiology Procedure File (MRPF) entry when a CPT code is associated with a “DETAILED” Type procedure.
+71.3,RA COMMON PROCEDURE EDIT,This template is used to set up and change the common procedure display used when requesting an exam.
+72,RA STATUS ENTRY,This template is used to enter and edit a status for an exam.
+74,RA PRE-VERIFY REPORT EDIT,This template is used by interpreting resident physicians to edit and pre-verify their reports.
+74,RA PRE-VERIFY REPORT ONLY,This template is used by interpreting resident physicians to pre-verify their reports only.
+74,RA REPORT EDIT,This template is used to enter and edit reports in File #74. It is compiled into the RACTWR* routines.
+74,RA VERIFY REPORT ONLY,This template is used to verify reports in File #74. It is compiled into the RACTVR* routines.
+74.1,RA STANDARD REPORT ENTRY,This template is used to enter standard reports into File #74.
+74.3,RA DISTRIBUTION EDIT,This template is used in the Reports Distribution Edit option.
+74.3,RA DISTRIBUTION LOG,This template is used to enter data in the activity log of File #74.3.
+75.1,RA OERR EDIT,This template is to edit requests by OE/RR V. 2.5 users. It is compiled into the RACTOE* routines.
+75.1,RA ORDER EXAM,This template is used to request an exam.
+75.1,RA QUICK EXAM ORDER,This template is used by OE/RR V. 2.5 users for ordering an exam. It is compiled into the RACTQE* routines.
+78.2,RA FLASH CARD EDIT,"This template is used to enter and edit flash cards, jacket labels, exam labels, report headers and report footers."
+79,RA DIVISION PARAMETERS,This template is used to enter division parameters for the package.
+79.1,RA LOCATION PARAMETERS,This template is used to enter the location parameters for the package.
+79.1,RA SITE MANAGER,This template is used by the IRM Service to define input and printing devices for the package.
+79.2,RA IMAGE PARAMETERS,This template is used to enter parameters for an imaging type.
+79.2,RA ON-LINE CRITERIA,This template is used to enter data associated with the storing of on-line data for an imaging location.
+200,RA PERSONNEL,This template is used to enter Radiology/ Nuclear Medicine personnel into the package.

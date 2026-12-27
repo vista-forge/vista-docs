@@ -1,0 +1,13 @@
+Query Type,Criteria,Definition
+Orders and Consults,Service Category,"Identifies which service the order was sent to. This criterion is based on the Display Group, which is arranged in a hierarchy. Selecting one display group automatically includes any group that is subordinate to it. For example, selecting “Laboratory” will automatically include the various types of lab tests (chemistry, hematology, etc.) subordinate to it. You can also select only one or some of the subordinate services in a Display Group. To do this, click on the plus sign to the left of the Display Group to get a list of all the subordinate services for that group, then choose the subordinate services you wish to include in your search."
+,Order Status,"Identifies the state of the order (pending, active, complete, etc.)"
+,Signature Status,"Identifies the status of the signature (electronically signed, on the chart, etc.)"
+,Abnormal Results,Allows you to search for items related to abnormal results or significant findings associated with a result.
+,Requesting Clinician,Identifies the clinician who initially wrote the order.
+,Order Text,Text that was displayed when the order was signed or the order was updated by a receiving service
+Documents,Title,"Specifies a particular type of document, such as progress notes in general to a specific note title used in a particular clinic. You can search by BOTH title and class"
+,Class,"Document Class refers to Progress Notes, Consults, Procedures, etc."
+,Status,"Status of note: unsigned, uncosigned, etc."
+,Author,Author of document
+,Visit Location,Location of visit
+,Visits/Appointments,Clinic narrows the search to a specific clinic or clinics.

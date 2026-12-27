@@ -1,0 +1,8 @@
+**SEQ**,**LEN**,**DT**,**OPT**,**RP/#**,**TBL**,**Item**,**Element Name**,**VistA Description**
+1,3,ID,B,,,00099,Event Type Code,Refer to table
+2,26,TS,R,,,00100,Recorded Date/Time,Date/Time Event Occurred
+3,26,TS,O,,,00101,Date/Time Planned Event,Not populated or used by the MPI
+4,3,IS,O,,,00102,Event Reason Code,Refer to table
+5,250,XCN,O,Y,,00103,Operator ID,User causing event
+6,26,TS,O,,,01278,Event Occurred,Date/Time of Event
+7,180,HD,O,,,01534,Event Facility,Station Number of facility sending message

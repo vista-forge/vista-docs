@@ -1,0 +1,10 @@
+Field Name,Field Number,Format,Description
+ID,"704.108,.01",FREE TEXT (38 char),"This field is the Global Unique IDentifier (GUID) that identifies the mapping table. A sample ID could be ""{4E41823C-CB5B-499F- BAAC-13626A6CD0D2}""."
+NAME,"704.108,.02",FREE TEXT (Between 1-50 char),"This field is the NAME of the mapping table. A sample could be ""DeviceX ServiceZ""."
+HL7_SENDING_A PPLICATION,"704.108,.03",FREE TEXT (1 to 50 char),"This field is the application sending the HL7 message. This will be used for matching purposes. A sample HL7 SENDING APPLICATION could be ""ServiceZ""."
+ACTIVE,"704.108,.09",SET '0' FOR NO; '1' FOR YES;,This field indicates whether this mapping- table is ACTIVE or not.
+COMMENT,"704.108,.1",FREE TEXT (1- 250 char),"This field is a comment about the mapping- table. A sample COMMENT could be ""Default DeviceX ServiceZ mapping table""."
+SOURCE_ID,"704.108,.21",FREE TEXT (1-50 char),"This field identifies the source of the HL7 message. A sample SOURCE ID could be ""DeviceX""."
+SOURCE_APPLIC ATION,"704.108,.22",FREE TEXT (1-50 char),"This field is the application regarded as the source of the HL7 message. A sample SOURCE APPLICATION could be ""ServiceZ""."
+SOURCE_VERSIO N,"704.108,.23",FREE TEXT (1-50 char),"This field is the version of the source of the HL7 message. A sample SOURCE VERSION could be ""VerN-ReleaseN.NN""."
+SOURCE_TRUSTE D,"704.108,.24",SET '0' FOR No; '1' FOR Yes;,"This field indicates whether data processed via this source/mapping-table is ""trusted"" or not. Only verified data will be filed. Verification may be done with user intervention or it may be automatic. Trusted mapping-tables will have their data filed as ""verified"" without user intervention."

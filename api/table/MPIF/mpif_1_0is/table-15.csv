@@ -1,0 +1,11 @@
+**Error Condition Code**,**Error Condition Text**,**Description/Comment**
+**Success**,,
+0,Message accepted,"Success. Optional, as the AA conveys success. Used for systems that must always return a status code."
+200,Unsupported message type,The Message Type is not supported.
+201,Unsupported event code,The Event Code is not supported.
+202,Unsupported processing ID,The Processing ID is not supported.
+203,Unsupported version id,The Version ID is not supported.
+204,Unknown key identifier,"The ID of the patient, order, etc., was not found. Used for transactions other than additions (e.g., transfer of a non-existent patient)."
+205,Duplicate key identifier,"The ID of the patient, order, etc., already exists. Used in response to addition transactions (Admit, New Order, etc.)."
+206,Application record locked,"The transaction could not be performed at the application storage level (e.g., database locked)."
+207,Application internal error,A catchall for internal errors not explicitly covered by other codes.

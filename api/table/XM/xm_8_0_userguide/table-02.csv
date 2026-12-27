@@ -1,0 +1,33 @@
+**Action Code**,**Description**
+**A**,"Answer—The ""Answer"" command issues a *new* message to send to the sender of the original message."
+**B**,Backup—Back up to the original text of the message or to a particular response.
+**BR**,Print to the Browser.
+**C**,Copy—Create a copy of a message.
+**D**,"Delete—Delete a message by moving it to your ""WASTE"" basket."
+**E**,Edit—Edit a message you sent.
+**F**,Forward—Forward a message to different recipients.
+**H**,"Headerless Print—Print a message without print or header information (i.e., no Subject and From lines)."
+**HG**,Help: Group Information
+**HU**,Help: User Information
+**I**,Ignore—Ignore the message and leave it in the current mail basket.
+**IM**,Include Message—Include any combination of responses from another message in the new message being created.
+**IN**,"Information Only—Toggle whether a message, sent by you, is Information Only, depending on current setting. Recipients *cannot* respond to these messages."
+**K**,"Priority Replies Toggle—Toggle whether or not all future replies to this priority message are received as priority or ordinary, depending on the current setting."
+**L**,"Later—Have the message made ""new"" in your mailbox at a specified later date and time."
+**N**,"New/Un New Toggle—Toggle a message to be new or *not* new, depending on the current setting."
+**P**,Print—Print a message to a specified device.
+**Q**,Query—Obtain general recipient information on a message.
+**Q xxx**,"Query Recipient(s) xxx—Obtain information on a specified recipient of a message, where ""xxx"" represents the name of the recipient."
+**QC**,"Query Current—Obtain information on local recipients who are current (i.e., read all of the responses) on a message."
+**QD**,Query Detailed—Obtain detailed recipient information on a message.
+**QN**,Query Network—Obtain network and detailed recipient information on a message.
+**QNC**,"Query Not Current—Obtain information on local recipients who are *not* current (i.e., have *not* read all of the responses) on a message."
+**QT**,Query Terminated—Obtain information on local recipients who have terminated from a message.
+**R**,Reply—Compose and send a reply to a message.
+**RI**,Reply and Include responses—Compose and send a reply to a message with previous responses included in your reply.
+**S**,Save—Save a message to an existing mail basket or to a new basket that you create on the fly.
+**T**,"Terminate—Terminate a message by putting it in your ""WASTE"" basket and stop receiving any future replies to that message."
+**V**,Vaporize Date Edit—Set a specified date and time to vaporize (delete) a message from your mail basket.
+**W**,Write—Send a *new* message while reading another message.
+**X**,Extract KIDS or PackMan Messages—Provides a list of specific actions you can perform on these types of messages (for IRM personnel or developers).
+**^**,"Exit the Message (caret, ""**^**"")—Acts like the Ignore action code."

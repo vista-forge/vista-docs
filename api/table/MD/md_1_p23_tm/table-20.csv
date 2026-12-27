@@ -1,0 +1,13 @@
+FILE NUMBER,FIELD NUMBER,CROSS REFERENCE,DESCRIPTION
+1702.09,.01,B,"Regular B Cross Reference of the .01 field, name of the instrument."
+,.01,UC,Used to validate a new entry as unique without case sensitivity.
+703.1,.02,ADFN,Used for searches when the user knows the patient name.
+,.03,ADTP,Used for searches when the user knows the date/time performed.
+,.04,AINST,Used for searches when the user knows the name of the instrument.
+,.09,ASTATUS,Sets the status for the Gateway to find studies to process.
+,.05,ASTUDYID,This cross reference provide a quick look up by the study reference ID.
+,.01,B,"Regular B Cross Reference of the .01 field, the upload ID."
+Subfile 703.11,.01,B,"Regular B Cross Reference of the .01 field, upload item."
+703.9,.01,B,"Regular B Cross Reference of the .01 field, Name."
+Subfile 703.91,.01,B,"Regular B Cross Reference of the .01 field, Medicine File Parameters."
+Subfile 703.92,.01,B,"Regular B Cross Reference of the .01 field, Conversion ID."

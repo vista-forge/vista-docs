@@ -1,0 +1,37 @@
+NAME,Menu Text,Type
+,Entry Action / Exit Action / Lock / Routine,
+DESCR:,Description,
+PRCP SURGERY MENU,Surgery Supply Ordering Menu,M
+ENTRY:,"K:$G(PRCP(""DPTYPE""))'=""S"" PRCP S PRCP(""DPTYPE"")=""S"" D DISPLAY^PRCPUSEL I '$G(PRCP(""I"")) S XQUIT=1 D NOMENU^PRCPUSEL",EXIT:
+DESCR:,This is the main menu for the surgery users. It allows surgery users to tie operation codes to specific case carts and instrument kits. It also allows the surgery user to quickly complete orders to SPD for scheduled surgical procedures.,
+PRCP SURGERY ORDER,Enter/Edit Surgical Case Cart Request,R
+ROUTINE:,PRCPCSOR,
+DESCR:,"Allows a Surgery user to quickly place orders to SPD for scheduled operation procedures. The Surgery user can specify the patient and scheduled operation. If there are case carts tied to the operation, the user can quickly release the order to SPD and the picking ticket will automatically print in SPD.",
+PRCP TRANSACTION REG REPORT,Transaction Register Report,R
+ROUTINE:,PRCPRTRA,
+DESCR:,"Produces the Transaction Register Report . The Register stores all transactions which affect the inventory, for a specified month-year. User can select a single item, multiple items, or all items stored in the inventory point.",
+PRCP TRANSACTION REG REPORT,Transaction Register Report,R
+ROUTINE:,PRCPCSOR,
+DESCR:,"Produces the Transaction Register Report . The Register stores all transactions which affect the inventory, for a specified month-year. User can select a single item, multiple items, or all items stored in the inventory point.",
+PRCP UNDO CONVERSION,Undo a Secondary to Primary Conversion,R
+ROUTINE:,EN^PRCPCSPX,LOCK:
+ENTRY:,,EXIT:
+DESCR:,"Reverses (“undoes”) a conversion from Secondary to Primary. That is, the inventory point will become a Secondary once again. All inventory parameters, stock levels, reorder points, procurement sources, and MIS costing sections will automatically be restored to whatever they were immediately prior to conversion. The inventory point will also be reconnected with its former Primary.",
+PRCP UNIT COSTING REPORT,Unit Costing Report,R
+ROUTINE:,PRCPRCOS,
+DESCR:,"Produces the Unit Costing Report. The report lists items stored in the inventory point, showing the item information, unit per issue, SKU, average cost, last cost, and unit cost. This report can be used to verify the correct costing information in the warehouse.",
+PRCP UPDATE SUPPLY STA ITEMSR,Supply Station Item Update,R
+ROUTINE:,INIT^PRCPHLFM,
+DESCR:,"This option will build transactions for supply station secondaries, that will be sent to its associated supply station. Transactions will be created for all items in the selected inventory point whose normal stock level is greater than zero. All transactions will be flagged as either item adds or item edits, as specified by the user of this option.",
+PRCP USAGE DEMAND ANALYSIS,Usage Demand Analysis Report,R
+ROUTINE:,PRCPRUS1,
+DESCR:,"Produces the Usage Demand Analysis Report. The report shows the decrease or increase in usage for items stored in the inventory point. The report will compare a selected month-year to a range of dates (from month-year to month-year) and print the increase or decrease (specified) percentage change (also specified) for the period. The report will show the quantity used in the comparison month, the average quantity used per month for the date range, and the percent increase or decrease in usage. The report will sort from low percent usage to high percent usage. User will be able to select display items in specific group categories; STANDARD; ON-DEMAND; or ALL ITEMS.",
+PRCP USAGE DEMAND ITEM REPORT,Usage Demand Item Report,R
+ROUTINE:,PRCPRUSE,
+DESCR:,"Produces the Usage Demand Item Report. The report shows the reports the usage/distribution within a specified date range of a single item, a set of selected items or of all items stored in the inventory point within a specified date range. User will be able to select display items in specific group categories; STANDARD; ON-DEMAND; or ALL ITEMS. The report can be sorted by NSN (warehouse) or group category (primary or secondary inventory points) with the items in each category sorted either numerically or alphabetically. The report shows item information, unit per issue, last cost, average cost, used month-year, quantity used, total cost, and cumulative quantity and cost totals for each item in the date range.",
+PRCP VOUCHER SUMMARY REPORT,Voucher Summary Report,R
+ROUTINE:,PRCPRVSR,
+DESCR:,Produces the Voucher Summary Report. The report can be used to reconcile the warehouse inventory point for the month.,
+PRCP WHERE ITEM STOCKED REPORT,Display Where An Item Is Stocked,R
+ROUTINE:,PRCPRSTK,
+DESCR:,"Prints a report showing which inventory points stock a specified item. The report includes the distribution point, quantity on hand, and unit per issue. A field labeled ‘OD’ is displayed when the item is classified as ON-DEMAND.",

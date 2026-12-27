@@ -1,0 +1,124 @@
+***Term/Acronym***,***Description***
+AAA,"(Veteran Health Administration) Authentication, Authorization and Accountability Standards"
+AAIP,Authentication and Authorization Infrastructure Program
+ADPAC,Automated Data Processing Application Coordinator
+AMIS,Automated Management Information System
+API,Application Program Interface
+Audit Trail,"A history of the changes made to a record including old data, new data, and the name of the user who made the change. Record of access and modifications"
+BCMA,Bar Code Medication Administration. A VistA software application that validates medications against active orders before the medication is given to the patient.
+BR,Blind Rehabilitation Project
+Blind Rehabilitation Center (BRC),A residential inpatient program that provides comprehensive adjustment to blindness training and serves as a resource to a catchments area usuallycomprised of multiple Veterans Integrated Service Networks (VISN).
+BRC Application Letter,This is a cover letter for a Blind Rehabilitation Center (BRC) Application packet. This letter requires editing and is used to print for individual veterans.
+BRC Follow-up Letter,This is a questionnaire sent to the veteran following blind rehabilitation training. It is used to assist the center or clinic in following-up on the veteran.
+Blind Rehabilitation Outpatient Specialist (BROS),Blind Rehabilitation instructors possessing advanced technical knowledge and competencies in at least two Blind Rehabilitation disciplines at the journeyman level.\[2\]
+CAT,Computer Access Training
+CARF,Commission on the Accreditation of Rehabilitative Facilities
+CCOW,Clinical Context Object Work Group
+CCOW Term Telnet,"An application (written in Delphi) which is RPCBroker aware and capable of CCOW with CCOW, which can be used to access the Roll and Scroll environment, such as List Manager, in VistA."
+CCOW Timing Program,"A program, written in Delphi that tests the amount of time for Remote Procedure Calls to be processed by the server."
+CHISS,Common Health Information Security Services
+C&P,Compensation & Pension
+Claim Letter,This is a cover letter to a Veterans Administration Regional Office (VARO) when filing a claim on behalf of a VIST veteran. This letter is used to print for individual veterans.
+Common Procedure Terminology (CPT),"A method for coding procedures performed on a patient, for billing purposes."
+CPRS,"A VistA software application that provides an integrated patient record system for use by clinicians, managers, quality assurance staff, and researchers"
+CPRS/CCR,Computerized Patient Record System/Computerized Clinical Reminder Module
+CPRS/VSM,Computerized Patient Record System/Vital Signs Module
+Computerized Patient Record System (CPRS),"A clinical record system that integrates many VistA packages to provide a common entry and data retrieval point for clinicians and other hospital personnel. (CPRS). CPRS is a Veterans Health Information Systems and Technology Architecture (VistA) software application that enables clinicians, nurses, clerks, and others to enter, review, and continuously update all information connected with patients."
+Context Vault,Data store that houses user sign-on credentials in a CCOW user context.
+DaIS,Development and Infrastructure Support
+DBIA,Data Base Integration Agreement
+DELPHI,"A Rapid Application Development (RAD) system/application developed by Borland International, Inc. Delphi is similar to Visual Basic from Microsoft, but whereas Visual Basic is based on the BASIC programming language, Delphi is based on Pascal."
+Division,The subunit under institute has 5-6 digits/letter division ID and less than a 35 character name
+EJB,Enterprise Java Bean
+Encounter,"A contact between a patient and a provider who has the primary responsibility of assessing and treating the patient. A patient may have multiple encounters per visit. Outpatient encounters include scheduled appointments and walk-in unscheduled visits. A clinician’s telephone communications with a patient may be represented by a separate visit entry. If the patient is seen in an outpatient clinic while an inpatient, this is treated as a separate encounter."
+Episode of Care,"An interval of care by a health care facility or provider for a specific medical problem or condition. It may be continuous or it may consist of a series of intervals marked by one or more brief separations from care, and can also identify the sequence of care (e.g., emergency, inpatient, outpatient), thus serving as one measure of health care provided."
+FSOD,Functional Status Outcomes Database
+Graphical User Interface (GUI),"A type of display format that enables users to choose commands, initiate programs, and other options by selecting pictorial representations (icons) via a mouse or a keyboard."
+HCFA,Health Care Financing Administration
+HCPCS,HCFA Common Procedure Coding System
+HFS,Host File Server is a system (WinNT/Dec Alpha) file access mechanism that enables the M software (server software) to access the system-level files.
+Health*<u>e</u>*Vet-VistA,"The Health*<u>e</u>*Vet-VistA architecture will be a services-based architecture. Applications will be constructed in tiers with distinct user interface, middle and data tiers. Two types of services will exist, core services (infrastructure and data) and application services (a single logical authoritative source of data)."
+HIPAA,"Health Insurance Portability and Accountability Act of 1996. Also referred to as, HIPAA."
+HL7,Health Level Seven
+HSD&D,Health Systems Design & Development
+HSM,Hospital-Supplied Self Medication
+HTTP,Hyper Text Transfer Protocol
+HTTPS,Secured HTTP Protocol
+ICD9,International Classification of Diseases 9<sup>th</sup> Edition
+ICN,Identification Control Number
+IDL,Iterative Development Lifecycle
+IE,Internet Explorer
+IEN,Internal Entry Number
+Independent Verification and Validation (IV&V),"The IV&V team supports the HSD&D mission by promoting standardization, improving software release quality and effectiveness of healthcare delivery through planned and controlled evaluation, testing, and integration of healthcare information systems. Visit the http://vista.XXX.va.XXX/ivv/ site for additional information."
+Inpatient Visit,"The admission of a patient to a VAMC and any clinically significant change related to treatment of that patient. For example, a treating specialty change is clinically significant, whereas a bed switch is not. The clinically significant visits created throughout the inpatient stay would be related to the inpatient admission visit. If the patient is seen in an outpatient clinic while an inpatient, this is treated as a separate encounter."
+Institution,"A major hospital with subdivisions, usually has a name \< 30 letters and a three-digit division ID"
+Invitation for VIST Review,"This is an invitation to blinded veterans from VIST, offering a health evaluation. Veterans may accept or deny the invitation. This letter satisfies the requirements of M-2, Part XXIII and is meant to be printed as a mass mailing."
+IP,Meds Inpatient Medications
+IRM,Information Resources Management
+IRS Exemption Letter,This letter advises the Internal Revenue Service of legally blind status of veterans. This letter requires editing and is to be printed for individual veterans.
+ISO,Information Security Officer
+ISSRA,Interim Security Services for Rehosted Applications
+Iterative Development,"The technique used to deliver the functionality of a system in a successive series of releases of increasing completeness. Each iteration is focused on defining, analyzing, designing, building, and testing a set of requirements."
+IV,Intravenous
+J2EE,"The Java 2 Platform, Enterprise Edition (J2EE) is an environment for developing and deploying enterprise applications. The J2EE platform consists of a set of services, APIs, and protocols that provide the functionality for developing multi-tiered, Web-based applications."
+JAAS,[Java Authentication and Authorization Service. For more information refer to the JAAS Web site at the following address: http://java.sun.com/products/jaas/index-14.html](http://java.sun.com/products/jaas/index-14.html)
+JAVA,Java is a programming language. It can be used to complete applications that may run on a single computer or be distributed among servers and clients in a network.
+JCAHO,Joint Commission on the Accreditation of Health Care Organizations
+JDBC,Java Database Connection
+JSP,Java Server Page
+Kernel,"Set of VistA software routines that function as an intermediary between the host operating system/application and the VistA application packages such as Laboratory, Pharmacy, IFCAP, etc. The Kernel provides a standard and consistent user and programmer interface between application packages and the underlying M implementation."
+Kiosk,Public workstations shared by multiple users.
+List Manager,A VistA software product that creates a framework for user actions. List Manager is part of the VistA software infrastructure.
+LOINC,Logical Observation Identifier Names and Codes
+MAH,Medication Administration History
+MAS,Medical Administration Service
+MH Assistant,Mental Health Assistant
+MPI,Master Patient Index
+MST,Military Sexual Trauma
+MTAS,Middle Tier WebLogic Application Server
+MVC,Model View Controller
+New Person (#200) File,"A VistA file that contains data on employees, users, practitioners, etc. of the VA."
+NOIS,National Online Information System
+NVS,National VistA Support
+O-R,Object-Relational
+OCS,VA Office of Cyber Security
+OID,Oracle Internet Directory
+ORACLE,"Oracle is a relational database that supports the Structured Query Language (SQL), now an industry standard."
+ORACLE 9iAS,Oracle 9i Application Server
+PATS,"Patient Advocate Tracking System/application. When completed, the Patient Advocate Tracking System/application will replace the current, site-based Patient Representative package with a national level application."
+PCE,Patient Care Encounter
+PIMS,Patient Information Management System
+PIR,Patient Incident Review File
+PLU,Patient Lookup
+PSC,Patient Service Construct
+PSD,Patient Service Demographics
+PSL,Person Service Lookup
+PRN,"Pro Re Nata, Latin meaning ‘as needed’"
+Prototype,An initial working model as proof of concept of a product or new version of an existing product.
+Provider,The entity that furnishes health care to consumers. An individual or defined group of individuals who provide a defined unit of health care services (defined = codable) to one or more individuals at a single session.
+PTF,Patient Treatment File (PTF) at AAC
+RDBMS,Relational Database Management System
+Registration,Registration File
+RN,Registered Nurse
+ROES,Remote Order Entry System
+SAS,"SAS is a company that provides data analysis, data mining, and data storage"
+ScreenMan,VA FileMan utility that provides a screen-oriented interface for editing and displaying data
+SDD,Software Design Document
+SQA,Software Quality Assurance
+SDS,Standard Data Service
+SRS,Software Requirements Specifications
+SSL,Secure Socket Layer
+SSO,Single Sign On
+TCP/IP,Transmission Control Protocol/Internet Protocol
+Thin-client,"A simple client program, which relies on most of the function of the system being in the server, usually the Web browser in a Web domain"
+TIU,Text Integration Utility
+User,"An Administrator, a Clinician, or a Researcher"
+VA,Veterans Affairs
+VA FileMan,VistA database management system.
+VAMC,Veterans Affairs Medical Centers
+VARO,Veterans Administration Regional Office
+VHA,Veterans Health Administration
+VISN,Veterans Integrated Service Network
+VIST,Visual Impairment Service Team
+VistA,Veterans Health Information Systems and Technology Architecture
+VistA MailMan,VistA electronic mail system

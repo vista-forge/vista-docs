@@ -1,0 +1,11 @@
+col_1,col_2,Resolution Viewer pane.
+,Remove all images,Removes all of the images from Full Resolution Viewer pane.
+,Print Image,Prints the image.
+,Flip Vertical,Flips the image vertically.
+,Flip Horizontal,Flips the image horizontally.
+,Invert Image,Inverts the image.
+,Reset Image,Adjusts the image to its original size.
+,,
+,Increases or decreases magnification.,
+,Increases or decreases brightness.,
+,Increases or decreases contrast.,

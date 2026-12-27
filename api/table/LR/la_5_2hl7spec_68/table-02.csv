@@ -1,0 +1,4 @@
+Seq,Len,DT,R/O/C,VA R/O/C,RP#,TBL \#,Element Name
+1,2,ID,R,R,,8,Acknowledgment Code
+2,20,ST,R,R,,,Message Control ID
+3,80,ST,,C,,,Text Message

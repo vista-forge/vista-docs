@@ -1,0 +1,20 @@
+**Field Name**,**Optionality**,**Data Type**,**Value**,**Comments**
+Segment ID,M,AN 2/2,‘GS’,Functional Group Header
+Field delimiter,M,AN 1,‘^’,
+Functional Identifier Code,M,ID 2/2,‘SC’,Sales Catalog
+Field delimiter,M,AN 1,‘^’,
+Application Sender’s Code,M,AN 2/15,‘NIF’,
+Field delimiter,M,AN 1,‘^’,
+Application Receiver’s Code,M,AN 2/15,‘IFCAP’,
+Field delimiter,M,AN 1,‘^’,
+Date,M,DT 6/6,,Format YYMMDD
+Field delimiter,M,AN 1,‘^’,
+Time,M,TM 4/4,,Format HHMM
+Field delimiter,M,AN 1,‘^’,
+Group Control Number,M,N0 1/9,,
+Field delimiter,M,AN 1,‘^’,
+Responsible Agency Code,M,ID 1/2,‘X’,Accredited Standards Committee X12
+Field delimiter,M,AN 1,‘^’,
+Version/Release,M,AN 1/12,‘003040’,
+Field delimiter,M,AN 1,‘^’,
+Segment Terminator,M,AN 1,‘|’,

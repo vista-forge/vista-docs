@@ -1,0 +1,19 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13,col_14,col_15,col_16,col_17,col_18,col_19,col_20,col_21,col_22,col_23,col_24
+**Name**,,**Seq**,,**DT**,,**Len**,,**Opt**,,**Rep**,,**Min**,,**Max**,,**Tbl**,,**Predicate**,,**Fixed Val**,**Ex Val**,,**Reference**
+¦nbsp; surname from partner/spouse,5,,ST,,3,,NS,,,,0,,0,,,,,,,,,,
+given name,3,,ST,,30,,RE,,,,0,,1,,,,,,,,,ONE TIUHL7,9.6.1.11
+second and further given names or initials thereof,4,,ST,,3,,NS,,,,0,,0,,,,,,,,,,
+"suffix (e.g., JR or III)",5,,ST,,3,,NS,,,,0,,0,,,,,,,,,,
+"prefix (e.g., DR)",6,,ST,,3,,NS,,,,0,,0,,,,,,,,,,
+"degree (e.g., MD)",7,,IS,,3,,NS,,,,0,,0,,0360,,,,,,,,
+source table,8,,IS,,30,,RE,,,,0,,1,,0297,,,,,,,USSSA,HL70297
+assigning authority,9,,HD,,3,,NS,,,,0,,0,,,,,,,,,,
+name type code,10,,ID,,3,,NS,,,,0,,0,,0200,,,,,,,,
+identifier check digit,11,,ST,,3,,NS,,,,0,,0,,,,,,,,,,
+code identifying the check digit scheme employed,12,,ID,,3,,NS,,,,0,,0,,0061,,,,,,,,
+identifier type code (IS),13,,IS,,3,,NS,,,,0,,0,,,,,,,,,,
+assigning facility,14,,HD,,3,,NS,,,,0,,0,,,,,,,,,,
+Name Representation code,15,,ID,,3,,NS,,,,0,,0,,0465,,,,,,,,
+name context,16,,CE,,3,,NS,,,,0,,0,,0448,,,,,,,,
+name validity range,17,,DR,,3,,NS,,,,0,,0,,,,,,,,,,
+name assembly order,18,,ID,,3,,NS,,,,0,,0,,0444,,,,,,,,

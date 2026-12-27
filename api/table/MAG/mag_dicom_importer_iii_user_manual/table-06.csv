@@ -1,0 +1,17 @@
+Term,Definition
+Ordering Location,"The VistA HIS location, which is recorded as the source of the order (for example, for a Polytrauma patient, it would be the Polytrauma ward)."
+Ordering Provider,"The VistA HIS provider who is recorded as the originator of the order (for example, for a Polytrauma patient, it may be the chief of the Polytrauma Service)."
+Outside Facility,"External to the local facility. It can be another VA facility, a DoD facility, or another institution."
+Outside Imaging Location,"A VistA HIS/Radiology Package location where the examination is recorded as being performed. For the Importer III client, this is designated as an outside, no credit imaging location. Each radiology Imaging Type must have a corresponding Imaging Location. The Imaging location must be specified when placing a radiology order."
+PACS,Picture Archive and Communications System
+PDI,Portable Data for Imaging
+PHI,"Protected Health Information – is individually identifiable health information transmitted by electronic media, maintained in electronic media, or transmitted or maintained in any other form or medium. PHI excludes education records covered by the Family Educational Rights and Privacy Act, as amended, 20 U.S.C. 1232g, records described at 20 U.S.C. 1232g(a)(4)(B)(iv), and employment records held by a covered entity in its role as employer."
+PII,Personal Identifiable Information (see definition for Sensitive Personal Information (SPI))
+Previously Imported Study,A study that already has some or all of its DICOM objects imported into the VA’s system.
+Queue,A storage location for imported artifacts
+Reconciliation Administrator,A user of MAG*3.0*118 software who has full rights to administer and perform all import and reconciliation activities.
+Report User,RU – A MAG*3.0*118 user who has the ability to generate reports that summarize the activities performed by the MAG*3.0*118 software.
+RIS,Radiology Information System
+RPC,Remote Procedure Call
+RSD,Requirements Specification Document
+SCP,Service Class Provider

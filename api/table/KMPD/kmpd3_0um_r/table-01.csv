@@ -1,0 +1,13 @@
+Field,Description
+HL7 Dly Bckgrnd Last Start,Indicates the most recent date and time at which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] last daily run started HL7 data collection.
+HL7 Dly Bckgrnd Last Stop,Indicates the most recent date and time at which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] last daily run stopped HL7 data collection.
+HL7 Dly Bkgrnd Total Time,Indicates the total time at which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] took in its most recent daily run of HL7 data collection.
+HL7 Wkly Backgrnd Last Start,Indicates the most recent date and time at which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] last weekly run started HL7 data collection.
+HL7 Wkly Bckgrnd Last Stop,Indicates the most recent date and time at which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] last weekly run stopped HL7 data collection.
+HL7 Wkly Bckgrnd Total Time,Indicates the total time at which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] took in its most recent weekly run of HL7 data collection.
+HL7 Purge Data After,"Indicates the total time at which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] should purge HL7 data in the CM HL7 DATA file (#8973.1) (e.g., 2 weeks)."
+HL7 Transmit Data to,Indicates the mail groups to which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] transmits HL7 data.
+File Entries,"Number of entries within the CM HL7 DATA file (#8973.1). This file is populated when the data collection is started. The report also includes the date range of data in this file from the oldest date to the most recent date. REF: For more information on this file, see the Chapter 3, “Files,” in the Capacity Management Tools Technical Manual."
+CM Tools Routines,"Number of CM TOOLS routines and problems, if any."
+Node/CPU Data,List of nodes and CPU data. If sites believe this information is incorrect they should contact the Capacity Planning Team.
+KMP-CAPMAN Mail Group Members,List of KMP-CAPMAN mail group members. Sites should review this list and adjust membership in this mail group as necessary.

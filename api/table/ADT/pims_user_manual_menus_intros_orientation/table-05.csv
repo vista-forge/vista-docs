@@ -1,0 +1,60 @@
+TERMS,DEFINITION
+ADD-ONS,Patients who have been scheduled for a visit after routing slips for a particular date have been printed.
+ALOS,Average Length of Stay
+AMIS,Automated Management Information System
+ANCILLARY,"A test added to an existing appointment (i.e. lab, x-ray, EKG) test"
+API,Application Program Interface
+ASU,Authorization/Subscription Utility
+BILLINGS,Bills sent to veteran
+BRD,Business Requirements Document
+CLINIC PULL LIST,A list of patients whose radiology/MAS records should be pulled from the file room for use in conjunction with scheduled clinic visits
+COLLATERAL,A visit by a non-veteran patient whose appointment is related to or visit associated with a service-connected patient's treatment.
+COMPUTERIZED PATIENT RECORD SYSTEM (CPRS),"An integrated, comprehensive suite of clinical applications in VistA that work together to create a longitudinal view of the veteran’s Electronic Medical Record (EMR). CPRS capabilities include a Real Time Order Checking System, a Notification System to alert clinicians of clinically significant events, Consult/Request tracking and a Clinical Reminder System. CPRS provides access to most components of the patient chart."
+CPT,Current Procedural Terminology
+CR,Clinical Reminders
+CST,Conversion Specification Templates
+DBIA,Database Integration Agreement
+DRG,Diagnostic Related Group
+GMTS,Health Summary namespace
+GUI,Graphic User Interface
+HL7,Health Level Seven
+HRMHP,"High Risk Mental Health Patient (HRMHP) - Reminder and Flag project is in support of the Improve Veteran Mental Health initiative #5, High Risk Mental Health."
+ICR,Integration Control Reference
+IRT,Incomplete Records Tracking
+IVMH,Improve Veteran Mental Health
+MEANS TEST,A financial report upon which certain patients' eligibility for care is based
+MHTC,"Mental Health Treatment Coordinator- The liaison between the patient and the mental health system at a VA site. There is only one Mental Health Treatment Coordinator per patient, and they are the key coordinator for behavioral health services care. For more information about the MH Treatment Coordinator’s responsibilities, see VHA Handbook 1160.1, “Uniform Mental Health Services in VA Medical Centers for Clinics”. Note: In the handbook, the MHTC is called the Principal Mental Health Provider."
+MH,Mental Health
+MHA3,Mental Health Assistant 3 package
+,
+NO SHOW,A person who did not report for a scheduled clinic visit without prior notification to the medical center.
+NON-COUNT,A clinic whose visits do not affect AMIS statistics.
+NSR,New Service Request
+OE/RR,Order Entry/Results Reporting
+OPC,Outpatient Clinic
+OR,CPRS Order Entry/Results Reporting namespace
+PAF,Patient Assessment File; where PAI information is stored until transmission to Austin.
+PAI,Patient Assessment Instrument
+PCE,Patient Care Encounter
+PCMM,Primary Care Management Module
+PRF,Patient Record Flag
+PMHP,See MHTC Principal Mental Health Provider
+PTF,Patient Treatment File
+PULL LIST,"A list of patients whose radiology/PIMS records should be ""pulled"" from the file room for scheduled clinic visits"
+PX,Patient Care Encounter namespace
+PXRM,Clinical Reminders package namespace
+RAM,Resource Allocation Methodology
+ROUTING SLIP,"When printed for a specified date, it shows the current appointment time, clinic, location, and stop code. It also shows future appointments."
+RPC,Remote Procedure Calls
+RSD,Requirements Specification Document
+RUG,Resource Utilization Group
+SBR,Suicide Behavior Report
+SHARING AGREEMENT,Agreement or contract under which patients from other government agencies or private facilities are treated.
+SME,Subject Matter Expert
+SPECIAL SURVEY,"An ongoing survey of care given to patients alleging Agent Orange or Ionizing Radiation exposure. Each visit by such patients must receive ""special survey dispositioning"" which records whether treatment provided was related to their exposure. This data is used for Congressional reporting."
+STOP CODE,A three-digit number corresponding to an additional stop/service a patient received in conjunction with a clinic visit. Stop code entries are used so that medical facilities may receive credit for the services rendered during a patient visit.
+THIRD PARTY,Billings where a party other than the patient is billed
+TIU,Text Integration Utility
+TSR,Treating Specialty Report
+VHA,Veterans Health Administration
+VistA,Veterans Information System and Technology Architecture

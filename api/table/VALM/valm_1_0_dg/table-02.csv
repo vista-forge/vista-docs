@@ -1,0 +1,13 @@
+TERMINAL TYPE Field,Example Field Values for VT-100 Terminal
+Form Feed,"\#,\$C(27,91,50,74,27,91,72)"
+XY CRT,"W \$C(27,91),DY+1,\$C(59),DX+1,\$C(72)"
+Erase to End of Page,"\$C(27,91,74)"
+Insert Line,"\$C(27,91),“1L”"
+Underline On,"\$C(27,91,52,109)"
+Underline Off,"\$C(27,91,109"
+High Intensity,"\$C(27,91,49,109)"
+Normal Intensity,"\$C(27,91,109)"
+Save Cursor Position,"\$C(27,55)"
+Restore Cursor Pos,"\$C(27,56)"
+Set Top/Bottom Marg,"\$C(27,91),+IOTM,\$C(59),+IOBM,\$C(114)"
+SGR Attributes Off,"\$C(27,91,109)"

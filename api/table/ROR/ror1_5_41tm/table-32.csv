@@ -1,0 +1,5 @@
+SEQ,col_2,LEN,DT,OPT,RP/#,TBL#,Field Name,CCR
+1,30,,CE,R,,,Study Phase Identifier,See Notes
+2,26,,TS,R,,,Date/time Study Phase Began,See Notes
+3,26,,TS,C,,,Date/time Study Phase Ended,See Notes
+4,250,,CE,C,,,Study Phase Evaluability,N/A

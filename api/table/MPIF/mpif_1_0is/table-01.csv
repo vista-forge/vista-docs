@@ -1,0 +1,10 @@
+col_1,col_2
+\H\\,start highlighting
+\N\\,normal text (end highlighting)
+\F\\,field separator
+\S\\,component separator
+\T\\,subcomponent separator
+\R\\,repetition separator
+\E\\,escape character
+\Xdddd...\\,hexadecimal data
+\Zdddd...\\,locally defined escape sequence

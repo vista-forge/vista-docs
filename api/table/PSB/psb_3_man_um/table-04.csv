@@ -1,0 +1,44 @@
+**Item**,**Injection site**,**Dermal site**
+"Abdomen, Left Lower Quad",Y,Y
+"Abdomen, Left Upper Quad",Y,Y
+"Abdomen, Right Lower Quad",Y,Y
+"Abdomen, Right Upper Quad",Y,Y
+"Arm, Left Upper",Y,Y
+"Arm, Right Upper",Y,Y
+"Back, Lower Left",,Y
+"Back, Lower Right",,Y
+"Back, Middle",,Y
+"Back, Upper Left",,Y
+"Back, Upper Right",,Y
+"Behind Ear, Left",,Y
+"Behind Ear, Right",,Y
+"Bicep, Left",,Y
+"Bicep, Right",,Y
+"Buttock, Left",Y,
+"Buttock, Right",Y,
+"Deltoid, Left",Y,
+"Deltoid, Right",Y,
+"Flank, Left",,Y
+"Flank, Right",,Y
+"Forearm, Left Lower",Y,Y
+"Forearm, Left Upper",Y,Y
+"Forearm, Right Lower",Y,Y
+"Forearm, Right Upper",Y,Y
+"Gluteal, Left",Y,
+"Gluteal, Right",Y,
+"Hip, Left",,Y
+"Hip, Right",,Y
+Intravenous/Central,Y,
+Intravenous/Midline,Y,
+Intravenous/Peripheral,Y,
+Intravenous/PICC,Y,
+Irrigation,Y,
+"Knee, Left",,Y
+"Knee, Right",,Y
+Other (Add Comment),Y,Y
+"Scapula, Left",,Y
+"Scapula, Right",,Y
+"Shoulder, Left",,Y
+"Shoulder, Right",,Y
+"Thigh, Left",Y,
+"Thigh, Right",Y,

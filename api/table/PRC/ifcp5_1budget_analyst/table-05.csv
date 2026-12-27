@@ -1,0 +1,15 @@
+A/O,ADMINISTRATION OFFICE,A,AO
+BOC,BUDGET OBJECT (SUBACCOUNT),A,BOC
+CC,COST CENTER,A,CC
+FCP/PRJ,FCP/PRJ,A,FCPRJ
+JOB,JOB,A,JOB
+OC,OBJECT CLASS,A,OC
+PGM,PROGRAM,A,PGM
+RC,REPORTING CATEGORY,A,RC
+RS,REVENUE SOURCE,A,REV
+STATION,STATION,A,SITE
+SUB BOC,SUB BOC,A,SBOC
+SUB CC,SUB-COST CENTER,A,SCC
+SUB RS,SUB-REVENUE SOURCE,A,SREV
+SUB STATION,SUB-STATION,A,SSITE
+Select Standard Dictionary: Load Standard Dictionary Standard Dictionary List Dictionary List Menu ... Generate New Fiscal Year Fund/Required Table Fund/Appropriation Enter/Edit Define Standard Dictionary Fund Enter/Edit Required Fields Edit Select Dictionary Management Menu Option:,,,

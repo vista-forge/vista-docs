@@ -1,0 +1,34 @@
+OBX(3) Field Name,Seq,DT,Len,Opt,Rep,Fixed Value,Code Tbl,Example Value,Implementation Notes
+Set ID - OBX,1,SI,4,R,False,True,,3,This is always “3” to indicate the 3rd OBX instance
+Value Type,2,ID,2,R,False,,0125,CE,This is always “CE” in the 3rd OBX instance
+Observation Identifier,3,CE,478,R,False,,,,
+Identifier,1,ST,0,NS,,,,,
+Text,2,ST,20,R,,True,,WBC,This is always “WBC” in the 3rd OBX instance
+Name of Coding System,3,ID,0,NS,,,,,
+Alternate Identifier,4,ST,0,NS,,,,,
+Alternate Text,5,ST,0,NS,,,,,
+Name of Alternate Coding System,6,ID,0,NS,,,,,
+Observation Sub-ID,4,ST,20,NS,,,,,
+Observation Value,5,NM,20,R,False,,,7800,The White Blood Count result in the format expected by the manufacturer of the drug (whole number)
+Units,6,CE,483,NS,,,,,
+References Range,7,ST,60,NS,,,,,
+Abnormal Flags,8,IS,5,NS,,,,,
+Probability,9,NM,5,NS,,,,,
+Nature of Abnormal Test,10,ID,2,NS,,,,,
+Observation Result Status,11,ID,1,R,False,True,0085,F,This is always “F”
+Effective Date of Reference Range Values,12,TS,26,NS,,,,,
+User Defined Access Checks,13,ST,20,NS,,,,,
+Date/Time of the Observation,14,TS,26,R,False,,,,
+Time,1,DTM,24,R,,,,20170328134602-0500,Date and time of blood sample collection for the WBC Test in the format YYYYMMDD\[HHMM\[SS\]\]\[+-ZZZZ\]
+Degree of Precision,2,ID,0,NS,,,,,
+Producer's Reference,15,CE,483,NS,,,,,
+Responsible Observer,16,XCN,2930,NS,,,,,
+Observation Method,17,CE,483,NS,,,,,
+Equipment Instance Identifier,18,EI,427,NS,,,,,
+Date/Time of the Analysis,19,TS,26,NS,,,,,
+Reserved for harmonization with V2.6,20,varies,1,NS,,,,,
+Reserved for harmonization with V2.6,21,varies,1,NS,,,,,
+Reserved for harmonization with V2.6,22,varies,1,NS,,,,,
+Performing Organization Name,23,XON,567,NS,,,,,
+Performing Organization Address,24,XAD,631,NS,,,,,
+Performing Organization Medical Director,25,XCN,3002,NS,,,,,

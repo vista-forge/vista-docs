@@ -1,0 +1,10 @@
+Seq,Len,DT,R/O/C,VA R/O/C,RP#,TBL#,Element Name
+1,4,SI,O,R,,,Set Id - PID
+3,250,CX,R,R,Y,,Patient Identifier List
+5,250,XPN,R,R,Y,,Patient Name
+6,250,XPN,O,RE,Y,,Mother’s Maiden Name
+7,26,TS,O,RE,,,Date/Time Of Birth
+8,1,IS,O,RE,,0001,Administrative Sex
+10,250,CE,O,RE,Y,0005,Race
+16,250,CE,O,RE,,0002,Marital Status
+19,16,ST,O,RE,,,SSN Number - Patient

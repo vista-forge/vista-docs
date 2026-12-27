@@ -1,0 +1,12 @@
+Field Name,Field Number,Format,Description
+TIU Note,"702,.06",Pointer to TIU Document (#8925) file,This field contains a pointer to the TIU Document (#8925) file representing the note that contains the interpretation of this study as well as the links to the associated images.
+Vstring,"702,.07",Free Text 1-50 characters in length,1This field contains the vstring. The vstring is in the following format: Visit Type_”;”_Visit Date/Time_”;”_Hospital Location (internal entry number of the visit).
+Transaction Message,"702,.08",Free Text 1-80 characters in length,Contains the message returned from the VistA Imaging API‟s for storing the images on the server.
+Transaction Status,"702,.09",Set: - New - Submitted - Error - Complete,This field contains the status of this study.
+Error Messages (multiple),"702.091,.01","Number between 1- 9999, 0 decimal digits",Error message number.
+Date Received,"702.091,.02",Date,Date and time this error message was generated.
+Received From,"702.091,.03",Free Text 1-30 characters in length,Where the error was generated.
+Message,"702.091,.09",Free Text 1-150 characters in length,Text of the error message.
+Image (multiple),"702.1,.01","Number between 1- 999, 0 decimal digits",Index of attached image for this study.
+Type,"702.1,.02",Set: I - Instrument data U - User supplied file,Type of attachment to be processed.
+Result Report,"702.1,.03",Pointer to CP Result Report (#703.1) file,Pointer to the CP Result Report (#703.1) file containing the attachment from the instrument.

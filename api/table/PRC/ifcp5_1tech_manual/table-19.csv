@@ -1,0 +1,37 @@
+Routine,Description,col_3
+PRCHQ1,,RFQ
+PRCHQ10,,RFQ Close
+PRCHQ11,,RFQ Quote Vendor Inquiry
+PRCHQ12,,RFQ Quote View
+PRCHQ12A,,RFQ Quote View
+PRCHQ13,,RFQ Award
+PRCHQ13A,,RFQ Award
+PRCHQ14,,RFQ Reopen RFQ
+PRCHQ15,,Create Initial \#442 Entry From 2237
+PRCHQ1B,,Request For Quotation
+PRCHQ1C,,RFQ Input Transforms Etc (Continued)
+PRCHQ2,,RFQ Enter/Edit
+PRCHQ2A,,RFQ Enter/Edit
+PRCHQ2B,,RFQ Enter/Edit Cont
+PRCHQ3,,RFQ Quote E/E
+PRCHQ4,,RFQ Set Up Transmission Records
+PRCHQ410,,Create 2237 For RFQ
+PRCHQ41B,,Create 2237 For RFQ
+PRCHQ4A,,RFQ Set Up Transmission Records
+PRCHQ5,,RFQ 864 Text Message Create
+PRCHQ6,,RFQ Server Unpacking Vendor Quote
+PRCHQ6A,,RFQ Server Unpacking Vendor Quote
+PRCHQ6B,,RFQ Server Unpacking Vendor Quote
+PRCHQ7,,RFQ Server Unpacking Vendor Text Message
+PRCHQ8,,RFQ Retransmit
+PRCHQ9,,RFQ Cancel
+PRCHQM1,,Manual Print RFQ Processing
+PRCHQM2,,Manual Print Of RFQ
+PRCHQM3,,Manual Print Of RFQ
+PRCHQM4,,Manual Print RFQ Representation
+PRCHQQ,,Returns An ESIG Error Message
+PRCHQRP3,,Display Line Item Quote Report
+PRCHQRP4,,Display Abs/Aggregate Quote
+PRCHQRP5,,2237 Tracking Report
+PRCHQRP6,,Unawarded RFQs By Status
+PRCHQUE,,Queue Printouts

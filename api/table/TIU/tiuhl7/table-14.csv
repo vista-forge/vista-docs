@@ -1,0 +1,22 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+¦nbsp; universal ID type (ID),3,ID,0,NS,,0,0,,,,,
+identifier type code,5,ID,10,RE,,0,1,0203,,,PI,
+HL7 Definition:,,,,,,,,,,,,
+Patient Internal Identifier - PI,,,,,,,,,,,,
+assigning facility,6,HD,3,NS,,0,0,,,,,
+effective date,7,DT,0,NS,,0,0,,,,,
+expiration date,8,DT,0,NS,,0,0,,,,,
+Patient Identifier List_rep,3,CX,0,NS,False,0,0,,,,,3.4.2.3
+Patient Identifier List_rep,3,CX,0,NS,False,0,0,,,,,3.4.2.3
+Alternate Patient ID - PID,4,CX,20,NS,False,0,0,,,,,3.4.2.4
+Patient Name,5,XPN,250,R,True,1,\*,,,,,"PATIENT file \#2, field .01 NAME"
+HL7 Definition:,,,,,,,,,,,,
+"Legal \[VHA Standard\] (2; .01) VistA format is LASTNAME, FIRSTNAME MIDDLE; VistA software will format VistA name from HL7 name, if necessary.",,,,,,,,,,,,
+family name,1,FN,35,R,,1,1,,,,,
+¦nbsp; surname,1,ST,35,R,,1,1,,,,TIUPATIENT,
+¦nbsp; own surname prefix,2,ST,3,NS,,0,0,,,,,
+¦nbsp; own surname,3,ST,3,NS,,0,0,,,,,
+¦nbsp; surname prefix from partner/spouse,4,ST,3,NS,,0,0,,,,,
+¦nbsp; surname from partner/spouse,5,ST,3,NS,,0,0,,,,,
+given name,2,ST,30,R,,1,1,,,,ONE,

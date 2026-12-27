@@ -1,0 +1,15 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+Field Separator,1,ST,1,R,False,1,1,,,,^,2.16.9.1
+Encoding Characters,2,ST,4,R,False,1,1,,,,~|\\,2.16.9.2
+Implementation Note:,,,,,,,,,,,,
+Escape sequences to use for the field separator and encoding characters if,,,,,,,,,,,,
+they occur in the body of any text field:,,,,,,,,,,,,
+\F\\ field separator ^,,,,,,,,,,,,
+\S\\ component separator ~,,,,,,,,,,,,
+\R\\ repetition separator |,,,,,,,,,,,,
+\E\\ escape character \\,,,,,,,,,,,,
+\T\\ subcomponent separator &,,,,,,,,,,,,
+HL7 Definition:,,,,,,,,,,,,
+"Component separator, Repetition separator, Escape character,",,,,,,,,,,,,
+Subcomponent separator,,,,,,,,,,,,

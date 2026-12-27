@@ -1,0 +1,15 @@
+**Option Name**,**Menu Text**
+PSJ AUTO CREATE THROUGH NDF,Auto create by VA Generic Name
+PSJ CREATE,Create/Update Orders in OE/RR
+PSJ MANUAL MATCH,Manual match Dispense Drugs
+PSJ QUICK ORDER REPORT,Quick Order Report
+PSJ QUICK ORDERS,Quick Order Add/Edit
+PSJ QUICK ORDERS MENU,Quick Orders Menu
+PSJI NON-VERIFIED ORDERS,Non-verified Orders (IV)
+PSJI NON VERIFIED ORDERS,Non verified Orders (IV)
+PSJU AP,Action Profile (Unit Dose)
+PSJU EXP,Stop Order Notices
+PSJU DCC,Edit Cost Data
+PSJU DCR,Cost at Discharge
+PSJU DRUG/ATC SET UP,Dispense Drug/ATC Set Up
+PSJU PLSP,Site Parameters

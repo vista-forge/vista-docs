@@ -1,0 +1,31 @@
+col_1,col_2
+,
+NHCU,Nursing Home Care Unit
+,
+Occurrence Screen,A process whereby cases are identified which meet specified criteria.
+,
+Open occurrence,A record of an occurrence still undergoing the review process.
+,
+Option,A menu or one of the items in a menu.
+,
+OR,Operating Room
+,
+Parameter,A computer term referring to information supplied to the computer by the user in order to set up the programs to perform particular functions required.
+,
+Peer reviewer,A Peer or committee of Peers that is asked by the Clinical reviewer to review an occurrence for a practitioner related issue.
+,
+Practitioner,"A licensed performer of medical services, such as a doctor."
+,
+Primary Reason for Clinical Referral,"The main purpose that a record is sent for further review, such as Peer, Manager or Committee."
+,
+Provider,Any practitioner who is responsible for some portion of the care of the patient.
+,
+QM,Quality Management
+,
+Queue,The process by which computer programs are scheduled to run at specific times.
+,
+Reopen,"In the event that an occurrence is closed or deleted prematurely or in error, this function will reopen it for review."
+,
+Resident/provider,"Any practitioner considered in ""resident"" status by the facility and is responsible for the care of the patient involved in an occurrence."
+,
+Review level,"A level in the review process. The levels used in Occurrence Screening are Clinical, Peer, Manager and Committee."

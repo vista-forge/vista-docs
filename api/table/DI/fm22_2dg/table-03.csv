@@ -1,0 +1,13 @@
+Entry Point,Description / Title
+**EN^DIK**,Reindex Field Cross-References for One File Entry—**KILL** and **SET** Logic
+**EN1^DIK**,Reindex Field Cross-References for One File Entry—**SET** Logic
+**EN2^DIK**,Executes **KILL** Logic for One or More Field Cross-References for One File Entry
+**ENALL^DIK**,Reindex All File Entries for Specific Field Cross-References—**SET** Logic
+**ENALL2^DIK**,Executes **KILL** Logic for One or More Field Cross-References for All File Entries
+**IX^DIK**,Reindex All File Cross-References for One File Entry—**KILL** and **SET** Logic
+**IX1^DIK**,Reindex All File Cross-References for One File Entry—**SET** Logic
+**IX2^DIK**,Executes **KILL** Logic of All Cross-References for One Entry at All File Levels at and below the One Specified in DIK
+**IXALL^DIK**,Reindexes All Cross-References for All File Entries—**SET** Logic
+**IXALL2^DIK**,Executes **KILL** Logic for All File Entries
+**^DIKZ**,Compiles Cross-References into M Routines
+**EN^DIKZ**,Recompiles a File’s Cross-References—No User Intervention

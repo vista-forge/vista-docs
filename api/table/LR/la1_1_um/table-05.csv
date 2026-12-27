@@ -1,0 +1,20 @@
+Term,Definition
+ISO,Information Security Officer.
+KERNEL,"A VISTA software package that functions as an intermediary between the host operating system and VISTA application packages. Kernel includes installation, menu, security, and device services."
+KEY,"A group of fields that, taken collectively, uniquely identifies a record in a file or subfile. All fields in a key must have values. The term “simple key” refers to keys that are composed of only one field; the term “compound key” refers to keys that are composed of more than one field. Keys are stored in the KEY file (#.31)"
+LAN,Local Area Network.
+LAYGO,A user’s authorization to create a new entry when editing a computer file. An acronym for Learn As You Go.
+LIM,Laboratory Information Manager
+LINE EDITOR,The VA FileMan editor that lets you input and change text on a line-by-line basis. The Line Editor works in scrolling mode. See Screen Editor.
+LOINC,Logical Observation Identifier Names and Codes.
+LOOKUP,To find an entry in a file using a value for one of its fields.
+M (ANSI STANDARD),"Massachusetts General Hospital Utility Multi-Programming System (M, formerly named MUMPS) is a software package, which consists of a high level programming language and a built-in database."
+MAILMAN,An electronic mail system (e-mail) that allows you to send messages to and receive them from other users via the computer. It is part of VISTA.
+MENU,A list that includes the names of options from which you can select an activity.
+MENU SYSTEM,The overall Menu Manager logic as it functions within the Kernel framework.
+MENU TEXT,"The descriptive words that appear when a list of option choices is displayed. Specifically, the Menu Text field of the OPTION file (#19). For example, User’s Toolbox is the menu text of the XUSERTOOLS option. The option’s synonym is TBOX."
+MLTF,MASTER LABORATORY TEST file (#66.3).
+MUMPS,Abbreviated as M. The American National Standards Institute (ANSI) computer language used by VA FileMan and throughout VISTA. The acronym MUMPS stands for Massachusetts General Hospital Utility Multi Programming System.
+NAME FIELD,The one field that must be present for every file and file entry. It is also called the .01 field. At a file’s creation the .01 field is given the label NAME. This label can be changed.
+NAMESPACE,"A convention for naming VistA package elements. The Database Administrator (DBA) assigns unique character strings for package developers to use in naming routines, options, and other package elements so that packages may coexist. The DBA also assigns a separate range of file numbers to each package."
+NAVIGATION,Navigation meanings: Switching your reference point from one file to another. Moving your cursor around a terminal display or a document using cursor keys and other commands.

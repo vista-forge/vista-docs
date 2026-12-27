@@ -1,0 +1,4 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8
+**SEQ**,**LEN**,**DT**,**R/O/C**,**VA R/O/C**,**RP/#**,**TBL#**,**ELEMENT NAME**
+1,4,SI,O,R,,,SET ID - NOTES AND COMMENTS
+3,64k,FT,O,R,Y,,COMMENT

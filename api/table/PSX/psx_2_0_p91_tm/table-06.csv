@@ -1,0 +1,10 @@
+Segment,SEQ#,LEN,DT,R/O,RP,ELEMENT NAME
+MSH,1,1,ST,R,,Field Separator
+,2,4,ST,R,,Encoding Characters
+,3,15,ST,,,Sending Application
+,5,15,ST,,,Receiving Application
+,7,19,TS,,,Date/Time of Message
+,9,7,ID,R,,Message Type
+,10,20,ST,R,,Message Control ID
+,11,1,ID,R,,Processing ID
+,12,8,NM,R,,Version ID

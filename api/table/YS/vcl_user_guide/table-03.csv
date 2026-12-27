@@ -1,0 +1,19 @@
+Rescue By VISN By Site By Month (Fiscal year runs Oct 1 - Sep 30),col_2,col_3,col_4,col_5,col_6
+,,,,,
+VISN,Site Name,October,November,December,January
+,,731,688,728,750
+Total,731,688,728,750,4
+5,"BALTIMORE, MD",,,,
+Total,,,,,
+6,"RICHMOND, VA",1,,,
+"SALEM, VA",,1,,,
+Total,1,1,,,
+9,"MEMPHIS, TN",,,,2
+"MOUNTAIN HOME, TN",,,,1,
+Total,,,,3,
+20,"ROSEBURG, OR",1,2,,
+Total,1,2,,,
+22,"LOMA LINDA, CA",,,1,1
+"SAN DIEGO, CA",1,,,,
+Total,1,,1,1,
+Grand Total,,734,691,729,754

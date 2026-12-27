@@ -1,0 +1,18 @@
+ERROR NUMBER,FIELD NAME,EDIT DESCRIPTION,ERROR MESSAGE
+205,Patient Date of Birth,Not required. Must be less than the processing year.,"Date of Birth is after the date of transmission. (see also W03, W04, and W05)"
+210,Patient Sex,Not required. Must be blank or match table. (Refer to table T0001),Sex code is not blank or a valid code. (Refer to table 0001).
+215,Patient Race,Not required. Must be blank or a valid code. (Refer to table VA07),Race code is not blank or a valid code. (Refer to table VA07).
+220,Patient Address,Must be blank or 'H'.,Patient Address is not blank or 'H'.
+224,Patient Zip Code,"Not required. Must be blank or numeric. If numeric, first five digits must not be all zeros. If last four digits exist, then must be numeric.",Address - Zip Code is missing or not numeric.
+235,Social Security Number,Required. Last byte must be 'P' or blank.,Pseudo SSN is not 'P' or blank.
+236,Social Security Number,Required. Must be numeric. Must be greater than zeros.,"Social Security Number is missing, or not numeric, or is equal to zeros."
+240,Patient Veteran Status,Must be a valid code. (Refer to table VA11),Period of Service was invalid. (Refer to table VA11).
+,,,
+300 Series,,,
+OBR Segment,,,
+,,,
+300,Universal Service ID,Must be a valid code. (Refer to table NLT),Invalid Universal Service ID (Refer to table NLT).
+305,Observation Date,Must be numeric date. Must be a valid date. Must be less than processing date.,Observation Date is invalid date or after the date of transmission.
+307,Observation Time,"Not required. Must be blank or numeric. If numeric, must be a valid time.",Observation Time is invalid.
+310,Specimen Source Code,"Not required. If not blank, must be a valid code. (Refer to table SPC)",Invalid Specimen Source Code (Refer to table (SPC). (see also W07)
+315,Parent Observation ID,Not required. Must be blank or a valid code. (Refer to table NLT),Invalid Parent Observation ID (Refer to table NLT).

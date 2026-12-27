@@ -1,0 +1,10 @@
+Field,Description
+NETWORK LOCATION,Name of a Tier 1 share on the Imaging cluster. Note: Use “MAGnH” names for these shares. “n” is a unique number. “H” indicates the file directory structure is hashed or use “XXX-MAGc-nnH” names for these shares. “c” is the cluster number. “nn” is the image share.
+IEN,The record number in VistA for this Network Location.
+PHYSICAL REFERENCE,The UNC (Universal Naming Convention) containing the server and share name for the Tier 1 storage.
+TOTAL SPACE,Storage capacity for the share.
+FREE SPACE,Free space remaining on the share.
+OPERATIONAL STATUS,"Logical state of the share (“ONLINE"" or “OFFLINE”)."
+READ ONLY,"If set, data can be read but not written to this share. In addition, Purge and Auto Write will not consider this share as a candidate for purge or new image storage."
+STORAGE TYPE,“Tier 1” formerly: RAID
+HASH SUBDIRECTORY,"A hierarchal folder structure will be created/used (default is hashed, display only)."

@@ -1,0 +1,33 @@
+Elements,Attributes,Content
+category,value,**CP**
+consult,value,CONSULT (#123) ien
+dateTime,value,VA FileMan **date.time**
+document **\***,id,TIU DOCUMENT (#8925) ien
+,localTitle,TIU DOCUMENT DEFINITION (#8925.1) Name
+,nationalTitle,TIU VHA ENTERPRISE STANDARD TITLE (#8926.1)
+,vuid,VUID number
+,content,word-processing text
+encounter,value,VISIT (#9000010) ien
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+hasImages,value,boolean (**1** or **0**)
+id,value,variable pointer
+interpretation,value,"**Normal**, **Abnormal**, **Borderline**, **Incomplete**, or **Machine Resulted**"
+location,code,HOSPITAL LOCATION (#44) ien
+,name,HOSPITAL LOCATION (#44) Name
+name,value,string
+order,code,ORDER (#100) ien
+,name,string
+provider,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200) Service/Section
+requested,value,VA FileMan **date.time**
+status,value,string

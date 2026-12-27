@@ -1,0 +1,17 @@
+**Action**,Description
+Find,Allows you to search a list of documents for a text string (word or partial word) from the current position to the end of the list.
+Add Document,Allows you to add a new Progress Note.
+New Note,"Same as Add Document, used in CPRS contexts."
+Edit,Allows authorized users to edit selected documents online.
+Make Addendum,Allows authorized users to add addenda to selected documents online. Physicians will be prompted for their signatures upon exit.
+Link,"Allows you to link documents to either problems, visits, or other documents. Such associations permit a variety of clinically useful “views” of the online record."
+Sign/Cosign,Allows clinicians to electronically sign selected discharge summaries or addenda. NOTE: Electronic signature carries the same legal ramifications that wet signature of a hard-copy discharge summary carries. You are advised to carefully review each discharge summary for content and accuracy before exercising this option.
+Detailed Display,"Displays the report type, patient, urgency, line count, VBC line count, author, attending physician, transcriptionist, and verifying clerk, and also admission, discharge, dictation, transcription, signature, and amendment dates."
+Browse,"Allows you to browse through Documents from the Review Screen, by scrolling sequentially through the selected documents and their addenda. You can search for a word or phrase, or print draft copies."
+Print,Allows you to print copies of VAF 10-1000 for selected summaries.
+Identify Signers,Allows authorized users to identify additional signers for a document.
+Change View,"Allows you to change the displayed reports to signature status, review screen, or dictation date range."
+Copy,"Allows authorized users to copy one or more documents to other patients and encounters. This is particularly useful when documenting group sessions, etc."
+Delete Document,"Allows the author to delete an unsigned document. In rare cases, a signed document can be deleted but a copy is kept as a retracted document."
+Change Title,"This action on the “hidden” list allows you to change a Title for a Progress Note (e.g., CWAD Notes) to another Title."
+Quit,Allows you to quit the current menu level.

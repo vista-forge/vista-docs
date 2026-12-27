@@ -1,0 +1,11 @@
+Site Parameter,Description
+NCPDP NUMBER,"This field is the site-specific National Council for Prescription Drug Programs number (NCPDP), formerly referred to as the National Association of Boards of Pharmacy Number (NABP)."
+PRESCRIPTION # LOWER BOUND,This field is used to enter the lowest prescription number for this site.
+PRESCRIPTION # UPPER BOUND,This field is used to enter the highest prescription number for this site.
+LAST PRESCRIPTION # ISSUED,This field is used to store the last RX number used.
+INACTIVE DATE,This date will indicate that the Outpatient Site is no longer active and cannot be selected through the Outpatient Pharmacy options.
+LOGICAL LINK,"This is a pointer to the Logical Link file (#870). This link is used to transmit messages to an external (client) application. This field is not filled in when messages are exchanged between DHCP applications on the same system. This field will be used as the Logical Link for the prescription if there is no Clinic associated with the prescription, or if there is a Clinic associated with the prescription, but the Institution derived from that Clinic does not have an entry in the CPRS ORDERING INSTITUTION multiple with an associated Logical Link for that Outpatient Site entry."
+DISPENSE DNS NAME,This is the DNS computer name of the automated dispensing machine that is used for this outpatient site division.
+DISPENSE DNS PORT,Enter the DNS port number associated with the automated dispense machine for this outpatient pharmacy site division.
+DISPENSING SYSTEM PRINTER,"This field identifies the name of the dispensing system printer device. When the user selects this printer device and the external interface is in use, an HL7 message will be generated."
+OPAI,"This multiple field identities the Automated Dispensing Device (ADD) associated with the DISPENSING SYSTEM PRINTER (#59.0200801) field. When the user selects a label printer during Patient Prescription Processing, and the external interface is in use, an HL7 messages will be generated and routed to the appropriate automated dispensing devices defined in this multiple."

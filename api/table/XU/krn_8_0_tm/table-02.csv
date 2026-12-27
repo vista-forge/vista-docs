@@ -1,0 +1,29 @@
+Parameters,Description
+XPAR ALL ENTITIES,"All Entities: This is a “dummy” parameter definition that is used by XPARLIST to get a list of all entities. The ALLOWABLE ENTITIES (#51, 30) Multiple field for this parameter should list all entities defined in PARAMETERS."
+XPAR MY NEW PARAM,Test MY new parameters.
+XPAR TEST DATE/TIME,Test DATE/TIME: Test parameter entry for a single valued date.
+XPAR TEST FREE TEXT,Test FREE TEXT: Test parameter entry for single valued FREE TEXT.
+XPAR TEST M CODE,Test XPAR entry with a value of M code.
+XPAR TEST ME,TEST ME.
+XPAR TEST MULT FREE TEXT,Test entry for showing how to add to a FREE TEXT with multiple instances. Enter a string of 5-15 characters.
+XPAR TEST MULTIPLE,Test Everything: This is a test of a parameter that allows multiple instances and multiple entities. PRECEDENCE: 1 ENTITY FILE: SYSTEM PRECEDENCE: 2 ENTITY FILE: DIVISION PRECEDENCE: 3 ENTITY FILE: SERVICE PRECEDENCE: 4 ENTITY FILE: LOCATION PRECEDENCE: 5 ENTITY FILE: PACKAGE PRECEDENCE: 6 ENTITY FILE: CLASS PRECEDENCE: 7 ENTITY FILE: TEAM PRECEDENCE: 8 ENTITY FILE: USER
+XPAR TEST MULTIPTR,Test Multiple POINTER.
+XPAR TEST NUMERIC,Test NUMERIC: Test parameter entry for NUMERIC data.
+XPAR TEST POINTER,Test POINTER: Test parameter entry for POINTER types.
+XPAR TEST PWP,Test Multiple WORD-PROCESSING (WP) with POINTER Instance.
+XPAR TEST SET OF CODES,Test SET OF CODES: Test parameter entry of a SET OF CODES.
+XPAR TEST WP,Test WP: Test parameter entry for WORD-PROCESSING (WP) values.
+XPAR TEST YES/NO,Test Yes/No.
+XPD PATCH HFS SERVER,Patch module HFS server: This parameter holds the name of the server to send email to when a KIDS Host File Server (HFS) file is made.
+XQ MENUMANAGER PROMPT,"This parameter allows sites to change the default < TEST ACCOUNT> prompt to another value, such as <LEGACY SYSTEM> in menu prompts of non-production VistA systems. The text defined by this parameter is inserted in the MenuMan (Menu Manager) prompts. If no text is defined, the hard-coded default is “ < TEST ACCOUNT>”. Alternatives could be: “ <LEGACY SYSTEM>” “ <CONTINGENCY>” “ <READ ONLY>” Or any other value from 3 to 20 characters, depending on the purpose of the non-production VistA system. NOTE: This parameter was released with Kernel Patch XU*8.0*614."
+XQAL BACKUP REVIEWER,Backup Reviewer for Unprocessed Alerts: This parameter contains information about the Backup Reviewer for unprocessed alerts. This person is sent the alerts for the specified entity that remain unprocessed by the original recipients. PRECEDENCE: 50 ENTITY FILE: SYSTEM PRECEDENCE: 40 ENTITY FILE: DIVISION PRECEDENCE: 35 ENTITY FILE: SERVICE PRECEDENCE: 1 ENTITY FILE: USER
+XU SIG BLOCK DISABLE,"Determines whether restrictions are active: If the parameter is set to ON (1), then restrictions are active, and Electronic Signature Block edits are disabled for users without the XUSIG security key. If the parameter is set to OFF (0), then restrictions are not active, and Electronic Signature Block edits are enabled for all users. NOTE: This parameter was released with Kernel Patch XU*8.0*679."
+XU522,Determines whether old-style (less secure) Compensation and Pension Record Interchange (CAPRI) logins are permitted and logged. Enter any of the following values: Y (YES)—To disable old-style CAPRI logins (default). E (ERROR)—To disable old-style CAPRI logins and trap attempts. N (NO)—To leave old-style CAPRI logins enabled. L (DEBUG)—To leave old-style CAPRI logins enabled but trap attempts. NOTE: This parameter was released with Kernel Patch XU*8.0*522.
+XU594,"This parameter skips the code that Kernel Patch XU*8.0*543 uses. If XU*8.0*543 broke the iMedConsent application, this parameter should be set to YES. The default is NO. NOTE: This parameter was released with Kernel Patch XU*8.0*594."
+XU645,"This parameter determines if a terminated user’s information should be deleted: A NO value means you do not want to purge the terminated user information. This was requested by the Office of Inspector General (OIG) when they want all user information preserved. A YES value means to purge the information, which is normal operating procedure. NOTE: This parameter was released with Kernel Patch XU*8.0*645."
+XUEPCS REPORT DEVICE,e-Prescribing of Controlled Substances (ePCS) Device Definition for Reports: Enter a device from the DEVICE (#3.5) file for the ePCS report output. NOTE: This parameter was released with Kernel Patch XU*8.0*580.
+XUS CCOW VAULT PARAM,CCOW Vault Parameter: This parameter holds the application passcode for the CCOW vault.
+XUS-XUP SET ERROR TRAP,Set Error Trap in XUP: This parameter controls if XUP will set up an ERROR trap for the user: PRECEDENCE: 1 ENTITY FILE: USER PRECEDENCE: 2 ENTITY FILE: SYSTEM
+XUS-XUP VPE,Drop into VPE: This parameter controls if a user when exiting XUP is dropped into VPE or right to the “>“ prompt: PRECEDENCE: 1 ENTITY FILE: USER PRECEDENCE: 2 ENTITY FILE: SYSTEM
+XUSC1 DEBUG,Set Debug mode for XUSC1: This parameter controls if the XUSC1 client code records debug information into the ^TMP global.
+XUSNPI QUALIFIED IDENTIFIER,NPI QUALIFIED IDENTIFIER: This is a mapping of NPI ID name to the files that hold the data.

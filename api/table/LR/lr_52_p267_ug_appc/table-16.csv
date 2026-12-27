@@ -1,0 +1,12 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+3,The following is displayed: Division: DALLAS CIOFO TS To use BAR CODE READER Pass reader wand over a GROUP-TYPE (ABO/Rh) label => <CR> note: Division is site specific.,Select <CR> at the prompt.,,
+4,The following is displayed: Blood component for pediatric prep: E0693000 AS-3 APHERESIS RED BLOOD CELLS E0693000 E0693000 ARBC 1,Enter “E0693000” at the prompt.,,
+5,The following is displayed:,Enter “W123400053819” at the,,
+,Select UNIT: W123400053819 W123400053819,prompt.,,
+,W123400053819 B NEG 02/19/01 <1 DAY OLD 450 ml,,,
+,W123400053819 B NEG 02/19/01 Vol(ml): 450 Wt(gm): 486,,,
+6,"The following is displayed: VOL('W' to edit weight, 'V' to edit volume): 450ml//<CR>",Select <CR> at the prompt.,,
+7,The following is displayed: Enter volume(ml) for pediatric unit: 10 W123400053819 B NEG vol(ml):10,Enter “10” at the prompt.,,
+8,"The following is displayed: Expiration date: T+1 (JAN 16, 2001) note: displayed date is current +1.",Enter “T+1” at the prompt.,,
+9,The following is displayed: OK to process pediatric unit ? NO// Y (YES),Enter “Y” (Yes) at the prompt.,,
+10,"The following is displayed: Date/time work completed: NOW// <CR> (JAN 15, 2001@13:14) note: displayed date is current.",Select <CR> at the prompt.,,

@@ -1,0 +1,25 @@
+File Name,Description
+AE_TITLE.DIC,Dictionary file that maps DICOM Application Entity Titles to well-known aliases and provides descriptions.
+AE_TITLE.SAMPLE,Distributed initial version of AE_TITLE.DIC file.
+CT_PARAM.DIC,Table containing prior settings for conversion parameters. Imported by ^MAGDMFB7.
+DATA_CR.DIC,Additional data fields to be displayed on DICOM Gateway. Imported by ^MAGDIR4.
+DATA_MRI.DIC,Additional data fields to be displayed on DICOM Gateway. Imported by ^MAGDIR4.
+DATAGECT.DIC,Additional data fields to be displayed on DICOM Gateway (General Electric). Imported by ^MAGDIR4.
+DATAMISC.DIC,Additional data fields to be displayed on DICOM Gateway. Imported by ^MAGDIR4.
+ELEMENT.DIC,DICOM Element dictionary. Imported by ^MAGDMFB2.
+HL7.DIC,VistA HL7 dictionary. Imported by ^MAGDMFB7.
+INSTRUMENT.DIC,"List of image producing instruments, distributed as Instrument.Sample. Imported by ^MAGDMFB8"
+INSTRUMENT.SAMPLE,Distributed initial version of INSTRUMENT.DIC.
+MODALITY.DIC,Image processing rules for modalities. Imported by ^MAGDMFB8.
+MODALITY.SAMPLE,Distributed initial version of MODALITY.DIC.
+PORTLIST.DIC,Locally edited list of network ports for DICOM services. Imported by ^MAGDMFB9.
+PORTLIST.SAMPLE,Distributed initial version of PORTLIST.DIC.
+ROUTE.DIC,Locally edited list of image processing rules for automatic routing. Imported by ^MAGBTRB1.
+ROUTE.SAMPLE,Distributed initial version of ROUTE.DIC.
+SCP_LIST.DIC,Provider application parameters. Imported by ^MAGDMFB9.
+SCU_LIST.DIC,"List of Service Class User Applications, distributed as SCU_List.Sample. Imported by ^MAGDMFB9."
+TEMPLATE.DIC,Macros for event message templates. Imported by ^MAGDMFB3.
+TEMPLATE.TMP,Temporary file created when loading the TEMPLATE.dic dictionary.
+UID.DIC,UID dictionary. Imported by ^MAGDMFB4.
+WORKLIST.DIC,Locally edited list of the modality Called Application Entity Titles and the corresponding DICOM Modality Worklist database attributes. Imported by ^MAGDMFB8.
+WORKLIST.SAMPLE,Distributed initial version of WORKLIST.DIC.

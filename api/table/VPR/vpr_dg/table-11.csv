@@ -1,0 +1,54 @@
+Elements,Attributes,Content
+acknowledgement **\***,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,date,VA FileMan **date.time**
+codingSystem,code,string (national code)
+,name,"**CPT**, **NLT**, or **LNC**"
+content,,word-processing text
+discontinued,date,VA FileMan **date.time**
+,by,NEW PERSON (#200) ien
+,byName,NEW PERSON (#200) Name
+,reason,string
+entered,value,VA FileMan **date.time**
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+group,value,DISPLAY GROUP (#100.98) Short Name
+id,value,ORDER (#100) ien string
+location,code,HOSPITAL LOCATION (#44) ien
+,name,HOSPITAL LOCATION (#44) Name
+name,code,ORDERABLE ITEMS (#101.43) ien
+,name,ORDERABLE ITEMS (#101.43) Name
+provider,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200) Service/Section
+released,value,VA FileMan **date.time**
+resultID,value,string (corresponds to “id” in other domains)
+service,value,PACKAGE (#9.4) Prefix
+signatureStatus,value,"**ON CHART** w/written orders, **ELECTRONIC**, **NOT SIGNED**, **NOT REQUIRED**, **ON CHART** w/printed orders, **NOT REQUIRED** due to cancel/lapse, **SERVICE CORRECTION** to signed order, **DIGITALLY SIGNED**, or **ON PARENT** order"
+signed,value,VA FileMan **date.time**
+signer,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200) Service/Section
+start,value,VA FileMan **date.time**
+status,code,ORDER STATUS (#100.01) Abbreviation
+,name,ORDER STATUS (#100.01) Name
+,vuid,ORDER STATUS (#100.01) VUID
+stop,value,VA FileMan **date.time**
+type,value,DISPLAY GROUP (#100.98) Mixed Name
+vuid,value,"VUID number of ordered item, for labs and meds"

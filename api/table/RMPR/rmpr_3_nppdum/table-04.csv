@@ -1,0 +1,13 @@
+col_1,col_2
+**Term**,**Description**
+**2319 Record**,"VA Form 10-2319: Each time a patient receives medical equipment, supplies or services from Prosthetics Service, the item purchased is recorded on this form (Record of Appliance/Repair). This is an overall list of all appliances/repairs purchased for a veteran."
+**999 X**,"HCPCS NOT GROUPED. Entry coding error. When entering an “I” for initial issue, “R” for replacement issue, “S” for spare issue or “X” for repair codes must choose the proper type of issue so that it maps correctly in NPPD. If a piece of equipment (i.e., such as a wheelchair battery that has a HCPCS code of A4631) that has only a new NPPD line item code of 100 D is coded as a repair, then it will be mapped incorrectly in NPPD. It will also show up as an error in this category of 999 X."
+**999 Z**,"NO HCPCS. When an item does not have an assigned HCPCS code, and it does not fall under the category of durable medical equipment, then it should be coded as UNKNOWN, so that it will be mapped in NPPD under 999 Z."
+**Ad Hoc**,Specific purpose. Example: MS Access ad hoc query done to obtain specific information.
+**Calculation Flag**,"Determines whether or not a HCPCS is used as a Main Component to display the entire cost of a purchase, when multiple items within the purchase make up a whole (e.g., when purchasing a limb)."
+**CD**,Compact disk.
+**Cost**,Cost of the item issued. \*Cost – Transaction is still open and cost is subject to change when it closes out.
+**CPT**,The Current Procedural Terminology Code assigned to the HCPCS.
+**CPT Modifier**,Authorized modifier(s) consistent with the HCFA standard that can be used with this HCPCS.
+**DSS**,Decision Support System.
+**E1399**,Generic code for durable medical equipment that does not have a specific HCFA or VA unique code. No HCPCS code was established for a particular piece of equipment. They should not be entering medical equipment or supplies other than DME under this code if a code is not available.

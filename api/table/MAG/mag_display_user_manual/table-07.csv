@@ -1,0 +1,10 @@
+Menu Option,Description
+Prefetch Patient Images,All images for the patient are queued to be copied from the Jukebox to the Magnetic Image server for faster loading of images. User must have a MAG PREFETCH Security Key.
+User Preferences,"User Preferences has the following options: Configure User Preferences - Displays the User Preferences window. Save Settings Now - Equivalent to the Windows Save button to explicitly save settings as you go along. Save Settings on Exit - When selected the settings are saved on exiting Clinical Display. When not selected, all changes to settings are lost on exiting if you do not manually save the changes."
+Remote Image Views Configuration,Configures remote image views (RIVs).
+Shows Hints,Shows Hints has the following options: Show Hints on This Window - When selected a check mark appears. Hints OFF for all windows - When selected a check mark appears and hints are not shown. Hints ON for all windows - When selected a check mark appears and hints are displayed.
+Browse Image List,"Normally focus will shift to the image when an image is opened. To enable browsing a patient’s images with the arrow keys, the user would select ‘Browse Image List’."
+CPRS Sync Options,Allows user to break the link to CPRS. Enabled only if VistA Imaging was started from the CPRS Tool menu.
+Shortcut Key legend,Opens the Short Cut Key Legend which is shown in the System References section of this manual.
+Message Log,Opens Message History Window.
+Disable Automatic Color Channel,"By disabling the automatic separation, color images will load and display faster. When disabled, the user can choose to show color channels on an image by image basis."

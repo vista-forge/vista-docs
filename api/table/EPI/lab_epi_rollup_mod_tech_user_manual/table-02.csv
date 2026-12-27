@@ -1,0 +1,10 @@
+LABORATORY EPI PARAMETERS INPUT SCREEN PROMPTS:,LABORATORY EPI PARAMETERS INPUT SCREEN PROMPTS DEFINITIONS:
+Name:,"The LAB SEARCH/EXTRACT file (#69.5), Name field (#69.5.01) is modified to include the following 6 new emerging pathogens entries. All Staphylococcus aureus (Reference #18) Methicillin-Resistant Staphylococcus aureus (MRSA) (Reference #19) Vancomycin-Resistant Staphylococcus aureus (VRSA) (Reference #20) Vancomycin-Resistant Coagulase Negative Staphylococci/Staph EPI (VRSE) (Reference #21) All Streptococcus pneumoniae (Reference #22) All Enterococci (Reference #23) Answer with the EPI name or reference number"
+Inactive:,This prompt is renamed from ACTIVE to INACTIVE. This prompt is used to define if this entry is active or not. '1' or 'YES' indicates that this is an inactive entry. '0' or 'NO' indicates that this is an active entry.
+Laboratory Test (s):,"Consider these synonymous with, chemistry, serology, hematology, and “blood/serum” tests. Results anticipated to be found here would have had a test done under the chemistry/hematology accession areas, even if physically performed in microbiology and other areas. Select tests from the LABORATORY TEST file (#60)."
+Indicator:,"Select the code that will determine how to match lab results. ‘1’ FOR Use Reference Ranges ‘2’ FOR Contains ‘3’ FOR Greater Than ‘4’ FOR Less Than ‘5’ FOR Equal To Note: This new INDICATOR field (#69.55,1), located under ANTIMICROBIL SUSCEPTIBILITY sub-field (#69.55) is FOR FUTURE USE ONLY."
+Value:,"Positive, etc. Answer must be 1-15 characters in length. This is a Free Text field."
+ICD-9:,ICD-9 standardized code used nationwide in federal and non-federal/private health care facilities. Select from the ICDM-9 DIAGNOSIS file (#80).
+ICD9 Description:,Title of ICD diagnosis
+ICD10 Description:,Title of ICD diagnosis
+ICD-10:,ICD-10 standardized code used nationwide in federal and non-federal/private health care facilities. Select from the ICDM-10 DIAGNOSIS file (#80).

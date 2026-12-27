@@ -1,0 +1,13 @@
+Column Header,Description
+Patient,Name of the Home Telehealth patient
+SSN,Last 4 digits of the Home Telehealth patient’s Social Security Number
+HT Vendor,This is the name of the Home Telehealth vendor with which this patient is signed up.
+Care Coordinator,Name of the Care Coordinator that has signed up the Home Telehealth patient.
+Consult #,Internal entry number of the consultation.
+Event/Trans Date,Date and time the event (patient VistA Interface Engine) was transmitted to the Home Telehealth vendor server.
+Message ID,Message control ID of the transmission of Home Telehealth patient sign-up/activation to the Home Telehealth vendor server.
+ACK Date/Time,Acknowledgement date and time of when the Home Telehealth vendor server received the transmission.
+Status,Acknowledgement of the transmission has one of the following statuses: Accepted Rejected Unknown
+Message Type,This is the type of message transmitted for the Home Telehealth patient: Activation -This is a ‘A04’ (register) HL7 type message Inactivation. This is an ‘A03’ (discharge) HL7 type message
+Reject Message,"If there is an error in the processing of the transmission message, this field contains the 3-50 characters of the error message."
+Retransmitted,Indicates the number of retransmissions. This number is used by a site configurable parameter to identify the number of retransmits that are allowed before a bulletin is sent to a mail group.

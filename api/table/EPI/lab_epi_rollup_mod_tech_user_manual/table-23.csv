@@ -1,0 +1,12 @@
+col_1,col_2
+IDENTIFIER,TEXT
+0000-0-SLF,Declined to answer
+9999-4-SLF,Unknown by patient
+1002-5-SLF,American Indian or Alaska Native (self-identified)
+1002-5-PRX,American Indian or Alaska Native (proxy identified)
+1002-5-OBS,American Indian or Alaska Native (observer identified)
+1002-5-UNK,American Indian or Alaska Native (unknown identifier)
+2028-9-xxx,Asian (xxx identified)
+2054-5-xxx,Black or African American (xxx identified)
+2076-8-xxx,Native Hawaiian or other Pacific Islander (xxx identified)
+2106-3-xxx,White (xxx identified)

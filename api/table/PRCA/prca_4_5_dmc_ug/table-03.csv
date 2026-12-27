@@ -1,0 +1,16 @@
+Field,Description
+FILE NUMBER,Either the Veteran’s file number/claim number or social security number.
+PY 00,Indicates that this is a Veteran’s account. Medical debt will always be payee 00.
+DED81,Indicates that this is a medical center debt.
+STUB,The first and middle initial and first five letters of the last name.
+DC,"Diary Code indicates the DMC status of this account. (i.e., 090, 091, 092, 093, 097 or 098) *See Appendix C"
+DC DATE,Date the diary comes up to be worked (follow-up date)
+DC INS DT,Date the diary code was input.
+TOTAL AR,(top of screen) lists the balance the DMC is currently collecting
+DISC,Date of the oldest bill referred.
+RO,Station number of the medical center for the debt being collected.
+"REPAY IND (,10) REPAY DT (11) REPAY AMT (12)",Amount DMC will offset from Veteran check
+HINES RC (13),C&P (Hines) reason code is the reason for the debt. There will either be one or two digits in this field depending on the reason sent by the center for the debt. *See Appendix D
+SSN (14),"Veteran’s social security number, which could differ from his claim number."
+USER INFORMATION (15),"Field contains notes on the account, such as “MCCF is clearing” when diary code changed to the 097."
+TOTAL AR,(bottom of screen) Total amount owed the medical center

@@ -1,0 +1,26 @@
+Term,Description
+**AAC**,Austin Automation Center
+**AITC**,Austin Information Technology Center (formerly Austin Automation Center - AAC)
+**EC**,"Eligibility Communicator – this refers to the National Health Insurance Cache database that is housed in the AITC in Austin, TX. The eIV software communicates with the Eligibility Communicator directly through HL7. The EC in turn communicates with Communication Partners to create an eligibility response that is returned to the VistA system."
+**EICD**,Electronic Insurance Coverage Discovery – this refers to the added functionality IB\*2.0\*621 delivered to identify patient insurance through an electronic transaction sent to a contracted clearinghouse.
+**eIV**,electronic Insurance Verification
+**ESD**,Enterprise Service Desk
+**FQDN**,Fully Qualified Domain Name
+**FSC**,Austin Financial Services Center
+**HIPAA**,Health Insurance Portability and Accountability Act of 1996
+**HL7**,"Health Level Seven, a standardized application-level communications protocol that enables systems to exchange information and to affect requests and responses. Basically, HL7 is an agreement between two HL7-compliant systems that specifies where to expect certain data in a stream of characters."
+**IA**,Integration Agreement
+**IB**,Integrated Billing
+**ICB**,Insurance Capture Buffer
+**ICR**,Integration Control Registration
+**IDD**,Interface Design Document
+**IIU**,Interfacility Insurance Update – exchanging verified active policy information between the various VAMCs that a patient has visited in the past. Introduced with patch IB\*2.0\*687.
+**IIV**,electronic Insurance Identification and Verification
+**IRM**,Information Resources Management
+**MCCR**,Medical Care Cost Recovery. The collection of monies by the Department of Veterans Affairs (VA).
+**Required Variable**,An attribute of a package interface. It is a variable that must exist for the interface's entry point to be called.
+**Security Key**,"Used in conjunction with locked options or functions. Only holders of this key may perform these options / functions. Used for options, which perform a sensitive task."
+**TCP/IP**,Transmission Control Protocol / Internet Protocol
+**VA**,Department of Veterans Affairs
+**VAMC**,Veterans Affairs Medical Center
+**VistA**,Veterans Health Information System and Technology Architecture

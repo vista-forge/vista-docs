@@ -1,0 +1,31 @@
+Seq,Len,DT,OPT,RP/#,Element Name,Comments
+1,4,SI,O,,Set ID - Patient ID,NV
+2,20,CX,O,,Patient ID (External ID),See Notes
+3,20,CX,R,Y,Patient ID (Internal ID),See Notes
+4,20,CX,O,Y,Alternate Patient ID - PID,NV
+5,48,XPN,R,Y,Patient Name,See Notes
+6,48,XPN,O,,Mother’s Maiden Name,NV
+7,26,TS,O,,Date/Time of Birth,See Notes
+8,1,IS,O,,Sex,See Notes
+9,48,XPN,O,Y,Patient Alias,NV
+10,1,IS,O,,Race,NV
+11,106,XAD,O,Y,Patient Address,NV
+12,4,I**S**,B,,County Code,NV
+13,40,XTN,O,Y,Phone Number - Home,NV
+14,40,XTN,O,Y,Phone Number - Business,NV
+15,60,CE,O,,Primary Language,NV
+16,1,IS,O,,Marital Status,NV
+17,3,IS,O,,Religion,NV
+18,20,CX,O,,Patient Account Number,NV
+19,16,ST,O,,SSN - Patient,See Notes
+20,25,DUN,O,,Driver's License Number - Patient,NV
+21,20,CX,O,Y,Mother's Identifier,NV
+22,3,IS,O,,Ethnic Group,NV
+23,60,ST,O,,Birth Place,NV
+24,2,ID,O,,Multiple Birth Indicator,NV
+25,2,NM,O,,Birth Order,NV
+26,4,IS,O,Y,Citizenship,NV
+27,60,CE,O,,Veterans Military Status,NV
+28,80,CE,O,,Nationality,NV
+29,26,TS,O,,Patient Death Date and Time,NV
+30,1,ID,O,,Patient Death Indicator,NV

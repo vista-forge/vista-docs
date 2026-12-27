@@ -1,0 +1,19 @@
+[Term](#_Toc144362940),[Definition](#_Toc144362940)
+[Action](#_Toc144362940),"[An action in Consults can be selected throughout processing to 1) control screen movement, or 2) process existing orders.](#_Toc144362940)"
+[Consult](#_Toc144362940),"[Referral of a patient by the primary care physician to another hospital service/specialty, to obtain a medical opinion based on patient evaluation and completion of any procedures, modalities, or treatments the consulting specialist deems necessary to render a medical opinion. For instance, if a primary care physician orders a patient evaluation from Cardiology Service, and the cardiology specialist orders an Electrocardiogram (EKG) to complete the evaluation and provide an opinion concerning the patient’s condition, this type of order is considered a “Consult.”](#_Toc144362940)"
+[Discontinued Orders](#_Toc144362940),"[Orders that are discontinued. When an order is discontinued, it must be completely re-entered to be resubmitted. However, if an order is canceled, it can be edited to correct some deficiency and resubmitted.](#_Toc144362940)"
+[Order](#_Toc144362940),[A request for a consult (service/sub-specialty evaluation) or procedure (Electrocardiogram) to be completed for a patient.](#_Toc144362940)
+[Order Cancellation](#_Toc144362940),[The cancellation of a consult or procedure request which allows the requesting provider to edit a portion of the original request and re-submit the request to the consulting service.](#_Toc144362940)
+[Order Discontinuation](#_Toc144362940),[A request to stop (discontinue) performance of a consult/procedure request.](#_Toc144362940)
+[HCPS](#_Toc144362940),"[The Healthcare Claims Processing System is a centralized, automated system that will support the management of purchased care referrals/authorizations.](#_Toc144362940)"
+[IFC](#_Toc144362940),"[Inter-Facility Consults permits the transmitting of consults and related information between Department of Veterans Affairs facilities. Consult requests are made to remote facilities because the needed service is not locally available or for patient convenience. Although the Consult Package is utilized in the hospital settings, Consult requests between facilities have been done manually in the past.](#_Toc144362940)"
+[MPI](#_Toc144362940),"[Master Patient Index. An index of VA patients that is global in nature, showing patients that have been seen by more than one VA facility and giving information about which facilities are involved.](#_Toc144362940)"
+[MVI](#_Toc144362940),"[Master Veteran Index, see MPI](#_Toc144362940)"
+[NVC](#_Toc144362940),[Non VA Care. Care provided to eligible Veterans when VA facilities are not feasibly available.](#_Toc144362940)
+[Procedure Request](#_Toc144362940),"[Any procedure (EKG, Stress Test, etc.) which may be ordered from another service/specialty without requiring formal consultation first.](#_Toc144362940)"
+[Result](#_Toc144362940),"[A consequence of an order. Refers to evaluation or status results. In regard to Consult/Request Tracking, results refer to a TIU document or Medicine procedure result attached to the consult or procedure request.](#_Toc144362940)"
+[Requestor](#_Toc144362940),"[This is the health care provider (e. g., the physician/clinician) who requests the order to be done.](#_Toc144362940)"
+[Screen Context](#_Toc144362940),"[This term refers to the particular selection of orders displayed on the screen (e. g., Medicine consults for the patient Ralph Jones).](#_Toc144362940)"
+[Service](#_Toc144362940),[A clinical or administrative specialty (or department) within a Medical Center.](#_Toc144362940)
+[Status](#_Toc144362940),"[A result that indicates the processing state of an order; for example, a Cardiology Consult order may be “discontinued (dc)” or “completed (c)”.](#_Toc144362940)"
+[Status Symbols](#_Toc144362940),[Codes used in order entry and Consults displays to designate the status of the order.](#_Toc144362940)

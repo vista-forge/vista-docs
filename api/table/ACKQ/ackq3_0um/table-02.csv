@@ -1,0 +1,27 @@
+Formatting Codes,Examples,Explanations
+C,Column Assignment,FIRST PRINT FIELD: NAME;C10
+S,Skip Lines,FIRST PRINT FIELD: NAME;S1
+L,Left Justify,FIRST PRINT FIELD: PROVIDER;L8
+R,Right Justify,FIRST PRINT FIELD: DATE;R30
+W,Word Wrap,FIRST PRINT FIELD: MEDICAL HISTORY;W20
+D,Decimal Points,FIRST PRINT FIELD: COST;D2
+N,No Repeat,FIRST PRINT FIELD: NAME;N
+Y,Start at Row,FIRST PRINT FIELD: NAME;Y10
+,,FIRST PRINT FIELD: NAME;Y-10
+@,Suppress Heading,HEADING: A&SP… Replace @
+X,Suppress Spacing,FIRST PRINT FIELD: .01 NAME THEN PRINT FIELD: SSN;X
+T,Print Title,FIRST PRINT FIELD: TIME SPENT;T
+""" """,Print Different Header,"FIRST PRINT FIELD: TIME SPENT;""Time"""
+_,Concatenate (Join),"FIRST PRINT FIELD: ADEQUATED BY_"", ""_ADEQUATOR TITLE"
+:,Forward Pointing,FIRST PRINT FIELD: NAME: THEN PRINT PATIENT FIELD: SSN
+Arithmetic Operators,Examples,Explanations
+!,Counts Any Field,FIRST PRINT FIELD: !NAME
+&,Totals Numerics,FIRST PRINT FIELD: &TIME SPENT/60;D1
++,"Totals, Count & Mean",FIRST PRINT FIELD: +TIME SPENT
+#,"Totals, Count, Mean, Minimum, Maximum, & Standard Division",FIRST PRINT FIELD: #TIME SPENT
+Binary Operators,Examples,Explanations
++,Addition,FIRST PRINT FIELD: &TIME SPENT+600
+-,Subtract,FIRST PRINT FIELD: &TIME SPENT-600
+*,Multiply,FIRST PRINT FIELD: &TIME SPENT*.25
+/,Divide,FIRST PRINT FIELD: &TIME SPENT/60;D1
+\,Integer Division,FIRST PRINT FIELD: &TIME SPENT\60

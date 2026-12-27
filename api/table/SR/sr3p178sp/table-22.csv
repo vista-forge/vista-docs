@@ -1,0 +1,14 @@
+col_1,col_2,col_3
+**Data**,**Segment/Sequence \#**,**V*IST*A Mapping**
+**Observation Results:**,,
+Type of Endotracheal Tube Used During Major Portion of Procedure,OBX-5,Surgery field: TUBE TYPE (#10 of Subfile \#130.06)
+Endotracheal Tube Size,OBX-5,Surgery field: TUBE SIZE (#11 of Subfile \#130.06)
+Anesthesia Ventilator Tidal Volume Setting at End of Case,OBX-5,Surgery field: END VENT. T.V. (#19 of Subfile \#130.06)
+Anesthesia Ventilator Rate Setting at End of Operative Procedure,OBX-5,Surgery field: END VENT. RATE (#20 of Subfile \#130.06)
+Location Where the Endotracheal Tube Removed,OBX-5,Surgery field: EXTUBATED IN (#21 of Subfile \#130.06)
+Baricity,OBX-5,Surgery field: BARICITY (#26 of Subfile \#130.06)
+Method of Administration of Anesthetic Agent,OBX-5,Surgery field: ADMINISTRATION METHOD (#36 of Subfile \#130.06)
+Epidural Test Dose,OBX-3,Surgery field: TEST DOSE (#.01 of Subfile \#130.48)
+Volume in Milligrams of Test Dose Fluid,OBX-5,Surgery field: TEST DOSE VOL (ml) (#33 of Subfile \#130.06)
+Non-OR Procedure Occurrence,OBR-4,Surgery field: PROCEDURE OCCURRENCE (#.01 of Subfile \#130.0126)
+Date that the non-OR Occurrence was Noted,OBX-5,Surgery field: DATE OCCURRENCE NOTED (#2 od Subfile \#130.0126)

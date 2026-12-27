@@ -1,0 +1,15 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+References Range,7,ST,60,NS,False,0,0,,,,,7.4.2.7
+Abnormal Flags,8,IS,5,NS,False,0,0,0078,,,,7.4.2.8
+Probability,9,NM,5,NS,False,0,0,,,,,7.4.2.9
+Nature of Abnormal Test,10,ID,2,NS,False,0,0,0080,,,,7.4.2.10
+Observation Result Status,11,ID,1,NS,False,0,0,0085,,,,7.4.2.11
+Date Last Observation Normal Value,12,TS,3,NS,False,0,0,,,,,7.4.2.12
+User Defined Access Checks,13,ST,3,NS,False,0,0,,,,,7.4.2.13
+Date/Time of the Observation,14,TS,26,NS,False,0,0,,,,,7.4.2.14
+Producer's ID,15,CE,250,NS,False,0,0,,,,,7.4.2.15
+Responsible Observer,16,XCN,250,NS,False,0,0,,,,,7.4.2.16
+Observation Method,17,CE,3,NS,False,0,0,,,,,7.4.2.17
+Equipment Instance Identifier,18,EI,22,NS,False,0,0,,,,,7.4.2.18
+Date/Time of the Analysis,19,TS,26,NS,False,0,0,,,,,7.4.2.19

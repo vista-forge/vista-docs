@@ -1,0 +1,35 @@
+Elements,Attributes,Content
+category,value,**SR**
+dateTime,value,VA FileMan date
+document **\***,id,TIU DOCUMENT (#8925) ien
+,localTitle,TIU DOCUMENT DEFINITION (#8925.1) Name
+,nationalTitle,TIU VHA ENTERPRISE STANDARD TITLE (#8926.1)
+,vuid,VUID number
+,content,word-processing text
+encounter,value,VISIT (#9000010) ien
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+id,value,SURGERY (#130) ien
+modifier **\***,code,CPT Modifier
+,name,CPT Modifier Name
+name,value,string
+opReport,id,TIU DOCUMENT (#8925) ien
+,localTitle,TIU DOCUMENT DEFINITION (#8925.1) Name
+,nationalTitle,TIU VHA ENTERPRISE STANDARD TITLE (#8926.1)
+,vuid,VUID number
+otherProcedure **\***,code,CPT Code
+,name,CPT Description
+provider,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200) Service/Section
+status,value,**COMPLETED** or **ABORTED**
+type,code,CPT Code
+,name,CPT Description

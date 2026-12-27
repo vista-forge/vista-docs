@@ -1,0 +1,4 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+Batch Message Count,1,10,ST,R,N,,,This is the number of patient order messages in the batch.
+Batch Comment,2,80,ST,O,N,,,This field is not used now.
+Batch Totals,3,20,ST,R,N,,,This field will contain the number of Rx's in the batch.

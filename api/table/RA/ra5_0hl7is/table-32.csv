@@ -1,0 +1,19 @@
+Segment,ORU Message,Usage,Cardinality,HL7 Chapter
+MSH,Message Header,R,\[1..1\],2
+{ \[ PID,Patient Identification,R,\[1..1\],3
+\[ PD1 \],Additional Demographics,X,\[0..0\],3
+\[ { NK1 } \],Next of Kin / Associated Parties,X,\[0..0\],3
+\[ { NTE } \],Notes and Comments,X,\[0..0\],2
+\[ PV1,Patient Visit,X,\[0..0\],3
+\[ PV2 \] \],Patient Visit – Additional Info.,X,\[0..0\],3
+\],,,,
+{ \[ ORC \],Common Order,X,\[0..0\],4
+OBR,Observation Request,R,\[1..1\],4
+\[ { NTE } \],Notes and Comments (for Detail),X,\[0..0\],2
+ZDS,Additional Identification Information,R,\[1..1\],††
+\[ { OBX,Observation/Result,RE,\[0..999\],7
+\[ { NTE } \],Notes and Comments (for Results),X,\[0..0\],2
+} \],,,,
+{ \[ CTI \] },Clinical Trial Information,X,\[0..0\],7
+},,,,
+\[ DSC \],Continuation Pointer,X,\[0..0\],2

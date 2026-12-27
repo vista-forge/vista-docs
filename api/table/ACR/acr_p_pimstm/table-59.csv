@@ -1,0 +1,49 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,ITEM#,ELEMENT NAME,Vista Description
+1,80,PL,C,,,00181,Prior Pending Location,Not used
+2,250,CE,O,,0129,00182,Accommodation Code,Not used
+3,250,CE,O,,,00183,Admit Reason,Not used
+4,250,CE,O,,,00184,Transfer Reason,Not used
+5,25,ST,O,Y,,00185,Patient Valuables,Not used
+6,25,ST,O,,,00186,Patient Valuables Location,Not used
+7,2,IS,O,Y,0130,00187,Visit User Code,Not used
+8,26,TS,O,,,00188,Expected Admit Date/Time,Not used
+9,26,TS,O,,,00189,Expected Discharge Date/Time,Not used
+10,3,NM,O,,,00711,Estimated Length of Inpatient Stay,Not used
+11,3,NM,O,,,00712,Actual Length of Inpatient Stay,Not used
+12,50,ST,O,,,00713,Visit Description,Not used
+13,250,XCN,O,Y,,00714,Referral Source Code,Not used
+14,8,DT,O,,,00715,Previous Service Date,Not used
+15,1,ID,O,,0136,00716,Employment Illness Related Indicator,Not used
+16,1,IS,O,,0213,00717,Purge Status Code,Not used
+17,8,DT,O,,,00718,Purge Status Date,Not used
+18,2,IS,O,,0214,00719,Special Program Code,Not used
+19,1,ID,O,,0136,00720,Retention Indicator,Not used
+20,1,NM,O,,,00721,Expected Number of Insurance Plans,Not used
+21,1,IS,O,,0215,00722,Visit Publicity Code,Not used
+22,1,ID,O,Y,0136,00723,Visit Protection Indicator,Visit Protection Indicator
+23,250,XON,O,,,00724,Clinic Organization Name,Not used
+24,2,IS,O,,0216,00725,Patient Status Code,Not used
+25,1,IS,O,,0217,00726,Visit Priority Code,Not used
+26,8,DT,O,,,00727,Previous Treatment Date,Not used
+27,2,IS,O,,0112,00728,Expected Discharge Disposition,Not used
+28,8,DT,O,,,00729,Signature on File Date,Not used
+29,8,DT,O,,,00730,First Similar Illness Date,Not used
+30,250,CE,O,,0218,00731,Patient Charge Adjustment Code,Not used
+31,2,IS,O,,0219,00732,Recurring Service Code,Not used
+32,1,ID,O,,0136,00733,Billing Media Code,Not used
+33,26,TS,O,,,00734,Expected Surgery Date and Time,Not used
+34,1,ID,O,,0136,00735,Military Partnership Code,Not used
+35,1,ID,O,,0136,00736,Military Non-Availability Code,Not used
+36,1,ID,O,,0136,00737,Newborn Baby Indicator,Not used
+37,1,ID,O,,0136,00738,Baby Detained Indicator,Not used
+38,250,CE,O,,0430,01543,Mode of Arrival Code,Not used
+39,250,CE,O,Y,0431,01544,Recreational Drug Use Code,Not used
+40,250,CE,O,,0432,01545,Admission Level of Care Code,Not used
+41,250,CE,O,Y,0433,01546,Precaution Code,Not used
+42,250,CE,O,,0434,01547,Patient Condition Code,Not used
+43,2,IS,O,,0315,00759,Living Will Code,Not used
+44,2,IS,O,,0316,00760,Organ Donor Code,Not used
+45,250,CE,O,Y,0435,01548,Advance Directive Code,Not used
+46,8,DT,O,,,01549,Patient Status Effective Date,Not used
+47,26,TS,C,,,01550,Expected LOA Return Date/Time,Not used
+48,26,TS,O,,,01841,Expected Pre-admission Testing Date/Time,Not used

@@ -1,0 +1,70 @@
+Notification,Value
+"ABNL IMAGING RESLT, NEEDS ATTN",Individual Recipient
+ABNORMAL LAB RESULT (INFO),Individual Recipient
+ABNORMAL LAB RESULTS (ACTION),Individual Recipient
+ADMISSION,Individual Recipient
+ANATOMIC PATHOLOGY RESULTS,Individual Recipient
+CONSULT/PROC INTERPRETATION,Individual Recipient
+CONSULT/REQUEST CANCEL/HOLD,Individual Recipient
+CONSULT/REQUEST RESOLUTION,Individual Recipient
+CONSULT/REQUEST UPDATED,Individual Recipient
+CRITICAL LAB RESULT (INFO),Individual Recipient
+CRITICAL LAB RESULTS (ACTION),Individual Recipient
+DEA AUTO DC CS MED ORDER,Individual Recipient
+DEA CERTIFICATE EXPIRED,Individual Recipient
+DEA CERTIFICATE REVOKED,Individual Recipient
+DC ORDER,Individual Recipient
+DECEASED PATIENT,Individual Recipient
+DISCHARGE,Individual Recipient
+DNR EXPIRING,All Recipients
+ERROR MESSAGE,All Recipients
+FLAG ORDER COMMENTS,Individual Recipient
+FLAG ORDER FOR CLARIFICATION,All Recipients
+FLAGGED OI EXPIRING – INPT,Individual Recipient
+FLAGGED OI EXPIRING – OUTPT,Individual Recipient
+FLAGGED OI ORDER – INPT,Individual Recipient
+FLAGGED OI ORDER – OUTPT,Individual Recipient
+FLAGGED OI RESULTS – INPT,Individual Recipient
+FLAGGED OI RESULTS – OUTPT,Individual Recipient
+FOOD/DRUG INTERACTION,Individual Recipient
+FREE TEXT,All Recipients
+IMAGING PATIENT EXAMINED,Individual Recipient
+IMAGING REQUEST CANCEL/HELD,Individual Recipient
+IMAGING REQUEST CHANGED,Individual Recipient
+"IMAGING RESULTS, NON CRITICAL",Individual Recipient
+IMAGING RESULTS AMENDED,Individual Recipient
+LAB ORDER CANCELED,Individual Recipient
+LAB RESULTS,Individual Recipient
+LAB THRESHOLD EXCEEDED,Individual Recipient
+"<span id=""lact_status_orb_delete_mechanism"" class=""anchor""></span>LACTATION STATUS REVIEW",All Recipients
+"LAPSED <span id=""Notif_Lapsed_Unsigned_Orders_delete_mech"" class=""anchor""></span>UNSIGNED ORDER",Individual Recipient
+MAMMOGRAM RESULTS,Individual Recipient
+MEDICATIONS EXPIRING - INPT,All Recipients
+"MEDICATIONS EXPIRING<span id=""alert_med_exp_outpt_ORB_DELETE"" class=""anchor""></span> - OUTPT",All Recipients
+NEW ALLERGY ENTERED/ACTIVE MED,Individual Recipient
+NEW ORDER,Individual Recipient
+NEW SERVICE CONSULT/REQUEST,Individual Recipient
+NPO DIET MORE THAN 72 HRS,Individual Recipient
+"OP <span id=""OP_RX_RENEW_to_NON_RENEW_recip"" class=""anchor""></span>NON-RENEWABLE RX RENEWAL",All Recipients
+ORDER CHECK,Individual Recipient
+ORDER REQUIRES CHART SIGNATURE,Individual Recipient
+ORDER REQUIRES CO-SIGNATURE,All Recipients
+ORDER REQUIRES ELEC SIGNATURE,All Recipients
+ORDERER-FLAGGED RESULTS,Individual Recipient
+PAP SMEAR RESULTS,Individual Recipient
+PREG/LACT UNSAFE ORDERS,All Recipients
+PREGNANCY STATUS REVIEW,All Recipients
+"<span id=""Pros_Orb_Delete_Mechanism"" class=""anchor""></span>PROSTHETICS CONSULT UPDATED",Individual Recipient
+SCHEDULED ALERT,Individual Recipient
+SERVICE ORDER REQ CHART SIGN,Individual Recipient
+SMART ABNORMAL IMAGING RESULTS,Individual Recipient
+SMART NON-CRITICAL IMAGING RES,Individual Recipient
+STAT IMAGING REQUEST,Individual Recipient
+STAT ORDER,Individual Recipient
+STAT RESULTS,Individual Recipient
+SUICIDE ATTEMPTED/COMPLETED,Individual Recipient
+TRANSFER FROM PSYCHIATRY,Individual Recipient
+UNSCHEDULED VISIT,Individual Recipient
+UNVERIFIED MEDICATION ORDER,All Recipients
+UNVERIFIED ORDER,All Recipients
+URGENT IMAGING REQUEST,Individual Recipient

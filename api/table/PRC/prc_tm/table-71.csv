@@ -1,0 +1,14 @@
+NAME,col_2,col_3,**Menu Text**,col_5,col_6,col_7,Type
+,,**Entry Action / Exit Action / Lock / Routine**,,,,,
+DESCR:,,**Description**,,,,,
+PRCHPM CS RE-TRANSMIT BATCH,,,Re-transmit Batch to Austin (LOG/GSA/DLA),,,,R
+ROUTINE:,RETRANS^PRCFALOG,,,LOCK:,PRCHPM CS TRANSMIT,,
+DESCR:,"Allows user to re-transmit a batch to Austin. The user must first determine that the original transmission failed; if it did not, a duplicate transmission could occur.",,,,,,
+PRCHPM CS REPRINT BATCH,,,Reprint a Batch (LOG/GSA/DLA),,,,R
+ROUTINE:,REPRINT^PRCFALOG,,,,,,
+DESCR:,Allows user to reprint selected batches or all batches contained within a transmission number.,,,,,,
+PRCHPM CS TRANSMISSION MENU,,,Code Sheet Transmission Menu (LOG/GSA/DLA),,,,M
+DESCR:,This menu provides several other options for the batching and transmission of LOG/GSA/DLA Code Sheets to Austin.,,,,,,
+PRCHPM CS TRANSMIT,,,Transmit Code Sheets to Austin (LOG/GSA/DLA),,,,R
+ROUTINE:,TRANSMIT^PRCFALOG,,,LOCK:,PRCHPM CS TRANSMIT,,
+DESCR:,"Allows user to transmit “Batched and Printed” LOG, GSA or DLA code sheets to Austin. Code sheets may be released by Batch or by Transmission. Appropriate information about the release, such as date/time released and person who did the release, are recorded automatically.",,,,,,

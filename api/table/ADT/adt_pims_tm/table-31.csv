@@ -1,0 +1,21 @@
+Code,Description
+ADT,**ADT** Message
+MSH,Message Header
+EVN,Event Type
+PID,Patient Identification
+PD1,Patient Additional Demographic
+PV1,Patient Visit
+PV2,Patient Visit Additional Information
+\[ { DG1 } \],Diagnosis Information
+{ PR1 },Procedure Information
+{ROL},Role
+ZPD,VA-Specific Patient Information
+ZEL,VA-Specific Patient Eligibility Information
+ZIR,VA-Specific Income
+{ZCL},VA-Specific Outpatient Classification
+{ZSC},VA-Specific Stop Code
+ZSP,VA-Specific Service Period
+ZEN,VA-Specific Enrollment
+ACK,General Acknowledgment Message
+MSH,Message Header
+MSA,Message Acknowledgment

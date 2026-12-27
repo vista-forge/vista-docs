@@ -1,0 +1,37 @@
+FILE #,TEMPLATE,DESCRIPTION
+161,FBAA AUTHORIZATION FBAA REPORT OF CONTACT FBNH EDIT AUTHORIZATION FBNH ENTER AUTHORIZATION FB UNAUTHORIZED UPDATE FB UNAUTHORIZED EDIT,"Enter medical authorization. Enter outpatient report of contact. Edit CNH authorization. Enter CNH authorization. Enter authorization based on discharge type of unauthorized claim. If dispositioned claim has been reopened, this template is used to keep the authorization information in synch with the unauthorized claim."
+161.2,FBAA EDIT VENDOR FBAA NEW VENDOR FB VENDOR UPDATE,Edit Fee Basis vendor. Enter new vendor.
+161.21,FBNH ENTER CONTRACT,Update Austin vendor information. Enter Contract Nursing Home contract information.
+161.25,FBAA VENDOR MRA,Create a vendor MRA to send to Austin.
+161.3,FBAA LETTERS,Enter suspension letters.
+161.4,FBAA SITE PARAMETERS,Enter/Edit site parameters.
+161.5,FBCH ADD ROC,Add CH report of contact.
+,FBCH EDIT ROC,Edit CH report of contact.
+,FBCH ENTER ROC,Enter CH report of contact.
+161.7,FBAA BATCH EDIT,Edit a batch.
+,FBAA MED IFCAP,Open a medical batch.
+,FBAA PHARM IFCAP,Open a pharmacy batch.
+,FBAA TRAV IFCAP,Open a travel batch.
+,FB CH OPEN BATCH,Open a CH batch.
+,FB CHNH OPEN BATCH,Open a CNH batch.
+162.1,FB ADD RX,Add a pharmacy prescription.
+162.2,FBCH ENTER REQUEST,Enter a CH request/notification.
+,FBCH REOPEN REQUEST,Reopen a CH request/notification.
+162.4,FBCH EDIT 7078,Edit a CH 7078.
+,FBCH ENTER 7078,Enter a CH 7078.
+,FBNH ENTER 7078,Enter a CNH 7078.
+162.5,FBCH EDIT PAYMENT,Edit a CH invoice.
+,FBCH ENTER PAYMENT,Enter a CH invoice.
+,FBNH EDIT PAYMENT,Edit a CNH invoice.
+162.7,FBCH UNAUTHORIZED CLAIM,Enter a CH unauthorized claim.
+,FB UNAUTHORIZED ENTER,Enter an unauthorized claim.
+,FB UNAUTHORIZED UPDATE,Update certain unauthorized claims fields upon completion of enter/edit.
+,FB UNAUTHORIZED EDIT,Modify/reopen an unauthorized claim.
+,FB UNAUTHORIZED APPEAL,Initiate appeal of unauthorized claim.
+,FB UNAUTHORIZED APPEAL EDIT,Edit unauthorized claim.
+,FB UNAUTHORIZED COVA APPEAL,COVA appeal enter/edit.
+,FB UNAUTHORIZED DISPOSITION,Disposition an unauthorized claim.
+,FB UNAUTHORIZED PREVIOUS,Return previous values due to incomplete transaction.
+,FB UNAUTHORIZED LETTER UPDATE,Update unauthorized claim with information regarding letter (used if not sending letters with software).
+162.8,FB UNAUTHORIZED PENDING,Enter the appropriate information on pending
+163.99,FBAA EDIT SCHEDULE,Edit Fee schedule.

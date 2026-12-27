@@ -1,0 +1,11 @@
+Monthly,Enter Month and Year:,Enter a month and year only
+,,
+Quarterly,Enter Quarter and Year:,"Enter quarter period in this format: 1-92, 2/92, or 3 92"
+,,
+Semi-Annual,Enter quarter Period and FY you wish Semi-Annual range to end with Enter Quarter and Year:,"Enter quarter period in this format: 2-92, 2/92, or 2 92"
+,,
+Yearly,Enter YEAR:,Enter 2 or 4 digit year: 92 or 1992
+,,
+Fiscal Yearly,Enter FISCAL YEAR:,Enter 2 or 4 digit fiscal year
+,,
+User Selectable,Enter beginning and ending dates for the desired time period: Beginning Date: Ending Date:,Standard error messages for date entries

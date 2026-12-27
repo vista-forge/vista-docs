@@ -1,0 +1,15 @@
+col_1,col_2,col_3
+**Data**,**Segment/Sequence \#**,**V*IST*A Mapping**
+**Scheduling Information:**,,
+Allergies,AL1-2 and 3,GMRADPT call
+"Latest Preoperative Blood Pressure, Time Stamped","OBX-3, 5, 6 and 14",GMRVUTL call
+"Latest Preoperative Pulse Rate, Time Stamped","OBX-3, 5, 6 and 14",GMRVUTL call
+"Latest Preoperative Temperature, Time Stamped","OBX-3, 5, 6 and 14",GMRVUTL call
+Preoperative Weight,"OBX-3, 5, 6 and 14",GMRVUTL call
+Height,"OBX-3, 5, 6 and 14",GMRVUTL call
+Principal Diagnosis,DG1-3 and 6,Surgery field: PRIN DIAGNOSIS CODE (#66)
+Other Preoperative Diagnosis,DG1-3 and 6,Surgery field: OTHER PREOP DIAGNOSIS (#.01 of Subfile \#130.17)
+ICD9 Diagnosis Description,DG1-4,Surgery field: ICD DIAGNOSIS CODE (#3 of Subfile \#130.17)
+Scheduled Procedure,ZCH-5,Surgery field: PRINCIPAL PROCEDURE CODE (#27)
+Other Procedures,ZIS-1,Surgery field: OTHER PROCEDURE CODE (#3 of Subfile \#130.16) and OTHER PROCEDURE (#.01 of Subfile \#130.16)
+Date of Operation,ZCH-7,"Surgery field: SCHEDULED START TIME (#10), SCHEDULED END TIME (#11)"

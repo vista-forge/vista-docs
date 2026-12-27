@@ -1,0 +1,14 @@
+Actions,Description
+Add Document,Enter a new Document.
+Change View,"Allows you to modify the list of reports by signature status, review screen, and dictation date range without exiting the review screen."
+Copy,"Allows authorized users to duplicate the current document. This is especially useful when composing a note for a group of patients (e.g., therapy group) and rapid duplication to all members of the group is appropriate."
+Delete Document,"Allows the author to delete an unsigned document. In rare cases, a signed document can be deleted but a copy is kept as a retracted document."
+Detailed Display,"Displays the report type, patient, urgency, line count, VBC line count, author, attending physician, transcriptionist, and verifying clerk, in addition to the admission, discharge, dictation, transcription, signature and amendment dates, without showing the narrative report text."
+Edit,"Allows authorized users to edit the current document online. When electronic signature is enabled, physicians will be prompted for their signatures upon exit, thereby allowing doctors to review, edit, and sign as a one-step process."
+Find,"Allows you to search for a text string (word or partial word) from the current position in the summary through its end. Upon reaching the end of the document, you will be asked whether to continue the search from the beginning of the document through the origin of the search."
+Identify Signers,"Allows authorized users to identify additional users who are to be alerted for concurrence signature. These signers may enter an addendum if they do not concur with the content of the document, but they may not edit the document itself."
+Link,"Allows you to link documents to either problems, visits, or other documents. Such associations permit a variety of clinically useful “views” of the online record."
+Make Addendum,"Allows authorized users to add an addendum to the current document online. When electronic signature is enabled, physicians are prompted for their signatures upon exit, thereby allowing doctors to review, edit and sign as a one-step process."
+Print,Allows you to print copies of selected documents on your corresponding VA Standard Forms to a specified device.
+Quit,Allows you to quit the current menu level.
+Sign/Cosign,Allows clinicians to electronically sign the current summary. NOTE: Electronic signature carries the same legal ramifications that wet signature of a hard-copy discharge summary carries. Carefully review each discharge summary for content and accuracy before exercising this option.

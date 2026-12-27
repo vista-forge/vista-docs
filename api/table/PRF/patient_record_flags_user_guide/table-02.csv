@@ -1,0 +1,33 @@
+**TERM**,**DEFINITION**
+AF,Assign Flags / Add New Flags
+API,Application Program Interface
+CPRS,"COMPUTERIZED PATIENT RECORD SYSTEM - An integrated, comprehensive suite of clinical applications in VistA that work together to create a longitudinal view of the veteran’s Electronic Medical Record (EMR). CPRS capabilities include a Real Time Order Checking System, a Notification System to alert clinicians of clinically significant events, Consult/Request tracking and a Clinical Reminder System. CPRS provides access to most components of the patient chart."
+CAC,Clinical Application Coordinator
+CC,Change Category
+CO,Change Assignment Ownership
+CS,Change / Sort
+DA,Display Assignment Details
+DF,Display Flag Details
+ED,Enable Divisions
+EF,Edit Flag Assignments
+FA,Record Flag Assignments
+FM,Record Flag Management
+FT,PRF Owner Transfer Request
+GMTS,Health Summary namespace
+GUI,Graphic User Interface
+HL7,Health Level Seven
+HRMH,High Risk Mental Health
+IVMH,Improve Veteran Mental Health
+N/A,Not Applicable
+NSR,New Service Request
+PIMS,Patient Information Management System
+PRF,Patient Record Flag
+RM,Record Flag Reports Menu
+SP,Select Patient
+TIU,Text Integration Utility
+TM,Record Flags Transmission Management
+TR,Record Flag Transfer Requests
+VA,Department of Veterans Affairs
+VDL,VA Software Document Library
+VHA,Veterans Health Administration
+VistA,Veterans Health Information System and Technology Architecture

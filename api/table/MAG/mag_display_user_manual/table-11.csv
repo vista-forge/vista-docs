@@ -1,0 +1,10 @@
+**Menu Option**,**Description**
+Open Image,"Opens the selected image in the appropriate viewer such as Full Resolution, Radiology, or Group Abstracts."
+Image Report,Opens the Image Report for the selected image.
+Image Delete,Deletes an image only if you hold the proper security keys. See *Appendix C: Deleting Images*.
+Image Information,Opens the *Image Information Window.*
+Image Information Advanced,Opens the *Image Information/Properties Window*.
+Cache Images,Cache all the images in the selected group in the background
+Image List Filters,Opens the *Image Filters Add/Edit Window*.
+Refresh,Refreshes the Abstracts window.
+Resize the Abstracts,"When selected, an abstract displays a green border that you can drag to the size that you want. When you select **Finish** in the Resize Abstracts window, all the abstracts are resized to the same dimensions as the selected abstract."

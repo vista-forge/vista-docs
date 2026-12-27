@@ -1,0 +1,53 @@
+NAME,Menu Text,Type
+,Entry Action / Exit Action / Lock / Routine,
+DESCR:,Description,
+PRCP ABBREVIATED ITEM REPORT,Abbreviated Item Report,R
+ROUTINE:,PRCPRAIR,
+DESCR:,"Prints the Abbreviated Item Report. Report includes the item master number, description, NSN (for Warehouse), unit per issue, quantity on-hand, main storage location, and additional storage locations. The Warehouse will have the option to select specific item NSNs to display, and the report is sorted by NSN. The Primary and Secondary will have the option to select specific group categories to display, and the report is sorted by group category and description.",
+PRCP ADJUSTMENT VOUCHER RECAP,Adjustment Voucher Recap,R
+ROUTINE:,PRCPRADJ,
+DESCR:,"Prints the Adjustment Voucher Recap. The Recap includes all adjustments to the inventory point for the specified month and year. The report will print the item master number, description, NSN (for Warehouse), and unit per issue. The report will break out each transaction register entry and print the reference number, transaction number, date of adjustment, adjustment units, quantity adjusted, value adjusted, selling value, fund control point, reason code, and user. The inventory points will have the option to specify the month and year for adjustments. The warehouse report is sorted by NSN, while the report for the Primary and Secondary is sorted by description. The user has the option to print a summary of the report data. By printing the summary, the report will not display each item and transaction register entry. It will only print a summary of account code adjustments broken out by positive and negative adjustments.",
+PRCP AUTOGENERATE PRIM/ WAREHOUSE,Auto-generate Orders,R
+ROUTINE:,PRCPAGP0,
+DESCR:,"Auto-generates a Primary or Warehouse inventory point Repetitive Item List (RIL). The auto-generation will use the selected group categories and vendors (stored in the mandatory or suggested source field in the primary and warehouse inventory points) for selecting the items. When an item's available quantity (quantity on hand plus quantity due-in minus quantity due-out) falls below or equal to the standard reorder point, the item will be ordered. When an item's available quantity falls below or equal to the optional reorder point, the item will be ordered if there are other items for the same vendor which are being ordered due to the available quantity falling below the standard reorder point (if items only fall below the optional order point for a vendor, the order will not be generated). The quantity to order is the difference between the available quantity and the normal stock level. Conversion factors (warehouse to primary, vendor to primary, or vendor to warehouse), vendor minimal issue quantity, and vendor issue multiple also factor into the total quantity of an item to order. At completion of auto-generation, a series of reports can be generated. Each item in the inventory point will appear on one of the reports. This will aid in determining why an item was or was not ordered.",
+PRCP AUTOMATIC LEVEL SETTER,Automatic Level Setter,R
+ROUTINE:,PRCPRALS,
+DESCR:,Produces a report that shows the current inventory levels versus the IFCAP-estimated levels. A user who has the manager key for the inventory point will have the option to automatically update the current levels to the estimated levels. The Primary and Secondary inventory point users will have the option to select specific group categories to display.,
+PRCP AVAILABILITY LISTING,Availability Listing,R
+ROUTINE:,PRCPRAVL,
+DESCR:,"Produces the Availability Listing. The report includes the item master number, description, NSN, unit per issue, group category, quantity on-hand, quantity due-in, quantity due-out, reorder point, issue multiple, average unit cost, total value, and whether the item is set to “kill when zero.” The Warehouse will have the option to sort by the selected NSN or account code, and the report is sorted by account code and NSN. The Primary will have the option to select specific group categories to display, and the report is sorted by group category and description. The user has the option to print a summary of the report data. By printing the summary, the report will not display each item. In the Warehouse inventory point, the inventory value by account code will be summarized. In the Primary and Secondary inventory points, the inventory value by group category will be summarized.",
+PRCP CATALOG/ORDER FORM PRINT,Order Form,R
+ROUTINE:,PRCPRCAT,
+DESCR:,"Prints a catalog of items, which a distribution point can use for ordering and restocking its inventory point.",
+PRCP CC ASSEMBLE,Assemble Case Cart,R
+ROUTINE:,PRCPCASC,
+DESCR:,"Used to build selected case carts by the case cart definition (which describes the items and quantities which are used in building the case cart). The user will have the option to select the number of case carts to build. After selecting the number, a screen display will show the current quantity on-hand and new quantity on-hand (after building) for the items which make up the case cart definition. The new quantity on-hand is calculated by subtracting the current quantity on-hand by the quantity needed for disposable items (reusable items are not removed from the inventory point during assembly). If any item’s new quantity on-hand falls below zero, a warning message will be displayed on the screen.",
+PRCP CC DEFINITION REPORT,Case Cart Report,R
+ROUTINE:,PRCPCRDC,
+DESCR:,"Produces the Case Cart Report. The report lists selected case carts displaying the items and quantities needed to assemble the case cart. Includes the items needed, description, quantity needed, whether the item is reusable or disposable, mandatory source vendor for reordering, catalog number for the mandatory source, and storage location.",
+PRCP CC DISASSEMBLE,Disassemble Case Cart,R
+ROUTINE:,PRCPCDIC,
+DESCR:,"Used to disassemble (break down) case carts and return the individual disposable items back to stock. When a case cart is disassembled, the quantity on-hand for the case cart will be decremented and the quantity on-hand for the disposable items will be incremented. The quantity on-hand for reusable items will not change.",
+PRCP CC ENTER/EDIT DEFINITION,Enter/Edit/Create A Case Cart,R
+ROUTINE:,CASECART^PRCPCED0,
+DESCR:,Allows user to define which items and quantity should be used in assembling the case cart. The user can also enter special instructions or remarks for the case cart.,
+PRCP CC LINK OPCODES,Link Operation Codes to Case Carts,R
+ROUTINE:,OPCODES^PRCPCED0,
+DESCR:,"Allows user to link operation codes to specific case carts. When a patient is scheduled for an operation code, the system will recommend the case carts that should be ordered.",
+PRCP CC MENU,Case Cart Menu,M
+DESCR:,This is the main menu for the primary and secondary inventory point case cart system.,
+PRCP CC OPCODE-CC LINK REPORT,Operation Code-Case Cart Link Report,R
+ROUTINE:,PRCPCROC,
+DESCR:,"Produces the Operation Code-Case Cart Link Report. The report lists selected case carts displaying the operation codes linked to the case cart. Includes the case cart description, item master number, the inventory point which the case cart should be ordered from, and the current quantity on-hand.",
+PRCP CC/IK LOCATOR REPORT,Specific Item Or Instrument Kit Locator Report,R
+ROUTINE:,PRCPCRLO,
+DESCR:,"Produces the Specific Item Or Instrument Kit Locator Report, which indicates which case carts contain a specified item or instrument kit and which instrument kits contain a specified item. Includes case cart or instrument kit, the inventory point which created the case cart or instrument kit and the quantity needed to assemble the case cart or instrument kit.",
+PRCPLO CLO GIP OPTION,CLO GIP Reports (CLRS),R
+ROUTINE:,ENT^PRCPLO3,
+DESCR:,"Each month, routines are scheduled to run the data extracts associated with PRC*5.1*83 (CLRS). As part of this run, the VMS flat files for both the Procurement and GIP extracts are created for FTP transmission. This routine handles the GIP data extracts, while routine PRCHLO5 handles the Procurement extracts. This is the option used by the Prosthetics and Clinical Logistics Office to gather GIP information. It runs the Stock Status Report and Days of Stock on Hand Report for every combination of station and active inventory point present within a system and creates extracts in the CLRS REPORT STORAGE file (#446.7). These extracts are ""*"" delimited files and encompass data extracted from the first day of the previous month to the last day of the previous month. The extracts are stored in the CLRS REPORT STORAGE file (#446.7) until the FTP transmission to the CLRS occur as instructed by the Prosthetics and Clinical Logistics Office",
+PRCPLO CLO MENU,Clinical Logistics Office Menu,M
+ROUTINE:,N/A,
+DESCR:,This option is the Menu of all Clinical Logistics Office (Chief Logistics Office) options attached to the IFCAP Application Coordinator [PRCHUSER COORDINATOR] menu.,
+PRCPLO CLO SYSTEM PARAM,CLO System Parameters (CLRS),R
+ROUTINE:,ENT^PRCPLO4,LOCK:
+DESCR:,This option presents the user with the current value for the system parameters associated with PRC*5.1*83 (CLRS) and prompts them to enter new values if needed. Entries are screened for validity and any setting errors are returned to the user. This option is only intended to be used by OIT staff and access to it is restricted to those who have the XUPROG key.,

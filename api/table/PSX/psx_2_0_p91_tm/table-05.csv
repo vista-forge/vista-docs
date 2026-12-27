@@ -1,0 +1,16 @@
+Abbreviation,Characters,Actual Bytes (hex),Decimal
+TERM,CR,0D,13
+STX,STX,02,2
+ETB,ETB,17,23
+ETX,ETX,03,3
+EOT,EOT,04,4**\***
+ENQ,ENQ,05,5**\***
+NAK,NAK,15,21**\***
+ACK0,DLE 0,10 30,"16,48**\***"
+ACK1,DLE 1,10 31,"16,49**\***"
+ACK2,DLE 2,10 32,"16,50**\***"
+ACK3,DLE 3,10 33,"16,51**\***"
+ACK4,DLE 4,10 34,"16,52**\***"
+ACK5,DLE 5,10 35,"16,53**\***"
+ACK6,DLE 6,10 36,"16,54**\***"
+ACK7,DLE 7,10 37,"16,55**\***"

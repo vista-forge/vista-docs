@@ -1,0 +1,24 @@
+Austin Audit Information,"This option is used to link Oracle ID numbers to Purchase Card numbers, to be used with random sample audits performed by Austin."
+Charge Card Reg. Exception,This report will list any Charge Card Registration entries passed to IFCAP but not activated in File #440.5
+Coordinator Approving Official Charge Audit,This report provides an audit list of Charges by selected date and approving official.
+Daily Charge Transmission Log,This report will list the charge transmissions received in IFCAP for a selected date. The entries identify the number of records sent from Austin and the number posted to IFCAP.
+Delinquent Approvals,"This report will list Purchase Card orders, which were approved more than 14 days after being reconciled."
+Delinquent PC Listing,This option creates a report of delinquent Purchase Card orders.
+Delinquent Reconciliations,This report will list transactions that were reconciled more than 5 days after being received in File 440.6.
+Fiscal Daily Review,"This option creates a report showing buyer, vendor, and status information for Purchase Card orders within a selected date range."
+History of Purchase Card Transactions,"This option creates a report of Purchase Card orders sorted by unpaid, paid or both status, for a selected date range."
+IMPAC Account Information,"This option is used to generate a report of card information sent from the credit card vendor. User may display Active, Inactive or Both types of entries."
+Inactivate Expired Charge Cards,This option is used to inactivate the expired charge cards before the default date of TODAY.
+Incomplete Purchase Card Orders Report,This option creates a report of incomplete Purchase Card orders.
+Print Unregistered Credit Card Charges,This report will list all charges in File #440.6 that have no corresponding credit card entry in File #440.5
+Purchase Card exceptions/replacements,This option will allow users to print exceptions/replacements reports previously run through the Fileman print option.
+Purchase Card Information List,"This option will display card holder, Purchase Card name, approving official, alternate approving official, and surrogate(s) for entries in the Purchase Card Information file (#440.5)."
+Purchase Card Registration,This option is used to assign Purchase Cards to the users on the IFCAP system.
+Purchase Card Statistics,"This option creates a report of totals for each Purchase Card and each control point, and the percentage of Purchase Card orders for each control point."
+Purchase Card Timely Commitment Report,"This option is used to track the days between initial entry into IFCAP, signing of order and reconciliation."
+Reconciled Purchase Card Transactions,This option creates a report of reconciled Purchase Card orders sorted by user and card number.
+Retrieve Unregistered Credit Card Charges,"After the credit card information has been entered into File #440.5 for an unregistered charge, this option will fill-in the cardholder information on the unregistered charges in File # 440.6. These charges will be then be ready for reconciliation."
+Summary Report of Unpaid PC Transactions,This option creates a report showing the unpaid Purchase Card order total for each control point.
+Unapproved Reconciliations,"This option generates a report of unreconciled Purchase Card data, sorted by approving official, control point, and cardholder."
+Unreconciled Austin Payment Transactions,This option is used to print Oracle transaction data from unreconciled transactions.
+Unreconciled Purchase Card Transactions,This option creates a report of unreconciled Purchase Card orders.

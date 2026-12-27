@@ -1,0 +1,19 @@
+Property Name,Example
+CmsAuthType,secEnterprise
+CmsName,Vhaisfxxxx.vha.med.REDACTED:%CMSPORT%
+CmsAdminUsername,Administrator
+CmsAdminPassword,%password%
+Property Name,Example
+PatsCmsFolderName,PATS reports
+LicenseType,1
+PasswordNeverExpires,false
+MustChangePassword,false
+CannotChangePassword,false
+UserPassword,%password%
+Title,PATS reports user
+Description,Programmatically added
+UNIVERSE_NAME,PATS Universe
+INFOVIEW_CONTEXT,"http://vhaisfxxxx.vha.med.REDACTED:%TOMCAT_PORT%/businessobjects/enterprise11 Note: The server name, vhaisfxxx, must match the CmsName."
+PublicFolderName,Public Folders
+PatsCmsFolderName,PATS Reports
+AdHocFolderName,PATS Universe

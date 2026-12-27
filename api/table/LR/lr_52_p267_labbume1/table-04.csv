@@ -1,0 +1,12 @@
+Additions/Change to the FUNCTION FIELD File (#61.3) continued
+Field # and Name
+5 JOURNAL REFERENCE (Subfile 61.32) .01 TITLE OF ARTICLE
+1 AUTHOR
+2 MEDICAL JOURNAL
+3 VOLUME
+4 STARTING PAGE
+5 DATE
+"characteristics/properties which print on the Blood Bank Consultation Report generated for patients with clinically significant antibodies if field 61.32,6 is set to YES"
+""
+JOURNAL REFERENCE (Subfile 61.32) continued LIST ON PATIENT RECORD determines which journal references to include on the Blood Bank Consultation Report generated for patients with clinically significant antibodies
+7 COMMENT prints on the Blood Bank Consultation Report generated for patients with clinically significant antibodies

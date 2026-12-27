@@ -1,0 +1,48 @@
+Segment,Seq \#,Usage,Field Element Name and Values
+OBR,1,R,Set ID – OBR
+,2,R,Placer Order Number
+,3,R,Filler Order Number (Exam & Case IDs)
+,4,R,Universal Service ID
+,5,X,Priority – OBR
+,6,X,Requested Date/Time
+,7,R,Observation Date/Time
+,8,X,Observation End Date/Time
+,9,X,Collection Volume
+,10,X,Collector Identifier
+,11,X,Specimen Action Code
+,12,X,Danger Code
+,13,X,Relevant Clinical Information
+,14,X,Specimen Received Date/Time
+,15,RE,Specimen Source
+,16,R,Ordering Provider
+,17,RE,Order Callback Phone Number
+,18,R,Placer Field 1
+,19,R,Placer Field 2
+,20,R,Filler Field 1
+,21,R,Filler Field 2
+,22,R,Results Report Status Change – Date/Time
+,23,X,Charge to Practice
+,24,X,Diagnostic Service Section ID
+,25,R,"Result Status (F=final, R=results stored, not verified, C=correction to results, verified)"
+,26,X,Parent Result
+,27,X,Quantity/Timing
+,28,X,Result Copies To
+,29,RE,Parent
+,30,X,Transportation Mode
+,31,X,Reason for Study
+,32,RE,Principal Result Interpreter
+,33,RE,Assistant Result Interpreter
+,34,X,Technician
+,35,RE,Transcriptionist
+,36,X,Scheduled Date/Time
+,37,X,Number of Sample Containers
+,38,X,Transport Logistics of Collected Sample
+,39,X,Collector’s Comment
+,40,X,Transport Arrangement Responsibility
+,41,X,Transport Arranged
+,42,X,Escort Required
+,43,X,Planned Patient Transfer Comment
+,44,X,Procedure Code
+,45,X,Procedure Code Modifier
+,46,X,Placer Supplemental Service Information
+,47,X,Filler Supplemental Service Information

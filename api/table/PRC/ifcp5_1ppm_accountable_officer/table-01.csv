@@ -1,0 +1,41 @@
+"If the Status of Request, Transaction, or Purchase Order is…",Then the request is pending action at node number….
+Assigned to PPM Clerk,
+Assigned to Purchasing Agent,
+Awaiting Payment,through depending on order
+Cancelled – 1358,Rejected. Start from scratch.
+Cancelled,"Either the Control Point User cancelled the IFCAP 2237 request, or the Contracting Officer in eCMS cancelled the 2237 that was sent to eCMS for processing."
+Complete Order Received,or
+Complete Order Received (Amended),"Same as above, just that the Purchasing Agent has amended the Purchase Order."
+Complete Order Received But Not Obligated,"Past , but or has been skipped. Talk to the Accounting Technician."
+Forward to Imprest Funds Agent,
+Held for Review in Personal Prop.,
+Held in P&C Pending Return of Quotations,
+Issue Pending Delivery From Warehouse,", or ."
+Issue Request Pending Fiscal Action,"This status is not used. Currently, Fiscal Service does not process Issue Book orders."
+Obligated - 1358,
+Obligated - Awaiting Invoice,
+Order Not Completely Prepared,"The IFCAP Ordering Officer (Purchasing Agent) has assigned a Purchase Order number to it, but has not transmitted it to the Accounting Technician yet."
+Ordered (No Fiscal Action Required),"This status means that funds are not obligated for this type of Purchase Order, so it skipped node 23."
+Ordered and Obligated,or . Talk to the vendor.
+Ordered and Obligated (Amended),"Same as above, just that the Purchasing Agent amended the Purchase Order."
+Partial Issue Delivered,or .
+Partial Order Received,or . Talk to the Accounting Technician if you want to know if they’ve sent the payment order.
+Partial Order Received (Amended),"Same as above, just that the Purchasing Agent amended the Purchase Order."
+Partial Received (No Fiscal Action Req),"Same as Partial Order Received, except that this status means that, because no fiscal action is required, this Purchase Order will skip either or ."
+Partial Received But Not Obligated,"Same as Partial Order Received, except that this status means that funds are not obligated for this type of Purchase Order, so it skipped node ."
+Pending Accountable Officer Signature,
+Pending CP Official’s Signature,
+Pending Completion by CP Clerk,
+Pending Completion by Requestor,
+Pending Contracting Officers Signature,
+Pending Fiscal Action,
+Pending PPM Clerk Signature,
+Request Clarification by Service for P&C,
+Returned to Accountable Officer by eCMS (P&C),#10 2237 has been sent back to the AO from eCMS to be processed entirely within IFCAP. Current Status: Pending Accountable Officer Signature.
+Returned to Service by eCMS (P&C),"2237 has been sent back to the Service from eCMS for Edit and Re-approval. Currently at . Ask the Contracting Officer why it was returned, if the explanation is not in the Return to Service Comments: line on the request."
+Returned to Service by PPM,"Died at or ; currently at . Ask the PPM Accountable Officer and PPM Requisition Clerk which one of them killed it and why, if the explanation is not in the Return to Service Comments: line on the request."
+Returned to Supply (Pending Signature),"Died at ; currently at . The Accounting Technician returned the Purchase Order, usually because the Control Point does not have enough money to cover the Purchase Order."
+Sent to eCMS (P&C),2237 data has been transmitted to eCMS for order & award processing.
+Sent to Purchasing and Contracting,
+Transaction Complete,"Certified Purchase Orders: your request could be at , , , , or . All other requests: , , or ."
+Transaction Complete (Amended),"Same as above, just that the IFCAP Ordering Officer (Purchasing Agent) amended the Purchase Order."

@@ -1,0 +1,12 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,TBL,Description
+Field Separator,1,1,ST,R,N,,HL7 recommended field separator.
+Encoding Characters,2,4,ST,R,N,,HL7 recommended encoding characters.
+Sending Application,3,15,,,,,The name of the application creating the batch. In the VA this will always be ‘VistA.’
+Receiving Application,5,30,ST,R,N,,This is the application receiving the data. Where VA is the Dispensing Agency it will be ‘VistA.’
+Message Creation Date/Time,7,26,TS,R,N,,Date and time the message was created on the sending Station system.
+Message Type,9,7,C,R,N,0076,The type of message being sent. This will always be ‘ORM^O01.’
+Message Control ID,10,20,ST,R,N,,This is a number that uniquely identifies this message from all other messages. The format of the message number is station number-transmission number-order number.
+Processing ID,11,1,ID,R,N,0103,This will always be a P.
+Version ID,12,8,ID,R,N,0104,This will always be 2.3.1.
+Accept Ack Type,15,2,ID,R,N,0155,This will always be NE.
+Application Ack Type,16,2,ID,R,N,0155,This will always be NE.

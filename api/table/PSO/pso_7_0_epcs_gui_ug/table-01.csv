@@ -1,0 +1,22 @@
+Acronym,Description
+2FA,Two-Factor Authentication
+ADPAC,Automated Data Processing Application Coordinator
+CPRS,Computerized Patient Record System
+DOJ,Department of Justice
+ePCS,e-Prescribing Controlled Substances
+EPCSPROV,Name of contrived ePCS Prescriber
+FY,Fiscal Year
+GUI,Graphical User Interface
+IEN,Internal Entry Number
+OIT,Office of Information and Technology
+ORES,A Security Key given to users that are authorized to write orders in the patient chart. A user with this key can verify patient orders using an electronic signature.
+PBM,Pharmacy Benefits Management
+PIN,Personal Identification Number
+PIV,Personal Identity Verification
+SSO,Single Sign-on
+VA,Veterans Affairs
+VAMC,Veterans Affairs Medical Center
+VDL,VA Software Document Library
+VHA,Veterans Health Administration
+VISN,Veterans Integrated Service Network
+VistA,Veterans Health Information Systems and Technology Architecture

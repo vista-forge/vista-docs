@@ -1,0 +1,15 @@
+Title,Description
+Patient,The name of the patient for the study.
+Short ID,The short ID of patient (Patient’s last name and last four digits of SSN).
+Reader,The reader who has locked the study (if the study is not locked then this field is empty.
+Acquisition Site,The site where the images were acquired.
+Reading Site,The reading site to result the study.
+Consult Number,The consult number from the acquisition site.
+IFC Number,The Inter-Facility consult number (if the consult is an inter-facility consult).
+Specialty,The specialty.
+Procedure,The procedure.
+Status,"The status of the study (Waiting, Unread, Locked, Read, Cancelled): Waiting means the consult has been sent by the acquisition site, but a response has not been received from the reading site. Unread means the study has not been resulted and no other user is in the process of resulting it. Locked indicates the study is in the process of being resulted by a user. Read means the study has been resulted. Cancelled indicates the study has been cancelled."
+Urgency,The urgency of the study.
+Acquisition Start Time,The time when the acquisition of images began.
+Last Image Acquired Time,The time when the last image was acquired.
+Number of Images,The number of images captured for this study.

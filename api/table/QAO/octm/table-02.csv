@@ -1,0 +1,19 @@
+col_1,col_2,col_3,col_4
+"**<u>File, Field \#</u>**",**<u>Field Name</u>**,**<u>X-Ref</u>**,**<u>Description</u>**
+"741,11",STATUS,AD,Regular x-ref used for sorting by status.
+,,,
+"741,14",FINAL DISPOSITION DATE,AC,Trigger the TOTAL ELAPSED DAYS field.
+,,,
+741.017,COMMITTEE,B,Required.
+,,,
+"741,18",\*DATE VALIDATED / CONFIRMED,AVAL,"Regular x-ref, no longer used (field marked for deletion)."
+,,,
+"741.024,.01",PEER ATTRIBUTION (INDIVIDUAL),B,Required.
+,,,
+"741.025,.01",PEER ATTRIBUTION (MED TEAM),B,Required.
+,,,
+"741.026,.01",PEER ATTRIBUTION (HOSP LOC),B,Required.
+,,,
+"741,27",AUDIT,AUDIT,Trigger to delete an audit trail record when an Occurrence Screen record is deleted.
+,,,
+"741,28",RECORD CREATION DATE,ARCD,Regular x-ref used by auto enroll for counting manually entered occurrences.

@@ -1,0 +1,167 @@
+"Acronym, Term",Definition
+AABB,American Association of Blood Banks.
+ABID,Antibody identification.
+ABO,"A group for classifying human blood, based on the presence or absence of specific antigens in the blood, which contains four blood types: A, B, AB, and O. The ABO group is the most critical of the human blood systems. It is used to determine general compatibility of donor units to a recipient."
+ABS,"Antibody screen, Antibody Screen Test."
+Access Code,A field in the VistA New Person file used to uniquely identify a user on the VistA system.
+Accessioned,Describes an order when a specimen has been collected or has been placed on a current collection list by the VistA Laboratory software. A mechanism for accessioning orders for blood components that do not require a specimen needs to be designed.
+Active order,"A patient order for blood product(s) that is not completed or expired. Depending on the component class, an accompanying specimen may be required."
+Active user,A user with a setting in VistA that allows him to access VBECS. Inactive users may no longer access VBECS.
+Activities,Business processes that the product supports.
+Activity,An identified verification and validation task.
+AHG,Anti-Human Globulin.
+Aliquot,A sample/portion divided off or separated as a part of a whole.
+Allogeneic,See “Homologous.”
+Antibody,"A protein in the serum of some people that will react to a specific antigen on the blood cells. In the case of a red blood cell transfusion, a patient with a clinically significant (leading to a transfusion reaction and possible patient harm) identified antibody must receive only red cells that are typed and found negative for the associated antigen. Once a clinically significant antibody is identified, antigen-negative cells must always be transfused even if a current specimen no longer shows the presence of the antibody. The antibody table in VBECS addresses the antibodies associated with red cell antigens. Though many antibodies are considered clinically significant, some are more of a nuisance to testing than a problem for transfusion. Many antibodies have documentation that defines their clinical significance; that information is used to define the VBECS table system warnings and overrides."
+Antigen,A substance on the surface of a red cell that stimulates an immune response (formation of an antibody).
+Antigen negative requirement,A prerequisite that specified blood product categories must not contain stated characteristics.
+Antigen typing,Testing for the presence or absence of an antigen on a red blood cell.
+Antiglobulin,An antibody that combines with a specific protein on a different type of antibody.
+Anti-Human Globulin,A commercial reagent that binds to immunoglobulin molecules attached to the surface of a red blood cell.
+Antisera,Plural of “antiserum.”
+Antiserum,"Blood serum (human, animal, monoclonal) containing antibodies that are specific for one or more antigens."
+Assigned,Describes a unit of blood in a state that can be issued for transfusion and assigned to a patient.
+Attribute,ISBT 128 term that describes a property of a collected blood product. Examples include “Irradiated” and “Residual Leukocyte Content” (Leukopoor).
+Audit Trail Report,"The report of changes made to previously verified data. Regulations require that a mechanism be in place to prevent “electronic white-out.” An audit report contains details of the change, before and after data, date, and who made the change."
+Autocontrol,A test using a patient’s serum (plasma) and cells under the same conditions as the accompanying test.
+Autodiscriminate,Describes the ability of a barcode scanner to identify and interpret more than one barcode symbology without having to adjust any software or hardware parameters.
+Autologous,"Describes blood donated in advance for use by the donor in the future, often for elective surgery. Regulations allow for processing patients with diseases that otherwise would preclude them from donating blood to donate for themselves autologously. It is imperative that software guarantee that such blood is never available for use by anyone other than the intended recipient."
+Barcode scanner,An electronic device that uses a finely focused beam of light to sense and transmit the data in a barcode image.
+Billable,A characteristic of an LMIP workload code that determines if statistics gathered as a result of that workload code should be included in the monthly report to the Austin Automation Center.
+Blood product,"A specific example of a blood component class (e.g., AS-1 Red Blood Cells in the component class Red Blood Cells). (BloodProduct in VBECS model)."
+Blood Transfusion Record Form (BTRF),"A form printed in the blood bank used to record the actual events of a transfusion. Examples: start/stop time, transfusionists, vitals, reaction information. Formerly “SF 518 equivalent” (VistA nomenclature)."
+Blood type (blood group),The ABO and Rh type of blood determined by testing.
+Canned comment,"Defined comments, entered in abbreviated form and displayed as expanded text, used to enter supporting information at a variety of data entry points."
+Category type,"When used in relation to the file of canned comments, the category of the comment that determines in which functionality the comment may be selected and associated with other data."
+Caution Tag,A blood bank-generated form attached to a unit of blood when the unit is assigned or crossmatched.
+CC,Check Cell.
+Check Cell (CC),A type of reagent red cell used in the blood bank to verify the reactivity of antiglobulin antisera when the results of an antiglobulin test are negative. Also referred to as “Coombs Control cells.”
+Check character,A character used to check the integrity of a barcode symbol.
+Clinically significant antibodies,"If there is a chance of an adverse reaction to a transfusion, the antibodies associated with the antigens in that unit are considered clinically significant. Only clinically significant antibodies require that the patient receive red cells that have been phenotyped as negative for the associated antigen."
+CMS,Centers for Medicare and Medicaid Services. The federal agency responsible for administering the Medicare and Medicaid programs as well as certain other healthcare entitlement programs. “CMS” is the new name for HCFA (Health Care Financing Administration) under the Bush administration.
+CMV,Cytomegalovirus. Some patients should receive only blood units that have been tested and found negative for CMV.
+COTS,Commercial-Off-The-Shelf.
+Compatibility testing,"Tests performed in the blood bank to determine the suitability of a unit of blood for a patient. Depending on the component class, compatibility testing can be as limited as comparing donor and patient ABO/Rh or as complex as requiring crossmatch."
+Completed TRW,A completed TRW indicates that serologic testing was completed.
+Component,"Any raw material, substance, piece, part, software, firmware, labeling, or assembly that is intended to be included as part of the finished, packaged, and labeled device."
+Component class,"The general form of a specific product produced by a blood supplier. Example: Red Blood Cells, Fresh Frozen Plasma, and Platelets. (Product Type in VBECS model)"
+Coombs test,See “Anti-Human Globulin.”
+CPRS,"Computerized Patient Record System. A VistA software application that provides an integrated patient record system for use by clinicians, managers, quality assurance staff, and researchers."
+CPT,"Current Procedural Terminology. A proprietary terminology system owned by the AMA that enumerates medical and surgical services typically provided by physicians. Although CPT is proprietary, CMS (formerly HCFA) includes it in HCPCS and requires its use for outpatient claims submitted for Medicare and Medicaid beneficiaries."
+Crossmatch,"A procedure that demonstrates ABO compatibility and the absence of clinically significant antibody reactions between a patient and a unit of blood. Traditionally, a crossmatch consists of a serological test between the patient’s blood and a sample of the blood unit to be transfused. New regulations allow for what is called “computer/electronic crossmatch” in defined circumstances."
+Crossover,A process by which an autologous or directed donor unit is released from the intended recipient and made available for general transfusion. VBECS supports only directed unit crossover.
+D,"The major antigen of the Rh system. Also “Rho.” The presence of this antigen on red blood cells determines if a patient or donor is Rh Pos or Rh Neg. A weak expression of the D antigen, referred to as “Du” or “weak D,” may require additional testing to determine its presence. “D negative” is another term for “Rh negative”; “D control” is another term for “Rh control.” The convention for VBECS GUIs is D control."
+Data entry grid,A grid that contains observations and interpretations of observations.
+Database,A collection of data arranged for ease and speed of retrieval that may or may not contain data from multiple VBECS divisions.
+Day of use,The calendar date times (0000–2359) a reagent is used.
+DDE,Direct data entry.
+Delete,Remove a VBECS record from user access and keep it in the database.
+Direct Antiglobulin Test (DAT),"A laboratory test performed in a blood bank in conjunction with pre-transfusion testing or as a diagnostic test. A positive DAT indicates that an antibody-antigen reaction may have occurred in vivo, which may be related to medications or previous transfusions. “Direct Coombs” and “DAT” are used interchangeably."
+Direct data entry (DDE),The process of entering test results in a computer rather than recording them on paper.
+Directed,"Blood that is donated in advance to be set aside for a specific patient. Directed donation units must meet all of the requirements of any regular unit of donated blood (all disease marker testing must be negative). If not needed by the intended recipient, a directed unit may be released for general use."
+Disposition,The recorded final state of a blood unit. A blood unit with a disposition is no longer available for routine processing.
+Edit,To enter or change previously saved information. VistA overwrites the data and does not create an audit trail. VBECS overlays the data and creates an audit trail.
+Emergency issue,The release of blood prior to pre-transfusion testing and crossmatch.
+Exception Report,A report that details a user deviation from a standard process. Example: a user overrides a warning and is required to enter a justification for continuing.
+eXM,Electronic crossmatch.
+Expiration date,"The last date during which a blood component can be considered safe for transfusion. If the expiration date does not include a time, the time is assumed to be at 23:59."
+Facility (see “Site”),A blood bank laboratory where a blood unit is located.
+FDA,Food and Drug Administration.
+File,"Source code, data, and documentation."
+Finalized TRW,"A finalized TRW indicates that the medical director reviewed the TRW, classified the reaction, and may make recommendations for future transfusions."
+FOIA,Freedom of Information Act.
+HCPCS,Healthcare Common Procedure Coding System. Codes used to enumerate medical and surgical services and supplies in the outpatient setting. CMS (formerly HCFA) uses HCPCS for Medicare and Medicaid reimbursement. HCPCS are the required code set for medical and surgical services and supplies for the outpatient setting under the final code set standards for HIPAA. There are three levels of HCPCS codes: level I are CPT codes from AMA; level II are additional codes developed by HCFA for services and supplies not covered by CPT; level III are local codes assigned by individual state Medicare carriers. Level III codes are scheduled to be phased out under HIPAA.
+HIPAA,Health Insurance Portability and Accountability Act of 1996.
+Historical ABO/Rh,"The most recent valid entry entered in the same division as the current order/treatment record, not from the database conversion."
+Historical record,"Cumulative, redundant data, referenced continually throughout VBECS."
+HL7,Health Level 7. An international messaging standard used predominantly in the healthcare industry.
+HLA (histocompatibility locus antigens),Antigens associated with cellular immunity.
+Homologous (also “allogeneic”),The standard type of blood donation: a volunteer donor reports to a blood collection facility and donates a unit of blood. The blood is tested and released for general use.
+IAM,Identity and Access Management
+ICCBBA,"International Council for Commonality in Blood Banking Automation, Inc. The governing body that developed and maintained the database that governs the ISBT 128 blood labeling system."
+IEN,Internal Entry Number.
+IgA (Immunoglobulin A),Immune protein usually associated with tissue response (hypersensitivity).
+In-date,Describes the state of a unit of blood when the expiration date/time of the unit is in the future.
+Interpretation,The evaluation of serologic test reactions.
+IRM,Information Resource Management.
+Irradiate,To expose blood products to radiation to damage white cells and avoid graft-versus-host disease.
+ISBT,International Society of Blood Transfusion.
+ISBT 128,"New standardized method for labeling blood units, that has replaced Codabar It includes much more information within the barcodes than is possible with Codabar. Its rules are much more structured than Codabar. It is not backwards compatible with Codabar."
+Leukopoor,See “leukoreduce.”
+Leukoreduce,To remove white cells from a cellular product through filtration. The resulting product is considered “leukoreduced” or “leukopoor.”
+ListServ,An email distribution list to manage discussion groups.
+LMIP,Laboratory Management Index Program (LMIP) is the name given to the functionality in Veterans Health Information and Technology Architecture (VistA) software designed to capture and tabulate both technical and professional workload as it relates to the performance of ordered/billable tests in VA laboratories.
+Managerial Cost Accounting,"MCA means the process of accumulating, measuring, analyzing, interpreting and reporting cost information useful to both internal and external groups concerned with the way the organization uses, accounts for, safeguards and controls its resources to meet its objectives. MCA assists budgeting, financial accounting and reporting and provides useful information to leadership."
+Medical device,"An instrument, apparatus, implement, machine, contrivance, implant, in vitro reagent, or other similar or related article, including a component part, or accessory that is intended for use in the diagnosis of disease or other conditions, or in the cure, mitigation, treatment, or prevention of disease."
+Modifier,"An ISBT 128 term that describes a characteristic of a donated unit of blood that distinguishes it from other members of the component class. The VBECS application is concerned with the modifiers “Washed,” “Thawed,” “Liquid,” “Frozen,” “Rejuvenated,” and “Deglycerolized.”"
+Modifier (order),"Component requirements associated with a specific component order. Example: a component order where red blood cells must be leukoreduced. When a component order is accompanied by special requirements, units issued for transfusion must meet specific criteria that translate into “Modifiers” or “Attributes” in ISBT 128."
+MSBOS,Maximum Surgical Blood Ordering Schedule. The appropriate number of specific blood components to be ordered for selected surgeries at a facility. Preoperative blood component orders are compared with this list and details of orders falling outside of these established criteria are recorded and reportable.
+Multidivisional database,More than one separate transfusion services share a database.
+Negative control,"The negative control cell is known to lack the antigen the antiserum type is to detect. This cell should demonstrate negative serologic reaction, and, therefore, have a valid negative interpretation. The positive and negative control cells must demonstrate a valid positive or negative set of serologic reactions and interpretations for the test of the unit or patient to be considered valid, regardless of the row validation of the unit test itself. (See “Positive control”.)"
+NFT,Not fully tested.
+NLT,National Laboratory Test code. Coding schema used by the VistA Laboratory software to assign numeric identifier code to specific tests. Also known as Workload Code (WKLD CODE).
+Order,"Request for a service. The request may specify when the order is to be completed, e.g., immediately (STAT). VBECS acts on the order when it has been “accessioned.”"
+Original unit,A unit before modification.
+Outdated,Describes the state of a unit of blood that has passed the expiration date/time.
+Patch,"Software developed and released to correct a defect, or change or enhance existing functionality; usually a modified subset or small addition to existing software."
+Patient care encounter (PCE),A contact with a patient documented in the patient’s record.
+Pending Order List (POL),A list of orders transmitted from CPRS waiting to be processed.
+Pending Task List (PTL),A list of tasks to be processed in the blood bank.
+Phenotype,Describes the presence or absence of specific antigens.
+Phenotyping,Testing for the presence or absence of specific antigens. See “Antigen typing.”
+Pick list,A system-generated list that allows a user to select one or more entries.
+Pool,A blood product from many donors stored for later use.
+Positive control,"The positive control cell is known to have the antigen that the reagent antiserum type is to detect. This cell should demonstrate positive serologic reaction and, therefore, have a valid positive interpretation. The positive and negative control cells must demonstrate a valid positive or negative set of serologic reactions and interpretations for the test of the unit or patient to be considered valid, regardless of the row validation of the unit test itself. (See “Negative control.”)"
+Potential hazard,An event that compromises the safety of the patient or blood supply.
+Pre-transfusion testing,"A group of tests, including ABO/Rh and an antibody screen, that must be performed on a sample of blood prior to crossmatching red cells for transfusion."
+Product,"Components, manufacturing materials, in-process devices, finished devices, and returned devices."
+Product type,See “Component class.”
+Presumed transfused,Unit status that VBECS assigns 48 hours after issue of a blood product.
+QC,"Quality control. Testing routinely performed to ensure the proper functioning of materials, equipment, and methods."
+Quality,"The totality of features and characteristics that affect the ability of a device to satisfy fitness-for-use, including safety and performance."
+Reagent rack (also “rack”),A group of reagents used in routine blood bank testing.
+Reagent red blood cells,"Non-patient testing materials, usually from a commercial source."
+Reflex order,An order for additional testing to be performed resulting from observations of previous testing.
+Reflex test,A laboratory test not ordered by a physician but performed in response to results of other laboratory tests.
+Rh (also “Rh factor”),"Rhesus factor. The major antigen of the Rh system. Also “D.” The presence of this antigen on red blood cells determines if a patient or donor is Rh Pos or Rh Neg. A weak expression of the D antigen, referred to as “Du” or “weak D,” may require additional testing to determine its presence."
+SCD,Sterile connection device.
+Screening cell (SC) SD,Antigenically defined cells used to detect alloantibodies. Service Desk (formerly National Help Desk).
+Selected,"Status of a unit of red cells when the blood bank technician selects it from available inventory to be crossmatched with a patient specimen. A unit in “selected” state is not available to be issued for transfusion. By entering a crossmatch result of “compatible,” the state changes from “selected” to “assigned.”"
+Serologic crossmatch,Performance of a laboratory test to predict post-transfusion survival of transfused blood.
+Serum,The liquid portion of blood used to detect antibodies.
+Server,A computer system in a network shared by multiple users.
+SF 518 equivalent,See “Blood Transfusion Reaction Form.”
+Site (see also “Facility”),A blood bank laboratory where a blood unit is located.
+SME,Subject matter expert.
+Software,Computer programs and associated documentation pertaining to the operation of a system.
+Special Instructions (SIs),"Free-text or canned comments entered by the Blood Bank Technologist to communicate problems, restrictions, and considerations not otherwise documented in a patient’s record."
+Status,The disposition of a unit of blood.
+Sterile connection device,An instrument that connects two plastic tubes while maintaining sterility.
+SSRS,SQL Server Reporting Services.
+Target unit,A unit formed as a result of a pool or split.
+TAS,Type & Screen.
+TCP/IP,Transmission Control Protocol/Internet Protocol.
+Test (in general and laboratory contexts),"A means of examination to determine a property. In the context of the VBECS database, the contents of a single grid entry (test cell)."
+Test cell,"In the context of the VBECS database: A grid space. In a laboratory: Red cells, in a reagent vial, used in a test."
+Testing phase,1. The portion of a laboratory test in which an interpretation is recorded. 2. The phase of the development process in which the functionality is available for testing.
+Transfusion Requirements (TRs),Mandatory blood product attributes applied to every transfusion.
+Truth table,"A table, specific to a test or action, listing all possible combinations of user inputs and the corresponding acceptable results and/or interpretations. It allows the system to verify user input based on established parameters."
+TRW,Transfusion reaction workup.
+UID,Universal ID. An eye-readable and barcode-scannable coded representation of the Accession Number assigned by the laboratory package. UID is unique to the generating information system where the specimen was received.
+Unit,"A single example of a blood component type. Example: a single unit of red cells, a unit of plasma, a unit of platelets."
+Unit ID,"The label identifier, consisting of a string of characters, of the unit of blood, barcoded on the blood bag label and scanned when a blood unit is received in the blood bank in a shipment."
+Unit status,"The state of a unit of blood at any given time. Available: Required processing is complete. Crossmatched/Assigned: The unit is immediately available for transfusion. All required compatibility testing, including crossmatch if indicated, is performed. Discarded: The unit has been destroyed and is no longer available. Issued: The unit is not currently located in the blood bank. Limited: Required processing is complete, except for ABO/Rh confirmation. Quarantine: The unit cannot be selected. Selected: The unit is reserved for one or more patients. Additional compatibility testing is required, such as antigen phenotype, crossmatch, and unit ABO/Rh confirmation. Transferred: The unit has been returned to the original supplier or transferred to a different facility. Transfused: The unit has been infused into a patient and is no longer available."
+UTC,Coordinated Universal Time
+Validation,Establishment by objective evidence that a specific process or device specification conforms to user needs and intended use.
+VDL,VistA Documentation Library.
+Verification,Confirmation by examination and provision of objective evidence that requirements were fulfilled.
+Verify Code,A field in the VistA New Person file used to verify the identity of a user associated with an Access Code.
+Vial identifier,A one- or two-character number that identifies a specific vial contained within a kit of reagents. A vial contains antigen positive or antigen negative blood cells to be used in quality control of antisera. Also referred to as “cell identifier.”
+VISN,Veterans Integrated Services Network.
+VistA,Veterans Health Information Systems and Technology Architecture.
+VistALink,A real-time communication link that provides connectivity and utilities for data exchange between VistA and VBECS.
+WAN,Wide Area Network.
+Worklist,A list detailing work to be performed.
+Workload,Statistical data used to calculate productivity.
+XM,Crossmatch.
+XML,Extensible Markup Language.

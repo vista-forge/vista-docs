@@ -1,0 +1,17 @@
+Option Name,Option Menu Text,Type
+XTCM MAIN,Capacity Planning,Menu
+KMP MAIL GROUP EDIT,Capacity Planning Mail Group Edit,Action
+KMPD CM TOOLS MANAGER MENU,CP Tools Manager Menu,Menu
+KMPD STATUS,CP Environment Check option,Run Routine: EN^KMPDSS
+KMPD TMG START/STOP,Start/Stop Timing Collection,Run Routine: SST^KMPDSS
+KMPD PARAM EDIT,Edit CP Parameters File option,Run Routine: PRM^KMPDSS
+KMPD TMG MONITOR,Timing Monitor option,Run Routine: KMPDTM
+KMPD CM TOOLS REPORTS,CP Tools Reports,Menu
+KMPD TMG REPORTS,Timing Reports,Menu
+KMPD TMG AVG TTL,Average Daily Coversheet Load,Run Routine: EN^KMPDTP1
+KMPD TMG HRLY TTL,Average Hourly Coversheet Load,Run Routine: EN^KMPDTP3
+KMPD TMG DLY TTL DETAIL,Detailed Daily Coversheet Load,Run Routine: EN^KMPDTP2
+KMPD TMG HRLY TTL DETAIL,Detailed Hourly Coversheet Load,Run Routine: EN^KMPDTP4
+KMPD TMG TTL ALERT,Threshold Alert,Run Routine: EN^KMPDTP5
+KMPD TMG TTL ALERT RT,Real-Time Threshold Alert,Run Routine: EN^KMPDTP6
+KMPD TMG HRLY TTL RT,Real-Time Average Hourly Coversheet Load,Run Routine: EN^KMPDTP7

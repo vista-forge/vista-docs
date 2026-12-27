@@ -1,0 +1,47 @@
+NAME,col_2,col_3,Menu Text,col_5,col_6,col_7,col_8,col_9,Type
+,,Entry Action / Exit Action / Lock / Routine,,,,,,,
+DESCR:,,Description,,,,,,,
+PRCHOUT IMP POREG,,,,Imprest Fund Register,,,,,P
+ENTRY:,D:’\$D(PRC(“FY”)) ^PRCFSITE,,,,,,EXIT:,,
+DESCR:,Prints the Imprest Fund Purchase Order Register.,,,,,,,,
+PRCHOUT INCOMPLETE PO,,,,Incomplete Purchase Order,,,,,P
+DESCR:,Prints incomplete purchase orders by purchase agents.,,,,,,,,
+PRCHOUT OUTST 2237/PA,,,,Outstanding 2237s,,,,,P
+DESCR:,Prints a listing of the 2237 requests that are pending A&MM action.,,,,,,,,
+PRCHOUT P.L. 100-322,,,,Public Law 100-322 Report,,,,,R
+ROUTINE:,EN1^PRCHRPT9,,,,,,,,
+DESCR:,"Prints the report needed to fulfill the requirements of Public Law 100-322. User can select a single-page summary report only, or both a detailed and a summary report.",,,,,,,,
+PRCHOUT P.L. 100-322 REASON,,,,P.L. 100-322 Local Procurement Reason Report,,,,,R
+ROUTINE:,EN1^PRCHRPL,,,,,,,,
+DESCR:,Prints the Public Law 100-322 report for local procurements by reason code.,,,,,,,,
+PRCHOUT PA STATS,,,,Purchasing Agents Statistics,,,,,P
+DESCR:,"Prints the number of purchase orders, total line counts, total dollar values, and the average of these totals by purchasing agents for a given time period.",,,,,,,,
+PRCHOUT PAM,,,,Amendment/Adjustment Voucher Reprint,,,,,R
+ROUTINE:,EN2^PRCHRPT,,,,,,,,
+DESCR:,Prints an Amendment for a Purchase Order or Adjustment to a Receiving Report.,,,,,,,,
+PRCHOUT PL100-TX,,,,Transmit Public Law 100-322 Report to Austin,,,,,R
+ROUTINE:,PRCHRAT9,,,,,,,,
+DESCR:,"Transmits the Public Law 100-322 Report to Austin, Texas in the 322 transaction.",,,,,,,,
+PRCHOUT PO REG/DAY,,,,Register by Day,,,,,P
+DESCR:,Allows user to print a purchase order register for a given time period.,,,,,,,,
+PRCHOUT POREG,,,,Purchase Order Register,,,,,P
+ENTRY:,D:’\$D(PRC(“FY”)) ^PRCFSITE,,,,,,EXIT:,,
+DESCR:,Prints a register of all purchase orders.,,,,,,,,
+PRCHOUT REG,,,,PO Registers Menu,,,,,M
+DESCR:,This menu allows user to select the type of purchase order register to be printed.,,,,,,,,
+PRCHOUT REPORTS,,,,Management Reports Menu,,,,,M
+DESCR:,"This menu supports various reports used by A&MM Service, including Contracts per month, Control Points per month and Break codes per quarter.",,,,,,,,
+PRCHOUT REPRINT,,,,Reprints Menu,,,,,M
+ENTRY:,N/A,,,,LOCK:,PRCHRPT,,,
+DESCR:,This menu allows user to select the type of A&MM document to be reprinted. This menu is locked. The user must have the security key PRCHRPT in order to use this menu.,,,,,,,,
+PRCHOUT REQ REG,,,,Requisition Register,,,,,P
+DESCR:,Allows user to print a register of all Requisitions (Orders to Federal Sources) within a selected PO date range and for selected order numbers.,,,,,,,,
+PRCHOUT REQUEST SVC STATS,,,,Requesting Service Statistics,,,,,P
+DESCR:,Allows A&MM to print a listing of the Control Points who generate requests in IFCAP and their ordering patterns.,,,,,,,,
+PRCHOUT SF18,,,,Quotation for Bid Print,,,,,R
+ROUTINE:,EN6^PRCHRPT,,,,,,,,
+DESCR:,Print a Quotation for Bid (SF 18) from a 2237 reference number.,,,,,,,,
+PRCHOUT STATS,,,,Statistics Menu,,,,,M
+DESCR:,Contains the statistical reports available to A&MM.,,,,,,,,
+PRCHOUT WAREHOUSE STATS,,,,Warehouse Receiving Statistics,,,,,P
+DESCR:,Prints the number of purchase orders and line count received for each warehouse person for a given period of time.,,,,,,,,

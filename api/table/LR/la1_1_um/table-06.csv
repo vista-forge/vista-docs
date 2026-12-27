@@ -1,0 +1,21 @@
+Term,Definition
+NODE,"In a tree structure, a point at which subordinate items of data originate. An M array element is characterized by a name and a unique subscript. Thus the terms: node, array element, and subscripted variable are synonymous. In a global array, each node might have specific fields or “pieces” reserved for data attributes such as name."
+NON-CANONIC NUMBER,A number with either leading zeroes or trailing zeroes after a decimal point. M treats non-canonic numbers as text instead of as numbers.
+NON-NULL,A value other than null. A space and zero are non-null values.
+NTRT,New Term Rapid Turnaround (NTRT). The process to distribute standard reference files to VistA environments.
+NULL,Empty. A field or variable that has no value associated with it is null.
+NULL RESPONSE,"When replying to a prompt, pressing only the Enter key, abbreviated as <Enter>, to enter nothing."
+NUMERIC EXPRESSION,An expression whose value is a number. Compare to string expression.
+NUMERIC FIELD,Response that is limited to a restricted number of digits. It can be dollar valued or a decimal figure of specified precision.
+OED,Office of Enterprise Development
+OI&T,Office of Information Technology
+OIFO,Office of Information Field Office.
+OPERATOR,One of the processes done to the elements in an expression to create a value.
+OPTION,"A computing activity that you can select, usually a choice from a menu."
+OPTION NAME,"Name field in the OPTION file (e.g., XUMAINT for the option that has the menu text “Menu Management”). Options are namespaced according to VistA conventions monitored by the DBA."
+PACKAGE (SOFTWARE),"The set of programs, files, documentation, help prompts, and installation procedures required for a given application (e.g., Laboratory, Pharmacy, and PIMS). A VistA software environment is composed of elements specified via the PACKAGE file (#9.4). Elements include files, associated templates, namespaced routines, and namespaced file entries from the OPTION, HELP FRAME, BULLETIN, and FUNCTION files. As public domain software, VistA software can be requested through the Freedom of Information Act (FOIA)."
+PATTERN MATCH,"In M, an operator that compares the contents of a variable or literal to a specified pattern of characters or kinds of characters."
+POINTER TO A FILE,A DATA TYPE field value that contains an explicit reference to an entry in a file. POINTER TO A FILE-type fields are used to relate files to each other.
+POPUP PAGE,"In ScreenMan, a page that overlays the regular ScreenMan screen in order to present the contents of a selected Multiple."
+PREFERRED EDITOR,The editor always entered when you access a WORD-PROCESSING-type field; your default editor. Kernel must be present to establish a Preferred Editor.
+PRIMARY KEY,"A Data Base Management System construct, where one or more fields uniquely define a record (entry) in a file (table). The fields are required to be populated for"

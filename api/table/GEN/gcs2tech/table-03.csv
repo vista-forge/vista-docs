@@ -1,0 +1,10 @@
+col_1,col_2
+TRANTYPE^GECSUSEL,This entry point will ask the user to select a transaction type/segment from the GENERIC CODE SHEET TRANSACTION TYPE/SEGMENT file (#2101.2). Entries are screened by the batch type.
+STATUS^GECSUSTA,This entry point will return the status of the code sheet in the GENERIC CODE SHEET file (#2100). Statuses include: retained in file; ready for batching; ready for transmission; or transmitted.
+RETAIN^GECSUSTA,This entry point will mark the code sheet status as retained in the GENERIC CODE SHEET file (#2100).
+YN^GECSUTIL,This is the yes/no reader used by the Generic Code Sheet package.
+DELASK^GECSUTIL,This entry point will ask the user if they want to delete the code sheet from the GENERIC CODE SHEET file (#2100).
+ERROR^GECSUTIL,This entry point will display any errors with setting up the programming variables for the code sheet in the GENERIC CODE SHEET file (#2100).
+PRINT^GECSUTIL,This entry point will print the code sheet from the GENERIC CODE SHEET file (#2100).
+VARIABLE^GECSUTIL,This entry point will set up the programming variables for the code sheet in the GENERIC CODE SHEET file (#2100).
+GECSVFY0,This program will check the GENERIC CODE SHEET BATCH TYPE file (#2101.1) and the GENERIC CODE SHEET TRANSACTION TYPE/SEGMENT file (#2101.2) for errors).

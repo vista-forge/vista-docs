@@ -1,0 +1,6 @@
+Field Name,Seq,Len,DT,R/O,R,Table,VistA Description,Origin of Data,U
+Set ID,1,4,ST,R,R,,Sequential Number,,Y
+Treatment Code,2,200,CE,O,,VA0033,"Treatment Code, shown as identifier and the name of the coding system. Ex: SHORT TERM FEE STATUS^^VA0033 is the identifier (SHORT TERM FEE STATUS) and the coding system (VA0033 table) The second piece of this string is null (text describing the identifier).",TREATMENT TYPE CODE field (#.095) of the AUTHORIZATION multiple (#161.01) of the FEE BASIS PATIENT file (#161).,Y
+Fee Basis Program,3,200,CE,R,,VA0034,"Fee Basis Program, shown as the identifier and the name of the coding system. Ex: OUTPATIENT^^VA0034 is the identifier (OUTPATIENT) and the coding system (VA0034 table). The second piece of this string is null (text describing the identifier).",FEE PROGRAM field (#03) of the AUTHORIZATION multiple (#161.01) of the FEE BASIS PATIENT file (#161).,Y
+Authorization From Date,4,26,DT,O,,,Beginning date of the Fee Basis authorization The date must be Y2K compliant.,FROM DATE field (#.01) of the AUTHORIZATION multiple (#161.01) of the FEE BASIS PATIENT file (#161),Y
+Authorization To Date,5,26,DT,O,,,Ending date of the Fee Basis authorization The date must be Y2K compliant.,TO DATE field (#.02) of the AUTHORIZATION multiple (#161.01) of the FEE BASIS PATIENT file (#161).,Y

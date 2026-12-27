@@ -1,0 +1,19 @@
+col_1,A
+Term,Definition / Discussion
+A&MM,See Acquisition and Materiel Management (Service)
+AACS,Automated Allotment Control System—Central computer system developed by VHA to disburse funding from VACO to field stations.
+Accounting Technician,Fiscal employee responsible for obligation and payment of received goods and services.
+Acquisition and Materiel Management (Service) (A&MM),"VA Service responsible for contracting and for overseeing the acquisition, storage, and distribution of supplies, services, and equipment used by VA facilities"
+Activity Code,The last two digits of the AACS number. It is defined by each station.
+ADP Security Officer,"The individual at your station who is responsible for the security of the computer system, both its physical integrity and the integrity of the records stored in it. Includes overseeing file access."
+AITC,"The Austin Information Technology Center located in Austin, Tx."
+Agent Cashier,The person in Fiscal Service (often physically located elsewhere) who makes or receives payments on debtor accounts and issues official receipts.
+ALD Code,Appropriation Limitation Department. A set of Fiscal codes which identifies the appropriation used for funding.
+Allowance table,"Reference table in FMS that provides financial information at the level immediately above the AACS, or sub-allowance level."
+Amendment,A document which changes the information contained in a specified Purchase Order. Amendments are processed by the Purchasing & Contracting section of A&MM and obligated by Fiscal Service.
+AMIS,Automated Management Information System.
+Application Coordinator,"The individuals responsible for the implementation, training and trouble- shooting of a software package within a service. IFCAP requires there be an Application Coordinator designated for Fiscal Service, A&MM Service."
+Approve Requests,"The use of an electronic signature by a Control Point Official to approve a 2237, 1358 or another request form and transmit said request to A&MM/Fiscal."
+Approving Official,A user that approves reconciliations to ensure that they are correct and complete.
+Authorization,Each authorization represents a deduction from the balance of a 1358 to cover an expense. Authorizations are useful when you have expenses from more than one vendor for a single 1358.
+Authorization Balance,The amount of money remaining that can be authorized against the 1358. The service balance minus total authorizations.

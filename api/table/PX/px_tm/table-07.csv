@@ -1,0 +1,11 @@
+SUBSCRIPT,DESCRIPTION,REQ/OPT,DATA FORMAT
+"""IMM CONTRA/REFUSAL"",i,""CONTRA/REFUSAL"")",The Contraindication or Refusal Reason.,R,Variable Pointer to: IMM Contraindication Reasons file (920.4) or IMM Refusal Reasons file (920.5).
+"""IMM CONTRA/REFUSAL"",i,""IMMUN"")",The immunization contraindicated or refused.,R,Pointer to Immunization file (9999999.14)
+"""IMM CONTRA/REFUSAL"",i,""WARN UNTIL DATE"")",The date until a warning should be given for this contraindication/refusal.,O,FileManager Internal Format for date.
+"""IMM CONTRA/REFUSAL"",i,""EVENT D/T"")",The date/time of this contraindication/refusal event.,O,FileManager Internal Format for date/time.
+"""IMM CONTRA/REFUSAL"",i,""ENC PROVIDER"")",This is the provider who recorded the contraindication/refusal event.,O,Pointer to New Person file (#200)
+"""IMM CONTRA/REFUSAL"",i,""REFUSED VACCINE GROUP"")","When recording a refusal reason, specify if the patient is refusing all the immunizations in this vaccine group (typical), or just this specific formulation of vaccine.",O,"0 ::=No, refused only this specific formulation of vaccine 1 ::= Yes, refused all immunizations in this vaccine group"
+"""IMM CONTRA/REFUSAL"",i,""COMMENT"")",Comment,O,Free Text (1-245 characters).
+"“IMM CONTRA/REFUSAL”,i,”PKG”)",Package,O,"A pointer to the Package file #(9.4), or the name of the package, or the Prefix. This only needs to be included if it is different than the Package stored with the Visit. Note that this field is uneditable, once it has been set it, cannot be changed"
+"“IMM CONTRA/REFUSAL”,i,”SOURCE”)",Source,O,"A pointer to the PCE Data Source file (#839.7) or a string of text (3-64 characters) identifying the source of the data. The text is the SOURCE NAME field (.01) of the PCE Data Source file (#839.7). If the SOURCE currently does not exist in the file, it will be added. This only needs to be included if it is different than the Data Source stored with the Visit. Note that this field is uneditable, once it has been set it, cannot be changed"
+"“IMM CONTRA/REFUSAL”,i,”DELETE”)",This is a flag that denotes deletion of the IMM Contra/Refusal entry,O,[ 1 | null ]

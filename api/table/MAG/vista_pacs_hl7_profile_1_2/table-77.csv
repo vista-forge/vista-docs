@@ -1,0 +1,10 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Element Name
+1,250,ST,R,[1..1],,[NNN] [(999)]999-9999 [X99999] [B99999] [C any text]
+2,3,ID,R,[1..1],0201,Telecommunication use code
+3,10,ID,R,[1..1],0202,Telecommunication equipment type
+4,250,ST,X,[0..0],,Email address
+5,20,NM,X,[0..0],,Country code
+6,20,NM,X,[0..0],,Area/city code
+7,20,NM,X,[0..0],,Phone number
+8,20,NM,X,[0..0],,Extension
+9,250,ST,X,[0..0],,Any text

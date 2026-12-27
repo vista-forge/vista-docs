@@ -1,0 +1,35 @@
+Variable,Description
+IBAFY,The current fiscal year.
+IBARTYP,The Accounts Receivable Category pointer value stored in the IB ACTION TYPE file (#350.1) for the current entry.
+IBATYP,The pointer value to the IB ACTION TYPE file (#350.1) for the current entry.
+IBCHCDA,Pointer to IB Action - Inpatient IB Action Charge for co-payments.
+IBCHPDA,Pointer to IB Action - Inpatient IB Action Charge for per diems.
+IBCLDA,Pointer to Cat C Billing Clock record (File #351).
+IBCLDAY,Cat C Billing Clock Inpatient Days within one clock.
+IBCLDOL,Cat C Billing Clock Inpatient dollars for current 90 days of care.
+IBCLDT,Cat C Billing Clock Start Date.
+IBDESC,The brief description to / from the INTEGRATED BILLING ACTION file (#350).
+IBDUZ,"The user DUZ as passed from an application. In the background filer, the user who caused the filer to be queued will be reflected in the DUZ variable; however, IBDUZ should equal the user causing the current transaction."
+IBEVCAL,IB Action Event last calculated date.
+IBEVDA,Pointer to IB Action - Inpatient IB Action Event.
+IBEVDT,IB Action Event event date.
+IBFAC,Institution from File #350.9 (points to File #4).
+IBHANG,The number of seconds the background filer should hang after finishing posting all transactions and waiting to look for more transactions to post.
+IBIL,The AR bill number or Charge ID.
+IBJOB,"Identifies IB job (1-Inpt BGJ, 2-Inpt Discharge job, etc.)."
+IBLAST,"The most recent transaction for a given new transaction. If there have been no subsequent transactions to a new transaction, it will equal the new transaction. However, if a transaction has been cancelled or updated, this will be the pointer to the most recent (last) cancellation or update."
+IBLINE,Used to draw lines (79 or 80 dashes).
+IBN,The pointer to the Integrated Billing Action file (#350) for the current action.
+IBND,"The zero node from the Integrated Billing Action file (#350) - (e.g., IBND=^IB[IBN,O])."
+IBNOS,The list of pointer values to the Integrated Billing Action file (#350) that are to be combined and passed to AR as one transaction.
+IBNOW,Contains the current date / time.
+IBOP,"Identifies IB Archive / Purge operation (1-Search, 2-Archive, 3-Purge)."
+IBPARNT,"The original NEW Integrated Billing Action for any action. This will be the pointer value. For NEW Actions, this will point to itself."
+IBSEQNO,IB Action sequence number: 1-New 2-Cancel 3-Update
+IBSERV,Service associated with billing application (points to File #49).
+IBSITE,Institution site number.
+IBSL,IB Action soft link.
+IBTOTL,Dollar amount passed to Accounts Receivable must be greater than zero to pass charges.
+IBTRAN,"The AR Transaction number for a NEW IB Action, the value returned after passing a transaction to AR. More than one IB Action may have the same AR Transaction."
+IBWHER,Codes to denote processing point in case of error.
+IBY,Error processing (equals 1 or -1^error code).

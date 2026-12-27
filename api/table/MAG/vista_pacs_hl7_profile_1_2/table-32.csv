@@ -1,0 +1,8 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,250,CX,R,[1..2],,00211,Prior Patient Identifier List
+2,250,CX,X,[0..0],00212,Prior Alternate Patient ID,
+3,250,CX,X,[0..0],00213,Prior Patient Account Number,
+4,250,CX,X,[0..0],00214,Prior Patient ID,
+5,250,CX,X,[0..0],01279,Prior Visit Number,
+6,250,CX,X,[0..0],01280,Prior Alternate Visit ID,
+7,250,XPN,X,[0..0],01281,Prior Patient Name,

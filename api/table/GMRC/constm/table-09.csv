@@ -1,0 +1,150 @@
+SEG,SEQ,Field Name,Example,HL7 Type
+MSH,1,Field Separator,|,string
+,2,Encoding Characters,^~\&,string
+,3,Sending Application,ORDER ENTRY,string
+,4,Sending Facility,660,string
+,9,Message Type,ORM,ID
+,,,,
+RF1,1,Referral Status,IP^ADDED COMMENT,string
+,2,Referral Priority,ROUTINE,string
+,3,Referral Type,553^NON-VA COLONOSCOPY^^32563^NON-VA COLONOSCOPY v6.2,coded element
+,5,Referral Category,O,table 284
+,6,Originating Referral Identifier,486410,string
+,7,Effective Date,201403111904-0400,timestamp
+,,,,
+PRD,1,Provider Role,RP,table 286
+,2,Provider Name,CPRSPROVIDER^THREE^^^^^^^10000000046,composite ID
+,3,Provider Address,1 STREET ADDRESS^^CITY^ST^00011,string
+,5,Provider Communication Information,^^^CPRS3@VA.GOV^^555^555-5555,string
+,,,,
+IN1,,1,SetIDIN1,
+,2,InsurancePlanID,,Coded element
+,3,InsuranceCompanyID,,ID
+,4,InsuranceCompanyName,,string
+,5,InsuranceCompanyAddress,,address
+,6,InsuranceCoContactPerson,,string
+,7,InsuranceCoPhoneNumber,,string
+,8,GroupNumber,,string
+,9,GroupName,,string
+,10,InsuredsGroupEmpID,,string
+,11,InsuredsGroupEmpName,,string
+,12,PlanEffectiveDate,,date
+,13,PlanExpirationDate,,date
+,14,AuthorizationInformation,,string
+,15,PlanType,,string
+,16,NameOfInsured,,string
+,17,InsuredsRelationshipToPatien,,string
+,18,InsuredsDateOfBirth,,date
+,19,InsuredsAddress,,address
+,20,AssignmentOfBenefits,,string
+,21,CoordinationOfBenefits,,string
+,22,CoordOfBenPriority,,string
+,23,NoticeOfAdmissionFlag,,string
+,24,NoticeOfAdmissionDate,,date
+,25,ReportOfEligibilityFlag,,string
+,26,ReportOfEligibilityDate,,date
+,27,ReleaseInformationCode,,string
+,28,PreAdmitCertPAC,,string
+,29,VerificationDateTime,,date
+,30,VerificationBy,,string
+,31,TypeOfAgreementCode,,string
+,32,BillingStatus,,string
+,33,LifetimeReserveDays,,number
+,34,DelayBeforeLRDay,,number
+,35,CompanyPlanCode,,string
+,36,PolicyNumber,,string
+,37,PolicyDeductible,,number
+,38,PolicyLimitAmount,,number
+,39,PolicyLimitDays,,number
+,40,RoomRateSemiPrivate,,number
+,41,RoomRatePrivate,,number
+,42,InsuredsEmploymentStatus,,string
+,43,InsuredsAdministrativeSex,,string
+,44,InsuredsEmployersAddress,,address
+,45,VerificationStatus,,string
+,46,PriorInsurancePlanID,,string
+,47,CoverageType,,string
+,48,Handicap,,string
+,49,InsuredsIDNumber,,ID
+,50,SignatureCode,,string
+,51,SignatureCodeDate,,date
+,52,InsuredsBirthPlace,,string
+,53,VIPIndicator,,string
+,,,,
+IN3,,1,SetIDIN3,
+,2,CertificationNumber,,string
+,3,CertifiedBy,,string
+,4,CertificationRequired,,string
+,5,Penalty,,string
+,6,CertificationDateTime,,date
+,7,CertificationModifyDateTime,,date
+,8,Operator,,string
+,9,CertificationBeginDate,,date
+,10,CertificationEndDate,,date
+,11,Days,,number
+,12,NonConcurCodeDescription,,string
+,13,NonConcurEffectiveDateTime,,date
+,14,PhysicianReviewer,,string
+,15,CertificationContact,,string
+,16,CertificationContactPhoneNum,,string
+,17,AppealReason,,string
+,18,CertificationAgency,,string
+,19,CertificationAgencyPhoneNumb,,string
+,20,PreCertificationRequirement,,string
+,21,CaseManager,,string
+,22,SecondOpinionDate,,date
+,23,SecondOpinionStatus,,string
+,24,SecondOpinionDocumentationRe,,string
+,25,SecondOpinionPhysician,,string
+,,,,
+PID,3,"Patient ID ------------ Between VistA and Cerner, this field includes the ICN and the EDIPI",5340747 ----------------------- Between VistA and Cerner: Ex: 123456789V9999999^^^ICN^VETID~98765431^^^EDIPI^EDIPI,composite ID
+,5,Patient Name,"Doe,John H",patient name
+,18,Patient Account Number (FIN) -Populated for HL7 messages sent by VistA to Cerner,,string
+,19,SSN Number – Patient,123456789,string
+,,,,
+DG1,3,Diagnosis Code – DG1,784.0^Headache,coded element
+,,,,
+PV1,2,Patient Class,I,table 4
+,3,Patient Location,32^234-4,user table
+,7,Attending Doctor,"1234^DOE, JOHN M",composite ID
+,16,VIP Indicator,R,user table
+,17,Admitting Doctor,"1234^DOE, JOHN M",composite ID
+,19,Visit Number,1241243,composite ID
+,,,,
+{ ORC},1,Order Control,NW,table 119
+,2,Placer Order Number,234123;1^OR,number^application
+,3,Filler Order Number,870745^GMRC,number^application
+,5,Order Status,IP,table 38
+,7,Quantity/Timing,^^^19940415^^R,^^^timestamp^^priority coded per HL7 4.4
+,9,Date/Time of Transaction,199404141425,timestamp
+,10,Entered By,1166,composite ID
+,12,Ordering Provider,1270,composite ID
+,15,Order Effective D/T,199404141430,timestamp
+,16,Order Control Reason,S^Service Correction^99ORN^^^,coded element
+,,,,
+NTE,1,Set ID,16,set ID
+,2,Source of Comment,L,table 105
+,3,Comment,Cancelled by Service,formatted text
+,,,,
+OBR,2,Placer Order Number,5587658;1^OR,number^application
+,3,Filler Order Number,486410;GMRC^GMRC,number^application
+,4,Universal Service ID,^^^58^Cardiology^99CON,coded element
+,6,Requested Date/Time,20140311,timestamp
+,16,Cerner Ordering Provider,"For VistA to Cerner messages, the format of this field is: Provider NPI^provider last name^provider first name^provider middle name",Free text
+,18,Placer Field 1 (used for place of consultation,B,string
+,19,"Placer Field 2 (used for attention) Between VistA and Cerner, populated with Field #508 Cerner Placer Field 1 in the REQUEST/CONSULTATION file (#123)",1044,string
+,20,"Filler Field 1 Between VistA and Cerner, populated with Field #511 OPT IN FOR FINAL STATUS in the REQUEST/CONSULTATION file (#123)",Y or N,string
+,22,Results Rpt/Status Change - Date/Time,199404150635,timestamp
+,25,Result Status,F,table 123
+,27,"Quantity/Timing Between VistA and Cerner, component 4 populated with Field #512 PERFORMED DATE/TIME in the REQUEST/CONSULTATION file (#123)",^^^202305030933+0600,string
+,32,Principle Result Interpreter,1345,composite ID
+,,,,
+ZSV,1,Request Service ID,^^^12^Psychiatry^99CON,coded element
+,2,Consult Type,Family Counseling,string
+,,,,
+{ OBX },1,Set ID,1,number
+,2,Value Type,TX,table 125
+,3,Observation ID,2000.02^Reason for Request^AS4,coded element
+,4,Observation Sub-ID,1,string
+,5,Observation Value,r/o TB,string
+},8,Abnormal Flag,N,table 78

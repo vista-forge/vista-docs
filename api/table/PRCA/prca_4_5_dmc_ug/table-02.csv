@@ -1,0 +1,17 @@
+"Receipt Profile Apr 01, 2000 11:24:50 Page:",1 of 1
+Receipt #: 0401DMC Type of Payment: TDA PAYMENT,
+Deposit #: 123456 Receipt Status: OPEN,
+FMS Document: NOTSENT FMS Doc Status: NOT ENTERED,
+# Account Pay Date By Pay Amt,Proc Amt
+-------­,-------­
+TOTAL DOLLARS FOR RECEIPT 0.00,0.00
+Receipt History,
+"Opened By: TECH,ACCT REC Date/Time Opened: APR 19, 2000 11:24",
+Last Edit By: Date/Time Last Edit:,
+Processed By: Date/Time Processed:,
+Enter ?? for more actions,
+NP New Payment AP Account Profile PR Process Receipt,
+EP Edit Payment RR Reprint Receipt 21 (215 Report),
+CP Cancel Payment CU Customize EA Exit Action,
+MP Move Payment ER Edit Receipt,
+Select Action: Quit// NP New Payment,

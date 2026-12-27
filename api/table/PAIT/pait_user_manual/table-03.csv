@@ -1,0 +1,42 @@
+col_1,col_2,col_3
+**Value**,**Purpose of Visit**,**Appointment Type**
+0101,C&P,Compensation & Pension
+0102,C&P,Class II Dental
+0103,C&P,Organ Donors
+0104,C&P,Employee
+0105,C&P,Prima Facia
+0106,C&P,Research
+0107,C&P,Collateral of Vet
+0108,C&P,Sharing Agreement
+0109,C&P,Regular
+0111,C&P,Service Connected
+0201,10-10,Compensation & Pension
+0202,10-10,Class II Dental
+0203,10-10,Organ Donors
+0204,10-10,Employee
+0205,10-10,Prima Facia
+0206,10-10,Research
+0207,10-10,Collateral of Vet.
+0208,10-10,Sharing Agreement
+0209,10-10,Regular
+0211,10-10,Service Connected
+0301,Scheduled Visit,Compensation & Pension
+0302,Scheduled Visit,Class II Dental
+0303,Scheduled Visit,Organ Donors
+0304,Scheduled Visit,Employee
+0305,Scheduled Visit,Prima Facia
+0306,Scheduled Visit,Research
+0307,Scheduled Visit,Collateral of Vet.
+0308,Scheduled Visit,Sharing Agreement
+0309,Scheduled Visit,Regular
+0311,Scheduled Visit,Service Connected
+0401,Unsched. Visit,Compensation & Pension
+0402,Unsched. Visit,Class II Dental
+0403,Unsched. Visit,Organ Donors
+0404,Unsched. Visit,Employee
+0405,Unsched. Visit,Prima Facia
+0406,Unsched. Visit,Research
+0407,Unsched. Visit,Collateral of Vet.
+0408,Unsched. Visit,Sharing Agreement
+0409,Unsched. Visit,Regular
+0411,Unsched. Visit,Service Connected

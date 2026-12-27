@@ -1,0 +1,20 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+Contract Effective Date,25,DT,8,NS,False,0,0,,,,,3.4.3.25
+Contract Amount,26,NM,12,NS,False,0,0,,,,,3.4.3.26
+Contract Period,27,NM,3,NS,False,0,0,,,,,3.4.3.27
+Interest Code,28,IS,2,NS,False,0,0,0073,,,,3.4.3.28
+Transfer to Bad Debt Code,29,IS,1,NS,False,0,0,0110,,,,3.4.3.29
+Transfer to Bad Debt Date,30,DT,8,NS,False,0,0,,,,,3.4.3.30
+Bad Debt Agency Code,31,IS,10,NS,False,0,0,0021,,,,3.4.3.31
+Bad Debt Transfer Amount,32,NM,12,NS,False,0,0,,,,,3.4.3.32
+Bad Debt Recovery Amount,33,NM,12,NS,False,0,0,,,,,3.4.3.33
+Delete Account Indicator,34,IS,1,NS,False,0,0,0111,,,,3.4.3.34
+Delete Account Date,35,DT,8,NS,False,0,0,,,,,3.4.3.35
+Discharge Disposition,36,IS,3,NS,False,0,0,0112,,,,3.4.3.36
+Discharged to Location,37,CM_DLD,25,NS,False,0,0,0113,,,,3.4.3.37
+Diet Type,38,CE,250,NS,False,0,0,0114,,,,3.4.3.38
+Servicing Facility,39,IS,10,NS,False,0,0,0115,,,,3.4.3.39
+Bed Status,40,IS,1,NS,False,0,0,0116,,,,3.4.8.2
+Account Status,41,IS,2,NS,False,0,0,0117,,,,3.4.3.41
+Pending Location,42,PL,80,NS,False,0,0,,,,,3.4.3.42

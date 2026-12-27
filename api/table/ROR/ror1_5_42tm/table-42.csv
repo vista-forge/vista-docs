@@ -1,0 +1,19 @@
+col_1,col_2,col_3
+Definition:,This field contains the identifier code for the requested observation/test:,
+,Allergy:,Origination Date
+,Autopsy:,Autopsy Date
+,Cytopathology:,Exam Date
+,Inpatient:,Admission Date/Time
+,IV:,Start Time
+,Laboratory data:,Date/Time when the specimen was taken
+,Med. Proc. (EKG):,Date/Time of the last successful transfer through the automated interface (populated only if received from an instrument)
+,Microbiology:,Accession Date
+,Outpatient:,Visit Date/Time
+,Problem list:,Approximate date when the problem appeared
+,Radiology:,Exam Date/Time
+,Skin Test:,Date Read
+,Surgical Pathology:,Date/Time when the specimen was taken
+,Vitals:,N/A
+,"Distinguishing between records for Allergy, IV, Medical Procedures, Lab, Radiology, Autopsy, Surgical and Cytopathology results can be done by a combination of OBR-4 and OBR-24.",
+Format:,**YYYYMMDD\[hhmm\[ss\]\] \[+|-zzzz\]**,
+Example:,**200502101015-0800**,

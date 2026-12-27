@@ -1,0 +1,12 @@
+col_1,Pan,"When selected, click and drag the image to pan and view the desired area."
+,Rotate,Rotates the Image 90 degrees’ counter- clockwise.
+,Flip Horizontal,Flips the Image horizontally.
+,Flip Vertical,Flips the Image vertically.
+,View Image Info,Views the DICOM Attributes and Metadata for the Image.
+,Overlay,“Overlay” toggles the overlay on and off. “Cross Reference Line” toggles the scout lines on and off. “Hide Annotation/Measurement” either shows or hides the annotations and measurements the user has created on the image.
+,Settings,"Provides the ability to set the Cine, Measurement and Layout Preferences. For more information on the settings, see section 4.2 below."
+,Study Level,"Provides the ability to set the Study Level to 1x1, 1x2, 1x3, 2x1, 2x2, 2x3, 3x1, 3x2, or 3x3."
+,Measurements,"Provides the ability to access the 2D Length, the Angle Tool, 2D Point, 2D Length Calibration, or Delete All. For more information on the measurement options, see section 4.4 below."
+,RGB Tool,"Access the RGB Tool. For more information on the RGB tool, see section 4.5 below."
+,Link,Allows user to select two image stacks and scroll simultaneously.
+,Refresh,Provides the ability to refresh the image to its original settings.

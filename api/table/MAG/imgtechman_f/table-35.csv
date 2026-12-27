@@ -1,0 +1,12 @@
+Message,Explanation,Action
+fileshare: Cannot connect to the Export Share.,EXPORT - Cannot map to the remote share,Check for network connectivity. Check permissions..
+ForceDirectories failed:,DELETE - could not create directory on jukebox share,Check permissions on jukebox share
+Image File type: filename.ext is an Unsupported Format,ABSTRACT - The Full file is not a supported Imaging file type. So the abstract cannot be created.,"Examine the ""foreign"" file and determine if the extension was misnamed."
+Jukebox is not available: filepath Volume label,JUKEBOX - the jukebox share is not available,Ping the jukebox server. Check the jukebox share permissions.
+Jukebox sourcefile unavailable,JBTOHD - There is no abstract file on the jukebox. The abstract pointer in VistA is not set.,None
+JUKEBOX: queue _pointer ^file_extension Not copied,JUKEBOX - Alternate file extension (i.e. .TXT) was not copied,Check file permissions
+Login Message^Pausing 3 minutes and will then retry,AUTOLOGIN - could not relog into the Broker,Check for network connectivity.
+Login Message^Silent Login attempt failed!,AUTOLOGIN - could not relog into the Broker,Check for network connectivity.
+Make AbstractError / abs is already present,ABSTRACT- file already exists at the RAID location specified in VistA,None
+Make AbstractError / filename,MAKEABS- the Mag_MakeAbs.exe could not create the abstract file,Log a Remedy ticket
+NetConError Using User credentials WIN32_Error,GCC - Could not logon to the remote location with the Username/Password in VistA,Correct the Username/Password for the GCC location in VistA

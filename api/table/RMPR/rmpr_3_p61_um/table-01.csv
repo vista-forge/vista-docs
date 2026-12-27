@@ -1,0 +1,11 @@
+Field/Column,Description
+Run Date,The date and time the report is run shown on the first line of a report.
+Station,"The system location that you select or it may be a default. If you have only one site, this prompt is not available."
+Number of Calendar Days,Total number of calendar days for the date range selected will be shown on the second line of a report.
+HCPCS,HCPCS code.
+PSAS/Item Description,"Free-text description of the item from the name entered into the “Add an Item” option. This is shown only on the Item Detail Report. On the HCPCS Summary Report, the Description field replaces the PSAS Item field and provides a description of the HCPCS code."
+VA (Used),Number issued and dollar value for USED inventory.
+COM (New),Number issued and dollar value for NEW inventory.
+Total Issue,Total number issued for the VA (Used) and Commercial (New) on different lines.
+Days Ave Usage Rate,"Average rate of use per day. This is the total issued (both USED or NEW) divided by the total calendar days for the date range selected. Note: Value will be expressed in decimal format if usage rate is less than one unit per day. Example: If an item was issued ten times during a 20 day period, the average usage rate over the period would be 0.5."
+Stock On-Hand,Number of USED and number of NEW stock on-hand items remaining in inventory. Note: These quantities refer to the date the report was run and not necessarily the date range entered.

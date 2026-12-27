@@ -1,0 +1,11 @@
+Column Name,Description
+Tab,"Tab in which the problem was identified in a previous assessment Example The problems came from the Mental Health Assessment, MH tab."
+Problem,Problem of concern from a previous assessment
+Date Identified,Date the problem was identified
+Desired Outcome,Preferred resolution of the problem
+Prob Eval (Problem Evaluation),"In relation to the problem, how are things going? No change/Stable Deteriorating Improving Resolved Unresolved at discharge"
+Prob Eval Date (Problem Evaluation Date),Date on which the problem was last evaluated
+Intervention,"The what to do for the patient you identify, so that the problem will improve/get better/not get worse"
+Int Started (Intervention Started),Date on which the intervention was initiated
+Int Status (Intervention Status),"In relation to the intervention, how should the staff proceed? Complete Continue Discontinue Pending (intervention was ordered but not started, such as a special bed or a lab test) Not on file (status not evaluated)"
+Int Stat Date (Intervention Status Date),Date on which the status of the intervention was evaluated

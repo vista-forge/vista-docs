@@ -1,0 +1,18 @@
+Shortcut,Description
+ALT + I,Select Case Info tab (only works after case info has been saved)
+ALT + V,"Select Viewport Info tab. In this tab, you can also use the following shortcuts:"
+,ALT + U
+,ALT + E
+,ALT + W
+,ALT + O
+,ALT + 1
+,ALT + 2
+ALT + M,"Select More Viewport Info tab. In this tab, you can also use:"
+,ALT + D
+ALT + S,"Save settings in active tab (Case tab, Viewport Info tab, or More Viewport Info tab)"
+ALT + P,Select previous viewport
+ALT + N,Select next viewport
+ALT + G,Save stage
+ALT + H,Save hanging protocol
+ALT + A,Save hanging protocol as…
+ALT + C,Close dialog and cancel hanging protocol creation

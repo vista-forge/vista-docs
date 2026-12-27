@@ -1,0 +1,23 @@
+Elements,Attributes,Content
+apptStatus,value,"**SCHEDULED/KEPT**, **INPATIENT**, **NO-SHOW**, **CANCELLED BY PATIENT**, **CANCELLED BY CLINIC**, **RESCHEDULED**, **NO ACTION TAKEN**"
+cancelled,value,VA FileMan **date.time**
+cancelReason,value,CANCELLATION REASONS (#409.2) Name
+checkIn,value,VA FileMan **date.time**
+checkOut,value,VA FileMan **date.time**
+clinicStop,code,CLINIC STOP (#40.7) AMIS StopCode
+,name,CLINIC STOP (#40.7)7 Name
+dateTime,value,VA FileMan **date.time**
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+id,value,serviceCategory code;dateTime;HOSPITAL LOCATION (#44) ien
+location,value,HOSPITAL LOCATION (#44) Name
+patientClass,value,"**AMB**, **IMP**, or **EMER**"
+provider,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+service,value,"**MEDICINE**, **SURGERY**, **PSYCHIATRY**, **NHCU**, **NEUROLOGY**, **INTERMEDIATE MED**, **REHAB MEDICINE**, **SPINAL CORD INJURY**, **DOMICILIARY**, **BLIND REHAB**, or **RESPITE CARE**"
+serviceCategory,code,"**A**, **I**, or **H**"
+,name,"**AMBULATORY**, **INPATIENT VISIT**, or **HOSPITALIZATION**"
+type,code,APPOINTMENT TYPE (#409.1) ien
+,name,APPOINTMENT TYPE (#409.1) Name
+visit,value,VISIT (#9000010) ien
+visitString,value,HOSPITAL LOCATION (#44) ien;dateTime; serviceCategory code

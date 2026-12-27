@@ -1,0 +1,15 @@
+Term,Definition
+AE,Application Entity
+AE_Title,A unique name assigned to a DICOM device to identify it. AE_Title is used to log machine-to-machine communication within this patch.
+AGFA DICOM Proxy Server,The conduit for the DICOM objects transmitted from the DoD to the VA Polytrauma Centers.
+AMSU,Advanced Media Staging User – See Media Staging
+Application Log,The application log records information about activities in application instances. This log may contain PHI.
+Artifact,Any object stored within VistA Imaging. This includes images and reports.
+Artifact Reconciliation Administrator,ARA – A user of MAG*3.0*118 software who has full rights to administer and perform all import and reconciliation activities.
+Audit Log,"A chronological sequence of audit records, each of which contains evidence directly pertaining to and resulting from the execution of a business process or system function. This log does not contain any PHI."
+BMSU,Basic Media Staging User – See Staging
+Business Rules,"Business rules authorize specific users or groups of users, to perform specified actions on documents in particular statuses (for example, a practitioner who is also the expected signer of the note may edit an Unsigned Progress Note). Note: Sites can modify or add to these rules to meet their own local needs."
+CBOC,"Community-based Outpatient Clinic – A CBOC is a VA-operated clinic (in a fixed location), or a VA-funded or reimbursed health care facility or site that is geographically distinct or separate from the parent medical facility."
+CD,Compact Disc
+Contracted Study,"A study ordered at the VA, but contracted to be performed at an outside facility. After the examination, the DICOM objects from the outside facility are delivered back to the VA for importing purposes."
+Contracted Study Reconciliation Administrator,CSRA – An individual assigned the rights to use MAG*3.0*118 reconciliation activities on Contracted studies.

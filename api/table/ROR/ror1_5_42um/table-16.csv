@@ -1,0 +1,10 @@
+\#,Description,col_3,Type
+1,"An additional selection panel titled ""Diagnosis Date Range"" will be created for the reports that use Other Diagnoses panel.",E,
+2,A new Hepatitis A report has been added to identify patients who either had Hepatitis A vaccine or have immunity to the Hepatitis A virus – or to identify patients who have not had the Hepatitis A vaccine and are not immune. It is available to all registries,E,
+4,A new Hepatitis B report is to identify patients who either had Hepatitis B vaccine or have immunity to the Hepatitis B virus and do not have chronic HBV – or to identify patients who have not had Hepatitis B vaccine and are not immune and do not have chronic HBV. It is available to all registries except the Hepatitis B registry,E,
+5,"An additional selection panel titled ""Patients"" will be created for the Hepatitis A report.",E,
+6,"An additional selection panel titled ""Patients"" will be created for the Hepatitis B report.",E,
+7,"An additional selection panel titled ""Vaccinations Date Range"" will be created for the Hepatitis A and Hepatitis B reports.",E,
+8,"An additional selection panel titled ""Immunity Date Range"" will be created for the Hepatitis A and Hepatitis B reports.",E,
+9,A modification was made to allow the DAA Lab Monitoring report to use all drugs defined for the registry as well as locally defined drugs as screening criteria for the report.,E,
+10,The version of the CCR software is updated to 1.5.29,E,

@@ -1,0 +1,14 @@
+Options,Description
+QACI REPORT ROC CHANGES,System Generated Changes to ROCs for Migration
+QACI REPORT MIGR COUNTS,"Count of Errors, Ready to Migrate, Migrated"
+QACI REPORT NOTIFICATIONS,Pending Notifications Report
+QACI ROC MIGRATION STATUS,Display Migration Status for a ROC
+QACI MAIN PATS MIGRATION MENU,Main Menu for Patient Rep Migration Steps
+QACI MIGRATION DATA BUILD,Move Data to Staging Area for Migration
+QACI REPORT MENU,Data Migration Reports (same as above)
+QACI UTILITY MENU,Activate/Inactivate Options or tasks
+QACI INACTIVATE PAT REP,Activate/Inactivate Patient Rep Options
+QACI RESCHEDULE ROLLUP TASK,Reschedule Rollup to Austin
+QACI KILL ROLLUP TASK,Stop (Kill) Rollup to Austin
+QACI PATS RPC ACCESS,Broker type option used to register PATS Remote Procedure Calls used during Data Migration
+QACV PATS RPC ACCESS,"Broker type option used to register PATS Remote Procedure Calls, which retrieve Employee data for the application."

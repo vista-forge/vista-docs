@@ -1,0 +1,13 @@
+Field or Checkbox,Description
+Auto Purge,Enables the Purge to run when the high-water mark is reached on a RAID Group.
+Last Purge BP Server,BP Server on which the last purge was run.
+Purge Factor,"Multiple of the % Server Reserve. When the free space falls below this value, a purge is initiated on the next available online RAID Group. The default value is 2."
+Express Purge Section,
+Active,Enables an Express Purge.
+Purge Rate,"When the number of image entries that have been evaluated for purging (based on the date criterion), without deletion, the purge process for that share will cease. The default Purge Rate value is 100,000."
+Scheduled Purge Section,
+Active,Enable scheduled purges.
+Last Purge Date:,Date when the last purge was run.
+Frequency (in days),"The number of days added to the Last Purge Date to determine the next Scheduled Purge Date. This occurs at the end of a Scheduled Purge. If this field is left blank, the Scheduled Purge can be scheduled for a single event. When the event takes place, the Next Purge Date is cleared."
+Next Purge Date,Next scheduled Purge date.
+Purge Time,Time of day for the next scheduled Purge.

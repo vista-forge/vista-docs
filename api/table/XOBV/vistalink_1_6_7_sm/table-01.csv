@@ -1,0 +1,22 @@
+VistaLinkConnector Attribute,Type,Description
+CfgIpAddress,java.lang.String,IP address from VistALink configuration file used for this connector.
+CfgPort,int,port from VistALink configuration file used for this connector
+CfgTimeout,long,timeout from VistALink configuration file used for this connector
+CfgTimeoutAlwaysUseDefaultAsMin,boolean,"whether a lower timeout can be set by applications than the configured timeout, from VistALink configuration file used for this connector"
+ContainerMBeanName,javax.management. ObjectName,System-specific ObjectName of connector's connector MBean linked to this VistALink MBean
+DeploymentState,java.lang.String,the current deployment state of the connector (platform-specific string) Throws: java.rmi.RemoteException - thrown if unable returns this information (obtained from another MBean)
+DistinguishedIdentifier,long,"unique, internally managed distinguished identifier for the VistALink connector"
+EisType,java.lang.String,"the EISType of the connector (for VistALink connectors, should always be 'VistA') Throws: java.rmi.RemoteException - thrown if unable returns this information (obtained from another MBean)"
+HlthConnectionAuthFailureCount,long,"number of connector proxy authentication failures for this connector, since last system startup or deployment"
+HlthConnectionFailureCount,long,"number of TCP-level connection failures for this connector, since last system startup or deployment"
+HlthDivisionMismatchCount,long,"number of mismatches between connector primaryStation setting and target M system's primary station, since last system startup or deployment"
+HlthIdentityFailureCount,long,"number of re-authentication identification failures (failure to match requested DUZ, Application Proxy or VPID on M system), since last system startup or deployment"
+HlthProductionMismatchCount,long,"number of mismatches between J2EE server's and M server's production setting, since last system startup or deployment"
+JndiNameActual,java.lang.String,the JNDI name used to register the connector in the JNDI tree of the server
+JndiNameCustomProp,java.lang.String,the value of the connectorJndiName custom ra.xml property
+PerfCreateConnectionHandleAvgMillis,double,The amount of time it takes for a VistaLink managed connection to create a new connection handle for the underlying physical connection represented by the ManagedConnection instance; this connection handle is used by the application code to refer to the underlying physical connection
+PerfMatchManagedConnectionAvgMillis,double,"The amount of time it takes for the VistaLink connection factory to either a) match a connection request with an existing connection in pool of managed connections, or b) determine that no such match exists"
+QueryMappedInstitutions,java.lang.String[],a formatted string array listing the institutions currently mapped to this connector
+QueryMSystemMap,java.util.Map,returns a Map containing a set of string keys and values obtained from calling the M system.
+QueryMSystemReport,java.lang.String[],a formatted string array report representing a set of properties and values obtained from calling the M system
+VendorSpecificProperties,java.util.Map,a Map containing vendor-specific properties and values Throws: java.rmi.RemoteException - thrown if unable returns this information (obtained from other MBeans)

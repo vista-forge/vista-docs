@@ -1,0 +1,26 @@
+Elements,Attributes,Content
+bodySite,code,VUID number
+,name,string
+comment,value,string
+entered,value,VA FileMan **date.time**
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+id,value,OBS (#704.117) ID
+location,code,HOSPITAL LOCATION (#44) ien
+,name,HOSPITAL LOCATION (#44) Name
+method,code,VUID number
+,name,string
+name,value,string
+observed,value,VA FileMan **date.time**
+position,code,VUID number
+,name,string
+product,code,VUID number
+,name,string
+quality,code,VUID number
+,name,string
+range,value,"**Unknown**, **Normal**, **Out of Bounds Low**, **Out of Bounds High**, **Low**, **High**"
+status,value,Verified
+units,code,VUID number
+,name,string
+value,value,string
+vuid,value,VUID number

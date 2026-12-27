@@ -1,0 +1,10 @@
+Variable,Description
+XQABTST,Flag that signals whether alpha-beta testing is in effect.
+XQDIC,"Internal entry number (IEN) of the option’s parent (which must be a menu) in the OPTION (#19) file, if an option is executing. If the user is in a menu, XQDIC is set to the IEN of the current menu’s parent (unless they are in their primary menu, in which case XQDIC is set to the IEN of the primary menu). The value of XQDIC also corresponds to the second subscript in the display nodes portion of the ^XUTL global, ^XUTL(“XQO”,) for the menu in question."
+XQPSM,"Like XQDIC, a lookup value into the second subscript of ^XUTL, the compiled menu global. XQPSM points to the tree of the target option in the jump. It resulted from the ability to jump to any option, not just ones on the primary menu tree. It can help identify jumps from a primary, secondary, or Common option."
+XQT,"Current option’s type (such as M for menu, A for action)."
+XQUR,User’s response to the menu prompt (replaces A).
+XQUSER,User’s name in the form SEVEN A. XUUSER.
+XQY,Internal entry number (IEN) of the current option or menu (replaces Y).
+XQY0,First node (subscript of Zero) of the current option [replaces Y(0)].
+XQXFLG,"Contains several flags, including whether capacity management testing is active."

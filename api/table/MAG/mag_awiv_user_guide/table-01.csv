@@ -1,0 +1,16 @@
+Acronym /Term,Definition
+AWIV,Advanced Web Image Viewer
+CPRS,Computerized Patient Record System
+DICOM,Digital Imaging and Communications in Medicine
+EKG,Electrocardiogram
+FAQ,Frequently Asked Questions
+FDA,Food and Drug Administration
+HIMS ROI,Health Information Management Services Release of Information (department)
+ID,Identifier or Identification
+Multi-frame,"A DICOM image that contains multiple two-dimensional pixel planes in a single file. When the file is displayed, each plane (frame) is presented as a separate image. This separation is automatically handled in the Radiology Viewer."
+MUSE,"A third party cardiology information system used to store and manage ECG/EKG (electrocardiogram) images. If a VA facility stores their ECG images in MUSE, they will not be accessible to the AWIV."
+TGA,Targa (image type)
+US,United States
+VA,Veteran Affairs
+VistA,Veterans Health Information System and Technology Architecture
+VistAWeb,VistAWeb is an intranet web application used to review remote stored VistA and Health Data Repository (HDR) patient information; see REDACTED for details about VistAWeb

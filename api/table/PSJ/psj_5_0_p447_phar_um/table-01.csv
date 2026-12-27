@@ -1,0 +1,21 @@
+Synonym,Action,Description
+\+,Next Screen,Move to the next screen
+\-,Previous Screen,Move to the previous screen
+,,
+UP,Up a Line,Move up one line
+DN,Down a line,Move down one line
+,,
+FS,First Screen,Move to the first screen
+LS,Last Screen,Move to the last screen
+GO,Go to Page,Move to any selected page in the list
+RD,Re Display Screen,Redisplay the current screen
+PS,Print Screen,Prints the header and the portion of the list currently displayed
+PT,Print List,Prints the list of entries currently displayed
+SL,Search List,Finds selected text in list of entries
+Q,Quit,Exits the screen
+,,
+ADPL,Auto Display (On/Off),Toggles the menu of actions to be displayed/not displayed automatically
+,,
+**<u>Synonym</u>**,**<u>Action</u>**,**<u>Description</u>**
+\>,Shift View to Right,Shifts the view on the screen to the right
+\<,Shift View to Left,Shifts the view on the screen to the left

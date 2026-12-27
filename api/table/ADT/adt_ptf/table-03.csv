@@ -1,0 +1,10 @@
+**FIELD NAME OR PROMPT**,**DESCRIPTION**
+LEAVE DAYS,Number of days patient was on leave (an absence of more than 96 hours but not more than 14 days) from a specialty during that patient movement
+PASS DAYS,Number of days patient was on pass (an absence of less than 96 hours) from a specialty during that patient movement
+ICD 1,ICD CM Diagnosis code of diagnosis greatest length of stay on a specialty; (for each specialty patient was admitted to during this period of hospitalization)
+ICD 2-5,"ICD CM Diagnosis code of second, third, ..., fifth diagnoses responsible for patient's stay on a specialty"
+TREATED FOR SC/AO/IR/SWAC CONDITION,"Was this treatment for a service-connected condition or related to agent orange exposure, ionizing radiation exposure, or SW Asia conditions exposure? These will appear as separate prompts."
+TREATMENT FOR MST,Was this treatment related to military sexual trauma?
+TREATMENT FOR HEAD/NECK CA,Was this treatment related to head and/or neck cancer?
+TREATMENT RELATED TO COMBAT,Was this treatment related to combat?
+TREATMENT RELATED TO PROJ 112/SHAD,Was this treatment related to Shipboard Hazard and Defense?

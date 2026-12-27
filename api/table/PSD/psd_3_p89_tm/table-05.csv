@@ -1,0 +1,13 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME
+1,1,ST,R,,,Field Separator
+2,4,ST,R,,,Encoding Characters
+3,15,ST,,,,Sending Application
+4,20,ST,,,,Sending Facility
+5,30,ST,,,,Receiving Application
+6,30,ST,,,,Receiving Facility
+7,26,TS,,,,Date/Time Of Message
+8,40,ST,,,,Security
+9,7,CM,R,,76,Message Type
+10,20,ST,R,,,Message control ID
+11,1,ID,R,,103,Processing ID
+12,8,ID,R,,104,Version ID

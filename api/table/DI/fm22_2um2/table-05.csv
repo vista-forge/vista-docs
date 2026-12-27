@@ -1,0 +1,25 @@
+Code,Description
+a,The field has been marked for auditing all the time.
+e,The auditing is only on edit or delete.
+A,"For Multiples, new subentries can be added without being asked."
+BC,The data is Boolean computed (true or false) and C the data is computed.
+Cm,The data is Multiline computed.
+D,The data is date-valued.
+DC,"The data is date-valued, computed."
+F,The data is FREE TEXT.
+I,The data is uneditable.
+Jn,To specify a print length of “n” characters.
+"Jn,d",To specify printing “n” characters with “d” decimals.
+K,The data is M code.
+M,"For Multiples, the user is asked for another subentry."
+N,The data is NUMERIC-valued.
+O,The field has an OUTPUT transform.
+Pn,The data is a POINTER TO A FILE reference to file “n”.
+Pn’,LAYGO to the pointed-to file is not allowed.
+R,Entry of data is required.
+S,The data is from a discreet SET OF CODES.
+V,The data is a VARIABLE-POINTER.
+W,The data is WORD-PROCESSING.
+WL,"The WORD-PROCESSING data is normally printed in line mode (i.e., without word wrap)."
+X,"Editing is not allowed under the Modify File Attributes [DIMODIFY] option, because the INPUT transform has been modified under the Utility Functions [DIUTILITY] menu."
+*,There is a screen associated with a DATA TYPE field value of any of the following: POINTER TO A FILE VARIABLE-POINTER SET OF CODES

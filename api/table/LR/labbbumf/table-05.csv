@@ -1,0 +1,17 @@
+IU#,Functionality,Description of Intended Uses
+D17,"Donor-Registration, Screening and Collection",Site specific control to edit the donor history questions at the discretion of the facility in order to meet changes in regulatory and accrediting agency requirements. (Requires higher security level).
+D18,"Donor-Registration, Screening and Collection",Site specific control to edit the donor consent in order to meet changes in regulatory and accrediting agency requirements. (Requires higher security level)
+D19,"Donor - Registration, Screening and Collection","Donor specific donor history form which contains the donor demographics, date of last donation and site specific donor history questions and site specific donor consents."
+D20,"Donor - Registration, Screening and Collection",Identification of donors who have been placed in a ‘permanent deferral’ status and flagging of those donors when appropriate.
+D21,"Donor - Registration, Screening and Collection",Provision of a report of permanently deferred donors for use at remote sites where the computer system is not accessible and/or preprinted donor history forms may not be available for all potential donors.
+D22,"Donor - Registration, Screening and Collection",Entry of collection data through routinely used options restricted if allogeneic (homologous) donor is permanently deferred.
+D23,"Donor-Registration, Screening and Collection",Warning message; if an autologous donor or therapeutic phlebotomy patient who is permanently deferred is selected for data entry.
+D24,"Donor - Registration, Screening and Collection",Entry of special comments for future reference so that donors who require special handling can be identified and appropriate procedures can be implemented.
+D25,"Donor - Registration, Screening and Collection",Provision of link between autologous donor/patient in an effort to ensure that autologous units are made available for a patient before allogeneic (homologous) blood is selected.
+D26,"Donor - Registration, Screening and Collection",Identification of units collected in bags of a specific lot in case of potential recalls.
+D27,"Donor - Registration, Screening and Collection","Calculation of collection volume based on the gross weight, the empty bag weight and the specific gravity of whole blood."
+D28,"Donor-Registration, Screening and Collection",Evaluation of unit ID to prevent assignment of “duplicate” unit IDs based on a search of existing entries in the BLOOD DONOR file.(#65.5)
+D29,"Donor-Registration, Screening and Collection",Free text special comments in the BLOOD DONOR COMMENTS field (#.01) for future reference
+D30,"Donor-Registration, Screening and Collection","Tracking of whether the donor had a donor reaction, making information available through a variety of report and inquiry options."
+D31,"Donor-Registration, Screening and Collection",Screen on entry of donation date/time to prevent entry of a future date.
+D32,"Donor-Registration, Screening and Collection",Screen on the entry of the collection completion date/time to ensure it is not prior to the collection start date/time.

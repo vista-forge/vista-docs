@@ -1,0 +1,35 @@
+Canned Comment Category,Option Appears In
+ABO Incompatible Issue,ABO Incompatible Unit Transfused override during Issue Unit
+Automated Testing Review,Automated Testing
+Crossmatch,“G” (Give with Medical Director Approval) compatibility Override
+Incoming Shipment,Expired Unit Received override
+Justify ABO/Rh Change,No use identified at this time.
+Order Cancellation,"Accept Order, Patient Testing Task List"
+Order Processing,"Accept Order, Patient Testing Task List"
+Parameter Setting Change,All the configure division options
+Patient Testing,"All patient test grid comment boxes including crossmatch test and ABID comment, TRW Serologic test entry. Invalidate patient testing in grid and option. Discrepant Repeat ABO/Rh Typing override."
+Quarantine/Discard,"Discard, Quarantine"
+Reagent and Supply,"Enter Reagents, when unacceptable, when unacceptable, QC overrides"
+Release from Quarantine,Release from Quarantine.
+Reason for Release,Release unit from assignment
+Special Instruction Inactivation,SI when inactivating an SI entry.
+Special Instructions,SI actual message is considered a canned comment.
+Specimen Extension,Maintain specimen
+Specimen General,Accept Order
+Specimen Unacceptable,Accept Order
+Transfusion Processing,Post transfusion data
+Transfusion Reaction Workup,TRW Finalization Canned Comment
+Pre-Transfusion Specimen Checks,TRW when pre is marked not available
+Post-Transfusion Specimen Checks,TRW when post is marked not available
+Symptom Details,No use identified at this time.
+Transfusion Blood Bag Not Returned,TRW when an implicated unit is entered and marked as not returned.
+Transfusion Clerical Checks Failed,TRW when specimen is marked available TRW when an implicated unit is entered and marked as returned
+Transfusion Requirement Inactivation,"TR tabs, including antigen negative requirement, Transfusion requirement and antibody identified tabs."
+Unit Inactivation,Edit Unit Information.
+Unit Issue,Unit Issue Override for TR not satisfied.
+Unit Modification,Any modification override
+Unit Return,Return unit from Issue when unit is marked unsatisfactory
+Unit Restriction,No use identified at this time.
+Unit Selection,Select Unit
+Unit Status Removal,"Remove Final Status, Inactivate unit"
+Unit Testing,ABO/RH confirmation and Unit Antigen Typing Testing Edit Unit Information (Invalidate test results and unit inactivation)

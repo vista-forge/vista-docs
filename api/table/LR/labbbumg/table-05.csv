@@ -1,0 +1,12 @@
+SCR#,Functionality,Description
+D1,Donor - General,A unique cumulative donor record must exist for each individual blood donor/patient.
+D2,Donor - General,A system to ensure confidentiality of donor Records must be established and followed.
+D3,Donor - General,A unique cumulative donation sub-record must exist for each individual blood donation.
+D4,Donor - General,Data should be accurate and the potential for data entry errors should be minimized when ever possible.
+D5,Donor - General,A system must exist to track changes made to verified data for specified data elements.
+D6,Donor - General,"A system must exist to require a higher level of security access in order to perform specified functions, (e.g., removal of units from quarantine)."
+D7,Donor - General,"Each facility must have a record-keeping system which makes it possible to trace any unit of blood/blood component from source to final disposition, to recheck the records applying to a specific unit and to investigate adverse reactions manifested by the recipient."
+D8,Donor - General,"Facility records be complete, retrievable in a reasonable period of time, preserved and protected from accidental or unauthorized destruction of modification and maintained for the required retention period."
+D9,Donor - General,Autologous units and directed donor units should be made available for a patient before homologous blood is selected.
+D10,"Donor-Registration, Screening, and Collection",Allogeneic (homologous and directed) blood donors may and Collection not donate whole blood more often than every 8 weeks.
+D11,"Donor-Registration, Screening, and Collection","If blood donors are not at least 17 years of age, they and Collection must have permission to donate. Prospective donors who are considered minors may be accepted if written consent to donate has been obtained in accord with applicable law."

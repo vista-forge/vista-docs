@@ -1,0 +1,10 @@
+col_1,col_2,col_3,col_4
+458.2,STATUS,AR,This is a cross-reference of only those entries with a status of R.
+458.2,STATUS,AS,This is a cross-reference of only those entries with a status of S.
+458.2,EMPLOYEE,C,The employee's internal entry number in File 450.
+458.3,FROM DATE,AD,By employee's internal entry number in File 450 and by reverse order of FROM DATE (FileMan format).
+,,,
+458.3,STATUS,AR,Only those entries with a status of R for requested.
+,,,
+458.3,EMPLOYEE,C,The employee's internal entry number in File 450.
+458.5,EMPLOYEE,C,The employee's internal entry number in File 450.

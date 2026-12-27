@@ -1,0 +1,14 @@
+Term,Definition / Discussion
+FCP,Fund Control Point (see Control Point).
+Federal Tax ID,A unique number that identifies your station to the Internal Revenue Service.
+FileMan,The FileMan modules are the “building blocks” for all of VistA. FileMan includes both a database management system (DBMS) and user interface. Source: http://www.hardhats.org/fileman/FMmain.html
+Fiscal Balance,The amount of money on a 1358 and any adjustments to that 1358 that have been obligated by Fiscal Service. This amount is reduced by any liquidations submitted against the obligation.
+Fiscal Quarter,The fiscal year is broken into four three-month quarters. The first fiscal quarter begins on October 1.
+Fiscal Year,Twelve-month period from October 1 to September 30.
+FMS,"Financial Management System, the primary accounting system for administrative appropriations. FMS has a comprehensive database that provides flexible on-line and/or batch processing, ad-hoc reporting, interactive query capability and extensive security. FMS is concerned with budget execution, general ledger, funds control, accounts receivable, accounts payable and cost accounting."
+FOB,"Freight on Board. A FOB of “Destination” means that the vendor has included shipping costs in the invoice, and no shipping charges are due when the shipper arrives at the warehouse with the item. A FOB of “Origin” means the Vendor has paid shipping costs directly to the shipper and then will include them on their Invoice."
+FPDS,Federal Procurement Data System.
+FTEE,"Full Time Employee Equivalent. An FTEE of 1 stands for 1 fiscal year of full-time employment. This number is used to measure workforces. A part-time employee that worked half days for a year would be assigned to an FTEE of 0.5, as would a full-time employee that worked for half of a year."
+Fund Control Point,IFCAP accounting element that is not used by FMS. See also control point.
+Funds Control,A group of Control Point options that allow the Control Point Clerk and/or Official to maintain and reconcile their funds.
+Funds Distribution,A group of Fiscal options that allows the Budget Analyst to distribute funds to Control Points and track Budget Distribution Reports information.

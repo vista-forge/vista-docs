@@ -1,0 +1,12 @@
+**Printer Name**,**Abbrev**,**Forms/Reports Printed**
+"Fiscal (P.O., 1358)",-F,POs and Amendments from A&MM and General Post 2237s and 1358s from all Control Points
+Fiscal (Rec. Reports),-FR,Receiving Reports after Warehouse signs
+Receiving (Supply),-R,receiving reports after Warehouse signs
+Supply (PPM),-S,2237s from Control Points
+Supply 2138,-S8,free-form POs or pre-printed 2138s
+Supply 2139,-S9,pre-printed 2139s
+Accounts Rec.,-A,Not used by Accounts Receivable now
+UB-82,-UB,Not used by Accounts Receivable now
+Imprest Funds P.O.,-IFP,Imprest Funds POs
+Imprest Funds Rec. Report,-IFR,Imprest Funds Rec. Reports (rather than on the A&MM printer)
+MailMessage,-M,Users can generate email messages instead of printing/displaying on screen

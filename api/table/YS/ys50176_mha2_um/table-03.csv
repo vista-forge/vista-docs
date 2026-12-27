@@ -1,0 +1,10 @@
+col_1,col_2,col_3,col_4,col_5
+,,,,
+D20 and D22,"D20\>0, and D22\>D20",You recorded that the patient had more detox treatments that the total number of treatments received for drug abuse. Remember D22 is a sub-set of D20. Do you want to recode D20?,Yes/No,"Pop-up after D22 is entered. If **""Yes""**, the cursor moves to D20. If **""No""**, cursor moves to D24."
+,,,,
+D20 and D22,D20=0 or 00 and D22\>00,"You recorded that the patient never had any treatments for drug abuse, so \# of detox treatments is not applicable. Do you want to recode (D20), the total number of treatments received?",Yes/No,"Pop-up after D22 is entered. If **""Yes""**, the cursor moves to D20. If **""No""**, cursor moves to D24."
+,,,,
+"D3a-D12a, and, D24","Any item D3a-D12a\>0 and D24=0, 00, 000, 0000, or 00000.","You recorded days of drug use in the past 30 days, but no money spent on drugs, please review this. Do you want to change D24?",Yes/No,"Pop-up after D24 is entered. If **""Yes""**, the cursor does not move. If **""No""**, cursor moves to D25."
+"D26, D28, and D30",D26\>0 and D28 and/or D30=0,"In an earlier question (D26), you recorded that the patient had experienced some days with alcohol problems in the past 30 days. If this is true, then we would expect the patient would be at least slightly bothered or slightly in need of treatment for these problems. Do you want to change your code on D28 and/or D30?",Yes/No,"Pop-up after D30 is entered. If **""Yes""**, the cursor moves to D28. If **""No""**, cursor moves to D27."
+,,,,
+"D26, D28, and D30",D26=0 or 00 and D28 or D30\>0.,"In an earlier question (D26), you recorded that the patient had no alcohol problems in the past 30 days. Since they report being troubled or wanting treatment, it is fair to expect that they had some problem days. Go back to D26 and identify the number of days the problem has bothered them.",OK,Pop-up after D30 is entered. Cursor moves to D26.

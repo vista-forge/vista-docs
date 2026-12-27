@@ -1,0 +1,10 @@
+^%ZOSF Node,Description
+**EOFF**,Turns off echo to the **\$I** device.
+**EON**,Turns on echo to the **\$I** device.
+**NO-TYPE-AHEAD**,Turns off type-ahead for the **\$I** device.
+**RM**,Sets the **\$I** width to **X** characters.
+**TRMOFF**,Resets terminators to normal.
+**TRMON**,Turns on all control characters as terminators.
+**TRMRD**,Returns in **Y** what terminated the last read.
+**TYPE-AHEAD**,Allows type-ahead for the **\$I** device.
+**XY**,Sets **\$X=DX** and **\$Y=DY**.

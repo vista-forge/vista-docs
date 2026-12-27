@@ -1,0 +1,10 @@
+Glossary,col_2
+PPM/MMS,Personal Property Management/Materiel Management Service.
+Purchase Order,A government document authorizing the purchase of the goods or services at the terms indicated.
+Purchasing Agent,The employee authorized to place orders with vendors.
+Short Description,"A phrase which describes the item in the Item Master file. It is restricted to 3 to 60 characters and consists of what the item is, the kind of item and the size of item (i.e., GLOVE- SURGICAL-MED)."
+Subaccount/BOC,A Fiscal Code which related to financial accounting/budget information.
+Tasked Job,"A job, usually a printout, that has been scheduled to run at a predetermined time. Tasked jobs are set up to run automatically."
+VA Form 2237,"VA Form 2237, used to request goods and services."
+Vendor File,"An IFCAP (or FMS) file of vendors with which the facility does business. This file contains ordering and billing addresses, contract information, FPDS information and telephone numbers. File 440 contains information about the vendors that your station does business with. The debtor's address may be drawn from this file but is maintained separately. If the desired vendor is not in the file, contact A&MM Service to have it added."
+Vendor ID Number,The ID number assigned to a vendor by FMS.

@@ -1,0 +1,272 @@
+Name,Description
+FB1358,IFCAP 1358 obligation utilities.
+FB35P50,Post init routine to identify corrupt vendor file.
+"FBAA79, FBAA79A",Prints VA Form 7079 in response to a request for outpatient medical services.
+FBAAAUD,Called by data dictionary of the FEE BASIS PATIENT (#161) file.
+FBAAAUDR,Historical Authorization Data Report.
+FBAAAUD,Called by data dictionary of the FEE BASIS PATIENT (#161) file.
+FBAAAUDR,Historical Authorization Data Report.
+FBAAAUT,Runs the Enter/Edit Authorization option and is used to enter or edit an authorization for Fee Basis services.
+FBAAAV,"Flags a vendor for addition to the Central Fee file in Austin, Texas."
+FBAABDL,Allows the user to delete batches that meet necessary criteria.
+FBAABET,Allows the user to edit a batch type and obligation number.
+FBAABPG,Allows the purging of the FEE BASIS BATCH file (#161.7).
+FBAABS,Displays available information for a selected batch based on the status of the batch.
+FBAABT,Prints out the statuses of all active batches.
+"FBAACCB, FBAACCB0, FBAACCB1, FBAACCB2",Runs the Close-out Batch option.
+FBAACFE,Contract file enter/edit.
+FBAACH,Displays the ID card history for a patient.
+FBAACIE,Allows the user to complete a pharmacy invoice.
+FBAACLU,Shows the user who last entered or changed an authorization.
+"FBAACO, FBAACO1, FBAACO3, FBAACO4, FBAACO5",Allows users to enter a medical payment.
+FBAACO0,Displays the FEE BASIS PATIENT file (#161) address information for a patient. The information may also be edited via this routine.
+FBAACO2,"Processes duplicate payments and, if requested, stores them as a MEDICAL denial."
+FBAACR,Prints out the cost report for Outpatient Medical.
+FBAADCB,Displays batches that have been closed but not yet certified by the supervisor.
+FBAADD,Causes an entire batch to be rejected.
+FBAADD1,Reprocess overdue batch.
+"FBAADEM, FBAADEM1",Displays veteran demographics.
+FBAADOB,Displays any available information about open batches.
+FBAADV,Places a vendor in DELETE status on the local system only.
+FBAAEAR,Allows a user to enter any necessary authorization remarks.
+FBAAELT,Enter or edit suspension letters.
+"FBAAEPI, FBAAEPI1",Allows the user to edit a pharmacy invoice that was previously entered.
+FBAAESP,Allows the Fee Basis supervisor to enter or edit site parameters.
+FBAAETA,"If there is a travel payment, it is entered via this routine."
+FBAAFA,File adjustments for medical/ancillary payments.
+FBAAFED,FPPS data edit outpatient/ancillary invoice.
+FBAAFR,File remittance remarks for medical/ancillary payments.
+FBAAFS,Outpatient fee schedule.
+FBAAFSF,Outpatient 75th percentile fee schedule.
+FBAAFSR,RBRVS fee schedule.
+"FBAAIAD, FBAAIAE, FBAAIAV","Add, edit, delete, display IPAC agreement information."
+"FBAAIAQ, FBAAIAU",Manage IPAC agreement MRA status and transmission.
+"FBAAIAR, FBAAIARA",IPAC Vendor DoD Invoice Report (Summary Report)
+"FBAAIAR1, FBAAIAR2",DoD Invoice Number Inquiry
+"FBAAIARB, FBAAIARC, FBAAIARD",IPAC Vendor Payment Report (Detail Report)
+FBAALB,Provides a record of payments in any batch.
+FBAALPI,"Lists invoices that are ready for PIMS (MAS) completion. If a user wishes to complete an invoice after viewing all those ready for completion, then control is transferred to routine FBAACIE."
+FBAALU,References the CPT file for CPT Code lookups.
+"FBAAMP, FBAAMP1",Allows multiple payments to be entered for a vendor.
+FBAAMPG1,Allows the user to automatically purge transmitted Delete type and Reinstate type MRAs.
+FBAAMPRG,Purges transmitted MRAs.
+FBAAMST,MST report.
+FBAAOB,Allows a user to create and open a batch.
+"FBAAODP, FBAAODP0",Allows a payment to be deleted.
+FBAAPAA,"Allows adding to, or editing of, the Fee schedule."
+FBAAPAR,Payment Aging Report.
+FBAAPAY,Compiles the Fee schedule.
+FBAAPCC,Prints a list of all currently issued Fee Basis ID cards.
+FBAAPCS,Report Cost/Savings from RBRVS fee schedule.
+FBAAPDM,Creates a Patient MRA Delete type transaction.
+"FBAAPET, FBAAPET1",Allows a user to edit medical payments.
+FBAAPGL,Post payments to COREFLS.
+FBAAPH,Provides a payment history listing for a veteran.
+FBAAPHV,Allows the user to void a pharmacy payment.
+FBAAPI,Displays patient demographics and Fee Basis authorizations.
+"FBAAPIE, FBAAPIE1",Allows a user to enter a Fee Basis pharmacy invoice.
+FBAAPII,Displays a selected pharmacy invoice.
+"FBAAPIN, FBAAPIN1",Displays detail line items associated with a selected invoice.
+FBAAPIP,Used to assign a batch number to a completed pharmacy invoice prior to payment being sent to Austin.
+FBAAPIS,Displays the status of a selected pharmacy invoice.
+FBAAPLU,Allows the user to look up a pharmacy vendor payment.
+FBAAPM,Creates a Patient MRA transaction.
+FBAAPOC,Prints all obsolete Fee Basis ID cards.
+"FBAAPP, FBAAPP0",Allows a pharmacist to review a Fee Basis prescription.
+FBAAPPH,Provides a Fee Basis pharmacy prescriptions history list for a patient.
+FBAAPRC,Prints a report of contact.
+FBAAPRGS,Prints out the status of the Fee Basis Purge.
+FBAAPV,Lists all vendors that are awaiting Austin approval.
+FBAARB,Allows a previously closed batch to be reopened.
+"FBAARD, FBAARD0",Allows all rejects that were entered in error to be deleted.
+"FBAARD1, FBAARD2, FBAARD3",Allows reject codes to be deleted for a particular item.
+FBAARJP,Prints all rejects pending PIMS (MAS) action.
+FBAARMRA,Retransmits MRAs for a specified date.
+FBAAROC,Allows a user to enter a report of contact.
+FBAARP,Runs the reimbursement payment option.
+"FBAARR, FBAARR0, FBAARR2, FBAARR3",Allows any rejected line items to be reinitiated and assigned to a new batch.
+FBAARR1,Reinitiates an entire batch.
+FBAARV,Reactivates a previously deleted vendor in the CENTRAL FEE VENDOR file.
+FBAAS79,Allows a single VA Form 10-7079 to be printed.
+FBAASAP,Displays all authorization information.
+"FBAASCB, FBAASCB0",Allows a Fee Basis supervisor to release a batch.
+FBAASDR,Generates the Fee Basis 1358 Segregation of Duty Report. FB*3.5*117
+"FBAASL, FBAASL1, FBAASL1B, FBAASLP, FBCHSL1, FBCHSLP",Allows the user to print suspension letters.
+FBAASOUT,Generates the output for the Fee schedule.
+FBAASTA,"Responsible for displaying a user's sign-on status. It displays a list of all open batches for the current user, including the type of batch, the batch number, the obligation number, and the date that the batch was opened."
+FBAATIC,Allows the user to terminate an existing ID card.
+FBAAUTL,"Utility routine for the Fee Basis package. It performs various tasks such as setting the FBSITE(0) and FBSITE(1) variables to Fee Basis site parameters, getting the next available batch number or invoice number, and determining the length of time that a vendor has been in DELETE status."
+"FBAAUTL1, FBAAUTL2",Utility routines. They contain various functions such as posting increases/decreases to 1358s and selecting veterans and authorizations.
+FBAAUTL3,Supported call to be used by IFCAP to determine the System Identifier for the 994 code sheets.
+"FBAAUTL4, FBAAUTL5","Used to build the ""AE"" cross-reference in File #162 and retrieve the CPT and modifier from the cross-reference."
+FBAAUTL6,Utility routine. Used to validate/correct socioeconomic groups extrinsic functions.
+FBAAUTL7,Utility routine. Used to set the “AE” cross-reference when SERVICE PROVIDED field is added or modified.
+FBAAUTL8,Utility routine. Used to convert first five digits of SSN to “X” and only display the last four digits of the SSN.
+FBAAUVC,Updates vendor codes.
+"FBAAV0, FBAAV01",Responsible for sending Fee Basis data to Austin.
+FBAAV1,Transmits Vendor MRA data.
+FBAAV2,Transmits Pharmacy payments.
+FBAAV3,Transmits Travel payments.
+FBAAV4,Transmits patient MRAs.
+FBAAV5,Creates transactions for CH/CNH payments.
+FBAAV6,Creates transactions to send to the Pricer System.
+FBAAV8,Transmits IPAC Agreement MRAs.
+"FBAAVD, FBAAVD2",Displays vendor demographics and allows the user to edit the data displayed.
+FBAAVD1,Displays CNH vendor specifics.
+FBAAVD3,Edit vendor FPDS data.
+FBAAVD4,Special routine for entering/inactivating/deleting NPI in file 161.2.
+FBAAVLU,Looks up payments to a vendor for a specified time frame.
+"FBAAVP, FBAAVP0",Allows the user to either void or cancel the void on a medical payment.
+"FBAAVR, FBAAVR0, FBAAVR1, FBAAVR2, FBAAVR3, FBAAVR4,",Allows the user to specify local rejects and finalize a batch.
+FBAAVR5,Generate voucher batch msg.
+FBAAVR6,Resend voucher batch msg.
+FBAAVS,Displays payment data for a selected patient and vendor.
+FBARCH0,Stores the eligibility status for Project ARCH. FB*3.5*119
+FBASF,Advanced Search Functionality – asks for full or partial ICD-10 Diagnosis code and calls the Lexicon ICD-10 diagnosis search function to display the results.
+FBASFL,Advanced Search Functionality – displays a listing of ICD-10 diagnosis codes based on search entry.
+FBASFU,Advanced Search Functionality utilities.
+FBAUTHP,Displays an authorization on screen for a specific authorization number.
+FBBPG7Y,Purge Batch File entries after seven years.
+"FBCH78, FBCH780, FBCH78A",Sets up a VA Form 10-7078 authorization for CH.
+"FBCHACT, FBCHACT0, FBCHACT1",Calculates non-VA hospital activity and non-VA unauthorized days of activity.
+FBCHC78,Allows a user to cancel a VA Form 10-7078.
+FBCHCD,Completes disposition of an authorization.
+FBCHCO,Allows entry of CH ancillary payments.
+"FBCHCR, FBCHCR1",Prints out the cost report for Civil Hospital or Contract Nursing Home. The output may be for authorized or unauthorized care.
+FBCHDEL,Deletes a notification/request.
+FBCHDI,Displays an inpatient invoice.
+FBCHDI2,Displays an invoice for Civil Hospital.
+FBCHDIN,Deletes an inpatient invoice.
+FBCHDUC,Displays unauthorized claims.
+FBCHEAP,Allows the completion of a payment by adding the amount paid passed back from the Austin Pricer.
+"FBCHEP, FBCHEP1",Allows entry/edit of a CH payment.
+"FBCHEUC, FBCHEUC1, FBCHEUC2",Allows entry/edit of an unauthorized claim.
+FBCHFA,File adjustments for CH/CNH payment.
+FBCHFED,FPPS data edit for inpatient invoice.
+FBCHFR,File remittance remarks for CH/CNH payments.
+FBCHP78,Generates a VA Form 10-7078.
+FBCHPET,Allows the user to edit an ancillary payment.
+"FBCHPH, FBCHPH0",Displays a patient payment history.
+"FBCHPRC, FBCHPRC1",Prints a report of contact for CH.
+"FBCHPSA, FBCHPSA0, FBCHPSA1",Used to calculate dollar amounts by primary service area.
+"FBCHREQ, FBCHREQ1",Used for the notification/request process of Civil Hospital.
+FBCHREQ2,Allows the user to reconsider a denied Civil Hospital notification.
+FBCHRJP,Used to print rejected payment items from the Austin Pricer.
+FBCHROC,Used to input a report of contact for the Civil Hospital program.
+FBCHRR,Used to reinitiate rejects from the pricer.
+FBCHSCB,Used by the Fee Basis supervisor to release batches to the pricer.
+"FBCHSL1, FBCHSLP",Print suspension letters.
+FBCHSTA,Displays pending inpatient dispositions.
+FBCHSTAT,Generates the request statistics report.
+FBCHVH,Used to produce the inpatient vendor payment history.
+FBCHVP,Allows the user to either void or cancel the void on an inpatient invoice.
+"FBCKDIS, FBCKDIS1",Used to display payment information for a user-specified check number.
+FBCNHCEN,Prints a report of census data for a user-specified date in Civil Hospital or Community Nursing Home.
+FBCSV1,Utilities for code set versioning.
+"FBCTAU, FBCTAU1, FBCTAU10,FBCTAU11, FBCTAU2, FBCTAU3, FBCTAU4, FBCTAU5, FBCTAU6, FBCTAU7, FBCTAU8, FBCTAU9",Generated from FBAA AUTHORIZATION input template file 161.
+"FBCTV, FBCTV1,FBCTV2, FBCTV3",Generated from FB VENDOR UPDATE input template file 161.2.
+FBDOC,Contains documentation for other Fee Basis routines.
+FBFHFT1,FPPS HL7 FT1 segment.
+FBFHLD3,Get data for outpatient/ancillary invoice.
+FBFHLD5,Get data for pharmacy invoice.
+FBFHLD9,Get data for inpatient invoice.
+FBFHLL,FPPS queued invoice file.
+FBFHLP,FPPS message purge.
+"FBFHLS, FBFHLS1",Build HL7 message segments.
+FBFHLU,FPPS HL utilities.
+"FBFHLX, FBFHLX1,FBFHLX2",Transmit HL7 messages to FPPS. **FBFHLX2 was added in FB*3.5*122
+FBFHORC,FPPS HL7 ORC segment.
+"FBFPAR, FBFPCI",FPPS audit report.
+FBFPDS,Report of vendors without FPDS data.
+FBFPTR,FPPS transmit report.
+FBGMT2,Fee Basis portion of GMT2.
+FBHLZFE,Create HL7 ZFE segments.
+FBICD9,ICD-9 Diagnosis Code Utilities
+FBICDP,ICD-9 & 10 Procedure Code Utilities
+FBIDCARD,Add an entry in Fee Basis ID card.
+"FBLTCAR, FBLTCAR2",LTC authorization reports.
+FBMON,Monitor the FB FPPS TRANSMIT option. FB*3.5*122
+"FBMRASVR, FBMRASV1, FBMRASV2",Updates the DHCP database automatically upon receipt of add or FBMRASV2 change confirmation from Austin.
+FBNHACT,Used to output the Community Nursing Home Activity Report.
+FBNHAMI1,Calculates/validates the AMIS 349 Report.
+FBNHAMI2,Provides a report of all CNH stays in excess of 90 days.
+FBNHAMIE,Outputs all CNH admissions and discharges within a user specified time frame.
+FBNHAMIS,Calculates the 349 AMIS report.
+"FBNHDEC, FBNHDIEP",Displays an episode of care for CNH.
+"FBNHDLAD, FBNHDLDI,","Deletes admissions, discharges, and transfers for CNH."
+"FBNHEA, FBNHED",Enters admissions/discharges for CNH.
+FBNHEAU2,Asks rates for a CNH Authorization.
+"FBNHEDA1, FBNHEDAT, FBNHEAU1, FBNHEAUT",Enter/edit CNH authorizations.
+FBNHEDAD,Edits the admission type for CNH.
+FBNHEDDI,Edits the discharge type for CNH.
+FBNHEDPA,Edits a payment for CNH.
+FBNHEDTR,Edits the transfer type for CNH.
+"FBNHEP, FBNHEP1, FBNHEP2",Used to enter a CNH payment.
+FBNHET,Used to enter a transfer for CNH.
+FBNHEXP,Produces a list of CNHs with contracts expiring within 90 days.
+FBNHPAMS,Used to print AMIS reports.
+"FBNHPC, FBNHPC1",Posts commitments to 1358s.
+FBNHPLT,Prints CNH payments and totals for a specified month.
+"FBNHRAT, FBNHRAT1",Posts new rates for a veteran.
+FBNHRC,Allows the user to change a rate for a veteran within the authorization.
+"FBNHRCS, FBNHRCS1, FBNHRCS2, FBNHRCS3, FBNHRCS4",Used for reporting Nursing Homes that have active contracts with the VA.
+FBNHRDEL,Allows the deletion of a rate if the rate has not been used yet.
+FBNHROS,Prints nursing home rosters.
+FBNPILK,NPI lookup routine.
+"FBNTEG, FBNTEG0",Calculates a checksum which might be used to check the integrity of a routine against values entered for Fee Basis patches in the NATIONAL PATCH file on FORUM.
+"FBPAID, FBPAID1, FBPAID2",Executed by the PAID server to process check information from FMS as it is confirmed by the treasury.
+"FBPAID3,FBPAID3A","FOR FUTURE USE: Executed during PAID server processing to populate, FEE BASIS PAID TO IB FILE (161.9). Contains entry point for scheduled option FEE BASIS PAID TO IB which transfers information from 161.9 to the IB NON/OTHER VA BILLING PROVIDER FILE (#335.93) (Added for patch FB*3.5*135)"
+FBPAID3B,FOR FUTURE USE: Provides reporting options to test data in FEE BASIS PAID TO IB FILE (161.9) FB*3.5*135
+FBPATDAT,Notification about patient data change.
+"FBPAY, FBPAY2, FBPAY21, FBPAY3, FBPAY67, FBPAY671",Provides output for vendor or veteran payment histories.
+"FBPCR, FBPCR2, FBPCR3, FBPCR67, FBPCR671",Output potential cost recovery cases for selected Primary Service Areas and user specified date ranges.
+FBPCR4,LTC phase 3 utilities.
+"FBPHON, FBPHON1, FBPHON2","Called by VA List Manager, performs the building of the payment list for display, as well as process all actions that are selectable for the list."
+"FBPMRG, FBPMRG1",Fee Basis patient merge routine. Called during patient (file #2) merge due to AFFECTS RECORD MERGE in PACKAGE file (#9.4).
+FBPRE35,Pre-init to check versions of packages.
+"FBPRICE, FBPRICE1",Builds a transaction to send to the Austin Pricer System.
+"FBPST35, FBPST35A, FBPST35B, FBPST35C, FBP35D",Post-init routines.
+FBRVU,RVU utilities.
+FBRXFA,File adjustments for pharmacy payments.
+FBRXFED,FPPS data edit pharmacy invoice.
+FBRXFR,File remittance remarks for pharmacy payments.
+FBRXUTL,Fee Basis pharmacy utility.
+FBSHAUT,Enter/edit state home authorization.
+FBSHRAD,Report active authorizations for date.
+FBSHUTL,State home utilities.
+FBSVBR,Called by FBAA BATCH SERVER option to process Payment Batch Result messages from Central Fee. (Patch FB*3.5*131 and FB*3.5*132)
+FBSVPR,Called by FBAA REJECT SERVER option to process Post Voucher Reject messages from Central Fee. (Patch FB*3.5*131 and FB*3.5*132)
+FBSVVA,Called by FBAA VOUCHER SERVER option to process Voucher Batch Acknowledgement messages from Central Fee. (Patch FB*3.5*131 and FB*3.5*132)
+FBUCAUD,Called by data dictionary of the FEE BASIS UNAUTHORIZED CLAIMS (#162.7) file.
+"FBUCDD, FBUCDD1",Called by the data dictionaries of the FEE BASIS UNAUTHORIZED CLAIMS file (#162.7) and FEE BASIS SITE PARAMETERS file (#161.4).
+FBUCDE,Unauthorized EDI claims that were not approved.
+FBUCDIS,Displays unauthorized claims.
+FBUCDUP,Provides a check for duplicate unauthorized claims.
+"FBUCED, FBUCED0, FBUCED1","Allows a user to perform various edits to the FEE BASIS UNAUTHORIZED CLAIMS file (#162.7), FEE BASIS UNAUTHORIZED CLAIMS PENDING INFO file (#162.8), or FEE BASIS UNAUTHORIZED REQUESTED INFORMATION file (#162.93)."
+"FBUCEN, FBUCEN1",Allows the user to enter a new unauthorized claim.
+FBUCEVT,"Called prior to and after an event to an unauthorized claim, it captures the claim information needed to update the status, expiration date, and other data."
+FBUCEX,Provides a listing of those claims due to expire for a given date range selected by a user. It also removes the expiration date and updates the disposition to ABANDONED for those claims which have expired. A listing of abandoned claims is also provided.
+"FBUCLET, FBUCLET0, FBUCLET1, FBUCLET2",Prints out the unauthorized claims associated with a primary claim.
+"FBUCLINK, FBUCLNK1",Associates unauthorized claims with a primary.
+FBUCMBS,Millennium act emergency care summit.
+FBUCMEA,Unauthorized main menu entry action.
+"FBUCOUT, FBUCOUT1","Output routines for unauthorized claims. FBUCOUT prints unauthorized claims by status. FBUCOUT1 prints all unauthorized claims for either a vendor, veteran, or other party."
+FBUCPAY,Payment driver for unauthorized claims.
+FBUCPEND,Provides information on unauthorized claims pending information.
+FBUCSTAT,Provides unauthorized claims disposition and status statistics.
+"FBUCUPD, FBUCUPD1","Determines the following: if a letter needs to be printed, the current status of a claim, expiration date, disposition date, date valid claim received, and date of original disposition. The appropriate fields are updated in the FEE BASIS UNAUTHORIZED CLAIMS file (#162.7), and the appropriate letter may be printed. Depending upon the disposition, the authorization may be updated in the FEE BASIS PATIENT file (#161)."
+"FBUCUTL, FBUCUTL1, FBUCUTL2, FBUCUTL3, FBUCUTL4, FBUCUTL5, FBUCUTL6, FBUCUTL7, FBUCUTL8, FBUCUTL9",Utility routines for the unauthorized claims options.
+FBUINS,Allows users to add insurance information for a veteran.
+"FBUTL, FBUTL1, FBUTL2, FBUTL3, FBUTL4, FBUTL4A, FBUTL5 FBUTL6",Utility routines for the Fee Basis package.
+FBUTL7,Utility routine for Fee Basis Contracts.
+FBUTL8,Utility routine for HIPAA 5010 providers. FB*3.5*122
+"FBUTL135, FBUTL136",Utility routines for Unique Claim IDentifier (UCID) FB*3.5*135
+FBVDISP,Contains the vendor identifiers that are output on any vendor lookup.
+FBVISTBR,List of authorizations for blind rehab.
+"FBXBIPS, FBXCIPS, FBXDIPS, FBXEIPS, FBXIP110",Post install routines.
+"FBXIP100, FBXIP102, FBXIP104, FBXIP105, FBXIP108, FBXIP109, FBXIP111, FBXIP112, FBXIP121, FBXIP132, FBXIP133, FBXIP151, FBXIP19, FBXIP19A, FBXIP20, FBXIP22, FBXIP23,FBXPIP24, FBXIP27, FBXIP29, FBIXIP30, FBXIP32, FBXIP32A, FBXIP34, FBXIP35, FBXIP36, FBXIP37, FBXIP38, FBXIP39, FBXIP4, FBXIP44, FBXIP45, FBXIP48, FBXIP49, FBXIP53, FBXIP54,FBXIP61, FBXIP91,",Patch install routines.
+"FBXIP92, FBXIP99, FBXIPJNE","Patch install routines, cont."
+FBXIP33,Import GPCI/Zip code data.
+FBXIP33A,Import DOL MOD LVL tab.
+FBXIP33B,Import DOL CPT data.
+"FBXIP69E, FBXIP76E, FBXIP77E, FBENVP65, FBXAIEN, FBXIP84E",Environment check.

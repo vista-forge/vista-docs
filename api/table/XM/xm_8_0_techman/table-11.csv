@@ -1,0 +1,20 @@
+Help Frame Prefix,Description
+XM-I,IRM-related Help Frames
+XM-I-C,Communicate
+XM-I-D,Disk
+XM-I-N,Network
+XM-I-S-,Site Parameters
+XM-U-,User-related Help Frames
+XM-U-A-,Address-related Help Frames.
+XM-U-B-,Basket–related Help Frames.
+XM-U-BO-,Basket Options-related Help Frames
+XM-U-H-,Help Option-related Help Frames.
+XM-U-H-Q,Frequently Asked Questions-related Help Frames.
+XM-U-I-,Information-related Help Frames.
+XM-U-K-,KIDS/PackMan-related Help Frames.
+XM-U-M-,Message–related Help Frames.
+XM-U-MO-,Message Options-related Help Frames.
+XM-U-NEW-,New features in MailMan Version 8.0-related Help Frames
+XM-U-P-,Personal Preferences-related Help Frames.
+XM-U-Q-,Query/Searching/Lookup-related Help Frames.
+XM-U-R-,Reading and Managing Mail-related Help Frames (including New Mail).

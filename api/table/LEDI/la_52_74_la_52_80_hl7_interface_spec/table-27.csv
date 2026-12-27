@@ -1,0 +1,12 @@
+ORU,Observational Results Unsolicited Message
+MSH,Message Header
+{\[PID\],Patient Identification
+\[PV1\],Patient Visit
+{\[ORC\],Order Common
+OBR,Observations Report ID
+{\[NTE\]},Laboratory Note or Comment
+{\[OBX\],Observation Segment
+{\[NTE\]},Laboratory Note or Comment
+},
+},
+},

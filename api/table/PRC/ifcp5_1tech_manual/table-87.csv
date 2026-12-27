@@ -1,0 +1,53 @@
+NAME,col_2,col_3,Menu Text,col_5,col_6,col_7,Type
+,,Entry Action / Exit Action / Lock / Routine,,,,,
+DESCR:,,Description,,,,,
+PRCSER,,,,Process a Request Menu,,,M
+ENTRY:,D INIT2^PRCS,,,,EXIT:,N/A,
+DESCR:,This menu provides options to process all request types.,,,,,,
+PRCSESCP,,,,Correct Sub-Control Point Amounts,,,R
+ROUTINE:,PRCSED1,,,,,,
+DESCR:,Allows user to edit/adjust the sub-control point dollar distribution for all except the “ceiling” transactions. The total sub-control point dollar distribution cannot exceed the original transaction amount.,,,,,,
+PRCSFACPT,,,,Audit Transaction List,,,R
+ROUTINE:,FACPT^PRCSP1E,,,,,,
+DESCR:,Produces the Audit Transaction List. The report displays transaction data for a Control Point up to a cutoff date specified by the user.,,,,,,
+PRCSFCRPT,,,,Funds Control Reports Menu,,,M
+ENTRY:,D INIT2^PRCS,,,,EXIT:,N/A,
+DESCR:,This menu offers access to Control Point Funds Control Reports.,,,,,,
+PRCSFMS,,,,FMS Transaction Data,,,R
+ROUTINE:,FMSRPT^PRCSREC1,,,,,,
+DESCR:,"Generates a report of FMS adjustments for a selected site, fiscal year, quarter, and control point.",,,,,,
+PRCSLTT,,,,Temporary Transaction Listing,,,R
+ROUTINE:,TEMPT^PRCSP1B,,,,,,
+DESCR:,"Produces the Temporary Transaction Listing, which shows all temporary transactions for a Control Point which are not yet obligated. Selection is by a range of dates requested.",,,,,,
+PRCSMDL,,,,Multiple Delivery Schedule List,,,R
+ROUTINE:,MDL^PRCSP1F,,,,,,
+DESCR:,"Produces the Multiple Delivery Schedule List, which shows Control Point Activity Transactions which have multiple delivery dates/points for the items requested.",,,,,,
+PRCSMGR,,,,Funds Control Menu,,,M
+DESCR:,This menu option contains options to be assigned to the CP Official,,,,,,
+PRCSOAR,,,,Outstanding Approved Requests Report,,,R
+ROUTINE:,PRCSOUT,,,,,,
+DESCR:,"Produces the Outstanding Approved Requests Report , which displays the outstanding approved requests for a selected control point.",,,,,,
+PRCSOTR,,,,PO with Associated Transactions,,,R
+ROUTINE:,OTR^PRCSP1,,,,,,
+DESCR:,Shows all the Purchase Orders/Obligations for a Control Point.,,,,,,
+PRCSPCCT,,,,Cost Center Totals,,,R
+ROUTINE:,CCT^PRCSP1C,,,,,,
+DESCR:,Shows transactions for a Control Point according to cost centers.,,,,,,
+PRCSPITEMH,,,,Item History,,,R
+ROUTINE:,ITEMH^PRCSP1A,,,,,,
+DESCR:,"Prints or displays the history of an item in the Item file, using the last five purchase orders on which the item appeared.",,,,,,
+PRCSPNR,,,,Sort Group Report,,,R
+ROUTINE:,PROJ^PRCSP1B,,,,,,
+DESCR:,"Produces the Sort Group Report , which lists transactions that have been posted against a Sort Group.",,,,,,
+PRCSPOS,,,,Purchase Order Status,,,R
+ROUTINE:,POS^PRCSP1B,,,,,,
+DESCR:,Displays the status of a purchase order and prints/displays full purchase order if requested by user.,,,,,,
+PRCSPPM,,,,PPM Status of Transactions Report,,,R
+ROUTINE:,PRCSP1A2,,,,,,
+DESCR:,"Produces the PPM Status of Transactions Report, which displays the PPM status codes for transactions for a control point.",,,,,,
+PRCSPRF,,,,Print/Display Request Form,,,R
+ROUTINE:,PRF^PRCSP1,,,,,,
+DESCR:,Prints or displays a 2237 or 1358 form.,,,,,,
+PRCSPRFT,,,,Print/Display Request Form (Section),,,R
+ROUTINE:,PRNT^PRCSP1,,,,,,
+DESCR:,Prints or displays a 2237 forms for users with Requestor level access.,,,,,,

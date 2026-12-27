@@ -1,0 +1,24 @@
+Elements,Attributes
+category,
+consultProcedure,
+dateTime,
+facilityCode,
+facilityName,
+interpretation,
+localId,
+orderName,
+orderUid,
+providerName,
+providerUid,
+provisionalDx,code
+,name
+,system
+reason,
+results **\***,localTitle
+,nationalTitle
+,uid
+service,
+statusName,
+typeName,
+uid,
+urgency,

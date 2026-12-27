@@ -1,0 +1,13 @@
+To,Press
+Scroll Up or Down One Line at a Time,<Arrow Up> and <Arrow Down>
+Scroll Right 22 columns,<Arrow Right>
+Scroll to Rightmost Edge,<PF1><Arrow Right>
+Scroll Left 22 Columns,<Arrow Left>
+Scroll to Leftmost Edge,<PF1><Arrow Left>
+Page Down,"<PF1><Arrow Down>, <Next Screen>, or <Page Down>"
+Page Up,"<PF1><Arrow Up>, <Prev Screen>, or <Page Up>"
+Go to Top,<PF1>T
+Go to Bottom,<PF1>B
+"Go to Specific Line, Screen, or Column","<PF1>G At prompt, enter a number, which you can precede with any of the following: S—Screen L—Line C—Column The cursor is re-positioned at the corresponding screen, line, or column. If you enter a number only, screen is assumed."
+Exit,<PF1>E or <PF1>Q or CTRL - E
+Print,<PF1><PF1>P

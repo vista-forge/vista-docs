@@ -1,0 +1,11 @@
+Routine Name,Routine Description
+KMPRBD01 KMPRBD02 KMPRBD03 KMPRBD04,"Routines that are called by the RUM Background Driver [KMPR BACKGROUND DRIVER] option. On a nightly basis, these routines: Take data from the ^KMPTMP(""KMPR"") temporary collection global and transfer it to the RESOURCE USAGE MONITOR (#8971.1) file. Purge the ^KMPTMP(""KMPR"") temporary collection global. Every Sunday night, these routines: Ensure that the RESOURCE USAGE MONITOR file (#8971.1) contains a maximum of 21 days of data. Compress weekly statistics from the data within the RESOURCE USAGE MONITOR file (#8971.1) and upload this information to the Capacity Planning National Database."
+KMPRENV,An environment check routine that determines whether Kernel patch XU*8.0*186 has been installed. The Resource Usage Monitor V. 2.0 software installation requires that Kernel patch XU*8.0*186 be installed first.
+KMPRP1,Routine called by the RUM Data for an Option option [KMPR PRINT OPTION DATA].
+KMPRP2,Routine called by the Print Hourly Occurrence Distribution option [KMPR PRINT HOURLY OCCURRENCE]
+KMPRPG01,Routine called by the RUM Data for All Nodes (Graph) option [KMPR GRAPH ALL NODES].
+KMPRPG02,Routine called by the RUM Data for Single Node (Graph) option [KMPR GRAPH HOURLY SINGLE NODE].
+KMPRPN03,Routine called by the Package Resource Usage option [KMPR PRINT NODE PERCENT].
+KMPRPOST,"A post-install routine that does the following: Deletes obsolete Resource Usage Monitor (RUM) data from the ^XTMP(""KMPR"") global. Checks and reschedules, if necessary, the RUM Background Driver [KMPR BACKGROUND DRIVER] task."
+KMPRSS,Routine has multiple entry points. One entry point displays the current status of the Resource Usage Monitor (RUM) collection routines. Another entry point informs the RUM collection routines to begin collecting system and VistA option workload data. Another entry point informs the RUM collection routines to stop collecting data.
+KMPRUTL KMPRUTL1 KMPRUTL2 KMPRUTL3,Generic utility routines that are called by varying Resource Usage Monitor (RUM) routines.

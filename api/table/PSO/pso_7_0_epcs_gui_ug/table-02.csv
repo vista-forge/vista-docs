@@ -1,0 +1,10 @@
+Term,Description
+Computerized Patient Record System (CPRS),Parameters are set up/maintained by the facility’s CPRS Coordinator/Clinical Application Coordinator (CAC).
+ePCS GUI,Software designed to provide a means to update the controlled substance schedules assigned to a prescriber.
+Graphical User Interface (GUI),A type of display format that enables users to initiate applications and execute commands by selecting pictorial representations (icons) via a mouse or a keyboard.
+Internal Entry Number (IEN),The number used to identify a record within a file. Every record has a unique internal entry number.
+Prescriber,The licensed individual prescribing medication to a patient.
+Security Key,Security Keys set a layer of protection on the range of computing capabilities available with a particular software application. The availability of options is based on the level of system access granted to each user.
+Suffix,A locally recognized three- to ten-character value assigned in conjunction with an institutional DEA Number. It allows the site to uniquely identify prescribers assigned the DEA Number for the facility.
+Verify Code,A secret password used along with the Access Code to provide secure user access to the VistA M Server. It is used by Kernel's Sign-on / Security system along with the Access code to validate the user's identity.
+VistA,"Veterans Health Information Systems and Technology Architecture (VistA) is the proprietary software developed for, and used by, the VHA to support its clinical and administrative functions at VA sites nationwide. It is comprised of both client- and server-based software. The client-based software is written in Java, Delphi Object Pascal, and other GUI-based languages; it runs on the Microsoft operating system. The server-based software is written in the M programming language and, via Kernel, runs on all major M implementations regardless of the vendor. It is comprised of integrated clinical, infrastructure, and financial/administrative software applications. This internally developed portfolio of applications is recognized as the most comprehensive integrated health information system in the United States."

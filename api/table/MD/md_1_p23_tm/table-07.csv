@@ -1,0 +1,12 @@
+Field Name,Field Number,Format,Description
+VALUE_TYPE,"704.101,.07",SET '0' FOR Unspecified; 1' FOR Temperature; 2' FOR Length; 3' FOR Volume; 4' FOR Rate; 5' FOR Time; 6' FOR Mass; 7' FOR Scale;,This field is to specify the VALUE TYPE this term represents. This data will be used for more reliable conversion utilities.
+ACTIVE,"704.101,.09",SET '0' FOR No; 1' FOR Yes;,This field is to indicate whether a term is ACTIVE or not. Only an ACTIVE term can be used in new clinical observations.
+DESCRIPTION,"704.101,.1",FREE TEXT (1- 250 CHAR),"This field is a full DESCRIPTION of this term. A sample DESCRIPTION could be: ""Peripherally Inserted Central Catheter Line""."
+HELP_TEXT,"704.101,.2",FREE TEXT (1- 250 CHAR),"This is the text that will display as help for the term, within the Clinical Flowsheets application. A sample HELP TEXT could be: ""Peripherally Ins Cen Cath Line""."
+BOOLEAN_VALU E_TRUE,"704.101,.31",FREE TEXT (1- 100 CHAR),"This field is the text that will display for Boolean DATA TYPE (field #.06) observations that are ""true"". A sample BOOLEAN VALUE TRUE could be ""TRUE""."
+BOOLEAN_VALU E_FALSE,"704.101,.32",.3;2 FREE TEXT (1-100 CHAR),"This field is the text that will display for Boolean DATA TYPE (field #.06) observations that are ""false"". A sample BOOLEAN VALUE FALSE could be ""FALSE""."
+MULTI_SELECT_ PICKLIST,"704.101,.33",SET '0' FOR No; 1' FOR Yes;,"This field determines if more than one value may be selected from a ""picklist"" for an observation."
+SCHEDULE,"704.101,.34",NUMBER,"This field is the minutes of interval per SCHEDULE. A sample SCHEDULE could be ""120""."
+SCHEDULE_TYPE,"704.101,.35",SET '0' FOR Continuous; 1' FOR PRN; 2' FOR Stat; 3' FOR One-Time;,This field is the type of schedule.
+VUID,"704.101,99.99",FREE TEXT (1-20 CHAR),This field is the VHA Unique IDentifier (VUID) for this term.
+ID,"704.102,.001",NUMBER,This is the ordinal position of this term-type entry.

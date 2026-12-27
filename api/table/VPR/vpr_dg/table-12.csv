@@ -1,0 +1,11 @@
+Elements,Attributes,Content
+category,code,HEALTH FACTORS (#9999999.64) ien
+,name,HEALTH FACTORS (#9999999.64) Category
+comment,value,string
+encounter,value,VISIT (#9000010) ien
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+id,value,V HEALTH FACTORS (#9000010.23) ien
+name,value,HEALTH FACTORS (#9999999.64) Factor
+recorded,value,VA FileMan **date.time**
+severity,value,"**MINIMAL**, **MODERATE**, or **HEAVY/SEVERE**"

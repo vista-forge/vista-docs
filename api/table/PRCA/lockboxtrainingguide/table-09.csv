@@ -1,0 +1,17 @@
+"Receipt Profile Aug 19, 1999 09:11:13 Page: 1",of,2
+Receipt #: LOCKBOXTST Type of Payment: CHECK/MO PAYMENT Deposit #: 111111 Receipt Status: OPEN FMS Document: NOTSENT FMS Doc Status: NOT ENTERED,,
+# Account Pay Date By Pay Amt Proc Amt,,
+"1 ONE,ARPATIENT A 08/19/99",DS 32.50,0.00
+Check #: PP-7 Date: 08/17/99,Bank #: 63/352,
+"2 ONE,ARPATIENT B 08/19/99",DS 25.00,0.00
+Check #: 1234 Date: 08/17/99,Bank #: 62/356,
+"3 ONE,ARPATIENT D 08/19/99",DS 14.00,0.00
+Check #: 1234 Date: 08/17/99,Bank #: 62/356,
+"4 ONE,ARPATIENT G 08/19/99",DS 15.00,0.00
+Check #: 1234 Date: 08/17/99,Bank #: 62/356,
+,5 [ suspense LOCKBOXTST0005 ] 08/20/99,DS 22.00
+,Check #: 1234 Date: 08/17/99 Bank #: 62/356,
+,"Comment: CAN'T ID PT-ONE,ARPATIENT Z-DOS 061599",
+,,
++ Transaction # 5 has been ADDED.,,
+NP New Payment AP Account Profile PR Process Receipt EP Edit Payment RR Reprint Receipt 21 (215 Report) CP Cancel Payment CU Customize EA Exit Action MP Move Payment ER Edit Receipt Select Action: Next Screen//,,

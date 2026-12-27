@@ -1,0 +1,16 @@
+**Field Number**,**Field Name**,**Description**
+.01,REJECT DATE,Date that a Cross-Servicing referral / update was rejected
+1,REJECT SOURCE,"Source of the reject (AITC, DMC, Treasury)"
+2,REJECT REASON1,Reject Reason 1
+3,REJECT REASON2,Reject Reason 2
+4,REJECT REASON3,Reject Reason 3
+5,REJECT REASON4,Reject Reason 4
+6,REJECT REASON5,Reject Reason 5
+7,REJECT REASON6,Reject Reason 6
+8,REJECT REASON7,Reject Reason 7
+9,REJECT REASON8,Reject Reason 8
+10,REJECT REASON9,Reject Reason 9
+11,RECORD TYPE,Record type of the reject
+12,RECORD ACTION CODE,Action code of reject
+13,REJECT BATCH ID,Batch ID \# of the reject
+14,REJECT MM MSG NO.,MailMan Message \# of the reject

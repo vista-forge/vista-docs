@@ -1,0 +1,33 @@
+Term,Definition
+AAC,Austin Automation Center
+LIM,Automated Data Processing Application Coordinator
+ADT,"Admissions, Discharge, Transfer"
+API,Application Program Interface
+ATC,Ancillary Testing Coordinator
+COTS,Commercial of the Shelf
+CPRS,Comments Section of the Computer Patient Record System
+DBS,Data Base Server
+E3R,Electronic Error and Enhancement Report
+EEI,Equipment Entity Identifier
+HCS,Health Care Systems
+HL7,Health Level Seven
+IDCU,Integrated Data Communications Utility
+KIDS,Kernel Installation & Distribution System
+LAN,Local Area Network
+LEDI,Laboratory Electronic Data Interchange
+MUMPS,Massachusetts General Hospital Utility Multi-Programming System
+NLFT,VA National Laboratory Test File
+NOIS,National Online Information System
+OI,Office of Information
+PIMS,Patient Information Management System
+PLMS,Pathology and Laboratory Medicine Service
+POC,Point of Care
+PTF,Patient Treatment File
+RPC Broker,Remote Procedure Call Broker
+TCP/IP,Transmission Control Protocol/Internet Protocol
+UI,Universal Interface
+VA,Department of Veterans Affairs (never use DVA)
+VAMC,Department of Veterans Affairs Medical Centers
+VAO,VA Office
+VISN,Veterans Integrated Service Network
+VistA,Veterans Health Information Systems and Architecture

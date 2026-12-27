@@ -1,0 +1,76 @@
+Template,Description
+IBACC WL IBACCBILL,List template for ACC Billing workgroup.
+IBACC WL IBACCBILL EE,List template for ACC Billing workgroup ACC Expanded Encounter display.
+IBACC WL IBACCFRT,List template for ACC Facility Revenue Technicians workgroup.
+IBACC WL IBACCFRT EE,List template for ACC Facility Revenue Technicians workgroup ACC Expanded Encounter display.
+IBACC WL IBACCIV,List template for ACC Insurance Verification workgroup.
+IBACC WL IBACCIV EE,List template for ACC Insurance Verification workgroup ACC Expanded Encounter display.
+IBACC WL IBACCPTF,List template for ACC Patient Treatment File workgroup.
+IBACC WL IBACCPTF EE,List template for ACC Patient Treatment File workgroup ACC Expanded Encounter display.
+IBACC WL IBACCRUR,List template for ACC Revenue Utilization Review workgroup.
+IBACC WL IBACCRUR EE,List template for ACC Revenue Utilization Review workgroup ACC Expanded Encounter display.
+IBACC WL IBACCRUR REVIEW,List template for ACC Claims RUR Review.
+IBACC WL IBACCRUR VE,List template for ACC View Encounter for RUR.
+IBACC WL PREV. ACTIVITY VIEWER,List template for the IBACC WL PREVIOUS ACT. REVIEW option.
+IBACC WL VE,List template for the ACC View Encounter action item.
+IBACC WL VE BILLING,List template for the Billing View Encounter.
+IBACC WL VS,List Template for the Service Connect/Special Authority.
+IBCE INSCO ID MAINT,"IB Provider ID Maintenance screen, sets default values for Secondary Provider IDs for CMS-1500 and UB-04 forms. Accessed through Insurance Company Editor."
+IBCE PRVPRV MAINT,Performing Provider IDs in the Insurance Company Editor.
+IBCE VIEW LOC PRINT,Protocol List Type. Generates the previously printed claims screen.
+IBCE VIEW PREV TRANS1,Previously transmitted claims list.
+IBCE VIEW PREV TRANS2,Previously transmitted claims list.
+IBCN INS CO SELECTED,Protocol List Type. Displays Insurance Companies selected by template IBCN INS CO SELECTOR. Allows users to deselect an Insurance Company.
+IBCN INS CO SELECTOR,Protocol List Type. Displays Insurance Companies using a variety of user selected filters. Allows user to select and deselect Insurance Companies. It allows filter criteria to be reset and for users to see a complete list of currently selected Insurance Companies.
+IBCN POLICY COMMENT SEARCH,Protocol List Type. Displays Patient Policy Comments for a specified patient and policy that contain a specified string. Allows user to scroll through all comments that contain the string using Next Comment and Previous Comment actions.
+IBCN POLICY COMMENT VIEW,Protocol List Type. Displays Patient Policy Comments for a specified patient and policy. Allows the user to search all comments for a specified string.
+IBCN RDV POL SELECTED,Protocol List Type. Displays list of selected policies and allows user to deselect policies. Used by the Remote Insurance Inquiry \[IBCN REMOTE INSURANCE QUERY\] option.
+IBCN RDV SELECTOR,Protocol List Type. Displays a list of policies from Remote sites. The user can select/deselect policies to be imported. Used by the Remote Insurance Inquiry \[IBCN REMOTE INSURANCE QUERY\] option.
+IBCN SUBSCRIBER SELECTED,Protocol List Type. Displays Subscribers selected by template IBCN SUBSCRIBER SELECTOR. Allows user to deselect a Subscriber.
+IBCN SUBSCRIBER SELECTOR,"Protocol List Type. Displays a list of Subscribers for a specified group plan using user defined filter. Allows user to select and deselect Subscribers, sort the listed Subscribers and see a complete list of currently selected Subscribers."
+IBCNB INSURANCE BUFFER LIST,Protocol List Type. Display screens and processing actions for the Insurance Buffer.
+IBCNB INSURANCE BUFFER PAYER,Protocol List Type. Displays the Payer Summary information for Eligibility Benefits.
+IBCNCH POL COMMENT EXPAND VIEW,Protocol List Type. Displays all the fields of the selected Patient Policy Subscriber comment.
+IBCNCH POLICY COMMENT EXPAND,Protocol List Type. Displays all the fields of the selected Patient Policy Subscriber comment. Allows the user to edit or delete the comment under specified conditions. New security key ‘IBCN PT POLICY COMNT DELETE’ provides supervisors additional delete capabilities regarding comments.
+IBCNCH POLICY COMMENT HISTORY,"Protocol List Type. Displays all the Patient Policy Comments for a specified patient and policy. Allows the user to add a new comment, expand a comment, search all comments for a specified string, edit a comment and delete a comment. New security key ‘IBCN PT POLICY COMNT DELETE’ provides supervisors additional delete capabilities regarding comments."
+IBCNE ELIGIBILITY/BENEFIT INFO,Protocol List Type. Generates the eIV Elig / Benefit Information screen.
+IBCNE MEDICARE COB DISPLAY,Protocol List Type. Generates list of Medicare patients with subsequent insurance.
+IBCNE MEDICARE COB LIST,Protocol List Type. Generates list of Medicare patients with subsequent insurance and enables patient selection.
+IBCNP PHARMACY ELIG,Protocol List Type. Used by IBCNP for Insurance Verification of Pharmacy policies. It is the main entry point for E1 Pharmacy Eligibility.
+IBCNS ADD/EDIT COVERAGE,Protocol List Type. Add / Edit Coverage
+IBCNS INSURANCE COMPANY,Insurance Company Editor
+IBCNS PLAN SELECTOR,Insurance Plan Lookup
+IBCNS PLAN SHOW SELECTED,Selected Insurance Plans
+IBCNSC INSURANCE CO ADDRESSES,Insurance Company Editor claims mailing addresses.
+IBCNSC PLAN VIEW SUBSCRIBERS,Protocol List Type. Generates a list of subscribers associated with a specific group plan.
+IBJP ADMIN CONTRACTOR COM,Protocol List Type. Generates the Commercial Alt Primary Payer ID Types screen.
+IBJP ADMIN CONTRACTOR MED,Protocol List Type. Generates the Medicare Alt Primary Payer ID Types screen.
+IBJP CLAIMS TRACKING,Protocol List Type. Generates the Claims Tracking Parameter screen.
+IBJP HCSR ADM INSCO,Protocol List Type. Generates the HCSR Insurance Exclusions screen.
+IBJP HCSR APPT INSCO,Protocol List Type. Generates the HCSR Insurance Exclusions screen.
+IBJP HCSR CLINICS,Protocol List Type. Generates the HCSR Clinics Inclusions screen.
+IBJP HCSR PARAMETERS,Protocol List Type. Generates the HCSR Parameters screen.
+IBJP HCSR WARDS,Protocol List Type. Generates the HCSR Wards Exclusions screen.
+IBJP IB NON-MCCF RATE TYPES,Protocol List Type. Allows user to define what a NON-MCCF RATE TYPE is in the IB Site Parameters.
+IBJP IB PAY-TO ASSOCIATIONS,"Protocol List Type. Displays Divisions associated with each Pay-to Provider; allows user to add, edit, and delete associations."
+IBJP IB PAY-TO PROVIDERS,"Protocol List Type. Displays list of Pay-to Providers defined under IB Site Parameters; allows user to add, edit, and delete Pay-to Providers; allows user to go to Pay-to Associations."
+IBJP IB REVENUE CODES,Protocol List Type. Generates the Excluded Revenue Codes screen.
+IBJP IB TRICARE PAY-TO ASSOCS,"Protocol List Type. Displays Divisions associated with each TRICARE-specific Pay-to Provider; allows user to add, edit, and delete associations."
+IBJP IB TRICARE PAY-TO PROVS,"Protocol List Type. Displays list of TRICARE-specific Pay-to Providers defined under IB Site Parameters; allows user to add, edit, delete TRICARE-specific Pay-to Providers; allows user to go to TRICARE-specific Pay-to Associations."
+IBJP IIV SITE PARAMETERS,Protocol List Type. Displays the IV Site Parameters.
+IBJPS CMN CPTS,Protocol List Type. Displays a list of CPT codes / descriptions under “IB Site Parameters” for which the user should be prompted for Certificate of Medical Necessity (CMN) info and allows user to add additional CPTs.
+IBJT 835 EEOB PRINT,"Protocol List Type. Generates the TPJI ERA /835 Print EEOB Information Screen, which displays detailed EEOB data."
+IBJT ACTIVE LIST,Third Party Joint inquiry – active bills
+IBJT ADDITIONAL 835 DATA,"Protocol List Type. Generates the TPJI ERA / 835 Additional Information Screen, which display additional payer and contact information in the 835 transaction."
+IBJT ERA 835 INFORMATION,"Protocol List Type. Generates the TPJI ERA/835 Information Screen, which display Electronic Remittance Advice / 835 information."
+IBJT INACTIVE LIST,Third Party Joint inquiry – inactive bills
+IBRFI 277 DETAIL WL,Protocol List Type. Generates the RFAI Message Detail screen.
+IBRFI 277 WL,Protocol List Type. Displays the RFAI Management Worklist.
+IBRFI COMMENTS,Protocol List Type. Displays the RFAI Claim Comment History.
+IBT CLAIMS TRACKING EDITOR,Protocol List Type. Generates the Claims Tracking Editor screen.
+IBT COMMUNICATIONS EDITOR,Protocol List Type. Generates the Insurance Reviews / Contacts screen.
+IBT HCSR ENTRY,Protocol List Type. Generates the HCSR Expanded Entry screen.
+IBT HCSR RESPONSE VIEW,Display List Type. Generates the HCSR Response View screen.
+IBT HCSR RESPONSE WORKLIST,Protocol List Type. Generates the HCSR Response Worklist screen.
+IBT HCSR SEND 278 SHORT,Protocol List Type. Generates the HCSR 278 Send screen.
+IBT HCSR WORKLIST,Protocol List Type. Generates the HCSR Worklist screen.

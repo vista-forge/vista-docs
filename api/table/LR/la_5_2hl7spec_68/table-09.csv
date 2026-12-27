@@ -1,0 +1,20 @@
+Seq,Len,DT,Usage,VA R/O/C,RP/#,TBL#,Element Name
+1,4,SI,O,R,,,Set Id – OBX
+2,3,ID,C,C,,0125,Value Type
+3,250,CWE,R,R,,,Observation Identifier
+4,20,ST,C,C,,,Observation Sub-ID
+5,65536,,O,C,,,Observation Value
+6,250,CE,O,C,,,Units
+7,60,ST,O,R,,,Reference Ranges
+8,5,IS,O,C,,0078,Abnormal Flags
+11,1,ID,R,R,,0085,Observ Result Status
+13,20,ST,0,C,,,User Defined Access Checks
+14,26,TS,O,R,,,Date/Time Of The Observation
+15,250,CE,O,R,,,Producer’s ID
+16,250,XCN,O,R,,,Responsible Observer
+17,250,CE,O,C,,,Observation Method
+18,22,EI,O,C,,,Equipment Instant Identifier
+19,26,TS,O,C,,,Date/Time Of Analysis
+23,567,XON,O,C,,,Performing Organization Name
+24,631,XAD,O,C,,,Performing Organization Address
+25,3002,XCN,O,C,,,Performing Organization Medical Director

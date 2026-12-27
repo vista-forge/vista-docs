@@ -1,0 +1,84 @@
+Elements,Attributes,col_3,Content
+currentProvider,code,,NEW PERSON (#200) ien
+,name,,NEW PERSON (#200) Name
+,officePhone,,NEW PERSON (#200) Office Phone
+,analogPager,,NEW PERSON (#200) Voice Pager
+,fax,,NEW PERSON (#200) Fax Number
+,email,,NEW PERSON (#200) Email Address
+,taxonomyCode,,PERSON CLASS (#8932.1) X12 Code
+,providerType,,PERSON CLASS (#8932.1) Provider Type
+,classification,,PERSON CLASS (#8932.1) Classification
+,specialization,,PERSON CLASS (#8932.1) Area of Specialization
+,service,,NEW PERSON (#200) Service/Section
+daysSupply,value,,number
+dose **\***,dose,,string
+,units,,string
+,unitsPerDose,,number
+,noun,,string
+,route,,MEDICATION ROUTES (#51.2) Abbreviation
+,schedule,,ADMINISTRATION SCHEDULE (#51.1) Name
+,duration,,string
+,conjunction,,"**A**, **T**, or **E**"
+,doseStart,,VA FileMan **date.time**
+,doseStop,,VA FileMan **date.time**
+expires,value,,VA FileMan date
+facility,code,,INSTITUTION (#4) Station Number
+,name,,INSTITUTION (#4) Name
+fill **\***,fillDate,,VA FileMan date
+,fillRouting,,"**W**, **M**, or **C**"
+,releaseDate,,VA FileMan date
+,fillQuantity,,number
+,fillDaysSupply,,number
+,partial,,boolean (**1** or **0**)
+fillCost,value,,number
+fillsAllowed,value,,number
+fillsRemaining,value,,number
+form,value,,DOSAGE FORM (#50.606) Name
+id,value,,ORDER (#100) ien
+indication,value,,string
+lastFilled,value,,VA FileMan **date.time**
+location,code,,HOSPITAL LOCATION (#44) ien
+,name,,HOSPITAL LOCATION (#44) Name
+medID,value,,"PENDING OUTPATIENT ORDERS (#52.41) ien\_“P;O”, or PRESCRIPTION (#52) file ien\_“R;O”"
+name,value,,"PHARMACY ORDERABLE ITEM (#50.7) Name, Form"
+ordered,value,,VA FileMan **date.time**
+orderID,value,,ORDER (#100) ien
+orderingProvider,code,,NEW PERSON (#200) ien
+,name,,NEW PERSON (#200) Name
+,officePhone,,NEW PERSON (#200) Office Phone
+,analogPager,,NEW PERSON (#200) Voice Pager
+,fax,,NEW PERSON (#200) Fax Number
+,email,,NEW PERSON (#200) Email Address
+,taxonomyCode,,PERSON CLASS (#8932.1) X12 Code
+,providerType,,PERSON CLASS (#8932.1) Provider Type
+,classification,,PERSON CLASS (#8932.1) Classification
+,specialization,,PERSON CLASS (#8932.1) Area of Specialization
+,service,,NEW PERSON (#200) Service/Section
+parked,value,,boolean (**1** or **0**)
+pharmacist,code,,NEW PERSON (#200) ien
+,name,,NEW PERSON (#200) Name
+prescription,value,,string
+product **\***,code,,DRUG (#50) ien
+,name,,DRUG (#50) Generic Name
+,role,,D
+,concentration,,string
+,class,code,VA DRUG CLASS (#50.605) Code
+,,name,VA DRUG CLASS (#50.605) Classification
+,,vuid,VA DRUG CLASS (#50.605) VUID
+,vaGeneric,code,VA GENERIC (#50.6) ien
+,,name,VA GENERIC (#50.6) Name
+,,vuid,VA GENERIC (#50.6) VUID
+,vaProduct,code,VA PRODUCT (#50.68) ien
+,,name,VA PRODUCT (#50.68) Name
+,,vuid,VA PRODUCT (#50.68) VUID
+ptInstructions,value,,string
+quantity,value,,number
+routing,value,,"**W**, **M**, or **C**"
+sig,value,,string
+start,value,,VA FileMan **date.time**
+status,value,,"**active**, **hold**, **historical**, or **not active**"
+stop,value,,VA FileMan **date.time**
+supply,value,,boolean (**1** or **0**)
+type,value,,Prescription
+vaStatus,value,,ORDER STATUS (#100.01) Name
+vaType,value,,**O**

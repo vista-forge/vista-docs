@@ -1,0 +1,26 @@
+\#,Field Name,Value,Value Status,Description
+1,Segment ID,LIN,HC,Segment identifier
+2,Segment ID,DCL,HC,Segment identifier
+3,Station,3A,VAR,Station
+4,User ID,6A,VAR,User identification
+5,Line No,3A,VAR,001-999
+6,ERR Code 1,5A,VAR,First error code
+7,ERR Message 1,30A,VAR,First error message
+8,ERR Code 2,5A,VAR,Second error code
+9,ERR Message 2,30A,VAR,Second error message
+10,ERR Code 3,5A,VAR,
+11,ERR Message 3,30A,VAR,
+12,ERR Code 4,5A,VAR,
+13,ERR Message 4,30A,VAR,
+14,ERR Code 5,5A,VAR,
+15,ERR Message 5,30A,VAR,
+16,ERR Code 6,5A,VAR,
+17,ERR Message 6,30A,VAR,
+18,ERR Code 7,5A,VAR,
+19,ERR Message 7,30A,VAR,
+20,ERR Code 8,5A,VAR,
+21,ERR Message 8,30A,VAR,
+22,ERR Code 9,5A,VAR,
+23,ERR Message 9,30A,VAR,
+24,ERR Code 10,5A,VAR,
+25,ERR Message 10,30A,VAR,

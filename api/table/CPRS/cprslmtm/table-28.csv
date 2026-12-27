@@ -1,0 +1,37 @@
+Field Number,Field Name,Description
+.01,Patient,This is a pointer to the patient file
+.1,Activity,This multiple contains a log of actions taken on this event that are relevant to the release or discontinuance of orders.
+100.25.01,Date/Time of Activity,This is the actual date and time that activity occurred.
+100.25.2,Type of Event Activity,"This field is a code indicating the type of activity that occurred. This may be new, edited, re-entered, manually released, deleted, or cancelled An event may also be ""lapsed"" if it stays unprocessed beyond the time frame defined by the ""Lapse in #Days"" field of the OE/RR RELEASE EVENTS file #100.5 for this event."
+100.25.3,User,This field is the user who entered or modified the activity.
+100.25.4,Event Type,"This field is the type of event that was processed. This could be an admission, discharge, transfer, out of O.R., or specialty change event."
+100.25.5,MAS Movement Type,"This field is the MAS Movement Type of the activity that was processed, if it was a MAS patient movement."
+100.25.6,Treating Specialty,"This field is the treating specialty associated with this activity, if it is a MAS patient movement."
+100.25.7,Ward Location,"This field is the ward location associated with this activity, if it is a MAS patient movement."
+.2,Event,"This field is a pointer to the OE/RR RELEASE EVENTS file, which defines the conditions under which delayed orders are to be released for this patient event, if delayed orders are related to this event."
+.3,Admission,"This field is a pointer to the Admission movement for which this event is valid. If the patient is an inpatient when delayed orders are written, this field will be the current admission. Otherwise, the admission movement will be recorded when the patient is admitted and the orders are released. If the patient is discharged without this event occurring, it will be retired and any orders still delayed will be lapsed."
+.4,Order,This field is a pointer to the doctor's order requesting that this event occur for this patient when delayed orders are written.
+.5,Created On,This field is the timestamp of when this event was entered into the file for this patient.
+.6,Created By,This field is a pointer to the user who entered this event into the file for this patient.
+.11,Event Date/Time,"This field is the date and time that this event occurred for this patient; if the event is a MAS movement, this time will be the DATE/TIME from the MAS movement file."
+.12,Patient Movement,This field is a pointer to the MAS Patient Movement that satisfied this event for this patient; any changes to this movement that alter the conditions of the event will be tracked in the activity log.
+.13,Auto-DC Rule,This field is the Auto-DC Rule from file #100.6 that was used to automatically discontinue active orders when this event occurred. Those orders that were dc'd are listed in the Discontinued Orders multiple of this file.
+.14,Surgery,This field is a pointer to the Surgery case that satisfied this event for this patient when the TIME PAT IN OR field was entered; any changes to this field will be tracked in the Activity log.
+.20,Released Orders,This multiple field contains the orders that were released based on the release event defined in the OE/RR RELEASE EVENTS file #100.5 when this event occurred.
+100.26.01,Released Orders,This field is a pointer to the Orders file #100 of an order that was released as a result of the event occurring.
+.30,Discontinued Orders,This multiple contains the orders that were automatically discontinued based on the rules defined in the OE/RR AUTO-DC RULES file #100.6 when this event occurred.
+100.27.01,Discontinued Orders,This field is the number of the order in the Orders file #100.
+"100.62, 3",To all Locations,"This is a hospital location that will cause this rule to be applied; if no specialty change occurs with the transfer, then the patient must be moving to this location from the FROM LOCATION for active orders to be discontinued."
+"100.62, 4",To Location,"If you did not set the TO ALL LOCATIONS field to YES then you must specify the location the patient is moving TO that will match with the selection made for the FROM location (either all or individual). This is a hospital location that will cause this rule to be applied; if no specialty change occurs with the transfer, then the patient must be moving to this location from"
+60,Included Divisions,"These are the divisions that will cause this rule to be processed, if the FROM division matches the patient's transfer."
+"100.66,.01",From Division,"This is a division that will cause this rule to be applied; if no specialty change occurs with the transfer, then the patient must be moving from this division for active orders to be discontinued."
+70,Included Packages,These are the packages whose orders are to be automatically discontinued when this rule is processed.
+"100.67,.01",Type of Orders to DC,This is a package whose active orders are to be automatically discontinued when the conditions of this rule are satisfied.
+80,EXCLUDED ORDERABLE ITEMS,"These are the orderable items that are NOT to be automatically discontinued when this rule is processed, even if an order for it belongs to a package in the INCLUDED PACKAGES multiple."
+"100.68, .01",EXCEPT FOR ORDERABLE ITEM,"This is an orderable item that will be exempt from any automatic discontinuing of orders normally triggered by this rule; if an active order for this item is encountered while processing this rule, it will be skipped and not discontinued."
+81,Edit History,
+"100.681,.01",Edit History,Tracks the entering and editing of rules.
+"100.681,1",WHO ENTERED/EDITED,Name of person who added or edited this rule
+"100.681,2",Action,What action was taken on the rule?
+100,Excluded Display Group,
+"100.65, .01",Except Orders in Display Group,Any order related to the display group entered in the excluded display group multiple will be exempt from any auto-discontinuing normally triggered by this rule.

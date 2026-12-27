@@ -1,0 +1,10 @@
+Term or Acronym,Description
+D,
+DAA,See Direct Acting Antiviral
+Database Integration Agreement (DBIA),"M code is not “compiled and linked,” so any code is open to anyone to call. The same is true for the data. This permits an incredible level of integration between applications, but it is “too open” for some software architects' liking. The VA has instituted Database Integration Agreements to enforce external policies and procedures to avoid unwanted dependencies."
+Data Dictionary,"A data structure that stores meta-data, i.e. data about data. The term “data dictionary” has several uses; most generally it is thought of as a set of data descriptions that can be shared by several applications. In practical terms, it usually means a table in a database that stores the names, field types, length, and other characteristics of the fields in the database tables."
+DBIA,See Database Integration Agreement
+Delphi,"Borland® Delphi® is a software development package that allows creation of applications which allow manipulation of live data from a database. Among other things, Delphi is an object-oriented, visual programming environment used to develop 32-bit applications for deployment in the Windows environment. This is the software that was used to produce the Query Tool application. See also http://www.embarcadero.com/products/delphi."
+DFN,File Number—the local/facility patient record number (patient file internal entry number)
+Direct Acting Antiviral (DAA),A medication that interacts directly with viral proteins to inhibit viral replication.
+BACK,to Glossary Contents

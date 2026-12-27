@@ -1,0 +1,3 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,TBL,Description
+Set ID = 2,1,1,ST,R,N,,Set id for the segment.
+Refill Instructions Text,2,100,FT,R,,,"This is the standard free text refill instructions that will print for all refillable prescriptions in the patch. For backwards compatibility, this segment will always be present. If no data for the segment, the segment will be formatted with at least three spaces."

@@ -1,0 +1,12 @@
+Code,Description
+202,The input parameter is missing or invalid.
+301,The passed flag(s) are unknown or inconsistent.
+348,The passed value points to a file that does not exist or lacks a Header Node.
+401,File \# does not exist.
+403,File \# lacks a Header Node.
+404,The Header node of the file lacks a file number.
+501,File \# does not contain a field.
+510,The data type cannot be determined.
+537,Corrupted pointer definition.
+603,Entry lacks the required Field \#.
+648,The value points to a file that does not exist or lacks a Header Node.

@@ -1,0 +1,16 @@
+Image File Type,Image Content,Default Object Type,Convertible to PDF format,Routed to DICOM Gateway,Notes
+756,Historical,XRAY,N,Y,756 converted to .TGA
+ABS,Abstract file,Still Image,Y,,This file type cannot be disclosed. It is a derivative file.
+ASC,Text file Image extension,Text,Y,,
+AVI,Motion Video,Motion Video,N,,
+BIG,Xray big file 2000k,XRAY,Y,Y,
+BMP,Bit map file,Still Image,Y,,
+BW,Black and White,BWMED,Y,Y,
+DCM,DICOM,DICOM Image,N,Y,
+DOC,Word Document,MS Word,N,,
+HTM,Web HTML Document,HTML,N,,
+JPG,Full Color JPEG,Still Image,Y,,
+MPG,Motion Video MPEG,Motion Video,N,,
+PAC,XRAY image from PACS,XRAY,Y,Y,
+PDF,Adobe PDF,Adobe Document,Y,,
+RTF,Rich Text Document,Rich Text,N,,

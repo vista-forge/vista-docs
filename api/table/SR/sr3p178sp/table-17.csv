@@ -1,0 +1,18 @@
+col_1,col_2,col_3
+**Data**,**Segment/Sequence \#**,**V*IST*A Mapping**
+**Observation Results:**,,
+Surgery Case Number,OBR-3,"SURGERY file (#130), IEN"
+Operating Room,OBX-5,Surgery field: OPERATING ROOM (#.02)
+Start Time of Surgical Procedure,OBR-7,Surgery field: TIME OPERATION BEGAN (#.22)
+Completion Time of All Operative Procedures for Case,OBR-8,Surgery field: TIME OPERATION ENDS (#.23)
+Number of Minutes Necessary to Prepare Operating Room,OBX-5 and 6,Surgery field: OR SET­UP TIME (#.44)
+Time Patient Arrived in Holding Area,OBX-5,Surgery field: TIME PAT IN HOLD AREA (#.203)
+Time Nurse Presents,OBX-5,Surgery field: NURSE PRESENT TIME (#.202)
+Time Patient Transported into the Operation Room,OBX-5,Surgery field: TIME PAT IN OR (#.205)
+Time Anesthetist Declares Patient Ready for Start of Procedure,OBX-5,Surgery field: INDUCTION COMPLETE (#.215)
+Anesthesiology Staff Supervisor,OBX-5,Surgery field: ANESTHESIOLOGIST SUPVR (#.34)
+Anesthesiologist Supervise code,OBX-5,Surgery field: ANES SUPERVISE CODE (#.345)
+Principal Anesthesiologist,OBX-5,Surgery field: PRINC ANESTHETIST (#.31)
+Assistant to the Principal Anesthetist,OBX-5,Surgery field: ASST ANESTHETIST (#.33)
+Anesthetist Relieving the Principal Anesthetist,OBX-5,Surgery field: RELIEF ANESTHETIST (#.32)
+Time Anesthetist Available to Service Patient,OBX-5,Surgery field: ANES AVAIL TIME (#.204)

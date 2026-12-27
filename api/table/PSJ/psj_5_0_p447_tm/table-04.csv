@@ -1,0 +1,133 @@
+**Option Name**,**Menu Text**
+PSJ AC SET-UP,AUto-Discontinue Set-Up
+PSJ CD,Clinic Definition
+PSJ CHECK DRUG INTERACTION,Check Drug Interaction
+PSJ ECO,Edit Clinic Med Orders Start Date/Time
+PSJ EXP,INpatient Stop Order Notices
+PSJ EXTP,Patient Profile (Extended)
+PSJ IWP EDIT,Inpatient Ward Parameters Edit
+PSJ MDWS,Medications Due Worksheet
+PSJ OAOPT,Order Action on Patient Transfer
+PSJ OE,Inpatient Order Entry
+PSJ PADE SETUP,PADE SYSTEM SETUP
+PSJ PADE INVENTORY SYSTEM,PADE INVENTORY SYSTEM SETUP
+PSJ PADE SEND AREA SETUP,PADE SEND AREA SETUP
+PSJ PADE MAIN MENU,PADE Main Menu
+PSJ PADE SURGERY TASK,PADE Surgery Task
+PSJ PADE SEND SURGERY CASES,PADE Send Surgery Cases
+PSJ PADE INVENTORY MENU,PADE Inventory Setup
+PSJ PADE DEVICE SETUP,PADE Dispensing Device Setup
+PSJ PADE SEND ORDERS,PADE Send Patient Orders
+PSJ PADE INVENTORY REPORT,PADE On-Hand Amounts
+PSJ PADE DIVISION SETUP,PADE System Division Setup
+PSJ PADE TRANSACTION REPORT,PADE Transaction Report
+PSJ PADE REPORTS MENU,PADE Reports
+PSJ PADE APPOINTMENT TASK,PADE Appointment Task
+PSJ PARAM EDIT MENU,PARameters Edit Menu
+PSJ PDV,Patients on Specific Drug(s)
+PSJ PR,Inpatient Profile
+PSJ SEUP,Inpatient User Parameters Edit
+PSJ SYS EDIT,Systems Parameters Edit
+PSJ UD ALIGN LABEL,Align Unit Dose Labels
+PSJ UEUP,Edit Inpatient User Parameters
+PSJI 200,Correct Changed Names in IV Orders
+PSJI ACTIVE,Active Order List (IV)
+PSJI ALIGNMENT,Align Labels (IV)
+PSJI AMIS,AMIS (IV)
+PSJI AOR,ACtive Order Report by Ward/Drug (IV)
+PSJI BACKGROUND JOB,Compile IV Costs in Background
+PSJI CHANGE,Change to Another IV Room (IV)
+PSJI COMPILE STATS,COmpile IV Statistics (IV)
+PSJI COMPLETE,COmplete Orders (IV)
+PSJI CONTROL CODES,Test Control Codes (IV)
+PSJI DELETE ORDER,Delete Orders (IV)
+PSJI DEVICE,Change Report/Label Devices (IV)
+PSJI DRUG COST REPORT,Drug Cost Report (132 COLUMNS) (IV)
+PSJI DRUG FORM,IV Drug Formulary Report (IV)
+PSJI DRUG INQUIRY,Drug Inquiry (IV)
+PSJI INDIVIDUAL SUSPENSE,Individual Order Suspension (IV)
+PSJI LBLI,Individual Labels (IV)
+PSJI LBLMENU,Label Menu (IV)
+PSJI LBLR,Reprint Scheduled Labels (IV)
+PSJI LBLS,Scheduled Labels (IV)
+PSJI MAN,Manufacturing List (IV)
+PSJI MANAGEMENT REPORTS,Management Reports (IV)
+PSJI MGR,IV Menu
+PSJI ORDER,Order Entry (IV)
+PSJI PATIENT COST,Patient Cost Report (132 COLUMNS) (IV)
+PSJI PROFILE,Profile (IV)
+PSJI PROFILE REPORT,Patient Profile Report (IV)
+PSJI PROVIDER REPORT,PRovider Drug Cost Report (132 COLUMNS) (IV)
+PSJI PURGE,PUrge Data (IV)
+PSJI PURGE ORDERS,Purge Expired Orders (IV)
+PSJI RECOMPILE,Recompile Stats File (IV)
+PSJI REPORTS,REPorts (IV)
+PSJI RETURN BY BARCODE ID,Barcode ID – Return and Destroy (IV)
+PSJI RETURNS,RETurns and Destroyed Entry (IV)
+PSJI RNL,Renewal List (IV)
+PSJI SITE PARAMETERS,SIte Parameters (IV)
+PSJI SUPERVISOR,SUPervisor's Menu (IV)
+PSJI SUSLBDEL,Delete Labels from Suspense (IV)
+PSJI SUSLBLS,Labels from Suspense (IV)
+PSJI SUSLIST,Suspense List (IV)
+PSJI SUSMAN,Manufacturing Record for Suspense (IV)
+PSJI SUSMENU,SUSpense Functions (IV)
+PSJI SUSREP,Reprint Labels from Suspense (IV)
+PSJI UP,Update Daily Ward List (IV)
+PSJI USR1,IV Menu
+PSJI USR2,IV Menu
+PSJI WARD,Ward List (IV)
+PSJI WARD/DRUG USAGE REPORT,Ward/Drug Usage Report (132 COLUMNS) (IV)
+"<span id=""PSJL_Manager2"" class=""anchor""></span>PSJL MANAGER",Clozapine Inpatient Medications Manager
+PSJU 14D MAR,14 Day MAR
+PSJU 24H MAR,24 Hour MAR
+PSJU 7D MAR,7 Day MAR
+PSJU AL,Align Labels (Unit Dose)
+PSJU AMIS,AMIS (Cost per Ward)
+PSJU AP-1,Action Profile \#1
+PSJU AP-2,Action Profile \#2
+PSJU AT,Administering Teams
+PSJU BRJ,Unit Dose Clean-Up
+PSJU CA,Discontinue All of a Patient's Orders
+PSJU CPDD,Edit Patient's Default Stop Date
+PSJU DCT,Drug (Cost and/or Amount)
+PSJU DOSAGE REPORT,Free-text Dosage Report
+PSJU DS,AUthorized Absence/Discharge Summary
+PSJU ECG,Clinic Groups
+PSJU EPPD,Pharmacy Patient Data Edit
+PSJU EUD,EXtra Units Dispensed
+PSJU EUDD,Extra Units Dispensed Report
+PSJU EWG,Ward Groups
+PSJU FILE,Supervisor's Menu
+PSJU HOLD ALL,Hold All of a Patient's Orders
+PSJU INQ DRUG,Dispense Drug Look-Up
+PSJU INQ STD SCHD,Standard Schedules
+PSJU INQMGR,INQuiries Menu
+PSJU LABEL,Label Print/Reprint
+PSJU MAR,Medication Administration Record
+PSJU MGR,Unit Dose Medications
+PSJU MNGMT REPORTS,MANagement Reports Menu
+PSJU NE,Order Entry
+PSJU NSS REPORT,Non-Standard Schedule Report
+PSJU OSE,Order Set Enter/Edit
+,
+PSJU PL,Pick List
+PSJU PL MENU,PIck List Menu
+PSJU PLAPS,PIck List Auto Purge Set/Reset
+PSJU PLATCS,Send Pick List to ATC
+PSJU PLDEL,Delete a Pick List
+PSJU PLDP,ENter Units Dispensed
+PSJU PLMGR,PIck List Menu
+PSJU PLPRG,PUrge Pick Lists
+PSJU PLRP,Reprint Pick List
+PSJU PLUP,Update Pick List
+PSJU PO PURGE,PATient Order Purge
+PSJU PR,PAtient Profile (Unit Dose)
+PSJU PRVR,PRovider (Cost per)
+PSJU REPORTS,Reports Menu
+PSJU RET,Report Returns
+PSJU SCT,Service (Total Cost per)
+PSJU NSS SEARCH,Non-Standard Schedule Search
+PSJU SYSTEM,Unit Dose System
+PSJU TCTD,Total Cost to Date (Current Patients)
+PSJU VBW,Non-Verified/Pending Orders

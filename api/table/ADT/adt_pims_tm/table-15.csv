@@ -1,0 +1,13 @@
+ID,Field Name,Data Type,Format or Valid Values,Description,Examples of Returned Data
+1,APPOINTMENT DATE/TIME,DATE/TIME,YYYMMDD@HHMM,The scheduled Appointment date/time.,3021215@113 3021201@0815
+2,CLINIC ID and NAME,POINTER and TEXT,ID^name,Clinic ID and name.,150^CARDIOLOGY 32^TOM’S CLINIC
+3,APPOINTMENT STATUS,ALPHA,N—No-Show C—Cancelled R—Scheduled / Kept NT—No Action Taken,The status of the appointment: N for no-show appointment. C for cancelled appointment (cancelled for ANY reason). NT for no action taken. R for a future appointment or a past kept appointment.,N C R NT
+4,PATIENT ID and NAME,POINTER and TEXT,ID^name,Patient ID and name.,"34877^DGPATIENT,ONE 455^DGPATIENT,TWO"
+5,LENGTH OF APPOINTMENT,NUMERIC,NNN,"The scheduled length of appointment, in minutes.",20 60
+6,COMMENTS,TEXT,free text,Any comments associated with the appointment.,PATIENT NEEDS WHEELCHAIR
+7,OVERBOOK,TEXT,Y or N,“Y” if appointment is an overbook else “N”.,Y N
+8,ELIGIBILITY OF VISIT ID and NAME,POINTER and TEXT,ID^name,Eligibility code and name associated with the appointment.,2^AID & ATTENDANCE 7^ALLIED VETERAN 13^COLLATERAL OF VET.
+9,CHECK-IN DATE/TIME,DATE/TIME,YYYMMDD@HHMM,Date/Time the patient checked in for the appointment.,3021215@113
+10,APPOINTMENT TYPE ID and NAME,POINTER and TEXT,ID^name,Type of appointment ID and name.,1^COMPENSATION & PENSION 3^ORGAN DONORS 7^COLLATERAL OF VET.
+11,CHECK-OUT DATE/TIME,DATE/TIME,YYYMMDD@HHMM,Date/Time the patient checked out of the appointment.,3021215@113
+12,PATIENT STATUS,TEXT,I O NULL,"For future, scheduled appointments, the current status of the patient. For past, kept appointments, the status at the time of the appointment. For cancelled and no-show appointments, this is NULL.",I O “”

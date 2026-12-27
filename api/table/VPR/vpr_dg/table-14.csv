@@ -1,0 +1,16 @@
+Elements,Attributes,Content
+approvedBy,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+assigned,value,FileMan **date.time**
+category,value,**I** (**NATIONAL**) or **II** (**LOCAL**)
+content,,word-processing text
+document,code,TIU DOCUMENT (#8925) ien
+,name,TIU DOCUMENT DEFINITION (#8925.1) Name
+id,value,DFN~PRF variable pointer string
+name,value,PRF NATIONAL FLAG (#26.15) or PRF LOCAL FLAG (#26.11) Name
+origSite,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+ownSite,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+reviewDue,value,VA FileMan date
+type,value,PRF TYPE (#26.16) Name

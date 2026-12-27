@@ -1,0 +1,26 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+processing ID,1,ID,3,R,,1,1,0103,,,T,
+Implementation Note:,,,,,,,,,,,,
+"HC requires that this field be set to ""P"" when HL7 message is sent to a VistA production site. They also look for ""T"" when running at a test site.",,,,,,,,,,,,
+HL7 Definition:,,,,,,,,,,,,
+"T=Training, P=Production",,,,,,,,,,,,
+processing mode,2,ID,3,NS,,0,0,0207,,,,
+Version ID,12,VID,10,R,False,1,1,0104,,,,2.16.9.12
+HL7 Definition:,,,,,,,,,,,,
+HL7 2.4,,,,,,,,,,,,
+version ID,1,ID,3,R,,1,1,0104,,,2.4,
+internationalization code,2,CE,0,NS,,0,0,,,,,
+international version ID,3,CE,0,NS,,0,0,,,,,
+Sequence Number,13,NM,15,NS,False,0,0,,,,,2.16.9.13
+Continuation Pointer,14,ST,180,NS,False,0,0,,,,,2.16.9.14
+Accept Acknowledgment Type,15,ID,2,R,False,1,1,0155,,,AL,2.16.9.15
+HL7 Definition:,,,,,,,,,,,,
+Identifies the conditions under which commit acknowledgments are required to,,,,,,,,,,,,
+"be returned in response to this message. Should be set to AL=""always"".",,,,,,,,,,,,
+Application Acknowledgment Type,16,ID,2,R,False,1,1,0155,,,AL,2.16.9.16
+HL7 Definition:,,,,,,,,,,,,
+Identifies the conditions under which application acknowledgments are required,,,,,,,,,,,,
+"to be returned in response to this   message. Should be set to AL = ""always""",,,,,,,,,,,,
+Country Code,17,ID,3,NS,False,0,0,0399,,,,2.16.9.17
+Character Set,18,ID,16,NS,False,0,0,0211,,,,2.16.9.18

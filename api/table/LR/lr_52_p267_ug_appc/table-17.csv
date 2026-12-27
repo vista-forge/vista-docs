@@ -1,0 +1,10 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+18,The following is displayed: XMATCH RESULT: C COMPATIBLE Select CROSSMATCH COMMENT: <CR>,Enter “C” at the prompt and <CR> at the COMMENT prompt.,,
+19,"The following is displayed: DATE/TIME UNIT ASSIGNED: JAN 18,2001@11:56//<CR> Note: displayed date will be current.",Select <CR> at the prompt.,,
+20,The following is displayed: Do you want to print caution tag labels ? YES//<CR>,Select <CR> at the prompt.,,
+21,The following is displayed: PRINT XMATCH LABELS (There are 4 labels to print) Add labels for emergency transfusion ? NO//<CR>,Select <CR> at the prompt.,,
+22,The following is displayed: Do you want to delete the list of labels ? NO//<CR>,Select <CR> at the prompt.,,
+23,The following is displayed: Edit LABELS ? NO//<CR>,Select <CR> at the prompt.,,
+24,The following is displayed: Save list for repeat printing ? NO//<CR>,Select <CR> at the prompt.,,
+25,The following is displayed: REMEMBER TO ALIGN THE PRINT HEAD ON THE FIRST LINE OF THE LABEL ENTER NUMBER OF LINES FROM TOP OF ONE LABEL TO ANOTHER: 5,Enter “5” at the prompt.,,
+26,The following is displayed: DEVICE: HOME//<CR>,Select <CR> at the prompt.,,

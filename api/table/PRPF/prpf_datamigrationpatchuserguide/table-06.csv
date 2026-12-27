@@ -1,0 +1,14 @@
+Err# #,Field Name,Error Description,Total Count
+**************************************************************************,,,
+#1,NAME,Name is blank,1
+#2,NAME,Name contains invalid data,1
+#3,SSN,SSN is blank,0
+#4,SSN,SSN contains invalid data,0
+#5,SSN,SSN contains duplicate value,1
+#6,SSN,SSN contains Pseudo SSN value,2
+#7,DOB,DOB is blank,0
+#8,DOB,DOB contains invalid date,1
+#9,WARD,Ward loc invalid length,1
+#10,CLAIM,Claim # contains invalid data,0
+#11,ZIP,Zipcode contains invalid data,0
+#12,REGION OFFICE,Regional Office ID invalid data,0

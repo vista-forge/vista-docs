@@ -1,0 +1,21 @@
+How Do I?,Use The Menu Option
+Add a specific pair of records to the DUPLICATE RECORD file (#15) that are not already identified as potential or verified duplicates?,"Add Verified Duplicate Pair NOTE: As of Patch XT*7.3*113, this option no longer performs the fuzzy logic check on the two selected patients for the PATIENT file (#2). The site will be allowed to add any two PATIENTs to File #15 (DUPLICATE RECORD FILE). Most duplicate records will be automatically added to the file when the PSIM Identify search engine determines that a pair of patients are a match or a potential match."
+Approve verified duplicate record pairs for merging?,Approve Verified Duplicates for Merging
+Check the status of a merge process?,Check Merge Process Status
+Check the status of the search for duplicate record pairs?,Display Search Status
+Check two discrete records for their duplicate status?,"Check Pair of Records to see if Duplicates NOTE: As of Patch XT*7.3*113, users can no longer select PATIENT records from this option. Checking for potential duplicates will be done by PSIM."
+Compare record pairs found from the search of the primary file to see if they are duplicates?,Verify Potential Duplicates
+Edit the assigned status of a duplicate record pair?,Edit the Status Field of a Duplicate Record
+Find potential data errors in a patient's record before it's merged?,Identify Potential Merge Problems
+Find duplicate entries for a single patient record?,"Find Potential Duplicates for an Entry in a File NOTE: As of Patch XT*7.3*113, users can no longer select PATIENT records from this option. Finding potential duplicates will be done by PSIM."
+"Get a quick count, or tally, of the records in the DUPLICATE RECORD file grouped by status?",Tally STATUS and MERGE STATUS fields
+Print reports?,• Print List of File Duplicates • Tally STATUS and MERGE STATUS fields • Scan Possible Duplicates (Output can be queued to the VA FileMan Browser or to a printer.)
+Print selected categories of duplicate record pairs found?,Print List of File Duplicates
+Review duplicate record pairs after receiving a MailMan message notification?,Ancillary Data Review (You have to manually access this option after receiving the MailMan message notification.)
+Review duplicate record pairs after receiving an alert notification?,No menu option associated. You are automatically taken into the review process. It is similar to the Ancillary Data Review option.
+Review record pairs found from the search of the primary file to see if they are duplicates?,Verify Potential Duplicates
+Verify duplicate record pairs after receiving a MailMan message notification?,Ancillary Data Review (You have to manually access this option after receiving the MailMan message notification.)
+Verify duplicate record pairs after receiving an alert notification?,No menu option associated. You are automatically taken into the review process. It is similar to the Ancillary Data Review option.
+Verify record pairs as duplicates found by PSIM?,Verify Potential Duplicates
+View data for a duplicate record pair in a captioned format?,View Duplicate Record Entries
+View zero nodes of potential duplicate record pairs using the VA FileMan Browser?,Scan Possible Duplicates (Output can be queued to the VA FileMan Browser or to a printer.)

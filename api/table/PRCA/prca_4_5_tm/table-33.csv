@@ -1,0 +1,32 @@
+#,Field Name,Value,Value Status,Description
+1,Segment ID,LIN,HC,Segment identifier
+2,Segment ID,BDA,HC,Segment identifier
+3,Line No,001,HC,Each payment will generate a separate document. SAME AS ORIGINAL
+4,Line Beg Budget FY,Null,HC,Fiscal year beginning
+5,Line End Budget FY,Null,HC,Fiscal year ending
+6,Line Fund,6A,VAR,Fund
+7,XOrganization,Null *7A,VAR,"*If spending station required, infer from station field in control point table"
+8,Sat Station,Null *2A,VAR,"*If spending substation required, prompt user for information"
+9,XProgram,Null *9A,VAR,"*If spending OCP required, infer from OCP field in control point table"
+10,Revenue Source,Null,HC,
+11,Sub Rev Source,Null,HC,
+12,Budget Object Code,Null *4A,VAR,"*If spending BOC required, prompt user for information"
+13,Sub BOC,Null *2A,VAR,"*If spending sub-BOC required, prompt user for information"
+14,Job Number,Null *8A,VAR,"*If spending job required, infer from job field in control point table"
+15,Report Category,Null,HC,
+16,GL Account,Null,HC,
+17,Line Amount,15N,VAR,Bill amount or transaction amount
+18,Incr/Decr Indicator,1A,VAR,I for increase or original entry D for decrease
+19,Line Description,*,HC,*AR_INTERFACE
+20,Ref Trans Code,Null,HC,
+21,Ref Trans Line,Null,HC,
+22,Line Trans Type,,HC,Refund receivable
+23,Text Type,Null,HC,
+24,Interest Rate,Null,HC,
+25,Travel Type,Null,HC,
+26,Travel Advance Numb,Null,HC,
+27,Source of Overpayment,Null,HC,
+28,Overpayment Type,Null,HC,
+29,Action Out,Null,HC,
+30,Cost Center,Null *7A,VAR,"*If spending cost center required, infer from first four characters of the IFCAP cost center code + 00"
+31,Cost Sat Station,Null *7A,VAR,"*If spending sub cost center required, infer last two characters of the IFCAP cost center code"

@@ -1,0 +1,10 @@
+**File**,**Description**
+HPConfig.xml,used for internal reference
+MAG_Dicom_Attributes.lst,used for internal reference
+Mag_DicomTags.txt,used for internal reference
+MAG_Special_Attributes.lst,used for internal reference
+Mag_statusdatasettings.txt,used for internal reference
+MAGJ.ini,VistARad settings
+modality.txt,used for internal reference
+radlextree.xml,internally used for Teaching Files feature
+template.dcm,internally used to create DICOM files

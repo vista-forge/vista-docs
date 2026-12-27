@@ -1,0 +1,12 @@
+Variable,Description
+PRCASV(“BDT”),"Required. The date the Bill was generated, in VA FileMan format, (e.g. 2880602)."
+PRCASV(“ARREC”),Required. The internal record number of the entry in File #430.
+PRCASV(“FY”),Required. The fiscal year and amount delimited with the up-arrow “^”. Can be multiple. “FY^amount^FY^amount” e.g.: “88^69.50^87^150.00”
+PRCASV(“APR”),Required. Pass the internal entry number from the NEW PERSON File #200 of the user that approved the Bill at the service level.
+PRCASV(“CARE”),"Required. Type of care for Means Test / Category C bills. Pass a two-digit number. If the first digit is a “2” indicating skilled nursing, the second digit is ignored. If the first digit is other than “2” then it is ignored, and the second digit is checked: “1” or “2” for inpatient; “3” or “4” for outpatient."
+PRCASV(“PAT”),"Required for 3rd Party. An internal pointer to the Patient file for 3rd party bills only, commonly called (DFN)."
+PRCASV(“2NDINS”),"If a third-party Bill has secondary insurance, pass an internal pointer to the Insurance file."
+PRCASV(“3RDINS”),"If a third-party Bill has tertiary insurance, pass an internal pointer to the Insurance file."
+PRCASV(“INPA”),"Third party primary insurance insured’s (patient) name. 3-25 characters, free text."
+PRCASV(“INID”),"Third party primary insurance policy number. 3 - 16 characters, free text."
+PRCASV(“GPNM”),"Third party primary insurance group name. 3 - 17 characters, free text."

@@ -1,0 +1,11 @@
+Functional Area,Menu Option Name,Menu Option Abbrev,Type of Process Control,Brief Description of Control Function,Warning Message,Override Capability,Validation
+Patient,[LRBLPX],P-RS-XM,Decision Support,Evaluates whether Antibody Screen results are entered on current specimen,Yes,Yes,
+Patient,[LRBLPX],P-RS-XM,Decision Support,"Evaluates unit phenotyping against clinically significant patient antibody, regardless of division",Yes,Limited if pos,
+Patient,[LRBLPLOGIN],P-SL,Process Control,Limits component selection to those which ‘can be requested’ and which are assigned to the appropriate division,No,Limited,
+Patient,[LRBLPLOGIN],P-SL,Decision support,"Checks for previous specimen within 72 hrs, regardless of division.",Yes,NA,
+Patient,[LRBLPLOGIN],P-SL,Decision Support,"Displays previous antibody history, regardless of division",Yes,NA,
+Patient,[LRBLPLOGIN],P-SL,Decision Support,"Displays previous transfusion reactions, regardless of division",Yes,Na,
+Patient,[LRBLPLOGIN],P-SL,Decision Support,"Displays recent lab values for auditing a request, regardless of division",Yes,Yes,
+Patient,[LRBLPLOGIN],P-SL,Decision Support,"Displays Autologous units in inventory, regardless of division",Yes,Yes,
+Patient,[LRBLPLOGIN],P-SL,Decision Support,Evaluates age of patient specimen (for the accession area for the appropriate division),Yes,NA,
+Patient,[LRBLPLOGIN],P-SL,Decision Support,"Evaluates request against audit criteria and current lab results, regardless of division",Yes,Yes,

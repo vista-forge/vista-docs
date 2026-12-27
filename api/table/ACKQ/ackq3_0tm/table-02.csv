@@ -1,0 +1,11 @@
+Number,Name,Global Name,DD,RD,WR,DEL,LAY,AUDIT
+,,,,,,,,
+509850,CDR Account,"^ACKQ(509850,",@,,@,@,@,@
+509850.1,A&SP Diagnostic Condition,"^ACKQ(509850.1,",@,,@,@,@,@
+509850.2,A&SP Patient,"^ACKQ(509850.2,",@,,@,@,@,@
+509850.3,A&SP Staff,"^ACKQ(509850.3,",@,,@,@,@,@
+509850.4,A&SP Procedure Code,"^ACKQ(509850.4,",@,,@,@,@,@
+509850.5,A&SP Procedure Modifier,"^ACKQ(509850.5,",@,,@,@,@,@
+509850.6,A&SP Clinic Visit,"^ACKQ(509850.6,",@,,@,@,@,@
+509850.7,A&SP Workload,"^ACKQ(509850.7,",@,@,@,@,@,@
+509850.8,A&SP Site Parameters,"^ACKQ(509850.8,",@,,@,@,@,@

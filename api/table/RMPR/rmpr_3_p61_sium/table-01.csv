@@ -1,0 +1,10 @@
+Term,Description
+HCPCS,Healthcare Financing Administration Common Procedure Coding System. A code that represents an item or service.
+Location,A specific area that contains Prosthetic stock.
+Patient Category,The patient's service connection and patient status: SC/OP SC/IP NSC/IP NSC/OP
+PSAS Item,"An item that can be issued to a patient. There may be multiple PSAS Items associated with one HCPCS: 1 - Sling, arm extra large 2 - Sling, arm medium 3 - Sling, arm small"
+Re-order Level,A level at which time a stock Item should be re-ordered. A mailman message will appear daily indicating the re-order level has been reached.
+Source,"The distribution for the stock, either VA or Commercial."
+Type of Transaction,"A first time issue, a repair of a previous issue, a spare, or a replacement of a stock item: Initial = I Repair = X Spare = S Replace = R"
+Unit of Issue,"How the Item is issued, e.g., box, each, bottle, etc."
+Vendor,The company from which the Item is purchased.

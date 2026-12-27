@@ -1,0 +1,11 @@
+Field,Description
+TMG Collection Status,"Indicates whether or not the Timing data is being collected (e.g., Running or Stopped)."
+TMG Dly Bckgrnd Last Start,Indicates the most recent date and time at which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] last daily run started Timing data collection.
+TIMING Dly Bckgrnd Last Stop,Indicates the most recent date and time at which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] last daily run stopped Timing data collection.
+TMG Dly Bkgrnd Total Time,Indicates the total time at which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] took in its most recent daily run of Timing data collection.
+TMG Purge Data After,"Indicates the total time at which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] should purge Timing data in the CP TIMING file (#8973.2) (e.g., 4 weeks)."
+TMG Transmit Data to,Indicates the mail groups to which the CM Tools Background Driver option [KMPD BACKGROUND DRIVER] transmits Timing data.
+File Entries,"Number of entries within the CP TIMING file (#8973.2). This file is populated when the data collection is started. The report also includes the date range of data in this file from the oldest date to the most recent date. REF: For more information on this file, see the Chapter 3, “Files,” in the Capacity Management Tools Technical Manual."
+CM Tools Routines,"Number of CM Tools routines and any problems, if any."
+Node/CPU Data,List of nodes and CPU data. If sites believe this information is incorrect they should contact the Capacity Planning Team.
+KMP-CAPMAN Mail Group Members,List of KMP-CAPMAN mail group members. Sites should review this list and adjust membership in this mail group as necessary.

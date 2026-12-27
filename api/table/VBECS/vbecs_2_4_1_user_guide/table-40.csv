@@ -1,0 +1,61 @@
+**Exception Type**,**Available to Role**,**Available in Option**,**Accessible in:**,col_5
+,,,**Unit History Report? BR_85.04**,**Patient History Report? BR_101.03**
+ABO discrepant unit issue,All,Issue Unit,No,Yes
+ABO incompatible unit transfused,<u>\></u> Traditional Supervisor,Document ABO Incompatible Transfusion,Yes,Yes
+Antigen positive unit selected,<u>\></u> Lead Tech,Select Unit,No,Yes
+Antigen positive/untested units issued,<u>\></u> Lead Tech,Issue Blood,No,Yes
+Antigen testing phase change,All,Unit or Patient Antigen typing,Yes (Antigen Typing),Yes (Patient Testing: Record a Patient Antigen Typing)
+Biohazardous unit issued,All,Issue Blood,No,Yes
+Biohazardous unit modified,All,Modification,Yes,No
+Biohazardous unit selected,All,Select Unit,Yes,Yes
+Caution Tag or Blood Transfusion Record Form printed for antigen positive or untested unit,<u>\></u> Lead Tech,Print Unit Caution Tag & Transfusion Record Form,No,Yes
+Caution Tag or Blood Transfusion Record Form printed on expired specimen,<u>\></u> Enhanced Tech,Print Unit Caution Tag & Transfusion Record Form,No,Yes
+Caution Tag or Blood Transfusion Record Form printed on expired unit,<u>\></u> Enhanced Tech,Print Unit Caution Tag & Transfusion Record Form,No,Yes
+Caution Tag or Blood Transfusion Record Form printed with unsatisfied Transfusion Requirement,<u>\></u> Lead Tech,Print Unit Caution Tag & Transfusion Record Form,No,Yes
+Crossmatch incompatible: Give only with MD approval,All,"Patient Testing, serologic crossmatch",No,Yes
+Deletion of partially completed QC,All,Enter Daily QC,No,No
+Discrepant ABO/Rh override,<u>\></u> Enhanced Tech,Patient Testing,No,Yes
+Discrepant patient antigen typing,All,Patient Testing,No,Yes
+Electronic Transfusion Record Update,BCE COTS system,Post –Transfusion Information,No,No
+Emergency issue request (no specimen),All,Accept Order,No,Yes
+"Emergency issue, require testing incomplete",All,Patient Testing,No,Yes
+Expired antisera used,All,"Enter Rack QC, Patient and Unit Antigen typing",Yes (Antigen Typing),Yes (Patient Testing: Record a Patient Antigen Typing)
+Expired reagent QC’d,All,Enter Daily QC,No,No
+Expired supply used in modification,All,Modify Units,Yes,No
+Expired task processed,All,Pending Task List,No,Yes
+Expired unit modified,<u>\></u> Enhanced Tech,Modify Units,Yes,No
+Expired unit received,All,Incoming Shipment,Yes,No
+Expired unit released from quarantine,<u>\></u> Enhanced Tech,Release from Quarantine,Yes,No
+Expired unit selected,<u>\></u> Enhanced Tech,Select Unit,Yes,Yes
+Final unit status or modification removed,<u>\></u> Traditional Supervisor,Remove Final Status,Yes,No
+Inconclusive crossmatch,All,"Patient Testing, serologic crossmatch grid",No,Yes
+Issued expired unit,<u>\></u> Enhanced Tech,Issue Blood,No,Yes
+Less restrictive unit issued,All,Issue Blood,No,Yes
+Less restrictive unit selected,All,Select Unit,Yes,Yes
+Non-standard test procedure,All,"Patient Testing, Antibody screen, serologic crossmatch",No,Yes
+(Patient) ABO/Rh discrepancy,All,"Patient testing, ABO/Rh test",No,Yes
+Previously recorded results inactivated,All,All testing grids where the red x is used to clear a grid.,No,Yes
+Previously recorded results invalidated,All,Invalidate Patient Testing,Yes,No
+QC decrease reagent reactivity \>=2,All,All testing where Rack is selected,No,No
+QC not performed on rack used for testing,All,All testing where Rack is selected,No,Yes
+Reflex test ordered on expired specimen,All,Order Reflex Test,No,Yes
+Released patient restriction,<u>\></u> Enhanced Tech,Free Directed Donor,No,Yes
+Retrospective update prior to last record update,<u>\></u> Lead Tech,Discard/Quarantine,Yes,No
+Rh positive units selected,All,Select Units,No,Yes
+Specimen expiration date extended,All,Maintain Specimen,No,Yes
+Target product label failed checks,All,All modification processes,Yes,No
+Target product outdate extended,<u>\></u> Enhanced Tech,All modification processes,Yes,No
+Transfusion Reaction Workup,All,Transfusion Reaction Workup,No,Yes
+Transfusion Requirement incompatible unit selected,<u>\></u> Lead Tech,Select Unit,Yes,Yes
+Unacceptable/expired specimen used,All,Patient Testing,No,Yes
+"Unit ABO/Rh confirmation inconclusive, unit quarantined",All,ABO/Rh Confirmation,Yes,No
+"Unit ABO/Rh log-in vs. confirmation do not match, unit quarantined",All,ABO/Rh Confirmation,Yes,No
+Unit discarded,All,Discard,Yes,No
+"Unit issued, testing problem",All,"Patient testing, unit antigen typing",No,Yes
+Unit issued on expired specimen,<u>\></u> Enhanced Tech,Issue Unit,No,Yes
+Unit issued with unsatisfied Transfusion Requirement,<u>\></u> Lead Tech,Issue Unit,No,Yes
+Unit quarantined,All,Quarantine,Yes,No
+Unit released from quarantine,<u>\></u> Enhanced Tech,Release Unit from Quarantine,Yes,No
+Unit unsatisfactory upon return from issue,All,Return Issued Units to Blood Bank,Yes BR_59.08 (quarantined),No
+,,,Yes BR_59.09 (quarantined with patient assignment),Yes
+Unit out of controlled storage found acceptable,All,Return Issued Units to Blood Bank,Yes,No

@@ -1,0 +1,27 @@
+\#,Description,Type
+1,Selected (Date) and Selection Rule columns added to the patient list on the Registry tab.,E
+2,"When a report is opened, the Task Manager tab is activated.",E
+3,The Mode field is added to the Local Fields and Other Registries panels of the Report parameters to provide patient *include* and *exclude* filters.,E
+4,A Delete button is added to the Patient Data Editor dialog box.,E
+5,A Patients panel is added to the Procedures report to use selected procedures performed and selected procedures not performed within a date range.,E
+6,A Procedures panel is added to the Procedures report to indicate whether a procedure is an inpatient or outpatient one,E
+7,The ICD-9 panel of the Diagnoses report is modified to be able to define groups and add ICD-9 codes to the groups.,E
+8,The Check if patient ever had an AIDS-OI checkbox is automatically selected and the Date of AIDS-OI field is populated if an indicator disease Def box is selected in Section VIII of the CDC form in the Clinical Status section.,E
+9,A new patient search parameter is added for the Registry tab: \# followed by the patient’s 11-digit coded SSN.,E
+10,The output format of the Combined Meds and Labs report is modified.,E
+11,"The Patient Medication History report is modified with the addition of two radio buttons, Consider All and Selected Only to the Select Patient panel.",E
+12,The Date of Death column has been removed from the Current Inpatient List report (it was redundant).,E
+13,Fixed Microsoft® Windows Server 2003® issue.,F
+14,Fixed missing CDC bitmap error.,F
+15,Fixed incorrect printing of the CDC form.,F
+16,Increased the time out values.,F
+17,The GUI code was amended to allow a maximum number of patients to retrieve to 65535.,F
+18,"The RORTSK10 and RORTSK11 routines have been amended to store original values and encode them on the fly when report is loaded by the GUI, to allow for storing special characters.",F
+19,The RORLOCK routine has been amended to display the user name locking records.,F
+20,"Typographical errors in the comment lines have been fixed in the , RORLOCK, RORX003, RORX003A, and RORX007A routines.",F
+21,"Direct access to the PRESCRIPTION file (#52) has been replaced with the corresponding APIs. The following routines have been modified: RORHL03, RORHL031, and RORHL07.",M
+22,"Direct access to the PHARMACY PATIENT file (#55) has been replaced with the corresponding APIs. The following routines have been modified: RORHL03, RORHL07, RORHL071, and RORHL15.",M
+23,"Comments in the source code of the following routines (mostly, the lists of integration agreements) have been updated: RORHL01, RORHL05, RORHL06, RORHL07, RORHL08, RORHL09, RORHL10, RORHL11, RORHL12, RORRP015, RORUTL05,RORX005A, and RORXU006.",M
+24,The 42600-7 LOINC code has been added to the VA HIV Lab search criteria in the ROR LAB SEARCH file.,M
+25,"DARUNAVIR, EFAVIRENZ/EMTRICITABINE/TENOFOVIR, and TIPRANAVIR have been added to the list of HIV generic drugs in the ROR GENERIC DRUG file (#799.51)",M
+,"Installation routines used by the ROR 1.5 KIDS build (RORP000, RORP000A and RORP00B) have been deleted.",

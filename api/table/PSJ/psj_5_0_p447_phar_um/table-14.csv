@@ -1,0 +1,12 @@
+"Review each child order, including the stop date","The pharmacist reviews each child order, making note of the stop date in Field 5. If the stop date in any child order exceeds the calculated stop date in the warning message, the pharmacist will cancel the order and contact the provider to reenter the order with the correct stop date. Assuming all the other child orders in the complex do not exceed the stop date, but the final child order exceeds the warning message stop date in Field 5, the pharmacist would then edit the stop date of the final child order to match what is in the warning message."
+,
+Pharmacist finishes Child Order #1 – Finish (FN),"If the stop date (Field 5) for Child Order #1 does not exceed the stop date in the warning message, the pharmacist selects Finish (FN) to finish the first child order."
+,
+If the stop date for Child Order #1 exceeds the calculated stop date,"In the event the stop date for Child Order #1 (Field 5) exceeds the calculated stop date, the pharmacist will cancel the order and contact the provider to reenter the order correctly."
+,
+Pharmacist accepts Child Order #1 – Accept (AC),The pharmacist Accepts (AC) Child Order #1 and continues processing the order.
+,
+Calculate Total Daily Dose for Child Order #1,The pharmacist is prompted to calculate and enter the required Total Daily Dose. See Total Daily Dose for complex child orders.
+,
+Labs returned and Order Checks started,Lab results are returned to the pharmacist in the following message: Now doing Clozapine Order checks. Please wait... <Displays up to last four results in the last 30 days>
+,

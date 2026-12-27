@@ -1,0 +1,10 @@
+Package,Minimum Version
+Adverse Reaction Tracking (ART),4.0
+Authorization/Subscription (ASU),1.0
+Health Summary (recommended),2.7
+"Incomplete Record Tracking (IRT), if you plan to interface with it.",5.3
+Kernel,8.0
+Patient Care Encounter (PCE),1.0
+Patient Information Management System (PIMS),5.3
+VA FileMan,21
+Visit Tracking,2.0

@@ -1,0 +1,10 @@
+col_1,col_2
+**Batch Priority**,The batch priority indicates the priority of transmission of the code sheet within the patch. A code sheet with a batch priority of 3 will be transmitted (in the same batch) before a code sheet with a batch priority of 4.
+**Batch Type**,"The batch type is set in which the code sheet definitions are grouped. For example, the code sheets for Medicine are all grouped under the batch type ‘MEDICINE’. Security prevents unauthorized users from accessing code sheets outside of their selectable batch type."
+**Batching**,Batching is the method for grouping a set of code sheets into a set. The group of code sheets can then be transmitted within the same message. Batching is usually done by ‘batch type’ (service) or by ‘system identifier’ (AMIS).
+**Configuration**,"A particular selection of hardware and software resources that are tailored to provide optimum usage of ADP systems. This includes the type of CPU, type and number of Disk Drives, type and number of terminals, amount of main storage and so on."
+**Control Characters**,The result of pressing the CTRL key and a letter key simultaneously.
+**Data**,"The information (facts, numbers, and symbols) entered into the system for processing and/or storage."
+**Device**,"Any part of the computer system other than the central processing unit, memory, or their associated structures. A device can be a physical piece of equipment, such as a terminal or a line printer, or a logical piece of equipment."
+**DHCP**,The Decentralized Hospital Computer Program.
+**FileManager**,"Also known as FileMan. A set of MUMPS routines used to enter, maintain, access and manipulate related data in a file. It is the basic system used by all VA applications in creating all the files."

@@ -1,0 +1,27 @@
+API,Description,col_3,col_4
+"**\$\$PATITER^RORAPI01(IDESC,REGNAME,MODE)**","Creates an iterator of patients in the registry, where…",,
+,**IDESC**,Refers to a local variable where the iterator descriptor will be created,
+,**REGNAME**,Is the Registry name,
+,**\[MODE\]**,Is a bit flag which defines the iteration mode (default = **3**),
+,,**1**,Active patients (confirmed and not deleted)
+,,**2**,(reserved)
+,**Return Values**,**\<0**,Error code
+,,**0**,OK
+**\$\$NEXTPAT^RORAPI01(IDESC)**,"Returns the next patient in the registry, where…",,
+,**IDESC**,Refers to the iterator descriptor created by \$\$PATITER^RORAPI01.,
+,**Return Values**,**\<0**,Error code
+,,““,No more patients in the registry
+,,**\>0**,Patient IEN (DFN)
+"**\$\$REGITER^RORAPI01(IDESC,PATIEN,MODE)**","Creates an iterator of patient registries, where…",,
+,**IDESC**,Refers to a local variable where the iterator descriptor will be created,
+,**PATIEN**,Is the Patient IEN (DFN),
+,**\[MODE\]**,Is a bit flag which defines the iteration mode (default = 3),
+,,**1**,Registries where the patient is active (confirmed and not deleted)
+,,**2**,(reserved)
+,**Return Values**,**\<0**,Error code
+,,**0**,OK
+**\$\$NEXTREG^RORAPI01(IDESC)**,"Returns the next patient in the registry, where…",,
+,**IDESC**,Refers to the iterator descriptor created by \$\$REGITER^RORAPI01.,
+,**Return Values**,**\<0**,Error code
+,,““,No more patients in the registry
+,,**\>0**,Registry IEN

@@ -1,0 +1,13 @@
+FUNC AREA,MENU ABBREV,OPTION NAME,MENU NAME,OPTION DESCRIPTION,Limited Access?,ACCEPTABILITY of TEST CASES
+Norma l,Except,Bound,Invalid,,,
+Inventory,I-DN,[LRBLIDN],Disposition-not transfused,Data entry,,
+Inventory,I-DR,[LRBLIDR],Disposition-relocation,Data entry,,
+Inventory,I-LR,[LRBLILR],Log-in regular (invoices),Data entry,,
+Inventory,I-LS,[LRBLILS],Enter blood inventory typing charges,Data entry,,
+Inventory,I-PD,[LRBLPED],Pediatric unit preparation,Data entry,,
+Inventory,I-SH,[LRBLISH],Shipping invoices for blood components,Form generation,,
+Inventory,I-TR,[LRBLJTR],Transfer unit to new division,Data entry,,
+Inventory,I-UC,[LRBLIUC],Unit ABO/Rh confirmation,Data entry,,
+Inventory,I-UP,[LRBLIUP],Unit phenotyping,Data entry/editing,,
+Inventory,I-UR,[LRBLIUR],Units release to stock (cancel) by patient,Data entry (i.e. unit status change),,
+Inventory,I-UW,[LRBLIW],Inventory ABO/Rh testing worksheet,Form generation,,

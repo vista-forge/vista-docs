@@ -1,0 +1,112 @@
+ICR,Global or Routine Reference (Global References are prefixed with “^”),Package
+5703,^AUPNPROB,Problem List
+2028,^AUPNVSIT,Patient Care Encounter (PCE)
+4295,^AUTTHF,Patient Care Encounter (PCE)
+7014,^DDE,VA FileMan
+1865,^DGPM,Registration
+3796,^DGS(41.1),Registration
+767,^DGSL(38.1),Registration
+733,^DIC(31),HINQ
+557,^DIC(40.7),Scheduling
+723,^DIC(42),Registration
+5597,^DPT,Registration
+5708,"^DPT(D0,.01)",Registration
+6978,"^DPT(D0,‘S’)",Scheduling
+7180,^EDP(230),Emergency Department
+2974,^GMPL(125.8),Problem List
+4753,^GMR(120.5),Gen. Med. Rec. – Vitals
+6973,^GMR(120.8),Adverse Reaction Tracking
+3449,^GMR(120.86),Adverse Reaction Tracking
+6974,^GMRD(120.82),Adverse Reaction Tracking
+6975,^GMRD(120.83),Adverse Reaction Tracking
+524,^LAB(61),Laboratory
+525,^LR,Laboratory
+1963,^LRO(68),Laboratory
+2407,^LRO(69),Laboratory
+5748,^MDC(704.101),Clinical Procedures
+5809,^MDC(704.102),Clinical Procedures
+5999,^MDC(704.1122),Clinical Procedures
+5995,^MDC(704.116),Clinical Procedures
+5996,^MDC(704.1161),Clinical Procedures
+5810,^MDC(704.117),Clinical Procedures
+5811,^MDC(704.118),Clinical Procedures
+6985,^MDD(702),Clinical Procedures
+5771,^OR(100),Order Entry/Results Reporting
+6981,"^OR(100,D0,4.5)",Order Entry/Results Reporting
+5769,^ORA(102.4),Care Management
+2638,^ORD(100.01),Order Entry/Results Reporting
+6982,^ORD(100.98),Order Entry/Results Reporting
+2843,^ORD(101.43),Order Entry/Results Reporting
+5909,^PSB(53.79),Bar Code Med Admin (BCMA)
+4290,^PXRMINDX,Patient Care Encounter (PCE)
+2480,^RADPT,Radiology/Nuclear Medicine
+2588,^RADPT(‘AO’),Radiology/Nuclear Medicine
+5605,^RARPT,Radiology/Nuclear Medicine
+2045,^SCE(‘AVSIT’),Scheduling
+5675,^SRF(130),Surgery
+4872,^SRO(136),Surgery
+2321,^TIU(8925.1),Text Integration Utilities
+5677,^TIU(8925.1),Text Integration Utilities
+7416,^TIU(8925.7),Text Integration Utilities
+5678,^TIU(8926.1),Text Integration Utilities
+4984,^USC(8932.1),Kernel
+6088,^USR(8930),Authorization/Subscription Utility
+6089,^USR(8930.1),Authorization/Subscription Utility
+2248,DGACT,Registration
+7107,DGPFAA,Registration
+7108,DGPFAAH,Registration
+3860,DGPFAPI,Registration
+6130,DGPTFUT,Registration
+4457,DGPTPXRM,Registration
+2977,GMPLEDT3,Problem List
+2741,GMPLUTL2,Problem List
+6082,GMRCAPI,Consult/Request Tracking
+2980,GMRCGUIB,Consult/Request Tracking
+2740,GMRCSLM1,Consult/Request Tracking
+1446,GMRVUT0,Gen. Med. Rec. – Vitals
+7437,GMVBMI,Gen. Med. Rec. – Vitals
+5702,GMVRPCM,Gen. Med. Rec. – Vitals
+5747,ICDEX,DRG Grouper
+2503,LR7OR1,Laboratory
+2955,LR7OU1,Laboratory
+4245,LRPXAPI,Laboratory
+4246,LRPXAPIU,Laboratory
+4230,MDPS1,Clinical Procedures
+5493,ORCD,Order Entry/Results Reporting
+3154,ORQ1,Order Entry/Results Reporting
+4202,ORQ12,Order Entry/Results Reporting
+5704,ORQ12,Order Entry/Results Reporting
+2467,"ORX8 [$$OI, $VALUE]",Order Entry/Results Reporting
+3071,ORX8 [$$PKGID],Order Entry/Results Reporting
+871,ORX8 [EN],Order Entry/Results Reporting
+7084,PSOBPSUT,Outpatient Pharmacy
+2400,PSOORRL,Outpatient Pharmacy
+6980,PSOUTL,Outpatient Pharmacy
+3373,PSSUTLA1,Pharmacy Data Management
+2200,PSXOPUTL,CMOP
+1894,PXAPI,Patient Care Encounter (PCE)
+4250,PXPXRM,Patient Care Encounter (PCE)
+4811,PXRMMHV,Clinical Reminders
+4745,RMIMRP,Functional Independence
+3533,SROESTV,Surgery
+5546,TIUCNSLT,Text Integration Utilities
+3568,TIUCP,Text Integration Utilities
+2693,TIULQ,Text Integration Utilities
+3058,TIULX,Text Integration Utilities
+2864,TIUPP3,Text Integration Utilities
+5676,TIUSROI,Text Integration Utilities
+4751,TIUSRVLO [$$IMGCNT],Text Integration Utilities
+2834,TIUSRVLO [$$RESOLVE],Text Integration Utilities
+2865,TIUSRVLO [CONTEXT],Text Integration Utilities
+2944,TIUSRVR1,Text Integration Utilities
+6077,TIUVPR,Text Integration Utilities
+2324,USRLM,Authorization/Subscription Utility
+325,VADPT2,Registration
+7199,WVRPCVPR,Women’s Health
+5925,WVUTL11,Women’s Health
+4677,XUSAP,Kernel
+4911,XUSTAX,Kernel
+3521,XUTMTP,Kernel
+4513,YTQAPI5,Mental Health
+5042,YTQPXRM3,Mental Health
+5043,YTQPXRM6,Mental Health

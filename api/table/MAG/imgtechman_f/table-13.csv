@@ -1,0 +1,14 @@
+**Windows XP 32-bit -- C:\Program Files\VistA\Imaging\Lib Windows 7 64-bit -- C:\Program Files(x86)\VistA\Imaging\Lib**,col_2,col_3
+BIBUtils.dll,igART15a.ocx,IGMed32x.ocx
+DL70ACE.dll,igartgui15d.dll,igmult15d.dll
+DL70AdobeXMP.dll,igCORE15a.ocx,igMULTIMEDIA15a.ocx
+DL70AGM.dll,igCORE15d.dll,igPDF15a.ocx
+DL70ARE.dll,igDISPLAY15a.ocx,igPROCESSING15a.ocx
+DL70AXE8SharedExpat.dll,igDLGS15a.ocx,igVECT15a.ocx
+DL70AXE16SharedExpat.dll,igEFFECTS15a.ocx,igVIEW15a.ocx
+DL70BIB.dll,igFORMATS15a.ocx,JP2KLib.dll
+DL70BIBUtils.dll,igguidlg15a.dll,kdu_v52R.dll
+DL70CoolType.dll,igguiwin15a.dll,MagAnnOCX.ocx
+DL70JP2KLib.dll,igJPEG2K15a.ocx,MagAnnTool.dllnserver.dll
+DL70PDFL.dll,igLZW15a.ocx,SliceCalc.dll
+,,XRefUtils.dll

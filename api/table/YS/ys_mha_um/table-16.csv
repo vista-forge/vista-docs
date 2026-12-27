@@ -1,0 +1,39 @@
+Battery Wizard,col_2
+Alt-F,File Menu
+N,New
+R,Rename
+D,Delete
+X,Exit
+Alt-H,Help Menu
+I,Instrument Menu
+O,Online Support
+A,About
+Alt-A,Available Instruments and Batteries
+Alt-N,Name of Battery
+Alt-I,Instruments in Battery
+Alt-S,Save
+ESC,Exit
+One Question at a Time,
+Alt-F,File Menu
+B,Print Blank
+C,Cancel
+Alt-V,View Menu *Menu varies based on Instruments being administered
+Atl-T,Tools Menu
+M,METRIC Instrument Review
+O,Options
+Alt-H,Help
+O,Online Help
+A,About
+Alt-P,Prior Question
+Alt-Q,Next Question
+Alt-R,Review Question
+Alt-C,Cancel
+Alt-N,Finish
+Alt-U,Use Speed Tab
+ESC,Exit
+Review Answers,
+Alt-F,File Menu
+X,Exit
+Alt-V,View Menu *Menu varies based on Instruments being administered
+Alt-T,Tools Menu
+M,METRIC Instrument Reviews

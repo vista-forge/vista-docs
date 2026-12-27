@@ -1,0 +1,14 @@
+IU#,Functionality,Description of Intended Use
+P81,Patient - Transfusion Data Entry,"Entry of unit specific transfusion reaction data, (i.e., type of reaction and appropriate comments)."
+P82,Patient - Transfusion Data Entry,Entry of future transfusion dates prohibited.
+P83,Patient - Transfusion Data Entry,Capture of appropriate data for evaluation of transfusion practices by treating specialty through a variety of different reports.
+P84,Patient - Investigation of Adverse Effects,Entry of transfusion reaction data which is unrelated to a specific unit.
+P85,Patient - Investigation of Adverse Effects,"Report of transfusion data, sorted by patient, including both reactions associated with a specific unit and those not associated with specific units."
+P86,Patient - Investigation of Adverse Effects,"Report for use in identifying potential cases of transfusion transmitted disease, based on search of those patients transfused within the previous six month period for specific patient test results using facility specified tests and facility defined values."
+P87,Patient - Management/ Quality Improvement,"Report of crossmatch transfusion ratios, sorted by treating specialty, in either summary or detailed format to allow a review of ordering patterns."
+P88,Patient - Management/ Quality Improvement,"Report of patient’s crossmatched for a specified date range, sorted by date/time crossmatched, to allow a review of ordering patterns. Report includes specimen info, unit ID, XM result, outcome of XM (released or transfused) and statistics on the # of patients crossmatched, # of specimens crossmatched, # of units transfused, the C:T ratio and the # of crossmatches for each result (C, IG, etc.)."
+P89,Patient - Management/ Quality Improvement,"Report of autologous unit dispositions, sorted by whether the unit was transfused or not, including the patient information, treating specialty if unit was transfused, component, unit ID and the number of days in inventory, to allow evaluation of utilization patterns."
+P90,Patient - Management/ Quality Improvement,"Mechanism to identify units with a prolonged infusion time, based on component specific local parameters for maximum infusion time."
+P91,Patient - Management/ Quality Improvement,"Administrative data report which detail data requested on the annual AABB questionnaire, sorted into inventory and donor groupings."
+P92,Patient - Management/ Quality Improvement,"Report of potentially inappropriate transfusions based on the auditing done during specimen log-in /order entry, sorted by location to which the unit was issued for transfusion."
+P93,Patient - Management/ Quality Improvement,"Patient report for use in outcome assessments, integrating transfusion episodes and clinical lab results for site selected tests. User can request the report for specific patients and date ranges or specify that reports should be printed for all patients transfused within a specified date range."

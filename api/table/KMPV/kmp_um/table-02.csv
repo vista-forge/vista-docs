@@ -1,0 +1,23 @@
+Metric – Per Second,Metric – Per Count
+Disk Reads per Second,Application Errors
+Disk Writes per Second,Block collisions
+Global References per Second,Block Collision Samples
+Global Sets per Second,Cache Efficiency
+Journal Entries per Second,CSP Sessions
+Logical Reads per Second,ECP Application Server Rate
+Routine Commands per Second,ECP Data Server Rate
+Routine References per Second,Global References per Second (InterSystems count)
+**Metrics - Status**,License Current
+Database Space,License High
+ECP Application Server,License Limit
+ECP Database Server,Processes
+Journal Space,Serious Alerts
+Journal Status,Time Drift
+Last Backup,**Metrics - Memory**
+Lock Table,Total SMH Memory Used
+Shadow Server,SMH Pages Used
+Shadow Source,Configure SMH Memory
+System Uptime,Total Shared Memory Heap
+Write Daemon,Total Available SMH Pages
+,Total Available Memory SMT Table
+,Total Available Memory General String Table

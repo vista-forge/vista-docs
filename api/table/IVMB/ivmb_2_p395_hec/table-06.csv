@@ -1,0 +1,28 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION Patient (#2) File Field or Expression
+1,4,SI,,,,Set ID - Patient ID,Sequential Number
+2,16,CK,,,,Patient ID (External ID),Primary Long ID (.363) or VA(“PID”)
+3,16,CM,R,Y,,Patient ID (Internal ID),Pointer to entry in PATIENT (#2) file
+4,12,ST,,,,Alternate Patient ID,Primary Short ID (.364) or VA(“PID)
+5,48,PN,R,,,Patient Name,Name (.01)
+6,30,ST,,,,Mother's Maiden Name,Mother’s maiden name (.2403)
+7,26,TS,,,,Date of Birth,Date of birth (.03)
+8,1,ID,,,0001,Sex,Sex (.02)
+9,48,PN,,Y,,Patient Alias,"Alias (multiple 1, field .01)"
+10,1,ID,,,VA07,Race,Race
+11,106,AD,,Y,,Patient Address,Address (.111-.116)
+12,4,ID,,,,County Code,VA County Code (.117)
+13,40,TN,,Y,,Phone Number - Home,Phone number (residence) (.131)
+14,40,TN,,Y,,Phone Number - Business,Phone number (work) (.132)
+15,25,ST,,,,Language - Patient,Not used
+16,1,ID,,,0002,Marital Status,Marital Status (.05)
+17,3,ID,,,VA08,Religion,Religion
+18,20,CK,,,,Patient Account Number,Not used
+19,16,ST,,,,SSN Number - Patient,Social security number (.09)
+20,25,CM,,,,Driver's Lic Num - Patient,Not used
+21,20,CK,,,,Mother's Identifier,Not used
+22,1,ID,,,0189,Ethnic Group,Not used
+23,25,ST,,,,Birth Place,Not used
+24,2,ID,,,,Multiple Birth Indicator,Not used
+25,2,NM,,,,Birth Order,Not used
+26,3,ID,,Y,0171,Citizenship,Not used
+27,60,CE,,,0172,Veterans Military Status,Not used

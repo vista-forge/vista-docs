@@ -1,0 +1,18 @@
+col_1,col_2,col_3,col_4
+**File \#**,**Global**,**Name**,**Description**
+2260,"^OOPS(2260,",ASISTS ACCIDENT REPORTING,This file contains all information associated with an accident that results in injury and/or illness.
+2261,"^OOPS(2261,",ASISTS CHARACTERIZATION OF INJURY,This file contains a list of terms used to describe or categorize the type of injury sustained by the employee. Each term is associated with a code. File data is exported with the package and should not be edited by the site.
+2261.1,"^OOPS(2261.1,",ASISTS DOL ANATOMICAL LOCATION CODES,This file contains a list of terms and codes used to describe the body part that was affected by the injury. File data is exported with the package and should not be edited by the site.
+2261.2,"^OOPS(2261.2,",ASISTS CRITICAL TRACKING ISSUES,This file contains a list of terms used to categorize the type of injury sustained by the employee. Each term is associated with a code. File data is exported with the package and should not be edited by the site.
+2261.21,"^OOPS(2261.21,",ASISTS INCIDENT WEATHER,This file contains the weather conditions
+,,FACTORS,that contributed to the incident.
+2261.22,"^OOPS(2261.22,",ASISTS INCIDENT SOURCE,This file contains the list of valid sources
+,,,causing the incident.
+2261.24,"^OOPS(2261.24,",ASISTS PREVENTION,This file contains the list of prevention
+,,METHODS,methods that could be used to avoid.
+,,,another incident.
+2261.3,"^OOPS(2261.3,",ASISTS PERSONAL PROTECTIVE EQUIPMENT,This file contains items worn for protection against body fluid exposure. File data is exported with the package and should not be edited by the site.
+2261.4,"^OOPS(2261.4,",ASISTS SETTING OF INJURY,This file contains a list of patient care areas and other locations where accidents occur. Each location is associated with a code. File data is exported with the package and should not be edited by the site.
+2261.45,"^OOPS(2261.45,",ASISTS LOCATION OF INJURY DETAIL,This file contains location of injury details which can be thought of as sub-locations where the incident occurred.
+2261.5,"^OOPS(2261.5,",ASISTS PURPOSE FOR USING SHARPS,This file contains a list of phrases describing the purpose for originally using the sharps item. Each entry is associated with a code. File data is exported with the package and should not be edited by the site.
+2261.6,"^OOPS(2261.6,",ASISTS OCCURRENCE OF SHARPS INJURY,This file contains a list of phrases describing how or when the injury occurred. Each entry is associated with a code. File data is exported with the package and should not be edited by the site.

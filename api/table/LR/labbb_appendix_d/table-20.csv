@@ -1,0 +1,7 @@
+FUNC AREA,MENU ABBREV,OPTION NAME,MENU NAME,OPTION DESCRIPTION,Limite d Access?,ACCEPTABILITY of TEST CASES
+Norma l,Except,Bound,Invalid,,,
+Super- visor,S-SR-RA,[LRBLAR],Remove audit data changes,Data deletion,,
+Super- visor,S-SR-RI,[LRBLSRI],Remove inappropriate transfusion requests,Data deletion,,
+Super- visor,S-SR-RU,[LRBLSER],Remove units with final disposition,File entry deletion,,
+Super- visor,S-SR-RX,[LRBLDK],Remove ex-donors,File entry deletion,,
+Super- visor,S-SW,[LRUWL],Display workload for an accession,Report generation,,

@@ -1,0 +1,16 @@
+Field Name,Field Number,Format,Description
+Processing Code,"702.09,.12",Set: M - Medicine C - CP V. 1.0 B - Both,Where data is to be processed: M - Medicine C - Clinical Procedures B - Both
+Bi-directional,"702.09,.13",Set: - No - Yes,This field indicates whether or not this device can accept HL7 messages from VistA.
+IP Address,"702.09,.14",Free Text 7-15 characters in length,This field contains the IP address of this instrument.
+Port,"702.09,.15","Number between 1000-99999, 0 decimal digits",This field contains the port number for this instrument.
+HL7 Instrument ID,"702.09,.16",Free Text 3-30 characters in length,This is the name of the actual device where the device name can be „”SMC St Louis”.
+HL7 Universal Service ID,"702.09,.17",Free Text 1-48 characters in length,This field defines what type of procedure the device can perform if the device can perform multiple types of procedures.
+HL7 Logical Link,"702.09,.18",Pointer to the HL Logical Link (#870) file,This field contains the HL7 logical link.
+Server Name,"702.09,.21",Free Text 1-30 characters in length,Network name of instrument server where the report is stored.
+Server Share,"702.09,.22",Free Text 1-30 characters in length,Share folder/drive of the instrument server where the report is stored.
+Server Path,"702.09,.23",Free Text 1-150 characters in length,Path on the network where the report is stored.
+Server Executable,"702.09,.24",Free Text 1-30 characters in length,Name of server program that is run to create the report for the interface.
+Process UNC,"702.09,.301",Set: - No - Yes,Enter Yes if this instrument produces UNC type data.
+Process Text,"702.09,.302",Set: - No - Yes,Enter Yes if this instrument produces text type data.
+Process URL,"702.09,.303",Set: - No - Yes,Enter Yes if this instrument produces URL type data.
+Process DLL,"702.09,.304",Set: - No - Yes,Enter Yes if this instrument produces DLL type data.

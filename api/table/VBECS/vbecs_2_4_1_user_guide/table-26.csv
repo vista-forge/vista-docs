@@ -1,0 +1,9 @@
+**Facility Name:**,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11
+**Address:**,,,,,,,,,,
+"**City, State, Zip Code:**",,,,,,,,,,
+**Patient Name**,**Patient Identification Number**,**Location**,**CPRS Order Number**,,**Lab Order Number**,,,**Urgency**,,"**Appropriate? (Yes, No)**"
+,,,,,,,,,,
+**Specimen UID**,**Date and Time Collected**,**Phlebotomist Name**,,**Date and Time Received**,,,**Processed By:**,,,"**Acceptable? (Yes, No)**"
+,,,,,,,,,,
+**Ordered Tests:**,,,,,,,,,,
+**Comments:**,,,,,,**Entered By:**,,,**Date and Time:**,

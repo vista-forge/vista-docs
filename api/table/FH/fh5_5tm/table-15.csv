@@ -1,0 +1,13 @@
+Internal Entry Name,Option Name,Description
+,,meals.
+[FHOMRC],CM: Cancel Outpatient Meal,This option allows the cancellation of existing outpatient recurring meal(s)
+[FHOMRA],AO: Additional Orders,This option allows the entry of additional orders for outpatients with recurring meals.
+[FHOMRT],TF: Tube feeding,This option allows you to order tube feedings for outpatients with recurring meals.
+[FHOMRP],PT: Recurring Meal Plan Expiration List,This option displays a list of meal plans expiring for selected outpatient locations.
+[FHOMIP],IP: Outpatient Isolation/Precaution,This option is used for entering Isolations/Precautions for outpatients.
+[FHOMRAC],CA: Cancel Additional Order,This option is used to cancel existing additional orders.
+[FHOMREC],CE: Cancel Early/Late Tray,This option is used to cancel existing early/late tray orders.
+[FHOMRTC],CT: Cancel Tube feeding,This option is used to cancel existing tube feeding orders.
+[FHOMGMGR],GM: Guest Meals Menu,This menu allows access to all guest meals options within the outpatient meals menu.
+[FHOMGR],GM: Request a Meal,This option allows the user to order an outpatient guest meal for individuals categorized in one of the five listed classifications and be added to the N&FS meal list.
+[FHOMGP],PT: Print Guest Meal List,"This option provides a printed list of requested guest meals by Date, Patient Name, Meal, Class, and Location."

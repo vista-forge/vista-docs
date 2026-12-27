@@ -1,0 +1,782 @@
+IEN,VA Code,X12 Code,Provider Type,Classification,Area of Specialization,Date Inactivated
+1,V110000,203B00000N,Physicians (M.D. and D.O.),Physician/Osteopath,,9/1/2016
+2,V110100,203BA0401N,Physicians (M.D. and D.O.),Physician/Osteopath,Addiction Medicine,9/1/2016
+3,V110300,203BA0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,Allergy & Immunology,9/1/2016
+4,V110301,203BI0005N,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory: Allergy & Immunology",9/1/2016
+5,V110200,203BA0200N,Physicians (M.D. and D.O.),Physician/Osteopath,Allergy,9/1/2016
+6,V110400,203BA0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,Anesthesiology,9/1/2016
+7,V110401,203BC0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,Critical Care Medicine: Anesthesiology,7/12/2017
+8,V110402,203BP0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pain Management - Anesthesiology,7/12/2017
+9,V110500,203BB0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Body Imaging,7/12/2017
+10,V110600,203BC0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Cardiology,7/12/2017
+11,V110700,203BD0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatology,7/12/2017
+12,V110701,203BI0002N,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory Dermatological",7/12/2017
+13,V110702,203BD0901N,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatopathology: Dermatology,7/12/2017
+14,V110800,203BE0004Y,Physicians (M.D. and D.O.),Physician/Osteopath,Emergency Medicine,7/12/2017
+15,V110801,203BT0002Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Toxicology, Medical: Emergency Medicine",7/12/2017
+16,V110802,,Physicians (M.D. and D.O.),Emergency Medicine,Pediatric Emergency Medicine,10/20/1998
+17,V110803,203BS0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine: Emergency Medicine,7/12/2017
+18,V110900,203BF0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Family Practice,7/12/2017
+19,V110901,203BG0301Y,Physicians (M.D. and D.O.),Physician/Osteopath,Geriatric Medicine: Family Practice,7/12/2017
+20,V110902,203BS0002Y,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine: Family Practice,7/12/2017
+21,V111000,203BG0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,General Practice,7/12/2017
+22,V111100,203BG0302Y,Physicians (M.D. and D.O.),Physician/Osteopath,Geriatric Medicine: General Practice,7/12/2017
+23,V111200,203BH0003Y,Physicians (M.D. and D.O.),Physician/Osteopath,Hematology & Oncology,7/12/2017
+24,V111300,,Physicians (M.D. and D.O.),"Intern, Allopathic",,5/3/2005
+25,V111400,,Physicians (M.D. and D.O.),"Intern, Osteopathic",,5/3/2005
+26,V111500,203BI0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine,7/12/2017
+27,V111501,203BA0002Y,Physicians (M.D. and D.O.),Physician/Osteopath,Adolescent Medicine: Internal Medicine,7/12/2017
+28,V111502,203BC0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,Cardiac Electrophysiology,7/12/2017
+29,V111503,203BC2500Y,Physicians (M.D. and D.O.),Physician/Osteopath,Cardiovascular Disease,7/12/2017
+30,V111504,203BI0006N,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory: Internal Medicine",7/12/2017
+31,V111505,203BC0202Y,Physicians (M.D. and D.O.),Physician/Osteopath,Critical Care Medicine: Internal Medicine,7/12/2017
+32,V111506,203BE0101Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Endocrinology, Diabetes & Metabolism",7/12/2017
+33,V111507,203BG0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Gastroenterology,7/12/2017
+34,V111508,203BG0303Y,Physicians (M.D. and D.O.),Physician/Osteopath,Geriatric Medicine: Internal Medicine,7/12/2017
+35,V111509,203BH0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Hematology: Internal Medicine,7/12/2017
+36,V111510,203BI0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,Infectious Diseases,7/12/2017
+37,V111511,203BX0202Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Oncology, Medical",7/12/2017
+38,V111512,203BN0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,Nephrology,7/12/2017
+39,V111513,203BP1001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pulmonary Diseases,7/12/2017
+40,V111514,203BP1003Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pulmonary Medicine,7/12/2017
+41,V111515,203BR0500Y,Physicians (M.D. and D.O.),Physician/Osteopath,Rheumatology,7/12/2017
+42,V111516,203BS0003Y,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine: Internal Medicine,7/12/2017
+43,V111600,203BL0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,Laboratory Medicine,7/12/2017
+44,V111700,,Physicians (M.D. and D.O.),Legal Medicine,,10/20/1998
+45,V111800,203BM0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,Medical Diseases of the Chest,7/12/2017
+46,V111900,203BG0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Medical",7/12/2017
+47,V111901,203BG0202Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Clinical Biochemical",7/12/2017
+48,V111902,203BG0204Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Clinical Biochemical/ Molecular",7/12/2017
+49,V111903,203BC0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Cytogenetics, Clinical",7/12/2017
+50,V111904,203BG0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Clinical (M.D.)",7/12/2017
+51,V111905,203BG0203Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Clinical Molecular",7/12/2017
+52,V112000,203BN0200N,Physicians (M.D. and D.O.),Physician/Osteopath,Neopathology,7/12/2017
+53,V112100,203BN0400Y,Physicians (M.D. and D.O.),Physician/Osteopath,Neurology,7/12/2017
+54,V112300,203BN0700Y,Physicians (M.D. and D.O.),Physician/Osteopath,Neuroradiology,7/12/2017
+55,V112200,203BN0402Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Neurology, Child",7/12/2017
+56,V112600,203BN0900Y,Physicians (M.D. and D.O.),Physician/Osteopath,Nuclear Medicine,7/12/2017
+57,V112601,203BN0903Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Nuclear Medicine, In Vivo & In Vitro",7/12/2017
+58,V112400,203BN0901Y,Physicians (M.D. and D.O.),Physician/Osteopath,Nuclear Cardiology,7/12/2017
+59,V112500,203BN0902Y,Physicians (M.D. and D.O.),Physician/Osteopath,Nuclear Imaging & Therapy,7/12/2017
+60,V112700,,Physicians (M.D. and D.O.),Nutrition,,10/20/1998
+61,V112900,203BX0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Obstetrics & Gynecology,7/12/2017
+62,V112901,203BC0203Y,Physicians (M.D. and D.O.),Physician/Osteopath,Critical Care Medicine: OB/GYN,7/12/2017
+63,V112902,203BX0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Oncology, Gynecologic",7/12/2017
+64,V112903,203BM0101Y,Physicians (M.D. and D.O.),Physician/Osteopath,Maternal & Fetal Medicine,7/12/2017
+65,V112904,203BE0102Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Endocrinology, Reproductive",7/12/2017
+66,V112800,203BX0000N,Physicians (M.D. and D.O.),Physician/Osteopath,Obstetrics,7/12/2017
+67,V113000,203BX0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,Ophthalmology,7/12/2017
+68,V113100,,Physicians (M.D. and D.O.),Opthal-ot-laryngo-rhinlogy,,10/20/1998
+69,V113200,203BX2100Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Osteopathic Manipulative Medicine, Special Proficiency",7/12/2017
+70,V113300,203BX0500Y,Physicians (M.D. and D.O.),Physician/Osteopath,Otolaryngology,7/12/2017
+71,V113301,203BX0901N,Physicians (M.D. and D.O.),Physician/Osteopath,Otology & Neurotology,7/12/2017
+72,V113302,203BP0212Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Otolaryngology,7/12/2017
+73,V113400,203BX0900N,Physicians (M.D. and D.O.),Physician/Osteopath,Otology,7/12/2017
+74,V113500,203BX0600Y,Physicians (M.D. and D.O.),Physician/Osteopath,Otorhinolaryngology,7/12/2017
+75,V113600,203BS0130Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Otorhinolaryngology & Facial Plastic Surgery",7/12/2017
+76,V113700,203BP0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pathology,7/12/2017
+77,V113701,203BP0102Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Anatomic & Clinical",7/12/2017
+78,V113702,203BP0101Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Anatomic",7/12/2017
+79,V113703,203BP0103Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Anatomic & Laboratory Medicine",7/12/2017
+80,V113704,203BB0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Blood Banking & Transfusion Medicine,7/12/2017
+81,V113705,203BP0104Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Chemical",7/12/2017
+82,V113706,203BP0105Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Clinical",7/12/2017
+83,V113707,203BC0500Y,Physicians (M.D. and D.O.),Physician/Osteopath,Cytopathology,7/12/2017
+84,V113708,203BD0900Y,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatopathology,7/12/2017
+85,V113709,203BF0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,Forensic Pathology,7/12/2017
+86,V113710,203BH0002Y,Physicians (M.D. and D.O.),Physician/Osteopath,Hematology: Pathology,7/12/2017
+87,V113711,203BI0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Immunopathology,7/12/2017
+88,V113712,203BM0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,Medical Microbiology,7/12/2017
+89,V113713,203BN0500Y,Physicians (M.D. and D.O.),Physician/Osteopath,Neuropathology,7/12/2017
+90,V113714,203BP0213Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Pathology,7/12/2017
+91,V113800,203BP0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Allergy & Immunology,7/12/2017
+92,V113900,203BP0209Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Intensive Care,7/12/2017
+93,V114000,203BP0211Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Neurology,7/12/2017
+94,V114100,203BP0806N,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Pediatric",7/12/2017
+95,V114300,203BP0215N,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Radiology,7/12/2017
+96,V114200,203BP0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatrics,7/12/2017
+97,V114201,203BA0003Y,Physicians (M.D. and D.O.),Physician/Osteopath,Adolescent Medicine: Pediatrics,7/12/2017
+98,V114202,203BI0007N,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory: Pediatric",7/12/2017
+99,V114203,203BP0220N,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Medical Toxocology,7/12/2017
+100,V114204,203BN0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Neonatal-Perinatal Medicine,7/12/2017
+101,V114205,203BP0202Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Cardiology,7/12/2017
+102,V114206,203BP0203Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Critical Care Medicine,7/12/2017
+103,V114207,203BP0204Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Emergency Medicine,7/12/2017
+104,V114208,203BP0205Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Endocrinology,7/12/2017
+105,V114209,203BP0206Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Gastroenterology,7/12/2017
+106,V114210,203BP0207Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Hematology Oncology,7/12/2017
+107,V114211,203BP0208Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Infectious Diseases,7/12/2017
+108,V114212,203BP0210Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Nephrology,7/12/2017
+109,V114213,203BP0214Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Pulmonology,7/12/2017
+110,V114215,203BP0216Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Rheumatology,7/12/2017
+111,V114216,203BS0004Y,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine: Pediatrics,7/12/2017
+112,V114400,203BP2600N,Physicians (M.D. and D.O.),Physician/Osteopath,"Pharmacology, Clinical",7/12/2017
+113,V114500,203BP0400Y,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine & Rehabilitation,7/12/2017
+114,V114600,203BP0500Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Preventive Medicine, General",7/12/2017
+115,V114601,203BA0101Y,Physicians (M.D. and D.O.),Physician/Osteopath,Aerospace Medicine: Preventive Medicine,7/12/2017
+116,V114602,203BT0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Toxicology, Medical: Preventive Medicine",7/12/2017
+117,V114603,203BX0104Y,Physicians (M.D. and D.O.),Physician/Osteopath,Occupational Medicine: Preventive Medicine,7/12/2017
+118,V114604,203BX0105Y,Physicians (M.D. and D.O.),Physician/Osteopath,Occupational-Environmental Medicine: Preventive Medicine,7/12/2017
+119,V114605,203BP0901N,Physicians (M.D. and D.O.),Physician/Osteopath,Public Health & General Preventive Medicine,7/12/2017
+120,V114606,203BU0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,Underseas Medicine: Preventive Medicine,7/12/2017
+121,V114700,203BP0600Y,Physicians (M.D. and D.O.),Physician/Osteopath,Proctology,7/12/2017
+122,V114900,203BP0803Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Child",7/12/2017
+123,V114800,203BP0801Y,Physicians (M.D. and D.O.),Physician/Osteopath,Psychiatry & Neurology,7/12/2017
+124,V114801,203BP0802Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Addiction",7/12/2017
+125,V114802,203BP0804Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Child & Adolescent",7/12/2017
+126,V114803,203BN0600Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Neurophysiology, Clinical",7/12/2017
+127,V114804,203BF0202N,Physicians (M.D. and D.O.),Physician/Osteopath,Forensic Psychiatry,7/12/2017
+128,V114805,203BP0805Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Geriatric",7/12/2017
+129,V114806,,Physicians (M.D. and D.O.),Psychiatry and Neurology,Neurology,10/20/1998
+130,V114807,,Physicians (M.D. and D.O.),Psychiatry and Neurology,"Neurology, Child",10/20/1998
+131,V114808,203BP0800Y,Physicians (M.D. and D.O.),Physician/Osteopath,Psychiatry,7/12/2017
+132,V115000,,Physicians (M.D. and D.O.),Psychoanalysis,,10/20/1998
+133,V115100,203BR0002Y,Physicians (M.D. and D.O.),Physician/Osteopath,Radiation Therapy,7/12/2017
+134,V115300,203BR0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,Radiology,7/12/2017
+135,V115301,203BR0202Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Radiology, Diagnostic",7/12/2017
+136,V115302,203BN0904Y,Physicians (M.D. and D.O.),Physician/Osteopath,Nuclear Radiology,7/12/2017
+137,V115303,,Physicians (M.D. and D.O.),Radiology,Pediatric Radiology,10/20/1998
+138,V115304,203BR0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Radiation Oncology,7/12/2017
+139,V115305,203BR0205N,Physicians (M.D. and D.O.),Physician/Osteopath,Radiological Physics,7/12/2017
+140,V115306,,Physicians (M.D. and D.O.),Radiology,Radiology,10/20/1998
+141,V115307,203BR0204N,Physicians (M.D. and D.O.),Physician/Osteopath,"Radiology, Vascular & Interventional",7/12/2017
+142,V115200,203BP0107N,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Radioisotopic",7/12/2017
+143,V115400,203BR0402Y,Physicians (M.D. and D.O.),Physician/Osteopath,Rehabilitation Medicine,7/12/2017
+146,V115800,203BS0133N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Cardiovascular",7/12/2017
+147,V115900,203BS0101Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Colon & Rectal Surgery",7/12/2017
+148,V116000,203BD0101Y,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatology Micrographic Surgery,7/12/2017
+149,V116100,203BS0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, General",7/12/2017
+150,V116200,203BS0108N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Head & Neck",7/12/2017
+151,V116300,,Physicians (M.D. and D.O.),"Surgery, Maxillofacial",,10/20/1998
+152,V116400,203BS0110Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Neurological",7/12/2017
+153,V116401,,Physicians (M.D. and D.O.),"Surgery, Neurological",Critical Care Medicine,10/20/1998
+154,V116500,203BS0111Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Obstetric & Gynecologic",7/12/2017
+155,V116600,203BS0113Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic",7/12/2017
+156,V116700,203BS0114N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Adult Reconstructive",7/12/2017
+157,V116800,203BS0106Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Hand: Orthopedic Surgery",7/12/2017
+158,V116900,203BS0115N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Musculoskeletal Oncology",7/12/2017
+159,V117000,203BS0116N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Pediatric",7/12/2017
+160,V117100,203BS0117N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Spine",7/12/2017
+161,V117200,,Physicians (M.D. and D.O.),"Surgery, Orthopaedic, Sports Medicine",,10/20/1998
+162,V117300,203BS0119N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Trauma",7/12/2017
+163,V117500,203BS0122Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Plastic & Reconstructive",7/12/2017
+164,V117600,,Physicians (M.D. and D.O.),"Surgery, Plastic Facial, Otolaryngology",,10/20/1998
+165,V117400,203BS0121Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Plastic",7/12/2017
+166,V117401,203BS0107Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Hand: Plastic Surgery",7/12/2017
+167,V115700,,Physicians (M.D. and D.O.),Surgery,,10/20/1998
+168,V115701,203BS0129Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, General Vascular",7/12/2017
+169,V115702,,Physicians (M.D. and D.O.),Surgery,Oncology,10/20/1998
+170,V115703,203BS0120Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Pediatric",7/12/2017
+171,V115704,203BS0105Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Hand",7/12/2017
+172,V115705,203BS0102Y,Physicians (M.D. and D.O.),Physician/Osteopath,Surgical Critical Care: Surgery,7/12/2017
+173,V117800,203BS0126Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Thoracic Cardiovascular",7/12/2017
+174,V117700,203BS0125Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Thoracic",7/12/2017
+175,V117900,203BS0127N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Traumatic",7/12/2017
+176,V118000,203BS0128Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Urological",7/12/2017
+177,V118100,203BU0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Ultrasound, Diagnostic",7/12/2017
+178,V118200,203BU0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Urology,7/12/2017
+179,V120000,,Podiatric Medicine and Surgery Service,,,10/20/1998
+182,V120201,,Podiatric Medicine and Surgery Service,Podiatrist,Dermatology,10/20/1998
+183,V120202,,Podiatric Medicine and Surgery Service,Podiatrist,Foot and Ankle Orthopaedics/Biomechanics,10/20/1998
+184,V120203,,Podiatric Medicine and Surgery Service,Podiatrist,Foot and Ankle Pediatrics,10/20/1998
+187,V120206,213EG0000X,Podiatric Medicine & Surgery Service Providers,Podiatrist,General Practice,1/26/2009
+188,V120207,,Podiatric Medicine and Surgery Service,Podiatrist,Podiatric Medicine/Primary Care,10/20/1998
+189,V120208,,Podiatric Medicine and Surgery Service,Podiatrist,Podiatric Orthopedics,10/20/1998
+206,V030000,,Dental Service,,,10/20/1998
+222,V060000,,Eye and Vision Services,,,10/20/1998
+229,V060700,,Eye and Vision Services,Optometric Assistant/Technician,,10/20/1998
+233,V060801,152WC0800N,Eye and Vision Services,Optometrist,Contact Lens,7/12/2017
+238,V140000,,"Speech, Language and Hearing Service",,,10/20/1998
+242,V140400,,"Speech, Language and Hearing Service",Speech and Hearing Therapist,,10/20/1998
+245,V090000,,Pharmacy Service,,,10/20/1998
+247,V090101,1835G0000X,Pharmacy Service Providers,Pharmacist,General Practice,1/26/2009
+252,V090200,1847P3400N,Pharmacy Service,Technician,Pharmacy,7/12/2017
+253,V070000,,Nursing Service,,,10/20/1998
+254,V070100,,Nursing Service,Clinical Specialist,,10/20/1998
+255,V070102,,Nursing Service,Clinical Specialist,Child and Adolescent Psychiatric and Mental Health,10/20/1998
+256,V070103,,Nursing Service,Clinical Specialist,Community Health Nursing,10/20/1998
+257,V070104,,Nursing Service,Clinical Specialist,Gerontological Nursing,10/20/1998
+258,V070105,,Nursing Service,Clinical Specialist,Medical-Surgical Nursing,10/20/1998
+261,V070601,,Nursing Service,Nursing Administrator,"Nursing Administration, Advanced",10/20/1998
+262,V070700,,Nursing Service,"Nursing Administrator, Long-Term Care",,10/20/1998
+263,V070200,,Nursing Service,Nurse Anesthetist (CRNA),,10/20/1998
+265,V070400,,Nursing Service,Nurse Midwife (CNM),,10/20/1998
+266,V070500,,Nursing Service,Nurse Practitioner,,10/20/1998
+267,V070501,,Nursing Service,Nurse Practitioner,Adult Nurse Practitioner,10/20/1998
+268,V070502,,Nursing Service,Nurse Practitioner,Family Nurse Practitioner,10/20/1998
+269,V070503,,Nursing Service,Nurse Practitioner,Gerontological Nurse Practitioner,10/20/1998
+270,V070504,,Nursing Service,Nurse Practitioner,Neonatal Nurse Practitioner,10/20/1998
+271,V070505,,Nursing Service,Nurse Practitioner,Obstetrical/Gynecological Nurse Practitioner,10/20/1998
+272,V070506,,Nursing Service,Nurse Practitioner,Pediatric Nurse Practitioner (PNP),10/20/1998
+273,V070507,,Nursing Service,Nurse Practitioner,School Nurse Practitioner,10/20/1998
+309,V070935,163WX1000N,Nursing Service,Registered Nurse,Operating Room,7/12/2017
+320,V070946,163WP2200N,Nursing Service,Registered Nurse,Post-Anesthesia,7/12/2017
+327,V070800,,Nursing Service,Other Nursing Services (Non-R.N.s),,10/20/1998
+328,V070801,,Nursing Service,Other Nursing Services (Non-R.N.s),Christian Science Nurse,10/20/1998
+329,V070803,,Nursing Service,Other Nursing Services (Non-R.N.s),Home Health Aide,10/20/1998
+331,V070806,,Nursing Service,Other Nursing Services (Non-R.N.s),Nurse's Aide,10/20/1998
+334,V040000,,Dietary and Nutritional Service,,,10/20/1998
+335,V040100,1327D0700N,Dietary and Nutritional Service,Dietary Manager,Dietary Management,7/12/2017
+336,V040101,,Dietary and Nutritional Service,Dietary Manager,Certified Dietary Manager,10/20/1998
+344,V050000,,Emergency Medical Service,,,10/20/1998
+348,V050400,,Emergency Medical Service,First Responder (lower skill level),,10/20/1998
+349,V010000,,Behavioral Health and Social Service,,,10/20/1998
+353,V010402,103GC0700X,Behavioral Health & Social Service Providers,Clinical Neuropsychologist,Clinical,1/26/2009
+359,V010300,103S00000N,Behavioral Health and Social Service,Psychoanalyst,,7/12/2017
+360,V010301,103SA1800N,Behavioral Health and Social Service,Psychoanalyst,Affiliate,7/12/2017
+361,V010302,103SA1400N,Behavioral Health and Social Service,Psychoanalyst,Associate,7/12/2017
+372,V130000,,"Respiratory, Rehabilitative and Restorative Service",,,10/20/1998
+373,V130504,,"Respiratory, Rehabilitative and Restorative Service",Respiratory Care Practitioner,Inhalation Therapist,10/20/1998
+374,V130505,,"Respiratory, Rehabilitative and Restorative Service",Respiratory Care Practitioner,Pulmonary Function Technician,10/20/1998
+376,V130508,225900000N,"Respiratory, Rehabilitative and Restorative Service",Respiratory Therapist,,7/12/2017
+377,V130501,,"Respiratory, Rehabilitative and Restorative Service",Respiratory Care Practitioner,Certified Respiratory Therapy Technician,10/20/1998
+378,V130502,,"Respiratory, Rehabilitative and Restorative Service",Respiratory Care Practitioner,Graduate Respiratory Therapist,10/20/1998
+379,V130503,,"Respiratory, Rehabilitative and Restorative Service",Respiratory Care Practitioner,Graduate Respiratory Therapy Technician,10/20/1998
+380,V130507,,"Respiratory, Rehabilitative and Restorative Service",Respiratory Care Practitioner,Registered Respiratory Therapist,10/20/1998
+381,V130509,,"Respiratory, Rehabilitative and Restorative Service",Respiratory Care Practitioner,Respiratory Therapy Assistant,10/20/1998
+382,V130510,,"Respiratory, Rehabilitative and Restorative Service",Respiratory Care Practitioner,Respiratory Therapy Technician,10/20/1998
+394,V130401,,"Respiratory, Rehabilitative and Restorative Service",Rehabilitation Practitioner,Associate Rehabilitation Practitioner,10/20/1998
+395,V130402,,"Respiratory, Rehabilitative and Restorative Service",Rehabilitation Practitioner,Professional Rehabilitation Practitioner,10/20/1998
+397,V130403,,"Respiratory, Rehabilitative and Restorative Service",Rehabilitation Practitioner,Rehabilitation Coordinator,10/20/1998
+401,V130103,,"Respiratory, Rehabilitative and Restorative Service",Occupational Therapist,Registered Occupational Therapist,10/20/1998
+403,V130200,,"Respiratory, Rehabilitative and Restorative Service",Other,,10/20/1998
+411,V130208,,"Respiratory, Rehabilitative and Restorative Service",Other,Orthotist-Prosthetist,10/20/1998
+413,V130212,,"Respiratory, Rehabilitative and Restorative Service",Other,Vocational Specialist,10/20/1998
+414,V130210,,"Respiratory, Rehabilitative and Restorative Service",Other,Rehabilitation Coordinator,10/20/1998
+415,V130211,,"Respiratory, Rehabilitative and Restorative Service",Other,Rehabilitation Counselor,10/20/1998
+416,V150000,,"Technologists, Technicians and Other Technical Service",,,10/20/1998
+417,V150100,,"Technologists, Technicians and Other Technical Service",Clinical Pathology,,10/20/1998
+418,V150101,,"Technologists, Technicians and Other Technical Service",Clinical Pathology,Clinical Chemist,10/20/1998
+419,V150102,,"Technologists, Technicians and Other Technical Service",Clinical Pathology,Clinical Chemistry Technologist,10/20/1998
+420,V150103,,"Technologists, Technicians and Other Technical Service",Clinical Pathology,Cytotechnologist,10/20/1998
+433,V150116,,"Technologists, Technicians and Other Technical Service",Clinical Pathology,Technologist in Blood Banking,10/20/1998
+434,V150117,,"Technologists, Technicians and Other Technical Service",Clinical Pathology,Technologist in Chemistry,10/20/1998
+435,V150118,,"Technologists, Technicians and Other Technical Service",Clinical Pathology,Technologist in Hematology,10/20/1998
+437,V150120,,"Technologists, Technicians and Other Technical Service",Clinical Pathology,Technologist in Microbiology,10/20/1998
+438,V150200,,"Technologists, Technicians and Other Technical Service",Clinical Services,,10/20/1998
+441,V150203,246VC2901N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Cardiovascular: Invasive Technology,7/12/2017
+442,V150204,246VC0100N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Cardiology,7/12/2017
+443,V150205,246VC2400N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Cardiopulmonary-Cardiovascular,7/12/2017
+444,V150206,,"Technologists, Technicians and Other Technical Service",Clinical Services,Cardiothoracic Technician,10/20/1998
+445,V150207,246VP3600N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Perfusionist,7/12/2017
+446,V150208,246WE0400N,"Technologists, Technicians and Other Technical Service","Technician, Cardiology",ECG,7/12/2017
+451,V150213,,"Technologists, Technicians and Other Technical Service",Clinical Services,IV Therapist,10/20/1998
+453,V150215,,"Technologists, Technicians and Other Technical Service",Clinical Services,Pulmonary Clinician,10/20/1998
+455,V150217,,"Technologists, Technicians and Other Technical Service",Clinical Services,Renal Dialysis Technologist,10/20/1998
+456,V150218,246ZS0400X,"Technologists, Technicians and Other Technical Service Providers","Specialist/Technologist, Other",Surgical,7/12/2017
+457,V150219,,"Technologists, Technicians and Other Technical Service",Clinical Services,Ultrasound Technologist,10/20/1998
+458,V150300,,"Technologists, Technicians and Other Technical Service",Radiologic Sciences,,10/20/1998
+460,V150302,,"Technologists, Technicians and Other Technical Service",Radiologic Sciences,Computed Tomography Technologist,10/20/1998
+462,V150304,246VS1301N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology","Sonography, Diagnostic Cardiac",7/12/2017
+463,V150305,,"Technologists, Technicians and Other Technical Service",Radiologic Sciences,Diagnostic Imaging Operation Technologist,10/20/1998
+465,V150307,,"Technologists, Technicians and Other Technical Service",Radiologic Sciences,Magnetic Resonance Technologist,10/20/1998
+467,V150309,,"Technologists, Technicians and Other Technical Service",Radiologic Sciences,Nuclear Medicine Technician,10/20/1998
+469,V150311,2471R0003N,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Radiation Physicist,7/12/2017
+471,V150313,2471R1500N,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Radiographer,7/12/2017
+472,V150314,,"Technologists, Technicians and Other Technical Service",Radiologic Sciences,Radiologic Technician - Limited,10/20/1998
+473,V150315,,"Technologists, Technicians and Other Technical Service",Radiologic Sciences,Radiologic Technologist,10/20/1998
+474,V150316,2471D1300N,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,"Dosimetrist, Medical",7/12/2017
+475,V150317,,"Technologists, Technicians and Other Technical Service",Radiologic Sciences,Vascular Technologist,10/20/1998
+476,V150400,,"Technologists, Technicians and Other Technical Service",Research,,10/20/1998
+477,V150401,,"Technologists, Technicians and Other Technical Service",Research,Animal Care Technician,10/20/1998
+478,V150402,,"Technologists, Technicians and Other Technical Service",Research,Animal Room Attendant,10/20/1998
+481,V150405,,"Technologists, Technicians and Other Technical Service",Research,Graphics Designer,10/20/1998
+484,V150408,,"Technologists, Technicians and Other Technical Service",Research,Medical Media Manager,10/20/1998
+485,V150409,,"Technologists, Technicians and Other Technical Service",Research,Research Data Abstracter/Coder,10/20/1998
+486,V150410,,"Technologists, Technicians & Other Technical Services",Research,Research Study Specialist,10/20/1998
+487,V150411,,"Technologists, Technicians and Other Technical Service",Research,Research Technician,10/20/1998
+488,V150412,,"Technologists, Technicians and Other Technical Service",Research,Research Technologist,10/20/1998
+489,V150413,,"Technologists, Technicians & Other Technical Services",Research,Veterinarian,10/20/1998
+491,V080000,,Other Service,,,10/20/1998
+494,V080212,,Other Service,Driver,Taxi Driver,10/20/1998
+495,V080203,,Other Service,Driver,Volunteer Driver,10/20/1998
+496,V080201,,Other Service,Driver,Paid Driver,10/20/1998
+497,V080300,,Other Service,Electrologist,,10/20/1998
+498,V080400,,Other Service,Home Health Aide,,10/20/1998
+500,V080600,,Other Service,Homemaker,,10/20/1998
+502,V080800,,Other Service,Medical Record Administrator,,10/20/1998
+503,V080900,,Other Service,Medical Record Technician,,10/20/1998
+506,V081200,,Other Service,Nursing Home Administrator,,10/20/1998
+507,V081400,,Other Service,Perfusionist,,10/20/1998
+508,V081500,,Other Service,Personal Care Attendant,,10/20/1998
+509,V081600,,Other Service,Phlebotomist (non-nurse),,10/20/1998
+510,V081300,,Other Service,Other (as specified),,10/20/1998
+511,V130500,,"Respiratory, Rehabilitative and Restorative Service",Respiratory Care Practitioner,,10/20/1998
+515,V010412,103TE1000X,Behavioral Health & Social Service Providers,Psychologist,Educational,1/26/2009
+517,V010414,103TM1700X,Behavioral Health & Social Service Providers,Psychologist,Men & Masculinity,1/26/2009
+519,V010416,103TP2700X,Behavioral Health & Social Service Providers,Psychologist,Psychotherapy,1/26/2009
+522,V010419,103TW0100X,Behavioral Health & Social Service Providers,Psychologist,Women,1/26/2009
+537,V100316,364SN0004N,Physician Assistants & Advanced Practice Nursing,Clinical Nurse Specialist,"Neonatal, High-Risk",7/12/2017
+549,V100332,364SR1300N,Physician Assistants & Advanced Practice Nursing,Clinical Nurse Specialist,Rural Health,7/12/2017
+561,V100612,363LP0223N,Physician Assistants & Advanced Practice Nursing,Nurse Practitioner,Pediatrics: Acute Care,7/12/2017
+569,V118301,203BA0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,Adolescent Medicine,7/12/2017
+570,V118302,203BA0001N,Physicians (M.D. and D.O.),Physician/Osteopath,Adolescent Medicine: Family Practice,7/12/2017
+571,V118303,203BA0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Aerospace Medicine,7/12/2017
+572,V118304,203BA0202N,Physicians (M.D. and D.O.),Physician/Osteopath,Allergy & Immunology: Internal Medicine,7/12/2017
+573,V118305,203BA0501N,Physicians (M.D. and D.O.),Physician/Osteopath,"Adolescent Only, Under 16",7/12/2017
+574,V118306,203BA0502N,Physicians (M.D. and D.O.),Physician/Osteopath,"Adolescent Only, Under 21",7/12/2017
+575,V118307,203BA0503N,Physicians (M.D. and D.O.),Physician/Osteopath,"Age Specific, Greater than 1 Year Old",7/12/2017
+576,V118308,203BA0504N,Physicians (M.D. and D.O.),Physician/Osteopath,"Age Specific, Newborns Only",7/12/2017
+577,V118309,203BB0000N,Physicians (M.D. and D.O.),Physician/Osteopath,Blood Banking,7/12/2017
+578,V118310,203BC0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Cardiac Electrophysiology, Clinical",7/12/2017
+579,V118311,203BC0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,Critical Care Medicine,7/12/2017
+580,V118312,203BD0300N,Physicians (M.D. and D.O.),Physician/Osteopath,Diabetes,7/12/2017
+581,V118313,203BE0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Endocrinology,7/12/2017
+582,V118314,203BG0300N,Physicians (M.D. and D.O.),Physician/Osteopath,Geriatric Medicine,7/12/2017
+583,V118315,203BG0400N,Physicians (M.D. and D.O.),Physician/Osteopath,Gynecology,7/12/2017
+584,V118316,203BH0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,Hematology,7/12/2017
+585,V118317,203BI0001N,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory",7/12/2017
+586,V118318,203BI0003Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Dermatological",7/12/2017
+587,V118319,203BI0004Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology: Laboratory, Diagnostic",7/12/2017
+588,V118320,203BI0400N,Physicians (M.D. and D.O.),Physician/Osteopath,Infertility,7/12/2017
+589,V118321,203BN0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Neonatology,7/12/2017
+590,V118322,203BP0903Y,Physicians (M.D. and D.O.),Physician/Osteopath,Public Health: Preventive Medicine,7/12/2017
+591,V118323,203BP1200N,Physicians (M.D. and D.O.),Physician/Osteopath,Pharmacotherapy,7/12/2017
+592,V118324,203BP1300N,Physicians (M.D. and D.O.),Physician/Osteopath,Psychopharmacy,7/12/2017
+593,V118325,203BP2900N,Physicians (M.D. and D.O.),Physician/Osteopath,Pain Medicine,7/12/2017
+594,V118326,203BR0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Radiology, Angiography & Interventional",7/12/2017
+595,V118327,203BR0203N,Physicians (M.D. and D.O.),Physician/Osteopath,"Radiology, Therapeutic",7/12/2017
+596,V118328,203BR0300N,Physicians (M.D. and D.O.),Physician/Osteopath,Radium Therapy,7/12/2017
+597,V118329,203BR0600N,Physicians (M.D. and D.O.),Physician/Osteopath,Rhinology,7/12/2017
+598,V118330,203BR0700Y,Physicians (M.D. and D.O.),Physician/Osteopath,Roentgenology,7/12/2017
+599,V118331,203BR0701Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Roentgenology, Diagnostic",7/12/2017
+600,V118332,203BS0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine,7/12/2017
+601,V118333,203BS0104N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Abdominal",7/12/2017
+602,V118334,203BS0123Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Facial Plastic",7/12/2017
+603,V118335,203BT0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Toxicology, Medical",7/12/2017
+604,V118336,203BT0100N,Physicians (M.D. and D.O.),Physician/Osteopath,Thermography,7/12/2017
+605,V118337,203BX0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Occupational Medicine,7/12/2017
+606,V118338,203BX0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,Oncology,7/12/2017
+607,V118339,203BX0601N,Physicians (M.D. and D.O.),Physician/Osteopath,Otorhinolaryngology & Head-Neck,7/12/2017
+608,V118340,203BX0800N,Physicians (M.D. and D.O.),Physician/Osteopath,Orthopedic,7/12/2017
+611,V130310,2251C0400N,"Respiratory, Rehabilitative and Restorative Service",Physical Therapist,Case Management,7/12/2017
+614,V130511,2259P1700N,"Respiratory, Rehabilitative and Restorative Service",Respiratory Therapist,Perinatal,7/12/2017
+617,V130104,225XC0400N,"Respiratory, Rehabilitative and Restorative Service",Occupational Therapist,Case Management,7/12/2017
+629,V150701,246VC2902N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Cardiovascular: Noninvasive Technology,7/12/2017
+630,V150702,246VC2903N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Cardiovascular: Vascular Technology,7/12/2017
+631,V150703,246VV0100N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Vascular,7/12/2017
+632,V150801,246WC3000N,"Technologists, Technicians and Other Technical Service","Technician, Cardiology",Cardiographic,7/12/2017
+636,V151002,246ZF0200N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Other",Forensic,7/12/2017
+638,V151004,246ZV0500N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Other",Virology,7/12/2017
+641,V150320,2471M1201N,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Magnetic Resonance Imaging (MRI): Radiation Therapy,7/12/2017
+644,V150323,2471Q0002N,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Quality Management: Radiographer,7/12/2017
+645,V160101,353BL0002N,Physicians (Other Roles),Physician/Osteopath,Laboratory Service Provider,7/12/2017
+646,V160102,353BS0900N,Physicians (Other Roles),Physician/Osteopath,Supplier,7/12/2017
+659,V100400,366B00000N,Physician Assistants & Advanced Practice Nursing,"Midwife, Certified",,12/20/2002
+680,V082200,173W00000X,Other Service,Registered Nurse,,7/12/2017
+684,V090201,184700000X,Pharmacy Service,Technician,,7/12/2017
+685,V110403,203BA0004X,Physicians (M.D. and D.O.),Physician/Osteopath,Anesthesiology: Pediatric Anesthesiology,7/12/2017
+686,V110703,203BD0002X,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatology: Pediatric Dermatology,7/12/2017
+687,V110804,203BE0005X,Physicians (M.D. and D.O.),Physician/Osteopath,Emergency Medicine: Undersea and Hyperbaric Medicine,7/12/2017
+688,V111517,203BI0008X,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Hepatology,7/12/2017
+689,V111519,203BI0009X,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Pediatrics,7/12/2017
+690,V111521,203BI0010X,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Pulmonary Critical Care Medicine,7/12/2017
+691,V111518,203BI0011X,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Interventional Cardiology,7/12/2017
+692,V111610,203BL0001X,Physicians (M.D. and D.O.),Physician/Osteopath,Legal Medicine,7/12/2017
+693,V111906,203BM0001X,Physicians (M.D. and D.O.),Physician/Osteopath,Medical Genetics: Molecular Genetic Pathology,7/12/2017
+694,V112101,203BN0006X,Physicians (M.D. and D.O.),Physician/Osteopath,Neurological Surgery: Pediatric Neurological Surgery,7/12/2017
+695,V110404,203BP0000X,Physicians (M.D. and D.O.),Physician/Osteopath,Pain Management,7/12/2017
+696,V117402,203BP0002X,Physicians (M.D. and D.O.),Physician/Osteopath,Plastic Surgery: Craniofacial Surgery,7/12/2017
+697,V113715,203BP0003X,Physicians (M.D. and D.O.),Physician/Osteopath,Pathology: Selective Pathology,7/12/2017
+698,V114504,203BP0004X,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine and Rehabilitation: Spinal Cord Injury,7/12/2017
+699,V114809,203BP0005X,Physicians (M.D. and D.O.),Physician/Osteopath,Psychiatry & Neurology: Neurodevelopmental Disabilities,7/12/2017
+700,V114002,203BP0006X,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatrics: Developmental - Behavioral Pediatrics,7/12/2017
+701,V113716,203BP0007X,Physicians (M.D. and D.O.),Physician/Osteopath,Pathology: Molecular Genetic Pathology,7/12/2017
+702,V114001,203BP0008X,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatrics: Neurodevelopmental Disabilities,7/12/2017
+703,V114501,203BP0009X,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine & Rehabilitation: Pain Management,7/12/2017
+704,V114502,203BP0010X,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine & Rehabilitation: Pediatric Rehabilitation Medicine,7/12/2017
+705,V114608,203BP0011X,Physicians (M.D. and D.O.),Physician/Osteopath,Preventive Medicine: Undersea and Hyperbaric Medicine,7/12/2017
+706,V117403,203BP0013X,Physicians (M.D. and D.O.),Physician/Osteopath,Plastic Surgery: Plastic Surgery Within the Head and Neck,7/12/2017
+707,V114810,203BP0014X,Physicians (M.D. and D.O.),Physician/Osteopath,Psychiatry & Neurology: Pain Management,7/12/2017
+708,V111520,203BP3700X,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Peripheral Vascular Disease,7/12/2017
+709,V115308,203BR0004X,Physicians (M.D. and D.O.),Physician/Osteopath,Radiology: Abdominal Radiology,7/12/2017
+710,V115309,203BR0005X,Physicians (M.D. and D.O.),Physician/Osteopath,Radiology: Musculoskeletal Radiology,7/12/2017
+711,V118343,203BS0008X,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine - OMM,7/12/2017
+712,V114607,203BS0009X,Physicians (M.D. and D.O.),Physician/Osteopath,Preventive Medicine: Sports Medicine,7/12/2017
+713,V114503,203BS0010X,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine & Rehabilitation: Sports Medicine,7/12/2017
+714,V116801,203BS0134X,Physicians (M.D. and D.O.),Physician/Osteopath,Surgery: Micrographic Surgery,7/12/2017
+715,V118201,203BU0002X,Physicians (M.D. and D.O.),Physician/Osteopath,"Urology, Pediatric Urology",7/12/2017
+716,V118341,203BX0004X,Physicians (M.D. and D.O.),Physician/Osteopath,Orthopedic Surgery: Foot and Ankle Orthopedics,7/12/2017
+717,V118342,203BX0005X,Physicians (M.D. and D.O.),Physician/Osteopath,Orthopedic Surgery: Sports Medicine,7/12/2017
+718,V113001,203BX0006X,Physicians (M.D. and D.O.),Physician/Osteopath,Opthalmology: Pediatric Opthalmology,7/12/2017
+725,V150704,246V00000X,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",,7/12/2017
+732,V160100,353B00000X,Physicians (Other Roles),Physician/Osteopath (Other Roles),,7/12/2017
+741,V082300,177F00000X,Other Service Providers,Lodging,,7/12/2017
+956,,332100000X,Suppliers,Department of Veterans Affairs (VA) Pharmacy,,7/12/2017
+957,,251300000X,Agencies,Local Education Agency (LEA),,7/12/2017
+958,,251B00000X,Agencies,Case Management,,7/12/2017
+959,,251S00000X,Agencies,Community/Behavioral Health,,7/12/2017
+960,,251C00000X,Agencies,"Day Training, Developmentally Disabled Services",,7/12/2017
+961,,252Y00000X,Agencies,Early Intervention Provider Agency,,7/12/2017
+963,,251F00000X,Agencies,Home Infusion,,7/12/2017
+966,,251T00000X,Agencies,PACE Provider Organization,,7/12/2017
+971,,261QM0855X,Ambulatory Health Care Facilities,Clinic/Center,Adolescent and Children Mental Health,7/12/2017
+972,,261QA0600X,Ambulatory Health Care Facilities,Clinic/Center,Adult Day Care,7/12/2017
+974,,261QA0005X,Ambulatory Health Care Facilities,Clinic/Center,Ambulatory Family Planning Facility,7/12/2017
+978,,261QA3000X,Ambulatory Health Care Facilities,Clinic/Center,Augmentative Communication,7/12/2017
+979,,261QB0400X,Ambulatory Health Care Facilities,Clinic/Center,Birthing,7/12/2017
+980,,261QC1500X,Ambulatory Health Care Facilities,Clinic/Center,Community Health,7/12/2017
+981,,261QC1800X,Ambulatory Health Care Facilities,Clinic/Center,Corporate Health,7/12/2017
+982,,261QC0050X,Ambulatory Health Care Facilities,Clinic/Center,Critical Access Hospital,7/12/2017
+984,,261QD1600X,Ambulatory Health Care Facilities,Clinic/Center,Developmental Disabilities,7/12/2017
+985,,261QE0002X,Ambulatory Health Care Facilities,Clinic/Center,Emergency Care,7/12/2017
+986,,261QE0800X,Ambulatory Health Care Facilities,Clinic/Center,Endoscopy,7/12/2017
+988,,261QF0050X,Ambulatory Health Care Facilities,Clinic/Center,"Family Planning, Non-Surgical",7/12/2017
+990,,261QG0250X,Ambulatory Health Care Facilities,Clinic/Center,Genetics,7/12/2017
+991,,261QH0100X,Ambulatory Health Care Facilities,Clinic/Center,Health Service,7/12/2017
+992,,261QH0700X,Ambulatory Health Care Facilities,Clinic/Center,Hearing and Speech,7/12/2017
+993,,261QI0500X,Ambulatory Health Care Facilities,Clinic/Center,Infusion Therapy,7/12/2017
+994,,261QL0400X,Ambulatory Health Care Facilities,Clinic/Center,Lithotripsy,7/12/2017
+995,,261QM1200X,Ambulatory Health Care Facilities,Clinic/Center,Magnetic Resonance Imaging (MRI),7/12/2017
+997,,261QM3000X,Ambulatory Health Care Facilities,Clinic/Center,Medically Fragile Intants and Children Day Care,7/12/2017
+1000,,261QM1000X,Ambulatory Health Care Facilities,Clinic/Center,Migrant Health,7/12/2017
+1001,,261QM1103X,Ambulatory Health Care Facilities,Clinic/Center,Military Ambulatory Procedure Visits Operational (Transportable),7/12/2017
+1002,,261QM1101X,Ambulatory Health Care Facilities,Clinic/Center,Military and U.S. Coast Guard Ambulatory Procedure,7/12/2017
+1003,,261QM1102X,Ambulatory Health Care Facilities,Clinic/Center,Military Outpatient Operational (Transportable) Component,7/12/2017
+1004,,261QM1100X,Ambulatory Health Care Facilities,Clinic/Center,Military/U.S. Coast Guard Outpatient,7/12/2017
+1006,,261QX0100X,Ambulatory Health Care Facilities,Clinic/Center,Occupational Medicine,7/12/2017
+1007,,261QX0200X,Ambulatory Health Care Facilities,Clinic/Center,Oncology,7/12/2017
+1008,,261QX0203X,Ambulatory Health Care Facilities,Clinic/Center,"Oncology, Radiation",7/12/2017
+1010,,261QS0112X,Ambulatory Health Care Facilities,Clinic/Center,Oral and Maxillofacial Surgery,7/12/2017
+1011,,261QP3300X,Ambulatory Health Care Facilities,Clinic/Center,Pain,7/12/2017
+1013,,261QP1100X,Ambulatory Health Care Facilities,Clinic/Center,Podiatric,7/12/2017
+1014,,261QP2300X,Ambulatory Health Care Facilities,Clinic/Center,Primary Care,7/12/2017
+1015,,261QP2400X,Ambulatory Health Care Facilities,Clinic/Center,Prison Health,7/12/2017
+1016,,261QP0904X,Ambulatory Health Care Facilities,Clinic/Center,"Public Health, Federal",7/12/2017
+1019,,261QR0206X,Ambulatory Health Care Facilities,Clinic/Center,"Radiology, Mammography",7/12/2017
+1022,,261QR0800X,Ambulatory Health Care Facilities,Clinic/Center,Recovery Care,7/12/2017
+1024,,261QR0404X,Ambulatory Health Care Facilities,Clinic/Center,"Rehabilitation, Cardiac Facilities",7/12/2017
+1026,,261QR0405X,Ambulatory Health Care Facilities,Clinic/Center,"Rehabilitation, Substance Use Disorder",7/12/2017
+1027,,261QR1100X,Ambulatory Health Care Facilities,Clinic/Center,Research,7/12/2017
+1029,,261QS1200X,Ambulatory Health Care Facilities,Clinic/Center,Sleep Disorder Diagnostic,7/12/2017
+1031,,261QU0200X,Ambulatory Health Care Facilities,Clinic/Center,Urgent Care,7/12/2017
+1032,,273100000X,Hospital Units,Epilepsy Unit,,7/12/2017
+1036,,276400000X,Hospital Units,"Rehabilitation, Substance Use Disorder Unit",,7/12/2017
+1037,,287300000X,Hospitals,Christian Science Sanitorium,,10/1/2009
+1038,,281P00000X,Hospitals,Chronic Disease Hospital,,7/12/2017
+1042,,282NR1301X,Hospitals,General Acute Care Hospital,Rural,7/12/2017
+1046,,2865C1500X,Hospitals,Military Hospital,Community Health,4/1/2005
+1048,,2865X1600X,Hospitals,Military Hospital,Military General Acute Care Hospital. Operational (Transportable),7/12/2017
+1055,,292200000X,Laboratories,Dental Laboratory,,7/12/2017
+1058,,302F00000X,Managed Care Organizations,Exclusive Provider Organization,,7/12/2017
+1060,,305S00000X,Managed Care Organizations,Point of Service,,7/12/2017
+1061,,305R00000X,Managed Care Organizations,Preferred Provider Organization,,7/12/2017
+1062,,311500000X,Nursing & Custodial Care Facilities,Alzheimer Center (Dementia Center),,7/12/2017
+1063,,310400000X,Nursing & Custodial Care Facilities,Assisted Living Facility,,7/12/2017
+1067,,311Z00000X,Nursing & Custodial Care Facilities,Custodial Care Facility,,7/12/2017
+1068,,311ZA0620X,Nursing & Custodial Care Facilities,Custodial Care Facility,Adult Care Home,7/12/2017
+1069,,315D00000X,Nursing & Custodial Care Facilities,"Hospice, Inpatient",,7/12/2017
+1070,,310500000X,Nursing & Custodial Care Facilities,"Intermediate Care Facility, Mental Illness",,7/12/2017
+1075,,320800000X,Residential Treatment Facilities,"Community Based Residential Treatment Facility, Mental Illness",,7/12/2017
+1076,,320900000X,Residential Treatment Facilities,"Community Based Residential Treatment, Mental Retardation and/or Developmental D",,7/12/2017
+1078,,322D00000X,Residential Treatment Facilities,Psychiatric Residential Treatment Facility,,7/12/2017
+1079,,320600000X,Residential Treatment Facilities,"Residential Treatment Facility, Emotionally Disturbed Children",,7/12/2017
+1080,,320700000X,Residential Treatment Facilities,"Residential Treatment Facility, Mental Retardation and/or Developmental Disabili",,7/12/2017
+1081,,324500000X,Residential Treatment Facilities,ties,,7/12/2017
+1084,,385HR2050X,Respite Care Facility,Substance Abuse Rehabilitation Facility,Respite Care Camp,7/12/2017
+1088,,331L00000X,Suppliers,Respite Care,,7/12/2017
+1092,,332BN1400X,Suppliers,Durable Medical Equipment & Medical Supplies,Nursing Facility Supplies,7/12/2017
+1094,,332BP3500X,Suppliers,Durable Medical Equipment & Medical Supplies,Parenteral & Enteral Nutrition,7/12/2017
+1095,,333300000X,Suppliers,Durable Medical Equipment & Medical Supplies,,7/12/2017
+1096,,332G00000X,Suppliers,Durable Medical Equipment & Medical Supplies,,7/12/2017
+1097,,332H00000X,Suppliers,Emergency Response System Companies,,7/12/2017
+1098,,332S00000X,Suppliers,Eye Bank,,7/12/2017
+1099,,332U00000X,Suppliers,"Eyewear Supplier (Equipment, not the service)",,7/12/2017
+1100,,332800000X,Suppliers,Hearing Aid Equipment,,7/12/2017
+1101,,332000000X,Suppliers,Home Delivered Meals,,7/12/2017
+1102,,332900000X,Suppliers,Indian Health Service/Tribal/Urban Indian Health (I/T/U) Pharmacy,,7/12/2017
+1121,,347B00000X,Transportation Services,Military/U.S. Coast Guard Pharmacy,,7/12/2017
+1122,,341800000X,Transportation Services,Non-Pharmacy Dispensing Site,,7/12/2017
+1123,,3418M1120X,Transportation Services,Bus,"Military or U.S. Coast Guard Ambulance, Air Transport",7/12/2017
+1124,,3418M1110X,Transportation Services,Military/U.S. Coast Guard Transport,"Military or U.S. Coast Guard Ambulance, Ground Transport",7/12/2017
+1127,,347C00000X,Transportation Services,Military/U.S. Coast Guard Transport,,7/12/2017
+1128,,343800000X,Transportation Services,Non-emergency Medical Transport (VAN),,7/12/2017
+1129,,344600000X,Transportation Services,Private Vehicle,,7/12/2017
+1130,,347D00000X,Transportation Services,Secured Medical Transport (VAN),,7/12/2017
+1131,,347E00000X,Transportation Services,Taxi,,7/12/2017
+1136,,253J00000X,Agencies,Train,,7/12/2017
+1150,,253Z00000X,Agencies,Transportation Broker,,7/12/2017
+1161,,344800000X,Transportation Services,Foster Care Agency,,7/12/2017
+1165,,174200000X,Other Service Providers,In Home Supportive Care,,7/12/2017
+1171,V182605,207RH0005X,Allopathic & Osteopathic Physicians,Air Carrier,Hypertension Specialist,7/12/2017
+1173,,335G00000X,Suppliers,Meals,,7/12/2017
+1179,V110403,207LP3000X,Allopathic & Osteopathic Physicians,Internal Medicine,Pediatric Anesthesiology,7/12/2017
+1198,V182605,2081N0008X,Allopathic & Osteopathic Physicians,Medical Foods Supplier,Neuromuscular Medicine,7/12/2017
+1200,V182916,2084B0040X,Allopathic & Osteopathic Physicians,Anesthesiology,Behavioral Neurology & Neuropsychiatry,7/12/2017
+1217,,261QB0400X,Ambulatory Health Care Facilities,Physical Medicine & Rehabilitation,Birthing,7/12/2017
+1302,V110000,207R00000X,Allopathic & Osteopathic Physicians,Clinic/Center,,7/12/2017
+1304,V111500,207RG0100X,Allopathic & Osteopathic Physicians,Local Education Agency (LEA),Gastroenterology,7/12/2017
+1305,V111507,207RG0100X,Allopathic & Osteopathic Physicians,Internal Medicine,Gastroenterology,7/12/2017
+1320,V183009,2085R0001X,Allopathic & Osteopathic Physicians,Internal Medicine,Radiation Oncology,7/12/2017
+1321,V115500,2085R0202X,Allopathic & Osteopathic Physicians,Pediatrics,Diagnostic Radiology,7/12/2017
+1322,V183001,2085R0202X,Allopathic & Osteopathic Physicians,Radiology,Diagnostic Radiology,7/12/2017
+1323,V183004,2085R0202X,Allopathic & Osteopathic Physicians,Radiology,Diagnostic Radiology,7/12/2017
+1327,V010300,,Behavioral Health and Social Service,Radiology,,7/12/2017
+1328,V010301,,Behavioral Health and Social Service,Radiology,Affiliate,7/12/2017
+1329,V010302,,Behavioral Health and Social Service,Psychoanalyst,Associate,7/12/2017
+1332,V040100,,Dietary and Nutritional Service,Psychoanalyst,Dietary Management,7/12/2017
+1364,V110100,,Physicians (M.D. and D.O.),,Addiction Medicine,7/12/2017
+1365,V110200,,Physicians (M.D. and D.O.),Physician/Osteopath,Allergy,7/12/2017
+1366,V110300,,Physicians (M.D. and D.O.),Physician/Osteopath,Allergy & Immunology,7/12/2017
+1367,V110400,,Physicians (M.D. and D.O.),Physician/Osteopath,Anesthesiology,7/12/2017
+1368,V110401,,Physicians (M.D. and D.O.),Physician/Osteopath,Critical Care Medicine: Anesthesiology,7/12/2017
+1369,V110403,,Physicians (M.D. and D.O.),Physician/Osteopath,Anesthesiology: Pediatric Anesthesiology,7/12/2017
+1370,V110500,,Physicians (M.D. and D.O.),Physician/Osteopath,Body Imaging,7/12/2017
+1371,V110600,,Physicians (M.D. and D.O.),Physician/Osteopath,Cardiology,7/12/2017
+1372,V110700,,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatology,7/12/2017
+1373,V110702,,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatopathology: Dermatology,7/12/2017
+1374,V110703,,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatology: Pediatric Dermatology,7/12/2017
+1375,V111501,,Physicians (M.D. and D.O.),Physician/Osteopath,Adolescent Medicine: Internal Medicine,7/12/2017
+1376,V111502,,Physicians (M.D. and D.O.),Physician/Osteopath,Cardiac Electrophysiology,7/12/2017
+1377,V111503,,Physicians (M.D. and D.O.),Physician/Osteopath,Cardiovascular Disease,7/12/2017
+1378,V111505,,Physicians (M.D. and D.O.),Physician/Osteopath,Critical Care Medicine: Internal Medicine,7/12/2017
+1379,V111903,,Physicians (M.D. and D.O.),Physician/Osteopath,"Cytogenetics, Clinical",7/12/2017
+1380,V112901,,Physicians (M.D. and D.O.),Physician/Osteopath,Critical Care Medicine: OB/GYN,7/12/2017
+1381,V113704,,Physicians (M.D. and D.O.),Physician/Osteopath,Blood Banking & Transfusion Medicine,7/12/2017
+1382,V113707,,Physicians (M.D. and D.O.),Physician/Osteopath,Cytopathology,7/12/2017
+1383,V113708,,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatopathology,7/12/2017
+1384,V114201,,Physicians (M.D. and D.O.),Physician/Osteopath,Adolescent Medicine: Pediatrics,7/12/2017
+1385,V114601,,Physicians (M.D. and D.O.),Physician/Osteopath,Aerospace Medicine: Preventive Medicine,7/12/2017
+1386,V116000,,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatology Micrographic Surgery,7/12/2017
+1387,V118301,,Physicians (M.D. and D.O.),Physician/Osteopath,Adolescent Medicine,7/12/2017
+1388,V118302,,Physicians (M.D. and D.O.),Physician/Osteopath,Adolescent Medicine: Family Practice,7/12/2017
+1389,V118303,,Physicians (M.D. and D.O.),Physician/Osteopath,Aerospace Medicine,7/12/2017
+1390,V118304,,Physicians (M.D. and D.O.),Physician/Osteopath,Allergy & Immunology: Internal Medicine,7/12/2017
+1391,V118305,,Physicians (M.D. and D.O.),Physician/Osteopath,"Adolescent Only, Under 16",7/12/2017
+1392,V118306,,Physicians (M.D. and D.O.),Physician/Osteopath,"Adolescent Only, Under 21",7/12/2017
+1393,V118307,,Physicians (M.D. and D.O.),Physician/Osteopath,"Age Specific, Greater than 1 Year Old",7/12/2017
+1394,V118308,,Physicians (M.D. and D.O.),Physician/Osteopath,"Age Specific, Newborns Only",7/12/2017
+1395,V118309,,Physicians (M.D. and D.O.),Physician/Osteopath,Blood Banking,7/12/2017
+1396,V118310,,Physicians (M.D. and D.O.),Physician/Osteopath,"Cardiac Electrophysiology, Clinical",7/12/2017
+1397,V118311,,Physicians (M.D. and D.O.),Physician/Osteopath,Critical Care Medicine,7/12/2017
+1398,V118312,,Physicians (M.D. and D.O.),Physician/Osteopath,Diabetes,7/12/2017
+1399,V110301,,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory: Allergy & Immunology",7/12/2017
+1400,V110402,,Physicians (M.D. and D.O.),Physician/Osteopath,Pain Management - Anesthesiology,7/12/2017
+1401,V110404,,Physicians (M.D. and D.O.),Physician/Osteopath,Pain Management,7/12/2017
+1402,V110701,,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory Dermatological",7/12/2017
+1403,V110800,,Physicians (M.D. and D.O.),Physician/Osteopath,Emergency Medicine,7/12/2017
+1404,V110804,,Physicians (M.D. and D.O.),Physician/Osteopath,Emergency Medicine: Undersea and Hyperbaric Medicine,7/12/2017
+1405,V110900,,Physicians (M.D. and D.O.),Physician/Osteopath,Family Practice,7/12/2017
+1406,V110901,,Physicians (M.D. and D.O.),Physician/Osteopath,Geriatric Medicine: Family Practice,7/12/2017
+1407,V111000,,Physicians (M.D. and D.O.),Physician/Osteopath,General Practice,7/12/2017
+1408,V111100,,Physicians (M.D. and D.O.),Physician/Osteopath,Geriatric Medicine: General Practice,7/12/2017
+1409,V111200,,Physicians (M.D. and D.O.),Physician/Osteopath,Hematology & Oncology,7/12/2017
+1410,V111500,,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine,7/12/2017
+1411,V111504,,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory: Internal Medicine",7/12/2017
+1412,V111506,,Physicians (M.D. and D.O.),Physician/Osteopath,"Endocrinology, Diabetes & Metabolism",7/12/2017
+1413,V111507,,Physicians (M.D. and D.O.),Physician/Osteopath,Gastroenterology,7/12/2017
+1414,V111508,,Physicians (M.D. and D.O.),Physician/Osteopath,Geriatric Medicine: Internal Medicine,7/12/2017
+1415,V111509,,Physicians (M.D. and D.O.),Physician/Osteopath,Hematology: Internal Medicine,7/12/2017
+1416,V111510,,Physicians (M.D. and D.O.),Physician/Osteopath,Infectious Diseases,7/12/2017
+1417,V111511,,Physicians (M.D. and D.O.),Physician/Osteopath,"Oncology, Medical",7/12/2017
+1418,V111512,,Physicians (M.D. and D.O.),Physician/Osteopath,Nephrology,7/12/2017
+1419,V111517,,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Hepatology,7/12/2017
+1420,V111518,,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Interventional Cardiology,7/12/2017
+1421,V111519,,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Pediatrics,7/12/2017
+1422,V111520,,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Peripheral Vascular Disease,7/12/2017
+1423,V111521,,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Pulmonary Critical Care Medicine,7/12/2017
+1424,V111600,,Physicians (M.D. and D.O.),Physician/Osteopath,Laboratory Medicine,7/12/2017
+1425,V111610,,Physicians (M.D. and D.O.),Physician/Osteopath,Legal Medicine,7/12/2017
+1426,V111800,,Physicians (M.D. and D.O.),Physician/Osteopath,Medical Diseases of the Chest,7/12/2017
+1427,V111900,,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Medical",7/12/2017
+1428,V111901,,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Clinical Biochemical",7/12/2017
+1429,V111902,,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Clinical Biochemical/ Molecular",7/12/2017
+1430,V111904,,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Clinical (M.D.)",7/12/2017
+1431,V111905,,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Clinical Molecular",7/12/2017
+1432,V111906,,Physicians (M.D. and D.O.),Physician/Osteopath,Medical Genetics: Molecular Genetic Pathology,7/12/2017
+1433,V112000,,Physicians (M.D. and D.O.),Physician/Osteopath,Neopathology,7/12/2017
+1434,V112100,,Physicians (M.D. and D.O.),Physician/Osteopath,Neurology,7/12/2017
+1435,V112101,,Physicians (M.D. and D.O.),Physician/Osteopath,Neurological Surgery: Pediatric Neurological Surgery,7/12/2017
+1436,V112200,,Physicians (M.D. and D.O.),Physician/Osteopath,"Neurology, Child",7/12/2017
+1437,V112300,,Physicians (M.D. and D.O.),Physician/Osteopath,Neuroradiology,7/12/2017
+1438,V112400,,Physicians (M.D. and D.O.),Physician/Osteopath,Nuclear Cardiology,7/12/2017
+1439,V112500,,Physicians (M.D. and D.O.),Physician/Osteopath,Nuclear Imaging & Therapy,7/12/2017
+1440,V112600,,Physicians (M.D. and D.O.),Physician/Osteopath,Nuclear Medicine,7/12/2017
+1441,V112601,,Physicians (M.D. and D.O.),Physician/Osteopath,"Nuclear Medicine, In Vivo & In Vitro",7/12/2017
+1442,V112800,,Physicians (M.D. and D.O.),Physician/Osteopath,Obstetrics,7/12/2017
+1443,V112900,,Physicians (M.D. and D.O.),Physician/Osteopath,Obstetrics & Gynecology,7/12/2017
+1444,V112902,,Physicians (M.D. and D.O.),Physician/Osteopath,"Oncology, Gynecologic",7/12/2017
+1445,V112903,,Physicians (M.D. and D.O.),Physician/Osteopath,Maternal & Fetal Medicine,7/12/2017
+1446,V112904,,Physicians (M.D. and D.O.),Physician/Osteopath,"Endocrinology, Reproductive",7/12/2017
+1447,V113000,,Physicians (M.D. and D.O.),Physician/Osteopath,Ophthalmology,7/12/2017
+1448,V113001,,Physicians (M.D. and D.O.),Physician/Osteopath,Opthalmology: Pediatric Opthalmology,7/12/2017
+1449,V113200,,Physicians (M.D. and D.O.),Physician/Osteopath,"Osteopathic Manipulative Medicine, Special Proficiency",7/12/2017
+1450,V113300,,Physicians (M.D. and D.O.),Physician/Osteopath,Otolaryngology,7/12/2017
+1451,V113301,,Physicians (M.D. and D.O.),Physician/Osteopath,Otology & Neurotology,7/12/2017
+1452,V113302,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Otolaryngology,7/12/2017
+1453,V113400,,Physicians (M.D. and D.O.),Physician/Osteopath,Otology,7/12/2017
+1454,V113500,,Physicians (M.D. and D.O.),Physician/Osteopath,Otorhinolaryngology,7/12/2017
+1455,V113700,,Physicians (M.D. and D.O.),Physician/Osteopath,Pathology,7/12/2017
+1456,V113701,,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Anatomic & Clinical",7/12/2017
+1457,V113702,,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Anatomic",7/12/2017
+1458,V113703,,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Anatomic & Laboratory Medicine",7/12/2017
+1459,V113705,,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Chemical",7/12/2017
+1460,V113706,,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Clinical",7/12/2017
+1461,V113709,,Physicians (M.D. and D.O.),Physician/Osteopath,Forensic Pathology,7/12/2017
+1462,V113710,,Physicians (M.D. and D.O.),Physician/Osteopath,Hematology: Pathology,7/12/2017
+1463,V113711,,Physicians (M.D. and D.O.),Physician/Osteopath,Immunopathology,7/12/2017
+1464,V113712,,Physicians (M.D. and D.O.),Physician/Osteopath,Medical Microbiology,7/12/2017
+1465,V113713,,Physicians (M.D. and D.O.),Physician/Osteopath,Neuropathology,7/12/2017
+1466,V113714,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Pathology,7/12/2017
+1467,V113715,,Physicians (M.D. and D.O.),Physician/Osteopath,Pathology: Selective Pathology,7/12/2017
+1468,V113716,,Physicians (M.D. and D.O.),Physician/Osteopath,Pathology: Molecular Genetic Pathology,7/12/2017
+1469,V113800,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Allergy & Immunology,7/12/2017
+1470,V113900,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Intensive Care,7/12/2017
+1471,V114000,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Neurology,7/12/2017
+1472,V114001,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatrics: Neurodevelopmental Disabilities,7/12/2017
+1473,V114002,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatrics: Developmental - Behavioral Pediatrics,7/12/2017
+1474,V114200,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatrics,7/12/2017
+1475,V114202,,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory: Pediatric",7/12/2017
+1476,V114203,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Medical Toxocology,7/12/2017
+1477,V114204,,Physicians (M.D. and D.O.),Physician/Osteopath,Neonatal-Perinatal Medicine,7/12/2017
+1478,V114205,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Cardiology,7/12/2017
+1479,V114206,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Critical Care Medicine,7/12/2017
+1480,V114207,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Emergency Medicine,7/12/2017
+1481,V114208,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Endocrinology,7/12/2017
+1482,V114209,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Gastroenterology,7/12/2017
+1483,V114210,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Hematology Oncology,7/12/2017
+1484,V114211,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Infectious Diseases,7/12/2017
+1485,V114212,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Nephrology,7/12/2017
+1486,V114213,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Pulmonology,7/12/2017
+1487,V114215,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Rheumatology,7/12/2017
+1488,V114300,,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Radiology,7/12/2017
+1489,V114603,,Physicians (M.D. and D.O.),Physician/Osteopath,Occupational Medicine: Preventive Medicine,7/12/2017
+1490,V114604,,Physicians (M.D. and D.O.),Physician/Osteopath,Occupational-Environmental Medicine: Preventive Medicine,7/12/2017
+1491,V114803,,Physicians (M.D. and D.O.),Physician/Osteopath,"Neurophysiology, Clinical",7/12/2017
+1492,V114804,,Physicians (M.D. and D.O.),Physician/Osteopath,Forensic Psychiatry,7/12/2017
+1493,V115200,,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Radioisotopic",7/12/2017
+1494,V115302,,Physicians (M.D. and D.O.),Physician/Osteopath,Nuclear Radiology,7/12/2017
+1495,V118313,,Physicians (M.D. and D.O.),Physician/Osteopath,Endocrinology,7/12/2017
+1496,V118314,,Physicians (M.D. and D.O.),Physician/Osteopath,Geriatric Medicine,7/12/2017
+1497,V118315,,Physicians (M.D. and D.O.),Physician/Osteopath,Gynecology,7/12/2017
+1498,V118316,,Physicians (M.D. and D.O.),Physician/Osteopath,Hematology,7/12/2017
+1499,V118317,,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory",7/12/2017
+1500,V118318,,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Dermatological",7/12/2017
+1501,V118319,,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology: Laboratory, Diagnostic",7/12/2017
+1502,V118320,,Physicians (M.D. and D.O.),Physician/Osteopath,Infertility,7/12/2017
+1503,V118321,,Physicians (M.D. and D.O.),Physician/Osteopath,Neonatology,7/12/2017
+1504,V118325,,Physicians (M.D. and D.O.),Physician/Osteopath,Pain Medicine,7/12/2017
+1505,V118337,,Physicians (M.D. and D.O.),Physician/Osteopath,Occupational Medicine,7/12/2017
+1506,V118338,,Physicians (M.D. and D.O.),Physician/Osteopath,Oncology,7/12/2017
+1507,V118339,,Physicians (M.D. and D.O.),Physician/Osteopath,Otorhinolaryngology & Head-Neck,7/12/2017
+1508,V118340,,Physicians (M.D. and D.O.),Physician/Osteopath,Orthopedic,7/12/2017
+1509,V118341,,Physicians (M.D. and D.O.),Physician/Osteopath,Orthopedic Surgery: Foot and Ankle Orthopedics,7/12/2017
+1510,V118342,,Physicians (M.D. and D.O.),Physician/Osteopath,Orthopedic Surgery: Sports Medicine,7/12/2017
+1511,V110801,,Physicians (M.D. and D.O.),Physician/Osteopath,"Toxicology, Medical: Emergency Medicine",7/12/2017
+1512,V110803,,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine: Emergency Medicine,7/12/2017
+1513,V110902,,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine: Family Practice,7/12/2017
+1514,V111513,,Physicians (M.D. and D.O.),Physician/Osteopath,Pulmonary Diseases,7/12/2017
+1515,V111514,,Physicians (M.D. and D.O.),Physician/Osteopath,Pulmonary Medicine,7/12/2017
+1516,V111515,,Physicians (M.D. and D.O.),Physician/Osteopath,Rheumatology,7/12/2017
+1517,V111516,,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine: Internal Medicine,7/12/2017
+1518,V113600,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Otorhinolaryngology & Facial Plastic Surgery",7/12/2017
+1519,V114100,,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Pediatric",7/12/2017
+1520,V114216,,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine: Pediatrics,7/12/2017
+1521,V114400,,Physicians (M.D. and D.O.),Physician/Osteopath,"Pharmacology, Clinical",7/12/2017
+1522,V114500,,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine & Rehabilitation,7/12/2017
+1523,V114501,,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine & Rehabilitation: Pain Management,7/12/2017
+1524,V114502,,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine & Rehabilitation: Pediatric Rehabilitation Medicine,7/12/2017
+1525,V114503,,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine & Rehabilitation: Sports Medicine,7/12/2017
+1526,V114504,,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine and Rehabilitation: Spinal Cord Injury,7/12/2017
+1527,V114600,,Physicians (M.D. and D.O.),Physician/Osteopath,"Preventive Medicine, General",7/12/2017
+1528,V114602,,Physicians (M.D. and D.O.),Physician/Osteopath,"Toxicology, Medical: Preventive Medicine",7/12/2017
+1529,V114605,,Physicians (M.D. and D.O.),Physician/Osteopath,Public Health & General Preventive Medicine,7/12/2017
+1530,V114606,,Physicians (M.D. and D.O.),Physician/Osteopath,Underseas Medicine: Preventive Medicine,7/12/2017
+1531,V114607,,Physicians (M.D. and D.O.),Physician/Osteopath,Preventive Medicine: Sports Medicine,7/12/2017
+1532,V114608,,Physicians (M.D. and D.O.),Physician/Osteopath,Preventive Medicine: Undersea and Hyperbaric Medicine,7/12/2017
+1533,V114700,,Physicians (M.D. and D.O.),Physician/Osteopath,Proctology,7/12/2017
+1534,V114800,,Physicians (M.D. and D.O.),Physician/Osteopath,Psychiatry & Neurology,7/12/2017
+1535,V114801,,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Addiction",7/12/2017
+1536,V114802,,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Child & Adolescent",7/12/2017
+1537,V114805,,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Geriatric",7/12/2017
+1538,V114808,,Physicians (M.D. and D.O.),Physician/Osteopath,Psychiatry,7/12/2017
+1539,V114809,,Physicians (M.D. and D.O.),Physician/Osteopath,Psychiatry & Neurology: Neurodevelopmental Disabilities,7/12/2017
+1540,V114810,,Physicians (M.D. and D.O.),Physician/Osteopath,Psychiatry & Neurology: Pain Management,7/12/2017
+1541,V114900,,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Child",7/12/2017
+1542,V115100,,Physicians (M.D. and D.O.),Physician/Osteopath,Radiation Therapy,7/12/2017
+1543,V115300,,Physicians (M.D. and D.O.),Physician/Osteopath,Radiology,7/12/2017
+1544,V115301,,Physicians (M.D. and D.O.),Physician/Osteopath,"Radiology, Diagnostic",7/12/2017
+1545,V115304,,Physicians (M.D. and D.O.),Physician/Osteopath,Radiation Oncology,7/12/2017
+1546,V115305,,Physicians (M.D. and D.O.),Physician/Osteopath,Radiological Physics,7/12/2017
+1547,V115307,,Physicians (M.D. and D.O.),Physician/Osteopath,"Radiology, Vascular & Interventional",7/12/2017
+1548,V115308,,Physicians (M.D. and D.O.),Physician/Osteopath,Radiology: Abdominal Radiology,7/12/2017
+1549,V115309,,Physicians (M.D. and D.O.),Physician/Osteopath,Radiology: Musculoskeletal Radiology,7/12/2017
+1550,V115400,,Physicians (M.D. and D.O.),Physician/Osteopath,Rehabilitation Medicine,7/12/2017
+1551,V115701,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, General Vascular",7/12/2017
+1552,V115703,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Pediatric",7/12/2017
+1553,V115704,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Hand",7/12/2017
+1554,V115705,,Physicians (M.D. and D.O.),Physician/Osteopath,Surgical Critical Care: Surgery,7/12/2017
+1555,V115800,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Cardiovascular",7/12/2017
+1556,V115900,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Colon & Rectal Surgery",7/12/2017
+1557,V116100,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, General",7/12/2017
+1558,V116200,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Head & Neck",7/12/2017
+1559,V116400,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Neurological",7/12/2017
+1560,V116500,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Obstetric & Gynecologic",7/12/2017
+1561,V116600,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic",7/12/2017
+1562,V116700,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Adult Reconstructive",7/12/2017
+1563,V116800,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Hand: Orthopedic Surgery",7/12/2017
+1564,V116801,,Physicians (M.D. and D.O.),Physician/Osteopath,Surgery: Micrographic Surgery,7/12/2017
+1565,V116900,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Musculoskeletal Oncology",7/12/2017
+1566,V117000,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Pediatric",7/12/2017
+1567,V117100,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Spine",7/12/2017
+1568,V117300,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Trauma",7/12/2017
+1569,V117400,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Plastic",7/12/2017
+1570,V117401,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Hand: Plastic Surgery",7/12/2017
+1571,V117402,,Physicians (M.D. and D.O.),Physician/Osteopath,Plastic Surgery: Craniofacial Surgery,7/12/2017
+1572,V117403,,Physicians (M.D. and D.O.),Physician/Osteopath,Plastic Surgery: Plastic Surgery Within the Head and Neck,7/12/2017
+1573,V117500,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Plastic & Reconstructive",7/12/2017
+1574,V117700,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Thoracic",7/12/2017
+1575,V117800,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Thoracic Cardiovascular",7/12/2017
+1576,V117900,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Traumatic",7/12/2017
+1577,V118000,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Urological",7/12/2017
+1578,V118100,,Physicians (M.D. and D.O.),Physician/Osteopath,"Ultrasound, Diagnostic",7/12/2017
+1579,V118200,,Physicians (M.D. and D.O.),Physician/Osteopath,Urology,7/12/2017
+1580,V118201,,Physicians (M.D. and D.O.),Physician/Osteopath,"Urology, Pediatric Urology",7/12/2017
+1581,V118322,,Physicians (M.D. and D.O.),Physician/Osteopath,Public Health: Preventive Medicine,7/12/2017
+1582,V118323,,Physicians (M.D. and D.O.),Physician/Osteopath,Pharmacotherapy,7/12/2017
+1583,V118324,,Physicians (M.D. and D.O.),Physician/Osteopath,Psychopharmacy,7/12/2017
+1584,V118326,,Physicians (M.D. and D.O.),Physician/Osteopath,"Radiology, Angiography & Interventional",7/12/2017
+1585,V118327,,Physicians (M.D. and D.O.),Physician/Osteopath,"Radiology, Therapeutic",7/12/2017
+1586,V118328,,Physicians (M.D. and D.O.),Physician/Osteopath,Radium Therapy,7/12/2017
+1587,V118329,,Physicians (M.D. and D.O.),Physician/Osteopath,Rhinology,7/12/2017
+1588,V118330,,Physicians (M.D. and D.O.),Physician/Osteopath,Roentgenology,7/12/2017
+1589,V118331,,Physicians (M.D. and D.O.),Physician/Osteopath,"Roentgenology, Diagnostic",7/12/2017
+1590,V118332,,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine,7/12/2017
+1591,V118333,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Abdominal",7/12/2017
+1592,V118334,,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Facial Plastic",7/12/2017
+1593,V118335,,Physicians (M.D. and D.O.),Physician/Osteopath,"Toxicology, Medical",7/12/2017
+1594,V118336,,Physicians (M.D. and D.O.),Physician/Osteopath,Thermography,7/12/2017
+1595,V118343,,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine - OMM,7/12/2017
+1596,V160100,,Physicians (Other Roles),Physician/Osteopath,,7/12/2017
+1597,V160101,,Physicians (Other Roles),Physician/Osteopath,Laboratory Service Provider,7/12/2017
+1598,V160102,,Physicians (Other Roles),Physician/Osteopath (Other Roles),Supplier,7/12/2017
+1601,V130216,225200000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physician/Osteopath,,7/12/2017
+1602,V130400,225200000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physician/Osteopath,,7/12/2017
+1603,V130404,2255R0406X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapy Assistant,"Rehabilitation, Blind",7/12/2017
+1605,V130209,226000000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapy Assistant,,7/12/2017
+1607,V130508,227900000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Specialist/Technologist,,7/12/2017
+1608,V130104,,"Respiratory, Rehabilitative and Restorative Service",Recreational Therapist Assistant,Case Management,7/12/2017
+1609,V130310,,"Respiratory, Rehabilitative and Restorative Service","Respiratory Therapist, Registered",Case Management,7/12/2017
+1610,V130508,,"Respiratory, Rehabilitative and Restorative Service",Occupational Therapist,,7/12/2017
+1611,V130511,,"Respiratory, Rehabilitative and Restorative Service",Physical Therapist,Perinatal,7/12/2017
+1612,V151002,246ZF0200X,"Technologists, Technicians & Other Technical Service",Respiratory Therapist,,7/12/2017
+1616,V150313,247100000X,"Technologists, Technicians & Other Technical Service Providers",Respiratory Therapist,,7/12/2017
+1617,V150301,2471V0106X,"Technologists, Technicians & Other Technical Service Providers",Perfusionist,Vascular-Interventional Technology,7/12/2017
+1619,V150203,,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Cardiovascular: Invasive Technology,7/12/2017
+1620,V150204,,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Cardiology,7/12/2017
+1621,V150205,,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Cardiopulmonary-Cardiovascular,7/12/2017
+1622,V150207,,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Perfusionist,7/12/2017
+1623,V150208,,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",ECG,7/12/2017
+1624,V150304,,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology","Sonography, Diagnostic Cardiac",7/12/2017
+1625,V150311,,"Technologists, Technicians and Other Technical Service","Technician, Cardiology",Radiation Physicist,7/12/2017
+1626,V150313,,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Radiographer,7/12/2017
+1627,V150316,,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,"Dosimetrist, Medical",7/12/2017
+1628,V150320,,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Magnetic Resonance Imaging (MRI): Radiation Therapy,7/12/2017
+1629,V150323,,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Quality Management: Radiographer,7/12/2017
+1630,V150701,,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Cardiovascular: Noninvasive Technology,7/12/2017
+1631,V150702,,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Cardiovascular: Vascular Technology,7/12/2017
+1632,V150703,,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Vascular,7/12/2017
+1633,V150704,,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",,7/12/2017
+1634,V150801,,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Cardiographic,7/12/2017
+1635,V151002,,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Forensic,7/12/2017
+1636,V151004,,"Technologists, Technicians and Other Technical Service","Technician, Cardiology",Virology,7/12/2017

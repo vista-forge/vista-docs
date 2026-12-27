@@ -1,0 +1,19 @@
+Segment,Piece,Description / Field Name,Data,Data Type
+MSH,1,Field Separator,|,String
+,2,Encoding Characters,^~\\,String
+,3,Sending Application,PSO RECEIVE,String
+,4,Sending Facility,(Sending Facility),String
+,5,Receiving Application,(Receiving Application Name),String
+,6,Receiving Facility,(Receiving Facility),String
+,7,Date/time of Message,Current Date / Time,Time Stamp
+,9,Message Type,ORR^O01,Coded Value
+,10,Message Control ID,,String
+,11,Processing ID,P,Coded Value
+,12,Version ID,2.3.1,Coded Value
+,15,Accept Acknowledgement,NE,Coded Value
+,16,Application Acknowledgement,NE,Coded Value
+,17,Country Code,US,Coded Value
+,,,,
+MSA,1,Acknowledgement Code,AA,Coded Value
+,2,Message Control ID,,String
+,3,Text Message,"(Null, or Rejection Reason)",String

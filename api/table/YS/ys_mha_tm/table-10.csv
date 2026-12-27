@@ -1,0 +1,47 @@
+ROL Field Name,Seq,DT,Len,Opt,Rep,Fixed Value,Code Tbl,Example Value,Implementation Notes
+Role Instance ID,1,EI,424,NS,,,,,
+Action Code,2,ID,2,R,False,,0287,UP,This is always “UP”
+Role-ROL,3,CE,478,R,False,,,,
+Identifier,1,ST,20,R,,True,0443,PPRX PRPX,This is always “PRX”. Need to add “PRX” to table 0443
+Text,2,ST,30,R,,True,,Prescribing Physician,This is always “Prescribing Physician”
+Name of Coding System,3,ID,20,R,,True,0396,HL70443,HL7 Defined Code where nnnn is the HL7 table number 0443. This is always “HL70443”.
+Alternate Identifier,4,ST,0,NS,,,,,
+Alternate Text,5,ST,0,NS,,,,,
+Name of Alternate Coding System,6,ID,0,NS,,,,,
+Role Person,4,XCN,2930,R,True,,,,
+ID Number,1,ST,15,R,,,,AR7071296,1st instance: This is the DEA number of the prescribing physician. 2nd instance: This is the NPI number of the prescribing physician.
+Family Name,2,FN,194,R,,,,,
+Surname,1,ST,50,R,,,,Lastname,Last name of the prescribing physician
+Own Surname Prefix,2,ST,0,NS,,,,,
+Own Surname,3,ST,0,NS,,,,,
+Surname Prefix from Partner/Spouse,4,ST,0,NS,,,,,
+Surname from Partner/Spouse,5,ST,0,NS,,,,,
+Given Name,3,ST,30,R,,,,Firstname,First name of the prescribing physician
+Second and Further Given Names or Initials Thereof,4,ST,0,NS,,,,,
+"Suffix (e.g., JR or III)",5,ST,0,NS,,,,,
+"Prefix (e.g., DR)",6,ST,0,NS,,,,,
+"Degree (e.g., MD)",7,IS,0,NS,,,,,
+Source Table,8,IS,0,NS,,,,,
+Assigning Authority,9,HD,0,NS,,,,,
+Name Type Code,10,ID,0,NS,,,,,
+Identifier Check Digit,11,ST,0,NS,,,,,
+Check Digit Scheme,12,ID,0,,,,,,
+Identifier Type Code,13,ID,3,R,,,0203,DEA,"1st instance: This is ""DEA"". Need to add “DEA” to table 0203 2nd instance: This is ""NPI""."
+Assigning Facility,14,HD,0,NS,,,,,
+Name Representation Code,15,ID,0,NS,,,,,
+Name Context,16,CE,0,NS,,,,,
+Name Validity Range,17,DR,0,NS,,,,,
+Name Assembly Order,18,ID,0,NS,,,,,
+Effective Date,19,TS,0,NS,,,,,
+Expiration Date,20,TS,0,NS,,,,,
+Professional Suffix,21,ST,0,NS,,,,,
+Assigning Jurisdiction,22,CWE,0,NS,,,,,
+Assigning Agency or Department,23,CWE,0,NS,,,,,
+Role Begin Date/Time,5,TS,26,NS,,,,,
+Role End Date/Time,6,TS,26,NS,,,,,
+Role Duration,7,CE,483,NS,,,,,
+Role Action Reason,8,CE,483,NS,,,,,
+Provider Type,9,CE,483,NS,,,,,
+Organization Unit Type,10,CE,483,NS,,,,,
+Office/Home Address/Birthplace,11,XAD,513,NS,,,,,
+Phone,12,XTN,651,NS,,,,,

@@ -1,0 +1,17 @@
+Term or Acronym,Description
+"<span id=""G_D"" class=""anchor""></span>**D**",
+Data Dictionary,"A data structure that stores meta-data, *i.e.,* data about data. The term “data dictionary” has several uses; most generally it is thought of as a set of data Descriptions that can be shared by several applications. In practical terms, it usually means a table in a database that stores the names, field types, length, and other characteristics of the fields in the database tables."
+Data Transfer Agreement (DTA),"Agreement between two or more VA departments, or between a VA department and an outside agency. DTAs cover transfers of data or information between agencies or departments in order to maintain appropriate administrative, technical and physical security safeguards to prevent unauthorized use and to protect the confidentiality of the data."
+"<span id=""Glos_DataWarehouse"" class=""anchor""></span>Data Warehouse","A system for storing, retrieving and managing large amounts of data. Data warehouse software often includes sophisticated compression and hashing techniques for fast searches, as well as advanced filtering. A data warehouse is often a relational database containing a recent snapshot of corporate data and optimized for searching. Planners and researchers can use this database without worrying about slowing down day-to-day operations of the production database. The latter can be optimized for transaction processing (inserts and updates)."
+Decentralized Hospital Computer Program (DHCP),Obsolete term; VistA is the modern equivalent
+Defense Health Information Management System (DHIMS),"System designed to provide a trusted, comprehensive health information management system that seamlessly captures, manages and shares health information from the Theater of Operations to the home front and beyond. This is, roughly, the DoD equivalent of CPRS."
+"<span id=""Glos_DVEIR"" class=""anchor""></span>Defense/Veterans Eye Injury Registry (DVEIR)",DVEIR helps identify and document treatment of all OEF/OIF service members with ocular injuries.
+"<span id=""Glos_DoD"" class=""anchor""></span>Department of Defense (DoD)","A department of the U.S. Federal government, charged with ensuring that the military capacity of the U.S. is adequate to safeguard the national security."
+DHCP,Decentralized Hospital Computer Program (obsolete term; VistA is the modern equivalent)
+DHIMS,*See* Defense Health Information Management System
+DoD,*See* Department of Defense
+DTA,*See* Data Transfer Agreement
+Dual Consumer,"A patient who is eligible for health care under DoD and VA health plans, or who has been assigned to a joint venture site and meets the requirements under a DoD/VA sharing agreement for coverage of specified clinical services."
+Dual User,A patient who has received care at both a DoD facility and a VA facility. Dual users are a subset population of Active Dual Consumers.
+DVEIR,*See* Defense/Veterans Eye Injury Registry
+ **BACK** ,to Glossary Contents

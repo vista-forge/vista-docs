@@ -1,0 +1,119 @@
+New ICR #,Old ICR #,Component,Description
+2191,N/A,CLINIC^PSS55MIS,Returns a clinic from the HOSPITAL LOCATION file (#44) based on a provided order number and patient DFN.
+,N/A,STATUS^PSS55MIS,"Returns the set of codes as defined by VA FileMan Data Retrieval call FIELD^DID to the array defined by the calling application. This API is restricted to only the STATUS field (#28) in the UNIT DOSE sub-file (#55.06), STATUS field (#100) in the IV sub-file (#55.01), and the STATUS field (#5) in the NON-VA MEDS sub-file (#55.05) of the PHARMACY PATIENT file (#55)."
+4480,781,PSS^PSS781,Returns the Clozapine data from the “SAND” node in the PHARMACY PATIENT file (#55).
+,781,WRT^PSS781,Sets the CLOZAPINE STATUS field (#54) for Mental Health in the “SAND” node in the PHARMACY PATIENT file (#55).
+4533,N/A,AND^PSS50,"Returns the IEN(s) and GENERIC NAME field (#.01) in the DRUG file (#50) in the array defined by the calling application. The “AND” cross-reference in the format of ^PSDRUG(“AND”,NATIONAL DRUG FILE ENTRY(50,20),IEN(50)) will be used."
+,N/A,ARWS^PSS50,"Returns fields utilized by the Automatic Replenishment/Ward Stock extract in the Pharmacy Benefits Management (PBM) application, in the DRUG file (#50) in the array defined by the calling application."
+,N/A,ASP^PSS50,"Returns the IEN(s) and GENERIC NAME field (#.01) in the DRUG file (#50) in the array defined by the calling application. The “ASP” cross-reference in the format of ^PSDRUG(“ASP”,PHARMACY ORDERALBE ITEM(50,2.1),IEN(50)) will be used."
+,N/A,CLOZ^PSS50,Returns the Clozapine lab test monitor drug fields of the DRUG file (#50) in the array defined by the calling application.
+,"25, 106, 221, 276, 302, 553, 477",DATA^PSS50,Returns most fields in the DRUG file (#50) in the array defined by the calling application.
+4533 cont.,273,LAB^PSS50,Returns the lab test monitor drug fields of the DRUG file (#50) in the array defined by the calling application.
+,N/A,NDC^PSS50,"Returns the IEN(s) and GENERIC NAME field (#.01) in the array defined by the calling application. The “NDC” cross-reference in the format of ^PSDRUG(“NDC”,NDC(50,31),IEN(50)) will be used."
+,N/A,NDF^PSS50,Returns the National Drug File (NDF) drug fields of the DRUG file (#50) in the array defined by the calling application.
+,N/A,VAC^PSS50,"Returns the IEN(s) and GENERIC NAME field (#.01) in the array defined by the calling application. The “VAC” cross-reference in the format of ^PSDRUG(“VAC”,NATIONAL DRUG CLASS(50,25),IEN(50)) will be used."
+,N/A,ZERO^PSS50,Returns the zero node in the DRUG file (#50) in the array defined by the calling application.
+4546,N/A,AP^PSS51P1,"Returns the IEN(s) and NAME field (#.01) of the ADMINISTRATION SCHEDULE file (#51.1) in the array defined by the calling application when passed in the PACKAGE PREFIX field (#4) of the ADMINISTRATION SCHEDULE file (#51.1). The “AP” cross-reference in format of ^PS(51.1,“AP”_PACKAGE PREFIX(4),NAME(.01),IEN(51.1)) will be used."
+,N/A,PSSDQ^PSS51P1,Displays all the entries in the ADMINISTRATION SCHEDULE file (#51.1).
+,N/A,ZERO^PSS51P1,Returns the zero node and the OTHER LANGUAGE EXPASION field (#8.1) of the ADMINISTRATION SCHEDULE file (#51.1) in the array defined by the calling application.
+4548,N/A,ALL^PSS51P2,Returns all fields in the MEDICATION ROUTES file (#51.2) in the array defined by the calling application. The “IV” Cross Reference will only be set for entries that have the IV FLAG field (#6) of the MEDICATION ROUTES file (#51.2) set to Yes.
+4549,"536,568",ZERO^PSS52P6,Returns the zero node and the INACTIVATION DATE field (#12) of the IV ADDITIVES file (#52.6) in the array defined by the calling application.
+4550,"437, 537",ZERO^PSS52P7,"Returns the zero node, the INACTIVATION DATE field (#12) and the ELECTROLYTES multiple of the IV SOLUTIONS file (#52.7) in the array defined by the calling application."
+4551,N/A,DIC^PSSDI,Accepts input values and return output values as defined by VA FileMan Lookup call ^DIC.
+,N/A,DO^PSSDI,This API will accept input values and return output values as defined by VA FileMan Lookup call DO^DIC1.
+,N/A,EN^PSSDI,This API will accept input values and return output values as defined by VA FileMan Data Retrieval call EN^DIQ1.
+,N/A,FNAME^PSSDI,Returns the field name of the specified Pharmacy file for the field number and file number passed in.
+,N/A,MIX^PSSDI,Accepts input values and return output values as defined by VA FileMan Lookup/Add call MIX^DIC1.
+4662,N/A,DRGIEN^PSS50P7,"Returns the IEN(s) of the DRUG file (#50) in the array defined by the calling application when passing in the IEN of the PHARMACY ORDER ITEM file (#50.7). The “A50” cross-reference in format of ^PS(50.7,“A50”,IEN(50.7),IEN(50)) will be used."
+,N/A,ZERO^PSS50P7,Returns the zero node of the PHARMACY ORDERABLE ITEM file (#50.7) in the array defined by the calling application. A check for the existence of the zero node will be performed.
+4826,"117, 552, 2497 677, 3785, 4181, 533, 2228, 922, 567",PSS431^PSS55,Returns a list of Unit Dose medications from data in the UNIT DOSE sub-file (#55.06) of the PHARMACY PATIENT file (#55) and dispensed drugs from the DISPENSE DRUG sub-file (#55.07).
+,"2497, 677, 2475, 2228, 567",PSS432^PSS55,Returns a listing of active orders by scanning the PHARMACY PATIENT file (#55) utilizing the “AUS” cross-reference.
+,"117, 677, 2228",PSS433^PSS55,Returns the Unit Dose data from the “2” node of the UNIT DOSE sub-file (#55.06) of the PHARMACY PATIENT file (#55) for the DFN received.
+4826 cont,"677, 2228, 922",PSS435^PSS55,Returns the Start Date and Time and/or a list of active Hyperal IV Orders utilizing the “AIT” cross-reference on the STOP DATE/TIME field (#.02) for the DFN received.
+.,"2497, 677, 3785, 4181, 535, 2228, 922, 567",PSS436^PSS55,"Returns a list of the active IV Additive Information, found on the AD nodes of the PHARMACY PATIENT file (#55) for the DFN received."
+4828,2682,PSS^PSS59P7,"Returns the OUTPATIENT VERSION field (#49.99), ADMISSION CANCEL OF RXS field (#40.1) and the ORDERABLE ITEM STATUS TRACKER field (#81) from the PHARMACY SYSTEM file (#59.7) for the IEN or free text entry received."
+4846,N/A,N/A,Allows package to store a pointer to DRUG file (#50).
+Inactive,N/A,ALL^PSS32P3,Returns the TYPE field (#.01) of the APSP INTERVENTION TYPE file (#9009032.3) .
+Inactive,N/A,ALL^PSS32P5,Returns the RECOMMENDATION field (#.01) of the APSP INTERVENTION RECOMMENDATION file (#9009032.5) .
+Inactive,N/A,A526^PSS50,Returns the IEN(s) of the IV ADDITIVE file (#52.6) when passed in the IEN of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,A527^PSS50,Returns the IEN(s) of the IV SOLUTION file (#52.7) when passed in the IEN of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,AB^PSS50,"Returns the IEN(s) and GENERIC NAME field (#.01) in the DRUG file (#50) in the array defined by the calling application. External formats will be included if applicable. The “AB” cross-reference in the format of ^PSDRUG(“AB”,ITEM NUMBER(50,.0441,.01),IEN(50),IEN(50.0441)) will be used."
+Inactive,N/A,ADDOLDNM^PSS50,Adds a new entry to the OLD NAME multiple of the DRUG file (#50).
+Inactive,N/A,AIU^PSS50,"Returns the GENERIC NAME field (#.01) and IEN(s) of the DRUG file (#50) in the array defined by the calling application. The “AIU” cross-reference in the format of PSDRUG(“AIU”,NAME(50,.01),IEN(50)) will be used."
+Inactive,N/A,AOC^PSS50,"Returns the IEN(s) and GENERIC NAME field (#.01) in the DRUG file (#50) in the array defined by the calling application. The “AOC” cross-reference in the format of ^PSDRUG(“AOC”,IEN(50.7),VA CLASSIFICATION (50.2),IEN(50)) will be used."
+Inactive,N/A,AP^PSS50,"Returns the IEN(s) and GENERIC NAME field (#.01) in the DRUG file (#50) in the array defined by the calling application. The “AP” cross-reference in the format of ^PSDRUG (“AP”,PRIMARY DRUG (50,64),IEN(50)) will be used."
+Inactive,N/A,AQ^PSS50,"Indicates if the IEN passed into the DRUG file (#50) existed in the “AQ” cross-reference. The “AQ” cross-reference in the format of ^PSDRUG(“AQ”,IEN(50)) will be used."
+Inactive,N/A,AQ1^PSS50,"Returns the GENERIC NAME field (#.01) and IEN(s) of the DRUG file (#50) in the array defined by the calling application. The “AQ1” cross-reference in the format of ^PSDRUG(“AQ1”, CMOP ID(27),IEN(50)) will be used."
+Inactive,N/A,ATC^PSS50,Returns the ATC drug fields of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,AVSN^PSS50,"Returns the GENERIC NAME field (#.01), IEN(s) and SYNONYM multiple of the DRUG file (#50) in the array defined by the calling application. The “AVSN” cross-reference in the format of ^PSDRUG(“AVSN”,VSN(50.1.,400),IEN(50.1), IEN(50)) will be used."
+Inactive,N/A,B^PSS50,"Returns the IEN(s) of the DRUG file (#50) in the array defined by the calling application. The “B” cross-reference in the format of ^PSDRUG(“B”,NAME(50,.01),IEN(50)) will be used."
+Inactive,N/A,C^PSS50,"Returns the SYNONYM multiple of the DRUG file (#50) in the array defined by the calling application. The “C” cross-reference in the format of ^PSDRUG(“C”,SYNONYM(50.1.,01),IEN(50.1)) will be used."
+Inactive,N/A,CMOP^PSS50,Returns the CMOP drug fields of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,CSYN^PSS50,Returns the SYNONYM subfield (#.01) of the SYNONYM multiple of the DRUG file (#50).
+Inactive,N/A,DOSE^PSS50,Returns the dosage related fields of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,DRG^PS50,Returns the drug fields of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,DSPUNT^PSS50,Returns the DISPENSE UNITS PER ORDER UNIT field (#403) of the SYNONYM multiple of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,EDTIFCAP^PSS50,Allows editing of the ITEM NUMBER sub-field (#.01) of the IFCAP ITEM NUMBER multiple of the DRUG file (#50). The lookup call is provided in AB^PSS50 API.
+Inactive,N/A,FRMALT^PSS50,Looks up the FORMULARY ALTERNATIVE multiple from the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,IEN^PSS50,Returns the IEN(s) of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,INV^PSS50,Returns the inventory drug fields of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,IU^PSS50,"Returns the GENERIC NAME field (#.01) and IEN(s) of the DRUG file (#50) in the array defined by the calling application. The “IU” cross-reference in the format of ^PSDRUG(“IU”,APPLICATION PACKAGES’USE(50,63),IEN(50)) will be used."
+Inactive,N/A,LABEL^PSS50,Returns the fields from the DRUG file (#50) when passed the IEN of the DRUG file (#50) in the array defined by the calling application. External formatting will be included if applicable. The last piece of the output contains the field name of the returned field.
+Inactive,N/A,LIST^PSS50,Returns all GENERIC NAME field (#.01) and PHARMACY ORDERABLE ITEM field (#2.1) of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,LOOKUP^PSS50,Looks up a drug(s) from the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,MRTN^PSS50,Returns the monitor routine drug fields of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,MSG^PSS50,Returns the IEN(s) of the DRUG file (#50) if there is data in the QUANTITY DISPENSE MESSAGE field (#215) in the array defined by the calling application.
+Inactive,N/A,NOCMOP^PSS50,Returns the IEN(s) in the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,OLDNM^PSS50,Returns the OLD NAME multiple of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,SKAIU^PSS50,Sets and kills the “AIU” cross-references of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,SKAQ^PSS50,Sets and kills the “AQ” cross-reference of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,SKAQ1^PSS50,Sets and kills the “AQ1” cross-reference of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,SKB^PSS50,Will set and kill the “B” cross-reference of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,SKIU^PSS50,Sets and kills the “AU” cross-references of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,SORT^PSS50,Returns the NAME field (#.10) of the DRUG file (#50) in the array defined by the calling application. Original sort template can be found in PSOUPAT.
+Inactive,N/A,WS^PSS50,Returns the ward stock drug fields of the DRUG file (#50) in the array defined by the calling application.
+Inactive,N/A,ALL^PSS50P4,Returns all fields in the DRUG ELECTROLYTES file (#50.4) in the array defined by the calling application.
+Inactive,N/A,ADD^PSS50P66,"The first API, ALL^PSS50P66, does a look-up from the DOSAGE FORM file (#50.606). The second API, ADD^PSS50P66 will add the MEDICATION ROUTES FOR DOSAGE FORM sub-field (#.01) of the MED ROUTE FOR DOSAGE FORM multiple from the DOSAGE FORM file (#50.606)."
+#6918,N/A,ALL^PSS50P66,Returns most of the fields from the DOSAGE FORM file (#50.606) in the array defined by the calling application.
+Inactive,N/A,IEN^PSS50P7,"Returns the IEN(s) of the PHARMACY ORDERABLE ITEM file (#50.7) in the array defined by the calling application when passing in the NAME field (#.01) of the PHARMACY ORDERABLE ITEM file (#50.7). The “B” cross-reference in the format of ^PS(50.7,“B”,NAME(50.7,.01),IEN(50.7)) will be used."
+Inactive,N/A,INSTR^PSS50P7,Returns the PATIENT INSTRUCTIONS field (#7) and OTHER LANGUAGE INSTRUCTIONS field (#7.1) of the PHARMACY ORDERABLE ITEM file (#50.7) in the array defined by the calling application.
+Inactive,N/A,LOOKUP^PSS50P7,Returns the NAME field (#.01) of the PHARMACY ORDERABLE ITEM file (#50.7) along with the NAME field (#.01) of the DOSAGE FORM file (#50.606). Screening for the active entries from the DRUG file (#50) for specified usage will be applied before including the data in the return array. The ACTIVE DATE field (#.04) of the PHARMACY ORDERABLE ITEM file (#50.7) should be included in the screening.
+Active,N/A,NAME^PSS50P7,Returns the NAME field (#.01) of the PHARMACY ORDERABLE ITEM file (#50.7).
+Inactive,N/A,SYNONYM^PSS50P7,Returns the SYNONYM sub-field (#.01) of the SYNONYM multiple of the PHARMACY ORDERABLE ITEM file (#50.7) in the array defined by the calling application.
+Inactive,N/A,A^PSS51,Returns the MEDICATION INSTRUCTION EXPANSION fields of the MEDICATION INSTRUCTION file (#51) in the array defined by the calling application.
+Inactive,N/A,ALL^PSS51,Returns most of the fields from the MEDICATION INSTRUCTION file (#51) in the array defined by the calling application.
+Inactive,N/A,CHK^PSS51,Checks if the value is a valid entry and the INTENDED USE field (#30) from the MEDICATION INSTRUCTION file (#51) is for Outpatient use (Less than 2).
+Inactive,N/A,LOOKUP^PSS51,Returns the NAME field (#.01) and EXPANSION field (#1) from the MEDICATION INSTRUCTION file (#51) in the array defined by the calling application.
+Inactive,N/A,WARD^PSS51,Returns most of the fields from the MEDICATION INSTRUCTION file (#51) in the array defined by the calling application.
+Inactive,N/A,ADM^PSS51P1,Validates the STANDARD ADMINISTRATION TIMES field (#1) of the ADMINISTRATION SCHEDULE file (#51.1) .
+Inactive,N/A,ALL^PSS51P1,Returns all data of the ADMINISTRATION SCHEDULE file (#51.1) in the array defined by the calling application.
+Inactive,N/A,HOSP^PSS51P1,Returns the fields from HOSPITAL LOCATION sub-field of the ADMINISTRATION SCHEDULE file (#51.1) in the array defined by the calling application.
+Inactive,N/A,IEN^PSS51P1,Returns the IEN(s) of the ADMINISTRATION SCHEDULE file (#51.1) in the array defined by the calling application.
+Inactive,N/A,IX^PSS51P1,"Returns the zero node of the ADMINISTRATION SCHEDULE file (#51.1) in the array defined by the calling application when passed in the NAME field (#.01) and PACKAGE PREFIX field (#4) of the ADMINISTRATION SCHEDULE file (#51.1). The “AP” cross-reference in format of ^PS(51.1,“AP”_PACKAGE PREFIX(4),NAME(.01),IEN(51.1)) will be used."
+Inactive,N/A,WARD^PSS51P1,Returns the WARD sub-field of the ADMINISTRATION SCHEDULE file (#51.1) in the array defined by the calling application.
+Inactive,N/A,ACP^PSS51P15,"Returns the IEN(s) and NAME field (#.01) of the ADMINISTRATION SHIFT file (#51.15) in the array defined by the calling application when passed in the PACKAGE field (#4) and the ABBREVIATION field (#1) of the ADMINISTRATION SHIFT file (#51.15). The “ACP” cross-reference in format of ^PS(51.15,“ACP”_PACKAGE(4),ABBREVIATION(1),IEN(51.15)) will be used."
+Inactive,N/A,ALL^PSS51P15,Returns all fields in the ADMINISTRATION SHIFT file (#51.15) in the array defined by the calling application.
+Inactive,N/A,IEN^PSS51P2,"Returns the IEN(s) of the MEDICATION ROUTES file (#51.2) when passed the ABBREVIATION field (#1) of the MEDICATION ROUTES file (#51.2) in the array defined by the calling application. The “C” cross-reference in format of ^PS(51.2,“C”,ABBREVIATION(52.1,1),IEN(51.2)) will be used."
+Inactive,N/A,NAME^PSS51P2,"Returns the IEN of the MEDICATION ROUTES file (#51.2) in the array defined by the calling application. The “B” cross-reference in format of ^PS(51.2,“B”,NAME(52.1,.01),IEN(51.2)) will be used."
+Inactive,N/A,ALL^PSS51P5,Returns all fields in the ORDER UNIT file (#51.5) in the array defined by the calling application.
+Inactive,N/A,EXPAN^PSS51P5,Returns all fields in the ORDER UNIT file (#51.5) in the array defined by the calling application.
+Inactive,N/A,DRGIEN^PSS52P6,"Returns the IEN(s) from the IV ADDITIVES file (#52.6) in the array defined by the calling application with the DRUG file (#50) IEN. The “AC” cross-reference in format of ^PS(52.6,“AC”,IEN(50),IEN(52.6)) will be used."
+Inactive,N/A,DRGINFO^PSS52P6,Returns the fields in the DRUG INFORMATION multiple of the IV ADDITIVES file (#52.6) in the array defined by the calling application.
+Inactive,N/A,ELYTES^PSS52P6,Returns the fields in the ELECTROLYTES multiple of the IV ADDITIVES file (#52.6) in the array defined by the calling application.
+Inactive,N/A,LOOKUP^PSS52P6,"Returns the PRINT NAME, QUICK CODE and SYNONYM of the IV ADDITIVES file (#52.6) to the calling application to display to the user. The screening considers only active entries in the IV ADDITIVES file (#52.6) and the PHARMACY ORDERABLE ITEM field (#15) of the IV ADDITIVES file (#52.6) that are not null. Those entries with the INACTIVE DATE field (#100) in the DRUG file (#50) will be excluded."
+Inactive,N/A,POI^PSS52P6,"Returns the IEN(s) from the IV ADDITIVES file (#52.6) in the array defined by the calling application with the given PHARMACY ORDERABLE ITEM file (#50.7). The “AOI” cross-reference in format of ^PS(52.6,“AOI”,IEN(50.7),IEN(52.6)) will be used."
+Inactive,N/A,QCODE^PSS52P6,Returns the fields in the QUICK CODE multiple of the IV ADDITIVES file (#52.6) in the array defined by the calling application.
+Inactive,N/A,SYNONYM^PSS52P6,Returns the fields in the SYNONYM multiple of the IV ADDITIVES file (#52.6) in the array defined by the calling application.
+Inactive,N/A,ACTSOL^PSS52P7,"Returns the IEN(s), PRINT NAME, and VOLUME from the IV SOLUTIONS file (#52.7) for active entries. A count of all active entries shall be included."
+Inactive,N/A,DRGIEN^PSS52P7,"Returns the IEN(s) from the IV SOLUTIONS file (#52.7) in the array defined by the calling application with the DRUG file (#50) IEN. The “AC” cross-reference in format of ^PS(52.7,“AC”,IEN(50),IEN(52.7)) will be used."
+Inactive,N/A,INACTDT^PSS52P7,"Returns the INACTIVATION DATE (52.7,8) (ex: 3030915 or null)."
+Inactive,N/A,LOOKUP^PSS52P7,"Returns PRINT NAME, PRINT NAME(2), and VOLUME from the IV SOLUTIONS file (#52.7)."
+Inactive,N/A,POI^PSS52P7,"Returns the IEN(s) from the IV SOLUTIONS file (#52.7) in the array defined by the calling application with the given PHARMACY ITEM ORDERABLE file (#50.7) IEN. The “AOI” cross-reference in format of ^PS(52.7,“AOI”,IEN(50.7),IEN(52.7)) will be used."
+Inactive,437,POICHK^PSS52P7,Returns the PHARMACY ORDERABLE ITEM file (#50.7) IEN if the value in the PHARMACY ORDERABLE ITEM field (#9) of the IV SOLUTIONS file (#52.7) existed.
+Inactive,N/A,ALL^PSS54,Returns the NAME field (#.01) and the TEXT multiple of the RX CONSULT file (#54) in the array defined by the calling application.
+Inactive,N/A,LOOKUP^PSS54,Returns the NAME field (#.01) from the RX CONSULT file (#54).
+Inactive,N/A,DIE^PSSDI,Accepts input values and return output values as defined by VA FileMan Edit Data call ^DIE.
+Inactive,N/A,EN1^PSSDI,Accepts input values and return output values as defined by VA FileMan Print Data call EN1^DIP.
+Inactive,N/A,FILE^PSSDI,Accepts input values and return output values as defined by VA FileMan Add call FILE^DIC1.
+Inactive,N/A,IX^PSSDI,Accepts input values and return output values as defined by VA FileMan Lookup/Add call IX^DIC.
+Inactive,N/A,HLP^PSSFILES,Returns help text for “?” input value on specified PDM file in the array defined by calling application.

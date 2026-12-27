@@ -1,0 +1,16 @@
+Direct Mode Utility,Description
+>D ^XTFCR,Generate a flow chart of an entire routine.
+>D ^XTFCE,Generate a flow chart of the processing performed from a specified entry point to the termination of processing resulting from that entry point.
+>D ^%INDEX,(obsolete) To run %INDEX.
+>D ^XINDEX,To run XINDEX.
+>X ^%Z,Invokes the ^%Z Editor.
+>D ^XTRGRPE,Edit a group of routines.
+>D ^XTVCHG,Changes all occurrences of one variable to another.
+>D ^XTVNUM,Update or set the version number into a set of routines.
+>D ^%ZTP1,"A summary listing of the first, and optionally the second, line of one or more routines can be obtained."
+>D ^%ZTPP,Print a listing of entire routines.
+>D ^XTRCMP,Compare two routines with different names and display the differences (using MailMan’s PackMan compare utilities).
+>D TAPE^XTRCMP,"Compares routines in a Host File Server (HFS) file to an installed routine and displays the differences. NOTE: While it is still called a “TAPE” compare, it is comparing a routine in an HFS file to an installed routine."
+>D ^%ZTRDEL,Delete one or more routines.
+>D ^%RR (OS-specific),"Loads routines from an external device, such as magtape."
+>D ^%RS (OS-specific),"Output routines to an external device, such as a magtape."

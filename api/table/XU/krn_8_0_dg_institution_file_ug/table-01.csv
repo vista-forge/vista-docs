@@ -1,0 +1,13 @@
+Parameter,HL7 Sequence,HL7 Data Type
+**PARAM(“QDT”)**,Query **DATE/TIME**,**TS**
+**PARAM(“QFC”)**,Query Format Code,**ID**
+**PARAM(“QP”)**,Query Priority,**ID**
+**PARAM(“QID”)**,Query ID,**ST**
+**PARAM(“DRT”)**,Deferred Response Type,**ID**
+**PARAM(“DRDT”)**,Deferred Response **DATE/TIME**,**TS**
+**PARAM(“QLR”)**,Quantity Limited Request,**CQ**
+**PARAM(“WHO”)**,Who Subject Filter,**XCN**
+**PARAM(“WHAT”)**,What Subject Filter,**CE**
+**PARAM(“WDDC”)**,What Department Data Code,**CE**
+**PARAM(“WDCVQ”)**,What Data Code Value Qual.,**CM**
+**PARAM(“QRL”)**,Query Results Level,**ID**

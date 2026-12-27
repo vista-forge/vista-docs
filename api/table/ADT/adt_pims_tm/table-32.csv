@@ -1,0 +1,11 @@
+Code,Description
+ADT,**ADT** Message
+MSH,Message Header
+EVN,Event Type
+PID,Patient Identification
+PD1,Patient Additional Demographic
+PV1,Patient Visit
+ZPD,VA-Specific Patient Information
+ACK,General Acknowledgment Message
+MSH,Message Header
+MSA,Message Acknowledgment

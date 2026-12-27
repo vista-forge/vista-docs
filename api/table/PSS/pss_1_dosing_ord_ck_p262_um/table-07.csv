@@ -1,0 +1,43 @@
+Error Level,Error Message,Reason
+MOCHA v2.1– Backdoor Pharmacy System Level Errors,,
+System,No Enhanced Order Checks can be performed.,Vendor Database cannot be reached.
+System,Please perform a manual PGx Order check by using the check Pharmacogenomic Interaction option for Drug: <DRUG NAME NAME> Reason(s): Pharmacogenomic Lab Data could not be retrieved at this time.,"The Health Data Repository (HDR) could not be reached to retrieve the patient’s Pharmacogenomic lab data and the VA product the dispense drug is matched to is PGx eligible. If the PGx action is Interruptive, the Action Text Long and the Monitoring Text Long will display to the user. If it is informative, that information will not display to the user."
+System,No Enhanced Order Checks can be performed.,The connection to the vendor database has been disabled.
+System,No Enhanced Order Checks can be performed,Vendor database updates are being processed
+System,No Enhanced Order Checks can be performed,An unexpected error has occurred
+System,Dosing Checks could not be performed,Vendor Database cannot be reached.
+System,Dosing Checks could not be performed,The connection to the vendor database has been disabled.
+System,Dosing Checks could not be performed,Vendor database updates are being processed
+System,"Dosing Checks are not available, please complete a manual check for appropriate Dosing",Dosing Order Checks have been disabled*
+System,Dosing Checks could not be performed.,An unexpected error has occurred.
+MOCHA v2.1 – CPRS System Level Errors,,
+System,These checks could not be completed for this patient: Drug Interactions Duplicate Therapy Dosing,N/A
+System,Pharmacogenomic lab data could not be retrieved at this time. <ORDERABLE ITEM NAME> and <GENE>.,"The Health Data Repository (HDR) could not be reached to retrieve the patient’s Pharmacogenomic lab data and the VA product the dispense drug is matched to is PGx eligible. If the PGx action is Interruptive, the Action Text Long and the Monitoring Text Long will display to the user. If it is informative, that information will not display to the user."
+System,These checks could not be completed for this patient: Dosing,An unexpected error has occurred* or Dosing Checks have been disabled.*
+MOCHA v2.1 – Backdoor Pharmacy Drug Level Errors,,
+Drug (prospective),"Order Checks could not be done for Drug: <DRUG NAME>, please complete a manual check for Drug Interactions, Duplicate Therapy and appropriate Dosing Order Checks could not be done for Drug: <DRUG NAME>, please complete a manual check for Drug Interactions, Duplicate Therapy, appropriate dosing, and Pharmacogenomics","No GCNSEQNO exists for VA Product* Bad GCNSEQNO assigned to VA Product* If the VA Product the Dispense Drug is matched to does not have a GCNSEQNO and is PGx Eligible, Pharmacogenomics will be added to the error message."
+Drug (profile),"Order Checks could not be done for <Remote> Drug: <DRUG NAME>, please complete a manual check for Drug Interactions and Duplicate Therapy <Remote> indicator only for remote orders",No GCNSEQNO exists for VA Product* Bad GCNSEQNO assigned to VA Product*
+Drug (profile – pending outpatient or pending unit dose order),Enhanced Order Checks cannot be performed for Orderable Item: <OI Name>,No Dispense Drug found
+Drug,Enhanced Order Checks cannot be performed for Local or Local Outpatient Drug: <DRUG NAME>,Drug not matched to NDF
+Drug,Dosing Checks could not be performed for Drug: <DRUG NAME> (only if edit performed on IP order and only when dosage check performed),Drug not matched to NDF
+Drug,"Dosing Checks could not be done for Drug: <DRUG NAME>, please complete a manual check for appropriate Dosing (only if edit performed on IP order and only when dosage check performed) Order Checks could not be done for Drug: <Drug Name>, please complete a manual check for Drug Interactions, Duplicate Therapy, appropriate Dosing, and Pharmacogenomics.","No GCNSEQNO exists for VA Product* Bad GCNSEQNO assigned to VA Product* If the VA Product the Dispense Drug is matched to does not have a GCNSEQNO and is PGx Eligible, Pharmacogenomics will be added to the error message."
+FDB v4.5 – Backdoor Pharmacy Drug Level Errors,,
+Drug,Recommended frequency of <DRUG NAME>: Unable to convert units: <DOSE UNIT> to <DOSE UNIT>. A frequency check was not performed because the ordered dose of <DOSE UNIT> is not convertible to the dose screening unit of measure of <DOSE UNIT>.,VA customization may exist in which the Dose Units were customized but the patient age is not within bounds of the customized age bands. VA NDF team to refer to PECS to introduce and/or update VA customizations for the patient ages.
+Drug,Dosing Checks could not be performed for Drug: <DRUG NAME> Reason(s) for <DRUG ROUTE>: <DRUG NAME> is contraindicated for this patient. Do NOT prescribe/administer this drug by the CONTRAINDICATED <DRUG ROUTE>.,The chosen route is contraindicated and should not be selected.
+MOCHA v2.1– CPRS Drug Level Errors,,
+Drug (prospective),"Order Checks could not be done for Drug: <Drug Name>, please complete a manual check for Drug Interactions, Duplicate Therapy and appropriate Dosing. Order Checks could not be done for Drug: <Drug Name>, please complete a manual check for Drug Interactions, Duplicate Therapy, appropriate Dosing, and Pharmacogenomics.","No GCNSEQNO exists for VA Product* Bad GCNSEQNO assigned to VA Product* Drug not matched to NDF* If the VA Product* the Dispense Drug is matched to does not have a GCNSEQNO and is PGx Eligible, Pharmacogenomics will be added to the error message. Drug not matched to NDF*"
+Drug (profile),"Order Checks could not be done for <Remote> Drug: <Drug Name>, please complete a manual check for Drug Interactions and Duplicate Therapy. <Remote> indicator only for remote orders.",No GCNSEQNO exists for VA Product* Bad GCNSEQNO assigned to VA Product* Drug not matched to NDF*
+Drug (prospective – outpatient and inpatient (UD)),"Order Checks could not be done for Drug: <Drug Name>, please complete a manual check for Drug Interactions, Duplicate Therapy and appropriate Dosing.",No active dispense drug could be found*
+Drug (prospective – IV order),"Dosing Checks could not be done for Drug: <DRUG NAME>, please complete a manual check for appropriate Dosing",No active IV Additive/Solution marked for IV Fluid order entry could be found*
+MOCHA v2.1 – Backdoor Pharmacy Order Level Errors,,
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,One or more required patient parameters unavailable: Age
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,Invalid or Undefined Dose Route
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,Invalid or Undefined Dose Type
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,Invalid or Undefined Dose Rate
+Order Level,Max Daily Dose Check could not be performed for Drug:<DRUG NAME>,Invalid or Undefined Frequency
+Order Level,Max Daily Dose Check could not be performed for Drug:<DRUG NAME>,Frequency greater than order duration.
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,Free Text Dosage could not be evaluated
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,FDB dosing information is not available for this drug.
+Order Level,Dosing Checks could not be performed for Drug:<DRUG NAME>,No dosing information found in database.
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,Free Text Infusion Rate could not be evaluated
+Order Level,Dosing Checks could not be performed for Drug: <DRUG NAME>,An unexpected error has occurred

@@ -1,0 +1,17 @@
+Field Number,Field Name,Pointers,Cross References and Record Indices,Description
+.06,PATIENT ID,Pointer to Patient file (#2),AP (#792) APA (#806) PDFN (#801),Pointer field: Points to the patient’s data file number (the DFN is the IEN in the Patient file)
+,,,,Contains the patients in VistA for whom EDIS is creating its log entries; entries may be absent in cases where ambulances are arriving with unknown patients and where sites are rendering humanitarian aid to non- VA patients
+.07,CLOSED,,AC (#787),A setting: 1 (Yes) 0 (No) EDIS sets this flag to 1 when users remove properly disposed patients from the area (emergency department); closed entries no longer appear on the display board
+,,ADUP1 (#788),,
+,,ADUP2 (#789),,
+,,AL (#790),,
+,,AN (#791),,
+,,AP (#792),,
+,,AS (#793),,
+,,APA (#806),,
+,,Triggers CLOSED DATE/TIME (.071),,
+.071,CLOSED DATE/TIME,Date/Time,Triggered by the CLOSED field (.07),Date-and-time field: Contains the date/time when the log entry was ‘closed’.
+.072,CLOSED BY,Pointer to New Person file (#200),,Pointer field: Contains the IEN of the user who closed the log entry.
+.073,REMOVED IN ERROR,Set of Codes,,Set of codes:
+,,,1 (Yes),
+,,,This field indicates whether or not this patient was ‘removed in error’. 1 will indicate that the patient was removed in error. Null indicates not removed in error.,

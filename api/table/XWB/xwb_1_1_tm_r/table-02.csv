@@ -1,0 +1,12 @@
+Name,Menu Text,Type
+XWB BROKER EXAMPLE,RPC BROKER PROGRAMMING EXAMPLE,Broker (Client/Server) (See Section 5.1.)
+XWB DEBUG EDIT,Debug Parameter Edit,VistA M Server: Run Routine (See Section 5.3.5.)
+XWB EGCHO,RPC BROKER DEMO/TEST,Broker (Client/Server) (See Section 5.4.)
+XWB LISTENER EDIT,RPC Listener Edit,VistA M Server: Edit (See Section 5.3.1.)
+XWB LISTENER STARTER,Start All RPC Broker Listeners,VistA M Server: Run Routine (See Section 5.3.2.)
+XWB LISTENER STOP ALL,Stop All RPC Broker Listeners,VistA M Server: Run Routine (See Section 5.3.3.)
+XWB LOG CLEAR,Clear XWB Log Files,VistA M Server: Run Routine (See Section 5.3.4.)
+XWB LOG VIEW,View XWB Log,VistA M Server: Run Routine (See Section 5.3.6.)
+XWB M2M CACHE LISTENER,Start M2M RPC Broker Cache Listener,VistA M Server: Run Routine (See Section 5.5.)
+XWB MENU,RPC Broker Management Menu,VistA M Server: Menu (See Section 5.3.)
+XWB RPC TEST,RPC,Broker (Client/Server) (See Section 5.2.)

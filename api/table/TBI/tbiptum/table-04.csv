@@ -1,0 +1,27 @@
+BROWSER OPTION,SHORTCUT,IE
+Bookmark menu,< Ctrl > + < B >,
+"Bookmark, new (for current page)",< Ctrl > + < D >,
+"Browser window, new",< Ctrl > + < N >,
+"Browser window, close",< Alt > + < F4 >,*
+Close browser window,< Alt > + < F4 >,*
+Exit browser,< Alt > + < F4 >,*
+Find [on the page displayed],< Ctrl > + < F >,
+Help,< F1 >,
+"Location in history, go to next",< Alt > + < >,
+< Space >,,
+"Location in history, go to previous",< Alt > + < >,
+< Backspace >,,
+"Location, open",< Ctrl > + < L >,
+"Home page, go to",< Alt > + < Home >,
+New browser window,< Ctrl > + < N >,
+Open location,< Ctrl > + < L >,
+Print…,"< Alt > , < F > , < P >",
+Select All [on the page displayed],< Ctrl > + < A >,
+"Tab, close",< Ctrl > + < W >,n/a*
+"Tab, open new",< Ctrl > + < T >,n/a*
+Window management,"< Alt > + < space >, <R>",(restore)
+"< Alt > + < space >, <M>",(move),
+"< Alt > + < space >, <S>",(size),
+"< Alt > + < space >, <N>",(minimize),
+"< Alt > + < space >, <X>",(maximize),
+"< Alt > + < space >, <C>",(close),

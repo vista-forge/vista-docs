@@ -1,0 +1,39 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,ITEM#,Element Name,VistA Description
+1,4,SI,O,,,104,Set ID - PID,Not used.
+2,20,CX,B,,,105,Patient ID,Not used.
+3,250,CX,R,Y,,106,Patient Identifier List,Patient ICN^^^USAVHA^NI~DFN.
+4,20,CX,B,Y,,107,Alternate Patient ID - PID,Not used.
+5,250,XPN,R,Y,,108,Patient Name,Last Name^First Name^MI^^^^^L.
+6,250,XPN,O,Y,,109,Mother’s Maiden Name,Not used.
+7,26,TS,O,,,110,Date/Time of Birth,Patient Date of Birth.
+8,1,IS,O,,1,111,Administrative Sex,Patient’s Gender.
+9,250,XPN,B,Y,,112,Patient Alias,Not used.
+10,250,CE,O,Y,5,113,Race,Not used.
+11,250,XAD,O,Y,,114,Patient Address,Not used.
+12,4,IS,B,,289,115,County Code,Not used.
+13,250,XTN,O,Y,,116,Phone Number - Home,Not used.
+14,250,XTN,O,Y,,117,Phone Number - Business,Not used.
+15,250,CE,O,,296,118,Primary Language,Not used.
+16,250,CE,O,,2,119,Marital Status,Not used.
+17,250,CE,O,,6,120,Religion,Not used.
+18,250,CX,O,,,121,Patient Account Number,Consult ID related to this appointment.
+19,16,ST,B,,,122,SSN Number - Patient,Not used.
+20,25,DLN,O,,,123,Driver's License Number - Patient,Not used.
+21,250,CX,O,Y,,124,Mother's Identifier,Not used.
+22,250,CE,O,Y,189,125,Ethnic Group,Not used.
+23,250,ST,O,,,126,Birth Place,Not used.
+24,1,ID,O,,136,127,Multiple Birth Indicator,Not used.
+25,2,NM,O,,,128,Birth Order,Not used.
+26,250,CE,O,Y,171,129,Citizenship,Not used.
+27,250,CE,O,,172,130,Veterans Military Status,Not used.
+28,250,CE,B,,212,739,Nationality,Not used.
+29,26,TS,O,,,740,Patient Death Date and Time,Not used.
+30,1,ID,O,,136,741,Patient Death Indicator,Not used.
+31,1,ID,O,,136,1535,Identity Unknown Indicator,Not used.
+32,20,IS,O,Y,445,1536,Identity Reliability Code,Not used.
+33,26,TS,O,,,1537,Last Update Date/Time,Not used.
+34,40,HD,O,,,1538,Last Update Facility,Not used.
+35,250,CE,C,,446,1539,Species Code,Not used.
+36,250,CE,C,,447,1540,Breed Code,Not used.
+37,80,ST,O,,,1541,Strain,Not used.
+38,250,CE,O,2,429,1542,Production Class Code,Not used.

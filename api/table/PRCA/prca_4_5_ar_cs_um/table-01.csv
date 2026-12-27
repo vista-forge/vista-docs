@@ -1,0 +1,11 @@
+**Field Number**,**Field Name**,**Description**
+7.02,TCSP RECALL FLAG,Flag set when debts or debtor recalled from Cross-Servicing.
+7.03,TCSP RECALL DATE,Date the debtor is recalled from Cross-Servicing.
+7.04,TCSP RECALL REASON,Reason for recalling the debtor.
+7.05,DATE DEBTOR REFERRED TO TCSP,Date the debtor is recalled from Cross-Servicing.
+8,TCSP REFERRAL STOP FLAG,Multiple leading to subfile 340.08 containing stop/reactivate flags for this debtor
+"340.08,.01",TCSP REFERRAL STOP FLAG,S for Stop or R for Reactivate for this debtor
+"340.08,.02",TCSP REFERRAL DATE,Date when this stop/reactivate flag was set
+"340.08,.03",USER MAKING CHANGE,User who performed this stop or reactivate
+"340.08,.04",TCSP REFERRAL STOP REASON,Reason why stop was placed
+"340.08,.05",TCSP REFERRAL STOP COMMENT,"If reason is O (OTHER), free text explanation of what it is for"

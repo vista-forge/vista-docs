@@ -1,0 +1,26 @@
+Security Key,Description
+XDR,This security key allows access to the Duplicate Resolution System.
+XDRMGR,This security key allows a user access to the Kernel Duplicate Resolution Manager Utilities. ATTENTION: This security key should only be given to the people responsible for management of the various Duplicate Resolution packages (such as Patient Registration).
+XQAL-DELETE,This security key permits a user to delete alerts associated with another user. This key must be held for the user to have this capability.
+XQSMDFM,This security key is required for use of the XQSMD LIMITED FM option to permit users to build some options based on VA FileMan templates.
+XTLKZMGR,This security key unlocks the option to create/modify entries in the ICD files.
+XTLKZUSER,This security key unlocks the Auto-Coding Utility [XTLKUSER] menu.
+XUARCHIVE,This security key is needed to access the Archiving menu or to run any of the archiving options.
+XUAUDITING,This security key is needed to access the Auditing menu or to run any of the Auditing options.
+XUAUTHOR,"This security key allows the holder to edit all existing help frames, using ^E when the frame is displayed, as well as allowing the holder to create new frames from within the menu system."
+XUEPCSEDIT,This security key is required for individuals who will enter data related to electronic prescribing of controlled substances (eCPS) for providers. CAUTION: The holder of this key CANNOT also hold the XUORES security key. They are exclusive keys and should not both be held by an individual at the same time.
+XUEXKEY,This security key allows access to the XUEXKEY option.
+XUFILEGRAM,This security key is needed to access the Filegram menu or to run any of the Filegram options except the View Filegram option.
+XULM LOCKS,Controls access to the Kernel Lock Manager.
+XULM SYSTEM LOCKS,Controls access to the system-level locks.
+XUMF INSTITUTION,This security key locks the XUMF INSTITUTION option.
+XUMGR,This security key is for users who need to act as site management staff. This key gives the user access to see information that is normally only available to the user that created it. This is a partial list of its uses: Allows its holders to create “Routine”-type options in the OPTION (#19) file with bracket syntax ([UCI]) for UCI-switching. Allows its holders to see the list of all spool file entries.
+XUORES,This security key is given to Non-VistA persons that are authorized to write orders in the chart. This security key is typically given to licensed Physicians. CAUTION: DO NOT give this security key to anyone who has VistA access. Nor assign it to an individual option or menu. Should the person who holds this key become a VistA user then this key should be de-allocated.
+XUPROG,Assign this security key to all users allowed to go into programmer options from the menu system.
+XUPROGMODE,This security key locks the Global List and Programmer mode options.
+XUSCREENMAN,This security key is needed to access the ScreenMan menu.
+XUSHOWSSN,This security key allows the user to enter all 9 digits of a person’s Social Security Number (SSN) for look up in the NEW PERSON (#200) file. Any user who does not hold this security key is not allowed to use a 9-digit SSN lookup on the NEW PERSON (#200) file .
+XUSIG,This security key is required to add and edit Electronic Signature fields using the Electronic Signature code Edit [XUSESIG] option and Electronic Signature Block Edit [XUSESIG BLOCK] options. The following fields in the NEW PERSON (#200) file are affected: DEGREE (#10.6) SIGNATURE BLOCK PRINTED NAME (#20.2) SIGNATURE BLOCK TITLE (#20.3)
+XUSNPIMTL,This security key allows users to access the NPI (National Provider ID) Menu [XUS NPI MENU] option. This key is normally assigned to the Local NPI Maintenance Team Leader; the person with authority to assign/edit VA Provider NPIs.
+XUSPF200,This security key allows special privileges in the NEW PERSON (#200) file. The first of these is that holders of this key do not have to enter an SSN to add a new person to the file.
+ZTMQ,"This security key allows users to use the advanced features of the TaskMan Dequeue Tasks, Requeue Tasks, and Delete Tasks options."

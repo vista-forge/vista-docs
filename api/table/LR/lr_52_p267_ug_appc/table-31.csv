@@ -1,0 +1,11 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+3,The following is displayed: AA Crossmatch/Transfusions by Specialty/Physician AR Autologous disposition report CT Crossmatch:Transfusion report IS Unit issue book entries IT Inappropriate transfusion requests report PT Prolonged transfusion times RS Transfused RBC for treating specialty TH Patient transfusions & hematology results TR Transfusion data report TS Transfusions by treating specialty/physician TX Transfusion follow-up tests,Select TR (Transfusion data report) at the prompt.,,
+,Select Blood utilization & summary reports Option: TR,,,
+4,The following is displayed: Transfusion data report Start with Date TODAY// T-15,Enter “T-15” at the prompt.,,
+5,The following is displayed: Go to Date TODAY// T,Enter “T” at the prompt.,,
+6,The following is displayed: Also print transfusions with hematology results ? NO//<CR>,Select <CR> at the prompt.,,
+7,The following is displayed: DEVICE: HOME//<CR>,Select <CR> at the prompt.,,
+8,"The following is displayed: Jan 30, 2001 10:35 REGION 7 ISC,TX (DEMO) Pg: 1 TRANSFUSION DATA REPORT FROM Dec 31, 2000 TO Jan 30, 2001 Unit ID Comp (#) (ml) Relocated CK By Location Transfused RXN",Select <CR> until you return to the Blood Bank menu.,,
+,"Patient: BBPATIENT , TWO SSN: 000-00-0002 TRANSFUSION REACTIONS WITHOUT UNIT IDENTIFIED Jan 18, 2001 HIVES LZ902273 AS-1 330 01/22/01 15:49 S PDB 1 EAST 01/23/01 10:04 NO",,,
+,"Patient: BBPATIENT , THREE SSN: 000-00-0003 W123400053818 ARBC 450 01/22/01 15:39 S PDB 1 EAST 01/23/01 09:42 NO",,,
+,"AS-1 =AS-1 RED BLOOD CELLS ARBC =AS-3 APHERESIS RED BLOOD CELLS E0693000 Note: “HIVES” will not display unless it has been entered using the P-DR menu option, which was not a requirement when that test case was run.",,,

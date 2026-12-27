@@ -1,0 +1,54 @@
+Elements,Attributes,Content
+cpt *,code,CPT Code
+,name,CPT Short Name
+creditStopCode,code,CLINIC STOP (#40.7) AMIS StopCode
+,name,CLINIC STOP (#40.7) Name
+dateTime,value,VA FileMan date.time
+document *,id,TIU DOCUMENT (#8925) ien
+,localTitle,TIU DOCUMENT DEFINITION (#8925.1) Name
+,nationalTitle,TIU VHA ENTERPRISE STANDARD TITLE (#8926.1)
+,vuid,VUID number
+,content,word-processing text
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+icd *,code,ICD Code
+,name,ICD Description
+,system,ICD or 10D
+,narrative,V POV (#9000010.07) Provider Narrative
+,ranking,P or S
+id,value,VISIT (#9000010) ien
+location,value,HOSPITAL LOCATION (#44) Name
+patientClass,value,"AMB, IMP, or EMER"
+provider *,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,role,"P, S, or A"
+,primary,boolean (1 or 0)
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200) Service/Section
+reason,code,ICD Code
+,name,ICD Description
+,system,ICD or 10D
+,narrative,V POV (#9000010.07) Provider Narrative
+service,value,"MEDICINE, SURGERY, PSYCHIATRY, NHCU, NEUROLOGY, INTERMEDIATE MED, REHAB MEDICINE, SPINAL CORD INJURY, DOMICILIARY, BLIND REHAB, or RESPITE CARE"
+serviceCategory,code,"A, H, I, C, N, T, S, O, E, R, D, or X"
+,name,"AMBULATORY, HOSPITALIZATION, IN HOSPITAL, CHART REVIEW, NOT FOUND, TELECOMMUNICATIONS, DAY SURGERY, OBSERVATION, EVENT (HISTORICAL), NURSING HOME, DAILY HOSPITALIZATION DATA, ANCILLARY PACKAGE DAILY DATA"
+stopCode,code,CLINIC STOP (#40.7) AMIS StopCode
+,name,CLINIC STOP (#40.7) Name
+type,code,CPT Code
+,name,CPT Short Name
+visitString,value,HOSPITAL LOCATION (#44) ien;dateTime; serviceCategory code
+,,
+Included with admissions:,,
+admission,,PATIENT MOVEMENT (#405) ien
+arrivalDateTime,,VA FileMan date.time
+departureDateTime,,VA FileMan date.time
+ptf,,PTF (#45) ien
+roomBed,,string
+specialty,,FACILITY TREATING SPECIALTY (#45.7) Name

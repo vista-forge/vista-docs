@@ -1,0 +1,23 @@
+Select Invoice Processing (ACCTG) Menu Option: FMS Payment Voucher Error Processing
+FMS Payment Voucher Error Processing
+"Select STATION NUMBER ('^' TO EXIT): 688// WASHINGTON, DC"
+Select one of the following: PV Payment Voucher Select Transaction Type: PV Payment Voucher
+"Select Payment Voucher Number: PV-688C4522301 FMS Document: PV-688C4522301 Description: Payment Voucher Status: TRANSMITTED Created: OCT 14, 1994@10:03:05 This FMS document has been transmitted to FMS. Press 'RETURN' to continue:"
+Do you still wish to rebuild and retransmit this Payment Voucher? NO// YES **PONUM=PV-688C4522301
+The Certified Invoice can now be displayed for your review. Please review the source document very carefully and take the appropriate corrective action. Do you wish to display the source document? YES//
+"...Excuse me, Just a moment, please..."
+""
+"INVOICE TRACKING LIST OCT 14,1994 10:53 PAGE 1 -------------------------------------------------------------------------------- ID NUMBER: 198 INVOICE/BILL NUMBER: EZ123 DATE OF INVOICE: OCT 13, 1994 DATE INVOICE RECEIVED: OCT 13, 1994 PROMPT PAY TYPE: NORMAL PURCHASE ORDER POINTER: 688-C45223 VENDOR: GHOST PROGRAMMERS DISCOUNT DAYS: 0 DISCOUNT TERMS: STANDARD APPROVED SHIPPING AMOUNT: $0.00 AMOUNT CERTIFIED FOR PAYMENT: $1,500.00 DATE GOODS/SERVICE RECEIVED: OCT 13, 1994 CERTIFICATION REQUIRED?: YES STATION NUMBER: 688 PURCHASE ORDER NUMBER: 688-C45223 PARTIAL NUMBER: 01 FMS PAYMENT VOUCHER #: 688C4522301 GROSS AMOUNT OF INVOICE: $1,500.00 STATUS: Transaction Complete EXPANDED PO NUMBER: 688-C45223 CURRENT INVOICE LOCATION: FISCAL D/T CHARGED TO CURRENT LOC: OCT 14, 1994@09:51 DATE RETURNED TO FISCAL: OCT 14, 1994, CERTIFIED FOR PAYMENT BY: IFUSER, TWO COMPLETED IN ACCOUNTING BY: IFUSER, TWO CERTIFIED BY VALIDATION CODE: /ES/IFUSER, TWO COMPLETED BY VALIDATION CODE: /ES/IFUSER, TWO CHARGED TO CURRENT LOCATION BY: IFUSER, TWO CERTIFIED BY VALIDATION VER: 1 CERTIFIED BY ESIG CODE: 9058 COMPLETED BY VALIDATION VER: <HIDDEN> COMPLETED BY ESIG CODE: 9058 CERTIFIED BY SIG DATE/TIME: OCT 14, 1994@09:53:04 COMPLETED BY SIG DATE/TIME: OCT 14, 1994@10:02:53 CERTIFYING SERVICE: INFORMATION RESOURCE MGMT DATE/TIME CHARGED OUT: OCT 13, 1994@17:00 CHARGED BY: IFUSER, TWO CERTIFYING SERVICE: FISCAL DATE/TIME CHARGED OUT: OCT 14, 1994@09:51 CHARGED BY: IFUSER, TWO BOC: 2515 Systems Analysis & Programming (Comm Supplier) ACCOUNTING LINE AMOUNT: $1,500.00 LIQUIDATION AMOUNT: $1,425.00 LIQUIDATION CODE: PARTIAL FMS LINE #: 1 PROMPT PAYMENT TERMS #: 1 DISCOUNT PERCENT: 5 DISCOUNT DAYS: 15 INVOICE TRACKING LIST OCT 14, 1994@10:53 PAGE 3 ------------------------------------------------------------------------------- PROMPT PAYMENT TERMS #: 2 DISCOUNT PERCENT: NET DISCOUNT DAYS: 30 Press 'RETURN' to continue:"
+Do you wish to rebuild and retransmit this FMS document? YES//
+"Select STATION NUMBER ('^' TO EXIT): 688// WASHINGTON, DC"
+Does this invoice need to be processed by Voucher Audit? NO// (NO) Status has been changed from 'Transaction Complete' to 'In Accounting'.
+Do you wish to process this invoice at this time? YES// (YES) Switching to 'Process Invoice in Accounting' Module.
+"Unliquidated obligation amounts and BOCs on this order are: $1,500.00 2515 Systems Analysis & Programming (Comm Supplier) Total Invoice Amount Certified for Payment=$1500.00"
+Select BOC: 2515 Systems Analysis & Programming (Comm Supplier) // BOC: 2515 Systems Analysis & Programming (Comm Supplier) //
+FMS Line #1 OBLIGATION AMOUNT: 1500.00 ACCOUNTING LINE AMOUNT: 1500// LIQUIDATION AMOUNT: 1425.00// 1450 LIQUIDATION CODE: PARTIAL//
+Select BOC: OK to process this payment to FMS? NO// Y (YES)
+Enter ELECTRONIC SIGNATURE CODE: Thank you.
+Transferring invoice data to PV document for transmission to FMS. 688C4522301 Status has been changed from 'In Accounting' to 'Transaction Complete'.
+Select STATION NUMBER ('^' TO EXIT): 688// ^ Returning to 'Process FMS/CAPPS Error Message' Module. Press 'RETURN' to continue:
+FMS Payment Voucher Error Processing Select Payment Voucher Number: ^ Select Payment Voucher Number: NOT FOUND! Select one of the following: PV Payment Voucher Select Transaction Type: ^
+Invoice Processing for Payment Return Invoice to Voucher Audit PV Payment Voucher (PV) Inquiry FMS Payment Voucher Error Processing View Certified Invoice Select Invoice Processing (ACCTG) Menu Option:

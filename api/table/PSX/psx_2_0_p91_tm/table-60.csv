@@ -1,0 +1,13 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+NDC,1,12,EI,R,,,,This is the 12-digit NDC. Padded with a leading zero.
+VA Trade Name,2,50,ST,O,,,,This is the VA trade name for the drug.
+OTX Flag,3,1,ST,O,,,,Flag that indicates that this is an over-the- counter drug. O – Over the counter; R – Prescription.
+Activation/Change Date,4,48,ST,O,,,,This field can have multiple dates. The dates correspond to the codes in MFE-2. Dates will be separated by the ^ character. This field can be null. Date format YYYYMMDD.
+VA Product Name,5,64,ST,O,,,,VA Product Name for the drug.
+VA Print Name,6,40,ST,C,,,,VA Print Name. This field will be required if the drug can be dispensed by the CMOP facilities. This is the name that will print on the patient Rx label.
+VA Product Identifier,7,5,ST,O,,,,VA code to uniquely identify the drug for CMOP processing.
+CMOP Flag,8,1,NM,R,,,,Flag to indicate if this drug can be dispensed by a CMOP facility. 1 = Can be processed by CMOP facilities.
+Control Substance Schedule Code,9,1,NM,O,,,,Flag for the Federal Schedule for Controlled Substances. See Federal Schedule for Controlled Substances Table below.
+Dosage Form,10,30,ST,O,,,,VA Dosage Form.
+Dispense Unit,11,10,ST,O,,,,VA Dispense Unit.
+VA Generic Name,12,30,ST,O,,,,VA Generic Name for the drug.

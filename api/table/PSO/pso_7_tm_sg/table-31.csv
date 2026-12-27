@@ -1,0 +1,27 @@
+Patient Information (PAT) 4.2B
+Data Element
+PAT – Patient Information
+PAT01 - ID Qualifier of Patient Identifier
+PAT02 - ID Qualifier
+PAT03 - ID of Patient
+PAT04 - ID Qualifier of Additional Patient Identifier
+PAT05 - Additional Patient ID Qualifier
+PAT06 - Additional ID
+PAT07 - Last Name
+PAT08 - First Name
+PAT09 - Middle Name
+PAT10 - Name Prefix
+PAT11 - Name Suffix
+PAT12 - Address Information – 1
+PAT13 - Address Information – 2
+PAT14 - City Address
+PAT15 - State Address
+PAT16 - ZIP Code Address
+PAT17 - Phone Number
+PAT18 - Date of Birth
+PAT19 - Gender Code
+PAT20 - Species Code
+PAT21 - Patient Location Code
+PAT22 - Country of Non-U.S. Resident
+PAT23 - Name of Animal
+"PAT07 – PAT09 Note: The NAME field is a delimited value in which the last name and first name are separated by a comma; the middle name and/or suffix are after the first name separated by a space ""LAST,FIRST MIDDLE SUFFIX"". PAT07 – PAT11 Note: The REGISTRATION package does not allow special characters in the PATIENT name during the registration process, with the exception of spaces, apostrophes, hyphens, and one comma. Since other characters are not permitted via end-user options, the probability of special characters in the PATIENT name fields that would cause a data transmission failure is unlikely."

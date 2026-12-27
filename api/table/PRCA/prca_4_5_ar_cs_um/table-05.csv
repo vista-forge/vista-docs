@@ -1,0 +1,252 @@
+ID,Field Name / Action,Record Type(s),Error Message
+01,FAST Code/ ALC/ Station,"1,2,2A,2B,2C,2D,2E,3,4,5A,5B,6",Cannot be blank or is invalid.
+02,ALC,"1,2,2A,2B,2C,2D,2E,3,4,5A,5B,6",ALC of input record does not Match file ALC.
+03,DMS Processing Code,"1,2,2A,2B,2C,2D,2E,3,4,5A,5B,6",DMS Processing Code cannot be blank or is invalid.
+04,Agency Debt ID,"1,2,2A,2B,2C,2D,2E,3,4,5A,5B,6",Invalid agency debt id or agency debt id not specified.
+05,Debt Type,1,Debt Type does not exist in Agency Profile or invalid Debt Type code.
+06,Debt Type,1,Cannot reset debt type.
+07,Debtor TIN,"2, 2C,4,6",Invalid TIN number or TIN not specified.
+08,Debtor TIN,"1,2, 2A, 2B, 2C, 2D, 2E, 3, 4, 5A, 5B, 6","Cannot reset TIN, change TIN, or TIN does not match existing debt number."
+09,Debtor TIN,2,Invalid TIN for a RT 2 Action Code Add record.
+10,Debtor TIN,2,Debtor already in debtor table.
+11,Debtor TIN,2,This is a Joint & Several debt.
+12,Debtor TIN,2,"If Debtor TIN is provided, a valid TIN Type must be Entered."
+13,Debtor TIN,"2, 2C, 4, 6",Debtor TIN must be Numeric.
+14,Referred Debt Balance,1,Delinquent amount not numeric or amount < $25 limit.
+15,Referred Debt Balance,1,"For adjust action, amount cannot be zero."
+16,Referred Debt Balance,1,Cannot decrease a debt with existing current balance of zero.
+17,Referred Debt Balance,1,"For refund record, there is no offset payment found for the offset year / date, or year / date is invalid."
+18,Referred Debt Balance,1,Refund record amount in excess of offset.
+19,Referred Debt Balance,1,"For refund reversal record, there is no offset payment found for the offset year / date, or year / date is invalid."
+20,Referred Debt Balance,1,Amount of refund reversal record exceeds amount of previous refund.
+21,Referred Debt Balance,1,"Referred Debt Balance must be Equal to the Sum of Initial Principal, Initial Interest, Initial Admin Costs, and Initial Penalty."
+22,Referred Debt Balance,1,Referred Debt Balance must be Numeric.
+23,Referred Debt Balance,1,Referred Debt Balance is Required.
+24,Debt Judgment,2,Invalid Judgment Debt value.
+25,Delinquency Date,1,"Invalid date for Delinquent Date, not numeric or not specified."
+26,Delinquency Date,1,Cannot reset Delinquent Date.
+27,Delinquency Date,1,Delinquent date cannot be > (later than) processing date.
+28,Delinquency Date,1,Date error (incorrect format) when adding or updating debt record.
+29,Delinquency Date,1,Date error when updating Debt record.
+30,Delinquency Date,1,Date Delinquency Began is more than 10 years prior to current date
+31,Individual or Business,2,Invalid Individual/Business Indicator or not specified.
+32,Individual or Business,2,Cannot reset Business/individual indicator.
+33,Debtor Name Last or Business,2,Debtor Last Name/Business cannot be blank.
+35,Debtor Name Last or Business,2,Only present when changing last name.
+36,Debtor Name Last or Business Debtor Name First Debtor Name Middle,2,The debtor is not in Debtor table.
+37,Contact Address 1,2C,Contact address line 1 cannot be blank.
+38,Contact Address 1,2C,Cannot reset Contact address line 1.
+39,Contact City,2C,Contact city cannot be blank.
+40,Contact City,2C,Cannot reset Contact city.
+41,"Contact Country Name, Contact State",2C,Invalid contact state code or cannot be blank unless country code field is completed and not ‘US’.
+42,"Contact Country Name, Contact State",2C,"If Country Code is xx (completed and not ‘US’ on debt record or this update record), State Code must be blank."
+43,Contact State,2C,Contact state code can only be reset when country code field is completed.
+44,Contact Country Name,2C,Invalid Contact Country Code or code is not valid since state code is completed on debt record or this update record and country code is not ‘US’.
+45,Contact Country Name,2C,Invalid Contact Country Code or code is not valid since state code is completed and country code is not ‘US’.
+46,Contact Country Name,2C,"If Contact Country Code is xx (completed and not ‘US’), Alias State Code must be blank."
+47,Contact Zip Code,2C,"The first 5 characters of zip code must be numeric if ‘US’ address or cannot be blank. If country code field is completed and not ‘US’ and state code field is blank, the first five characters must be completed or zeros."
+48,Contact Zip Code,2C,Cannot reset contact Zip Code unless country code field is completed and not ‘US’.
+49,Debt Origination Date,1,"Invalid date for Date Debt Originally Opened, not numeric or not specified."
+50,Debt Origination Date,1,Date error (incorrect format) when adding or updating date Debt Originally Opened information.
+57,Debtor Alias Last or Business Name,4,Alias Last name cannot be blank.
+58,Debtor Alias Last or Business Name,4,Cannot reset Alias last name.
+59,"Record Type, Action Code","1,2,2A,2B,2C,2D, 2E,3,4,5A, 5B,6",Invalid record type/record action.
+60,Record Type,,Invalid record type for Add Action.
+61,Record Type,,Invalid record type for Update Action.
+62,Record Type,"2, 2A,2B,2C,2D,2E,3,4",Invalid record type for Delete Action.
+63,Record Type,"2,2A,2B,2C,2D,2E,3,4,6",Invalid record type for Adjust Action.
+64,Entire Record Type 1,1,Duplicate Debt record found in database for ‘Add’.
+65,Entire Record Type 1,1,General error occurred when adding or updating debt record. Base debt record not found
+66,Entire Record Type 2,2,Debt record not found for adding debtor information.
+67,Entire Record Type 4,4,Duplicate Debt Alias found in database for ‘Add’.
+68,Entire Record Type 4,4,General error occurred when adding or updating debt record. Base debt record not found.
+69,"Entire Record Types 1,2,2A,2B,2C,2D,2E,3,4,5A,5B,6","1,2,2A,2B,2C,2D,2E,3,4,5A,5B,6",Debt record not found in database for update. Missing contact data for debtor
+70,Entire Record Type 4,4,Debt Alias record not found in database for update.
+76,Original Amt of Debt,1,Original Amount not numeric or amount < $25 limit or not specified.
+85,Debtor Name Middle,2,Middle initial not allowed for business debts.
+88,Bypass Indicators,6,Bypass code is invalid or does not exist.
+89,Bypass Indicators,6,Bypass code already in place for this debt.
+90,Bypass Indicators,6,Bypass code not found for this debt.
+91,Bypass Indicators,6,"Bypass code indicator is full, cannot add another bypass."
+92,Bypass Indicators,6,Default debt load bypass indicator exceed limit of 10.
+93,Bypass Indicators,6,Similar or duplicate Bypass Indicator already exists for this debt.
+1I,Individual/Joint Several Indicator,1,Individual/Joint Several status indicator is invalid.
+1J,Individual/Joint Several Indicator,1,Cannot reset to a regular debt.
+1K,Individual/Joint Several Indicator,1,This is the last debtor for this debt.
+1L,Individual/Joint Several Indicator,1,Cannot add Debtor to non-active Joint & Several Debt.
+1M,Individual/Joint Several Indicator,1,Individual/Joint Several Ind is Required.
+1N,Admin Debt Class,1,Admin Debt Class is Required if Debt Type = “A”.
+1O,Admin Debt Class,1,Admin Debt Class must be Null if Debt Type = “L”.
+1P,Admin Debt Class,1,Invalid Admin Debt Classification Code.
+1Q,Consumer or Commercial,1,Invalid Consumer/Commercial Code.
+1R,Consumer or Commercial,1,Consumer/Commercial is Required.
+1S,Initial Principal,1,Initial Principal must be Numeric.
+1T,Initial Interest,1,Initial Interest must be Numeric.
+1U,Initial Admin Costs,1,Initial Admin Costs must be Numeric.
+1V,Initial Penalty,1,Initial Penalty must be Numeric.
+1W,Initial Principal Initial Interest Initial Admin Costs Initial Penalty,1,One of these Referred Balance Components is Required.
+1X,Initial Interest Type,1,Interest code is not allowed when agency program indicates FedDebt will not accrue interest
+1Y,Interest Rate,1,Interest Rate is required if Initial Int Type = “A” / “F”.
+1Z,Interest Rate,1,Interest rate is not allowed when agency program indicates FedDebt will not accrue interest
+2A,Interest Rate,1,Interest Rate must be Null if Initial Int Type = “C”.
+2B,Interest Rate,1,Interest Rate must be Between 0.00 And 100.00.
+2C,Interest Rate,1,Interest Rate must be Numeric.
+2D,Penalty Rate,1,Penalty Rate is Required if Penalty is Accrued.
+2E,Penalty Rate,1,Penalty Rate must be Null if Penalty is not Accrued.
+2F,Penalty Rate,1,Penalty Rate must be Between 0.00 And 100.00
+2G,Penalty Rate,1,Penalty Rate must be Numeric.
+2H,Last Interest Calc Date,1,Date is Required if Interest Rate is Entered or profile indicates required
+2I,Last Interest Calc Date,1,Last Interest Calc Date must be Null if Interest Rate is Not Entered.
+2J,Last Interest Calc Date,1,Last Interest Calc Date must be a Valid Date in YYYYMMDD Format.
+2K,Last Interest Calc Date,1,Last Interest Calc Date must be less than or equal to the System Date.
+2L,Last Penalty Calc Date,1,Date is Required if Pen Rate is Entered or profile indicates required
+2M,Last Penalty Calc Date,1,Last Penalty Calc Date must be Null if Penalty Rate is Not Entered.
+2N,Last Penalty Calc Date,1,Last Penalty Calc Date must be a Valid Date in YYYYMMDD Format.
+2O,Last Penalty Calc Date,1,Last Penalty Calc Date must be less than or equal to the System Date.
+2P,Last PMT Amt Prior to Ref,1,Last PMT Amt Prior to Ref must be Numeric.
+2Q,Last PMT Date Prior to Ref,1,Last PMT Date Prior to Ref must be a Valid Date in YYYYMMDD Format.
+2R,Last PMT Date Prior to Ref,1,Last PMT Date Prior to Ref must be less than or equal to the System Date.
+2T,SOL Expiration Date,1,SOL Expiration Date must be a Valid Date in YYYYMMDD Format.
+2U,Guarantor Exists,1,Invalid ‘Guarantor Exists’ Code.
+2V,Foreclosure Indicator,1,Invalid Foreclosure Indicator Code.
+2X,Written Off,1,Invalid Written Off Code.
+2Y,Debtor TIN Type,2,"If Debtor TIN Type is provided, a valid TIN must be Entered."
+2Z,Debtor TIN Type,2,Invalid Debtor TIN Type Code.
+3A,Debtor Generation,2A,Invalid Debtor Generation Code.
+3B,Debtor Gender,2A,Invalid Debtor Gender Code.
+3C,Date of Birth,2A,Date of Birth must be a Valid Date in YYYYMMDD Format.
+3D,Date of Birth,2A,Date of Birth must be less than the System Date.
+3E,Agency Debtor ID,"2,2A, 2B, 2C, 2D,2E,3, 4, 5A,5B, 6",Agency Debtor ID is Required.
+3F,Judgment Date,1,Judgment Date must be a Valid Date in YYYYMMDD Format.
+3G,Relationship to Primary,3,Invalid Relationship to Primary Code.
+3H,Relationship to Primary,3,Relationship to Primary is Required.
+3I,Contact Type to Rcv DL,3,Invalid Contact Type to Receive Demand Letter Code.
+3J,Contact Type to Rcv DL,3,Contact Type to Receive Demand Letter is Required.
+3K,Contact Type,2C,Invalid Contact Type Code.
+3L,Contact Type,2C,Contact Type is missing - see Error Code 3K.
+3M,Contact Free Form Name,2C,Contact Free Form Name cannot be blank.
+3N,Contact Title,2C,Invalid Contact Title
+3O,Contact Primary Name,2C,Contact Primary Name cannot be blank
+3P,Contact Phone Type,2C,Invalid Contact Phone Type Code.
+3Q,Contact Phone,2C,Contact Phone must be Numeric.
+3R,Contact Phone Ext,2C,Contact Phone Ext must be Numeric.
+3S,Contact Primary Phone,2C,Invalid Contact Primary Phone Code.
+3T,Contact Primary Address,2C,Invalid Contact Primary Address code
+3U,Contact Email Address,2C,Invalid Contact Email Address
+3V,Contact Primary Email Address,2C,Invalid Contact Primary Email Code.
+3W,Salary,2E,Salary must be Numeric.
+3X,Salary Cycle,2E,Invalid Salary Cycle Code.
+3Y,Salary Gross or Net,2E,Invalid Salary Gross or Net Code.
+3Z,Fed Civilian Employee,2A,Invalid Fed Civilian Employee Code.
+4A,Fed Military Employee,2A,Invalid Fed Military Employee Code.
+4B,Last Debtor Contact Date,3,Last Debtor Contact Date must be a Valid Date in YYYYMMDD Format.
+4C,Last Debtor Contact Date,3,Last Debtor Contact Date must be less than or equal to the System Date.
+4G,Business Debtor Type,2B,Invalid Business Debtor Type Code.
+4H,Business Type,2B,Invalid Business Type Code.
+4I,Date of Incorporation,2B,Date of Incorporation must be a Valid Date in YYYYMMDD Format.
+4J,State of Incorporation,2B,Invalid State of Incorporation Code.
+4K,Federal Contractor Indicator,2B,Invalid Federal Contractor Indicator Code.
+4L,Date of Dissolution,2B,Date of Dissolution must be a Valid Date in YYYYMMDD Format.
+4M,Property Type,2D,Invalid Property Type Code.
+4N,Date Reported to CB,3,Date Reported to CB must be a Valid Date in YYYYMMDD Format.
+4O,Debtor Alias Type,4,Invalid Debtor Alias Type Code.
+4P,Debtor Alias First Name,4,Debtor Alias First Name cannot be blank.
+4Q,Debtor Alias Generation,4,Invalid Debtor Alias Generation Code.
+4R,Financial Transaction Type,"5A,5B",Invalid Financial Transaction Type Code.
+4S,Financial Transaction Type,"5A,5B",Financial Transaction Type is Required.
+4T,Trans Type,"5A,5B",Invalid Trans Type Code.
+4U,Trans Type,"5A,5B",Trans Type is Required.
+4V,Identification Date,"5A,5B",Identification Date must be a Valid Date in YYYYMMDD Format.
+4W,Identification Date,"5A,5B",Identification Date must be less than or equal to the System Date.
+4X,Identification Date,"5A,5B",Identification Date is Required.
+4Y,Agency Trans ID,"5A,5B",Agency Trans ID is Required.
+5A,Agency Trans ID,"5A,5B",Agency Trans ID must be Unique; Agency Trans ID already exists within FedDebt.
+5B,Trans Amount,"5A,5B",Trans Amount must be greater than Zero.
+5C,Trans Amount,"5A,5B",Trans Amount must be Numeric.
+5D,Trans Amount,"5A,5B",Trans Amount is Required.
+5E,SIGNED Principal Amount,5B,"If Financial Type Code = L, the value of the adjustment cannot reduce the Principal Amount below zero."
+5F,SIGNED Penalty Amount,5B,"If Financial Type Code = L, the value of the adjustment cannot reduce the Penalty Amount below zero."
+5G,SIGNED Principal Amount SIGNED Interest Amount SIGNED Admin Cost Amount SIGNED Penalty Amount,5B,"If Financial Type Code = L, one of these debt balance components is required."
+5H,Financial Instrument Type,5A,Invalid Financial Instrument Type Code.
+5I,Financial Instrument Type,5A,Financial Instrument Type is Required.
+5J,Financial Instrument Num,5A,Financial Instrument Num is Required.
+5K,SIGNED Interest Amount,5B,"If Financial Type Code = L, the value of the adjustment cannot reduce the Interest Amount below zero."
+5N,Credit Card Authorization Number,5A,Credit Card Authorization Number is Required if Financial Instrument Type Code = C.
+5O,Credit Card Authorization Number,5A,Credit Card Authorization Number must be Null if Financial Instrument Type Code <> C.
+5P,SIGNED Admin Cost Amount,5B,"If Financial Type Code = L, the value of the adjustment cannot reduce the Admin Cost Amount below zero."
+5Q,Agency Debt ID and Agency Debtor ID,5A,Payment or Reversal is Unidentified
+5R,Agency Debt ID,5B,Cannot increase adjustment in PA
+5S,Agency Debt ID,5B,Cannot process an adjustment for a closed case
+5T,Recall Request Reason for Debt,1,Invalid Recall Request Reason for Debt Code.
+5U,Recall Request Reason for Debtor,2,Invalid Recall Request Reason for Debtor Code.
+5V,Recall Request Reason for Case,3,Invalid Recall Request Reason for Case Code.
+5W,Trans Sequence Number,"5A,5B",Transaction’s Sequence Number duplicates another transaction’s number in the same file.
+5X,Trans Sequence Number,"5A,5B",Transaction’s Sequence Number is Required.
+5Y,Judgment/Non Judgment,1,Invalid Judgment Debt value.
+5Z,Health Insurance Claim,1,Invalid Health Insurance Claim Code
+6A,Debtor Last Name Update Reason,2,Invalid Debtor Last Name Update Reason code
+6B,DUNS Num,2B,Invalid DUNS Num code
+6C,Employer Name,2E,Employer Name cannot be blank
+6D,Employer EIN,2E,Employer EIN cannot be blank
+6E,Agency Match Original Trans ID,"5A, 5B",Agency Match Original Trans ID does not match Agency Trans ID of the Original Payment
+6F,SIGNED Trans Amt of Original Payment,5A,Trans Amt of Original Payment does not match corresponding payment
+6G,Transaction Amt of Original Adjustment,5B,Trans Amt of Original Adjustment does not match corresponding adjustment
+6H,Transaction Amt of Original Offset,5B,Trans Amt of Original Adjustment does not match corresponding TOP offset
+6I,Debtor Name First,2,Debtor First Name cannot be blank for individual debtor.
+6J,Property Description,2D,Property Description cannot be blank if adding a property.
+6K,Override Action,6,Override Action cannot be blank.
+6L,Referring a debt,"1,2,2C,3",Must include all required record types in order to save debt.
+6M,Referred Debt Balance,1,Debt Balance must be greater or equal to referral threshold
+6N,Processing a debt,3,Only one case allowed when individual liability
+6O,Processing a debt,2,At least one debtor must be assigned to the debt
+6P,Processing a debt,3,Debt cannot have more than 26 cases assigned
+6Q,Processing a debt,2,Only one debtor allowed when individual liability
+6R,Processing a debt,1,At least one case must be assigned to the debt
+6S,FAST Code/ ALC/ Station,"1,2,2A,2B,2C,2D,2E,3,4,5A,5B,6",The agency program profile is inactive
+6T,FAST Code/ ALC/ Station,"1,2,2A,2B,2C,2D,2E,3,4,5A,5B,6",The agency program certification has expired
+6U,Agency Debt ID Agency Debtor ID,"1, 2, 2A, 2B, 2C, 2D, 2E, 3, 4, 5A, 5B, 6",Debt/Debtor Agency Code Conflict
+6V,Agency Debt ID Agency Debtor ID,"1, 2, 2A, 2B, 2C, 2D, 2E, 3, 4, 5A, 5B, 6",Debt/Debtor Bureau Code Conflict
+6W,Agency Debt ID,1,Debt already exists
+6X,Agency Debtor ID,2,Duplicate debtor for this debt
+6Y,Agency Debtor ID,2,New debtors may only be added to JOS debts
+6Z,Agency Debtor ID,2,A debtor already exists with this key
+7A,Agency Debtor ID,2A,Debtor is not an individual debtor
+7B,Agency Debtor ID,2B,Debtor is not a business debtor
+7C,Agency Debtor ID,2,Debtor not found for agency debtor Id
+7D,Individual or Business,2,Consumer debt type may not have business debtors
+7E,Debtor TIN Type,2,Consumer debt may not have debtors with TIN type of EIN
+7F,Debtor TIN,2,TIN cannot be blank due to debtor in TOP. Mark TIN invalid.
+7G,Individual/Joint Several Indicator,1,New debtors may only be added to JOS debts
+7H,Relationship to Primary,3,The Relationship to Primary must not be null
+7I,Relationship to Primary,3,There can only be one primary debtor for this debt
+7J,Relationship to Primary,3,There must be a primary debtor for this debt
+7K,Admin Debt Class,1,Admin Debt Class is not allowed for loan debt type
+7L,Penalty Rate,1,Penalty rate exceeds system threshold
+7M,Penalty Rate,1,Not allowed when agency program indicates no accrual
+7N,Contact Type to Rcv DL,3,Primary and Valid address required for contact to receive Demand Letter. When adding new IAI debt the SLFIND/SLFBUS contact primary name indicator must equal “Y”.
+7O,Agency Debtor ID,"2, 3, 4",Agency Debtor ID does not match agency records
+7R,Cannot add debtors to non J&S debt,2,Cannot add debtors to non Joint & Several debt.
+7T,Override already exists,6,Override already exists
+7U,Update fields cannot be blank,1,Update fields cannot be blank.
+7V,The debt/debtor has no case data,3,Debt/Debtor has no Case Data – Record Type 3 is Required
+7W,Individual Liability Debt May Only Have One Record Type 3,3,Individual Liability Debt May Only Have One Record Type 3
+7X,Invalid Guarantor Exists,1,Invalid Guarantor Exists
+7Y,Individual Debt Liability Invalid,3,Individual Debt Liability is invalid.
+7Z,Liability Is Not 100%,3,Liability for debt does not equal 100%
+8A,Invalid Agency Code – Verify Station Field,"1,2,2A,2B,2C,2D,2E,3,4,6",Invalid Agency Code – Verify Station Field
+8B,Invalid Bureau Code – Verify Station Field,"1,2,2A,2B,2C,2D,2E,3,4, 6",Invalid Bureau Code – Verify Station Field
+8C,Invalid Office Code – Verify Station Field,"1,2,2A,2B,2C,2D,2E,3,4, 6",Invalid Office Code – Verify Station Field
+8D,Invalid Program Code – Verify Station Field,"1, 2, 2A, 2B, 2C, 2D, 2E, 3, 4, 6",Invalid Program Code – Verify Station Field
+9A,Batch Control ID is Invalid,Header Record,Batch Control ID is invalid
+9B,Invalid Beneficiary Name,1,Beneficiary Name is Invalid
+9C,Invalid Payment Agreement Terms,1,Payment Agreement Terms is Invalid
+9D,Invalid Job Title,2E,Job Title is Invalid
+9E,Adjustment Information Only,5A,Full amount of adjustment could not be applied to the debt. Cannot reduce below zero.
+9G,Action Code,5A 5B,Invalid Action Code (Syntax Validation)
+9H,Debtor Closed due to Entity Out of Business,"1, 2, 2A, 2B, 2C, 2D, 2E, 3, 4, 6",Debtor Closed due to Entity Out of Business
+9I,Debtor Closed due to Death,"1, 2, 2A, 2B, 2C, 2D, 2E, 3, 4, 6",Debtor Closed due to Death
+9J,"Transaction’s Sequence Number should be between 1 and 999,999","5A, 5B","Transactions’ Sequence Number should be between 1 and 999,999"
+9K,Trans Amt does not match the sum of components,5B,Trans Amt does not match the sum of components
+9L,Trans ID has to be 15 chars long,"5A, 5B",Trans ID has to be 15 chars long
+9M,Cannot adjust the current case balance below ZERO,5B,Cannot adjust the current case balance below ZERO
+ZZ,Manual intervention required,"H,1,2,2A, 2B,2C,2D, 2E,3,4,5A, 5B,6",A Non-Disclosed error was detected which requires manual intervention to discern the type of error that was encountered.

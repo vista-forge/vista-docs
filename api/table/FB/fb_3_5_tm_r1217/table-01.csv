@@ -1,0 +1,34 @@
+**Name**,**Description**
+STATION OF JURISDICTION NAME,The name of the Clinic of Jurisdiction for which these site parameters are defined. There can be only one entry in this file.
+STATION ADDRESS LINE 1,"Street address line 1 of this COJ. This data will be printed on the authorization, VA Form 10-7079."
+STATION ADDRESS LINE 2,"Street address line 2 of this COJ. This address line will also print on the authorization, VA Form 10-7079."
+STATION ADDRESS LINE 3,Line 3 of the COJ's street address.
+CITY,The city in the COJ's mailing address.
+STATE,The state in the COJ's mailing address.
+ZIP,Zip code for the COJ.
+STATION TELEPHONE NUMBER,The telephone number to which Fee Basis inquiries should be directed.
+APPROVING OFFICIAL FOR 7079,"The name of the approving official authorizing Fee Basis services. This name will be printed on the authorization, VA Form 10-7079."
+TITLE OF APPROVING OFFICIAL,"The title of the approving official. This title will be printed on the authorization, VA Form 10-7079."
+MEDICAID DISPENSING FEE,"The dollar amount of the Medicaid dispensing fee for this COJ. Dispensing fees, which are approved by Medicaid, vary from COJ to COJ."
+MEDICAL PAYMENT VENDOR DISPLAY,This parameter is used to indicate whether the vendor's demographic data will be displayed and made editable during the entering of a medical payment.
+PHARMACY PAYMNT VENDOR DISPLAY,"If there is a ""Y"" in this field, the vendor demographics will be displayed during the Enter Pharmacy Invoice option."
+DEFAULT AUTH. TIME RANGE,"The number of days of the usual long-term authorization. The data entered here will be added to the Authorization From Date and that date will become the default To Date for the authorization. For example, if the normal long-term authorization is one year, 364 would be entered in this parameter."
+ASK VENDOR DURING AUTH,"A ""YES"" response results in asking for a vendor when using the Enter Authorization option."
+MAX \# PAYMENT LINE ITEMS,The maximum number of payment line items that will be allowed in a batch for outpatient and ancillary. Any number between 1 and 85 is acceptable. This value is checked during the Enter Payment options and will warn the clerks when they are within 20 of the maximum. It will prevent the clerks from exceeding this number.
+MAX \# CH PAYMENT LINES,The maximum number of payment line items that will be allowed in a batch for Civil Hospital. Any number between 1 and 42 is acceptable. This value is checked during the Enter Payment options and will warn the clerks when they are within 20 of the maximum. It will prevent the clerks from exceeding this number.
+MAX \# CNH PAYMENT LINES,The maximum number of payment line items that will be allowed in a batch for Contract Nursing Home. Any number between 1 and 61 is acceptable. This value is checked during the Enter Payment options and will warn the clerks when they are within 20 of the maximum. It will prevent the clerks from exceeding this number.
+EDIT AUTH.DURING PAYMENT,This field is used to indicate that editing of the AUTHORIZATION REMARKS field and the 3 DX fields is allowable during the Enter Payment options. It is normally used for six months immediately after installing the Fee Basis software because the Remarks and DX data were not available for downloading from Central Fee system.
+\*ASK PROGRAM SPECIFIC AUTH.,"A ""YES"" answer to this site parameter will show only those authorizations that are program-specific. An example would be the display for selection of only Community Nursing Home authorizations when entering CNH payments."
+APPROVING OFFICIAL FOR 7078,The default approving official for VA Form 10-7078s.
+TITLE 7078 APPROVING OFFICIAL,The title of the default approving official for VA Form 10-7078s.
+COPIES OF 7078 TO BE PRINTED,Indicates the default number of copies to be printed for each VA Form 10-7078 generated.
+PSA DEFAULT INSTITUTION,"The station number for the transmission of data to Austin is determined using this field. In almost all cases, your facility should be entered."
+7078 DEFAULT AUTH SERVICE TEXT,"A free text entry for special remarks, instructions, etc. pertaining to the authorization, which will appear in Section 6 of VA Form 10-7078."
+TRACK INCOMPLETE UNAUTHORIZED CLAIMS?,"This field indicates whether or not incomplete unauthorized claims should be tracked. Enter ""YES"" to track incomplete claims; otherwise only complete claims can be tracked. The response is a numeric character, with 1 equal to ""YES"" and 0 equal to ""NO""."
+'INITIAL ENTRY' STATUS FOR U/C,"If this field is filled in, then minimum data is required for entering an unauthorized claim. This is designed for sites who have streamlined their workload, where only one user enters the unauthorized claims received, and another reviews the claim for completeness and makes the necessary requests, etc. The response is the numeric character 1 to activate; otherwise, leave this field blank."
+UNAUTHORIZED CLAIM PRINTER,Select a printer device name. NOTE: This is not a pointer field. The exact name must be entered.
+UNAUTHORIZED CLAIM LETTER,"Indicate how you wish your unauthorized claim letters to print. Enter an ""A"" if the Unauthorized Claim Printer is dedicated, and you always wish a letter to print when it has been changed to the appropriate status. Enter a ""B"" if the Unauthorized Claim Printer is not dedicated, or you wish to batch print letters of claims, which have changed to the appropriate status. Do not enter anything if you will be manually generating your own form letter."
+NUMBER OF COPIES,This field indicates the number of copies of a letter to be printed. The maximum number of copies allowed is five.
+PRINT U/C ON LETTERHEAD?,No entry is necessary if you will not be printing letters. Enter the numeric character 1 if your site will be printing unauthorized claims letters on letterhead.
+STATION NAME (EDITABLE),This is the first line of the return address. The data is pulled from Field \#.01 and can be edited at this prompt.
+ALLOW FB PAID TO IB: YES/ /,Setting this parameter to ‘YES’ allows provider information from Fee Basis claims that are potentially cost recoverable to be saved to the FEE BASIS PAID TO IB FILE (161.9) during batch processing and passed to the Integrated Billing file IB NON/OTHER VA BILLING PROVIDER (#335.93) by the scheduled option FB PAID TO IB.

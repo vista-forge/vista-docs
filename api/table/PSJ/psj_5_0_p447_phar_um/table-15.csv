@@ -1,0 +1,12 @@
+Local Override prompt for Mild Neutropenia,"After the labs are displayed, the pharmacist is prompted to override the order and continue processing: Override reason: MILD NEUTROPENIA PRESCRIBER APPROVED Test ANC labs 3x weekly until levels stabilize to greater than or equal to 1500. Do you want to override and issue this order? Y/N."
+,
+Pharmacist does not want to override Order #1,"In the event the pharmacist selects No and does not want to override the order, a hard stop is issued and the complex order is sent back to Pending Order status."
+,
+Pharmacist prompted to enter Approving Member,"When Yes is entered, the pharmacist is prompted to enter the name of an Approving Member of the Clozapine team. The list of authorized users with the PSOLOCKCLOZ key is retrieved by entering a partial name or entering ??. Approving member"
+,
+Pharmacist enters Remarks,The pharmacist is required to enter free text in the Remarks field with a limit of 200 characters. Remarks
+,
+Auto-notification to Provider and Approving Member for Child Order #1,"When Child Order #1 override is complete, the system sends an auto notification to the provider and Approving Member via VistA Alerts. See Auto-Notify Provider and Approving Member"
+,
+Store and transmit patient data,Patient data from Child Order #1 is stored in the long-term temporary global and transmitted to the National Clozapine data files nightly. See VistA Daily Clozapine Transmission.
+,

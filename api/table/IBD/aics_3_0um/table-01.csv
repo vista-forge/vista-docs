@@ -1,0 +1,18 @@
+Prompt,Possible Response(s),"Output, Selection, or Both"
+*SELECT THE TYPE OF PACKAGE INTERFACE TO EDIT:,"1, 2, Output, Selection, or up-arrow <^>",Both
+*Select a PACKAGE INTERFACE:,"<RET>, up-arrow <^>, package interface name",Both
+Are you sure this is the right type of data?:,"Yes, No, <RET>, up-arrow <^>",Both
+*NAME:,"<RET>, up-arrow <^>, name of the interface you are writing, prefixed by the namespace of the package that is providing the data",Both
+DESCRIPTION:,Free text entry of pertinent information. Should advise the user of the data contained/returned. You will be given the opportunity to edit this information before proceeding to the next prompt.,Both
+*WHAT FORMAT WILL THE DATA BE IN?:,"SINGLE VALUE - A string without pieces. RECORD - A set of strings concatenated together with ""^"" separating the pieces. LIST OF SINGLE VALUES - An indefinite number of values, each numbered, each containing the same type of information. LIST OF RECORDS - An indefinite number of values, each numbered, each containing the same type of information. WORD PROCESSING - Data in VA FileMan format.",Output only
+*LIST OF WORDS TO MAKE LOOK-UPS EASIER:,List of words with which you wish to index the interface.,Both
+*CUSTODIAL PACKAGE:,Free text pointer to the package file (#9.4).,Both
+*ROUTINE:,The routine that should be called.,Both
+*ENTRY POINT:,The entry point in the routine that should be called.,Both
+*Select PROTECTED LOCAL VARIABLES:,"A list of variables that should be ""newed"" before the entry action or calling the interface.",Both
+*Select REQUIRED LOCAL VARIABLE:,A variable that is required input to the interface routine. The interface routine will not be called unless all of the required variables are defined.,Both
+*AVAILABLE? (Y/N): YES//,0 NO 1 YES <RET> or up-arrow <^> This field should be set to YES if the interface is available; NO if it is not available. Interfaces that are not available are not called.,Both
+*WHAT IS THE FIRST PIECE OF DATA RETURNED BY THE INTERFACE?:,"Free text entry that should be a descriptive name of the first field in the record returned by the interface. This prompt will repeat as second piece, third piece, etc., for up to a maximum of seven pieces.",Both
+*WHAT IS ITS MAXIMUM LENGTH?:,The maximum length (number of characters) of the applicable field of the record returned by the interface routine.,Both
+*CAN THIS FIELD BE DISPLAYED TO THE USER?: YES//,"0 NO 1 YES <RET> or up-arrow <^> If NO, the value cannot be displayed to the encounter form. The first piece is reserved for the unique id of the selection.",Selection only
+*ARE SELECTIONS EXPORTABLE?: YES//,"0 NO 1 YES <RET> or up-arrow <^> Determines whether selections appearing on selection lists that are populated via the package interface will be exported along with the form on which they appear. The Import/Export Utility will not resolve pointers, so if the id returned by the package interface (piece 1) is a pointer that differs between sites, this field should contain NO.",Selection only

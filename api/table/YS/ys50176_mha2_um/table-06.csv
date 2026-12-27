@@ -1,0 +1,11 @@
+col_1,col_2,col_3,col_4,col_5
+,,,,
+"F31, F33, and F35",F31\>0 and F33 and/or F35=0,"In an earlier question (F31), you recorded that the patient had some conflicts with others in the past 30 days. If this is true, then we would expect that the patient would be at least slightly bothered or slightly in need of treatment for this recent problem. Do you want to recode F33 or F35?",Yes/No,"Pop-up after F35 is entered. If **""Yes""**, the cursor moves to F33. If **""No""**, cursor moves to F36."
+,,,,
+"F31, F33, and F35",F31=0 and F33 or F35\>0.,"In an earlier question (F31), you recorded that the patient had no conflicts with others in the past 30 days. Since they report being troubled or wanting treatment, it is fair to expect that they had some problem days. Do you want to go back to F31 and identify the number of days the problem has bothered them?",Yes/No,Pop-up after F35 is entered. Cursor moves to F31.
+,,,,
+"P1, P2 and P10a/b",P1 + P2=0 or 00 and P10 a or b (past 30 days or lifetime)=1,"You recorded that the patient has not had inpatient or outpatient treatment for psychiatric problems (P1 and P2), yet they have attempted suicide. Please review treatment they may have received for the suicide attempt. Do you want to recode P1 or P2?",Yes/No,"Pop-up after P10a and b are entered. If **""Yes""**, the cursor moves to P1. If **""No""**, cursor moves to P11a."
+,,,,
+"P1, P2 and P11a/b",P1 + P2=0 or 00 and P11 a or b (past 30 days or lifetime)=1,"You recorded that the patient has not had inpatient or outpatient treatment for psychiatric problems (P1 and P2), yet they have been prescribed medications for psychiatric problems. Please review treatment they may have received. Do you want to recode P1 or P2?",Yes/No,"Pop-up after P11a and b are entered. If **""Yes""**, the cursor moves to P1. If **""No""**, cursor moves to P12."
+,,,,
+P3 and E15,"E15=0, 00, 000, 0000, or 0000 and P3=1","You recorded that the patient receives a pension for a psychiatric problem (P3). Unless they did not receive any cash this month, this income is generally recorded in the employment question about pension money received (E15). Go back and change E15 in the Employment section.",OK,Pop-up after P3 is entered. Cursor doesn’t move.

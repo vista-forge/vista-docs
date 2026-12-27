@@ -1,0 +1,30 @@
+Elements,Attributes,Content
+clinician \[m\],code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,role,"**A**, **S**, or **C**"
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200) Service/Section
+content,,word-processing text
+documentClass,value,**LR LABORATORY REPORTS**
+encounter,value,VISIT (#9000010) ien
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+id,value,LAB DATA (#63) subscript\_”;”\_inverse collection date.time
+localTitle,value,LR \<section\> REPORT
+loinc,value,LOINC code
+nationalTitle,code,**4697105**
+,name,**LABORATORY NOTE**
+nationalTitleSubject,code,**4697104**
+,name,**LABORATORY**
+nationalTitleType,code,**4696120**
+,name,**NOTE**
+referenceDateTime,value,VA FileMan **date.time**
+status,value,string
+type,value,**LR**

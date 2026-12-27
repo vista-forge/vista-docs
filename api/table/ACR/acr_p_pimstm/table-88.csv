@@ -1,0 +1,53 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,ITEM#,ELEMENT NAME
+1,4,SI,O,,,00131,Set ID - PV1
+2,1,IS,R,,0004,00132,Patient Class
+3,80,PL,O,,,00133,Assigned Patient Location
+4,2,IS,O,,0007,00134,Admission Type
+5,250,CX,O,,,00135,Preadmit Number
+6,80,PL,O,,,00136,Prior Patient Location
+7,250,XCN,O,Y,0010,00137,Attending Doctor
+8,250,XCN,O,Y,0010,00138,Referring Doctor
+9,250,XCN,B,Y,0010,00139,Consulting Doctor
+10,3,IS,O,,0069,00140,Hospital Service
+11,80,PL,O,,,00141,Temporary Location
+12,2,IS,O,,0087,00142,Preadmit Test Indicator
+13,2,IS,O,,0092,00143,Re-admission Indicator
+14,6,IS,O,,0023,00144,Admit Source
+15,2,IS,O,Y,[<u>0009</u>](file:///\\v17.MED.VA.GOV\..\..\vhaisbadamsr\AppData\Local\Microsoft\Users\vhaisbadamsr\AppData\Local\Microsoft\Users\vhaispsteelr\Local%20Settings\Temporary%20Internet%20Files\Content.Outlook\Local%20Settings\Temp\l),00145,Ambulatory Status [<u>0009</u>](file://\\v17.med.va.gov\vhaisbadamsr\AppData\Local\Microsoft\Users\vhaisbadamsr\AppData\Local\Microsoft\Users\vhaispsteelr\AppData\Local\Microsoft\Windows\Temporary%20Internet%20Files\Content.Outlook\Local%20Settings\Local%20Settings\Temporary%20Internet%20Files\Content.Outlook\Local%20Settings\Temp\l)
+16,2,IS,O,,0099,00146,VIP Indicator
+17,250,XCN,O,Y,0010,00147,Admitting Doctor
+18,2,IS,O,,0018,00148,Patient Type
+19,250,CX,O,,,00149,Visit Number
+20,50,FC,O,Y,0064,00150,Financial Class
+21,2,IS,O,,0032,00151,Charge Price Indicator
+22,2,IS,O,,0045,00152,Courtesy Code
+23,2,IS,O,,0046,00153,Credit Rating
+24,2,IS,O,Y,0044,00154,Contract Code
+25,8,DT,O,Y,,00155,Contract Effective Date
+26,12,NM,O,Y,,00156,Contract Amount
+27,3,NM,O,Y,,00157,Contract Period
+28,2,IS,O,,0073,00158,Interest Code
+29,4,IS,O,,0110,00159,Transfer to Bad Debt Code
+30,8,DT,O,,,00160,Transfer to Bad Debt Date
+31,10,IS,O,,0021,00161,Bad Debt Agency Code
+32,12,NM,O,,,00162,Bad Debt Transfer Amount
+33,12,NM,O,,,00163,Bad Debt Recovery Amount
+34,1,IS,O,,0111,00164,Delete Account Indicator
+35,8,DT,O,,,00165,Delete Account Date
+36,3,IS,O,,0112,00166,Discharge Disposition
+37,47,DLD,O,,0113,00167,Discharged to Location
+38,250,CE,O,,0114,00168,Diet Type
+39,2,IS,O,,0115,00169,Servicing Facility
+40,1,IS,B,,0116,00170,Bed Status
+41,2,IS,O,,0117,00171,Account Status
+42,80,PL,O,,,00172,Pending Location
+43,80,PL,O,,,00173,Prior Temporary Location
+44,26,TS,O,,,00174,Admit Date/Time
+45,26,TS,O,Y,,00175,Discharge Date/Time
+46,12,NM,O,,,00176,Current Patient Balance
+47,12,NM,O,,,00177,Total Charges
+48,12,NM,O,,,00178,Total Adjustments
+49,12,NM,O,,,00179,Total Payments
+50,250,CX,O,,0203,00180,Alternate Visit ID
+51,1,IS,O,,0326,01226,Visit Indicator
+52,250,XCN,B,Y,0010,01274,Other Healthcare Provider

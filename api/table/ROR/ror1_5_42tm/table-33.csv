@@ -1,0 +1,10 @@
+col_1,col_2,col_3
+Definition:,This field indicates type of the registry-specific event represented by the CSP segment.,
+Tables:,**Identifier**,**Text**
+,**0**,**UPDATE**
+,**1**,**SELECT**
+,**2**,**ADD**
+,**3**,**CONFIRM**
+,**4**,**DELETE**
+,**5**,**CDC**
+Example:,**0^UPDATE**,

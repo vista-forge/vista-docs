@@ -1,0 +1,13 @@
+Code,Frequency
+nS,Every n seconds.
+nH,Every n hours.
+nD,Every n days.
+nM,Every n months.
+day[@time],"Day of week (for Day codes, see Table 8)."
+D[@time],Every weekday.
+E[@time],"Every weekend day (Sat,Sun)."
+"nM(entry[,entry[,...]])","Every n months, at each entry in the parameter list; the entries in the parameter list (for every n months only) can be: Table 9: Examples of Option Scheduling Frequency Code Formats Entry Format"
+dd[@time],Day of month (such as 15).
+nday[@time],"Nth day of week in month (such as 1W,3W)."
+L[@time],Last day of month.
+Lday[@time],"Last specific DAY in month, (such as LM,LT,LW...)."

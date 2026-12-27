@@ -1,0 +1,14 @@
+ERROR NUMBER,ERROR MESSAGE,ERROR DESCRIPTION
+-205,CARE_LCK should be no more than 14 days after VB2.,The CARE _LCK date (the date that all sections of the MDS record and care planning decisions are completed) should be no more than 14 days after VB2 (RAP assessment signature date).
+-206,CARE_LCK should be no more than 28 days after R2B.,The CARE-LCK date ( the date that all sections of the MDS record and care planning decisions are completed) should be no more than 28 days after R2B (Date the RN coordinator signed the assessment as complete).
+-207,CARE_LCK should be no more than 7 days after VB4.,The CARE_LCK date (the date that all sections of the MDS record and care planning decisions are completed) should be no more than 7 days after VB4 (RAP Care Plan signature date).
+-208,P1baB must be>=15*P1baA.,P1baB (Speech Therapy--# of minutes received therapy in the last 7 days) must be a number greater than or equal to 15 minutes if P1baB is a 1-7.
+-209,P1bbB must be >=15*P1bbA.,P1bbB (Occupational Therapy--total # of minutes received therapy in the last 7 days) must be a number greater than or equal to 15 minutes if P1bbA is a 1-7.
+-210,P1bcB must be >=15*P1bcA.,P1bcB (Physical Therapy--total # of minutes received therapy in the last 7 days) must be a number greater than or equal to 15 minutes if P1bcA is a 1-7.
+-211,P1bdB must be >=15*P1bdA.,P1bcB (Respiratory Therapy--total # of minutes received therapy in the last 7 days) must be a number greater than or equal to 15 minutes if P1bdA is a 1-7.
+-212,P1beB must be >=15*P1beA.,P1beB (Psychological Therapy--total # of minutes received therapy in the last 7 days) must be a number greater than or equal to 15 minutes if P1beA is 1-7.
+-213,"If T1c is zero, then T1d must be zero.",If T1c (estimate of days of therapy until day 15) is zero then T1d (estimate of minutes of therapy until day 15) must be zero.
+-214,"If T1c is nonzero, then T1d must be nonzero.","If T1c (estimate of days of therapy until day 15) is not zero, then T1d (estimate of minutes of therapy until day 15) must be zero."
+-215,AB1 should be no more than 14 days earlier than A3a.,AB1 ( Date of entry) should be no more than 14 days earlier than A3a ( Last day of MDS observation period).
+-216,AB1 should be no more than 14 days earlier than R2b.,AB1 ( Date of entry) should be no more than 14 days earlier than R2b ( Date RN coordinator signed assessment as complete).
+-217,AB1 should be no more than 14 days earlier than VB2.,AB1(Date of entry) should be no more than 14 days earlier than VB2 (RAP assessment signature date).

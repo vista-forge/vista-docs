@@ -1,0 +1,12 @@
+col_1,col_2,col_3
+**FILE \#**,**FILE NAME**,**USAGE**
+,,
+1,File,Used by the AD HOC MACRO file (#740.1) to determine which file a macro is associated with. Used by the QA AUDIT file (#740.5) to determine which file an audit trail is associated with.
+,,
+3.8,Mail Group,Used by the QUALITY ASSURANCE SITE PARAMETERS file (#740) to determine the name of the site at which the QM packages are installed.
+,,
+4,Institution,Used by the QUALITY ASSURANCE SITE PARAMETERS file (#740) to determine at which site the QM packages are installed.
+,,
+5,State,Used by the QUALITY ASSURANCE SITE PARAMETERS file (#740) to determine what state the site is located in.
+,,
+200,New Person,Used by the QA AUDIT file (#740.5) to track who performed what actions on what data.

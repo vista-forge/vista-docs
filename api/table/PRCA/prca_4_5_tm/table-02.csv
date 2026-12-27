@@ -1,0 +1,23 @@
+Routine,Description
+PRCA,Accounts Receivable
+PRCAB,Billing Routines
+PRCADR,Address Routines
+PRCAF,IB / FMS Routines
+PRCAG,Patient Statement Routines
+PRCAHIS,Transaction History Routines
+PRCALT,Collection Letter Routines
+PRCANRU,National Roll-Up Routines for current NDB Software
+PRCAOFF,IRS Offset Routines
+PRCAPAY,Payment Routines
+PRCAT,Compiled Template Routines
+PRCAUT,Utility Routines
+PRCAW,Write off Routines
+PRCAX,Medical Co-Pay Exemptions
+PRCAY,Agent Cashier Routines
+PRY,"Accounts Receivable Patches, Conversions and Installs"
+RCAM,Account Management Module
+RCDP,EDI Lockbox Module
+RCEV,Event Driver Module
+RCMS,Site Parameter Module
+RCTCS,Cross Servicing Routines
+RCY,Agent Cashier Module

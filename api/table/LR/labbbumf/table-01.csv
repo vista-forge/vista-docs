@@ -1,0 +1,12 @@
+Field#,Field Help Prompt Description,Data Type
+4,DONOR SCHEDULING/RECALL (Subfile 65.53),SET
+Multiple,,
+.01 DONOR SCHEDULING/RECALL,SET ‘1’,FOR
+,‘2’,FOR
+,‘3’,FOR
+,‘4’,FOR
+,‘5’,FOR
+,‘6’,FOR
+,‘7’,FOR
+,‘8’,FOR
+,‘9’,FOR

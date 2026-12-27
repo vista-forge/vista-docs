@@ -1,0 +1,29 @@
+Synonym,Action,Description
+MAR,MAR Menu,Displays the *MAR Menu*
+24,24 Hour MAR,Shows the 24 Hour MAR
+7,7 Day MAR,Shows the 7 Day MAR
+14,14 Day MAR,Shows the 14 Day MAR
+MD,Medications Due Worksheet,Shows the Worksheet
+,,
+LBL,Label Print/Reprint,Displays the *Label Print/Reprint Menu*
+ALUD,Align Labels (Unit Dose),Aligns the MAR label stock on a printer
+LPUD,Label Print/Reprint,Allows print or reprint of a MAR label
+ALIV,Align Labels (IV),Aligns the IV bag label stock on a printer
+ILIV,Individual Labels (IV),Allows print or reprint of an IV bag label
+SLIV,Scheduled Labels (IV),Allows print of the scheduled IV bag label
+RSIV,Reprint Scheduled Labels (IV),Allows reprint of scheduled IV bag labels
+,,
+OTH,Other Pharmacy Options,Displays more pharmacy options
+PIC,Pick List Menu,Displays the *Pick List Menu*
+EN,Enter Units Dispensed,Allows entry of the actual units dispensed for a Unit Dose order
+EX,Extra Units Dispensed,Allows entry of extra units dispensed for a Unit Dose order
+PL,Pick List,Creates the Pick List report
+RRS,Report Returns,Allows the entry of units returned for a Unit Dose order
+,,
+RPL,Reprint Pick List,Allows reprint of a pick list
+SND,Send Pick list to ATC,Allows a pick list to be sent to the ATC (Automated Tablet Counter)
+UP,Update Pick List,Allows an update to a pick list
+,,
+RET,Returns/Destroyed Menu,Displays the Returns/Destroyed options
+RR,Report Returns (UD),Allows entry of units returned for a Unit Dose order
+RD,Returns/Destroyed Entry (IV),Allows entry of units returned or destroyed for an order

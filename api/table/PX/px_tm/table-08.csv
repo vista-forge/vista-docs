@@ -1,0 +1,11 @@
+SUBSCRIPT,DESCRIPTION,REQ/OPT,DATA FORMAT
+"“PATIENT ED”,i,”TOPIC”)",Education Topic,R,Pointer to Education Topics file (9999999.09)
+"“PATIENT ED”,i,”UNDERSTANDING)",Level of Understanding,O,Set of Codes 1=Poor 2=Fair 3=Good 4=Group-no assessment 5=Refused
+"“PATIENT ED”,i,”EVENT D/T”)",Date/Time education was given,O,FileManager Internal Format for date/time
+"“PATIENT ED”,i,”COMMENT”)",Comment,O,Free Text (1-245 characters)
+"""PATIENT ED"",i,""ORD PROVIDER"")",The provider who ordered the education,O,Pointer to New Person file (#200)
+"""PATIENT ED"",i,""ENC PROVIDER"")",The provider who gave the education,O,Pointer to New Person file (#200)
+"“PATIENT ED”,i,”MAGNITUDE”)",The size of the measurement associated with the entry,O,"Numeric (in the range defined by Minimum Value, Maximum Value, and Maximum Decimals)"
+"“PATIENT ED”,i,”PKG”)",Package,O,"A pointer to the Package file #(9.4), or the name of the package, or the Prefix. This only needs to be included if it is different than the Package stored with the Visit. Note that this field is uneditable, once it has been set it, cannot be changed"
+"“PATIENT ED”,i,”SOURCE”)",Source,O,"A pointer to the PCE Data Source file (#839.7) or a string of text (3-64 characters) identifying the source of the data. The text is the SOURCE NAME field (.01) of the PCE Data Source file (#839.7). If the SOURCE currently does not exist in the file, it will be added. This only needs to be included if it is different than the Data Source stored with the Visit. Note that this field is uneditable, once it has been set it, cannot be changed"
+"“PATIENT ED”,i,”DELETE”)",This is a flag that denotes deletion of the V Patient ED entry,O,[ 1 | null ]

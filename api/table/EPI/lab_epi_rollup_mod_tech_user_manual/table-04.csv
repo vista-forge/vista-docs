@@ -1,0 +1,10 @@
+col_1,col_2
+LABORATORY EPI PARAMETERS INPUT SCREEN PROMPTS:,LABORATORY EPI PARAMETERS INPUT SCREEN PROMPTS DEFINITIONS:
+After Date Of Birth:,"A birthrate to screen patients (i.e., patients DOB after 1/1/1950)."
+Select SEX:,FOR FUTURE USE ONLY.
+Run Date:,Date that the last Auto EPI processed.
+Protocol:,This defines the protocol associated with the parameters. This prompt has been **modified** to be UNEDITABLE.
+Run Cycle:,Enter the date that the last Auto EPI processed.
+Previous Cycle:,"This **new** field is displayed on input screen page 5 of 5. By entering a number here the Lab search engine knows to look at a previous cycle for updates to data. How far back it looks is based on the cycle and number entered. For example if the cycle is monthly and the previous cycle is 1, then the search engine will also search 1 month back for data. This **new** field is UNEDITABLE."
+Lag Days:,Defines the Lag Days parameter as 15 for all 23 emerging pathogens. Lag Days for the six **new** EPIs has been defined as 15 with the release of the new EPI software.
+General Description:,To review or edit the General Description prompt use the **\<Tab\>** key.

@@ -1,0 +1,10 @@
+STEP,ACTION,EXPECTED RESULT,OUTCOME,COMMENTS
+23,Enter <CR> at the prompt,CD Change to new division DA Remove an accession DT Blood transfusion results ET Enter test data PR Previous records RS Request/select/xmatch blood components ... SI Special instructions SL Specimen log-in TA Add tests to a given accession. TD Delete test from an accession TL Test worklist WL Accession area worklist Select Blood bank patient Option:,,
+24,Enter ET [Enter test data],BLOOD BANK Patient data entry for DATE ? YES// Note: Assumes setup and test case are performed on same day. Adjust as needed.,,
+25,Enter <CR> at the prompt,Enter TEST COMMENT(s) ? NO//,,
+26,Enter <CR> at the prompt,Edit SPECIMEN COMMENT(s) ? NO//,,
+27,Enter <CR> at the prompt,Select Accession Number:,,
+28,Enter “5” at the prompt Note: the input must reflect the 5th specimen received during setup.,Patient record ABO: A Rh: NEG ABO INTERPRETATION:,,
+29,Enter “A” at the prompt,RH INTERPRETATION:,,
+30,Enter “NEG” at the prompt,ANTIBODY SCREEN INTERPRETATION:,,
+31,Enter <CR> at the prompt,Note: Enter <CR> until the following prompt is displayed. Select Accession Number:,,

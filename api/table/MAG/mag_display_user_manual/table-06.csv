@@ -1,0 +1,16 @@
+Menu Option,Description
+Select Patient,Opens the Patient Lookup window.
+Open Image,Opens the image.
+Open Image in 2nd Radiology Window,Enables the user to view two DICOM images side by side
+Image Copy,See Printing and Copying Images
+Image Print,See Printing and Copying Images
+Image Print Options,Opens the Image Print Options window.
+Image Report,Opens the Image Report for the selected image.
+Image Delete (shown if a single image is selected),Opens the Image Delete window.
+Image Group Delete (shown if an image group is selected),Opens the Image Delete window.
+Image Index Edit,Opens the Image Index Edit window for the selected image.
+Image Information,Opens the Image Information window.
+Image Information Advanced,Opens the Image Information/properties window.
+Cache images,"Caches the currently selected image in the background to the workstation, enabling you to continue working while the images are brought to the workstation."
+Close,Closes the Image List window
+Exit,Closes the imaging session

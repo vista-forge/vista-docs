@@ -1,0 +1,12 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Element Name
+1,250,CN,R,[1..1],,Name
+2,26,TS,X,[0..0],Start Date/Time,
+3,26,TS,X,[0..0],End Date/Time,
+4,20,IS,X,[0..0],Point of Care,
+5,20,IS,X,[0..0],Room,
+6,20,IS,X,[0..0],Bed,
+7,250,HD,X,[0..0],Facility,
+8,20,IS,X,[0..0],Location Status,
+9,20,IS,X,[0..0],Patient Location Type,
+10,20,IS,X,[0..0],Building,
+11,20,IS,X,[0..0],Floor,

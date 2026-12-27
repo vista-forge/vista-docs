@@ -1,0 +1,26 @@
+Action,Activity Code,Description
+RS - Review Status,,Displays and allows editing the current Encounter or Bill's status: Open / In-progress / Closed.
+AA - ACC Activity,,Gives user a view only screen that displays the Encounter or Bill's previous activities from all groups.
+VS - View SC/SA Status,,"Gives user a view only screen that displays the Patient's Service Connection and Special Authority status. The VS action will display a screen showing the MST, SHAD, HN CA, Rated Disabilities, and Combat Veteran information."
+RA - Resubmit for Auto-generation,,Allows the user to resubmit encounter for auto generation when no K# exists.
+PM - Provider Maintenance,,Navigates the user to the Provider ID Maintenance Menu.
+EE - ACC Expand Encounter,,"Allows the user to select a single encounter or claim from the worklist, view details and take any action available on the original ACC Claims worklist landing page for the user role. Users can see all encounters or ACC Bill information."
+VE - View ACC Encounter,,"Gives user a view only screen that displays the encounter imported data. If multiple CPT and ICD10 codes and descriptions are on the encounter, they are displayed. The VE screen includes all the Action and Activity codes that are available on the RUR worklist to allow the user to take actions on encounters/bills directly from this screen."
+TE - Transfer Encounter,,"Allows the user to reassign the Encounter or Bill to another group (Bill, IV, RUR) for additional work so that the encounter can be completed."
+TE - Transfer Encounter,2 - UPDATED - READY TO BILL,Claim is sent to Billing for manual authorization when a K# already exists.
+TE - Transfer Encounter,3-PENDING - PROVIDER / NPI ISSUE,Claim is pended due to provider credentialing / taxonomy issue (normally in house cases or if the provider has a ‘ghost’ entry in the ^prov file and OIT has to resolve). Updates the status to ‘In Progress’. Remains on the current WL.
+TE - Transfer Encounter,4 – PENDING-MED REC/DOC,Claim is pended due to Med Rec/Documentation needed. Updates the status to ‘In Progress’. Remains on the current WL.
+TE - Transfer Encounter,5 – PENDING SEEKING ADD INFO,"Claim is pended seeking additional info (i.e., anesthesia minutes / times, NDC number, occurrence codes, etc.). Updates the status to ‘In Progress’. Remains on the current WL."
+TE - Transfer Encounter,21 - PENDING RUR or LEGAL RVW,Claim is transferred back to RUR for SC/SA review or Legal review.
+TE - Transfer Encounter,503 – Transfer to IV,Transfer the encounter to IV.
+PI - Patient Insurance,,Takes the user to the Menu Option Patient Insurance Info View/Edit Menu.
+NB - Non-Billable - Close,,Allows the User to Cancel the encounter and add the NB Activity codes for reason closed. Record drops from the worklist. Will display a message that encounter cannot be closed if the K# is not canceled.
+NB - Non-Billable – Close,30 - UNBILLABLE - OTHER,N/A PROCESS COMPLETE. Encounter is marked not-billable.
+NB - Non-Billable – Close,31 - UNBILLABLE - MEDICARE EXCLUDED,N/A PROCESS COMPLETE. Encounter is marked not-billable.
+NB - Non-Billable – Close,32 - UNBILLABLE - NO POLICY COVERAGE,N/A PROCESS COMPLETE. Encounter is marked not-billable.
+NB - Non-Billable – Close,33 - UNBILLABLE - PROVIDER/NPI ISSUE,N/A PROCESS COMPLETE. Encounter is marked not-billable.
+NB - Non-Billable – Close,34 - UNBILLABLE - DATA ELEMENT NOT AVAILABLE,N/A PROCESS COMPLETE. Encounter is marked not-billable.
+NB - Non-Billable - Close,35 - UNBILLABLE - CVD MEDICARE 100%,N/A PROCESS COMPLETE. Encounter is marked not-billable.
+NB - Non-Billable – Close,39 - UNBILLABLE - DIALYSIS ISSUE,N/A PROCESS COMPLETE. Encounter is marked not-billable.
+NB - Non-Billable – Close,99 – INDIAN HEALTH RELATED,N/A PROCESS COMPLETE. Encounter is marked not-billable.
+NB - Non-Billable – Close,72TF - UNBILLABLE 6 YEAR TIMELY FILING,N/A PROCESS COMPLETE. Encounter is marked not-billable.

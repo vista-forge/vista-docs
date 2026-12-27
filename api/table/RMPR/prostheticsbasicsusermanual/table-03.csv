@@ -1,0 +1,11 @@
+Menu Option,Synonym,Option Name,Description
+Enter New Request,EN,RMPR ENT REQUESTS,This is the sub-menu for entering prosthetic purchasing requests that link with IFCAP.
+Stock Issues,SI,RMPR STOCK ISS,This is the Stock Issue Menu Options.
+Reprints,RP,RMPR REPRINTS,This is the Reprint Menu for Prosthetic Purchasing Forms.
+Record 2237 Purchase to 10-2319,RE,RMPR ENT 2237,This option will record the information from a VAF 2237 to a patient’s VAF 10-219 record.
+Edit/Delete 2237 from 10-2319,ED,RMPR 2319 EDT,This option will edit or delete information posted from a VAF 2237 record to a patient’s VAF 10-2319.
+Cancel a Transaction,CA,RMPR CANCEL,This option will cancel purchasing transactions that have not been closed out.
+Close Out,CO,RMPR CLOSE-OUT,This is locked with RMPRSUPERVISOR. This option is used to close out transactions when invoices are received from the vendor. This will update the actual VAF 1358 account balance.
+Cancel Purchase Card Transaction,CPC,RMPR4 PCC,This option will cancel the Purchase Card Transaction and remove the purchase from the Patient’s 10-2319 Record.
+Reconcile/Close Out Purchase Card Transaction,CPO,RMPR4 CLOSE OUT,This option is used to close out purchasing transactions that used the Purchase Card. This option will not post to IFCAP 1358.
+Generic Inventory Stock Issues,GIP,RMPR GIP STOCK,This option allows sites to issue prosthetics stock that is maintained by the IFCAP Generic Inventory Package (GIP) rather than the prosthetics inventory Package (PIP).*

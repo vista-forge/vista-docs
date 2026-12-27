@@ -1,0 +1,26 @@
+col_1,col_2,col_3
+**Entry Point**,**Description**,**Chapter**
+\>**D ^%INDEX**,Check and Verify Routine,Tools
+\>**D ^nsNTEG**,Check Integrity of namespace (ns) Package,Tools
+\>**D ONE^nsNTEG**,Check Integrity Routine in namespace (ns) Package,Tools
+\>**D ^XTBASE**,Change Number Base,Tools
+\>**D ^XTFCE**,Produce Entry Point Flow Chart,Tools
+\>**D ^XTFCR**,Produce Routine Flow Chart,Tools
+\>**D ^XTLATSET**,Build VMS Startup Command File,Tools
+\>**D ^XTRCMP**,Compare Routine,Tools
+\>**D TAPE^XTRCMP**,Compare Routine (tape to disk),Tools
+\>**D ^XTRGRPE**,Edit Group of Routines,Tools
+\>**D ^XTSUMBLD**,Create Integrity Check Routines,Tools
+\>**D CHECK^XTSUMBLD**,Calculate Checksum,Tools
+\>**D ^XTVCHG**,Change Variable,Tools
+\>**D ^XTVNUM**,Update Version Number,Tools
+\>**X ^%Z**,Edit Routine,Tools
+\>**J ^ZTCPU**,Capture Usage Data (M/SQL),Tools
+\>**D CDPLOT^ZTCPU**,Graph Usage Report (M/SQL),Tools
+\>**D PRINT^ZTCPU**,Print Usage Report (M/SQL),Tools
+\>**D PURGE^ZTCPU**,Purge Usage Log (M/SQL),Tools
+\>**D STOP^ZTCPU**,Stop Usage Data Collection (M/SQL),Tools
+\>**D ^%ZTP1**,Print Routine First Line,Tools
+\>**D ^%ZTPP**,List Routines,Tools
+\>**D ^%ZTRDEL**,Delete Routine,Tools
+\>**D ^ZTRTHV**,Summarize Usage Reports (VAX DSM),Tools

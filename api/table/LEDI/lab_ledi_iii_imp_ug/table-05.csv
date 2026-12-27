@@ -1,0 +1,18 @@
+Glossary of Terms,Descriptions
+,
+Table (TBL#),This is a table of values that may be defined by HL7 or negotiated between the VistA Laboratory application and the vendor system.
+TCP/IP,Transmission Communication Protocol/Internet Protocol
+Trading Partners,An established relationship between two or more laboratories for receiving and processing lab specimens.
+,
+UI,Universal Interface
+UID,Unique Identifier assigned to each laboratory accession.
+,
+VAMC,Department of Veterans Affairs Medical Center
+VDL,VistA Documentation Library
+VISN,Veterans Integrated Service Network
+VistA,Veterans Health Information Systems and Technology Architecture
+VistA Laboratory UI and LEDI HL7 Interface Standard Specifications V. 1.1,This document specifies an interface to the VistA Laboratory software application based upon the Health Level Seven (HL7) Standard. This interface forms the basis for the exchange of healthcare information between the VistA Laboratory software application and all non- VistA systems. Especially those non-VistA systems that generate laboratory result information.
+VPN,Virtual Private Network (firewall)
+,
+WAN,Wide Area Network
+Workload System,This is a method of tracking number of LEDI specimens processed.

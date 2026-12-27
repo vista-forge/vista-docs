@@ -1,0 +1,12 @@
+**VistARad-related Security Keys**,col_2,col_3
+MAGJ DEMAND ROUTE,,"User can access VistARad’s on-demand routing capability. On-demand routing can be used to manually send exams to remote sites. For more information, refer to the VistARad or Routing User Guides."
+MAGJ DEMAND ROUTE DICOM,Allows the user to use the on-demand routing function to queue exam images to be routed to selected remote DICOM destinations. This function only works for sites that have been configured for routing of images. An updated Routing agreement needs to be submitted and approved by the VistA Imaging Group before this function can be used.,
+MAGJ OVERRIDE ANNOTATIONS,,Grants to a radiologist user of VistARad access to the menu option Override Annotations when viewing an exam whose status is “Complete.” This functionality is detailed in the VistARad User Guide and Vista Imaging Technical Manual.
+MAGJ REMOTE ACCESS CONTROL,,"Allows a VistARad user to access the Monitored Sites configuration subset of the VIX Configuration settings tab, and to view exam list data in the Monitored Sites tab of the Manager."
+MAGJ SEE BAD IMAGES,,User can view images in VistARad that are associated with an exam that has failed the “Patient Safety” database checks.
+MAGJ STORE IMAGES,,Allows VistARad users to save Voxar images as secondary captures to VistA.
+MAGJ SYSTEM MANAGER,,Allows access to Voxar-related settings in the VistARad Settings dialog. Grants access to additional data in the Imaging Internal Data display window. This functionality is detailed in the *VistARad User Guide* and *VistA Imaging Technical Manual*. Assigned only to VistARad administrators. Grants access to the Local Site VIX configuration subset of the VIX Configuration tab.
+MAGJ SYSTEM USER,,"Allows a user to create and delete site-level hanging protocols, templates, and image presets associated with the VistARad ‘sysAdmin’ user."
+MAGJ VOXAR COPYIMAGE,,Allows VistARad users to copy images using Voxar (Enables the **Copy to Clipboard** button in the Voxar Reading manager window; refer to Voxar documentation for more information.)
+MAGJ VOXAR EXPORTCAPTURE,,Allows VistARad users to export images using Voxar (Enables the three **Export**-related buttons in the Voxar Reading manager window; refer to Voxar documentation for more information.)
+MAGJ VOXAR PRINTCOMPOSER,,Allows VistARad users to print images using Voxar (Enables the **Print Composer** button in the Voxar Reading manager window; refer to Voxar documentation for more information.)

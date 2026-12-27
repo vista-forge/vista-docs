@@ -1,0 +1,4 @@
+**SEQ**,**LEN**,**DT**,**R/O**,**RP/#**,**Item#**,**Element Name**,"**<span class=""smallcaps"">VistA</span> Description**"
+1,10,ST,,,00093,Batch Message Count,Number of messages within batch
+2,80,ST,,,00090,Batch Comment,Passed but not used by MPI.
+3,100,CM,,Y,00095,Batch Totals,Passed but not used by MPI.

@@ -1,0 +1,15 @@
+"File, Field #",Field Name,X-Ref,Description
+,,,
+"743,.01",CODE,B BU,Required. Upper case B xref.
+,,,
+743.02,TITLE,C CU,Title look-up. Upper case C xref.
+,,,
+"743,1",SERVICE,ASRV,Used by the Monitor Description Report.
+,,,
+"743.04,.01",RATIONALE,B,Required.
+,,,
+"743.01,.01",CONDITION,B,Required.
+,,,
+"743.01,1",CONTRIBUTES TO SAMPLE,AS,Used by the input transform and executable help on the SAMPLE RELATIONSHIP field.
+,,,
+"743.06,.01",OTHER DATA TO CAPTURE,B,Required.

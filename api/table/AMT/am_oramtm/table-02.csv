@@ -1,0 +1,34 @@
+Name,Description
+ORAM APPTMTCH,This RPC supports revision of the appointment match when the user selects a new Clinic in AMT.
+ORAM CONCOMP,"Receives the Consult Number, the note number and the DUZ; completes the consult with the note."
+ORAM HCT,Returns the patient's most recent Hematocrit (HCT).
+ORAM INR,Returns last 6 months of INR values and dates.
+ORAM ORDER,This RPC supports placing INR and CBC orders from the AMT.
+ORAM PROVIDER,Returns provider DUZ and name.
+ORAM SIGCHECK,Validates the Electronic Signature Code entered by the user.
+ORAM1 ACDATA,"Retrieves record header information (e.g., indication for treatment, permissions, risks, goals, etc.) for the current patient. In patch OR\*3.0\*391, it is modified to accept Date of Service as a parameter."
+ORAM1 ADDTOP,Files record header information for the current patient and care episode.
+ORAM1 COMPTEST,Files complications for the current flowsheet entry.
+ORAM1 FLOWTT,Retrieves flowsheet data for the current patient.
+ORAM1 GETPT,Returns list of patients from Anticoagulation Flowsheet file (#103).
+ORAM1 LOCK,Sets lock in Anticoagulation Flowsheet file (#103) so that only one person can edit a given patient's record at a time.
+ORAM1 LOG,Updates Anticoagulation Flowsheet file (#103) and adds log entry.
+ORAM1 OUTINR,Receives outside INR values and returns value^date (in \$H format) for graphing.
+ORAM1 PCGOAL,Calculates percent in goal from filed INR entries for Anticoagulation Management patients can do either Stable or all patients (pass 1 as second parameter for stable).
+ORAM1 PTCHECK,Boolean RPC. Checks to see if patient is in Anticoagulation Flowsheet file (#103).
+ORAM1 PTENTER,Adds a new patient to the Anticoagulation Flowsheet file (#103).
+ORAM1 TERASE,Removes a patient from the Anticoagulation Team List.
+ORAM1 UNLOCK,Unlocks a patient's record in the Anticoagulation Flowsheet file (#103).
+ORAM2 ALLGOAL,Returns the percentage of patients in the Anticoagulation Flowsheet file (#103) whose last INRs (within the specified number of days) were in.
+ORAM2 NOACT,Checks Anticoagulation Flowsheet file (#103) for patients not seen within the user-specified number of days
+ORAM2 PTAPPT,Returns the number of patients scheduled in the Anticoagulation clinic per day for the next 30 days. Only days with appointments are displayed.
+ORAM2 REMIND,Sets date and text for ACM Reminder (can also be set as part of a complete visit entry).
+ORAM2 SHOWRATE,Returns percentage of visits in which the patient was on time or within one day (before or after) scheduled draw date.
+ORAM2 TEAMCHK,"Checks list of teams to be sure they are in the OE/RR LIST file (#100.21), and returns the IEN and Clinic Name."
+ORAM3 COMPENT,Enters complication note into the Anticoagulation Flowsheet file (#103). Can also be entered as part of a complete visit entry.
+ORAM3 PTADR,Retrieves contact information. Will also check for active temporary information.
+ORAM3 PTFONE,Gets home phone^work phone for the patient in question.
+ORAMSET GET,"Returns the Anticoagulation Manager parameters for the division which the user is logged into, and the clinic which is responsible for the patient. In patch OR\*3.0\*391, this introduced a new parameter to allow the client to pass Visit Date/time in internal VA FileMan format and return a boolean flag indicating whether ICD-10-CM is active as the 11th piece of the 2-node of the result array."
+ORAMSET GETCLINS,This RPC fetches the list of Clinic Names from the configuration of the Anticoagulation Management Tool (AMT).
+ORAMX CONSULT,Send DFN and the name of the Consult Service (from the ORAM CONSULT REQUEST SERVICE parameter). Returns pending and active consults which meet those criteria.
+ORAMX PCESET,"Checks for service connection, etc, for PCE data call or files PCE data."

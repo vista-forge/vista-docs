@@ -1,0 +1,8 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,TBL,Description
+File Field Separator,1,1,ST,R,N,,HL7 recommended field separator.
+File Encoding Characters,2,4,ST,R,N,,HL7 recommended encoding characters.
+File Sending Application,3,15,ST,R,N,,The name of the application creating the batch. In the VA this will always be VistA.
+File Sending Facility,4,20,ST,R,N,,The name of the sending medical center.
+File Receiving Facility,6,20,ST,R,N,,The name of the receiving station.
+File Creation Date/Time,7,26,ST,R,N,,The date and time the batch was created on the sending station system.
+File Control ID,11,20,ST,R,N,,This field will be the file name. The file name is the batch number concatenated with the file extension.

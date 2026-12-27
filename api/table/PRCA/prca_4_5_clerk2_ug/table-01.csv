@@ -1,0 +1,17 @@
+**Name**,**Description**,**Follow-up**
+CREDIT,Notice of Credit Balance,
+FL 4-480,Ineligible Hospital,1FU
+FL 4-481,Humanitarian,1FU
+FL 4-482,Ineligible Hospital/Humanitarian,2FU
+FL 4-483,All Debts \$25.00-\$599.99 (except Pharmacy/Means Test),3FU
+FL 4-483a,Current Employee/Ex-employee/Vendor,2FU
+FL 4-484,Ineligible Hospital/Humanitarian \$600.00-\$1199.00,3FU
+FL 4-485,"Emp/Ex-emp/Vendor \>\$599.99, Inel/Hum. \>\$1199.00",3FU
+FL 4-513,Pharmacy and Means Test,1/2/3 FU
+FL 4-520a,Current Employee,1FU
+FL 4-520b,Ex-Employee,1FU
+FL 4-520c,Current Employee - Prior 12/28/85,1FU
+FL 4-520d,Ex-employee - Prior 12/28/85,1FU
+FL 4-521,Vendor,1FU
+FL 4-534,Ex-employee/Post Retirement,1FU
+IRS OFFSET,IRS Offset Notice,

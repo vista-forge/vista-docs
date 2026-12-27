@@ -1,0 +1,53 @@
+**SEQ**,**LEN**,**DT**,**OPT**,**RP/#**,**TBL**,**Item**,**Element Name**,**VistA Desc**
+1,4,SI,O,,,00131,Set ID - PV1,Passed but not used by MPI.
+2,1,IS,R,,,00132,Patient Class,MPI will pass N to PSIM
+3,80,PL,O,,,00133,Assigned Patient Location,Passed but not used by MPI.
+4,2,IS,O,,0007,00134,Admission Type,Passed but not used by MPI.
+5,250,CX,O,,,00135,Preadmit Number,Passed but not used by MPI.
+6,80,PL,O,,,00136,Prior Patient Location,Passed but not used by MPI.
+7,250,XCN,O,Y,0010,00137,Attending Doctor,Passed but not used by MPI.
+8,250,XCN,O,Y,0010,00138,Referring Doctor,Passed but not used by MPI.
+9,250,XCN,B,Y,0010,00139,Consulting Doctor,Passed but not used by MPI.
+10,3,IS,O,,0069,00140,Hospital Service,Passed but not used by MPI.
+11,80,PL,O,,,00141,Temporary Location,Passed but not used by MPI.
+12,2,IS,O,,0087,00142,Preadmit Test Indicator,Passed but not used by MPI.
+13,2,IS,O,,0092,00143,Re-admission Indicator,Passed but not used by MPI.
+14,6,IS,O,,0023,00144,Admit Source,Passed but not used by MPI.
+15,2,IS,O,Y,0009,00145,Ambulatory Status,Passed but not used by MPI.
+16,2,IS,O,,0099,00146,VIP Indicator,Passed but not used by MPI.
+17,250,XCN,O,Y,0010,00147,Admitting Doctor,Passed but not used by MPI.
+18,2,IS,O,,0018,00148,Patient Type,Passed but not used by MPI.
+19,250,CX,O,,,00149,Visit Number,Passed but not used by MPI.
+20,50,FC,O,Y,0064,00150,Financial Class,Passed but not used by MPI.
+21,2,IS,O,,0032,00151,Charge Price Indicator,Passed but not used by MPI.
+22,2,IS,O,,0045,00152,Courtesy Code,Passed but not used by MPI.
+23,2,IS,O,,0046,00153,Credit Rating,Passed but not used by MPI.
+24,2,IS,O,Y,0044,00154,Contract Code,Passed but not used by MPI.
+25,8,DT,O,Y,,00155,Contract Effective Date,Passed but not used by MPI.
+26,12,NM,O,Y,,00156,Contract Amount,Passed but not used by MPI.
+27,3,NM,O,Y,,00157,Contract Period,Passed but not used by MPI.
+28,2,IS,O,,0073,00158,Interest Code,Passed but not used by MPI.
+29,1,IS,O,,0110,00159,Transfer to Bad Debt Code,Passed but not used by MPI.
+30,8,DT,O,,,00160,Transfer to Bad Debt Date,Passed but not used by MPI.
+31,10,IS,O,,0021,00161,Bad Debt Agency Code,Passed but not used by MPI.
+32,12,NM,O,,,00162,Bad Debt Transfer Amount,Passed but not used by MPI.
+33,12,NM,O,,,00163,Bad Debt Recovery Amount,Passed but not used by MPI.
+34,1,IS,O,,0111,00164,Delete Account Indicator,Passed but not used by MPI.
+35,8,DT,O,,,00165,Delete Account Date,Passed but not used by MPI.
+36,3,IS,O,,0112,00166,Discharge Disposition,Passed but not used by MPI.
+37,25,CM,O,,0113,00167,Discharged to Location,Passed but not used by MPI.
+38,250,CE,O,,0114,00168,Diet Type,Passed but not used by MPI.
+39,2,IS,O,,0115,00169,Servicing Facility,Passed but not used by MPI.
+40,1,IS,B,,0116,00170,Bed Status,Passed but not used by MPI.
+41,2,IS,O,,0117,00171,Account Status,Passed but not used by MPI.
+42,80,PL,O,,,00172,Pending Location,Passed but not used by MPI.
+43,80,PL,O,,,00173,Prior Temporary Location,Passed but not used by MPI.
+44,26,TS,O,,,00174,Admit Date/Time,Currently admitted – date/time of admission
+45,26,TS,O,Y,,00175,Discharge Date/Time,Passed but not used by MPI.
+46,12,NM,O,,,00176,Current Patient Balance,Passed but not used by MPI.
+47,12,NM,O,,,00177,Total Charges,Passed but not used by MPI.
+48,12,NM,O,,,00178,Total Adjustments,Passed but not used by MPI.
+49,12,NM,O,,,00179,Total Payments,Passed but not used by MPI.
+50,250,CX,O,,0203,00180,Alternate Visit ID,Passed but not used by MPI.
+51,1,IS,O,,0326,01226,Visit Indicator,Passed but not used by MPI.
+52,250,XCN,B,Y,0010,01274,Other Healthcare Provider,Passed but not used by MPI.

@@ -1,0 +1,14 @@
+col_1,col_2,col_3
+**Data**,**Segment/Sequence \#**,**V*IST*A Mapping**
+**Observation Results:**,,
+Anesthesia Comments,NTE-3,Surgery field: ANESTHESIA COMMENTS (#.01 of Subfile \#130.5)
+Principal Anesthesia Technique for Procedure (Y/N)?,OBX-5,Surgery field: PRINCIPAL TECH (#.05 of Subfile \#130.06)
+Method Used to Determine Placement of Epidural Needle,OBX-5,Surgery field: EPIDURAL METHOD (#30 of Subfile \#130.06)
+Anesthesia Agents Used for Technique,OBX-3,Surgery field: ANESTHESIA AGENTS (#.01 of Subfile \#130.47)
+End Total Dose in Milligrams for Nonvolatile Agents,OBX-5 and 6,Surgery field: DOSE (mg) (#1 of Subfile \#130.47)
+Person Responsible for Removing Endotracheal Tube,OBX-5,Surgery field: EXTUBATED BY (#39 of Subfile \#130.06)
+Patient Status While Anesthetized,OBX-5,Surgery field: PATIENT STATUS (#2 of Subfile \#130.06)
+Endotracheal Tube Route,OBX-5,Surgery field: ROUTE (#4 of Subfile \#130.06)
+Approach Technique Used for Endotracheal Intubation,OBX-5,Surgery field: APPROACH (#3 of Subfile \#130.06)
+Type of Laryngoscope Blade Used to Facilitate Endotracheal Intubation,OBX-5,Surgery field: LARYNGOSCOPE TYPE (#5 of Subfile \#130.06)
+Laryngoscope Size Used to Facilitate Endotracheal Intubation,OBX-5,Surgery field: LARYNGOSCOPE SIZE (#6 of Subfile \#130.06)

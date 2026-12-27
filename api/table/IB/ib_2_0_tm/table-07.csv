@@ -1,0 +1,111 @@
+FILE#,TEMPLATE,DESCRIPTION
+2,IBCN PATIENT INSURANCE,New input template to handle the input/edit of fields in the patient insurance multiple (2.312) in the patient file.
+36,IBEDIT INS CO1,Edits INSURANCE COMPANY file from Insurance Company Edit option.
+350.9,IB EDIT CLEAR,Clear Integrated Billing Filer Parameters.
+350.9,IB EDIT MCCR PARM,Enter / edit MCCR Site Parameters.
+350.9,IB EDIT SITE PARAM,Enter / edit Integrated Billing Site Parameters.
+350.9,IBCN BU BUFFER CLEANUP,This allows the user to enable / disable the Duplicate Buffer Cleanup.
+350.9,IBCNE GENERAL PARAMETER EDIT,Enter / edit the editable General Parameters related to the Ins. Verification Site Parameters.
+350.9,IBCNF EDIT CONFIGURATION,Edits the eII configuration parameter fields in IB SITE PARAMETERS (#350.9); it is called from IBCNFCON routine.
+351,IB BILLING CYCLE ADD,"Patient Billing Clock Maintenance, new entry."
+351,IB BILLING CYCLE ADJUST,"Patient Billing Clock Maintenance, edit existing entry."
+351.61,IBAT OUT PRICING EDIT,PROCEDURES PROCEDURES D CPTDSP^IBATLM2B(X) QUANTITY PROCEDURE COST
+353,IB DEVICE,Bill Form Print Device Setup
+353,IBCE ADD/EDIT LOCAL FORM,NAME FORM LENGTH ENTRY PRE-PROCESSOR ENTRY POST-PROCESSOR EXTRACT CODE OUTPUT CODE FORM PRE-PROCESSOR FORM POST-PROCESSOR FIELD DELIMITER SHORT DESCRIPTION
+354,IB CURRENT STATUS,Updates the current status in the BILLING PATIENT file whenever a new exemption is created.
+354.1,IB INACTIVATE EXEMPTION,Inactivates actives exemptions. Only one exemption for a date may be active.
+354.1,IB NEW EXEMPTION,Updates new exemptions in the BILLING Exemptions file.
+354.3,IB ENTER THRESHOLD,Enter new income thresholds.
+355.4,IBCN AB ADD COM,Allows editing of Annual Benefits comments.
+355.4,IBCN AB EDIT ALL,Allows editing of all Annual Benefits fields.
+355.4,IBCN AB HOME HEA,Allows editing of the Home Health section of ANNUAL BENEFITS.
+355.4,IBCN AB HOSPC,Allows editing of the Hospice section of ANNUAL BENEFITS.
+355.4,IBCN AB INPT,Allows editing of the Inpatient section of ANNUAL BENEFITS.
+355.4,IBCN AB IV MGMT,Allows editing of the IV Mgmt section of ANNUAL BENEFITS.
+355.4,IBCN AB MEN H,Allows editing of the Mental Health section of ANNUAL BENEFITS.
+355.4,IBCN AB OPT,Allows editing of the Outpatient section of ANNUAL BENEFITS.
+355.4,IBCN AB POL INF,Allows editing of the Policy Information section of ANNUAL BENEFITS.
+355.4,IBCN AB REHAB,Allows editing of the Rehab section of ANNUAL BENEFITS.
+355.5,IBCN BU ADD COM,Allows editing of the Comments in BENEFITS USED.
+355.5,IBCN BU ED AL,Allows editing of all BENEFITS USED fields.
+355.5,IBCN BU INPT,Allows editing of the Inpatient section of BENEFITS USED.
+355.5,IBCN BU OPT,Allows editing of the Outpatient section of BENEFITS USED.
+355.5,IBCN BU POL,Allows editing of the Policy section of BENEFITS USED.
+356,IBT ASSIGN CASE,Allows assigning a case to a reviewer.
+356,IBT BILLLING INFO,Allows editing of billing information in Claims Tracking.
+356,IBT PRECERT INFO,Allows editing of pre-certification information in Claims Tracking.
+356,IBT QUICK EDIT,Allows editing of necessary fields for a visit in Claims Tracking.
+356,IBT STATUS CHANGE,Allows changing status of a visit in Claims Tracking.
+356,IBT UR INFO,Edit field used to determine which cases require which types of reviews.
+356.1,IBT ADD COMMENTS,Edits COMMENTS field of HOSPITAL REVIEW file (#356.1).
+356.1,IBT REMOVE NEXT REVIEW,Deletes next review date.
+356.1,IBT REVIEW INFO,Edits REVIEW INFORMATION field.
+356.1,IBT SPECIAL UNIT,Edits Special Units si / is fields.
+356.1,IBT STATUS CHANGE,Edits STATUS field.
+356.19,IBT AVERAGE BILL AMOUNTS (12M),NO. INPT INST. CLAIMS (12M) AMT INPT INST. CLAIMS (12M) NO. INPT EPISODES/INST. (12M) NO. INPT PROF. CLAIMS (12M) AMT INPT PROF. CLAIMS (12M) NO. INPT EPISODES/PROF. (12M) DATE UPDATED (12M)
+356.19,IBT AVERAGE BILL AMOUNTS (MON),NO. INPT INST. CLAIMS (MON) AMT INPT INST. CLAIMS (MON) NO. INPT EPISODES/INST. (MON) NO. INPT PROF. CLAIMS (MON) AMT INPT PROF. CLAIMS (MON) NO. INPT EPISODES/PROF. (MON) DATE UPDATED (MON)
+356.19,IBT UNBILLED AMOUNTS,EPISODES MISSING INST CLAIMS EPISODES MISSING PROF CLAIMS ENCOUNTERS MISSING CLAIMS CPT CODES MISSING INST CLAIMS CPT CODES MISSING PROF CLAIMS NUMBER OF UNBILLED RX'S UNBILLED INPATIENT AMOUNT UNBILLED OUTPATIENT AMOUNT UNBILLED RX AMOUNT TOTAL UNBILLED AMOUNT NO. MRA INPT INST CLAIMS NO. MRA INPT PROF CLAIMS MRA CPT CODES ON INST CLAIMS MRA CPT CODES ON PROF CLAIMS NUMBER OF MRA UNBILLED RX'S MRA UNBILLED INPATIENT AMOUNT MRA UNBILLED OUTPATIENT AMOUNT MRA UNBILLED PRESCRIPTION AMT TOTAL MRA UNBILLED AMOUNT 2.11
+356.2,IBT ACTION INFO,Allows editing of specific field relative to an Action.
+356.2,IBT ADD APPEAL,Edits Appeal information.
+356.2,IBT APPEAL INFO,Allows editing of Appeal Address in File #36.
+356.2,IBT COMMENT INFO,Edits COMMENTS fields.
+356.2,IBT CONTACT INFO,Edits Contact information.
+356.2,IBT FINAL OUTCOME,Allows specifying outcome of an appeal.
+356.2,IBT INS VERIFICATION,Allows insurance verifiers to edit specific contact information from Insurance Mgmt.
+356.2,IBT INSURANCE INFO,Edits the Appeals Address in the INSURANCE COMPANY file (#36).
+356.2,IBT QUICK EDIT,Used to add/edit a new review.
+356.2,IBT REMOVE NEXT REVIEW,Deletes next review data.
+356.2,IBT STATUS CHANGE,Edits INSURANCE REVIEW STATUS field.
+356.22,IB ADD/EDIT 278,Used to create / Edit a 278 request for a selected HCSR Worklist event.
+356.22,IB CREATE 278 REQUEST,Used to create / Edit a 278 request for a selected HCSR Worklist event.
+356.22,IB CREATE 278 REQUEST SHORT,Used to create / Edit a 278 request for a selected HCSR Worklist event.
+357,IBDF EDIT NEW FORM,Used to edit a new form.
+357,IBDF EDIT OLD OR COPIED FORM,Used to edit an existing form.
+357.1,IBDF EDIT HEADER & OUTLINE,Used to edit a block's header and outline.
+357.1,IBDF EDIT HEADER BLOCK,Used to edit the header block of a form.
+357.1,IBDF NEW EMPTY BLOCK,"Used to edit the header, position, outline, and other characteristics of a new block."
+357.1,IBDF POSITION COPIED BLOCK,Used to position a copied block onto a form.
+357.2,IBDF EDIT SELECTION LIST,"Used to edit a selection list, except for the position and size of the columns."
+357.2,IBDF POSITION/SIZE COLUMNS,Used to edit the size and position of a selection list's columns.
+357.3,IBDF CPT MODIFIER,CPT MODIFIER ALL
+357.3,IBDF EDIT PLACE HOLDER,PRINT ORDER WITHIN GROUP PLACE HOLDER TEXT USE AS SUBHEADER?
+357.3,IBDF EDIT SELECTION,Used to edit a selection.
+357.5,IBDF EDIT DATA FIELD,Used to edit a data field.
+357.5,IBDF EDIT FORM HEADER,Used to edit the form header data field.
+357.5,IBDF EDIT LABEL FIELD,NAME BLOCK TYPE OF DATA SUBFIELD SUBFIELD LABEL STARTING ROW FOR LABEL STARTING COLUMN FOR LABEL
+357.6,IBDF EDIT AVAILABLE HLTH SMRY,Used to define a package interface that prints a Health Summary.
+357.6,IBDF EDIT AVAILABLE REPORT,Used to define a package interface that prints a report other than a Health Summary.
+357.6,IBDF EDIT OUTPUT/SELECTION RTN,Used to define a package interface of the type output routine or selection routine.
+357.69,IB EDIT E&M QUANTITY,Allow quantity greater than 1.
+357.7,IBDF FORM LINE,Used to edit a line.
+357.8,IBDF EDIT TEXT AREA,Used to edit a text area.
+357.91,IBDF EDIT MARKING AREA,Used to edit a marking area.
+357.93,IBDF EDIT MULT CHOICE FIELD,NAME BLOCK SELECTION RULE CHOICE ID DATA QUALIFIER CHOICE LABEL STARTING COLUMN FOR LABEL STARTING ROW FOR LABEL BUBBLE COLUMN BUBBLE ROW
+357.94,IBDF EDIT PRINTER,"TERMINAL TYPE PRINTER LANGUAGE TYPE SIMPLEX DUPLEX, LONG-EDGE BINDING DUPLEX, SHORT-EDGE BINDING TCP PRINTER"
+357.96,IBD CREATE FORM TRACKING,PATIENT APPOINTMENT FORM TYPE DATE/TIME PRINTED SOURCE OF FORM ID FORM TYPE ID (EXTERNAL SOURCE) EXTERNAL PRINTED FORM ID CLINIC PROCESSING STATUS NO APPOINTMENT ENTRY
+357.96,IBD EDIT FORM TRACKING STATUS,DATE/TIME RECEIVED IN DHCP PROCESSING STATUS ERROR
+359.94,IBDF EDIT HAND PRINT FIELD,NAME BLOCK DHCP DATA ELEMENT LABEL LABEL APPEARANCE
+364.5,IBCE DEFINE LOCAL ELEMENT,NAME SECURITY LEVEL BASE FILE TYPE OF ELEMENT ELEMENT CATEGORY ELEMENT CATEGORY FILEMAN FIELD REFERENCE FILEMAN RETURN FORMAT CONSTANT VALUE EXTRACT CODE ARRAY ROOT DESCRIPTION
+364.6,IBCE ADD/EDIT LOCAL FORM FIELD,CALCULATE ONLY OR OUTPUT PAGE OR SEQUENCE FIRST LINE NUMBER STARTING COLUMN OR PIECE MAX NUMBER LINES LENGTH LOCAL OVERRIDE ALLOWED SHORT DESCRIPTION CALCULATE ONLY OR OUTPUT
+364.7,IBCE EDIT FIELD CONTENT,SECURITY LEVEL DATA ELEMENT EDIT STATUS EDIT GROUP NUMBER SCREEN PROMPT FORMAT CODE INSURANCE COMPANY BILL TYPE PAD CHARACTER FORMAT CODE DESCRIPTION
+399,IB MAIL,Enter / edit a bill's mailing address.
+399,IB REVCODE EDIT,Enter / Edit a bill's revenue code information.
+399,IB SCREEN1,"Enter / Edit billing screen 1, demographic information."
+399,IB SCREEN10,Enter / edit billing screen 10.
+399,IB SCREEN102,Enter / edit billing screen 10.
+399,IB SCREEN10H,Enter / edit billing screen 10.
+399,IB SCREEN2,"Enter / edit billing screen 2, employment information."
+399,IB SCREEN3,"Enter / edit billing screen 3, payer information."
+399,IB SCREEN4,"Enter / edit billing screen 4, inpatient event information."
+399,IB SCREEN5,"Enter / edit billing screen 5, outpatient event information."
+399,IB SCREEN6,"Enter / Edit billing screen 6, inpatient general billing information."
+399,IB SCREEN7,"Enter / edit billing screen 7, outpatient general billing information."
+399,IB SCREEN8,"Enter / Edit UB-82 billing screen 8, billing specific information."
+399,IB SCREEN82,"Enter / edit UB-92 billing screen 8, bill specific information."
+399,IB SCREEN8H,"Enter / Edit HCFA 1500 billing screen 8, billing specific information."
+399,IB SCREEN9,Ambulance Information.
+399,IB STATUS,Edit a bill's status.
+399.2,IB ACTIVATE,Activate / inactivate revenue codes.
+399.3,IB RATE EDIT,Update RATE TYPE file (#399.3).
+409.95,IBDF PRINT MANAGER,Defines reports and encounter forms to clinic.
+409.96,IBDF PRINT MANAGER,Defines reports and encounter forms to division.

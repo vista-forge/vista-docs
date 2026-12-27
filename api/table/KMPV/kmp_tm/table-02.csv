@@ -1,0 +1,18 @@
+Field Name,Field Number,Description
+MONITOR KEY,"8969.02, .01",Two to four letter acronyms used to identify specific monitor.
+DAYS TO KEEP DATA,"8969.02, .02","Number of days that unsent data is allowed to remain in ^KMPTMP(“KMPV” before the purge routine kills it. Limited to 3-7 days. Data older than this value is deleted; regardless of the reason it has not been sent to the national database, in order to assure global does not grow unchecked."
+COLLECTION INTERVAL,"8969.02, .03",The number in minutes used to gather or aggregate metrics. Monitors that collect metrics on a periodic basis use this value to wait between collections. Monitors that collect data continuously use this value for aggregation of metrics.
+CACHE DAILY TASK,"8969.02, .04","The name of the routine, if applicable, to start each day’s collection. The Caché Task Manager calls the RUN line tag of this routine at the start of every day. This allows collection tasks to run on each node of a VistA system: front-end and back-end."
+ALLOW TEST SYSTEM,"8969.02, .05","If set to YES, this allows the monitors to run on test systems. Otherwise monitors exit if the current UCI is not set as PROD per ^%ZOSF(“UCI”)."
+TASKMAN SCHEDULE FREQUENCY,"8969.02, .06","The value used to automatically reschedule the TaskMan tasks. (e.g., 1D or 1W)."
+TASKMAN SCHEDULE START,"8969.02, .07","The time each monitor's TaskMan task should be scheduled. (e.g., T+1@0001)."
+TASKMAN OPTION,"8969.02, .08",The OPTION (#19) file entry used by TaskMan to schedule the daily background jobs.
+START PERFMON,"8969.02, .09","The KMPVRUN routine executes daily immediately after midnight: If START PERFMON is set to 1, then this routine attempts to start the Performance Monitor if it is not running. If START PERFMON is set to 0, this section of code is skipped."
+ENCRYPT,"8969.02, .1","If set to 1 (YES), then VSM HTTP requests are sent using SSL/TLS encryption (HTTPS). If set to 0 (NO), then HTTP requests are sent without SSL/TLS encryption (HTTP)."
+NATIONAL DATA EMAIL ADDRESS,"8969.02, 1.01",Email address used to send metric data to the national CPE database.
+NATIONAL SUPPORT EMAIL ADDRESS,"8969.02, 1.02",Email address used to send messages to the CPE VistA CP mail group.
+VSM CFG EMAIL ADDRESS,"8969.02, 1.03",Email address used to send data other than daily metrics to CPE national database.
+NATIONAL IP ADDRESS,"8969.02, 2.01",This field holds the IP address of the national system receiving VSM metric data transmissions.
+NATIONAL FQDN,"8969.02, 2.02",This holds the fully qualified domain name of the service receiving metric data from VSM.
+NATIONAL PORT,"8969.02, 2.03",This contains the port number of the national service receiving VSM metrics. This field is only used if the following ports are not to be used: HTTP: Standard port <REDACTED>. HTTPS: port <REDACTED>.
+API KEY,"8969.02, 2.04",Header key for AWS API Gateway.

@@ -1,0 +1,6 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,Item,Element Name,MPI Description
+1,32,ST,O,,,00696,Query Tag,DFN of patient at site
+2,1,ID,R,,,00697,Query/Response Format Code,T
+3,60,CE,R,,,00698,VT Query Name,2 possible values listed below VTQ_PID_ICN VTQ_PID_ICN
+4,60,CE,R,,,00699,Virtual Table Name,ICN
+5,256,QSC,O,Y,,00700,Selection Criteria,Fields used in Query

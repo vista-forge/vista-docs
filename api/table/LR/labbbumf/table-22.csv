@@ -1,0 +1,12 @@
+IU#,Functionality,Description of Intended Uses
+I85,Inventory-Release of units to stock/available inventory,"Restricted release of the autologous/directed donor units for allogeneic (homologous) use, i.e., deletion of RESTRICTED FOR information, for units with a ‘YES’ in the POS/INCOMP. SCREENING TESTS field (#8.1)."
+I86,Inventory-Release of units to stock/available inventory,Restricted release of units from locations other than BLOOD BANK.
+I87,Inventory - Release of units to stock/available inventory,Site specific control of standardized canned comments that are accessible during the release of crossmatched/assigned units back to available inventory. (entries in the LABORATORY DESCRIPTIONS file (#62.5) for which the SCREEN = BB RELEASE).
+I88,Inventory- Records,Tracking of unit modification information for both the unit being modified and the unit(s) being created to include data on units MODIFIED TO or MODIFIED FROM as appropriate.
+I89,Inventory- Records,Use of an algorithm to search the BLOOD INVENTORY file (#65) to look for missing data. See Section IX for a listing of data elements being evaluated.
+I90,Inventory- Records,On-line storage of unit cumulative history for look- back purposes.
+I91,Inventory- Records,Ability to display/print a hard copy of the cumulative unit history.
+I92,Inventory- Records,"Display of selected information on the current status of a unit, i.e., unit ID, component, expiration date, ABO/Rh, patient assigned if currently assigned, date assigned if currently assigned, current location and the date last relocated if unit has ever been relocated."
+I93,Inventory- Records,Ability to print a hard copy of the cumulative unit history for units entered into the BLOOD INVENTORY file (#65) within a specified date range for which have a final disposition has been entered for use as a permanent record prior to the removal of the unit from the computer system.
+I94,Inventory - Records,Requirement to use the Print units with final disposition [LRBLRUF] option to print a hard copy of the cumulative unit history in the BLOOD INVENTORY file (#65) in order to purge units for which a final disposition has been assigned. (NOTE: Higher level of security access also required.)
+I95,Inventory - Management,"Report of units which have been tested for CMV antibody and for which results have been entered, allowing user to specify ABO/Rh and whether the report should include CMV Antibody positive or CMV Antibody negative units."

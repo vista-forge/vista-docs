@@ -1,0 +1,17 @@
+col_1,col_2,col_3,col_4,col_5,col_6
+SEQ,DT,TBL#,Component Name,,CCR
+1,ST,0005,Identifier,,
+2,ST,,Text,,
+3,ST,,Name of Coding System,,**VA**
+4,ST,,Alternate Identifier,,N/A
+5,ST,,Alternate Text,,N/A
+6,ST,,Name of Alternate Coding System,,N/A
+Definition:,,This field is populated in the following segments only:,,,
+,,IV:,,Type,
+Tables:,,Value,,IV Type Tect,
+,,A,,Admixture,
+,,C,,Chemotherapy,
+,,H,,Hyperal,
+,,P,,Piggyback,
+,,S,,Syringe,
+Example:,,**IV: P^Piggyback^VA**,,,

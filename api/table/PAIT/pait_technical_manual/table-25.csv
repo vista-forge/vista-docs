@@ -1,0 +1,40 @@
+Term,Definition
+Admission Type,See Table 5-25
+Agent Orange Exposure,See Table 5-28
+Appointment Date,The date the appointment was scheduled to be kept.
+Appointment status,See Table 5-26
+Appointment Type,See Table 5-25
+Auto-rebook Date,Date of the auto-rebooked appointment
+Auto-rebook Flag,See Table 5-24
+Cancellation Date,"If the appointment was cancelled by the clinic or the patient, the date of cancellation."
+Check out Date,Date of appointment checkout. If the date is populated it is considered to be a kept appointment.
+Clinic IEN Number,Internal entry number of the Hospital Location where the appointment was scheduled.
+Clinic Name,Name of Clinic from Hospital Location file 44
+Consult Request Date,Date of requested consult
+Current SC percentage,Current service connected percentage
+Current SC status,"Current service connected status, Y/N"
+Date Appointment Created,The date the appointment was created
+Date Of Birth,The date of birth of the patient
+Desired Appointment Date,The appointment date requested.
+DSS Credit Stop of Clinic,Credit stop code of the Hospital Location file
+DSS Identifier of Clinic,Stop code of the Hospital Location file entry where the appointment was scheduled.
+Enrollment Priority,See Table 5-30
+Environmental Contaminants,See Table 5-28
+Facility Number,"Station Number, field #99 of the Institution file"
+Filler,"Term used in HL7 standards, usually referring to the “filler” of an order or request, or a “filler” application"
+Head and/or Neck Cancer,See Table 5-28
+IE,Interface Engine. See Vitria.
+Ionizing Radiation Exposure,See Table 5-28
+Last Name/First Name/Middle Name,The name of the patient. Stored as three distinct name components with a combined maximum length of 45 characters
+M&IS,Messaging and Interface Support
+Military Sexual Trauma,See Table 5-28
+New to Facility/Clinic Flag,NTF if the patient did not have a prior appointment at this facility in the past 24 months. SHB or OPN otherwise – see Table 5-21
+Next Available Request Flags,See Table 5-24
+PAIT,Patient Appointment Information Transmission
+Patient’s DFN,The internal entry number of the patient in the VistA Patient file #2.
+Provider,IEN and name of provider associated with the Hospital Location
+Reschedule Date,The date on which the appointment was rescheduled without auto-rebooking
+Scheduling Event Reason,See SIU Event Mapping Table
+Service Connection Condition Flag,See Table 5-28
+VIE,Vitria Interface Engine. See Vitria.
+Vitria,"An intermediate software and hardware system to receive data from VistA sites, upload to AITC and then to receive acknowledgements from AITC and download them to the VistA sites"

@@ -1,0 +1,10 @@
+Error Message,Cause(s)/Solutions
+Unable to connect to specified host/port or Unable to obtain VIX connection information for the specified Site code,"VistARad cannot establish a connection to the specified remote VIX server. Verify correct data entry. If necessary, consult your local ADPAC to confirm that the specified VIX server is on-line and the Site Service is configured properly."
+Unable to get/update user data (USER_name) for MAGJ USER DATA RPC call.,The system could not retrieve data from the MAGJ USER DATA file (#2006.68).
+Unable to open device 'IMAGING WORKSTATION',Attempt to display a VistARad report fails because the host system cannot open the device for host file output. Fix the device file entry.
+Unable to retrieve images for Case #nnn,"Probably a database problem; the system expected to find images, but did not find any."
+Unable to update Interpreting Radiologist:[Explanation provided ],The Status Update cannot proceed because the user fails Radiology package user security checks.
+Update failed,There was a problem saving preset information to the VistARad back end. Verify that a connection is present and that the VistA system is up and running.
+Updates not allowed at this site--no action taken,"After the exam was closed and locked, the back end “Enable Status Update” setting has been disabled."
+VistARad cannot run in a terminal services client environment. VistARad will exit.,VistARad cannot be launched using a remote desktop connection or terminal services client.
+VistARad is already running. Exiting application.,"Another instance of VistARad is running on the workstation. If that instance cannot be accessed from the Windows Taskbar, you may need to kill the process named “VistARad Viewer” using the Windows Task Manager; you may need to end the MAG_Vistarad.exe process from within the Processes tab of the Windows Task Manager. Then re-launch VistARad."

@@ -1,0 +1,11 @@
+Flag,Meaning
+(blank),Inquiry not yet sent.
++,"Matching patient data was found at payer, payer indicates active policy."
+-,"Matching patient data was found at payer, payer indicates expired policy."
+#,eIV is unable to determine if payer indicates active or expired policy. OR matching patient data was NOT found at payer. OR response did not return requested value (may include an additional message with explanation).
+%,Response returned the requested value.
+?,"Inquiry was sent, waiting for response."
+!,eIV was unable to send an inquiry for this entry. A manual correction is required before eIV can send inquiry. A descriptive error message will be displayed on the last screen of the expanded buffer entry.
+$,Buffer entry was escalated to user with appropriate security key.
+a,ePharmacy E1 transaction status is Approved.
+r,ePharmacy E1 transaction status is Rejected.

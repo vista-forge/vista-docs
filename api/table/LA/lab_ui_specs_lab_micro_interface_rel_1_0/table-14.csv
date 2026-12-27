@@ -1,0 +1,19 @@
+**Test**,**Order NLT**,**Result NLT**,**LOINC Code**
+Bacteriology report (#11),87993.0000,,
+Gram stain (#11.6),87993.0000,87754.0000,664-5
+Bacteriology organism (#12),87993.0000,87570.0000,11475-1
+"Bacteria colony count (#12,1)",,87719.0000,564-5
+Bacteriology Susceptibility,87565.0000,,
+Parasite report (#14),87505.0000,,
+Parasite organism (#16),87505.0000,87576.0000,17784-0
+Parasite Stages,87505.0000,92930.0000,
+Mycology report (#18),87994.0000,,
+Fungal organism (#20),87994.0000,87578.0000,580-1
+"Fungal colony count (#20,1)",87994.0000,87723.0000,19101-5
+Mycobacterium report (#22),87995.0000,,
+Acid Fast stain (#24),87995.0000,87756.0000,11545-1
+Acid Fast stain quantity (#25),87995.0000,87583.0000,11545-1
+Mycobacterium organism (#26),87995.0000,87589.0000,543-9
+Mycobacterium Susceptibility,87568.0000,,
+Virology report (#33),87996.0000,,
+Viral agent (#36),87996.0000,87590.0000,6584-7

@@ -1,0 +1,13 @@
+Action,Description
+Split/Edit a Line,Used to split a payment or adjustment between two or more bills (if the payer has combined payments) or to correct the claim # associated with a payment (if the payer has reported the payment for the wrong bill). The automatic update of EEOB information to reflect the split / edit of claims will occur at receipt creation in the PRCA nightly auto-post job (for APAR) or at receipt creation in the ERA Worklist. This action is not available for an auto-posted ERA.
+Distribute Adj Amt,Used to balance the receipt total to be posted with the total amount deposited if the payer sends a takeback within the ERA. This action now allows adjustments to lines marked as ‘Claim not found in AR.’ This action is not available for an auto-posted ERA.
+Refresh Scratch Pad,Restores the scratch pad record to the original lines extracted from the ERA. All previous actions (splits / edits / comments) that were performed will be deleted and must be re-entered. This action is not available for an auto-posted ERA.
+Research Menu,"Link to all the necessary AR functions / processes such as TPJI, needed to process ERAs. These can each still be accessed through regular AR menu options."
+Look at Receipt,"Compiles the payments in the ERA Worklist / Scratch Pad and displays the lines that will be entered on a receipt. This action is not available for unposted EEOBs that are part of an auto-posted ERA. For auto-posted ERAs, only one receipt displays at once."
+Review Line,"Allows addition of comments or used as a bookmark on a specific line within an ERA in case processing was interrupted, thereby allowing the user to more easily resume where the user left off. This option must be turned ‘on’ each time the user enters the ERA to enter or view comments."
+Verify,Provides the functionality to identify and manually mark EEOBs as verified. This action is not available for an auto-posted ERA.
+Change View,Used to customize the information displayed on the ERA worklist.
+Mark for Auto Post,Option used to indicate the ERA is ready for the software to auto post the ERA during the next nightly process. This is locked with the security key “RCDPEPP.”
+View/Print ERA,"Used to view / print the entire formatted ERA, with or without the EEOB detail, and with or without Auto-Post and Match Status audit information."
+Receipt Processing,Option that allows the user to process a receipt. This is locked with the security key “RCDPEPP.”
+EXIT,Option that allows the user to exit the ERA Worklist / Scratchpad.

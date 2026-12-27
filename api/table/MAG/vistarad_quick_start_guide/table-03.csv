@@ -1,0 +1,10 @@
+Tool,Pointer,"Point to image, then..."
+Window/level,,Drag up or down to change window; drag left or right to change level.
+Zoom in/out,,Drag up or left to increase zoom; drag down or right to decrease zoom.
+Scale image to 100%,,"Turn on scale tool, then click in upper left part of image."
+Scale image to fit viewport,,"Turn on scale tool, then click in upper middle part of image."
+Scale image to specific size,,"Turn on scale tool, then click in upper right part of image. Choose a scale option from the menu that displays."
+Sharpen,,Drag up or left to sharpen; drag down or right to smooth.
+Invert,,Click to invert.
+Flip,or,Click on top part of image to flip vertically; click on bottom to flip horizontally.
+Rotate,or,Click on left side of image to rotate 90° counterclockwise; click on right side to rotate 90° clockwise.

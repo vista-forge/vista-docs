@@ -1,0 +1,14 @@
+Data Elements,From File \#
+Veteran’s Name,\#2 (Patient File)
+SSN (Last 4 digits),\#2
+Claim Number (CXXXXXXXX),\#2
+Claim Location (Station Number),\#2
+Eligibility Change Date New,\#390 (Enrollment Rated Disability Upload Audit File)
+New Rated Disability Name,\#390
+Extremity Affected,\#390
+Original Effective Date,\#390
+Bill Number,\#430 (Accounts Receivable)
+RX Fill/Re-Fill Date,File \#52 pointed to by File \#350
+Outpatient Visit Date,File \#409.68 pointed to by file \#350
+Discharge Date,File \#405 pointed to by file \#350
+AR Status (Open/Active/Suspended),\#430

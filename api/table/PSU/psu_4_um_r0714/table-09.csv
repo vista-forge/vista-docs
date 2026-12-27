@@ -1,0 +1,21 @@
+PATIENT DEMOGRAPHICS STATISTICS DATA FIELD SPECIFICATIONS
+DATA ELEMENT
+Sender (Facility #)
+Date Extract Run
+Date of Death
+Date of Birth
+Age
+Race (OLD)
+Gender
+Primary eligibility code
+Current Means Test Status
+Enrollment Priority
+SSN
+ICN
+Primary Care Provider SSN
+Primary Care Provider Local IEN
+Date Patient First Seen At Facility
+Date Patient First Provided Pharmacy Services
+Whether Date Patient First Provided Pharmacy Services is Actual or Historical
+Ethnicity
+Race (new)

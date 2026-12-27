@@ -1,0 +1,14 @@
+AMBULATORY CARE REPORTING PROJECT ELEMENTS
+ELEMENT CHECKED
+PCE V. 1.0
+HL7 V. 1.6
+XU*8.0*27
+HL*1.6*8
+IB*2.0*60
+Q-ACS.MED.VA.GOV in DOMAIN file (#4.2)
+SD*5.3*41
+RA*4.5*4
+LR*5.2*127
+SOW*3*42
+OPC GENERATION MAIL GROUP field (#216) of the MAS PARAMETER file (#43)
+This domain was distributed by patch XM*DBA*99. Not installing this patch will result in the loss of workload credit. Not installing this patch will result in the loss of workload credit.

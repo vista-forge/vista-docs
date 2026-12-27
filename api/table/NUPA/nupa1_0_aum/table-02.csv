@@ -1,0 +1,74 @@
+Term,Definition
+ADPAC,Automated Data Processing Application Coordinator
+ART,Adverse Reactions Tracking
+BCE,Bar Code Expansion
+BCE-PPI,Bar Code Expansion-Positive Patient Identification
+BCMA,Bar Code Medication Administration
+Belong,Belongings
+CAC,Clinical Application Coordinator
+CIWA,Clinical Institute Withdrawal Assessment.--CIWA
+Class 1 (C1),Software produced inside of the Office of Enterprise Development (PD) organization
+Class 3 (C3),Also known as Field Developed Software Refers to all VHA software produced outside of the Office of Enterprise Development (PD) organization
+CMS,Centers for Medicaid and Medicare Services
+COTS,Commercial Off the Shelf
+CP,Care Plan
+CPRS,Computerized Patient Record System
+CV,Cardiovascular Assessment
+Delphi,Programming language used to develop the CPRS chart
+DFN,Data File Number
+DP,Discharge Planning
+Educ,Educational Assessment
+Func,Functional Assessment
+Gen Inf,General Information tab
+GI,Gastrointestinal Assessment
+GU,Genitourinary Assessment
+GUI,Graphical User Interface
+ICD,International Classification of Diseases
+ICN,"The patient’s national identifier, Integration Control Number"
+IDPA,Interdisciplinary Patient Assessment - involves multiple disciplines responsible for assessing the patient from their perspective and expertise.
+IDPC,Interdisciplinary Plan of Care - The entry of treatment plans by multiple disciplines to meet JCAHO requirements
+IV,Intravenous
+IV Central,Central IV lines
+IV Dialysis,IV Dialysis ports
+IV Periph,IV Peripheral lines
+JCAHO,Joint Commission on Accreditation of Healthcare Organizations
+LPN,Licensed Practical Nurse
+M/S,Musculoskeletal Assessment
+MAS,Medical Administration Service
+MH,Mental Health Assessment
+MRSA,Methicillin-Resistant Staphylococcus Aureus
+NAA,Nursing Admission Assessment
+Neuro,Neurological Assessment
+NHIA,Nursing Healthcare Informatics Alliance
+NPAT,National Patient Assessment Templates
+NUPA,Namespace assigned to the Patient Assessment Documentation Package (PADP) by Database Administrator
+OED,Office of Enterprise Development
+OERR,Order Entry Results Reporting
+OIT,Office of Information and Technology
+ONS,Office of Nursing Services
+Orient,Orientation to Unit
+P/S,Psychosocial Assessment
+PADP,Patient Assessment Documentation Package
+Pain,Pain Assessment
+PC,Plan of Care
+PCE,Patient Care Encounter
+PD,Product Development
+PHR,Patient Health Record
+Prob,Problems/Interventions/Desired Outcomes tab in the RN Reassessment
+Resp,Respiratory Assessment
+Rest (or Restr),Restraints
+RN,Registered Nurse
+RPC,Remote Procedure Call
+RSD,Requirements Specification Document
+Section 508,"Under Section 508 of the Rehabilitation Act, as amended (29 U.S.C. 794d) Public Law 106-246 (http://va.gov/accessible) agencies must provide employees and members of the public who have disabilities access to electronic and information technology that is comparable to the access available to employees and members of the public who are not individuals with disabilities"
+Skin,Skin Assessment
+SNOMED – CT,Systemized Nomenclature of Medicine Clinical Terms
+TIU,Text Integration Utilities Program All text in CPRS is stored in TIU
+TJC,The Joint Commission
+V/S,Vital Signs
+VA,Department of Veterans Affairs
+VAMC,Department of Veterans Affairs Medical Center
+VANOD,VA Nursing Outcomes Database
+VHA,Veterans Health Administration
+VistA,Veterans Health Information Systems and Technology Architecture An enterprise-wide information system built around an electronic health record used throughout the Department of Veterans Affairs medical system.
+Vital Qualifiers,Provide detail in to the unit of measurement used with the vital signs. Height in inches or centimeters? Weight in pounds or kilograms?

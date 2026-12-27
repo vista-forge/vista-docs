@@ -1,0 +1,18 @@
+appropriate user level.,col_2
+PRCNCMR,This key is needed by each CMR Responsible
+,Official to access the CMR Official level. It may
+,also be assigned the Alternate CMR Responsible
+,Official who may act as a surrogate.
+PRCNPPM,This key is needed by the Personal Property
+,Manager (PPM).
+PRCNRNK,This key is needed by whomever is designated to
+,rank requests for the Equipment Committee.
+PRCNEN,This key is needed by the designated Engineering
+,department members who may be responsible for
+,examining new or turn-in requests.
+PRCNEQP,This key is needed by whomever is designated to
+,review and approve requests for the Equipment
+,Committee.
+PRCNWHSE,This key is needed by the official who will be
+,assigning pickups to warehouse personnel for
+,turn-in requests.

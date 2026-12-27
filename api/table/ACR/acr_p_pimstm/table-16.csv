@@ -1,0 +1,14 @@
+**ADT MODULE**,col_2
+**OPTION NAME**,**MENU NAME**
+Purge Breakeven Data for a Fiscal Year,PTF
+Purge Special Transaction Request Log,PTF
+Purge Non-Sensitive Patients from Security Log,Security Officer
+Purge Record of User Access from Security Log,Security Officer
+Purge Inconsistent Data Elements,Supervisor ADT
+Purge Scheduled Admissions,Supervisor ADT
+**SCHEDULING MODULE**,
+**OPTION NAME**,**MENU NAME**
+Purge Ambulatory Care Reporting files,Ambulatory Care Reporting
+Purge Appointment Status Update Log File,Supervisor
+Purge rejections that are past database close-out,Ambulatory Care Reporting
+Purge Scheduling Data,Supervisor

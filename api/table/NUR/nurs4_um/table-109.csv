@@ -1,0 +1,11 @@
+1,4,out of bed q[frequency]
+,,"M9536,T3333,"
+1,4,weight q[frequency]
+,,"M9536,T3333,"
+2,3,elevate head of bed
+,,"T3333,"
+2,3,I&O q[frequency]
+,,"M9536,T3333,"
+3,2,mouth care q[frequency]
+,,"M9536,T3333,"
+3,2,humidity as indicated

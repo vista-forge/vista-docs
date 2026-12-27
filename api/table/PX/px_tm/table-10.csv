@@ -1,0 +1,11 @@
+SUBSCRIPT,DESCRIPTION,REQ/OPT,DATA FORMAT
+"“HEALTH FACTOR”,i,”HEALTH FACTOR”)",Health Factor,R,Pointer to HEALTH FACTOR file (9999999.64)
+"“HEALTH FACTOR”,i,”LEVEL/SEVERITY”)",Level/Severity,O,Set of Codes M=MINIMAL MO=MODERATE H=HEAVY/SEVERE
+"“HEALTH FACTOR”,i,”EVENT D/T”)",Date/Time health factor was given,O,FileManager Internal Format for date/time
+"“HEALTH FACTOR”,i,”COMMENT”)",Comment,O,Free Text (1-245 characters)
+"""HEALTH FACTOR"",i,""ORD PROVIDER"")",The provider who ordered the health factor,O,Pointer to New Person file (#200)
+"""HEALTH FACTOR"",i,""ENC PROVIDER"")",The provider who documented the health factor,O,Pointer to New Person file (#200)
+"“HEALTH FACTOR”,i,”MAGNITUDE”)",The size of the measurement associated with the health factor,O,"Numeric (in the range defined by Minimum Value, Maximum Value, and Maximum Decimals)"
+"“HEALTH FACTOR”,i,”PKG”)",Package,O,"A pointer to the Package file #(9.4), or the name of the package, or the Prefix. This only needs to be included if it is different than the Package stored with the Visit. Note that this field is uneditable, once it has been set it, cannot be changed"
+"“HEALTH FACTOR”,i,”SOURCE”)",Source,O,"A pointer to the PCE Data Source file (#839.7) or a string of text (3-64 characters) identifying the source of the data. The text is the SOURCE NAME field (.01) of the PCE Data Source file (#839.7). If the SOURCE currently does not exist in the file, it will be added. This only needs to be included if it is different than the Data Source stored with the Visit. Note that this field is uneditable, once it has been set it, cannot be changed"
+"“HEALTH FACTOR”,i,”DELETE”)",This is a flag that denotes deletion of the V Health Factor entry,O,[ 1 | null ]

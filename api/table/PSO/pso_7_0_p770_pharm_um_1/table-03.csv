@@ -1,0 +1,18 @@
+Action,Description
+Activity Logs [AL],Displays the Activity Logs.
+Copy [CO],Allows the user to copy and edit an order.
+Check Interactions [CK],Allows a user to perform order checks against the patient’s active medication profile with or without a Prospective drug.
+DIN,Displays available drug restriction/guideline information for the Dispense Drug and Orderable Item associated with the selected medication order.
+Drug Message [DM],Displays dispense drug information during data entry. This hidden action will display key information about the order to help aid in the verification process of an order. This action can only be used on a pending order
+IN,Intervention Menu
+Hold [HD],Places an order on a hold status.
+Other OP Actions [OTH],Allows the user to choose from the following sub-actions: MI Print Medication Instructions AP Action Profile (OP) DO Display Orders' Statuses EX Mail Exemption for Prescription MR Multi Rx Request Print NV Non VA Meds Report RR RxRenewal Request
+Park [PK],Places a prescription that is part of the patient’s current expected medication regimen on hold until the filled is requested
+Patient Information [PI],"Shows patient information, allergies, adverse reactions, and pending clinic appointments."
+Pull Rx [PP],Action taken to pull prescription(s) early from suspense.
+Reprint [RP],Reprints the label.
+View Reject [REJ],Allows the user to view and resolve the Refill Too Soon or Drug Utilization Review returned by the third party payer for a specific prescription/fill claim.
+Unhold [UH],Removes an order from a hold status.
+Unpark [UPK],Removes a prescription from hold and fills the prescription.
+Verify [VF],Allows the pharmacist to verify an order a pharmacy technician has entered.
+View Provider [VP],Displays Provider information during data entry. This action will display key information about the PROVIDER to help aid the verification process. This action can only be used on a pending order.

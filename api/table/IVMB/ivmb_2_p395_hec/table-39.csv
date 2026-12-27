@@ -1,0 +1,11 @@
+col_1,col_2
+**Value**,**Description**
+1,Unverified
+2,Verified
+3,Inactive
+4,Rejected
+5,Suspended
+6,Terminated
+7,Canceled/Declined
+8,Expired
+9,Pending

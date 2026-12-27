@@ -1,0 +1,33 @@
+Name,Description
+Date and Time,"When the transaction was processed. Formatted as MM-DD-YYYY, HH:MM: SS, AM/PM."
+Time on VIX,The length of the transaction in milliseconds begins when the CVIX receives a message and ends when the CVIX begins to respond.
+ICN,The Integration Control Number (ICN) uniquely identifies the patient across the VA and DoD systems. (Note that the ICN is not equivalent to the VA patient ID and is not considered Protected Health Information.)
+Query Type,"A multi-part field that indicates [handler method receiving site <- sending site]. handler identifies the VIX Web application that handled the request, for details, see the CVIX Interfaces. method identifies the specific operation performed. receiving site <- sending site indicates the station number and home community ID (where applicable) of the sending and receiving sites."
+Query Filter,Applies to study metadata only. Indicates whether a list of all available studies for a patient was transferred or if a subset based on a date was transferred.
+Asynchronous,Indicates whether the transaction was performed asynchronously (true) or synchronously (false).
+Items Returned,"The number of items returned to the requester. For study metadata, it indicates the number of studies or images in the list being transmitted. For an image, this field will have a value of 1 if the requested image was transmitted or 0 if the requested image was not found. For other operations, this column is not populated."
+Items Received,"The number of items retrieved from the remote site. For study metadata, it indicates the number of studies or images in the list being received. For an image, this field will have a value of 1 if the requested image was received or 0 if the requested image was not received. If the CVIX is operating asynchronously, the values in this field may not match the values in the Items Returned field. In the exported log, this field is labeled “Data Source Items Received.”"
+Bytes Returned,"If populated, the amount of data returned in the request. In the exported log, this field is labeled “Façade Bytes Returned.”"
+Bytes Received,"If populated, the amount of data received in the request. In the exported log, this field is labeled “Data Source Bytes Received.”"
+Throughput,"The image transfer rate. Both the rate and the units of measurement (KB/sec, MB/sec are indicated). Not populated for metadata. This value is calculated at runtime and is not present in the exported log."
+Quality,"Populated for images only. It can be one of the following: THUMBNAIL REFERENCE DIAGNOSTIC DIAGNOSTIC UNCOMPRESSED For more information about these parameters, see Remote Image Retrieval."
+Command Class Name,Internal CVIX command used for debugging and support.
+Originating IP Address,The IP address of the workstation that initiated the image or metadata request. (The same IP address will be reported for all requests originating from the DAS.)
+User,The name of the End User that initiated the request.
+Item in Cache?,TRUE indicates the image is served from the cache. FALSE indicates the image had to be retrieved from its original storage location. Not populated for other types of transactions.
+Error Message,"If a request fails, this field contains an error message describing the failure."
+Modality,"If applicable, indicates the modality associated with an image request (standard DICOM modality type codes are used)."
+Purpose of Use,Included for HIPAA tracking purposes.
+Datasource Protocol,"The source of the data being handled: vistaimaging – Data from a VistA system MIX – Radiology data from a source outside of VistA (from the DoD) or from Vista (to the DoD), both through DAS Vftp – Data from another VIX DX – Non-radiology data from a source outside of VistA (from the DoD) through DAS/DES AX – VistA Imaging Documents served by the CVIX (to DoD) through DAS/DES"
+Response Code,"The response code for a request; generally equivalent to HTTP response codes, but in some cases, they are used for statuses specific to the CVIX. Typical values include: 200 – OK (success) 401 – Unauthorized 404 – Not found 409 – Image exists but is not yet available on DoD side and/or Imaging jukebox 412 – BSE token expired 415 – Image conversion exception 500 – Internal server error"
+Realm Site Number,The STATION NUMBER (field (#99) of the INSTITUTION file (#4) of the site that the requester’s credentials are authenticated against.
+URN,Only populated for image transactions. Universal Resource Name (URN); the unique name of the image being requested.
+Transaction Number,"The Globally Unique Identifier (GUID) for an image or metadata transaction. For transactions that originate from Clinical Display or the DAS, the same identifier will be reflected in the Image Access log at the site where the images are stored. If a transaction crosses the CVIXDAS boundary, the originator’s transaction ID is used on the other side as well (interagency transactions tracking support)."
+VIX Software Version,The software version of the CVIX.
+VistA Login Method,"The login method used to access a VistA system. This is only populated when connecting to VistA and only for the transaction that initiates the connection. Possible values are BSE, Claims, or LOCAL."
+Client Version,"If the source of the image or metadata request is VistA Imaging Clinical Display, the version number of the Clinical Display software will be recorded here and not populated for other requestors."
+Data Source Method,Identifies the specific operation performed by the data source.
+Data Source Version,The version number of the data source.
+Data Source Response Server,The name of the server that responded to the metadata or image request; useful for determining which node in a clustered VIX handled the request. Only populated for requests directed to a VIX.
+VIX Site Number,The site number of the local VIX (as defined in the local VIX’s VixConfig.xml file). The site number should match the station number (field #99) defined in the INSTITUTION file (#4).
+Requesting VIX Site Number,"The site number of the requesting VIX (as defined in the VIX’s VixConfig.xml file), Only populated for Federation (VIX-to-VIX) requests. The site number should match the station number (field #99) defined in the INSTITUTION file (#4)."

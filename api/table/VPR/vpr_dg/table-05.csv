@@ -1,0 +1,33 @@
+Elements,Attributes,Content
+document **\***,id,TIU DOCUMENT (#8925) ien
+,localTitle,TIU DOCUMENT DEFINITION (#8925.1) Name
+,nationalTitle,TIU VHA ENTERPRISE STANDARD TITLE (#8926.1)
+,vuid,VUID number
+,content,word-processing text
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+id,value,REQUEST/CONSULTATION (#123) ien
+name,value,string
+orderID,value,ORDER (#100) ien
+procedure,value,GMRC Procedure \#123.3 Name or “**Consult**”
+provider,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1)1 Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200 Service/Section
+provDx,code,ICD code
+,name,ICD Description
+,system,ICD or 10D
+reason,value,word-processing text
+requested,value,VA FileMan **date.time**
+result,value,string
+service,value,REQUEST SERVICES (#123.5) Name
+status,value,ORDER STATUS (#100.01) Name
+type,value,**C** or **P**
+urgency,value,string

@@ -1,0 +1,18 @@
+col_1,col_2,col_3
+Definition:,This field identifies the individual who ordered the test. Provider name is not used to ensure the patient privacy protection.,
+Format:,Allergy:,\<Provider IEN\>**^^^^^^^^^^^^**\<Provider Class Name\>
+,Autopsy:,\<Provider IEN\>
+,Cytopathology:,N/A
+,Immunization:,\<Provider IEN\>**^^^^^^^^^^^^**\<Provider Class Name\>
+,Inpatient:,N/A
+,IV:,N/A
+,Laboratory Data:,\<Provider IEN\>
+,Med. Proc. (EKG):,N/A
+,Microbiology:,N/A
+,Outpatient:,N/A
+,Problem list:,\<Provider IEN\>**^^^^^^^^^^^^**\<Provider Class Name\>
+,Radiology:,\<Provider IEN\>**^^^^^^^^^^^^**\<Provider Class Name\>
+,Skin Test:,\<Provider IEN\>**^^^^^^^^^^^^**\<Provider Class Name\>
+,Surgical Pathology:,\<Surgeon/Physician IEN\>
+,Vitals:,N/A
+Example:,2177^^^^^^^^^^^^PHYSICIAN,

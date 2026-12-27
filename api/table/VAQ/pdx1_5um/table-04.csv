@@ -1,0 +1,39 @@
+Step,At this Prompt...,If User Answers with...,Then Step
+**1**,Identify PDX:,Patient name,**3**
+,,Transaction number,**3**
+,,**\<??\>**,**2**
+,,**\<Enter\>** or caret \<**^**\>,**11**
+,"Once you choose a display option at this prompt, applicable patients will be listed for selection.",,
+**2**,\(1\) - All PDX transaction patients,,
+,\(2\) - All PDX transaction patients (results),,
+,\(3\) - All PDX transaction patients (unsolicited),,
+,Select Display Option:,**1** to list ALL patients with PDX transactions,**1**
+,,**2** to list those patients for whom request results have been received,**1**
+,,**3** to list those patients for whom you have unsolicited PDX transactions,**1**
+,The PDX Load/Edit Status screen is displayed listing the transactions for the selected patient.,,
+**3**,Select Action: Quit//,**LE**={entry number} to select an entry,**4**
+,,**EE**={entry number}to display PIMS data,**10**
+,,**\<Enter\>** to accept default,**1**
+,Your signature code *must* be previously established through the Toolbox utility.,,
+**4**,Enter your Signature Code:,Signature code,**5**
+,The PDX Possible Matches screen is displayed.,,
+**5**,Select Action: Quit//,**UE**={entry number} if a listed entry matches the selected patient,**6**
+,,**NP** for new patient,**9**
+,,**EE**={entry number}to display PIMS data,**10**
+,,**\<Enter\>** to accept default,**3**
+,The PDX Load/Edit Data screen is displayed listing the differences between the PATIENT file and the PDX file.,,
+**6**,Select Action: Quit//,**LF** to load selected data fields,**7**
+,,**LD** to load all data fields,**8**
+,,**\<Enter\>** or caret \<**^**\>,**1**
+**7**,Select Entry(s):,Number(s) or range of numbers you wish to load,**8**
+,,Caret \<**^**\>,**6**
+,The PDX Load/Edit Data screen is redisplayed. The first part of the screen shows those fields that could not be uploaded.,,
+**8**,Select Action: Quit//,**LF** to load selected data fields,**7**
+,,**LD** to load all data fields,**8**
+,,**\<Enter\>** or caret \<**^**\>,**1**
+,The PDX Minimal Update screen is displayed for the selected patient.,,
+**9**,Select Action: Quit//,**AP** to add patient,**3**
+,,**\<Enter\>** or caret \<**^**\>,**3**
+,The PDX Minimal screen is displayed showing PIMS data (PDX\*MIN segment) for the selected request.,,
+**10**,Select Action: Quit//,**\<Enter\>**,**3 or 5**
+**11**,Return to the menu.,,

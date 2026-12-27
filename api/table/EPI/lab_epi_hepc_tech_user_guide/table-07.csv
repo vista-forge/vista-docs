@@ -1,0 +1,42 @@
+Abbreviations,Descriptions,Abbreviations_1,Descriptions_1,Abbreviations_2,Descriptions_2
+ABS,Abscess,FLU,"Body fluid, unsp",SER,Serum
+AMN,Amniotic fluid,GAS,Gas,SKN,Skin
+ASP,Aspirate,GAST,Gastric fluid/contents,SKM,Skeletal muscle
+BPH,Basophils,GEN,Genital,SPRM,Spermatozoa
+BIFL,Bile fluid,GENC,Genital cervix,SPT,Sputum
+BBL,Blood bag,GENV,Genital vaginal,SPTT,Sputum tracheal aspirate
+BLDC,Blood capillary,HAR,Hair,STON,Stone (use CALC)
+BPU,Blood product unit,IHG,Inhaled Gas,STL,Stool = Fecal
+BLDV,Blood venous,IT,Intubation tube,SWT,Sweat
+BON,Bone,ISLT,Isolate,SNV,Synovial fluid (Joint fluid)
+BRTH,Breath (use EXHLD),LAM,Lamella,TEAR,Tears
+BRO,Bronchial,WBC,Leukocytes,THRT,Throat
+BRN,Burn,LN,Line,THRB,Thrombocyte (platelet)
+CALC,Calculus (=Stone),LNA,Line arterial,TISS,Tissue
+CDM,Cardiac muscle,LNV,Line venous,TISG,Tissue gall bladder
+CNL,Cannula,LIQ,Liquid NOS,TLGI,Tissue large intestine
+CTP,Catheter tip,LYM,Lymphocytes,TLNG,Tissue lung
+CSF,Cerebral spinal fluid,MAC,Macrophages,TISPL,Tissue placenta
+CVM,Cervical mucus,MAR,Marrow,TSMI,Tissue small intestine
+CVX,Cervix,MEC,Meconium,TISU,Tissue ulcer
+COL,Colostrum,MBLD,Menstrual blood,TUB,Tube NOS
+CBLD,Cord blood,MLK,Milk,ULC,Ulcer
+CNJT,Conjunctiva,MILK,Breast milk,UMB,Umbilical blood
+CUR,Curettage,NAIL,Nail,UMED,Unknown medicine
+CYST,Cyst,NOS,Nose (nasal passage),URTH,Urethra
+DIAF,Dialysis fluid,ORH,Other,UR,Urine
+DOSE,Dose med or substance,PAFL,Pancreatic fluid,URC,Urine clean catch
+DRN,Drain,PAT,Patient,URT,Urine catheter
+DUFL,Duodenal fluid,PRT,Peritoneal fluid ascites,URNS,Urine sediment
+EAR,Ear,PLC,Placenta,USUB,Unknown substance
+EARW,Ear wax (cerumen),PLAS,Plasma,VOM,Vomitus
+ELT,Electrode,PLB,Plasma bag,BLD,Whole blood
+ENDC,Endocardium,PLR,Pleural fluid (thoracentesis fld),BDY,Whole body
+ENDM,Endometrium,PMN,Polymorphonuclear neutrophils,WAT,Water
+EOS,Eosinophils,PPP,Platelet poor plasma,WICK,Wick
+RBC,Erythrocytes,PRP,Platelet rich plasma,WND,Wound
+EYE,Eye,PUS,Pus,WNDA,Wound abscess
+EXHLD,Exhaled gas (breath),RT,Route of medicine,WNDE,Wound exudate
+FIB,Fibroblasts,SAL,Saliva,WNDD,Wound drainage
+FLT,Filter,SEM,Seminal fluid,XXX,To be specified in another part of the message
+FIST,Fistula,,,,

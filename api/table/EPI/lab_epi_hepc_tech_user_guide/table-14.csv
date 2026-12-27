@@ -1,0 +1,21 @@
+ERROR NUMBER,FIELD NAME,EDIT DESCRIPTION,ERROR MESSAGE
+W00 Series,,,
+Warnings,,,
+W03,Patient Date of Birth,Must not be all spaces.,Patient Date of Birth is all spaces. (Also see 205)
+W04,Patient Date of Birth,Year must not be all zeros,Patient Date of Birth Year is all zeros. (See also 205)
+W05,Patient Date of Birth,Must be a valid date.,Patient Date of Birth is not in a valid date format. (Also see 205)
+W07,Specimen Source Code,Blanks in code.,Specimen Source code is blank. (See also 310)
+W09,Observation Nat Lab Num,Blanks in code.,Observation Nat Lab Num is blank. (Also see 600)
+W010,Date of Prescription,Must not be all spaces.,Date of Prescription is all Spaces.
+W011,Date of Prescription,Year must not be all zeros.,Date of Prescription is all Zeros.
+W012,Date of Prescription,Must be a valid date.,Date of Prescription is not in a valid date format.
+W014,Resolve Term,Must be numeric.,Resolve Term must be numeric.
+W015,Days Supply,Must be numeric or blank.,Days Supply not numeric or blank.
+W016,Release Date,Must be numeric date. Must be a valid date. Must be less than processing date.,Release Date is invalid date or after the date of transmission.
+W017,Fill Date,Must be numeric date. Must be a valid date. Must be less than processing date.,Fill Date is invalid date or after the date of transmission.
+W018,Stop Date,Must be numeric date. Must be a valid date. Must be less than processing date.,Stop Date is invalid date or after the date of transmission.
+W019,Primary Indicator,One DG1 diagnostic code must be designated as the primary code-valid starting with version 2 of the software.,No diagnostic code designated as primary.
+W020,Release Date/Fill Date,At least one of the two release date or fill date must be present.,Release Date and Fill Date are both blank.
+W021,DSP Nomenclature,Must not be all spaces.,DSP Nomenclature is all spaces.
+W022,Resolve Term,"Must be 1, 2, 3, 4, 5, 6, 7, or 0.",Invalid Resolve Term
+W023,Lab Result,"Must be spaces if Resolve Term is 1, 2, 3, 4,, or 7.",Lab Result is not in sync with Resolve Term.

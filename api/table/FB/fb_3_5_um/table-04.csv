@@ -1,0 +1,11 @@
+**Message**,**Explanation**
+\>\>\>Cost recover from means testing.,"The patient received **non-LTC** treatment, s/he does not have insurance and s/he is not exempt from Means Test copay."
+\>\>\>Cost recover from means testing and insurance.,"The patient received **non-LTC** treatment, s/he has insurance and s/he is not exempt from Means Test copay."
+\>\>\>Cost recover from insurance.,"The patient received **non-LTC** treatment, s/he has insurance and s/he is exempt from Means Test copay."
+NONE - This payment will be excluded from the report.,"The patient received **non-LTC** treatment, s/he doesn't have insurance and s/he is exempt from Means Test copay."
+\>\>\>Cost recover from LTC co-pay.,"The patient received **LTC** treatment, s/he doesn't have insurance and s/he is not exempt from LTC copay."
+\>\>\>Cost recover from LTC co-pay and insurance.,"The patient received **LTC** treatment, s/he has insurance and s/he is not exempt from LTC copay."
+\>\>\>Cost recover from insurance.,"The patient received **LTC** treatment, s/he has insurance and s/he is exempt from LTC copay."
+NONE - This payment will be excluded from the report.,"The patient received **LTC** treatment, s/he doesn't have insurance and s/he is exempt from LTC copay."
+\>\>\>Cost recover from insurance. 10-10EC Missing for LTC Patient.,"The patient received **LTC** treatment, s/he has insurance and does not have 1010EC in file."
+\>\>\>10-10EC Missing for LTC Patient.,"The patient received **LTC** treatment, s/he doesn't have insurance and does not have 1010EC in file."

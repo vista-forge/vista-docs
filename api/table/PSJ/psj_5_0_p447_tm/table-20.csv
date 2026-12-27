@@ -1,0 +1,12 @@
+**SEQ**,**Description/ Field Name**,**COMMENTS**,**Data Value**
+1,Placer Appointment ID,PATIENT IEN:HOSPITAL LOCATION FILE \#44 IEN:APPOINTMENT DATE AND TIME,759:169:20160808163051-0400
+2,Filler Appointment ID,,
+3,Occurrence Number,,
+4,Placer Group Number,,S12
+5,Schedule ID,,
+6,Event Reason,,
+7,Appointment Reason,,
+8,Appointment Type,,
+9,Appointment Duration,,
+10,Appointment Duration Units,,
+11,Appointment Timing Quantity,,\~\~~20160808163051-0400

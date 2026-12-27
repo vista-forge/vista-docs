@@ -1,0 +1,31 @@
+ENEQPMS7,Prints entire PM worklists. Called by ENEQPMS5. Expects internal entry
+number of Equipment Inv. record in variable DA. Fields from the record,
+"pointed to by DA are stored in local variables until printed, primarily for",
+,clarity and ease of maintenance.
+ENEQPMS8,Sorts the PM Worklist by LOCATION. Expects LOCATION to be in the
+standard format (ROOM-BUILDING-DIVISION). Sorts first by DIVISION (if,
+,"applicable), then by BUILDING, and finally by ROOM."
+ENEQRP,"Main driver for Equipment Reports. Calls ENEQRP1, ENEQRP2, ENEQRP3"
+,and ENEQRP5.
+ENEQRP1,Produces FileManager printouts of entries in the Equipment Inv. file where
+,warranty expires within a user specified date range.
+Produces a similar listing of non-expendable equipment scheduled for,
+replacement within a user specified date range. Sites may elect to specify the,
+"output themselves by creating print templates (""ENZEQ WARRANTY"" and/or",
+"""ENZEQ REPLACEMENT"") and setting the appropriate ENG SOFTWARE",
+OPTION(S). Please refer to the Site Configurable Files and Fields section for,
+,more information.
+ENEQRP1 also produces equipment maintenance histories in the segment,
+from line HS to HSD1+2. These histories include acquisition data and all,
+parts and labor costs (including vendor service and preventive maintenance),
+that are on file. If the device in question has been identified as a PARENT,
+"SYSTEM, then maintenance histories of each of its components will be",
+generated as well (with page breaks between each). Totals and Grand Totals,
+(in the case of PARENT SYSTEMs) are accumulated in variables ENT and,
+,"ENGT, respectively."
+ENEQRP2,Produces an aggregated repair history for all devices belonging to a user
+,"specified Equipment Category (i.e., discrete entry in File 6911). Once"
+,"Equipment Category has been specified, ENEQRP2 uses the ""G"""
+,reference to select appropriate records from the Equipment Inv. file (#6914).
+,Data is collected from the EQUIPMENT HISTORY field (node 6 of File 6914)
+,and held in subscripted scratch variables until print time.

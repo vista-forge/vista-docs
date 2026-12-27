@@ -1,0 +1,18 @@
+Field,Description,Valid Values
+Tympanometry,,
+Middle Ear Pressure,,"-600 to +400 daPa CNT, DNT, blank"
+Ear Canal Volume,,.1 to 10 cc
+Peak Immittance 226,,.01 to 15.00 mmhos blank
+Peak Immittance 678,,.01 to 15.00 mmhos blank
+Tympanogram Type,Drop-down list box,"As, Ad, A, B, C, Flat (no peak), blank"
+Acoustic Reflex Thresholds,,"Probe Right, Probe Left: 500 Hz to 4000 Hz and BBN"
+Stm Left/Stm Right,Contralateral,"50 to 105 dB HL CNT, DNT, blank"
+Stm Right/Stm Left,Ipsilateral,"50 to 105 dB HL CNT, DNT, blank"
+Contralateral Reflex Decay,,"Probe Right, Probe Left: 500 Hz and 1000 Hz"
+Stm Left/Stm Right,Reflex Decay,"+ (positive) or – (negative) CNT, DNT, blank"
+,Reflex Half-life,"0 to 10 seconds CNT, DNT, blank"
+Other Tests,,
+Weber,,"R, L, ML, CNT, DNT, blank"
+PT Stenger,Pure Tones Stenger,"+, -, CNT, DNT, blank"
+Rinne,,"+, -, CNT, DNT, blank"
+Other,,10-character limit or blank

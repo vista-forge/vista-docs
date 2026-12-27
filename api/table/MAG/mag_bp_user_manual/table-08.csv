@@ -1,0 +1,42 @@
+Name,Description
+Image Shares,
+IEN,Entry number in the NETWORK LOCATION file (#2005.2)
+Network Location,Name of the entry in the NETWORK LOCATION file (#2005.2)
+Physical Reference,Network path of this Network Location entry
+Scan Controls,
+Scope,Setting: Range = Scan records in specified range All = Scan all records Auto = Automatically scan newly acquired files after the last scanned record
+Check Image Text,Setting: Check = Compare specific fields in the text files on Tier 1 with data contained in the associated IMAGE file (#2005) records in VistA. Don’t check = Don’t compare fields above.
+Progress,Number of records processed
+Range,Setting: Start = Beginning IEN in range to scan Stop = Ending IEN in range to scan
+Summary,
+Start Time,Date/Time this Verifier scan was started
+Run Time,Total elapsed time the Verifier ran
+Total IENs,Number of image file entries processed in this scan
+No Refs,Number records with no Tier 1 or Tier 2 location references
+Bad VC Refs,The number of IMAGE file (#2005) entries with Image share references that could not be matched to an actual file stored on an image share (Tier 1).
+Bad JB Refs,The number of IMAGE file (#2005) entries with Tier 2 references that could not be matched to an actual file stored on a jukebox.
+Alt JB Refs,The number of files found on multiple Tier 2 share locations are listed. (These are copied to the current Tier 2 share using the aggregate function).
+Size Zeros,The number of zero length files found on the Image shares and archive Tier 2 shares.
+Size Zero Deleted,Number of files deleted that had a size of zero. Only image share files will be deleted.
+Duplicates,Number of Image entries that are duplicated in the IMAGE file (#2005) and the IMAGE AUDIT file (#2005.1). These images are not viewable because the image files themselves have the same file names and therefore have ambiguous patient and procedure references.
+Tier 1 and Tier 2 Shares boxes,
+IEN,Entry number in the NETWORK LOCATION file (#2005.2)
+Network Location Name,The name of the entry in the NETWORK LOCATION file (#2005.2)
+Physical Reference,Network path of this Network Location entry
+Operational Status,Status: On-line = READ/WRITE access to this share Off-line = no access to this share
+Hash Subdirectory,"Setting: Yes = Directory hashing is used. Files are maintained in a 5-level deep subdirectory structure where no directory will contain more than 100 unique filenames with their various extensions. (Both 8.3 and 14.3 format files are valid) No = Image files are stored in the top-level folder in a flat file structure, which means that files are placed and retrieved from the root directory of the share. Do not use this structure."
+Share Availability,Setting: On-line = Software can access shares on the network. Off-line = Software cannot access shares on the network.
+Activities box,
+Time,Actual time when the IMAGE file (#2005) was processed
+Activity,Description of the action taken
+IEN,IMAGE record number currently being processed
+File,Filename in the current IMAGE file (#2005) record being processed
+JB Full,"The DISK & VOLUME, WORM (#2.2) value for the Tier 2 share in the IMAGE file (#2005) and\or IMAGE AUDIT file (#2005.1) where Full image is located. Other extensions will be listed here except the BIG file (listed in the JB Big column)."
+JB Big,The BIG JUKEBOX PATH (#103) value for the Tier 2 share in the IMAGE file (#2005) and\or IMAGE AUDIT file (#2005.1) where BIG image is located. The extensions of all files on Tier 2 will be listed
+VC Full,"The DISK & VOLUME, MAGNETIC (#2) value for the share in the IMAGE file (#2005) and\or IMAGE AUDIT file (#2005.1) where FULL image is located"
+VC Abstract,"The DISK & VOLUME, ABSTRACT (#2.1) value for the share in the IMAGE file (#2005) and\or IMAGE AUDIT file (#2005.1) share where abstract image is located"
+VC Big,The BIG MAGNETIC PATH (#102) value for the share in the IMAGE file (#2005) and\or IMAGE AUDIT file (#2005.1) where BIG image is located
+CWL,"Image share that is the current write location. This will change automatically if the AUTO WRITE LOCATION UPDATE option is selected. The check for space is done after 100 Writes to the share or after 20 minutes since the last check, whichever comes first."
+JB Path 1,The IEN for the entry in NETWORK LOCATION (#2005.2) file of first alternate Tier 2
+JB Path 2,The IEN for the entry in NETWORK LOCATION (#2005.2) file of second alternate Tier 2
+(status bar at bottom),Parameters for this run are listed.

@@ -1,0 +1,18 @@
+col_1,col_2,col_3,col_4
+458,DATE 13,AD13,This allows a program to determine the pay period day number by looking up a specific date in the AD cross-reference.
+,,,
+458,DATE 14,AD14,This allows a program to determine the pay period day number by looking up a specific date in the AD cross-reference.
+,,,
+458,PRIOR SCHEDULED TOUR,ATC,"This is set to indicate to the super-visor that a tour change has occurred and must be approved. In the special case where a prior tour has yet to be approved (& the cross-reference is already set) and a new change super-cedes the prior change, the cross-reference is not set as it has already been set."
+,,,
+458,STATUS,AX,"This sets an AXR for requested correction entries, AXS for supervisor approved entries, and AXA for final approved entries."
+,,,
+458.1,FROM DATE,AD1,"This uses the inverse of field 4 (the ending date) as a subscript, and this field (the starting date), as data."
+,,,
+458.1,TO DATE,AD2,"This uses the inverse of this field (the ending date) as a subscript, and field 2 (the starting date) as data."
+,,,
+458.1,STATUS,AR,Only those entries with a status of R. No other status value is cross-referenced.
+,,,
+458.1,EMPLOYEE,C,The employee's internal entry number in File 450.
+,,,
+458.2,REQUESTED WORK DATE,AD,"By employee, date and sequence \# for the OT/CT request."

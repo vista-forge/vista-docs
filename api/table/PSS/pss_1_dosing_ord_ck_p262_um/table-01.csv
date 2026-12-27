@@ -1,0 +1,15 @@
+Outpatient Pharmacy,Inpatient Medications
+System Errors,System Errors
+Duplicate Drug,
+Clozapine,
+Allergy/ADR (local and remote) or Non-Assessment,Allergy/ADR (local and remote) Non-Assessment
+"CPRS Order Checks (i.e., Aminoglycoside Ordered; Dangerous Meds for Patients>64; Glucophage Lab Results)","CPRS Order Checks (i.e., Aminoglycoside Ordered; Dangerous Meds for Patients>64; Glucophage Lab Results)"
+Clinical Reminder Order Checks (CROCs),Clinical Reminder Order Checks (CROCs)
+Drug Level Errors,Drug Level Errors
+Local and Remote Critical Drug Interactions,"Inpatient, Local and Remote Outpatient Critical Drug Interactions"
+Local and Remote Significant Drug Interactions,"Inpatient, Local and Remote Outpatient Significant Drug Interactions"
+Local and Remote Duplicate Therapy,"Inpatient, Local and Remote Outpatient Duplicate Therapy"
+Pharmacogenomic High Order Checks,Pharmacogenomic High Order Checks
+Pharmacogenomic Medium Order Checks,Pharmacogenomic Medium Order Checks
+Order Level Errors,Order Level Errors
+Dosing Order Checks,Dosing Order Checks

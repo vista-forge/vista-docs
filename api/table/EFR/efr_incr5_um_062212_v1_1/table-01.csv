@@ -1,0 +1,17 @@
+Font,Used for…,Examples:
+"Blue text, underlined",Hyperlink to another document or Uniform Resource Locator (URL),REDACTED
+"Green text, dotted underlining",Hyperlink within this document,See 1.5 below for details.
+Courier New,"Computer dialog, “DOS” filenames",XYZ.doc
+Franklin Gothic Demi,Keyboard keys Web application tab Button names,"< F1 >, < Alt >, < L > Administration tab [Delete] button"
+Microsoft Sans Serif,Software Application names,EFR
+Registry names,Embedded Fragment Registry (EFR),
+Database field names,Mode field,
+Report names,Procedures report,
+Organization and Agency Names,"DoD, VA",
+"Microsoft Sans Serif, 50% gray and italics",Read-only fields,Procedures
+(Any font),Editable text fields,Text fields with light yellow background
+Calibri,"References to the content area components (panels, fields, labels, etc.)","Insofar as possible, fonts and colors which match what you see on screen: Patient panel."
+Times New Roman,Normal text,"“… designed for use by designated Registry Coordinators, Managers, and Clinicians….”"
+Times New Roman Italic,Text emphasis,“It is very important…”
+National and International Standard names,International Statistical Classification of Diseases and Related Health Problems,
+Document names,Embedded Fragment Registry User Manual,

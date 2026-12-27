@@ -1,0 +1,15 @@
+col_1,col_2,col_3
+**Data Type (DT)**,**Definition**,**VA FileMan Data Type**
+AD,Address,Free Text
+CK,Check Digit,No Equivalent
+CM,Composite,No Equivalent
+DT,Date,Date Only
+ID,Coded Value,Set of Codes or Pointer
+NM,Numeric,Numeric
+PN,Person Name,Free Text
+TM,Time,Time Only
+TN,Telephone Number,Free Text
+TS,Time Stamp,Date/Time
+TX,Text,Word processing
+SI,Sequence ID,Numeric
+ST,String,Free Text

@@ -1,0 +1,12 @@
+Transaction Header (TH) 4.2B
+Data Element
+TH – Transaction Header Segment
+TH01 - Version / Release Number
+TH02 - Transaction Control Number
+TH03 - Transaction Type
+TH04 - Response ID
+TH05 - Creation Date
+TH06 - Creation Time
+TH07 - File Type
+TH08 - Routing Number/BIN
+TH09 - Segment Terminator Character

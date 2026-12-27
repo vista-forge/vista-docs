@@ -1,0 +1,13 @@
+Ctrl+P,Previous Image
+Ctrl+N,Next Image
+Ctrl+F,First Image
+Ctrl+L,Last Image
+Ctrl+C,Cine Tool Focus
+Shft+Ctrl+D,More Window Value
+Shft+Ctrl+F,Less Window Value
+Shft+Ctrl+C,More Level Value
+Shft+Ctrl+V,Less Level Value
+Shft+Ctrl+Y,Start Stack Cine
+Shft+Ctrl+T,Stop Stack Cine
+Shft+Ctrl+G,Slow Down Stack Cine
+Shft+Ctrl+H,Speed Up Stack Cine

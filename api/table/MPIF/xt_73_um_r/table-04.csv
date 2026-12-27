@@ -1,0 +1,12 @@
+col_1,col_2
+**Missing Fields and Identifiers**,**Descriptions of fields and identifiers missing from patient records**
+BAD SSN,Bad Social Security Number
+MISSING \#.02,Missing Sex identification
+MISSING \#.03,Missing Date of Birth
+MISSING \#.09,Missing Social Security number
+MISSING \#.301,Missing Service Connected
+MISSING \#1901,Missing Veteran (Y/N)?
+MISSING \#391,Missing Type of Patient
+MISSING 1 VAL,Patient records missing 1 value
+MISSING 2 VALS,Patient records missing 2 values
+MISSING 3 VALS,Patient records missing 3 values

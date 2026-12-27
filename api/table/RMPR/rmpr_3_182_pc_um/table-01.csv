@@ -1,0 +1,10 @@
+col_1,col_2
+Step,Action
+30,Enter a **Quantity** for the Item(s) being ordered (maximum 300 items).
+31,Enter a **Unit Cost**.
+32,"Select a **Unit of Issue** (i.e., “EA” for Each)."
+33,Enter identifying information at the **Remarks** prompt with a maximum of 30 characters in length. (These remarks display on **Screen 4** of the 2319.) This prompt is used to quickly identify an Item such as the style or size entered.
+34,"At the **Type of Transaction** prompt, you can select another transaction for another Item, or press \<**Enter**\> to bypass this prompt."
+35,Enter the **Estimated Shipping Charge** or press \<**Enter**\> to bypass this prompt.
+36,"Enter the **Percent Discount** or press \<**Enter**\> to bypass this prompt. (Estimated Cost and Actual Cost is calculated with the percent discount. This is automatically calculated according to the Vendor that is selected.) **Note:** If you use this prompt, it will change the Unit Cost automatically."
+37,Enter the **Bank Authorization Number** or press \<**Enter**\> to bypass this prompt. (Optional.)

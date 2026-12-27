@@ -1,0 +1,21 @@
+Date,Revised Pages,Patch Number,Description
+,34,,New Example: Ward Groups
+35,New Example: Supervisor’s Menu (IV),,
+38,New Example: Auto-Discontinue Set-Up (continued),,
+38-38b,New Example: Category File (IV),,
+40,New Example: Management Reports (IV),,
+41,New Example: Active Order Report by Ward/Drug (IV),,
+54,New Example: Recompile Stats File (IV),,
+55,New Example: Site Parameter (IV) (continued),,
+56a-d,CPRS Order checks: How they work,,
+56e-f,Error Messages,,
+57-70,Glossary,,
+71-72,Index,,
+,REDACTED,,
+02/10,"i-ii, 10- 11, 47-48",PSJ*5*214,Revised description of Patients on Specific Drug(s) option in Sections 3.4.3 and 4.4.5. REDACTED
+05/07,"1, 69-70",PSJ*5*120,Removed revised dates for Inpatient Medications manuals. Modified Glossary to revise definition of Stop Date/Time. REDACTED
+5/06,"25a-25b,",PSJ*5*154,"Added the INPATIENT WARD PARAMETER, PRIORITIES FOR"
+,27-28,,NOTIFICATION to section 3.8.3 description and example.
+,29-30 73-74,,"Added the PHARMACY SYSTEM PARAMETERS, PRIORITIES FOR PENDING NOTIFY, and PRIORITIES FOR ACTIVE"
+,,,NOTIFY to section 3.9.4 description and example.
+,,,REDACTED

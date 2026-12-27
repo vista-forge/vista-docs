@@ -1,0 +1,8 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION
+1,1,ID,O,,0091,Query Priority,“D” (deferred)
+2,10,CQ,O,,0126,Quantity Limited Request,
+2-1,1,NM,O,,,Quantity,“1”
+2-2,,CWE,O,,,Units,
+2-2-1,2,ST,O,,,Identifier,“LI”
+3,250,CNE,O,,0394,Response Modality,
+3-1,1,ST,O,,,Identifier,“T”

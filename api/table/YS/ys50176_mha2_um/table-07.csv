@@ -1,0 +1,10 @@
+col_1,col_2,col_3,col_4,col_5
+P4a-P10a and P12,"P4a through P10a=0 or 00, and P12>0","You report that the patient has had problems in the past 30 days, but none are recorded in the psychiatric symptom list P4 through P10. Please review P4 through P10, do you want to go back and change the code of any of the symptoms?",Yes/No,"Pop-up after P12 is entered. If ""Yes"", the cursor moves to P4. If ""No"", cursor moves to P13."
+,,,,
+P4a-P10a and P12,P4a through P10a>0 and P12=0,"You report that the patient has had no problems in the past 30 days, but problems are evident from the psychiatric symptom list P4 through P10, please probe about the number of days these symptoms bothered the client and recode P12.",OK,Pop-up after P12 is entered. Cursor does not move.
+,,,,
+P9a and P10a,P9a and/or P10a=1,You report that the client has said they have either suicidal ideation or have attempted suicide in the past 30 days. Probe further for a plan for the suicide and/or dates of the suicide attempt. Notify your supervisor of these responses.,OK,After P10a is entered. Cursor moves to P10b.
+,,,,
+"P12, P13, and P14",P12>0 and P13 and/or P14=0.,"You report that the patient had psychiatric problems in the past 30 days, (P12). Given these problems, we would expect that the patient would be at least slightly bothered or slightly in need of treatment for this recent problem, please recode P13 and/or P14.",OK,After P14 is entered. Cursor moves to P12.
+,,,,
+"P12, P13, and P14",P12=0 or 00 and P13 or P14>0.,"You report that the patient had no psychiatric problems in the past 30 days (P12). If they report being troubled or wanting treatment, it is fair to expect that they had some problem days. Go back to P12 and identify the number of days the symptoms have bothered the client.",OK,After P14 is entered. Cursor moves to P12.

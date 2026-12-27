@@ -1,0 +1,18 @@
+Shift+Ctrl+S,Reset Image to initial setting
+Shift+Ctrl+I,Zoom In
+Shift+Ctrl+O,Zoom Out
+Shift+Ctrl+W,Fit Image to Width
+Shift+Ctrl+A,Zoom Image to Actual Size
+Shift+Ctrl+Left arrow,Scroll Left
+Shift+Ctrl+Right arrow,Scroll Right
+Shift+Ctrl+Up arrow,Scroll Up
+Shift+Ctrl+Down arrow,Scroll Down
+Shift+Ctrl+HOME,Scroll to Top Left
+Shift+Ctrl+PgUp,Scroll to Top Right
+Shift+Ctrl+PgDown,Scroll to Bottom Right
+Shift+Ctrl+End,Scroll Bottom Left
+Shift+Ctrl+J,More Contrast
+Shift+Ctrl+K,Less Contrast
+Shift+Ctrl+N,More Brightness
+Shift+Ctrl+M,Less Brightness
+Shift+Ctrl+R,Rotate Right 90 degrees

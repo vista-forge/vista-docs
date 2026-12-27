@@ -1,0 +1,15 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7
+**Type**,,,,,,
+SL,Service branch \[Last\],(.325),Service number \[Last\] (.328),Service Discharge Type \[Last\] (.324),Service Entry Date \[Last\] (.326),Service Separation Date \[Last\] (.327)
+SNL,Service branch \[NTL\],(.3291),Service number \[NTL\] (.3294),Service Discharge Type \[NTL\] (.329),Service Entry Date \[NTL\] (.3292),Service Separation Date \[NTL\] (.3293)
+SNNL,Service branch \[NNTL\],(.3296),Service number \[NNTL\] (.3299),Service Discharge Type \[NNTL\] (.3295),Service Entry Date \[NNTL\] (.3297),Service Separation Date \[NNTL\] (.3298)
+POW,POW Status Indicated,(.525),POW Confinement Location (.526),Not used,POW from date (.527),POW to date (.528)
+COMB,Combat Service Indicated,(.5291),Combat Service Location (.5292),Not used,Combat from date (.5293),Combat to date (.5294)
+VIET,Vietnam Service Indicated,(.32101),Not used,Not used,Vietnam from date (.32104),Vietnam to date (.32105)
+LEBA,Lebanon Service Indicated,(.3221),Not used,Not used,Lebanon from date (.3222),Lebanon to date (.3223)
+GREN,Grenada Service Indicated,(.3224),Not used,Not used,Grenada from date (.3325),Grenada to date (.3226)
+PANA,Panama Service Indicated,(.3227),Not used,Not used,Panama from date (.3228),Panama to date (.3229)
+GULF,Persian Gulf Service,(.32201),Not used,Persian Gulf from date (.322011),Persian Gulf to date (.322012),Not used
+SOMA,Somalia Service Indicated,(.322016),Not used,Not used,Somalia from date (.322017),Somalia to date (.322018)
+YUGO,Yugoslavia Service Indicated,(.322019),Not used,Not used,Yugoslavia from date (.32202),Yugoslavia to date (.322021)
+PH,Current PH Indicator,(.531),Current Purple Heart Status (.532),Current Purple Heart Remarks (.533),Not used,Not used

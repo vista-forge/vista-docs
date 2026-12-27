@@ -1,0 +1,10 @@
+DIR(0) Read Type,Piece-1: First Character (Required),Subsequent Characters (Optional),Piece-2: Format,Piece-3: Executable M code (Optional)
+DATE,D,"A,O",Minimum date:-Maximum date:%DT,code
+END-OF-PAGE,E,A,--,--
+FREE TEXT,F,"A,O,U,r",Minimum length: Maximum length,code
+LIST OR RANGE,L,"A,O,C",Minimum:Maximum:Maximum decimals,code
+NUMERIC,N,"A,O",Minimum:Maximum:Maximum decimals,code
+POINTER,P,"A,O,r",Global Root or #:DIC(0),cod
+SET OF CODES,S,"A,O,X,B",Code: Stands for;Code: stands for;,code
+YES/NO,Y,"A,O",--,code
+DD,"#,#","A,O,r",--,code

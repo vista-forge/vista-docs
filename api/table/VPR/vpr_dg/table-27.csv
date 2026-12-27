@@ -1,0 +1,29 @@
+Elements,Attributes,Content
+category,value,**RA**
+clinician \[m\],code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,role,"**A**, **S**, or **C**"
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200) Service/Section
+content,,word-processing text
+encounter,value,VISIT (#9000010) ien
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+id,value,RAD NUC/MED PATIENT (#70) inverse exam date.time\_“-“\_case ien
+localTitle,value,RAD NUC/MED PROCEDURE (#71) Name
+loinc,value,LOINC code
+nationalTitle,code,**4695068**
+,name,**RADIOLOGY REPORT**
+nationalTitleSubject,code,**4693357**
+,name,**RADIOLOGY**
+nationalTitleType,code,**4696123**
+,name,**REPORT**
+referenceDateTime,value,VA FileMan **date.time**
+status,value,string

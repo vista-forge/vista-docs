@@ -1,0 +1,10 @@
+Additions/Change to the BLOOD PRODUCT File (#66) continued
+Field # and Name
+.27 POOLED PRODUCT determines whether a unit of that specific product can be accessed through the Edit pooled blood product [LRBLJM] option; used by the integrity check routine in the [LRBLII] option to determine which fields may have missing data
+".28 ASK BAG LOT # determines whether the BAG LOT # field (65,1.1) should be included in the edit template used by the [LRBLIDN] option when modifying units"
+.29 IS ISBT128 Required field. Indicates whether the component type is labeled as CODABAR or ISBT 128. Entry here is used by the MODIFY TO field to restrict modification of a component to only others of the same labeling type.
+1 DESCRIPTION (Subfile 66.09) .01 DESCRIPTION intended for use for display purposes in future
+2 SYNONYM (Subfile 66.021) .01 SYNONYM used for look-up access purposes only
+3 MODIFY TO (Subfile 66.03) .01 MODIFY TO determines which products can be accessed when modifying a unit in inventory using the [LRBLIDN] option. Is screened to only allow existing entries in the BLOOD PRODUCT File that have matching entries in the IS ISBT128 field.
+3 MODIFY TO (Subfile 66.03) .02 NOT ONLY ONE ALLOWED determines whether more than one product may be created when modifying a unit in inventory using the [LRBLIDN] option
+4 SUPPLIER (Subfile 66.01) .01 SUPPLIER name of supplier - determines characteristics based on subfields detailed below

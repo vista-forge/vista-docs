@@ -1,0 +1,9 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VISTA DESCRIPTION
+1,60,EI,R,,,Role Instance ID,4 Components Entity Identifier1 2 Not used Not used Not used
+2,2,ID,R,,0287,Action Code,This will always be CO (correct)
+3,80,CE,R,,,Role,6 Components Provider Type Code Not used This will always be VA8932.1 (PERSON CLASS file) Primary Encounter Provider Designation Not used This will always be VA01
+4,80,XCN,R,Y/2,,Role Person,14 Components Repetition 1 2 Sub-Components Pointer to entry in NEW PERSON file (#200) Facility Number Not used Not used Not used Not used Not used Not used This will always be VA200 (NEW PERSON file) Not used Not used Not used Not used Not used Not used Repetition 2 SSN Not used Not used Not used Not used Not used Not used This will always be SSA (Social Security Administration) Not used Not used Not used Not used Not used Not used
+5,26,TS,O,,,Role Begin Date/Time,Not used
+6,26,TS,O,,,Role End Date/Time,Not used
+7,80,CE,O,,,Role Duration,Not used
+8,80,CE,O,,,Role Action Reason,Not used

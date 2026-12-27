@@ -1,0 +1,11 @@
+Column,Search Format
+Date,Free-text entry ranging from a single digit to using the entirety of the format MM/DD/YYYY
+Day,Dropdown selection
+Start & End Time,Free-text entry ranging from a single digit to using the entirety of the format h:mm AM/PM
+Duration,Dropdown selection
+Modality (Virtual Only),Dropdown selection
+Provider Name,Dropdown selection
+Clinic Name,Dropdown selection
+Facility (In Person Only),Dropdown selection
+VISN,Dropdown selection
+CONS.,Dropdown selection

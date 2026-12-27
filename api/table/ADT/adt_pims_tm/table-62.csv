@@ -1,0 +1,15 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,ITEM#,Element Name,VistA Data Element
+1,4,SI,R,,,896,Set ID - AIG,Segment Sequence Number.
+2,3,ID,C,,206,763,Segment Action Code,A—Add D—Delete U—Update
+3,250,CE,C,,,897,Resource ID,Provider Name.
+4,250,CE,R,,,898,Resource Type,Provider.
+5,250,CE,O,Y,,899,Resource Group,Not used.
+6,5,NM,O,,,900,Resource Quantity,Not used.
+7,250,CE,O,,,901,Resource Quantity Units,Not used.
+8,26,TS,C,,,1202,Start Date/Time,Not used.
+9,20,NM,C,,,891,Start Date/Time Offset,Not used.
+10,250,CE,C,,,892,Start Date/Time Offset Units,Not used.
+11,20,NM,O,,,893,Duration,Not used.
+12,250,CE,O,,,894,Duration Units,Not used.
+13,10,IS,C,,279,895,Allow Substitution Code,Not used.
+14,250,CE,C,,278,889,Filler Status Code,Not used.

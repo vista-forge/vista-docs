@@ -1,0 +1,30 @@
+SDA Data Type Class,Source File,Entity
+ATCCode,VA Drug Class (#50.605),VPR DRUG CLASS
+CareProvider,New Person (#200),VPR PROVIDER
+CareProviderType,Person Class (#8932.1),VPR PERSON CLASS
+CareProviderType,Facility Treating Specialty (#45.7),VPR SPECIALTY
+Country,Country Code (#779.004),VPR COUNTRY
+Diagnosis,ICD Diagnosis (#80),VPR ICD
+DocumentCompletionStatus,TIU Status (#8925.6),VPR DOCUMENT STATUS
+DrugProduct,Drug (#50),VPR DRUG PRODUCT
+EthnicGroup,Ethnicity (#10.2),VPR ETHNICITY
+Generic,VA Generic (#50.6),VPR DRUG GENERIC
+HealthCareFacility,Hospital Location (#44),VPR LOCATION
+LabTestItem,Lab Test (#60),VPR LAB TEST
+Language,Language (#.85),VPR LANGUAGE
+MaritalStatus,Master Marital Status (#11.99),VPR MARITAL STATUS
+Observation,GMRV Vital Type (#120.51),VPR VITAL TYPE
+ObservationMethod,GMRV Vital Qualifier (#120.51),VPR VITAL QUALIFIER
+ObservationValueCode,Lab LOINC (#95.3),VPR LOINC
+OrderCategory,Display Group (#100.98),VPR DISPLAY GROUP
+Order,Orderable Item (#101.43),VPR ORDERABLE ITEM
+Organization,Institution (#4),VPR FACILITY
+Priority,Order Urgency (#101.42),VPR ORDER URGENCY
+Procedure,CPT (#81),VPR CPT
+Race,Race Master (#10.99),VPR RACE
+Reaction,Sign/Symptoms (#120.83),VPR ALLERGY SIGN/SYMPTOM
+Religion,Religion (#13),VPR RELIGION
+Route,Medication Routes (#51.2),VPR MED ROUTE
+State,State (#5),VPR STATE
+UoM,UCUM Codes (#757.5),VPR UNITS
+User,New Person (#200),VPR USER

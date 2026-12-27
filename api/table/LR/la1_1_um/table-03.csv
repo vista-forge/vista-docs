@@ -1,0 +1,17 @@
+Term,Definition
+DBIA,Database Integration Agreement (see Integration Agreements [IA]).
+DECENTRALIZED HOSPITAL COMPUTER PROGRAM (DHCP),See VISTA.
+DEFAULT,"A computer-provided response to a question or prompt. The default might be a value pre-existing in a file. Often, you can change a default."
+DEPARTMENT OF VETERANS AFFAIRS,The Department of Veterans Affairs (formerly known as the Veterans Administration.)
+DEVICE,"Peripheral connected to the host computer, such as a printer, terminal, disk drive, modem, and other types of hardware and equipment associated with a computer. The host files of underlying operating systems may be treated like devices in that they may be written to (e.g., for spooling)."
+DEVICE PROMPT,A Kernel prompt at which you identify where to send your output.
+DHCP,"Decentralized Hospital Computer Program (now known as Veterans Health Information Systems and Technology Architecture [VistA]). VistA software, developed by VA, is used to support clinical and administrative functions at VA Medical Centers nationwide. It is written in M and, via the Kernel, runs on all major M implementations regardless of vendor. VistA is composed of packages that undergo a verification process to ensure conformity with namespacing and other VistA standards and conventions."
+DICTIONARY,Database of specifications of data and information processing resources. VA FileMan’s database of data dictionaries is stored in the FILE of files (#1).
+DIRECT MODE UTILITY,"A developer call that is made when working in direct programmer mode. A direct mode utility is entered at the MUMPS prompt (e.g.,>D ^XUP). Calls that are documented as direct mode utilities cannot be used in application software code."
+DOMAIN,A site for sending and receiving mail.
+DOUBLE QUOTES (““),"Symbol used in front of a Common option’s menu text or synonym to select it from the Common menu. For example, the five-character string “TBOX” selects the User’s Toolbox Common option."
+EDIT WINDOW,"In ScreenMan, the area in which you enter or edit data. It is highlighted with either reverse video or an underline. In Screen Editor, the area in which you enter and edit text; the area between the status bar and the ruler."
+ENTRY,A record in a file. “Entry” and “record” are used interchangeably.
+ERROR TRAP,"A mechanism to capture system errors and record facts about the computing context such as the local symbol table, last global reference, and routine in use. Operating systems provide tools such as the %ER utility. The Kernel provides a generic error trapping mechanism with use of the ^%ZTER global and ^XTER* routines. Errors can be trapped and, when possible, the user is returned to the menu system."
+EXTENDED POINTERS,A means to reference fields in files other than your current file.
+FACILITY,Geographic location at which VA business is performed.

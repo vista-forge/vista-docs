@@ -1,0 +1,26 @@
+Date,Revision,Description,Author
+08/2022,3.6,Updated IB*2*713 Update to IV Site Parameters screen,MCCF EDI TAS eInsurance
+05/2022,3.5,"Updated IB*2*702 Update to Request Electronic Insurance Inquiry Update to IV Site Parameters screen Update to eIV Reports screen, Update to eIV Response Report screen Update to eIV Ambiguous Policy Report Update to eIV Inactive Policy Report",MCCF EDI TAS eInsurance
+12/2021,3.4,Updated IB*2*687 Update to Site Parameters Update to eIV Statistical Report Update to Payer Edit Update to Link Insurance Company to Payers using Insurance Company Editor Removed eIV Payer Link Report which is now in the IB User Manual,MCCF EDI TAS eInsurance
+04/2021,3.3,"Updated IB*2*668 IIU: Remove all old SSVI files routines and components New Source of Information Updated section 11 Update to PAL template v1.8, July 2016",MCCF EDI TAS eInsurance
+11/2020,3.2,Updated IB*2*664 Updated User Edit Report,MCCF EDI TAS eInsurance
+04/2020,3.1,Updated IB*2*659 Updated section 2 Site Parameters to bring it up to date and add the new functionality from IB*2*659,REDACTED
+12/2019,3.0,Updated IB*2*652,REDACTED
+10/2019,2.9,Updated IB*2*631,REDACTED
+01/2019,2.8,Updated IB*2*621,REDACTED
+06/2018,2.7,Updated IB*2*595,REDACTED
+03/2018,2.6,Updated IB*2*601,REDACTED
+06/2017,2.5,Updated IB*2*582,REDACTED
+08/2016,2.4,Updated IB*2*549,FY15 eInsurance Development Team
+02/2016,2.3,"Updated IB*2*525, IB*528",Harris Team
+1/2/2015,2.2,Updated IB*2*521 (Payer Link Report),FirstView Team
+5/22/2014,2.1,Updated IB*2*111,FirstView Team
+1/29/2014,2.0,Updated IB*2*497,FirstView Team
+12/20/2011,1.7,Tech Writer Review,REDACTED
+11/17/2011,1.6,Updated IB*2*467,REDACTED
+8/02/2011,1.5,Updated IB*2*438,REDACTED
+9/24/2010,1.4,Updated IB*2*416,REDACTED
+7/28/2005,1.2,Updated IB*2*300,REDACTED
+5/06/2005,1.3,Updated IB*2*316,REDACTED
+2/08/2005,1.1,Updated IB*2*271,REDACTED
+9/18/2003,1.0,IB*2*184,REDACTED

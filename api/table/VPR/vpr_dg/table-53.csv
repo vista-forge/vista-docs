@@ -1,0 +1,23 @@
+Elements,Attributes
+displayName,
+facilityCode,
+facilityName,
+high,
+kind,
+localId,
+locationName,
+locationUid,
+low,
+metricResult,
+metricUnits,
+observed,
+qualifiers **\***,name
+,vuid
+removed,
+result,
+resulted,
+summary,
+typeCode,
+typeName,
+uid,
+units,

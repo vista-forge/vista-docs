@@ -1,0 +1,35 @@
+col_1,col_2
+Architecture,"The design of the components of a computer, network, or software system."
+Archive,The long-term storage of data or images.
+Audit trail,Record of activity on a particular file or computer.
+BHIE,Bidirectional Health Information Exchange
+DoD,Department of Defense
+DICOM,"Digital Imaging and Communications in Medicine. A medical imaging standard, DICOM is standard for Radiology equipment and is being adopted by the other members of the medical imaging community."
+File,All the data that describes a document or image.
+File protection,Techniques for preventing files from being erased.
+File server,A machine where shared software and data files are stored.
+Frame grabber,A device that translates a frame from a video image into a still digitized image.
+High resolution,An image or a display that has more pixels per inch than a conventional display.
+HDIG,Hybrid DICOM Image Gateway: An image gateway that combines the legacy DICOM Gateway and the new VISA Gateway. It implements DICOM services.
+Image,"The computerized representation of a picture, or graphic."
+Image abstract,"A “thumbnail” version of an image, which requires less computer processing resources to display than the actual image."
+Image group,A group of images associated with a medical examination.
+Image processing,"The translation of an image into a digital computer language so that it may be manipulated in size, color, clarity, or to enhance portions of it."
+Image resolution,The fineness or coarseness of an image.
+Imaging system,Collection of units that work together to capture and recreate images.
+JCAHO,Joint Commission on Accreditation of Health Organizations
+Jukebox,A device that holds multiple optical discs and can swap them in and out of the drive as needed.
+Login (Logon),Procedure for gaining access to the system or program.
+Multimedia,"Combining more than one medium for the dissemination of information (e.g., text, graphics, full video motion, audio)."
+MUMPS,Massachusetts General Hospital Utility Multi-Programming System
+NCAT,Neurocognitive Assessment Tool
+Off-line,Something that is not available for access on the system.
+On-line,Something that is available for access on the system.
+Resolution,Measure of output quality (dpidots per inch) or halftone quality (lpilines per inch).
+Retrieval,"The ability to search for, select, and display an image or other data from storage."
+RGB,"Red, Green, Blue. The colors used in varying combinations and intensities on monitors, TV screens, and other color displays."
+RPC,Remote Procedure Call
+Server,A computer that is dedicated to a task (generally data storage).
+Storage media,The physical device onto which data is recorded.
+User preferences,The preferences that each user sets in the User Preferences window that control the circumstances and ways in which the Imaging package displays images.
+VistA,<u>V</u>eterans Health <u>I</u>nformation <u>S</u>ystem <u>T</u>echnology <u>A</u>rchitecture. VistA replaces DHCP.

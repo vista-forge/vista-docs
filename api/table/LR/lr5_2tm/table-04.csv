@@ -1,0 +1,17 @@
+col_1,What equipment is required with Howdy?
+,Using the Howdy Main Menu Dedicated PC with an attached scanner Optional keyboard for patient check-in Shared barcode label printer Shared PC with scanner for phlebotomy staff Using the Howdy PPOC Main Menu Dedicated PC with an attached scanner Optional keyboard for patient check-in Barcode label printer per phlebotomy station Display (Bingo) board
+,
+,"With Howdy, what type of scanners do I use?"
+,"It does not matter, as long as the scanner is a magnetic or a bar code scanner; either will work with the patient's VIC."
+,
+,Does Howdy require someone to man the station at the receiving desk?
+,"No, as long as there is someone available to address issues. It is better not to have someone at the receiving desk; patients want the personnel to scan for them. Without someone at the receiving desk, the patient will read signage and automatically scan the VIC without assistance."
+,
+,Why have signage?
+,"Signage is an important piece for Howdy--to be most efficient. Using Howdy, the check-in process does not require the assistance of a staff member for over 80% of the patients; the patient does need instruction on what to do. Once patients are familiar with this process, they like to assist new patients."
+,
+,What is the advantage of having a keyboard available with a dedicated Howdy PC?
+,"When a patient cannot use the VIC, (do not have it or it is damaged), the patient can type the SSN on the keyboard, which serves the same purpose as scanning the VIC. This eliminates the need for a staff member to assist and saves time."
+,
+,Does the Bingo Board have to be a wall-mounted screen?
+,"No, you can use a computer screen, as long as it is visible to the phlebotomy staff. Note: The bingo board process was validated using a printer to verify functionality. Using a display monitor for the bingo board functionality was not tested, but may be included in a future release."

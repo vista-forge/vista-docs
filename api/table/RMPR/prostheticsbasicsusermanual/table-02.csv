@@ -1,0 +1,12 @@
+Menu Option,Synonym,Option Name,Description
+Purchasing,PU,RMPR PURCHAS-ING MENU,"Purchasing menu, sub-menu of Prosthetic Clerk/Official master menus."
+Display/Print,DD,RMPR DISPLAY/PRINT,Display/Print menu for Prosthetic Clerks and Officials. This is a sub-menu of Prosthetic Clerks and Official’s master menus.
+Utilities,UT,RMPR UTILITIES,This is the Prosthetic’s Utility Menu.
+AMIS,AM,RMPR MGMT REPORTS,AMIS data is generated from this menu option.
+Suspense,SU,RMPR SUSPENSE MENU,This is the menu for Suspense Options.
+Correspondence,CO,RMPR CORR MAIN,This is the main menu for Correspondence.
+Scheduled Meetings & Home/Liaison Visits,SC,RMPR SCHED-H/L VISITS,This is the main menu for Scheduled Meetings and Home Liaison Visits.
+Eligibility Inquiry,EL,RMPR ELG INQ,This option is an eligibility inquiry into the MAS PATIENT file (#2).
+PSC/ Entitlement Records,ET,RMPR ENTITLE-MENT/PSC,This is the menu for Prosthetic Service Card and Entitlement Records.
+Home Oxygen Main Menu,HO,RMPO-MENU-MAIN,"This menu helps you manage your home oxygen program. It tracks costs of services, helps you manage billings, and alerts you when it is time to send letters to patients (e.g., prescription expiration)."
+NPPD Tools,ND,RMPR NPPD TOOLS,This option contains all tools associated with the National Prosthetic Patient Database.

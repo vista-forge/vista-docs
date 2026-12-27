@@ -1,0 +1,7 @@
+ROOT,NAME SPACE,SUB SCRIPT,Cnt,SUB SCRIPT_1,SUB SCRIPT_2,col_7,VALUE
+"^TMP($JOB,BASE,",OUT,THERAPY,1,DRUGS,1,=,PharmacyOrderNumber ^ Drug IEN ^ Drug Name ^ CPRS Order Number ^ Package
+,,,1,DRUGS,2,=,PharmacyOrderNumber ^ Drug IEN ^ Drug Name ^ CPRS Order Number ^ Package
+,,,1,DRUGS,(N+1),=,PharmacyOrderNumber ^ Drug IEN ^ Drug Name ^ CPRS Order Number ^ Package
+,,,1,1,ALLOW,=,DUPLICATE ALLOWANCE
+,,,1,1,CLASS,=,CLASS
+,,,1,1,SHORT,=,SHORT TEXT

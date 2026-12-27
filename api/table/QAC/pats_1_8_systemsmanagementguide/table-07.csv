@@ -1,0 +1,10 @@
+**Property Name**,**Example**
+db.driver,thin
+db.port,%ORACLE_PORT%
+db.sid,an_SID
+db.server,vhaishxxxx.vha.med.REDACTED
+db.user,patshost
+db.password,%password%
+db.protocol,tcp
+db.maxlimit,15
+db.stmtcachesize,10

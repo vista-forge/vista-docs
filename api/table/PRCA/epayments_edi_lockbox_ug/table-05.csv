@@ -1,0 +1,79 @@
+Term,Definitions
+835,HIPAA standard terminology for an electronic health care claim payment or remittance advice.
+ACH,Automatic Clearing House
+AR,Accounts Receivable: The financial computer system used by the Department of Veterans Affairs Medical Centers.
+AITC,"Austin Information Technology Center (AITC) located in Austin, Texas; responsible for maintaining the hardware that supports the Lockbox system, including FSC servers, the Mailman routing system, and EPHRA database."
+AM,Account Management
+APAR List,"Auto-Post Awaiting Resolution list of EEOBs that were processed by the auto posting nightly job, but the system was unable to create and process a receipt."
+Austin Information Technology Center,"Repository for databases located in Austin, Texas. (formerly Austin Automation Center)"
+Auto-Decrease,"VistA runs a nightly job to automatically make a decrease adjustment to a third-party medical, pharmacy or Tricare claims with payments that meet auto-decrease criteria. The automatic decrease is made with a contractual decrease adjustment amount that brings the claim balance to zero."
+Auto-Post,VistA runs a nightly job to automatically post third party medical claims by creating and processing receipts for EEOBs that meet auto-posting criteria.
+BC,Billed Charges
+CARC,Claim Adjustment Reason Code
+CBO,Chief Business Office
+CHAMPVA,Civilian Health and Medical Program of the Department of Veterans Affairs
+CR,Credit Receipt
+CR Document,Credit document; credits funds to site via FMS.
+CSA,Claim Status Awaiting Resolution
+Data Dictionary,"The structure of a file, table, or any group of related information as defined for and by VA FileMan."
+ECME,Electronic Claims Management Engine
+EDI,Electronic Data Interchange
+EEOB,Electronic Explanation Of Benefits
+EFT,Electronic Funds Transfer: the electronic form of what is currently sent as a paper check.
+Electronic Remittance Advice,An electronic record transmitted to the sites with EEOB detail information included. An Electronic Remittance Advice can consist of one or more EEOBs from one payer.
+EOB,Explanation Of Benefits
+EPHRA,EEOB and Payment Healthcare Resolution Application; Web-based archival repository and research tool; allows user to search for missing EEOBs that are not received due to incorrect routing information; allows Austin FSC 224-unit staff to route unrouteable EEOB data.
+ERA,Electronic Remittance Advice; the equivalent to a stack of paper Explanation of Benefits (EOB) statements for many patients from one payer.
+EXC,EDI Lockbox 3rd Party Exceptions
+Explanation Of Benefits,"A document from a payer that details the amount of payment on a claim and if not paid in full, the reasons for it."
+Financial Management System,The financial computer system used by the Department of Veterans Affairs.
+FMS,Financial Management System. FMS interacts with VistA to manage VHA financial data.
+FSC,"Financial Services Center; located in Austin, Texas; FSC runs GENTRAN translator software on FSC servers; FSC servers parse incoming EFT and ERA data and routes data to the appropriate VistA AR system based on Provider Tax ID information within each transaction."
+GENTRAN,Software used to translate incoming 835 data into VistA readable flat file data; software is loaded onto FSC server.
+GLDB,General Ledger Detail Balance
+HIPAA,Health Insurance Portability and Accountability Act of 1996
+IB,Integrated Billing Package
+ICN,"Internal control number. This number is sent by the payer, and is unique to each payer; it identifies the claim in the payer’s system. It is given by AR to the payer customer service representative to help locate the information in the payer’s system."
+IEN,VA Internal Entry Number.
+Implementation Manager,The person or group whose function is to field questions and solve problems for the sites that are data or process related to transmissions from EDI Lockbox.
+Insurance Company ID,"ID associating each transaction with the payer; typically, the payer’s tax ID number and is not related to any other Payer ID stored in VistA for other purposes."
+Integration Agreement,Programming agreements made between two VistA packages enabling the sharing / management of data and or functions.
+List Manager Screen,"A graphical user interface program used by VistA to present data to the users. From the List Manager Screen, the user can select options programmed and set up for the data displayed."
+Mail Group,A VA MailMan structure that defines a subset of VA MailMan users. A Mail Group is used to communicate with a group of users. The Mail Group user subset can easily be modified without having to change software logic.
+MailMan Message,The messaging system used to communicate between the users of the VistA software. MailMan messages will be used to process automatic payments and to communicate between the Accounts Receivable software and the users.
+Matched,"An ERA that has been associated with an EFT, a paper check, or a zero-dollar payment."
+MCCF,Medical Care Collection Fund
+MLB,This mail group receives all transmission messages relating to EDI Lockbox. These messages contain the detailed transmission data.
+NACHA,National Automated Clearinghouse Association
+NAIC,National Association of Insurance Commissioners
+Not matched,"An ERA that has not yet been associated with an EFT, a paper check, or a zero-dollar payment; user will always select unmatched when searching for an ERA that should match the paper check received."
+NPI,National Provider Identifier
+Option,"A unique method defined in the Option file (^DIC(19,). Options are usually defined as part of a user driven menu system but may be invoked as extensions of other options or VA MailMan messages."
+PD,Product Development
+PHI,Protected Health Information
+PLB,Provider Level Adjustments
+PNC,Pittsburgh National Corporation and Provident National Corporation
+POC,Point of Contact. The ePay network includes an ePay POC per VISN.
+Posted ERA,Indicates the AR processing is complete.
+RARC,Remittance Advice Remark Code
+Related SRS Module,"The numeric and title of the functionality requested in the SRS, which the SDD is implementing."
+Routines,A unique identifiable containment of software pertinent to a computer system function. The routines contain the programming logic to implement the functionality for the EDI Lockbox Project.
+RSC,Revenue Source Code
+Scratchpad,"VistA screen containing ERA \#, name and ID of payer, amount paid, and the trace number. The scratchpad also contains list manager options that conveniently store frequently used AR / ePay options in one centralized location."
+Security Key,"A unique entry in the Security Key file (^DIC(19.1,) that may prevent access to a specific Option by including the key as part of the options’ entry in the Option file (^DIC(19,). Only users entered in the Holder field of the Security Key file may access the option."
+Sequence Number,A sequential number assigned in VistA to each incoming ERA.
+Software Requirements Specifications,Document that outlines the functionality requirements for a project.
+SSN,Social Security Number
+TIN,Tax ID Number
+TPJI,Third Party Joint Inquiry
+TR Document,Transfer document; transfers funds to appropriate revenue source code.
+Trace Number,A number assigned by the insurance company to identify which EFT payment is associated with what ERA; used to re-associate electronic remittance payment with data.
+Transaction and code sets,"Standard for Electronic transactions set forth by HIPAA. Compliance is mandatory for payers, providers, clearinghouses, or anyone who receives or submits electronic health information."
+Unposted ERA,"Indicates the AR processing is not complete; an unposted ERA needs to be processed, closed, and posted, just like a paper EOB that must be verified and / or adjusted before closing."
+VA,Department of Veterans Affairs
+VAMC,Veterans Affairs Medical Center
+VHA,Veterans Health Administration
+VISN,Veterans Integrated Service Network
+VistA,Veterans Health Information System and Technology Architecture
+VistaU,Vista University has online training and documentation for several Training Initiatives including ePayments.
+WL,"Work List: A listing of all ERA information sent from payers. It can be viewed by posted or unposted ERA’s, specific payers, and matched or not matched ERA’s."

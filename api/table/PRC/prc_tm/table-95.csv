@@ -1,0 +1,48 @@
+Menu Text,Option Name
+Purchase Card Menu …,PRCH PURCHASE CARD MENU
+Purchase Card Reports Menu …,PRCH P/C REPORTS MENU
+BOC Report for OA&MM/Fiscal,PRCHOUT BOC REPORT
+Delinquent PC Listing - Buyer,PRCH P/C REP71
+Disputed Purchase Card Orders - Buyer,PRCH P/C REP91
+Final Charge YES - Reconciled Orders - Buyer,PRCH FINAL - BUYER
+History of Purchase Card Transactions - Buyer,PRCH P/C REP101
+Incomplete Purchase card Orders - Buyer,PRCH INCOMPLETE PC ORDERS-BUY
+Reconciled Purchase Card Transactions - Buyer,PRCH P/C REP12
+Unreconciled Austin Payments - Buyer,PRCH P/C ORACLE - BUY
+Unreconciled Purchase Card Transactions - Buyer,PRCH P/C REP13
+Approving Official Menu …,PRCH APPROVE
+Approve Reconciliation,PRCH P.C.O. APPROVE RECONCILE
+Card Holder Daily Charge Statement,PRCH CARD HOLDER DAILY CHARGES
+Delinquent PC Listing - Official,PRCH P/C REP72
+Disputed Purchase Card Orders - Official,PRCH P/C REP9
+History of Purchase Card Transactions - Official,PRCH P/C REP102
+Incomplete Purchase Card Orders - Official,PRCH INCOMPLETE PC ORDERS-OFF
+Official Charges Audit,PRCH APPROVING OFFICIAL AUDIT
+Purchase Card Orders Ready for Approval,PRCH P/C REP4
+Reconciled Purchase Card Transactions - Official,PRCH P/C REP121
+Unreconciled Austin Payments - Official,PRCH P/C ORACLE - APP
+Unreconciled Purchase Card Transactions - Official,PRCH P/C REP131
+Process Purchase Card Menu …,PRCH PROCESS PC
+New Simplified Purchase Card Order,PRCH ENTER SIMPLIFIED ORDER
+Edit Simplified Purchase Card Order,PRCH EDIT SIMPLIFIED ORDER
+New Detailed Purchase Card Order,PRCH ENTER DETAILED ORDER
+Edit Detailed Purchase Card Order,PRCH EDIT DETAILED ORDER
+Amendment To Purchase Card Order,PRCH AMENDMENT TO P/C ORDER
+Adjustment Voucher To Purchase Card Order,PRCH ADUST VOUCH TO P/C ORDER
+Receive Purchase Card Order,PRCH REC PURCHASE CARD ORDER
+Item Display,PRCH DISPLAY ITEM
+Vendor Display,PRCH DISPLAY VENDOR
+Create P/C Order From Repetitive Item List,PRCH CREATE PURCHASE CARD
+Convert P/C Order To 2237 Request,PRCH CONVERT P/C ORDER TO 2237
+Convert P/C Order to a Delivery Order,PRCH CONV P/C ORDER TO A DEL
+Cancel An Incomplete PC Order,PRCH CANCEL PC ORDER
+Purchase Card Display/Print Menu …,PRCH PC DISPLAY/PRINT
+Inquire-Purchase Card Information,PRCH INQUIRE PURCHASE CARD
+Purchase Card Transaction Status,PRCH P/C REP1
+Item History,PRCSPITEMH
+Reprint Purchase Card Order,PRCH REPRINT PC ORDER
+Reconciliation Menu …,PRCH RECONCILE MENU
+Reconciliation,PRCH P.C.O. RECONCILIATION
+Edit/Remove Reconciliation,PRCH P.C.O. ED/REMO RECONCILE
+ET-FMS Document Display,PRCH ET-FMS DOCUMENT DISPLAY
+Daily Purchase Card Charges Statement,PRCH DAILY PC CHARGE STATEMENT

@@ -1,0 +1,15 @@
+Type,Status,User,Actions,Limitations
+"Class, Document Class",A,Any,"Edit Status, Owner Add new items to Class (Class or Document Class), or to Document Class (Titles).",Nat’l Standards can’t be edited. Must own the items.
+,I,Any,Edit Basics and Upload Fields.,
+,I,Owner,Delete as entry from file.,Entry can’t be In Use.
+Title,"A, T",Any,Edit Status and the Owner.,
+,I,Any,Add items (components). Edit Basics and Boilerplate Text .,Only owners can add non-Shared Components. Item can’t already have a parent.
+,I,Owner,Delete file entry.,If not In Use.
+Component,"A,T",Any,Edit the Owner.,
+,I,Any,Add new items (components). Edit or delete its items. Edit Basics and Boilerplate Text.,Users must own items.
+,I,Owner,Delete entry from file.,If not In Use.
+Shared Component,N/A,Any,Add entry as an item to a Title or Component,
+,,Owner,Edit Basics and Boilerplate Text,All parents must be inactive.
+Object,,Any,Embed Object in Boilerplate Text.,
+,I,Any,Edit Owner.,Component or Title must be Inactive.
+,I,Owner,Edit Object Basics and Technical Fields.,Only programmers can edit Technical Fields.

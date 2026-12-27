@@ -1,0 +1,15 @@
+SRS#,Functionality,Description
+I36,"Inventory-Receipt, Shipment and Discard of Units",Prevents entry of future disposition dates.
+I37,"Inventory-Receipt, Shipment and Discard of Units",Provides ability to edit verified information relating to the receipt (log-in) for a specific unit ID. (Requires a higher level of security access).
+I38,"Inventory-Receipt, Shipment and Discard of Units",Provides ability to edit verified information relating to the disposition of a specific unit ID. (Requires a higher level of security access).
+I39,"Inventory-Receipt, Shipment and Discard of Units",Provides ability to edit verified information relating to the contents of a pooled product for a specific unit ID. (Requires a higher level of security access).
+I40,Inventory - Confirmation testing of units,"For units received from an outside facility or created through modification of other units, places unit in the queue for inclusion on the Inventory ABO/Rh testing worklist report if the blood component has a “YES” in the BLOOD PRODUCT file (#66), Contains Red Cells field (#.19)."
+I41,Inventory - Confirmation testing of units,Compares confirmatory (recheck) test results to unit log-in information and displays warning message if results do not agree.
+I42,Inventory - Confirmation testing of units,Limits access to those units assigned to the same division as the user if data entry is done by unit (not if done by batch).
+I43,Inventory - Confirmation testing of units,Provides testing worksheet that includes unit #s of units to be tested for use in manually recording actual test results.
+I44,Inventory - Modification of Units,Creates a new entry in the BLOOD INVENTORY file (#65) for each new blood component created and assigns a final disposition to the original unit being modified.
+I45,Inventory - Modification of Units,Attaches appropriate pieces of data to the new unit created when a unit is modified. See Appendix F for a listing by data element.
+I46,Inventory - Modification of Units,"Determines whether the ABO/Rh confirmatory testing information should be attached to the new unit created based on the entry in the BLOOD PRODUCT file (#66), Retype After Preparation field (#.18) for the component."
+I47,Inventory - Modification of Units,"Places unit in queue for inclusion on the Inventory ABO/Rh testing worklist if the component created has a “YES” in the BLOOD PRODUCT file (#66), Retype After Preparation field (#.18)."
+I48,Inventory - Modification of Units,Assigns ABO of pool based on the ABO of the first unit in the pool.
+I49,Inventory - Modification of Units,"Assigns Rh of pool such that regardless of the order in which the units are pooled, the pool will be deemed Rh positive if any of the units in the pool were Rh positive."

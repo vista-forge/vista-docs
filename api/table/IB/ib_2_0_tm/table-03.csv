@@ -1,0 +1,1579 @@
+Routine,Description
+DGCRAMS,Bridge routine to IBCAMS routine that determines Accounts Receivable AMIS category for insurance bills.
+DGCRNS,Utility routine to determine if patient has active insurance and to do standard displays.
+DGCRP3,Bridge routine to IBCF13 routine that is the call for Accounts Receivable to print bills.
+"IB20428P, IB20P*, IB20R244, IB2P167C",IB Individual Patch POST-INIT Routines
+"IB20E253, IB20E295, IB20E362, IB20E379, IB20E410, IB20E425, IB20E441",IB Individual Patch Environment Check Routines
+IB20IN,IB version 2.0 initialization routine
+IB20PRE,IB version 2.0 pre-initialization routine
+IB20PT*,IB version 2.0 post initialization routines
+IB3PSOU,Outpatient Pharmacy Administrative Fee Change Update
+IBACC*,ACC (Automated Community Care) Encounters
+IBACCROWFT,ACC (Automated Community Care) Claims - Roll Up Utilities
+IBACCRPT,"RPC FOR IENS, ENCOUNTER DATA, and WRITEBACK FOR TAS ACC CLAIMS RECONCILIATION REPORT"
+IBACCWL,ACC (Automated Community Care) Encounters - COMMON LIST TEMPLATE API
+IBACCWL1,ACC (Automated Community Care) Encounters - COMMON LIST TEMPLATE API (Cont)
+IBACCWLAI,ACC (Automated Community Care) Encounters - Action Items Expand and Previous Activity
+IBACCWLAIBILL,ACC (Automated Community Care) Claims - Action Items related to actions on a Bill
+IBACCWLAIBILL1,ACC (Automated Community Care) Claims - Action Items related to actions on a Bill (cont.)
+IBACCWLAIREAS,ACC (Automated Community Care) Encounters - Action Item Reassignment
+IBACCWLAIVIEW,ACC (Automated Community Care) Encounters - Action Items related to Viewing Bill or Encounter data
+IBACCWLBILLVE,ACC (Automated Community Care) Claims - BILLING VIEW ENCOUNTER
+IBACCWLBILLVE1,ACC (Automated Community Care) Claims - BILLING VIEW ENCOUNTER (cont'd)
+IBACCWLBILLVE1A,ACC (Automated Community Care) Claims - BILLING VIEW ENCOUNTER (cont'd)
+IBACCWLBILLVE2,ACC (Automated Community Care) Claims - BILLING VIEW ENCOUNTER (cont'd)
+IBACCWLBILLVE3,ACC (Automated Community Care) Claims - BILLING VIEW ENCOUNTER (cont'd)
+IBACCWLEE,ACC (Automated Community Care) Encounters -Action Item Expand Encounter
+IBACCWLEE1,ACC (Automated Community Care) Encounters - Action Item Expand Encounter Display Formats
+IBACCWLEE2,ACC (Automated Community Care) Encounters - Action Item Expand Encounter Display (Cont.)
+IBACCWLEE3,ACC (Automated Community Care) Encounters - Action Item Expand Encounter Display (Cont.)
+IBACCWLEE4,ACC (Automated Community Care) Encounters - Action Item Expand Encounter Display Formats
+IBACCWLEEUTIL,ACC (Automated Community Care) Encounters - Action Item Expand Encounter - Utilities
+IBACCWLPREV,ACC (Automated Community Care) Encounters - Action Item Previous Activity
+IBACCWLPURGE,ACC (Automated Community Care) Claims - Purge
+IBACCWLRURREV,ACC (Automated Community Care) Claims - ADDITIONAL REVIEW SCREEN FOR RUR
+IBACCWLRURREV1,ACC (Automated Community Care) Claims - ADDITIONAL REVIEW SCREEN FOR RUR (cont'd)
+IBACCWLRURREV1A,ACC (Automated Community Care) Claims - ADDITIONAL REVIEW SCREEN FOR RUR (cont'd)
+IBACCWLRURREV2,ACC (Automated Community Care) Claims - ADDITIONAL REVIEW SCREEN FOR RUR (cont'd)
+IBACCWLRURREV3,ACC (Automated Community Care) Claims - ADDITIONAL REVIEW SCREEN FOR RUR (cont'd)
+IBACCWLSEC,ACC (Automated Community Care) Encounters - User Group Security
+IBACCWLSORT,ACC (Automated Community Care) Encounters Sort Prompts
+IBACCWLSORT1,ACC (Automated Community Care) Encounters Sort Global Sets
+IBACCWLSPKUP,ACC (Automated Community Care) Encounters - Special Lookup Prompt for ACC DIVISION ROLLUP
+IBACCWLUTIL,ACC (Automated Community Care) Encounters utility APIs
+IBACCWLUTIL1,ACC (Automated Community Care) Encounters utility APIs (Cont.)
+IBACCWLUTIL2,ACC (Automated Community Care) Encounters utility APIs (Cont.)
+IBACCWLUTIL3,ACC (Automated Community Care) Encounters utility APIs (Cont.)
+IBACCWLUTIL4,ACC (Automated Community Care) Encounters utility APIs (Cont.)
+IBACCWLUTIL5,ACC (Automated Community Care) Encounters utility APIs (Cont.)
+IBACCWLVE,ACC (Automated Community Care) Claims - VIEW ENCOUNTER
+IBACCWLVE1,ACC (Automated Community Care) Claims - VIEW ENCOUNTER (cont'd)
+IBACCWLVE1A,ACC (Automated Community Care) Claims - VIEW ENCOUNTER (cont'd)
+IBACCWLVE2,ACC (Automated Community Care) Claims - VIEW ENCOUNTER (cont'd)
+IBACCWLVE3,ACC (Automated Community Care) Claims - VIEW ENCOUNTER (cont'd)
+IBACCWLVERUR,ACC (Automated Community Care) Claims - VIEW ENCOUNTER FOR RUR
+IBACCWLVS,ACC (Automated Community Care) Encounters - Action Item related to Service Connection and Special Authority
+IBACSV,CODE SET VERSIONING IB UTILITIES
+IBACUS,TRICARE BILLING UTILITIES
+IBACUS1,TRICARE PATIENT RX CO-PAY CHARGES
+IBACUS2,TRICARE FISCAL INTERMEDIARY RX CLAIMS
+IBACV,COMBAT VET UTILITIES
+"IBACVA, IBACVA1, IBACVA2",Routines for the mail message generation and automatic charge creation for the CHAMPVA subsistence charge.
+IBAECB,LTC BILLING CLOCK INQUIRY
+IBAECB1,LTC BILLING CLOCK INQUIRY
+IBAECC,LONG TERM CARE CLOCK MAINTANCE
+IBAECI,LONG TERM CARE INPATIENT TRACKER
+IBAECM1,LTC PHASE 2 MONTHLY JOB
+IBAECM2,LTC PHASE 2 MONTHLY JOB
+IBAECM3,LTC PHASE 2 MONTHLY JOB PART 3
+IBAECN1,LTC PHASE 2 NIGHTLY JOB
+IBAECO,LONG TERM CARE OUTPATIENT TRACKER
+IBAECP,LTC SINGLE PATIENT PROFILE
+IBAECP1,LTC SINGLE PATIENT PROFILE
+IBAECU,LTC UTILITIES DETERMINE LTC ELIG
+IBAECU1,LONG TERM IDENTIFICATION UTILITIES
+IBAECU2,LTC PHASE 2 UTILITIES
+IBAECU3,LTC PHASE 2 UTILITIES
+IBAECU4,LTC PHASE 2 UTILITIES
+IBAECU5,LTC PHASE 2 UTILITIES
+IBAERR,Converts pharmacy co-pay error codes to text and sends a mail message if error occurs in a tasked job.
+IBAERR1,Creates mail messages when errors occur during the compilation of Means Test charges.
+IBAERR2,Processes error messages and sends mail messages for the Medication Co-payment Exemption process.
+IBAERR3,Sends and processes alerts for the Medication Co-payment Exemption process if the site chooses to use alerts rather than mail messages for electronic notification.
+IBAFIL,Posts tasks to the background filer. Starts filer if it is not running.
+IBAGMM,GMT MONTHLY TOTALS REPORT
+IBAGMM1,GMT MONTHLY TOTALS REPORT
+IBAGMR,GMT SINGLE PATIENT REPORT
+IBAGMR1,GMT SINGLE PATIENT REPORT
+IBAGMT,GEOGRAPHIC MEANS TEST UTILITIES
+IBAHVE3,CV EXPIRATION REPORT
+IBAKAT,CANCEL CO-PAY CHARGES FOR KATRINA VETS
+IBAMTBU,"Creates mail messages when Category C patient movements change, and when continuous patients are discharged."
+IBAMTBU1,Creates a mail message when charges are created in error for patients admitted for observation and examination.
+IBAMTBU2,Generates a mail message if a change in the Means Test affects the patient's Means Test charges.
+IBAMTC,Means Test Billing Nightly Compilation Job. Creates charges and updates billing clocks for all Category C inpatients.
+IBAMTC1,Sends mail message when the Nightly Compilation Job has completed.
+"IBAMTC2, IBAMTC3",Ensures inpatient events are closed on discharge and Category C charges are passed. Sends mail message if not accomplished.
+IBAMTD,"Means Test Billing Discharge Compilation Job. Calculates final Means Test charges when a Category C patient is discharged. Invoked by the MAS Movement Event Driver. The bundling and unbundling of Means Test billing data that is transmitted, received, and displayed by the PDX package."
+IBAMTD1,Computes Means Test charges for single day admissions.
+IBAMTD2,Determines whether a change in patient movements will affect a patient's Means Test charges.
+IBAMTED,Invoked by the MAS Means Test Event Driver. Determines whether a change in the Means Test should result in the generation of a mail message.
+IBAMTED1,"Creates new or updated exemptions whenever a change occurs in a patient's demographic data, eligibility, Means Test, or Co-pay Test that would affect his/her exemption status."
+IBAMTED2,"RX CO-PAY TEST EVENT DRIVER, Z06 EXEMPTION PROCESSING"
+IBAMTEDU,Determines whether a change in the Means Test will affect patient’s Means Test charges. Creates a list of charges or patient care episodes that would be included in the mail message.
+IBAMTEL,Contains the various locations where an error may occur in the processing of Means Test charges for inpatients.
+"IBAMTI, IBAMTI1, IBAMTI2","These routines handle all mail message generation, processing, and outputs for special inpatient billing cases."
+"IBAMTS, IBAMTS1, IBAMTS2",Bills / Credits Category C outpatient co-payments via Scheduling Event Driver.
+IBAMTS3,APIs are added to support High Risk for Suicide (HRfS) claims proration and exclusions. A bulletin generator for a patient who has the HRfS flag activated or inactivated during the previous day (run through the Means Test Nightly process) was added.
+IBAMTV,BACK-BILLING SUPPORT FOR IVM
+IBAMTV1,BUILD ARRAY OF BILLABLE EPISODES
+IBAMTV2,CREATE CHARGES FOR BILLABLE EPISODES
+IBAMTV3,RELEASE CHARGES PENDING REVIEW
+IBAMTV31,LIST CHARGES PENDING REVIEW
+IBAMTV32,RELEASE PENDING CHARGES ACTIONS
+IBAMTV4,FIND CHARGES FOR IVM PATIENTS
+"IBAPDX, IBAPDX0, IBAPDX1","These routines are invoked by the PDX package and handle the bundling and unbundling of Means Test billing data that is transmitted, received, and displayed by the PDX package."
+IBAREP,Routine to repost IB Actions to Accounts Receivable.
+"IBARX, IBARX1","Routine has supported calls for Pharmacy Co-pay for eligibility, new charges, cancelled charges, and updated charges."
+IBARXCBK,Routine that does the message building and sending to Cerner when a BackBilling event occurs.
+IBARXCFL,"Routine that contains utility used to process the VAFCTFU1 and VAFCTFU2 Treating Facility lists into the proper content and format (used the content of the VAFCTFU2 routine, but the format of the VAFCTFU1 routine)."
+IBARXCR2,Routine that receives from Cerner either a Query or a Query Response and sends to the proper routine to build the appropriate response. Looks for either a QRY (for Query) or DSR (for Query Response).
+IBARXCRD,Routine Files a Query Response (DSR) from Cerner.
+IBARXCRC,Routine receives and files a new Transaction (DFT) from Cerner.
+IBARXCQR,Routine sends out a Seeding Query to Cerner.
+IBARXCSH,Routine will send out a Query Response (DSR) to Cerner.
+IBARXCHL,Routine will send out a new Transaction (DFT) to Cerner.
+IBARXDOC,Documentation of variable passing for IBARX.
+IBARXEB,"Sends electronic notification of changes in the patient's exemption status that require notification. Specifically, each time a patient either receives or loses a hardship exemption, a mail message or alert is generated."
+"IBARXEC, IBARXEC0, IBARXEC2, IBARXEC3",These routines are the main components of the Medication Co-payment Exemption Conversion routines.
+"IBARXEC1, IBARXEC4, IBARXEC5",Print the report from the Medication Co-payment Exemption Conversion and the related option.
+IBARXECA,Contains the logic to cancel charges during the Medication Co-payment Exemption process.
+IBARXEI,Produces the full and brief inquiry options for the Medication Co-payment Exemption process.
+IBARXEL,RX CO-PAY EXEMPTION INCOME TEST REMINDERS
+IBARXEL1,RX CO-PAY EXEMPTION REMINDER REPRINT
+IBARXEP,Produces reports from the BILLING PATIENT file (#354) on the number and kinds of exemptions currently held by patients.
+IBARXEPE,Edit pharmacy co-pay exemption letter.
+IBARXEPL,Print pharmacy co-pay exemption letters.
+IBARXEPS,"ALB/RM/PHH,EG - RX CO-PAY EXEMPTION UPDATE STATUS"
+IBARXEPV,Has the ability to test the accuracy of patient exemptions for a date range and to update the exemptions of incorrect entries.
+IBARXET,Allows adding and editing of Billing Thresholds.
+IBARXEU,Contains two supported calls to retrieve a patient's Medication Co-payment Exemption status.
+IBARXEU0,Routine used to retrieve and / or update a patient's Medication Co-payment Exemption status. This routine should not be used by applications outside of IB.
+IBARXEU1,Contains the logic to calculate a patient's Medication Co-payment Exemption status.
+"IBARXEU3, IBARXEU4",Contain the logic to cancel past Medication Co-payment charges in both IB and AR.
+IBARXEU5,Contains the logic for dealing with net worth as part of income.
+IBARXEVT,Medication Co-payment Exemption event driver. Invoked each time a Medication Co-payment Exemption is created.
+"IBARXEX, IBARXEX1",Contain the logic for adding hardship exemptions for patients.
+IBARXMA,PHARMACY CO-PAY BACKGROUND PROCESSES – IB*2.0*676 modified to check if Treating Facility is Cerner and send transaction with an HL7 message to Cerner.
+IBARXMB,PHARMACY CO-PAY CAP BILLING FUNCTIONS
+IBARXMC,PHARMACY CO-PAY CAP FUNCTIONS – IB*2.0*676 modified to check if Treating Facility is Cerner and send transaction with an HL7 message to Cerner.
+IBARXMI,HL7 RECEIVER FOR PFSS WORKING ROUTINE
+IBARXMN,PHARMCAY CO-PAY CAP RX PROCESSING – IB*2.0*676 modified to check if Treating Facility is Cerner and send transaction with an HL7 message to Cerner.
+IBARXMO,PHARMACY CO-PAY CAP REPORTS
+IBARXMO1,PHARMACY CO-PAY CAP
+IBARXMP,PHARMCAY CO-PAY CAP PUSH TRANSACTION
+IBARXMQ,RX CO-PAY RPC QUERY ROUTINE (MILL BILL)
+IBARXMR,PHARMCAY CO-PAY CAP RPC STUFF
+IBARXMU,PHARMACY CO-PAY CAP UTILITIES
+IBARXPFS,PFSS ROUTINE FOR INTER-FACILITY RX CO-PAY
+IBATCM,TRANSFER PRICING TRANSACTION CHARGES
+IBATEI,TRANSFER PRICING INPATIENT TRACKER
+IBATEI1,TRANSFER PRICING BACKGROUND JOB
+IBATEO,TRANSFER PRICING OUTPATIENT TRACKER
+IBATEP,TRANSFER PRICING RX TRACKER
+IBATER,Background job routine that searches for Transfer Pricing transactions in the Prosthetics file (#660).
+IBATFILE,Utility calls for filing Transfer Pricing transactions.
+IBATLM0,TRANSFER PRICING PT LIST MANAGER
+IBATLM0A,TRANSFER PRICING PT LIST MANAGER
+"IBATLM1, IBATLM1A, IBATLM1B",Routines used to create a listing of Transfer Pricing transactions.
+"IBATLM2, IBATLM2A, IBATLM2B",Routines used to display Transfer Pricing patient transactions.
+IBATLM3,TRANSFER PRICING PATIENT INFO SCREEN
+IBATLM3A,TRANSFER PRICING PT INFO SCREEN BUILD
+"IBATO, IBATO1",Routines used to produce various Transfer Pricing reports.
+IBATOP,TRANSFER PRICING PATIENT LISTING
+IBATRX,TRANSFER PRICING RX ROUTINE
+IBATUTL,Utility calls for various Transfer Pricing functions.
+IBAUTL,Utility calls for IB application interface routines.
+IBAUTL1,Utility routine to determine BASC billing rates.
+IBAUTL2,Means Test billing utilities - retrieve billing rates; add / edit charges for a patient.
+IBAUTL3,Means Test billing utilities - retrieve / update billing event and billing clock data.
+IBAUTL4,Means Test billing utilities - calculate inpatient charges.
+IBAUTL5,Means Test billing utilities - pass charges to Accounts Receivable; miscellaneous functions.
+"IBAUTL6, IBAUTL7",Contain the logic used to add entries to the BILLING PATIENT file (#354) and the BILLING EXEMPTIONS file (#354.1).
+IBAXDR,ROUTINE TO MERGE ENTRIES IN IB FILE FOR PATIENT MERGE
+IBBAACCT,PFSS ACCOUNT API
+IBBAADD,PFSS FILE INDEXING
+IBBAADTI,PFSS INBOUND FILER
+IBBACDM,PFSS SERVICE MASTER API
+IBBACHRG,PFSS CHARGE API
+IBBADFTO,PFSS DFT BATCH MESSAGING
+IBBAPI,APIS FOR OTHER PACKAGES FOR PFSS
+IBBASCI,CIDC SWITCH UTILITIES
+IBBASWCH,PFSS MASTER SWITCH FUNCTIONS
+IBBDOC,APIS FOR OTHER PACKAGES FOR PFSS - DOCUMENT
+IBBFAPI,FOR OTHER PACKAGES TO QUERY INSURANCE INFO
+IBBSHDWN,IB Sunset for PFSS
+"IBCA, IBCA0, IBCA1, IBCA2","MCCR add new billing record. (Routines formerly named DGCRA, DGCRA0, DGCRA1, DGCRA2)."
+IBCA3,Displays all bills for episode of care. (Formerly named DGCRA3).
+IBCAMS,Determines Accounts Receivable AMIS category for insurance bills. (Routine formerly named DGCRAMS).
+IBCAPP,CLAIMS AUTO PROCESSING MAIN PROCESSER
+IBCAPP1,CLAIMS AUTO PROCESSING UTILITIES
+IBCAPP2,CLAIMS AUTO PROCESSING
+IBCAPR,PRINT EOB/MRA
+IBCAPR1,CAPR PRINT FUNCTIONS
+IBCAPR2,PRINT EOB / MRA
+IBCAPU,CLAIMS AUTO PROCESSING UTILITIES
+"IBCB, IBCB1, IBCB2","MCCR bill processing. (Routines formerly named DGCRB, DGCRB1, and DGCRB2)."
+IBCB11,Process bill after enter / edited.
+"IBCBB, IBCBB1, IBCBB2","Checks bills for completeness. (Routines formerly named DGCRBB, DGCRBB1, and DGCRBB2)."
+IBCBB0,IB edit check routine continuation
+IBCBB11,CONTINUATION OF EDIT CHECK ROUTINE
+IBCBB12,PROCEDURE AND LINE LEVEL PROVIDER EDITS
+IBCBB13,PROCEDURE AND LINE LEVEL PROVIDER EDITS
+IBCBB14,CONTINUATION OF EDIT CHECK ROUTINE FOR EPHARM
+IBCBB21,CONTINUATION OF EDIT CHECK ROUTINE FOR UB
+IBCBB3,CONTINUATION OF EDIT CHECKS ROUTINE (MEDICARE)
+IBCBB4,CONT OF MEDICARE EDIT CHECKS
+IBCBB5,CONT OF MEDICARE EDIT CHECKS
+IBCBB6,CONT. OF MEDICARE EDIT CHECKS
+IBCBB7,CONT. OF MEDICARE EDIT CHECKS
+IBCBB7A,CON'T MEDICARE EDIT CHECKS
+IBCBB8,CON'T MEDICARE EDIT CHECKS
+IBCBB9,MEDICARE PART B EDIT CHECKS
+IBCBR,Enter/Edit Billing Rates. (Routine formerly named DGCRBR)
+IBCBULL,MCCR mail messages. (Routine formerly named DGCRBULL)
+"IBCC, IBCC1",Cancel a Third-Party Bill. (Routine formerly named DGCRC)
+"IBCCC, IBCCC1, IBCCC2","Cancel and copy bill. (Routines formerly named DGCRCC, DGCRCC1, and DGCRCC2)"
+IBCCC3,Continuation of Copy and Cancel.
+IBCCCB,COPY BILL FOR COB
+IBCCCB0,COPY BILL FOR COB (OVERFLOW)
+IBCCPT,Display CPT codes from Ambulatory Surgeries screen. (Routine formerly named DGCRCPT)
+IBCCPT1,MCCR OUTPATIENT VISITS LISTING CONT.(2)
+IBCCR,CLAIM CANCEL AND RESUBMIT INFORMATION
+"IBCD, IBCD1, IBCD2, IBCD3, IBCD4, IBCD5",Automated Biller background job
+IBCDC,Automated Biller utility routine
+IBCDE,Automated Biller comments file management
+IBCDP,AUTOMATED BILLER PRINT
+IBCE,837 EDI TRANSMISSION UTILITIES/NIGHTLY JOB
+IBCE277,277 EDI CLAIM STATUS MESSAGE PROCESSING
+IBCE277S,Create MailMan message from 277STAT data array
+IBCE835,835 EDI EXPLANATION OF BENEFITS MSG PROCESSING
+IBCE835A,835 EDI EOB PROCESSING CONTINUED
+IBCE837,OUTPUT FOR 837 TRANSMISSION
+IBCE837A,OUTPUT FOR 837 TRANSMISSION - CONTINUED
+IBCE837ACC,ACC consume X12 claim data
+IBCE837ACC1,ACC consume X12 claim data
+IBCE837ACC2,ACC consume X12 claim data
+IBCE837ACC2A,ACC consume X12 claim data
+IBCE837ACC3,ACC consume X12 claim data
+IBCE837ACC4,ACC consume X12 claim data
+IBCE837ACCU,ACC consume X12 claim data
+IBCE837ACCU1,ACC consume X12 claim data
+IBCE837ACCU2,ACC consume X12 claim data
+IBCE837ACCU3,ACC consume X12 claim data
+IBCE837B,OUTPUT FOR 837 TRANSMISSION (cont.)
+IBCE837H,837 RPC ROUTINE for CLAIM DATA extract for FHIR transaction.
+IBCE837I,"837 RPC ROUTINE for CLAIM LIST extract for FHIR transaction, Continuation of IBCE837H, additional functions."
+IBCE837K,837 RPC ROUTINE for CLAIM ACKNOWLEDGEMENT for FHIR transaction.
+IBCE837L,837 RPC ROUTINE for CLAIM DATA extract for FHIR transaction continued.
+IBCE837N,RPC TO RETURN EXTERNAL CLAIM NUMBER FOR IEN
+IBCE837P,OUTPUT FOR 837 TRANSMISSION - CONTINUED
+IBCE837Q,POST EXECUTE OUTPUT FOR 837 TRANSMISSION - CONTINUED
+IBCE837S,RPC to change 837 FHIR Transmit Yes / No in IB SITE PARAMETERS.
+IBCE837T,RPC to setup test claims for non-production sites.
+IBCEBUL,837 EDI SPECIAL BULLETINS PROCESSING
+IBCECOB,IB COB MANAGEMENT SCREEN
+IBCECOB1,IB COB MANAGEMENT SCREEN/REPORT
+IBCECOB2,IB COB MANAGEMENT SCREEN
+IBCECOB3,COB MANAGEMENT REPORT
+IBCECOB4,IB EM MANAGEMENT - REVIEW STATUS SCREEN
+IBCECOB5,IB COB MANAGEMENT SCREEN
+IBCECOB6,IB COB MANAGEMENT SCREEN
+IBCECSA,IB CLAIMS STATUS AWAITING RESOLUTION SCREEN
+IBCECSA1,IB STATUS AWAITING RESOLUTION SCREEN
+IBCECSA2,IB CLAIMS STATUS AWAITING RESOLUTION SCREEN
+IBCECSA3,CLAIMS STATUS AWAITING RESOLUTION REPORT
+IBCECSA4,IB CLAIMS STATUS AWAITING RESOLUTION SCREEN
+IBCECSA5,VIEW EOB SCREEN
+IBCECSA6,VIEW EOB SCREEN
+IBCECSA6,VIEW EOB SCREEN
+IBCECSA7,VIEW EOB SCREEN CONTINUED
+IBCEDC,EDI CLAIM STATUS REPORT COMPILE
+IBCEDP,EDI CLAIM STATUS REPORT PRINT
+IBCEDS,EDI CLAIM STATUS REPORT - SELECTION
+IBCEDS1,EDI CLAIM STATUS REPORT - SELECTION CONT
+"IBCEF, IBCEF1, IBCEF11, IBCEF12, IBCEF2, IBCEF21, IBCEF22, IBCEF3, IBCEF31","Routines used for formatting UB-92/HCFA 1500 forms, and Dental 835D transaction."
+IBCEF4,MRA / EDI ACTIVATED UTILITIES
+IBCEF5,MRA / EDI ACTIVATED UTILITIES
+IBCEF51,MRA/ EDI ACTIVATED UTILITIES CONTINUED
+IBCEF6,EDI TRANSMISSION RULES DISPLAY
+IBCEF61,EDI TRANSMISSION RULES DEFINITION
+IBCEF62,EDI TRANSMISSION RULES BT RESTRICTIONS DISPLAY
+IBCEF7,FORMATTER AND EXTRACTOR SPECIFIC BILL FUNCTIONS
+IBCEF71,FORMATTER AND EXTRACTOR SPECIFIC BILL FUNCTIONS
+IBCEF72,FORMATTER AND EXTRACTOR SPECIFIC BILL FUNCTIONS
+IBCEF73,FORMATTER AND EXTRACTOR SPECIFIC BILL FUNCTIONS
+IBCEF73A,FORMATTER AND EXTRACTOR SPECIFIC (NPI) BILL FUNCTIONS
+IBCEF74,FORMATTER/EXTRACT BILL FUNCTIONS
+IBCEF74A,PROVIDER ID MAINT ?ID CONTINUATION
+IBCEF75,PROVIDER ID FUNCTIONS
+IBCEF76,PROVIDER ID FUNCTIONS
+IBCEF77,FORMATTER / EXTRACT BILL FUNCTIONS
+IBCEF78,Provider ID functions
+IBCEF79,BILLING PROVIDER FUNCTIONS
+IBCEF80,PROVIDER ID FUNCTIONS
+IBCEF81,PROVIDER ADJUSTMENTS
+IBCEF82,PROVIDER ADJUSTMENTS
+IBCEF83,GET PROVIDER FUNCTIONS
+IBCEF84,GET PROVIDER FUNCTIONS
+IBCEFG,OUTPUT FORMATTER EXTRACT
+IBCEFG0,FORMS GENERATOR EXTRACT (CONT)
+IBCEFG1,OUTPUT FORMATTER DATA DEFINITION UTILITIES
+IBCEFG3,OUTPUT FORMATTER MAINT - SCREEN BLD UTILITIES
+IBCEFG4,OUTPUT FORMATTER MAINTENANCE - FORM ACTION PROCESSING
+IBCEFG41,OUTPUT FORMATTER MAINT - ACT PROC (CONT)
+IBCEFG5,OUTPUT FORMATTER MAINT -FLD SCREEN BLD UTILITIES
+IBCEFG6,OUTPUT FORMATTER MAINT-FORM FLD ACTION PROCESSING
+IBCEFG60,OUTPUT FORMATTER-FORM FLD ACTION PROCESSING (CONT)
+IBCEFG61,OUTPUT FORMATTER MAINT-FORM FLD ACTION PROCESSING (CONT)
+IBCEFG7,OUTPUT FORMATTER GENERIC FORM PROCESSING
+IBCEFG70,OUTPUT FORMATTER GENERIC SCREEN PROCESSING
+IBCEFG8,OUTPUT FORMATTER GENERIC FORM TEST PROCESSING
+IBCEFP,PROVIDER ID FUNCTIONS
+IBCEFP1,OUTPUT FORMATTER PROVIDER UTILITIES
+IBCEM,837 EDI RETURN MESSAGE PROCESSING
+IBCEM01,BATCH BILLS LIST TEMPLATE
+IBCEM02,837 EDI RESUBMIT BATCH PROCESSING
+IBCEM03,837 EDI RESUBMIT INDIVIDUAL BILL PROCESSING
+IBCEM1,837 EDI RETURN MESSAGE MAIN LIST TEMPLATE
+IBCEM2,837 EDI RETURN MSG EXTRACT MAIN LIST TEMPLATE
+IBCEM3,IB ELECTRONIC MESSAGE MGMNT ACTIONS
+IBCEM4,IB ELECTRONIC MESSAGE SCREEN TEXT MAINT
+IBCEMCA,Multiple CSA Message Management
+IBCEMCA1,Multiple CSA Message Management - Actions
+IBCEMCA2,Multiple CSA Message Management - Actions
+IBCEMCA3,Multiple CSA Message Management - Actions
+IBCEMCL,Multiple CSA Message Management
+IBCEMMR,IB MRA Report of Patients w/o Medicare WNR
+IBCEMPRG,Purge Status Messages
+IBCEMQA,MRA QUIET BILL AUTHORIZATION
+IBCEMQC,MRA EOB CRITERIA FOR AUTO-AUTHORIZE
+IBCEMRA,837 MEDICARE MRA UTILITIES
+IBCEMRAA,MEDICARE REMITTANCE ADVICE DETAIL-PART A
+IBCEMRAB,MEDICARE REMITTANCE ADVICE DETAIL-PART B
+IBCEMRAX,MEDICARE REMITTANCE ADVICE DETAIL-PART A Cont’d
+IBCEMSG,EDI PURGE STATUS MESSAGES
+IBCEMSG1,EDI PURGE STATUS MESSAGES CONT.
+IBCEMSG2,EDI PURGE STATUS MESSAGES CONT.
+IBCEMSR,MRA STATISTICS REPORT
+IBCEMSR1,MRA STATISTICS REPORT CONT.
+IBCEMSR2,Non-MRA PRODUCTIVITY REPORT
+IBCEMSR3,Non-MRA PRODUCTIVITY REPORT
+IBCEMSR6,IB PRINTED CLAIMS REPORT - Sort
+IBCEMSR7,IB PRINTED CLAIMS REPORT - Print
+IBCEMSRI,RPC FOR IENS LIST AND CLAIM DATA FOR TAS PRINTED CLAIMS REPORT
+IBCEMSRP,IB PRINTED CLAIMS REPORT
+IBCEMU1,IB MRA UTILITY
+IBCEMU2,IB MRA Utility
+IBCEMU3,MRA UTILITY - INS CO CHECKER
+IBCEMU4,MRA UTILITIES
+IBCEMVU,STAND-ALONE VIEW MRA EOB
+IBCEOB,"835 EDI EOB MESSAGE PROCESSING (record types 5,6,10, 12, 13, and 17)"
+IBCEOB,835 EDI EOB MESSAGE PROCESSING
+IBCEOB0,"835 EDI EOB MESSAGE PROCESSING (record types 30, 40, 41, 42, 45, and 46)"
+IBCEOB00,"835 EDI EOB MESSAGE PROCESSING (record types 15, 20, 35, 37)"
+IBCEOB01,835 EDI EOB MESSAGE PROCESSING (patient and insurance information)
+IBCEOB1,835 EDI EOB MESSAGE PROCESSING (record type HDR)
+IBCEOB2,EOB LIST FOR MANUAL MAINTENANCE
+IBCEOB21,EOB MAINTENANCE ACTIONS
+IBCEOB3,835 EDI EOB BULLETINS
+IBCEOB4,EPAYMENTS MOVE / COPY EEOB TO NEW CLAIM
+IBCEOBAR,EOB FUNCTIONS FOR A/R
+IBCEP,Functions for PROVIDER ID MAINT - INS CO PARAMS
+IBCEP0,Functions for PROVIDER ID MAINTENANCE
+IBCEP0A,EDI UTILITIES for insurance assigned provider ID
+IBCEP0B,Functions for PROVIDER ID MAINTENANCE
+IBCEP1,EDI UTILITIES for provider ID
+IBCEP2,EDI UTILITIES FOR PROVIDER ID
+IBCEP2A,EDI UTILITIES for provider ID
+IBCEP2B,EDI UTILITIES FOR PROVIDER ID
+IBCEP3,EDI UTILITIES for provider ID
+IBCEP4,EDI UTILITIES for provider ID
+IBCEP4A,EDI UTILITIES for provider ID
+IBCEP5,EDI UTILITIES for provider ID
+IBCEP5A,EDI UTILITIES for provider ID
+IBCEP5B,EDI UTILITIES for provider ID
+IBCEP5C,EDI UTILITIES for provider ID
+IBCEP5D,EDI UTILITIES - for State License
+IBCEP6,PROVIDER ID MAINT menu and INS CO EDIT hook
+IBCEP7,Functions for facility level PROVIDER ID MAINT
+IBCEP7A,Functions for facility level PROVIDER ID MAINT
+IBCEP7B,Functions for PROVIDER ID
+IBCEP7C,Functions for facility level PROVIDER ID MAINT
+IBCEP8,FUNCTIONS FOR NON-VA PROVIDER
+IBCEP81,NPI and Taxonomy Functions
+IBCEP82,Special cross references and data entry for fields in file 355.93
+IBCEP8A,Functions for provider ID maintenance
+IBCEP8B,FUNCTIONS FOR NON-VA PROVIDER cont’d
+IBCEP8C,Functions for IB SILENT INTERFACE FROM FB
+IBCEP8C1,Functions for IB SILENT INTERFACE FROM FB
+IBCEP9,MASS UPDATE OF PROVIDER ID FROM FILE OR MANUAL
+IBCEP9A,PROVIDER EXTRACT
+IBCEP9B,UPDATE OF PROVIDER ID FROM FILE UTILITIES
+IBCEPA,Provider ID functions - Care Units
+IBCEPB,Insurance company ID parameters
+IBCEPC,Insurance company plan type list
+IBCEPCID,Provider ID functions
+IBCEPTC,EDI PREVIOUSLY TRANSMITTED CLAIMS
+IBCEPTC0,EDI PREVIOUSLY TRANSMITTED CLAIMS CONT
+IBCEPTC1,EDI PREV TRANSMITTED CLAIMS REPORT OUTPUT
+IBCEPTC2,EDI PREVIOUSLY TRANSMITTED CLAIMS LIST MGR
+IBCEPTC3,EDI PREVIOUSLY TRANSMITTED CLAIMS ACTIONS
+IBCEPTM,FILE EDI CLAIMS TEST MESSAGES
+IBCEPTR,Test Claim Messages Report
+IBCEPTU,TEST TRANSMIT CLAIMS UTILITIES
+IBCEPU,Functions for PROVIDER ID MAINTENANCE
+IBCEQ1,"BSL,PROVIDER ID QUERY"
+IBCEQ1A,PROVIDER ID QUERY REPORT
+IBCEQ2,PROVIDER / BILLING ID WORKSHEET
+IBCEQ2A,PROVIDER / BILLING ID WORKSHEET SOLUTIONS
+IBCEQBS,837 EDI QUERY BATCH STATUS REPORTS
+IBCERP1,BILL AWAITING RESUBMISSION REPORT
+IBCERP2,ELECTRONIC ERROR REPORT
+IBCERP3,EDI BATCHES WAITING MORE THAN 1 DAY REPORT
+IBCERP4,EDI RECEIPT / REJECTION MSGS STILL PENDING / UPDATNG
+IBCERP5,BATCH LIST
+IBCERP6,MRA / EDI CLAIMS READY FOR EXTRACT
+IBCERP6A,READY FOR EXTRACT LIST MANAGER REPORT
+IBCERP7,HCCH PAYER ID REPORT (IB*2.0*577)
+IBCERPN,RPN Resubmission/Printing Claims No Changes CSA Report
+IBCERPT,277 EDI ENVOY REPORT MESSAGE PROCESSING
+IBCERPT1,ELECTRONIC REPORT DISPOSITION
+IBCESRV,Server interface to IB from Austin
+IBCESRV1,Server interface to IB from Austin
+IBCESRV2,Server based Auto-update utilities - IB EDI
+IBCESRV3,Server based Auto-update utilities - IB EDI
+IBCEST,837 EDI STATUS MESSAGE PROCESSING
+IBCEST1,IB 837 EDI Status Message Processing Cont.
+IBCEU,EDI UTILITIES
+IBCEU0,EDI UTILITIES
+IBCEU1,EDI UTILITIES FOR EOB PROCESSING
+IBCEU2,EDI UTILITIES FOR AUTO ADD OF CODES ON BILL
+IBCEU3,EDI UTILITIES FOR 1500 CLAIM FORM
+IBCEU4,EDI UTILITIES
+IBCEU5,EDI UTILITIES (CONTINUED) FOR CMS-1500
+IBCEU6,EDI UTILITIES FOR EOB PROCESSING
+IBCEU7,EDI UTILITIES
+IBCEXTR,CLAIMS READY FOR EXTRACT MANAGEMENT SCREEN
+IBCEXTR1,IB READY FOR EXTRACT STATUS SCREEN
+IBCEXTR2,IB EXTRACT STATUS MANAGEMENT
+IBCEXTRP,VIEW / PRINT EDI EXTRACT DATA
+IBCF,Dispatch to print claim forms.
+"IBCF1, IBCF10, IBCF11, IBCF12, IBCF14","Print UB-82. (Routines formerly named DGCRP, DGCRP0, DGCRP1, DGCRP2, and DGCRP4)"
+IBCF13,Call for Accounts Receivable to print bills. (Routine formerly named DGCRP3)
+IBCF1TP,UB-82 Test Pattern Print. (Routine formerly named DGCRTP)
+"IBCF2, IBCF21, IBCF22, IBCF23, IBCF2P",Print HCFA 1500.
+IBCF23A,HCFA 1500 19-90 DATA - SPLIT FROM IBCF23
+IBCF2TP,Print HCFA 1500 Test Pattern Print
+"IBCF3, IBCF31, IBCF32, IBCF33, IBCF331, IBCF34, IBCF3P",Print UB-92
+IBCF3TP,UB-92 Test Pattern Print
+IBCF4,Print Bill Addendum
+IBCFP,Print all authorized bills in order
+IBCFP1,PRINT AUTHORIZED BILLS IN ORDER
+IBCIADD1,ADD ENTRY TO FILE 351.9
+IBCIASN,STANDALONE OPTION TO RE-ASSIGN CLAIMS
+IBCIBW,IBCI CLAIMS MANAGER MGR WORKSHEET
+IBCICL,IBCI CLAIMS MANAGER CLERK WORKSHEET
+IBCICME,IBCI CLAIMSMANAGER ERROR REPORT
+IBCICME1,IBCI CLAIMSMANAGER ERROR REPORT
+IBCICMEP,ClaimsManager ERROR REPORT
+IBCICMS,IBCI CLAIMSMANAGER STATUS REPORT
+IBCICMSP,ClaimsManager STATUS REPORT
+IBCICMW,CLAIMSMANAGER WORKSHEET REPORT
+IBCIL0,CLAIMSMANAGER SKIP LIST
+IBCIMG,IBCI CLAIMS MANAGER MGR WORKSHEET
+IBCIMSG,BUILD MESSAGE FOR CLAIMSMANAGER
+IBCIMSG1,BUILD MESSAGE FOR CLAIMSMANAGER CONT'D
+IBCINPT,Extract data and create NPT file
+IBCIPAY,Extract data and create Ingenix Payer File
+IBCIPOST,CLAIMSMANAGER POST INSTALL
+IBCISC,IB EDIT SCREENS ?CLA FUNCTIONALITY
+IBCIST,ENTRY POINTS FOR CLAIMSMANAGER INTERFACE
+IBCIUDF,CLAIMSMANAGER USER DEFINED FIELDS
+IBCIUT1,MISC UTILITIES FOR CLAIMSMANAGER INTERFACE
+IBCIUT2,CLAIMSMANAGER MESSAGE UTILITIES
+IBCIUT3,TCP/IP UTILITIES FOR CLAIMSMANAGER INTERFACE
+IBCIUT4,MISC UTILITIES
+IBCIUT5,UTILITIES FOR CLAIMSMANAGER INTERFACE
+IBCIUT6,MAILMAN UTILITIES
+IBCIUT7,COMMENTS FIELD UTILITIES
+IBCIWK,WORKSHEET UTILITY
+IBCMENU,Main menu driver. (Routine formerly named DGCRMENU)
+IBCMDT,IBCN GRP PLANS MISSING DATA Insurance Missing Data Report (Driver)
+IBCMDT1,IBCN GRP PLANS MISSING DATA Insurance Missing Data Report (Driver 1)
+IBCMDT2,IBCN GRP PLANS MISSING DATA Insurance Missing Data Report (Compile)
+IBCMDT3,IBCN GRP PLANS MISSING DATA Insurance Missing Data Report (Print)
+IBCN118,Data Dictionary trigger logic for comments
+IBCNADD,Address Retrieval Engine for BILL/CLAIMS file (#399).
+IBCNAU,User Edit Report
+IBCNAU1,User Edit Report
+IBCNAU2,User Edit Report
+IBCNAU3,User Edit Report
+IBCNBAA,"This program displays subscriber registration information from the Insurance Buffer, IIV Response Report file, and Annual Benefits file (#355.4)."
+IBCNBAC,Ins Buffer: Individually Accept Insurance Buffer Fields.
+IBCNBAR,Ins Buffer: process Accept and Reject.
+IBCNBCD,Ins Buffer: display / compare buffer and existing ins.
+IBCNBCD1,This program edits subscriber information in the Patient Insurance subfile (File #2.312).
+IBCNBCD2,This program sets up the Insurance Buffer to process Accepts.
+IBCNBCD3,This program displays IB Annual Benefits / Coverage Limitations Display Screens.
+IBCNBCD4,This program is part of Subscriber Display Screens.
+IBCNBCD5,This program is part of Subscriber Display Screens.
+IBCNBCD6,This program is part of Subscriber Display Screens.
+IBCNBCD7,This program is part of Subscriber Display Screens.
+IBCNBCD8,This program is part of Subscriber Display Screen Fields.
+IBCNBED,Ins Buffer: delete existing entries in buffer
+IBCNBEE,Ins Buffer: add / edit existing entries in buffer
+IBCNBES,Ins Buffer: stuff new entries / data into buffer
+IBCNBES1,Ins Buffer: stuff new entries / data into buffer
+IBCNBLA,Ins Buffer: LM action calls
+IBCNBLA1,Ins Buffer: LM action calls (cont.)
+IBCNBLA2,"Ins Buffer, Multiple Selection"
+IBCNBLB,Ins Buffer: Eligibility / Benefit screen
+IBCNBLE,Ins Buffer: LM buffer entry screen
+IBCNBLE1,"Ins Buffer, Expand Entry, continued"
+IBCNBLE2,"Ins Buffer, Expand ins buffer - ePharmacy entry"
+IBCNBLL,"Ins Buffer: LM main screen, list buffer entries"
+IBCNBLL1,"Ins Buffer, LM main screen, list buffer entries continued"
+IBCNBLP,Ins Buffer: LM buffer process screen
+IBCNBLP1,Ins Buffer: LM buffer process build
+IBCNBME,"Ins Buffer: external entry points, add / edit buffer"
+IBCNBMI,Ins Buffer: move buffer data to insurance files
+IBCNBMN,Ins Buffer: add new insurance file entries
+IBCNBOA,Ins Buffer: Activity Report
+IBCNBOE,Ins Buffer: Employee Report
+IBCNBOF,Ins Buffer: Employee Report (Entered)
+IBCNBPG,Ins Buffer: Option Purge stub entries
+IBCNBU1,Ins Buffer: Utilities
+IBCNBUH,Ins Buffer: Help Text
+IBCNCH,Patient Policy Subscriber Comments (Driver)
+IBCNCH2,"Patient Policy Subscriber Comments (Driver 1, Comment Search)"
+IBCNCH3,Patient Policy Subscriber Comments (Comment Search)
+IBCNEAMC,IIV AUTO MATCH BUFFER LISTING
+IBCNEAME,IIV AUTO MATCH ENTRY / EDIT
+IBCNEAMI,IIV AUTO MATCH INPUT TRANSFORM
+IBCNEBF,Create an Entry in the Buffer File
+IBCNEDE,eIV DATA EXTRACTS (main driver for eIV processing at night)
+IBCNEDE1,eIV INSURANCE BUFFER EXTRACT
+IBCNEDE2,eIV Appointment Extract
+IBCNEDE3,eIV Appointment Extract (continued)
+IBCNEDE4,eIV Electronic Insurance Coverage Discovery (EICD)
+IBCNEDE5,eIV DATA EXTRACTS
+IBCNEDE6,eIV DATA EXTRACTS
+IBCNEDE7,eIV DATA EXTRACTS
+IBCNEDEP,Process Transaction Records
+IBCNEDEQ,Process eIV Transactions continued
+IBCNEDST,HL7 Registration Message Statistics
+IBCNEHL1,HL7 Process Incoming RPI Messages
+IBCNEHL1A,HL7 Process Incoming RPI Messages (cont.)
+IBCNEHL2,HL7 Process Incoming RPI Messages (cont.)
+IBCNEHL3,HL7 Process Incoming RPI Continued
+IBCNEHL4,HL7 Process Incoming RPI Messages (cont.)
+IBCNEHL5,HL7 Process Incoming RPI Messages
+IBCNEHL5A,HL7 Process Incoming RPI Msgs (cont.)
+IBCNEHL6,HL7 Process Incoming RPI Continued
+IBCNEHL7,HL7 Process Incoming 271 Messages Continued
+IBCNEHLD,IIV Deactivate MFN Message
+IBCNEHLI,Incoming HL7 messages
+IBCNEHLK,HL7 Acknowledgement Messages
+IBCNEHLM,HL7 Registration MFN Message
+IBCNEHLO,Outgoing HL7 messages
+IBCNEHLQ,HL7 RQI Message
+IBCNEHLT,HL7 Process Incoming MFN Messages
+IBCNEHLU,HL7 Utilities
+IBCNEKI2,PURGE eIV DATA FILES CONT'D
+IBCNEKIT,PURGE eIV DATA FILES
+IBCNEML,MAILMAN NOTIFICATION TO LINK PAYERS
+IBCNEMS1,Consolidated Mailman messages
+IBCNEPM,PAYER MAINTENANCE PAYER LIST SCREEN
+IBCNEPM1,PAYER MAINT / INS COMPANY LIST FOR PAYER
+IBCNEPM2,PAYER MAINTENANCE ENTRY POINT
+IBCNEPY,eIV PAYER EDIT OPTION
+IBCNEQU,eIV REQUEST ELECTRONIC INSURANCE INQUIRY
+IBCNEQU1,Continuation of IBCNEQU
+IBCNERP0,IBCNE eIV STATISTICAL REPORT (cont’d)
+IBCNERP1,IBCNE USER IF eIV RESPONSE REPORT
+IBCNERP2,IBCNE eIV RESPONSE REPORT COMPILE
+IBCNERP3,IBCNE eIV RESPONSE REPORT PRINT
+IBCNERP4,IBCNE USER INTERFACE eIV PAYER REPORT
+IBCNERP5,IBCNE eIV PAYER REPORT COMPILE
+IBCNERP6,eIV PAYER REPORT PRINT
+IBCNERP7,eIV STATISTICAL REPORT
+IBCNERP8,IBCNE eIV STATISTICAL REPORT COMPILE
+IBCNERP9,eIV STATISTICAL REPORT PRINT
+IBCNERPA,IBCNE eIV RESPONSE REPORT (cont'd)
+IBCNERPB,PAYER LINK REPORT
+IBCNERPC,PAYER LINK REPORT continued
+IBCNERPD,INSURANCE COMPANY LINK REPORT
+IBCNERPE,IBCNE eIV RESPONSE REPORT (cont'd)
+IBCNERPF,IBCNE USER INTERFACE EIV INSURANCE UPDATE REPORT
+IBCNERPG,IBCNE EIV INSURANCE UPDATE REPORT COMPILE
+IBCNERPI,IBCNE eIV Secondary Insurance Report Print
+IBCNERPJ,HL7 Response Report
+IBCNERPK,HL7 Response Report
+IBCNERPL,HL7 Response Report
+IBCNERPM,IBCNE EIV PAYER DOD REPORT
+IBCNERTC,Covered by Health Insurance
+IBCNERTQ,Real-time Insurance Verification
+IBCNERTU,eIV Processing Real-Time Inquiries
+IBCNES,eIV eligibility / Benefit screen
+IBCNES1,eIV eligibility / Benefit utilities
+IBCNES2,eIV eligibility / Benefit action protocols
+IBCNES3,"Eligibility / Benefits screen action protocols, cont."
+IBCNES4,eIV elig/Benefit screen
+IBCNESI,Potential Medicare COB Prompts
+IBCNESI1,MEDICARE POTENTIAL COB Patient Selection
+IBCNESI2,MEDICARE PATIENTS WITH SUBSEQUENT INSURANCE
+IBCNETST,eIV Gate-keeper test scenarios
+IBCNEUT1,IIV MISC. UTILITIES
+IBCNEUT2,eIV MISC. UTILITIES
+IBCNEUT3,eIV MISC. UTILITIES
+IBCNEUT4,eIV MISC. UTILITIES
+IBCNEUT5,eIV MISC. UTILITIES
+IBCNEUT6,IIV MISC. UTILITIES
+IBCNEUT7,IIV MISC. UTILITIES
+IBCNEUT8,eIV MISC. UTILITIES
+IBCNFCON,This routine is called for eII Configuration Edit option to change eII configuration parameters.
+IBCNFRD,"Gets the Result file messages and Extract file’s confirmation messages from AITC DMI Queue, and then it creates the Result file."
+IBCNFRD2,Builds the XML file from Result file messages.
+IBCNFSND,"Sends Extract files as MailMan messages to AITC DMI Queue. Notifies IBCNF EII IRM mail group if confirmation messages are not received from AITC DMI queue for given Extract file messages within given time frame and re-sends those messages to AITC DMI Queue. Checks to make sure the Extract files and Result files are created on time; if not, sends warning message to IBCNF EII IRM mail group. Also purges the Activity logs of HMS EXTRACT FILE STATUS and HMS RESULT FILE STATUS that are older than 180 days."
+IBCNGP,"Report of Coverage Limitations (Main Driver, Prompts)"
+IBCNGP1,Report of Coverage Limitations (Compile and Print)
+IBCNHHLI,Processes incoming HL7 messages from the National Insurance File (NIF).
+IBCNHHLO,Generates outgoing HL7 message to the National Insurance File (NIF).
+IBCNHSRV,Used by the IBCNH HPID NIF BATCH QUERY menu option (triggered by the NIFQRY mail group) to enable HL7 communication with the National Insurance File (NIF) and send a batch query to catch the system up to the data in the NIF.
+IBCNHUT1,Utility functions for working with Health Plan Identifiers (HPID) and Other Entity Identifiers (OEID).
+IBCNHUT2,Utility functions for working with Health Plan Identifiers (HPID) and Other Entity Identifiers (OEID).
+IBCNHPR,This program is part of the Manually Added HPIDs to Billing Claim Report.
+IBCNHPR1,This program is part of the Manually Added HPIDs to Billing Claim Report.
+IBCNHPR2,This program is part of the Manually Added HPIDs to Billing Claim Report.
+IBCNICB,Update utilities for the ICB interface
+IBCNILK,This routine contains the new Insurance Company Look-up Utility that is invoked from many points within the Insurance Data Capture module.
+IBCNILK1,Continuation of IBCNILK
+IBCNINS,This routine is run each night via TaskMan. It controls the different processes that the eBusiness eInsurance team wants to execute after hours on a daily basis.
+IBCNINSC,This routine contains the Insurance Company case insensitive look-up.
+IBCNINSL,Centralized insurance look-up routine
+IBCNINSU,General insurance utilities
+IBCNIUF,Interfacility Insurance Update (IIU) Filer. – Identifies and tracks recently verified active policies that are to be share to other VAMCs.
+IBCNIUH1,IIU RECEIVE AND PROCESS INSURANCE TRANSMISSIONS
+IBCNIUHL,Interfacility Insurance Update (IIU) – Creates and transmits an HL7 message that contains recently verified active insurance policies to other VAMCs. Associated with the INTERFACILITY INSURANCE UPDATE file #365.19.
+IBCNIUK,Interfacility Insurance Update (IIU) – Purging of transmissions that were sent and received to / from other VAMCs. Maintains the INTERFACILITY INSURANCE UPDATE file #365.19.
+IBCNIUR1,Interfacility Insurance Update (IIU) – Interfacility Insurance Update report.
+IBCNIUR2,Interfacility Insurance Update (IIU) – Interfacility Insurance Update report (continued).
+IBCNOR1,Patient Missing Coverage Report
+IBCNOR1A,Patient Missing Coverage Report (compile and print)
+IBCNOR2,Daily Buffer Report
+IBCNOR3,EDI Payer ID Report
+IBCNOR4,List Duplicate Group Plans by Insurance Company
+IBCNP,Insurance Verification of Pharmacy policy
+IBNCPIV,Manual Rx Eligibility Verification
+IBCNQ,Patient Billing Inquiry. (Routine formerly named DGCRNQ)
+IBCNQ1,Outpatient Visit Date Inquiry. (Routine formerly named DGCRNQ1)
+IBCNRDV,INSURANCE INFORMATION EXCHANGE VIA RDV
+IBCNRDV1,Select policies for interactive INSURANCE INFORMATION EXCHANGE VIA RDV.
+IBCNRE1,Edit PAYER APPLICATION Sub-file
+IBCNRE2,Edit NCPDP PROCESSOR APPLICATION Sub-file
+IBCNRE3,Edit PHARMACY BENEFITS MANAGER (PBM) APPLICATION Sub-file
+IBCNRE4,Edit PLAN APPLICATION Sub-file
+IBCNRE5,Edit HIPAA NCPDP ACTIVE FLAG
+IBCNRFM1,Perform FileMan API Calls
+IBCNRHLT,Receive HL7 e-Pharmacy MFN Message
+IBCNRHLU,e-Pharmacy HL7 Utilities
+IBCNRMFE,Receive HL7 e-Pharmacy MFE Segment
+IBCNRMFK,Send HL7 e-Pharmacy MFK Message
+IBCNRP,Plan Match ListMan
+IBCNRP5,Group Plan Status Report
+IBCNRP5P,Group Plan Status Report
+IBCNRPM1,Match Multiple Group Plans to a Pharmacy Plan
+IBCNRPM2,Match Multiple Group Plans to a Pharmacy Plan
+IBCNRPMT,Match Group Plan to Pharmacy Plan
+IBCNRPS,Match Test Payer Sheet to a Pharmacy Plan
+IBCNRPS2,Plan Match ListMan
+IBCNRPSI,Group Plan Status Inquiry
+IBCNRPSM,Match Test Payer Sheet to a Pharmacy Plan
+IBCNRRP1,Group Plan Worksheet Report
+IBCNRRP2,IBCNR GROUP PLAN WORKSHEET COMPILE
+IBCNRRP3,GROUP PLAN WORKSHEET REPORT PRINT
+IBCNRRP4,Pharmacy Plan Report
+IBCNRSM,Shared Plan Matches Report
+IBCNRU1,IB Utilities
+IBCNRXI1,Post-Installation procedure
+IBCNRXI2,BHAM ISC/DMB - Post-Installation procedure
+IBCNRZCM,Receive HL7 e-Pharmacy ZCM Segment
+IBCNRZP0,Receive HL7 e-Pharmacy ZP0 Segment
+IBCNRZPB,Receive HL7 e-Pharmacy ZPB Segment
+IBCNRZPL,Receive HL7 e-Pharmacy ZPL Segment
+IBCNRZPT,Receive HL7 e-Pharmacy ZPT Segment
+IBCNRZRX,Receive HL7 e-Pharmacy ZRX Segment
+"IBCNS, IBCNS1","These routines contain the supported calls to determine if a patient has any insurance or active insurance, to retrieve the data, and to do standard displays."
+IBCNS2,This routine contains several utilities called by data dictionary for the BILL/CLAIMS file (#399).
+IBCNS3,DISPLAY EXTENDED INSURANCE
+IBCNS4,This routine contains the trigger logic to obtain the authorization number / referral number from the 278-transaction file (#356.22).
+"IBCNSA, IBCNSA0, IBCNSA1, IBCNSA2",These routines allow for the display and editing of the Annual Benefits available for an insurance plan.
+"IBCNSBL, IBCNSBL1",This routine creates the new insurance policy mail message. It is called by the event driver whenever a new insurance policy is added.
+IBCNSBL2,'BILL NEXT PAYOR' BULLETIN
+"IBCNSC, IBCNSC0, IBCNSC01, IBCNSC1",These routines allow for the display and editing of insurance company data.
+IBCNSC02,Insurance Company parent / child management
+IBCNSC2,INACTIVATE AND REPOINT INS STUFF
+IBCNSC3,INACTIVATE AND REPOINT INS STUFF1
+IBCNSC4,INSURANCE PLAN DETAIL SCREEN UTILITIES
+IBCNSC41,INSURANCE PLAN SCREEN UTILITIES (CONT)
+IBCNSCD,DELETE INSURANCE COMPANY
+IBCNSCD1,DELETE INSURANCE COMPANY (CON'T)
+IBCNSCD2,DELETE INSURANCE COMPANY (CON'T)
+IBCNSCD3,DELETE INSURANCE COMPANY (CON'T)
+"IBCNSD, IBCNSD1",These routines allow for the display and editing of the benefits a patient has used for a year for a specific plan.
+IBCNSEH,This routine prints the extended help for insurance policy and plan information.
+IBCNSEVT,This routine invokes the New Insurance Policy Added Event Driver every time a new insurance policy is added.
+IBCNSGE,Insurance Company EDI Parameter Report
+IBCNSGM,Insurance Company Billing Provider Flag Report / Message
+IBCNSI,INSURANCE COMPANY BILLING ADDRESSES
+IBCNSJ,INSURANCE PLAN UTILITIES
+IBCNSJ1,INACTIVATE AN INSURANCE PLAN
+IBCNSJ11,INACTIVATE AN INSURANCE PLAN (CON'T)
+IBCNSJ12,INACTIVATE AN INSURANCE PLAN (CON'T)
+IBCNSJ13,INACTIVATE AN INSURANCE PLAN (CON'T)
+IBCNSJ14,INACTIVATE AN INSURANCE PLAN (CON'T)
+IBCNSJ2,CHANGE POLICY PLAN
+IBCNSJ21,CHANGE POLICY PLAN (CON'T)
+IBCNSJ3,ADD NEW INSURANCE PLAN
+IBCNSJ4,INACTIVATE MULTIPLE INSURANCE PLANS
+IBCNSJ5,INSURANCE PLAN MAINTENANCE ACTION PROCESSING
+IBCNSJ51,INSURANCE PLAN MAINTENANCE ACTION PROCESSING (continued)
+IBCNSJ52,INSURANCE PLAN MAINTENANCE ACTION PROCESSING (continued)
+IBCNSJ53,INSURANCE PLAN MAINTENANCE ACTION VIEW SUBSCRIBER
+IBCNSJ54,INSURANCE PLAN MAINTENANCE ACTION COVERAGE LIMITS Protocols
+"IBCNSM, IBCNSM1, IBCNSM2, IBCNSM31, IBCNSM32, IBCNSM4",These routines display in list format one patient's policies and allow for editing of these policies.
+IBCNSM3,INSURANCE MANAGEMENT - OUTPUTS
+"IBCNSM5, IBCNSM6, IBCNSM7, IBCNSM8, IBCNSM9",These routines print the insurance plan worksheets and policy coverage reports.
+IBCNSMM,MEDICARE INSURANCE INTAKE
+IBCNSMM1,MEDICARE INSURANCE INTAKE (CONT)
+IBCNSMM2,MEDICARE INSURANCE INTAKE (CONT)
+IBCNSMR,MEDICARE BILLS
+IBCNSMR0,MEDICARE BILLS
+IBCNSMR1,MEDICARE BILLS
+IBCNSMR6,MRA EXTRACT
+IBCNSMR7,MRA EXTRACT
+IBCNSMR8,MRA EXTRACT
+IBCNSMRA,MEDICARE BILLS
+IBCNSMRE,MRA EXTRACT
+"IBCNSOK, IBCNSOK1","These routines check, fix, and print reports on integrity of group plans in the PATIENT file [#2]."
+"IBCNSP, IBCNSP0, IBCNSP01, IBCNSP11, IBCNSP3, IBCNSV",These routines display policy data for a patient in expanded format and allow for editing of the data.
+IBCNSP02,INSURANCE MANAGEMENT - EXPANDED POLICY
+IBCNSP1,INSURANCE MANAGEMENT - policy actions
+IBCNSP2,This routine is the supported call to allow for editing of a patient's insurance policy and plan information from registration and billing.
+"IBCNSU, IBCNSU1","Insurance utility routines to add entries to the GROUP INSURANCE PLAN (#355.3), ANNUAL BENEFITS (#355.4), and INSURANCE CLAIMS YEAR TO DATE (#355.5) files."
+IBCNSU2,This routine contains the new Plan Look-up Utility that is invoked from many points within the Insurance Data Capture module.
+IBCNSU21,Insurance Plan Selector Utility
+IBCNSU3,Functions for billing decisions to determine plan coverage limitations.
+IBCNSU31,Functions for billing decisions to determine Insurance Filing Timeframe.
+IBCNSU4,SPONSOR UTILITIES
+IBCNSU41,SPONSOR UTILITIES (CON'T)
+IBCNSUR,MOVE SUBSCRIBERS TO DIFFERENT PLAN
+IBCNSUR1,MOVE SUBSCRIBERS TO DIFFERENT PLAN (CON'T)
+IBCNSUR2,MOVE SUBSCRIBERS TO DIFFERENT PLAN (CON'T)
+IBCNSUR3,MOVE SUBSCRIBERS (BULLETIN)
+IBCNSUR4,This routine contains the new Subscriber Look-up Utility that is invoked from the IBCN MOVE SUBSCRIBER TO PLAN option within the Integrated Billing Module.
+IBCNSUX,SPLIT MEDICARE COMBINATION PLANS
+IBCNSUX1,SPLIT COMBINATION PLANS CONT.
+IBCNUPD,UPDATE SUBCRIBER INFO FOR SELECTED PATIENTS
+IBCOC1,Prints a list of new but not verified insurance.
+IBCOIVM,IVM BILLING ACTIVITY
+IBCOIVM1,IB BILLING ACTIVITY (COMPILE/PRINT)
+IBCOIVM2,IB BILLING ACTIVITY (BULLETIN)
+IBCOMA,IDENTIFY ACTIVE POLICIES W/NO EFFECTIVE DATE
+IBCOMA1,IDENTIFY ACTIVE POLICIES W/NO EFFECTIVE DATE (CON'T)
+IBCOMC,IDENTIFY PT BY AGE WITH OR WITHOUT INSURANCE
+IBCOMC1,ALB/CMS-IDENTIFY PT BY AGE WITH OR WITHOUT INSURANCE (CON'T)
+IBCOMC2,IDENTIFY PT BY AGE WITH OR WITHOUT INSURANCE (CON'T)
+IBCOMD,GENERATE INSURANCE COMPANY LISTINGS
+IBCOMD1,GENERATE INSURANCE COMPANY LISTINGS
+IBCOMDT,INSURANCE COMPANY MISSING DATA REPORT (DRIVER/PROMPTS)
+IBCOMDT1,INSURANCE COMPANY MISSING DATA REPORT (COMPILE/PRINT)
+IBCOMN,PATIENTS NO COVERAGE VERIFIED REPORT
+IBCOMN1,PATIENTS NO COVERAGE VERIFIED REPORT (CON'T)
+"IBCONS1, IBCONS2, IBCONSC","Veterans with insurance outputs. (Routines formerly named DGCRONS1, DGCRONS2, DGCRONSC)"
+IBCONS3,Veterans with insurance outputs interface with Claims Tracking.
+IBCONS4,NSC W/INSURANCE OUTPUT (SETUP)
+IBCOPP,LIST INS. PLANS BY CO. (DRIVER)
+IBCOPP1,LIST INS. PLANS BY CO. (DRIVER 1)
+IBCOPP2,LIST INS. PLANS BY CO. (COMPILE)
+IBCOPP3,LIST INS. PLANS BY CO. (PRINT)
+IBCOPR,Print dollar amts for pre-registration
+IBCOPR1,Print dollar amts for pre-registration
+"IBCOPV, IBCOPV1, IBCOPV2","Display outpatient visits screen. (Routines formerly named DGCROPV, DGCROPV1, DGCROPV2)"
+"IBCORC, IBCORC1, IBCORC2",Rank Insurance Carriers.
+IBCORC3,RANK INSURANCE CARRIERS (NEW BULLETIN)
+IBCRBC,RATES: BILL CALCULATION OF CHARGES
+IBCRBC1,RATES: BILL CALCULATION BILLABLE EVENTS
+IBCRBC11,RATES: BILL CALCULATION BILLABLE EVENTS
+IBCRBC2,RATES: BILL CALCULATION OF ITEM CHARGE
+IBCRBC3,RATES: BILL CALCULATION SORT/STORE
+IBCRBE,RATES: BILL ENTER/EDIT (RS/CS) SCREEN
+IBCRBEI,RATES: BILL ENTER/EDIT (RS/CS) SCREEN - BI
+IBCRBF,RATES: BILL FILE CHARGES
+"IBCRBG, IBCRBG1, IBCRBG2",Contains utility calls for various inpatient / PTF / outpatient / CPT functions.
+IBCRBH1,RATES: BILL HELP DISPLAYS - CHARGES
+IBCRBH2,RATES: BILL HELP DISPLAYS - CPT CHARGES
+IBCRCC,RATES: CALCULATION OF ITEM CHARGE
+IBCRCI,RATES: CALCULATION ITEM / EVENT COST FNCTNS
+IBCRCU1,RATES: CALCULATION UTILITIES
+IBCREC,RATES: CM INACTIVATE CPT CHARGE OPTION
+IBCRED,RATES: CM DELETE CHARGE ITEMS OPTION
+IBCREE,RATES: CM ENTER / EDIT
+IBCREE1,RATES: CM ENTER / EDIT (CI)
+IBCREE2,"RATES: CM ENTER / EDIT (SG,RL,PD,DV)"
+IBCREF,"RATES: CM FILE ENTRIES (CI,BI)"
+IBCREQ,RATES: CM FAST ENTER / EDIT OPTION
+IBCRER,RATES: CM RC NATIONAL ENTER / EDIT OPTION
+IBCRER1,RATES: CM RC NATIONAL ENTER / EDIT OPTION (CONT)
+IBCRETP,RATES: TRANSFER PRICING CM FAST ENTER/EDIT
+IBCREU1,RATES: CM ENTER / EDIT UTILITIES
+IBCRHBA,RATES: UPLOAD HOST FILES (AWP)
+IBCRHBC,RATES: UPLOAD HOST FILES (CMAC DRIVER)
+IBCRHBC1,RATES: UPLOAD HOST FILES (CMAC <2000)
+IBCRHBC2,RATES: UPLOAD HOST FILES (CMAC 2000+)
+IBCRHBC3,RATES: UPLOAD HOST FILES (CMAC 2005+)
+IBCRHBR,RATES: UPLOAD HOST FILES (RC) DRIVER
+IBCRHBR1,RATES: UPLOAD HOST FILES (RC) SETUP
+IBCRHBR2,RATES: UPLOAD HOST FILES (RC) READ
+IBCRHBR3,RATES: UPLOAD HOST FILES (RC) PARSE
+IBCRHBR4,RATES: UPLOAD (RC) SELECT SITES
+IBCRHBR5,RATES: UPLOAD (RC) CALCULATIONS SETUP
+IBCRHBR6,RATES: UPLOAD (RC) SITE CALCULATIONS
+IBCRHBRA,RATES: UPLOAD RC V1 CPT 2000 CHARGES
+IBCRHBRB,RATES: UPLOAD RC V1.4 MOVE LAB CODES
+IBCRHBRV,RATES: UPLOAD (RC) VERSION FUNCTIONS
+IBCRHBS,RATES: UPLOAD HOST FILES (RC 2+) DRIVER
+IBCRHBS1,RATES: UPLOAD HOST FILES (RC 2+) SETUP
+IBCRHBS2,RATES: UPLOAD HOST FILES (RC 2+) READ
+IBCRHBS3,RATES: UPLOAD HOST FILES (RC 2+) PARSE
+IBCRHBS4,RATES: UPLOAD (RC 2+) SELECT SITES
+IBCRHBS5,RATES: UPLOAD (RC 2+) CALCULATIONS DRIVER
+IBCRHBS6,RATES: UPLOAD (RC 2+) CALCULATIONS SETUP
+IBCRHBS7,RATES: UPLOAD (RC 2+) CALCULATIONS SITE
+IBCRHBS8,RATES: UPLOAD (RC 2+) CALCULATIONS CHARGE
+IBCRHBSZ,RATES: UPLOAD (RC 2+) DIVISION FUNCTIONS
+IBCRHBT,RATES: UPLOAD HOST FILES (TP)
+IBCRHD,RATES: UPLOAD ASSIGN & DELETE
+IBCRHL,RATES: UPLOAD CHECK & ADD TO CM SEARCH
+IBCRHO,RATES: UPLOAD CHECK & ADD TO CM REPORT
+IBCRHRS,RATES: UPLOAD (RC) CHANGE SITE TYPE OPTION
+IBCRHU1,RATES: UPLOAD UTILITIES
+IBCRHU2,RATES: UPLOAD UTILITIES (ADD CM ELEMENTS)
+IBCRLA1,RATES: DISPLAY ACTION PROTOCOLS
+IBCRLC,RATES: DISPLAY CHARGE SETS
+IBCRLD,RATES: DISPLAY INTRO
+IBCRLG,RATES: DISPLAY BILLING REGIONS
+IBCRLI,RATES: DISPLAY CHARGE ITEMS
+IBCRLL,RATES: DISPLAY SPECIAL GROUPS
+IBCRLM,RATES: DISPLAY REVENUE CODE LINKS
+IBCRLN,RATES: DISPLAY PROVIDER DISCOUNT
+IBCRLR,RATES: DISPLAY BILLING RATES
+IBCRLS,RATES: DISPLAY SCHEDULES
+IBCRLT,RATES: DISPLAY RATE TYPES
+IBCROE,CHARGE MASTER TO EXCEL OUTPUT
+IBCROI,RATES: REPORTS CHARGE ITEM
+IBCROI1,RATES: REPORTS CHARGE ITEM (SRCH)
+IBCROIP,RATES: REPORTS CHARGE ITEM: PROCEDURES
+IBCRON,RATES: REPORTS PROVIDER DISCOUNT
+IBCROR,RATES: REPORTS
+IBCRTN,Edit bills returned from Accounts Receivable. (Routine formerly named DGCRTN)
+IBCRU1,RATES: UTILITIES
+IBCRU2,RATES: UTILITIES (CI DEFINITIONS)
+IBCRU3,RATES: UTILITIES (CS / BR)
+IBCRU4,RATES: UTILITIES (RG / BILL / CI)
+IBCRU5,RATES: UTILITIES (DISPLAYS)
+IBCRU6,RATES: UTILITIES (SPECIAL GROUPS)
+IBCRU7,TRANSFER PRICING CHARGE MASTER UTILITIES
+IBCRU8,RATES: UTILITIES (RC)
+IBCSC1,Enter / Edit a Bill Screen 1 (Demographics). (Routine formerly named DGCRSC1)
+IBCSC10,MCCR SCREEN 10 (UB-82 BILL SPECIFIC INFO)
+IBCSC102,MCCR SCREEN 10 (UB-04 BILL SPECIFIC INFO)
+IBCSC10A,ADD/ENTER CHIROPRACTIC DATA
+IBCSC10B,ADD/ENTER PATIENT REASON FOR VISIT DATA
+IBCSC10H,MCCR SCREEN 10 (BILL SPECIFIC INFO) CMS-1500
+IBCSC11,MCCR SCREEN 11 (LOCAL SCREEN 11 SPECIFIC INFO)
+IBCSC2,Enter / Edit a Bill Screen 2 (Employment). (Routine formerly named DGCRSC2)
+IBCSC3,Enter / Edit a Bill Screen 3 (Payer / Mailing Address). (Routine formerly named DGCRSC3)
+IBCSC4,Enter / Edit a Bill Screen 4 (Inpatient EOC). (Routine formerly named DGCRSC4)
+"IBCSC4A, IBCSC4B, IBCSC4C","Enter / Edit a Bill PTF Screens. (Routines formerly named DGCRSC4A, DGCRSC4B, and DGCRSC4C)"
+"IBCSC4D, IBCSC4E",Enter / Edit a bill's diagnoses.
+IBCSC4F,GET PTF DIAGNOSIS
+IBCSC5,Enter / Edit a Bill Screen 5 (Opt. EOC). (Routine formerly named DGCRSC5)
+"IBCSC5A, IBCSC5C",Enter / Edit a bill's prescription refills.
+IBCSC5B,Enter / Edit a bill's prosthetic items.
+IBCSC6,Enter / Edit a Bill Screen 6 (Inpatient Billing Info). (Routine formerly named DGCRSC6)
+IBCSC61,Enter / Edit a Bill screen utility. (Routine formerly named DGCRSC61)
+IBCSC7,Enter / Edit a Bill Screen 7 (Opt. Billing Info). (Routine formerly named DGCRSC7)
+IBCSC8,Enter / Edit a Bill Screen 8 (Bill Specific Info). (Routine formerly named DGCRSC8)
+IBCSC82,Enter / Edit a Bill Screen 8 for UB-92.
+IBCSC8H,"Enter / Edit a Bill Screen 8, if HCFA-1500. (Routine formerly named DGCRSC8H)"
+IBCSC9,MCCR SCREEN 9 (AMBULANCE INFO)
+"IBCSCE, IBCSCE1","Enter / Edit a Bill screen edits. (Routines formerly named DGCRSCE, DGCRSCE1)"
+"IBCSCH, IBCSCH1","Enter / Edit a Bill help screens. (Routines formerly named DGCRSCH, DGCRSCH1)"
+IBCSCH2,ALB / DLS - Continuation of routine IBCSCH
+IBCSCP,Enter / Edit a Bill screen processor. (Routine formerly named DGCRSCP)
+IBCSCU,Enter / Edit a Bill screen utility. (Routine formerly named DGCRSCU)
+"IBCU, IBCU1, IBCU2, IBCU3, IBCU4, IBCU5","Enter / Edit a Bill billing utility. (Routines formerly named DGCRU, DGCRU1, DGCRU2, DGCRU3, DGCRU4, DGCRU5)"
+"IBCU41, IBCU64",Third Party billing utilities
+"IBCU6, IBCU61, IBCU62, IBCU63","Automatic calculation of charges utility routines. (Routines formerly named DGCRU6, DGCRU61, DGCRU62, and DGCRU63)"
+IBCU65,BILL CHARGE UTILITY: COMBINE E&M
+"IBCU7, IBCU7","Procedures enter / edit utility routines. (Routines formerly named DGCRU7, DGCRU71)"
+IBCU71,INTERCEPT SCREEN INPUT OF PROCEDURE CODES
+IBCU72,ADD / EDIT / DELETE PROCEDURE DIAGNOSES
+IBCU73,ADD / DELETE MODIFIER 26 TO SPECIFIED CPTS
+IBCU74,INTERCEPT SCREEN INPUT OF PROCEDURE CODES (CONT)
+IBCU75,INTERCEPT SCREEN INPUT OF PROCEDURE CODES (ENTER CMN INFO)
+IBCU7A,BILL PROCEDURE MANIPULATIONS
+IBCU7A1,BILL PROCEDURE MANIPULATIONS (BUNDLED)
+IBCU7B,LINE LEVEL PROVIDER USER INPUT
+IBCU7C,LINE LEVEL MODIFIER SELECTION
+IBCU7U,BILL PROCEDURE UTILITIES
+"IBCU8, IBCU81, IBCU82",Third Party Billing Utilities
+IBCU83,THIRD PARTY BILLING UTILITES (BILL-CT)
+IBCU9,BILLING UTILITY ROUTINE (CONTINUED)
+"IBCVA, IBCVA0, IBCVA1","Third Party Billing set variables. (Routines formerly named DGCRVA, DGCRVA0, and DGCRVA1)"
+IBCVC,VALUE CODE FUNCTIONALITY
+IBD21P4,POST INIT - 6/11/96
+IBD3KENV,AICS 3.0 Environment Checker
+IBD3KPT,Post Init routine for AICS v 3.0 - 11 NOV 96
+"IBDE, IBDE1, IBDE1A, IBDE1B, IBDE2, IBDE3, IBDEHELP",The import / export utility for the encounter form.
+IBDE4,PUT FORMS AND BLOCKS INTO IMPORT / EXPORT UTILTIY
+IBDECLN,Clean up Data Qualifiers and Package interfaces
+IBDECLN1,Clean up Data Qualifiers and Package interfaces
+IBDECLN2,Clean up Data Qualifiers and Package interfaces
+IBDEI*,IB ENCOUNTER FORM IMP/EXP Routines
+IBDEPRE,PREINIT FOR USE BY IMP/EXP UTILITY
+IBDEPT,ENCOUNTER FORM - installation routine for AICS 2.1
+"IBDF10, IBDF10A, IBDF10B",Shifting blocks and the contents of blocks.
+IBDF10C,ENCOUNTER FORM (shift block contents - continued)
+"IBDF11, IBDF11A",Print Manager setup for the encounter form.
+IBDF12,Editing Tool Kit forms.
+IBDF13,Editing Tool Kit blocks.
+IBDF14,Clinic Setups Report
+IBDF14A,AICS LIST CLINIC SETUP
+IBDF15,List Clinics Using Forms Report.
+IBDF15A,AICS FORM USE BY DIVISION / CLINIC
+IBDF16,"Edit package interfaces, marking areas."
+IBDF17,Copy Check-off Sheets to encounter forms.
+IBDF18,Utility for providing the Problem List package with a list of clinic common problems from an encounter form.
+IBDF18A,ENCOUNTER FORM - utilities for PCE
+IBDF18A1,ENCOUNTER FORM - utilities for PCE
+IBDF18A2,WISC / TN - ENCOUNTER FORM - utilities for PCE
+IBDF18B,ENCOUNTER FORM - utilities for PCE
+IBDF18C,ENCOUNTER FORM - form ID utilities
+IBDF18D,ENCOUNTER FORM - form type utilities
+IBDF18E,ENCOUNTER FORM - PCE DEVICE INTERFACE utilities
+IBDF18E0,ENCOUNTER FORM - PCE DEVICE INTERFACE utilities
+IBDF18E1,ENCOUNTER FORM - PCE DEVICE INTERFACE utilities
+IBDF18E2,AICS Error Logging Routine
+IBDF18E3,ENCOUNTER FORM - PCE DEVICE INTERFACE utilities
+IBDF18E4,ENCOUNTER FORM - MISC INTERFACES utilities
+IBDF19,"Routine for deleting garbage, compiling forms."
+IBDF1A,"Printing a single encounter form, along with other reports defined via the Print Manager."
+"IBDF1B, IBDF1B1, IBDF1B1A, IBDF1B1B, IBDF1B2, IBDF1B3, IBDF1B5, IBDF1BA","Printing batches of encounter forms for appointments, along with other reports defined via the Print Manager."
+IBDF1C,Print a blank encounter form within the List Manager.
+IBDF2A,"Prints a form - device must be open, variables defined."
+IBDF2A1,ENCOUNTER FORM (IBDF2A continued)
+IBDF2A2,ENCOUNTER FORM (IBDF2A continued)
+"IBDF2B, IBDF2B1",Writes a data field to the form.
+"IBDF2D, IBDF2D1",Writes a selection list to the form.
+IBDF2D2,ENCOUNTER FORM - PRINT SELECTION LIST (cont'd)
+IBDF2D3,ENCOUNTER FORM - WRITE SELECTION LIST (cont'd)
+IBDF2E,Writes lines and text areas to the form.
+IBDF2F,Prints the form - the form image must be in an array.
+IBDF2F1,ENCOUNTER FORM - PRINT FORM (sends to printer)
+IBDF2F2,PRINT VA LOGO AS ANCHORS ON ENCOUNTER FORMS
+IBDF2G,ENCOUNTER FORM (prints input field)
+IBDF2H,ENCOUNTER FORM (prints hand print field)
+IBDF3,Edit selection groups.
+"IBDF4, IBDF4A",Edit selections.
+IBDF4C,CPT MODIFIER SELECTION
+"IBDF5, IBDF5A, IBDF5B, IBDF5C",Creating an array that contains the form for display via the List Manager; editing the form; creating new blocks on the form; moving and re-sizing blocks.
+IBDF5D,ENCOUNTER FORM (copy page)
+"IBDF6, IBDF6A, IBDFC",Adding and deleting forms to a clinic setup; creating and deleting forms.
+IBDF7,Creating a list of Tool Kit blocks for the List Manager; creating a new Tool Kit block.
+IBDF8,Displaying a Tool Kit block.
+"IBDF9, IBDF9A, IBDF9A1, IBDF9B, IBDF9B1, IBDF9C, IBDF9D, IBDF9E","Displaying a block, resizing it, editing its attributes and contents."
+IBDF9A3,"ENCOUNTER FORM (create, edit, delete selection list - continued)"
+IBDF9B2,"ENCOUNTER FORM (edit, delete, add multiple choice fields)"
+IBDF9B3,"ENCOUNTER FORM (edit, delete, add data fields)"
+IBDF9B4,"ENCOUNTER FORM (edit, delete, add Hand Print fields)"
+IBDFBK1,AICS broker Utilities
+IBDFBK2,AICS broker Utilities
+IBDFBK3,AICS broker Utilities
+IBDFBKR,"EF utility, receive and format data for PCE"
+IBDFBKS,Create form spec file for scanning
+IBDFBKS1,ENCOUNTER FORM - create form spec for scanning (Broker Version CONTINUATION)
+IBDFBKS2,Create form spec for scanning
+IBDFBKS3,ENCOUNTER FORM - create form spec for scanning (Broker Version)
+IBDFBKS4,Create form spec file for scanning
+IBDFC,ENCOUNTER FORM - CONVERSION UTILTY
+IBDFC1,ENCOUNTER FORM - CONVERTED FORMS LIST
+IBDFC2,ENCOUNTER FORM - converts a form for scanning
+IBDFC2A,ENCOUNTER FORM - converts a form for scanning (cont'd)
+IBDFC2B,ENCOUNTER FORM - converts a form for scanning
+IBDFC3,ENCOUNTER FORM - replace original form with converted form
+IBDFC4,ENCOUNTER FORM - print scanning form definition
+IBDFCG,CLINIC GROUP FORMS SCREEN
+IBDFCG1,CONT. of Clinic Group Enter Edit Screen - 1 1 95
+IBDFCMP,AICS list of components on a form
+IBDFCMP1,AICS list of components on a form (cont.)
+IBDFCNOF,AICS clinics with no forms
+IBDFDBS,Database Server Utilities
+IBDFDE,"AICS Data Entry, Entry point by form"
+IBDFDE0,"AICS Data Entry, Check out interview"
+IBDFDE1,"AICS Data Entry, Final check"
+IBDFDE10,AICS Data entry utility
+IBDFDE2,"AICS Data Entry, process selection lists"
+IBDFDE21,"AICS Data Entry, process selection lists"
+IBDFDE22,"AICS Data Entry, check selection rules"
+IBDFDE23,Select CPT Modifiers during Manual Data Entry.
+IBDFDE3,"AICS Manual Data Entry, process handprint fields"
+IBDFDE4,"AICS Manual Data Entry, process multiple choice fields"
+IBDFDE41,"AICS Data Entry, process selection lists"
+IBDFDE42,"AICS Data Entry, check selection rules"
+IBDFDE5,"AICS Manual Data Entry, Loader routine for 357.6"
+IBDFDE6,"AICS Manual Data Entry, Entry point by clinic"
+IBDFDE61,"AICS Manual Data Entry, process selection lists"
+IBDFDE7,"AICS Manual Data Entry, Entry point for Group Clinics"
+IBDFDE8,"AICS Manual Data Entry, Entry for no form no appt"
+IBDFDE9,"AICS Manual Data Entry, Report of inputs by form"
+IBDFDEA,AICS Data Entry API
+IBDFDVE,AICS edit printers file
+IBDFESP,AICS EDIT SITE PARAMS
+IBDFFRFT,AICS Free Forms Tracking Entry
+IBDFFSMP,"Print a sample of all encounter forms. - Dec 12, 1995@800."
+IBDFFT,FORMS TRACKING
+IBDFFT1,FORMS TRACKING CONTINUED - JUL 6 1995
+IBDFFT2,FORMS TRACKING
+IBDFFT3,ROUTINE TO QUEUE FORMS TRACKING REPORT - 13 NOV 96
+IBDFFT4,FORMS TRACKING
+IBDFFV,AICS FORM VALIDATION
+IBDFFV1,AICS FORM VALIDATION
+IBDFFV2,AICS FORM VALIDATION
+IBDFFV3,AICS FORM VALIDATION
+IBDFGRP,GROUP COPY - 7/25/95
+IBDFHLP,HELP CODE FOR SPECIAL INSTRUCTIONS
+IBDFLST,"Maintenance Utility Invalid Codes List - MAY 17, 1995"
+IBDFLST1,"Maintenance Utility Invalid Codes List - MAY 17, 1995"
+IBDFM1,Compiling bubbles and hand print fields.
+"IBDFN, IBDFN1, IBDFN2, IBDFN3, IBDFN4, IBDFN5, IBDFN6",Entry points used by the PACKAGE INTERFACE file #357.6) for interfacing with other packages.
+IBDFN10,ENCOUNTER FORM (selection routines - mostly for PCE files)
+IBDFN11,ENCOUNTER FORM (entry points for reprint of dynamic data)
+IBDFN12,ENCOUNTER FORM - SELECTORS
+IBDFN13,ENCOUNTER FORM (input transforms for AICS Data Types)
+IBDFN14,ENCOUNTER FORM - OUTPUTS
+IBDFN15,ENCOUNTER FORM - OUTPUTS
+IBDFN16,ENCOUNTER FORM (entry points for gaf project)
+IBDFN7,ENCOUNTER FORM - validate logic for data
+IBDFN8,ENCOUNTER FORM - PCE GDI INPUT TRANSFORMS
+IBDFN9,ENCOUNTER FORM - output transforms for data
+IBDFOSG,SCANNED EF FOR OUTPATIENTS WITH BILLS GENERATED REPORT
+IBDFOSG1,SCANNED ENCOUNTERS WITH BILLING DATA CONT.
+IBDFOSG2,"ENCOUNTERS WITH BILLING DATA CONT. - SEP 11, 1995"
+IBDFPCE,AICS UPDATE FROM PCE
+IBDFPE,ENCOUNTER FORMS QUEUEING PARAMETERS DISPLAY 1 31 94
+IBDFPE1,ENCOUNTER FORMS QUEUEING PARAMETERS DISPLAY CONT.
+IBDFPRG,AICS PURGE UTILITY
+IBDFPRG1,AICS PURGE UTILITY
+IBDFQB,"MAIN QUEUE JOB FOR ENCOUNTER FORM PRINTING - FEB 2, 1995"
+IBDFQEA,ENCOUNTER FORM - BUILD FORM (editing action for group's selections list)
+IBDFQEA1,ENCOUNTER FORM - BUILD FORM (editing action for group's selections list) cont.
+IBDFQS,"REQUEUE OF PRINT JOB FOR A SINGLE PARAMETER GROUP - FEB 9, 1995"
+IBDFQSL,ENCOUNTER FORM - Quick selection edit
+IBDFQSL1,ENCOUNTER FORM - Quick selection edit (cont.)
+IBDFQSL2,ENCOUNTER FORM - Quick selection edit (cont.)
+IBDFREG,ENCOUNTER FORM (prints for a single patient)
+IBDFRPC,AICS Return list of interfaces
+IBDFRPC1,Return list of selections
+IBDFRPC2,"Return list of selections, broker call"
+IBDFRPC3,AICS Identify patient form id
+IBDFRPC4,"AICS Pass data to PCE, Broker Call"
+IBDFRPC5,"AICS Pass data to PCE, Broker Call"
+IBDFRPC6,"AICS Pass data to PCE, Broker Call"
+IBDFSS,STATUS SELECT ROUTINE (FORMS TRACKING)
+IBDFSS1,"FORMS TRACKING SELECTED STATUS - JUL 6, 1995"
+IBDFST,"FORMS TRACKING STATISTICS - JUL 6, 1995"
+IBDFST1,"FORMS TRACKING STATISTICS - JUL 6, 1995"
+"IBDFU, IBDFU1, IBDFU10, IBDFU1A, IBDFU1B, IBDFU2, IBDFU2A, IBDFU2B, IBDFU2C, IBDFU3, IBDFU4, IBDFU5, IBDFU5A, IBDFU6, IBDFU7, IBDFU8, IBDFU9, IBDFUA",Utilities used for encounter forms.
+IBDFU1C,ENCOUNTER FORM (sets various parameters)
+IBDFU91,"ENCOUNTER FORM - transforms needed to validate, display, and pass data."
+IBDFUTI,Installation utilities Re-Compile Templates / x-refs
+IBDFUTL,"Maintenance Utility Routine - APR 20, 1995"
+IBDFUTL1,Maintenance Utility cont. - 4 20 95
+IBDFUTL2,MAINTENANCE UTILITY CONT. - 4/24/1995
+IBDFUTL3,MAINTENANCE UTILITY CONT. - 4/24/1995
+IBDNTEG,ISC / XTSUMBLD KERNEL - Package checksum checker
+IBDNTEG0,ISC / XTSUMBLD KERNEL - Package checksum checker
+IBDX*,"Generated or Compiled Routines for XREFS, PRINT TEMPLATES, INPUT TEMPLATES."
+IBDY*,"Mixed Post-Init, Pre-Init, and Environment Routines for released patches."
+IBEBR,Enter / Edit Billing Rates.
+IBEBRH,Help routine for Enter / Edit Billing Rates.
+"IBECEA, IBECEA0",Cancel / Edit / Add Charges - build charges array for list processor.
+IBECEA1,Cancel / Edit / Add Charges - logic for the Pass a Charge action.
+"IBECEA2, IBECEA21, IBECEA22",Cancel / Edit / Add Charges - logic for the Edit a Charge action.
+"IBECEA3, IBECEA31, IBECEA32, IBECEA33",Cancel / Edit / Add Charges - logic for the Add a Charge action.
+IBECEA34,Cancel / Edit / Add... Fee Support
+IBECEA35,Cancel / Edit / Add... TRICARE Support
+IBECEA36,Cancel / Edit / Add... Community Care (CC) Urgent Care Support
+IBECEA37,Cancel / Edit / Add... Community Care (CC) Urgent Care Visit Tracking Support – Remote APIs
+IBECEA38,Cancel / Edit / Add... Community Care (CC) Urgent Care Visit Tracking Support
+IBECEA39,Multi-site maintains UC VISIT TRACKING FILE (#351.82) - PULL
+IBECEA4,Cancel / Edit / Add Charges - logic for the Cancel a Charge action.
+"IBECEA5, IBECEA51","Cancel / Edit / Add Charges - logic for the Update Events action, and subsequent actions on the Update Events list."
+IBECEAMH,Cancel/ Edit / Add Charges – Mental Health Visit Tracking Utilities
+"IBECEAU, IBECEAU1, IBECEAU2, IBECEAU3, IBECEAU4",Cancel / Edit / Add Charges - utilities used by all actions.
+IBECEAU5,Cancel / Edit / Add CALC Observation CO-PAY
+IBECEAU6,Cancel a copay charge API (for COVID-19 period cancellations)
+IBECECQ1,Send/receive QRY & DSR HL7 messages for Inpatient Copay Accumulator interface
+IBECECQ2,Send/receive QRY & DSR HL7 messages for Inpatient Copay Accumulator interface continued
+IBECECU1,Send/receive DFT HL7 messages for Inpatient Copay Accumulator interface and file MEANS TEST BILLING CLOCK (#351) entries
+IBECECU2,File MEANS TEST BILLING CLOCK VERIFY (#351.3) entries
+IBECECX1,Retrieve existing billing clock and inpatient information for Inpatient Copay Accumulator interface
+IBECK,Checks status of filer
+IBECPF,Continuous Patient flag / un-flag
+IBECPTE,Enter and / or edit BASC table reference data
+IBECPTT,Transfers BASC rate group and status updates from the UPDATE BILLABLE AMBULATORY SURGICAL CODE file (#350.41) to the BILLABLE AMBULATORY SURGICAL CODE file (#350.4).
+IBECPTT,TRANSFERS CPT RATE UPDATES TO 350.4
+IBECPTZ,BASC transfer utility
+IBECUS,TRICARE PHARMACY ENGINE OPTIONS
+IBECUS1,TRICARE PHARMACY BILLING ENGINES
+IBECUS2,TRICARE PHARMACY BILL TRANSACTION
+IBECUS21,FILE TRICARE PHARMACY TRANSACTIONS
+IBECUS22,TRICARE PHARMACY BILLING UTILITIES
+IBECUS3,CANCEL TRICARE PHARMACY TRANSACTION
+IBECUSM,TRICARE PHARMACY BILLING OPTIONS
+IBECUSMU,PHARMACY BILLING OPTION UTILITIES
+IBECUSO,TRICARE PHARMACY BILLING OUTPUTS
+IBEF,Integrated Billing background filer
+IBEFCOP,"Background filer, Rx co-payment processor"
+IBEFSMUT,Gather and return individual patient billing information from either File #350 or File #399.
+IBEFUNC,Set of extrinsic functions
+"IBEFUNC1, IBEFUNC2",Set of extrinsic functions used in BASC billing
+IBEFUNC3,EXTRINSIC FUNCTIONS
+IBEFUR,UTILITY: FIND RELATED FIRST AND THIRD PARTY BILLS
+IBEFURF,UTILITY: FIND RELATED FIRST PARTY BILLS
+IBEFURT,UTILITY: FIND RELATED THIRD PARTY BILLS
+IBEFUTL,Utility program for filer options
+IBEFUTL1,Recompiles and cross references all IB templates.
+IBEMTBC,Category C billing clock maintenance
+"IBEMTF, IBEMTF1",Flag Stop Codes / Dispositions / Clinics
+IBEMTF2,List Non-Billable Stop Codes / Dispositions / Clinics
+IBEMTO,Bills all Means Test Outpatient co-payment charges that are on hold awaiting the new co-pay rate.
+IBEMTO1,Lists all Means Test Outpatient co-payment charges that are on hold awaiting the new co-pay rate.
+IBEMTSCR,Print billable types for visit co-pay
+IBEMTSCU,Print billable types for visit co-pay
+"IBEPAR, IBEPAR1","IB Site Parameter entry and edit. (Routines formerly named DGCRPAR, DGCRPAR1.)"
+IBEPTC,TP FLAG STOP CODES AND CLINICS
+IBEPTC1,TP FLAG STOP CODES AND CLINICS (CON'T.)
+IBEPTC2,TP LIST NON-BILLABLE STOP CODES AND CLINICS
+IBEPTC3,TP FLAG ALL CLINICS
+IBERS,User interface for the Appointment Check-off Sheet.
+IBERS1,"Search, sort, and print Appointment Check-off Sheets chosen by the user."
+IBERS2,Gather and store individual patient data for a Check-off Sheet.
+IBERS3,Gather and store individual patient PTF and billing diagnoses for a Check-off Sheet.
+IBERSE,Build and edit the CPT lists for the Check-off Sheets.
+IBERSI,"List and / or delete procedures on Check-off Sheets that are AMA inactive and / or nationally, locally, and billing inactive."
+IBERSP,Prints the formatted CPT list for the Check-off Sheets.
+IBERSP1,Creates the formatted CPT list for the Check-off Sheets.
+IBESTAT,Status display of IB site parameters and filer status.
+IBETIME,Capacity management utility
+IBINRPT,Indian Attestation Copay Exemption Report
+IBINUT1,Indian Attestation Copay Exemption Report Utilities
+IBJD,DIAGNOSTIC MEASURES UTILITIES
+IBJD1,DIAGNOSTIC MEASURES UTILITIES
+IBJDB1,BILLING LAG TIME REPORT
+IBJDB11,BILLING LAG TIME REPORT (COMPILE)
+IBJDB12,BILLING LAG TIME REPORT (OPT PRINT / SUMMARIES)
+IBJDB13,BILLING LAG TIME REPORT (INPT PRINT)
+IBJDB2,REASONS NOT BILLABLE REPORT (INPUT)
+IBJDB21,REASONS NOT BILLABLE REPORT (COMPILE)
+IBJDB22,REASONS NOT BILLABLE REPORT (PRINT)
+IBJDE,DM DATA EXTRACTION (MAIN ROUTINE)
+IBJDE1,DM DATA EXTRACTION (MENU OPTIONS / TRANSMIT E-MAIL)
+IBJDF1,THIRD PARTY FOLLOW-UP REPORT
+IBJDF11,THIRD PARTY FOLLOW-UP REPORT (COMPILE)
+IBJDF12,THIRD PARTY FOLLOW-UP REPORT (PRINT)
+IBJDF1H,THIRD PARTY FOLLOW-UP REPORT (HELP)
+IBJDF2,THIRD PARTY FOLLOW-UP SUMMARY REPORT
+IBJDF4,FIRST PARTY FOLLOW-UP REPORT
+IBJDF41,FIRST PARTY FOLLOW-UP REPORT (COMPILE)
+IBJDF42,FIRST PARTY FOLLOW-UP REPORT (PRINT)
+IBJDF43,FIRST PARTY FOLLOW-UP REPORT (COMPILE/PRINT SUMMARY)
+IBJDF4H,FIRST PARTY FOLLOW-UP REPORT (HELP)
+IBJDF5,CHAMPVA / TRICARE FOLLOW-UP REPORT
+IBJDF51,CHAMPVA / TRICARE FOLLOW-UP REPORT (COMPILE)
+IBJDF52,CHAMPVA / TRICARE FOLLOW-UP REPORT (PRINT)
+IBJDF53,CHAMPVA / TRICARE FOLLOW-UP REPORT (SUMMARY)
+IBJDF5H,CHAMPVA / TRICARE FOLLOW-UP REPORT (HELP)
+IBJDF6,MISCELLANEOUS BILLS FOLLOW-UP REPORT
+IBJDF61,MISC. BILLS FOLLOW-UP REPORT (COMPILE)
+IBJDF62,MISC. BILLS FOLLOW-UP REPORT (PRINT)
+IBJDF63,MISC. BILLS FOLLOW-UP REPORT (COMPILE/PRINT SUMMARY)
+IBJDF6H,MISCELLANEOUS BILLS FOLLOW-UP REPORT (HELP)
+IBJDF7,REPAYMENT PLAN REPORT
+IBJDF71,REPAYMENT PLAN REPORT (COMPILE)
+IBJDF72,REPAYMENT PLAN REPORT (PRINT)
+IBJDF7H,REPAYMENT PLAN REPORT (HELP)
+IBJDF8,AR PRODUCTIVITY REPORT
+IBJDF81,AR PRODUCTIVITY REPORT (COMPILE)
+IBJDF811,AR PRODUCTIVITY REPORT (COMPILE-cont.)
+IBJDF82,AR PRODUCTIVITY REPORT (PRINT)
+IBJDF8H,AR PRODUCTIVITY REPORT (HELP)
+IBJDF8I,ADD / EDIT IB DM WORKLOAD PARAMETERS
+IBJDF8I1,ADD / EDIT IB DM WORKLOAD PARAMETERS-(CONT.)
+IBJDF8R,AR WORKLOAD ASSIGNMENTS (PRINT)
+IBJDI1,PERCENTAGE OF COMPLETED REGISTRATIONS
+IBJDI11,PERCENTAGE OF COMPLETED REGISTRATIONS (CONT'D)
+IBJDI2,VETERANS WITH UNVERIFIED ELIGIBILITY
+IBJDI21,VETERANS WITH UNVERIFIED ELIGIBILITY (CONT'D)
+IBJDI3,NO EMPLOYER LISTING
+IBJDI4,PATIENTS WITH UNIDENTIFIED INSURANCE
+IBJDI41,PATIENTS WITH UNIDENTIFIED INSURANCE (CONT'D)
+IBJDI5,INSURANCE POLICIES NOT VERIFIED
+IBJDI6,SC VETS W/ NSC EPISODES OF INPT CARE
+IBJDI7,OUTPATIENT WORKLOAD REPORT
+IBJDIPR,PERCENTAGE OF PATIENTS PREREGISTERED REPORT
+IBJDNTEG,ISC / XTSUMBLD KERNEL - Package checksum checker
+IBJDU1,UTILIZATION WORKLOAD REPORT
+IBJPB,IBSP AUTOMATED BILLING SCREEN
+IBJPC,IBSP CLAIMS TRACKING PARAMETER SCREEN
+IBJPC1,Routine for Site Parameter Health Care Service Review (HCSR) screen (nodes 63-66).
+IBJPC2,Routine for HCSR Ward Parameter screen.
+IBJPC3,Clinic and Ward Inclusion list by payer for Site Parameter HCSR screen.
+IBJPI,IBJP eIV SITE PARAMETERS SCREEN
+IBJPI2,eIV SITE PARAMETERS SCREEN ACTIONS
+IBJPI3,INSURANCE VERIFICATION SITE PARAMETERS SCREEN ACTIONS
+IBJPI5,eIV SITE PARAMETERS SCREEN
+IBJPM,IBSP MCCR PARAMETERS SCREEN
+IBJPS,IBSP IB SITE PARAMETER SCREEN
+IBJPS1,IBSP IB SITE PARAMETER BUILD
+IBJPS2,IBSP IB SITE PARAMETER BUILD (CONT.)
+IBJPS3,"IB SITE PARAMETERS, PAY-TO PROVIDER"
+IBJPS4,"IB Site Parameters, Pay-To Provider Associations"
+IBJPS5,"IB Site Parameters, Revenue Codes"
+IBJPS6,"IB Site Parameters, Administrative Contractors"
+IBJPS7,"IB Site Parameters, Pay-To Provider Rate Types"
+IBJPS8,"IB Site Parameters, CMN CPT Inclusions CPT Codes"
+IBJTA1,TPI ACTIONS
+IBJTAD,Third Party Joint Inquiry (TPJI) Electronic Remittance Advice (ERA) / 835 ADDITIONAL INFORMATION SCREEN
+"IBJTBA, IBJTBA1",Used to display TPJI bill charge information.
+IBJTBB,TPI BILL DIAGNOSIS SCREEN
+IBJTBC,TPI BILL PROCEDURES SCREEN
+IBJTCA,TPI CLAIMS INFO BUILD
+IBJTCA1,TPI CLAIMS INFO BUILD
+IBJTCA2,TPI CLAIMS INFO BUILD (CONT)
+IBJTEA,TPI PATIENT ELIGIBLITY SCREEN
+IBJTED,TPJI EDI STATUS SCREEN
+IBJTEP,TPJI ERA / 835 INFORMATION SCREEN
+IBJTEP1,TPJI utility Routine for the IBJTEP and IBJTPE routines.
+IBJTLA,TPI ACTIVE BILLS LIST SCREEN
+IBJTLA1,TPI ACTIVE BILLS LIST BUILD
+IBJTLB,TPI INACTIVE LIST SCREEN
+IBJTLB1,TPI INACTIVE LIST BUILD
+IBJTNA,TPI INSURANCE SCREENS / ACTIONS
+IBJTNB,TPI INSURANCE POLICY / AB SCREENS / ACTIONS
+IBJTPE,TPJI ERA / 835 PRINT EEOB INFORMATION SCREEN
+IBJTNC,TPI INSURANCE PATIENT POLICIES
+"IBJTRA, IBJTRA1",Used to display Claims Tracking insurance communications.
+IBJTRX,TPJI screen for ECME response information
+IBJTTA,TPI AR ACCOUNT / CLAIM PROFILE
+IBJTTA1,TPI AR ACCOUNT / CLAIM PROFILE BUILD
+IBJTTB,TPI AR TRANSACTION PROFILE
+IBJTTB1,TPI AR TRANSACTION PROFILE BUILD
+IBJTTB2,TPI AR TRANSACTION PROFILE (CONT)
+IBJTTC,TPI AR COMMENT HISTORY
+IBJTU1,TPI UTILITIES
+IBJTU2,TPI UTILITIES
+IBJTU3,TPI UTILITIES – INS ADDRESS
+IBJTU31,TPI UTILITIES – INS
+IBJTU4,TPI UTILITIES – AR CALLS
+IBJTU5,TPI UTILITIES – BILLS / CLAIMS TRACKING
+IBJTU6,IB List Manager API. See Integration Agreement 5713.
+IBJU1,JBI UTILITIES
+IBJVDEQ,CBO Data Extract Queue Trigger
+IBJYL,List Template Exporter
+IBJYL1,List Template Exporter
+IBJYL2,List Template Exporter
+IBJYL3,List Template Exporter
+IBJYL4,List Template Exporter
+IBJYPT,IBJ V2.0 POST-INITIALIZATION ROUTINE
+IBMHRPT,Mental Health Copay Exemption Report
+IBMHSP,Mental Health Visit Tracking Inquiry
+IBMHSP1,Mental Health Visit Tracking Inquiry
+IBMHUT1,Mental Health Utilities
+IBMHVM,Mental Health Visit Tracking Maintenance
+IBMHVRP,Mental Health Visit Summary/Detail Report
+IBMHPMPY*,Mental Health Multi-Site Visit Tracking Maintenance
+IBMFNHLI,Process incoming MFN Messages for table updates related to X12 278 messages.
+IBNCDNC,DRUGS NON COVERED
+IBNCDNC1,DRUGS NON COVERED
+IBNCP*,IB routines related to ePharmacy / ECME processing and billing of electronic real-time prescriptions.
+IBNCPBB,ECME BACKBILLING
+IBNCPBB1,CONTINUATION OF ECME BACKBILLING
+IBNCPDP,APIS FOR NCPCP / ECME
+IBNCPDP1,PROCESSING FOR NEW RX REQUESTS
+IBNCPDP2,PROCESSING FOR ECME RESP
+IBNCPDP3,STORES NDC / AWP UPDATES
+IBNCPDP4,HANDLE ECME EVENTS
+IBNCPDP5,PROCESSING FOR ECME RESP FOR SECONDARY
+IBNCPDP6,TRICARE NCPDP TOOLS
+IBNCPDPC,CLAIMS TRACKING EDITOR for ECME
+IBNCPDPE,NCPDP BILLING EVENTS REPORT
+IBNCPDPH,ECME REPORT OF ON HOLD CHARGES FOR A PATIENT
+IBNCPDPI,ECME SCREEN INSURANCE VIEW AND UTILITIES
+IBNCPDPL,for ECME RESEARCH SCREEN ELIGIBILITY VIEW
+IBNCPDPR,ECME RELEASE CHARGES ON HOLD
+IBNCPDPU,UTILITIES FOR NCPCP
+IBNCPDPV,for ECME SCREEN VIEW PATIENT INSURANCE
+IBNCPDR,"ROI MANAGEMENT, LIST MANAGER"
+IBNCPDR1,ROI MANAGEMENT
+IBNCPDR2,"ROI MANAGEMENT, ADD ROI"
+IBNCPDR4,"ROI MANAGEMENT, ROI CHECK"
+IBNCPDR5,"ROI MANAGEMENT, EXPAND ROI"
+IBNCPDRA,ROI EXPIRATION REPORT USER SELECTION CRITERIA
+IBNCPDRB,ROI EXPIRATION REPORT DISPLAY
+IBNCPDS1,DISPLAY RX COB DETERMINATION
+IBNCPEB,BULLETINS FOR NCPDP
+IBNCPEV,NCPDP BILLING EVENTS REPORT
+IBNCPEV1,NCPDP BILLING EVENTS REPORT
+IBNCPEV3,NCPDP BILLING EVENTS REPORT-APIs for new BPS RPT NON-BILLABLE REPORT in the ECME application.
+IBNCPLOG,IB ECME EVNT REPORT
+IBNCPNB,UTILITIES FOR NCPCP
+IBNCPRR,Prescription Report for 3rd Party Billing cross check.
+IBNCPRR1,Prescription Report for 3rd Party Billing (Extrinsic Functions).
+IBNCPUT1,IB NCPDP UTILITIES
+IBNCPUT2,IB NCPDP UTILITIES
+IBNCPUT3,ePharmacy secondary billing
+IBNTEG*,IB integrity routines.
+IBOA31,List All Bills For a Patient Report. (Routine formerly named DGCRA31)
+IBOA32,Continuation of List All Bills For a Patient Report. Retrieves and displays Integrated Billing Actions. (Routine formerly named DGCRA32)
+IBOAMS,Revenue Code Totals by Rate Type Report. (Routine formerly named DGCRAMS1)
+"IBOBCC, IBOBCC1","Search, sort, and print the Unbilled BASC for Insured Patient Appointment Report."
+IBOBCR6,"Continuous Pt. Report - displays a listing of patients who have been continuously hospitalized since July 1, 1986."
+IBOBCRT,"Billing Cycle Inquiry - displays 90 day billing clocks, primary eligibility code, status, etc."
+IBOBL,List bills for an episode of care. (Routine formerly named DGCROBL)
+IBOCDRPT,Lists charges that may need to be cancelled because the patient is identified as Catastrophically Disabled.
+IBOCHK,Verifies links from IB to Pharmacy.
+IBOCNC,Determine Clinic CPT Usage Report search parameters from user input.
+IBOCNC1,Search and sort the Clinic CPT Usage Report.
+IBOCNC2,Print the Clinic CPT Usage Report.
+IBOCOSI,"Search, sort, and print the inactive CPT codes on Check-off Sheets Report."
+IBOCPD,Option for printing the full or summary Clerk Productivity Report.
+IBOCPDS,"Search, sort, and print the Clerk Productivity Summary Report."
+IBODISP,Brief and full inquiry to Integrated Billing Actions.
+IBODIV,Select division or clinic.
+"IBOEMP, IBOEMP1, IBOEMP2",List of employed patients with no insurance coverage.
+IBOHCK,CHECK FOR IB CHARGES ON HOLD
+IBOHCR,RELEASE / UPDATE A PATIENTS CHARGES ON HOLD
+IBOHCT,CHECK FOR IB CHARGES ON HOLD
+IBOHDT*,REPORT OF CHARGES ON HOLD > 60 DAYS
+IBOHDT1,REPORT OF CHARGES ON HOLD > 60 DAYS-CONT
+IBOHFIX,CLEAN UP ROUTINE FOR PATCH IB*2*95
+IBOHIST,HISTORY OF CHARGES ON HOLD REPORT
+"IBOHLD1, IBOHLD2",Report of Category C Charges On Hold
+IBOHPT*,Report of Charges On Hold for a Patient
+IBOHPT1,REPORT OF ON HOLD CHARGES FOR A PATIENT
+IBOHPT2,ON HOLD CHARGE INFO / PT CONT.
+IBOHRAR,RELEASED CHARGES REPORT
+IBOHRL,AUTO-RELEASE CHARGES ON HOLD > 90 DAYS
+IBOHTOT,COUNT / AMT OF CHARGES ON HOLD REPORT
+IBOLK,"Patient Billing Inquiry - user interface, prints IB Actions."
+IBOLK1,Address Inquiry
+IBOMBL,MCCR MAS Billing Log. (Routine formerly named DGCROMBL.)
+IBOMHC,COMPACT Act Copay Review Report
+IBOMTC,Category C Activity Listing - user interface
+IBOMTC1,Category C Activity Listing - compilation and output
+IBOMTE,Estimate Category C Charges - user interface
+IBOMTE1,Estimate Category C Charges - output
+IBOMTE2,Estimate Category C Charges - compile charges
+IBOMTLTC,MT / LTC CO-PAY REMOTE QUERY
+IBOMTP,Single Patient Cat C Profile - user interface
+IBOMTP1,Single Patient Cat C Profile - compilation and output
+IBORAT,Top level routine for Billing Rates Listing
+IBORAT1A,Builds a temp file of data from the IB ACTION CHARGE file (#350.2).
+IBORAT1B,Parses the temp file built by IBORAT1A and calculates effective dates for IB ACTION CHARGES.
+IBORAT1C,Writes the IB ACTION CHARGES to the selected device.
+IBORAT2A,Filters the BILLING RATES file (#399.5) to build a temp file of billing rates.
+IBORAT2B,Parses the temp file built by IBORAT2A and calculates effective dates for BILLING RATES.
+IBORAT2C,Writes the BILLING RATES to the selected device.
+"IBORT, IBORT1","MCCR MAS Billing Totals Report. (Routines formerly named DGCRORT, DGCRORT1.)"
+IBOSCDC,SERVICE CONNECTED DETERMINATION CHANGE REPORT
+IBOSCDC1,SERVICE CONNECTED DETERMINATION CHANGE REPORT UTILITIES
+IBOSRX,POTENTIAL SECONDARY RX CLAIMS REPORT
+IBOST,Statistics report routine
+"IBOSTUS, IBOSTUS1","Bill Status Report. (Routines formerly named DGCROST, DGCROST1)"
+"IBOTR, IBOTR1, IBOTR11","Insurance Payment Trend Report user interface. (Routines IBOTR and IBOTR1 were formerly named DGCROTR, DGCROTR1)"
+IBOTR2,Insurance Payment Trend Report data compilation. (Routine formerly named DGCROTR2)
+"IBOTR3, IBOTR4","Insurance Payment Trend Report output. (Routines formerly named DGCROTR3, DGCROTR4)"
+IBOTRR,ROI Expired Consent Report
+"IBOUNP1, IBOUNP2, IBOUNP3",Inpatients w/Unknown or Expired Insurance Report
+"IBOUNP4, IBOUNP5, IBOUNP6",Outpatients’ w/Unknown or Expired Insurance Report
+IBOUTL,Utility program for output reports.
+"IBOVOP, IBOVOP1, IBOVOP2",Category C Outpatient / Events Report
+IBP,Archive / Purge - option driver
+IBP431,POST INSTALL FOR IB*2.0*431 Reformats data in ^IBM(361.1 for HIPA 5010 changes.
+IBPA,Archive / Purge - Archive billing data
+IBPEX,Contains the logic to purge entries from the BILLING EXEMPTIONS file (#354.1). This routine will not purge entries for approximately two years from its release date.
+"IBPF, IBPF1",Archive / Purge - Find Billing Data to Archive
+IBPFU,Archive / Purge - Find Billing Data to Archive utilities
+IBPO,Archive / Purge - Outputs - List Archive / Purge Log Entries; Archive / Purge Log Inquiry; List Search Template Entries.
+IBPP,Archive / Purge - purge billing data
+"IBPU, IBPU1, IBPU2",Archive / Purge - general utilities
+IBPUBUL,Archive / Purge - generate mail message after archive / purge operation
+IBPUDEL,Archive / Purge - delete entries from a search template
+IBQL356,UM ROLLUP - IBT DATA EXTRACTS
+IBQL356A,UM ROLLUP - IBT DATA EXTRACTS CONT.
+IBQL538,IBQ EXTRACT DATA
+IBQLCHK,UM ROLLUP - CHECK INFO. IN IB(array)
+IBQLD1,ACUTE / NON-ACUTE DOWNLOAD
+IBQLD1A,ACUTE / NON-ACUTE DOWNLOAD
+IBQLD2,PATIENT DOWNLOAD TO SPREADSHEET
+IBQLD2A,PATIENT DOWNLOAD TO SPREADSHEET
+IBQLD3,PATIENT / PROVIDER REVIEW DOWNLOAD
+IBQLD3A,PROVIDER / PATIENT DOWNLOAD
+IBQLD4,ACUTE / NON-ACUTE REPORT
+IBQLD4A,ACUTE / NON-ACUTE DOWNLOAD
+IBQLLD,LOAD UMR FILE
+IBQLLD1,LOAD UMR FILE
+IBQLLD2,LOAD UMR FILE / EDIT CHECK ORDER
+IBQLPL,PATIENTS QUALIFY / MISSING INFO LIST
+IBQLPL1,PATIENTS QUALIFY / MISSING INFO LIST
+IBQLPL2,PRINT PATIENTS QUALIFY / MISSING LIST
+IBQLPL3,PATIENTS QUALIFY / MISSING LIST
+IBQLPOST,CREATE IBQ ROLLUP MAILGROUP POST INT
+IBQLPRE,PRE INSTALL INIT
+IBQLPRG,PURGE UMR FILE AFTER ROLLUP
+IBQLR1,ACUTE / NON-ACUTE REPORT
+IBQLR1A,ACUTE / NON-ACUTE REPORT
+IBQLR1B,ACUTE / NON-ACUTE REPORT
+IBQLR2,PATIENT REPORT
+IBQLR2A,PATIENT REPORT
+IBQLR3,PATIENT / PROVIDER REVIEW REPORT
+IBQLR3A,PROVIDER / PATIENT REPORT
+IBQLR4,ACUTE / NON-ACUTE REPORT
+IBQLR4A,ACUTE / NON-ACUTE REPORT
+IBQLSCR,SCREEN DUMP OF RAW DATA FOR DOWNLOAD SPREADSHEET
+IBQLT,TRANSMIT DATA
+IBQLT5,TRANSMIT PREVIOUS ROLLUPS
+IBQLT5A,TRANSMIT PREVIOUS ROLLUPS
+IBQYIN,INITIALIZATION ROUTINE FOR PATCH IBQ*1*1
+IBQYPT,POST-INITIALIZATION FOR PATCH IBQ*1*1
+IBR,"Totals charges, passes to Accounts Receivable, and subsequently updates IB actions."
+IBRBUL,Sends a mail message to the IB Category C mail group informing it that Category C charges have been determined for a veteran with insurance.
+IBRCON1,Allows the user to do a lookup on a cross-reference of patients with converted charges and then select one for processing.
+IBRCON2,Passes all outpatient converted charges prior to a user-selected date to Accounts Receivable by calling routine ^IBR.
+IBRCON3,Top level routine for the IBRCON1 and IBRCON2.
+IBRFIHL1,HL7 Process Incoming EHC_E12 Messages
+IBRFIHL2,HL7 Process Incoming EHC_E12 Messages (cont.)
+IBRFIHLI,Incoming HL7 messages
+IBRFIHLU,HL7 Utilities
+IBRFIN,RFAI Message Detail Worklist
+IBRFIWL,LIST OF Request For Additional Information (RFAI) SCREEN
+IBRFIWL1,RFAI Message Detail Worklist
+IBRFIWLA,LIST OF Request For Additional Information (RFAI) SCREEN
+"IBRFN, IBRFN1, IBRFN2",Routine contains supported calls for Accounts Receivable.
+IBRFN3,Passes bill / claims info to Accounts Receivable.
+IBRFN4,Contains utility calls for IB / AR Extract.
+IBRREL,Release Means Test charges placed on hold.
+IBRSUTL,ASCD INTERFACE UTILITIES
+IBRUTL,Utilities for the IB / Accounts Receivable interface.
+IBRXUTL,PHARMACY API CALLS
+IBRXUTL1,BP / BDM - PHARMACY API CALLS
+IBSDU,ACRP API UTILITIES
+IBTASDB,MAIN RTN FOR VTU VISTA TABLE UTILITY
+IBTASDBUTL,UTILITY APIS FOR VTU VISTA TABLE UTILITY
+IBTASFAC,"Facilities RPC, used by the TAS application."
+IBTASHLT,HEALTH CHECK RPC
+"IBTOAT, IBTOAT1, IBTOAT2",These routines print the Admission Sheet.
+"IBTOBI, IBTOBI1, IBTOBI2, IBTOBI3, IBTOBI4",These routines print the Claims Tracking summary for billing.
+"IBTODD, IBTODD1",These routines print the Days Denied Report for Claims Tracking.
+IBTODD2,CLAIMS TRACKING DENIED DAYS REPORT
+IBTOECT,ENHANCED CLAIMS TRACKING REPORTS
+IBTOLR,This routine prints the list of cases in Claims Tracking requiring Random Sample.
+IBTONB,This routine prints unbilled care that is billable in Claims Tracking.
+IBTOPW,This routine prints the Pending Reviews Report.
+IBTOSA,This routine prints the Scheduled Admissions with Insurance Report.
+"IBTOSUM, IBTOSUM1, IBTOSUM2",These routines print the MCCR / UR Summary Report.
+IBTOTR,This routine prints the Claims Tracking Inquiry.
+IBTOUA,This routine prints the Unscheduled Admissions with Insurance Report.
+"IBTOUR, IBTOUR1, IBTOUR2, IBTOUR3, IBTOUR4, IBTOUR5",These routines print the Claims Tracking UR Activity Report.
+IBTOVS,This routine prints a list of billable visits from Claims Tracking by visit type.
+IBTPRPT,Third Party Veteran Charge Report
+"IBTRC, IBTRC1, IBTRC2, IBTRC3, IBTRC4","These routines display the list of Insurance Reviews for a visit and allow for editing of the data on one or more reviews, as well as adding or deleting reviews."
+"IBTRCD, IBTRCD0, IBTRCD1",These routines create the expanded display of a single Insurance Review and allow for editing of the review.
+"IBTRD, IBTRD1","These routines display the list of denials and appeals and allow for adding, editing, and deleting of the data on one or more of the listed items."
+"IBTRDD, IBTRDD1",These routines create the expanded display of a single denial or appeal and for editing of the entry.
+"IBTRE, IBTRE0, IBTRE1, IBTRE2, IBTRE20, IBTRE3","These routines display the list of Claims Tracking entries (inpatient visits, outpatient visits, prescription refills) for a patient, and allow for adding, editing, and deleting of visits on the list."
+IBTRE4,This routine allows for editing of inpatient procedures in Claims Tracking.
+IBTRE5,This routine allows for the editing of inpatient providers in Claims Tracking.
+IBTRE6,This routine allows for the editing of inpatient procedures in Claims Tracking.
+"IBTRED, IBTRED0, IBTRED01, BTRED1, IBTRED2",These routines create the expanded display of a single entry in Claims Tracking and editing on the displayed data.
+IBTRH1,Contains the main Entry Points for the HCSR Worklist.
+IBTRH1A,Contains Entry Points and Functions used in filtering / displaying the HCSR Worklist.
+IBTRH1B,Contains Entry Points and Functions used in filtering / displaying the HCSR Worklist.
+IBTRH2,HCSR Worklist Expand Entry
+IBTRH2A,HCSR Worklist Expand Entry continued
+IBTRH2B,HCSR Worklist Expand Entry - Send
+IBTRH3,IBT HCSR Response View
+IBTRH3A,IBT HCSR Response View – Display set up
+IBTRH3B,IBT HCSR Response View – Display set up
+IBTRH5,HCSR Response Worklist
+IBTRH5A,HCSR Create 278 Request
+IBTRH5B,Contains Entry Points and Functions used in creating a 278 request from a selected entry in the HCSR Response Worklist.
+IBTRH5C,Contains Entry Points and Functions used in creating a 278 request from a selected entry in the HCSR Response Worklist.
+IBTRH5D,Contains Entry Points and Functions used in creating a 278 request from a selected entry in the HCSR Response Worklist.
+IBTRH5E,Contains Entry Points and Functions used in creating a 278 request from a selected entry in the HCSR Response Worklist.
+IBTRH5F,Contains Entry Points and Functions used in creating a 278 request from a selected entry in the HCSR Response Worklist.
+IBTRH5G,Contains Entry Points and Functions used in creating a 278 request from a selected entry in the HCSR Response Worklist.
+IBTRH5H,Contains Entry Points and Functions used in creating a 278 request from a selected entry in the HCSR Response Worklist.
+IBTRH5I,Contains Entry Points and Functions used in creating a 278 request from a selected entry in the HCSR Response Worklist.
+IBTRH5J,Contains Entry Points and Functions used in creating a 278 request from a selected entry in the HCSR Response Worklist.
+IBTRH5K,Contains Entry Points and Functions used in creating a 278 request from a selected entry in the HCSR Response Worklist.
+IBTRH6,HCSR Send 278 Short Worklist
+IBTRH7,Entry Point for IBT HCSR MANUAL 278 ADD Protocol
+IBTRH8,Entry Point to display X12 278 message in X12 format.
+IBTRH8A,Additional routine to display X12 278 message in X12 format
+IBTRHDE,HCSR Patient Events Search
+IBTRHDE1,HCSR Auto Trigger of 278X215 Inquiry
+IBTRHLI,Receive and store 278 Response message
+IBTRHLI1,Receive and store 278 Response message
+IBTRHLI2,Receive and store 278 Response message
+IBTRHLI3,Receive and store 278 Response message
+IBTRHLO,Create and send 278 Inquiry
+IBTRHLO1,Create and send 278 Inquiry cont.
+IBTRHLO2,Create and send 278 Inquiry cont.
+IBTRHLU,Utilities used to receive and store 278 Response message.
+IBTRHRC,CLAIMS TRACKING 278 CERTIFICATION REPORT
+IBTRHRD,CLAIMS TRACKING 278 DELETION DISPOSITION REPORT
+IBTRHRS,CLAIMS TRACKING 278 STATISTICAL VOLUME REPORT
+IBTRKR,Invoked by the inpatient event driver and automatically creates an inpatient Claims Tracking entry for specific admissions.
+IBTRKR0,CLAIMS TRACKING - RANDOM SELECTION BULLETIN
+IBTRKR1,The random sample generator for determining which admissions will be part of the QM mandated random sample.
+IBTRKR2,This routine is invoked by the nightly background job and adds scheduled admissions to Claims Tracking.
+"IBTRKR3, IBTRKR31",Adds prescription refill information to Claims Tracking.
+"IBTRKR4, IBTRKR41",Add outpatient encounters to Claims Tracking.
+IBTRKR5,This routine adds prosthetics to Claims Tracking.
+IBTRKRBA,Claims tracking - random selection bulletin
+IBTRKRBD,Claims tracking - deleted admission bulletin
+IBTRKRBR,Claims tracking - relinker bulletin
+IBTRKRU,Claims tracking file utilities
+IBTRP,Displays and allows editing of Claims Tracking parameters.
+"IBTRPR, IBTRPR0, IBTRPR01, IBTRPR1, IBTRPR2",These routines display pending hospital insurance reviews and perform necessary actions on these reviews.
+IBTRR,ROI consent records display and editing in Claims Tracking.
+IBTRR1,ROI consent records display and editing in Claims Tracking.
+"IBTRV, IBTRV1, IBTRV2, IBTRV3, IBTRV31","These routines display the list of hospital reviews for a visit and allow for adding, editing, and deleting of the entries listed."
+"IBTRVD, IBTRVD0, IBTRVD1",These routines create the expanded display of a single hospital review and allow editing of the displayed data.
+IBTUB,UNBILLED AMOUNTS MENU
+IBTUBAV,UNBILLED AMOUNTS - AVERAGE BILL AMOUNT LOGIC
+IBTUBAV1,UNBILLED AMOUNTS - AVERAGE BILL AMOUNT LOGIC
+IBTUBO,UNBILLED AMOUNTS - GENERATE UNBILLED REPORTS
+IBTUBO1,UNBILLED AMOUNTS - GENERATE UNBILLED REPORTS
+IBTUBO2,UNBILLED AMOUNTS - GENERATE UNBILLED REPORTS
+IBTUBO3,UNBILLED AMOUNTS - GENERATE UNBILLED REPORTS
+IBTUBOA,UNBILLED AMOUNTS - GENERATE UNBILLED REPORTS
+IBTUBOU,UNBILLED AMOUNTS (UTILITIES)
+IBTUBUL,UNBILLED AMOUNTS
+IBTUBV,UNBILLED AMOUNTS - VIEW UNBILLED DATA
+"IBTUTL, IBTUTL1, IBTUTL2, IBTUTL3, IBTUTL4, IBTUTL5","These utility routines perform the creation of new entries in Claims Tracking, insurance reviews, and hospital reviews."
+"IBVCB, IBVCB1, IBVCB2",View Cancelled Bill Report
+IBUATS*,Reserved for Future Use.
+IBUCERP,Urgent Care Exception Report
+"IBUCMM, IBUCMM1",Urgent Care Visit Summary / Detail Report
+"IBUCSP, IBUCSP1",Urgent Care Visit Tracking Inquiry Report
+IBUCMM,Urgent Care Visit Maintenance Utility
+IBX*,"Generated or Compiled Routines for XREFS, PRINT TEMPLATES, INPUT TEMPLATES."
+IBY***EN,ENVIRONMENT CHECKS FOR IB PATCH
+IBY***PO,POST-INSTALLATION FOR IB PATCH
+IBY***PR,PRE- INSTALLATION FOR IB PATCH

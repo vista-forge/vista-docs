@@ -1,0 +1,16 @@
+AO,Agent Orange
+ASCD,Automated Service Connected Designation
+CPRS,Computerized Patient Record System
+CPRS,"CPRS is the patient’s electronic medical record. It is a compilation of information entered directly into CPRS and information gathered from ancillary services, including but not limited to, orders, progress notes, discharge summaries, medications, problems, imaging impressions, and laboratory results."
+Encounter,"A contact between a patient and a provider who has primary responsibility for assessing and treating the patient at a given contact, exercising independent judgment. A patient may have multiple encounters per visit. Outpatient encounters include scheduled appointments and walk-in unscheduled visits. A clinician’s telephone communications with a patient may be represented by a separate visit entry. If the patient is seen in an outpatient clinic while an inpatient, this is treated as a separate encounter."
+ICD,International Classification of Diseases
+ICD-9-CM,International Classification of Diseases Clinical Modification V.9
+Non-Count Clinic,A clinic whose visits do not affect Automated Management Information Systems (AMIS) statistics.
+NSC,Non-Service Connected
+PCE,Patient Care Encounter
+Provider,"The entity, which furnishes health care to a consumer. This definition includes an individual or defined group of individuals who provide a defined unit of health care services (defined=codable) to one or more individuals at a single session."
+SC,Service Connected
+SCOUT,SERVICE CONNECTION OBJECTIVE UPDATE TOOL
+VA,Department of Veterans Affairs
+VBA,Veterans Benefits Administration
+VHA,Veterans Health Administration

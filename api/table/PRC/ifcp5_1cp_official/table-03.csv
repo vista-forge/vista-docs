@@ -1,0 +1,31 @@
+Assigned Position or IFCAP Role,External Name,Internal Name,Associated Security Key(s)
+Service Chief or designated Control Point Official,Control Point Official’s Menu,PRCSCP OFFICIAL,PRCSCPO
+Control Point Clerk,Control Point Clerk’s Menu,PRCSCP CLERK,
+Person who requests goods but doesn’t have access to Control Point Records,Requestor‘s Menu,PRCSREQUESTOR,
+"Chief, Personal Property Management or designee/Accountable Officer",Accountable Officer Menu,PRCHUSER PPM,PRCHADVOUCHER PRCH TRANSACTION COMPLETE PRCHPM CS PURGE CODE SHEETS PRCHPM CS PURGE ALL PRCHPM CS TRANSMIT PRCPW MGRKEY PRCPW ADJAPPR PRCNPPM
+PPM Clerk or person responsible for creating requisitions and LOG I code sheets,Requisition Clerk Menu,PRCHPM REQUISITION CLK MENU,PRCHADVOUCHER PRCHPM CS PURGE CODE SHEETS PRCHPM CS PURGE ALL PRCHPM CS TRANSMIT PRCH TRANSACTION COMPLETE
+"Chief, Purchasing and Contracting or designee",Purchasing Agent Menu,PRCHUSER PA,PRCHADVOUCHER PRCHASSIGN PRCHIMP PRCHRPT PRCH TRANSACTION COMPLETE
+Purchasing Agent,Purchasing Agent Menu,PRCHUSER PA,PRCHADVOUCHER PRCHIMP PRCHRPT PRCH TRANSACTION COMPLETE
+"Chief, Warehouse or designee",Warehouse Menu,PRCHUSER WHSE,PRCHRECDEL
+Warehouse Worker,Warehouse Menu,PRCHUSER WHSE,
+Fiscal Application Coordinator,Fund Distribution & Accounting Menu,PRCF MASTER,PRCFA SUPERVISOR PRCFA PURGE CODE SHEETS PRCFA TRANSMIT PRCF CC/SA MISMATCH OVERRIDE PRCFA VENDOR EDIT
+Budget Analyst,Fund Distribution Program Menu,PRCB MASTER,PRCF CC/SA MISMATCH OVERRIDE PRCFA SUPERVISOR
+"Chief, Accounting or designee",Accounting Technician Menu,PRCFA ACCTG TECH,PRCFA SUPERVISOR PRCFA PURGE CODE SHEETS PRCFA TRANSMIT PRCFA VENDOR EDIT PRCHPM CS PURGE CODE SHEETS PRCHPM CS PURGE ALL PRCHPM CS TRANSMIT PRCF CC/SA MISMATCH OVERRIDE PRCASVC
+Accounting Technician,Accounting Technician Menu,PRCFA ACTTG TECH,PRCFA VENDOR EDIT PRCHPM CS PURGE CODE SHEETS PRCHPM CS PURGE ALL PRCHPM CS TRANSMIT PRCF CC/SA MISMATCH OVERRIDE PRCASVC
+Item File Managers,Item File Edit,PRCHPC ITEM EDIT,PRCHITEM MASTER
+Fiscal Staff,Transaction Report – eCMS/IFCAP,PRCHJ TRANS REPORT3,PRCHJFIS
+Voucher Auditor,Payment /Invoice Tracking Menu,PRCFD PAYMENTS MENU,PRCFA VENDOR EDIT
+Person in A&MM responsible for Warehouse Inventory,Warehouse Inventory,PRCPW MAIN MENU,PRCPW MGRKEY PRCPW ADJAPPR PRCNWHSE*
+Person in Primary Inventory Point responsible for maintaining Inventory,Primary – General Inventory/Distribution Menu,PRCP MAIN MENU,PRCP MGRKEY*
+Person on the ward/clinic responsible for maintaining Inventory,Secondary – General Inventory/ Distribution Menu,PRCP2 MAIN MENU,PRCP2 MGRKEY PRCPSSQOH*
+A&MM and Fiscal Application Coordinators,IFCAP Application Coordinator Menu,PRCHUSER COORDINATOR,PRCFA SUPERVISOR
+A&MM/Logistics Application Coordinators,IFCAP Application Coordinator Menu,PRCHUSER COORDINATOR,PRCPAQOH* PRCPODI PRCHPM CS PURGE CODE SHEETS PRCHPM CS PURGE ALL PRCHPM CS TRANSMIT
+Application Coordinator and Inventory Point Managers,Barcode Manager Menu,PRCT MGR,
+Service Personnel responsible for performing Inventory,Barcode User,PRCT BARCODE USER,
+Service Personnel responsible for performing Inventory,Labels,PRCT LABELS,
+IRM Service Personnel,Barcode Programmer,PRCT PROGRAMMER,PRCT MGR
+Station Purchase Card Coordinator,Purchase Card Coordinator,PRCH CARD COORDINATOR MENU,
+Service personnel ordering using a Credit Card,Purchase Card Menu,PRCH PURCHASE CARD MENU,
+Service personnel designated as Credit Card approving officials,Approving Official Menu,PRCH APPROVE,PRCH AR
+Service Control Point personnel ordering contract items,Delivery Orders Menu,PRCH DELIVERY ORDER MENU,
+* Manager Only ** If on-site automated supply stations are interfaced to GIP.,,,

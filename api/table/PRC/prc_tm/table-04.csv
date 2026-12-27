@@ -1,0 +1,15 @@
+Routine,Description
+PRC0A,General Questions Utility
+PRC0B,Utility
+PRC0B1,Utility
+PRC0B2,Task/Device/MailMan Utility
+PRC0C,Utility (2)
+PRC0D,IFCAP Utility
+PRC0E,FMS Document Inquiry Utility
+PRC0F,IFCAP A/E/D File Utility
+PRC0G,IFCAP Utility
+PRC1358C,1358 Compliance Reports
+PRC5129,Sends IFCAP Users by Roles Counts
+PRC5A,Pre-Install Routine Defined In Package File
+PRC5B5,Receiver Of AAF-Document From FMS V5
+PRC7B,Receiver/Copy FND/PCL/PAC/CPF FMS Message For V5

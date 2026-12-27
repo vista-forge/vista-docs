@@ -1,0 +1,23 @@
+Routine,Description
+XT73A143,Pre-transportation routine for XT\*7.3\*143.
+XT73P143,Post-transportation routine for XT\*7.3\*143.
+XTVSCP,Protocol code for XTVS PKG EXT CRT PARAM.
+XTVSHELP,This routine contains Help text.
+XTVSHLP1,This routine contains Help text.
+XTVSHLP2,This routine contains Help text.
+XTVSLAPI,API code.
+XTVSLDE,Protocol code for XTVS PKG MGR EXT DISP ACTION.
+XTVSLM,Protocol code for XTVS PACKAGE MANAGER.
+XTVSLN,Protocol code for XTVS PKG MGR EXTRACT MNGR.
+XTVSLNA1,Protocol code for XTVS PKG MGR EXTRACT MNGR \#2.
+XTVSLP,Protocol code for XTVS PKG MGR PARAM DISPLAY.
+XTVSLPC,Protocol code for XTVS PKG MGR PARAM COMPARE.
+XTVSLPD1,API code \#1 for XTVS PKG MGR PARAM COMPARE protocol.
+XTVSLPD2,API code \#2 for XTVS PKG MGR PARAM COMPARE protocol.
+XTVSLPDC,Protocol code for XTVS PKG MGR PARAM CAPTN DISP.
+XTVSLPER,Protocol code for XTVS PKG MGR PARAM ERROR DISP.
+XTVSLPR1,API code for XTVS PKG MGR PARAM ERROR DISP protocol.
+XTVSLR,Protocol code for XTVS VISTA SIZE RPT.
+XTVSRFL,API code for XTVS VISTA SIZE RPT protocol.
+XTVSRFL1,API code for XTVS VISTA SIZE RPT protocol and the XTVS PKG EXTRACT SERVER option.
+XTVSSVR,XTVS PKG EXTRACT SERVER option code.

@@ -1,0 +1,24 @@
+Action Code,Description
+A,Answer—Send a new message to the sender of the message.
+B,Back up to review the original message or a specific response.
+C,Create a Copy of the message.
+D,Delete the message.
+E,Edit a message you created but haven't sent to any other recipients other than yourself.
+F,Forward the message to other recipients.
+H,Print the message without a header (Headerless).
+I,"Ignore the message, leave it in this basket."
+IN,Make a message that you created INformation Only (Toggle).
+L,"Make a message ""New"" at a Later date and time."
+N,"Toggle a message as ""New"" or ""Not New."""
+P,Print the message with a header.
+Q,Query the message to obtain general addressee information.
+Q xxx,Query the message to obtain specific information on a particular recipient.
+QD,Query the message to obtain Detailed information on a all recipients.
+QN,Query the message to obtain Network and detailed recipient information on a message.
+R,Reply to the message.
+S,Save the message to another basket.
+T,Terminate the message from this basket.
+V,Edit the Vaporize Date so the message is deleted from your mailbox at a later date and time.
+W,Write a new message while reading another message.
+X,EXtract KIDS or PackMan message (list of specific actions).
+^,Exit the message.

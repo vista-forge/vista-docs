@@ -1,0 +1,22 @@
+Date,Revised Pages,Patch Number,Description
+,,,REDACTED
+9/2010,"i-ii, 174",PSJ*5*232,Deleted paragraph referring to Start/Stop date prompts of Action Profile #1 option as this is not how the option works. REDACTED
+06/2010,"i-v, 33-34, 25a-25d, 124a-124b, 124e-124f, 239-241",PSJ*5*113,"Added new Order Validation Requirements. Removed Duplicate Order Check Enhancement functionality, (removed in a prior patch). REDACTED"
+02/2010,"i-ii, iv-v, 192a-b, 214a- b, 239-241",PSJ*5*214,Updated Table of Contents to include new sections. Added new sections 8.1.5 and 8.2.4 to reference Patients on Specific Drug(s) option that is now commonly used by pharmacists who may have been assigned this option directly and not as part of the Supervisor’s Menu. Added Patients on Specific Drug(s) option to the Index. REDACTED
+12/2009,"56, 56a, 56b iii",PSJ*5*222,Added description of warning displayed when finishing a Complex Unit Dose Order with overlapping admin times. Corrected page numbers in Table of Contents. REDACTED
+07/2009,43,PSJ*5*215,"When Dispense Drug is edited for an active Unit Dose, an entry is added to the activity log. REDACTED"
+02/2009,226,PSJ*5*196,Update to IV Duration REDACTED
+0829 /2008,"iii, 20-27, 54, 68-76, 94-95, 104-106, 236, 240-241",PSJ*5*134,"Inpatient Medication Route changes added, plus details on IV type changes for infusion orders from CPRS, pending renewal functions, and expected first dose changes. REDACTED"
+10/2007,"iii, 124",PSJ*5*175,"Modified outpatient header text for display of duplicate orders. Added new functionality to Duplicate Drug and Duplicate Class Order Check definitions. Modifications for remote allergies, to ensure all allergies are included when doing order checks using VA Drug Class; Analgesic order checks match against specific class only; check for remote data interoperability performed when entering patient’s chart; and list of remote allergies added to Patient Information screen. REDACTED"
+,a-d,,
+,"5, 17-18, 27-",,
+,"28,",PSJ*5*160,
+,"30-34, 37-38,",,
+,"65-68,",,
+,"76-80,",,
+,"83-84, 119-",,
+,"120, 123-",,
+,"124, 149-",,
+,"150, 195-",,
+,"196,",,
+,209-210,,

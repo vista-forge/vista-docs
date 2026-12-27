@@ -1,0 +1,25 @@
+col_1,col_2,col_3,col_4,col_5,col_6
+Field Name,Start,End,Length,Properties,
+PATIENT-EXTERNAL-ID,98,114,17,alphanumeric,
+PATIENT-INTERNAL-ID,115,135,21,alphanumeric,
+PATIENT-NAME,136,220,85,alphanumeric,
+PATIENT-BIRTH-DATE,221,228,8,yyyymmdd,
+PATIENT-SEX,229,229,1,alphanumeric,
+PATIENT-RACE,230,230,1,alphanumeric,
+PATIENT-ADDRESS,231,231,1,alphanumeric,valid patient address H
+ZIP,232,240,9,alphanumeric,
+FILLER,241,241,1,alphanumeric,
+PATIENT-SSN,242,250,9,alphanumeric,
+PATIENT-PSEUDO,251,251,1,alphanumeric,valid pseudo space or P
+PATIENT-VETERAN-STATUS,252,253,2,alphanumeric,
+FILLER,254,450,197,alphanumeric,
+,,,,,
+PV1-SEGMENT,,,,,
+SET-ID,94,97,4,alphanumeric,
+PATIENT-CLASS,98,98,1,alphanumeric,valid patient class I or O or U
+DISCHARGE-DISPOSITION,99,133,35,alphanumeric,
+ADMIT-DATE,134,141,8,yyyymmdd,
+ADMIT-TIME,142,147,6,hhmmss,
+DISCHARGE-DATE,148,155,8,yyyymmdd,
+DISCHARGE-TIME,156,161,6,hhmmss,
+FILLER,162,450,289,alphanumeric,

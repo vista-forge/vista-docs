@@ -1,0 +1,13 @@
+Functional Area,Menu Option Name,Menu Option Abbrev,Type of Process Control,Brief Description of Control Function,Warning Message,Override Capability,Validation
+Patient,[LRDELOG],P-DA,Process Control,Prevents deletion of accession,Yes,No,
+Patient,[LRBLPT],P-DT,Process Control,Limits access to units currently assigned to the same division as the user,No,No,
+Patient,[LRBLPT],P-DT,Process Control,Prevents entry of future transfusion date/time,No,No,
+Patient,[LRBLPT],P-DT,Process control,Updates patient transfusion record,No,No,
+Patient,[LRBLPET],P-ET,Decision Support,Compares current ABO/Rh to patient history,Yes,Yes,
+Patient,[LRBLPET],P-ET,Decision support,"Displays previous antibody history, regardless of the division",Yes,NA,
+Patient,[LRBLPER],P-PR,Process Control,Prevents entry of unit info if unit is in current inventory,Yes,No,
+Patient,[LRBLPCS],P-RS-CR,Process Control,Limits component selection to those which ‘can be requested’ and which are assigned to the appropriate division,No,Limited,
+Patient,[LRBLPCS],P-RS-CR,Decision Support,Evaluates age of patient specimen (for the accession area for the appropriate division),Yes,NA,
+Patient,[LRBLPCS],P-RS-CR,Decision Support,"Evaluates request against audit criteria and current lab results, regardless of the division",Yes,Yes,
+Patient,[LRBLPCS],P-RS-CR,Decision Support,"Displays previous antibody history, regardless of the division",Yes,NA,
+Patient,[LRBLPCS],P-RS-CR,Decision Support,"Displays Autologous units in inventory, regardless of division",Yes,Yes,

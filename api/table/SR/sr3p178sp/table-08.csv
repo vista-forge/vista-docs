@@ -1,0 +1,39 @@
+Value Type,OBX,Observation Value
+TX,BP,systolic/diastolic
+TX,MEDICATION USED,dose - text
+TS,ANESTHESIA AVAILABLE TIME,date time
+TS,ANESTHESIA CARE END TIME,date time
+TS,ANESTHESIA CARE START TIME,date time
+TS,INDUCTION COMPLETE,date time
+TS,NURSE PRESENT TIME,date time
+TS,SURGEON PRESENT TIME,date time
+TS,TIME PATIENT IN HOLDING AREA,date time
+TS,TIME PATIENT IN OR,date time
+TS,TIME PATIENT OUT OR,date time
+TS,PAC(U) ADMIT TIME,date time
+TS,PAC(U) DISCHARGE TIME,date time
+CN,ANES. SUPER.,"ID, name in HL7 format"
+CN,ASSISTANT ANESTHETIST,"ID, name in HL7 format"
+CN,ATT. SURGEON,"ID, name in HL7 format"
+CN,ATTEND PROVIDER,"ID, name in HL7 format"
+CN,EXTUBATED BY,"ID, name in HL7 format"
+CN,MONITOR APPLIED BY,"ID, name in HL7 format"
+CN,PRIN. ANES.,"ID, name in HL7 format"
+CN,PROVIDER,"ID, name in HL7 format"
+CN,RELIEF ANESTHETIST,"ID, name in HL7 format"
+CN,SURGEON,"ID, name in HL7 format"
+NM,ANESTHESIA AGENT,dose in milligrams
+NM,ANESTHESIA TEMP,temperature °C
+NM,BLOOD LOSS,number of milliliters
+NM,END VENT RATE,end vent rate
+NM,END VENT TV,end vent tidal volume setting
+NM,HR,pulse rate
+NM,LARYNGOSCOPE SIZE,laryngoscope size
+NM,OR SETUP TIME,number of minutes
+NM,REPLACEMENT FLUID USED,number of milliliters
+NM,RR,rate of respiration
+NM,SITE TOURNIQUET APPLIED,millimeter (HG)
+NM,SURGEON PGY,number of post graduate years
+NM,TEST DOSE,dose in milligrams
+NM,TOTAL URINE OUTPUT,number of milliliters
+NM,TUBE SIZE,tube size

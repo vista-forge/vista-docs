@@ -1,0 +1,17 @@
+Date,Revision,Description,Author
+07/13/2016,1.15,"Updated cover page, inserted page numbers in the footer and completed updates for PATCH LA*5.2*88",REDACTED
+6/21/2016,1.14,"Fixed OBX 17 Header Updated Data Types for 2.5.1 MSH, PID, PVI, ORC, OBR, OBX, NTE",REDACTED
+5/10/2016,1.13,Added more detailed description of the message communication transmission and contents. Changed/added sections in 4 and 5 to define and explain message flow and interface behavior.,REDACTED
+5/10/2016,1.12,"Corrected section 3.3 to add ORR, Corrected section 3.4 to add ERR, corrected sections 3.5.2.15 and 3.5.2.16 to reflect enhanced mode not original mode.",REDACTED
+5/3/2016,1.11,Corrected ORM ORR Message Example,REDACTED
+5/3/2016,1.10,Added example for ORM ACK Messages,REDACTED
+5/2/2016,1.09,Added updated ACK Message and ERR Segment,REDACTED
+12/23/2015,1.08,Peer reviewed,REDACTED
+12/08/2015,1.07,Formatted TOC and Added the table to ORC 14 and OBR 17,REDACTED
+07/01/2015,1.06,Initial Draft of changes for LA*5.2*88.,REDACTED
+06/17/2008,1.05,Updated NTE section with comments,REDACTED
+06/05/2008,1.04,Updated Result message structure in 4.2.2,REDACTED
+06/04/2008,1.03,Updated sources fields description for OBR segment. Documented NTE segment. Updated sample ORU message.,REDACTED
+05/29/2008,1.02,"Updated sample ORM message, removed unused/non-supported fields",REDACTED
+05/18/2008,1.01,ORC/OBR segments corrected,REDACTED
+03/20/2007,1,Initial Draft of changes for LA*5.2*66,REDACTED

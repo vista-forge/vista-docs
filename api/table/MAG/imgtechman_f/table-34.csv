@@ -1,0 +1,10 @@
+**Message**,**Explanation**,**Action**
+"An Abstract for this file is on the Jukebox, a JBTOHD is being queued",ABSTRACT - The abstract pointer on the RAID is empty. The abstract will be copied from the jukebox,None
+Could not complete,DELETE - file could not be deleted,Check permissions on RAID share
+Could not complete/Requeued,DELETE - file could not be deleted,Check permissions on RAID share
+Current RAID Shares^Exception: No RAID group Assigned,The RAID share must be assigned to a RAID Group,"On the BP main window, use Edit | Network Location Manager to assign the RAID share(s) to a RAID Group."
+"False Positive Copy f*ilename(Source)*, *filenames source filesize*, *filesize(jukebox)*",File sizes on source and destination don’t match. File not copied.,Determine if images are for different patients
+File copied was of size zero,IMPORT - The file size is zero,Resend image from import source
+File of size zero created then deleted,MAKEABS - file of zero length was created by Mag_MakeAbs.exe. It was deleted.,Log a Remedy ticket
+File was not found,IMPORT - file does not exist on the image share,Resend image from import source
+*filename* Source file does not exist.,Could not find source file,Run Verifier to correct VistA pointers

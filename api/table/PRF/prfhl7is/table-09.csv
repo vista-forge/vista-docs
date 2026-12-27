@@ -1,0 +1,9 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION
+1,250,CWE,R,,0471,Message Query Name,
+1-1,20,ST,R,,,Identifier,“PRFREQ01”
+1-2,40,ST,R,,,Text,“PRF Ownership Transfer Request”
+2,32,ST,C,,,Query Tag,Query ID – sequential query number
+3,30,ST,R,,,User Parameter 1,Patient’s ICN
+4,30,ST,R,,,User Parameter 2,PRF flag name from field 26.15/.01
+5,50,XPN,R,,,User Parameter 3,"Approver’s name from field 200/.01 This field is used in RSP^K11 message only, it’s blank in QBP^Q11 message"
+6,24,DTM,R,,,User Parameter 4,"Approval/denial time stamp This field is used in RSP^K11 message only, it’s blank in QBP^Q11 message"

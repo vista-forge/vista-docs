@@ -1,0 +1,20 @@
+Action,Event from Consults,OE/RR Accepts,OE/RR Rejects
+Protocol,GMRC EVSEND OR,OR EVSEND GMRC,OR EVSEND GMRC
+Order Control,SN (send number),NA (number assigned),DE (data errors)
+HL7 Fields,"MSH: 1,2,3,4,9 PID: 3,5 PV1: 2,3,19 ORC: 1,3,7,10,12,15 OBR: 4,18 ,19 OBX: 1,2,3,4,5","MSH: 1,2,3,4,9 PID: 3,5 ORC: 1,2,3","MSH: 1,2,3,4,9 PID: 3,5 ORC: 1,3,16"
+,,,
+Protocol,GMRC EVSEND OR,,OR EVSEND GMRC
+Order Control,OC (cancel) OD (discontinue) OH (hold) RL (release),There is no return event. OE/RR must accept the instruction from Consults.,DE (data errors)
+HL7 Fields,"MSH: 1,2,3,4,9 PID: 3,5 ORC: 1,2,3,12,15,16 OBR: 4",,"MSH: 1,2,3,4,9 PID: 3,5 ORC: 1,2,3,16"
+,,,
+Protocol,GMRC EVSEND OR,,OR EVSEND GMRC
+Order Control,SC (accepted),,DE (data errors)
+HL7 Fields,"MSH: 1,2,3,4,9 PID: 3,5 ORC: 1,2,3,5,12,15 OBR: 4",There is no return event. OE/RR must accept the instruction from Consults.,"MSH: 1,2,3,4,9 PID: 3,5 ORC: 1,2,3,16"
+,,,
+Protocol,GMRC EVSEND OR,,OR EVSEND GMRC
+Order Control,XX (forwarded),,DE (data errors)
+HL7 Fields,"MSH: 1,2,3,4,9 PID: 3,5 ORC: 1,2,3,7,10,12,15 OBX: 1,2,3,4,5",There is no return event. OE/RR must accept the instruction from Consults.,"MSH: 1,2,3,4,9 PID: 3,5 ORC: 1,2,3,16"
+,,,
+Protocol,GMRC EVSEND OR,,OR EVSEND GMRC
+Order Control,RE (completed),,DE (data errors)
+HL7 Fields,"MSH: 1,2,3,4,9 PID: 3,5 ORC: 1,2,3,12,15 OBR: 4,7,22,25,32 OBX: 1,2,3,4,5,8",There is no return event. OE/RR must accept the instruction from Consults.,"MSH: 1,2,3,4,9 PID: 3,5 ORC: 1,2,3,16"

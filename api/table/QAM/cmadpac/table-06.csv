@@ -1,0 +1,16 @@
+Question:,I am designing the monitor and forget which of the conditions I planned on using and I don't want to exit the option to view the contents of the condition.
+,
+Answer:,"At the ""Select CONDITION:"" prompt enter ?? to get a list of all the conditions. To get a description of a single condition, enter ?CONDITION NAME or enter ?\* to get a description for every condition. Refer to Appendix B in this Guide. We strongly suggest using the worksheet provided in the Build a Monitor Worksheet option to design your monitor before entering it into the software."
+,\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+Question:,How do I choose a Condition for Date of Event?
+,
+Answer:,"Event generally means something has happened. Choose the condition with the most unique date associated with it. The conditions for Age, Patient Group, SSN Sample, and Sex would not be appropriate selections for Condition for Date of Event."
+,\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+Question:,How do I determine what makes up the denominator?
+,
+Answer:,"Before building a monitor for which you want to have denominator and numerator data, you should always define what members of the patient data base make up the denominator (sample) and numerator. That should help you in determining which conditions are needed for each. They depend entirely upon the type of information you intend to make comparisons by. For those conditions that do make up the denominator (sample size) answer YES to ""Contributes to Sample""."
+,\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+Question:,Suppose I start a monitor in the middle of a quarterly time frame for a monitor. Does the quarter begin when the monitor starts? Or does the monitor start running at the beginning of the next full quarter?
+,
+Answer:,The monitor begins searching the data base the night following the Start Date (if it is turned on). Data is compiled for the MONITOR HISTORY file (#743.2) beginning the same day. This is important to remember when you compare one time frame to another. The results from the first time frame reflect the number of days the monitor was running.
+,\_\_\_\_\_\_\_\_\_\_\_\_\_\_

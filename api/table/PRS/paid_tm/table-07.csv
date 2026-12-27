@@ -1,0 +1,18 @@
+col_1,col_2,col_3,col_4
+455.5,TIMEKEEPER,AT,By user of all T&L Units for which this user is a timekeeper.
+,,,
+457.1,DESCRIPTION,C,Free text description of the tour of duty.
+457.2,NAME,AC,A form of a trigger and forces the internal number of the entry into the CODE field as data.
+457.2,UPPERCASE NAME,C,The NAME field value of the entry spelled out in uppercase letters. Triggered by the NAME field.
+,,,
+457.2,CODE,D,The internal number of the entry.
+,,,
+457.4,CODE,C,The internal number of the entry.
+,,,
+457.4,UPPERCASE NAME,D,The DESCRIPTION field value of the entry spelled out in uppercase letters. Triggered by the DESCRIPTION field.
+457.5,CODE,AC,The first 3 to 4 characters of a pay entitlement character string.
+458,DATE 1,AD1,This allows a program to determine the pay period day number by looking up a specific date in the AD cross-reference.
+458,DATE 2,AD2,This allows a program to determine the pay period day number by looking up a specific date in the AD cross-reference.
+458,DATE 3,AD3,This allows a program to determine the pay period day number by looking up a specific date in the AD cross-reference.
+458,DATE 4,AD4,This allows a program to determine the pay period day number by looking up a specific date in the AD cross-reference.
+458,DATE 5,AD5,This allows a program to determine the pay period day number by looking up a specific date in the AD cross-reference.

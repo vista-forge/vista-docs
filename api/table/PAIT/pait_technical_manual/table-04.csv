@@ -1,0 +1,16 @@
+col_1,col_2,col_3
+**SIU**,**SIU Message Segment**,**Table**
+BSH,Batch Header,Table 5-4
+{MSH,Message Header,Table 5-3
+SCH,Schedule Activity Information,Table 5-11
+PID,Patient Identification,Table 5-6
+PV1,Patient Visit,Table 5-7
+PV2,Patient Visit,Table 5-8
+\[{AIP}\],Appointment Information - Personnel Resource Segment,Table 5-9
+{AIL},Appointment Information,Table 5-10
+\[{ZCL}\],VA-Specific Outpatient Classification,Table 5-12
+\[{ZEN}\],VA Specific Enrollment,Table 5-13
+{ZEL},VA Specific Patient Eligibility,Table 5-15
+\[{ZMH}\],VA Specific Military History,Table 5-16
+{ZSP}},VA-Specific Service Period,Table 5-14
+BTS,Batch Trailer,Table 5-5

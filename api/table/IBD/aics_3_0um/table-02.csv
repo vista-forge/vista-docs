@@ -1,0 +1,11 @@
+**Synonym**,**Name**,**Description**
+HE,Help,Provides on-line instructions for importing and exporting.
+DE,Delete Entry,Deletes an entry from your workspace.
+DI,DIFROM,Calls the VA FileMan utility.
+LF,List Forms,Lists forms in the workspace.
+AE,Add Entry,Adds an entry to your workspace.
+RI,Run Inits,Runs inits obtained from the site that is exporting the data.
+IE,Import Entry,Imports a form or block to your site from the workspace.
+VI,View Imp/Exp Notes,Allows you to view descriptions of forms and blocks that are in your workspace.
+CW,Clear Work Space,Clears your workspace. Any items in the workspace when this action is used will be lost.
+EI,Edit Imp/Exp Notes,Allows you to edit import/export notes written by you.

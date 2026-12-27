@@ -1,0 +1,14 @@
+Field Name,Optionality,Data Type,Value,Comments
+Segment ID,M,AN 3/3,‘PID’,Product/Item Description
+Field delimiter,M,AN 1,‘^’,
+Item Description Type,M,ID 1/1,‘F’,Free-Form
+Field delimiter,M,AN 1,‘^’,
+Product/Process Characteristic Code,M,ID 2/3,‘CID’,Commercial Item Description
+Field delimiter,M,AN 1,‘^’,
+Agency Qualifier Code,Not used,ID 2/2,,
+Field delimiter,M,AN 1,‘^’,
+Product Description Code,Not used,AN 1/6,,
+Field delimiter,M,AN 1,‘^’,
+Description,M,AN 1/80,,Segments of the item’s long description separated at word boundaries IFCAP file #441 field #.1
+Field delimiter,M,AN 1,‘^’,
+Segment Terminator,M,AN 1,‘|’,

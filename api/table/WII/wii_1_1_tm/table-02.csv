@@ -1,0 +1,11 @@
+TERM,DEFINITION
+ACTIVE DUTY SERVICE MEMBER,"A person who is actively serving in any one of the following branches of service - Army, Navy, Marine Corps, Air Force, Coast Guard, Public Health Service, and National Oceanic and Atmospheric Administration as well as select National Reserve and Guard."
+ADMISSION DATE,Date patient admitted to VA health care facility
+ADMISSION TYPES,"TYPE OF ADMISSION: Directions to the VA staff include: Choose the type of movement this patient had. You will be selecting from active FACILITY MOVEMENT TYPES for which the TRANSACTION TYPE of this movement matches the TRANSACTION TYPE of the FACILITY MOVEMENT TYPE. For example, if you are admitting a patient, you will only be able to select active admission types. 1 DIRECT ADMISSION ACTIVE"
+2 OPT-NSC ADMISSION ACTIVE,
+3 OPT-SC ADMISSION ACTIVE,
+4 A/C ADMISSION ACTIVE,
+5 TRANSFER IN ADMISSION ACTIVE,
+6 NON-VETERAN ADMISSION ACTIVE,
+7 WAITING LIST ADMISSION ACTIVE,
+8 PBC ADMISSION ACTIVE,

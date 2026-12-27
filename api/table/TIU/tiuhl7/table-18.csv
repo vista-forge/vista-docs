@@ -1,0 +1,9 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13,col_14,col_15
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,,,**Reference**
+Set ID - PV1,1,SI,4,NS,False,0,0,,,,,,,3.4.3.1
+Patient Class,2,IS,1,NS,False,0,0,0004,,,,,,3.4.3.2
+Assigned Patient Location,3,PL,80,C,False,0,1,B,"For Progress Notes: a new HISTORICAL visit will be created, otherwise a NEW VISIT will be created. - HOSPITAL LOCATION is required for new, NON- HISTORICAL vists (will reject).",,,,,6.5.1.16
+Implementation Note:,,,,,,,,,,,,,,
+For Progress Notes:,,,,,,,,,,,,,,
+"a new HISTORICAL visit will be created, otherwise a NEW VISIT will be created.",,,,,,,,,,,,,,
+"- HOSPITAL LOCATION is required for new, NON-HISTORICAL vists (will reject).",,,,,,,,,,,,,,

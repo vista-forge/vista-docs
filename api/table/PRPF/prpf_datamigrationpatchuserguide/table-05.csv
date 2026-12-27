@@ -1,0 +1,11 @@
+ID,File,Field,PFOP / M Diagnostic Business Rule,VPFS Business Rule (Minimum Requirements to Migrate),Comment
+50,470.1,"AMOUNT, #3","Transaction Amount cannot be blank, less than .01 or greater than 99,999.","Transaction Amount must be a number between 0 and 99,999 and cannot be blank. Must equal sum of Private Source Amount and Gratuitous Source Amount.",
+,470,"LAST TRANSACTION DATE, #",NA,"Last Transaction Date must be 7 digits, in VistA date format. Imprecise dates are not allowed.",Not checked in M Diagnostic.
+,470.1,"DEFERRAL DATE, #19",NA,"Deferral Date must be 7 digits, in VistA date format and cannot be blank. Imprecise dates are not allowed.",Not checked in M Diagnostic.
+51,470.1,"TRANSACTION DATE, #4",Transaction Date must be a valid VistA date and cannot be blank.,"Transaction Date must be 7 digits, in VistA date format and cannot be blank. Imprecise dates are not allowed.",
+52,470.1,"DATE TRANSACTION ENTERED, #5",Transaction Entered Date must be a valid VistA date and cannot be blank.,"Transaction Entered Date must be 7 digits, in VistA date format and cannot be blank. Imprecise dates are not allowed.",
+53,470.1,"REFERENCE, #6",Reference must be 1-10 characters and cannot be blank.,Reference must be 1-10 characters and cannot be blank.,
+54,470.1,"DEPOSIT/ WITHDRAWAL, #7",Deposit/Withdrawal field must be D or W and cannot be blank.,Deposit/Withdrawal field must be D or W and cannot be blank.,
+55,470.1,"CASH/CHECK/ OTHER, #8","Cash/Check/Other field must be 1, 2, or 3 and cannot be blank.","Cash/Check/Other field must be 1, 2, or 3 and cannot be blank.",
+56,470.1,"SOURCE, #9","Transaction Income Source must be P, G, or B and cannot be blank.","Transaction Income Source must be P, G, or B and cannot be blank.",
+57,470.1,"FORM, #10",Form cannot be blank and must be a value in the standard Form list,Form cannot be blank.,Form is a pointer to File 470.2.

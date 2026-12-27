@@ -1,0 +1,33 @@
+Screen,Build Section,Build Sub-Section
+Screen 1,Build Name,
+,Date Distributed,
+,Description,
+,Environment Check Routine,
+,Pre-Install Routine,
+,Post-Install Routine,
+,Pre-Transport Routine,
+,Restore Routine,
+Screen 2,Files and Data,Partial DD Definition
+,,Send Data Definition
+Screen 3,Build Components,Print Template
+,,Sort Template
+,,Input Template
+,,Form
+,,Function
+,,Dialog
+,,Bulletin
+,,Mail Group
+,,Help Frame
+,,Routine
+,,Option
+,,Security Key
+,,Protocol
+,,List Template
+,,HL7 Application Parameter
+,,HL Lower Level Protocol
+,,HL Logical Link
+,,Remote Procedure
+Screen 4,Install Questions,
+,Required Builds,
+,Package File Link,
+,Package Tracking,

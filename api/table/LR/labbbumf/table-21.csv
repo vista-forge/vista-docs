@@ -1,0 +1,14 @@
+IU#,Functionality,Description of Intended Uses
+I72,Inventory - Issue/relocation of units for transfusion,Prevents issue of unit if the inspection is entered as unsatisfactory for that specific relocation from any previous relocations of that unit.
+I73,Inventory - Issue/relocation of units for transfusion,Evaluation of the expiration date of unit and displays a warning message if unit is expired when compared to the current time.
+I74,Inventory - Issue/relocation of units for transfusion,No issue of the unit if the component is one for which there is an entry of “YES” in the Modified Before Release field (#.14) in the BLOOD PRODUCT file (#66).
+I75,Inventory - Issue/relocation of units for transfusion,Data validation check to ensure that the unit relocation date/time is not prior to the date/time the unit was assigned to the patient.
+I76,Inventory - Issue/relocation of units for transfusion,Prevents entry of a future relocation date/time.
+I77,Inventory - Issue/relocation of units for transfusion,Restricted relocation of units to standard locations within the same associated division based on the entries in the HOSPITAL LOCATION file (#44) unless user enters a non-standard location and overrides the check.
+I78,Inventory - Issue/relocation of units for transfusion,Ability to edit verified information relating to the issue/relocation of a specific unit ID. (Requires a higher level of security access)
+I79,Inventory - Phenotyping of units,"Use of a standardized coding system, i.e., SNOMED, for identifying both RBC and HLA antigen typings on units."
+I80,Inventory - Phenotyping of units,Ability for the site to define which entries in FUNCTION FIELD file (#61.3) are accessible during the data entry of unit RBC phenotyping results (entries in File #61.3 for which the SCREEN = AN).
+I81,Inventory - Phenotyping of units,Site specific control of the transfusion criteria regarding the RBC antigen phenotyping of units selected for patient(s) with clinically significant antibody(ies). (CORRESPONDING ANTIGEN entry in the FUNCTION FIELD file (#61.3) )
+I82,Inventory - Phenotyping of units,"Report listing of all units in inventory which have been phenotyped, including all entries for RBC antigens present and absent, for a specified component of a specified ABO/Rh."
+I83,Inventory - Phenotyping of units,Data validation check to prevent entry of the same antigen in the RBC Antigen Present field (#.04) and the RBC Antigen Absent field (#.05) for a given unit ID.
+I84,Inventory - Phenotyping of units,Donor record in the BLOOD DONOR file (#65.5) updated to reflect any unit phenotyping performed and entered for the donor unit after the unit has been released to the BLOOD INVENTORY file (#65).

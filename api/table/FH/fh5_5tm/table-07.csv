@@ -1,0 +1,11 @@
+File Number,File Name,Global,Description
+,,,calculate the cost of meals served as well as ensure an adequate distribution of food across the food groups.
+117.3,ANNUAL REPORT,^FH(117.3,The Annual Dietetic Report is designed to facilitate data gathering and to eliminate information that has been discontinued or deemed irrelevant. The report is compiled manually and submitted to Central office Dietetics through regular mail.
+117.4,DIETETIC REPORT CATEGORIES,^FH(117.4,"This file contains the categories, Specialized Medical Programs, Primary Delivery System, Primary Production System, and the Dietetic Service Equipment"
+118,SUPPLEMENTAL FEEDINGS,^FH(118,"This file contains all items served as supplemental feedings. When appropriate, it may include combinations such as ice cream with spoon. Items designed for bulk delivery to the wards are also contained in this file."
+118.1,SUPPLEMENTAL FEEDING MENU,^FH(118.1,"This file contains a pattern of supplemental feedings (up to four items for each of three time periods) which are often requested in common situations (e.g., a diabetic patient) and avoids the necessity of individually selecting the various items when ordering supplemental feedings."
+118.2,TUBEFEEDING,^FH(118.2,"This file contains the products commonly used for tube-feedings as well as their characteristics such as Kcals/cc, cost, and synonyms."
+118.3,STANDING ORDERS,^FH(118.3,This is a list of the common standing orders (often called add-ons or specials) which may be ordered for a patient. It may include such things as 'double portions' or preferences such as 'no fish.'
+119,DIETITIAN TICKLER FILE,^FH(119,This file contains entries relating to required reviews for each dietitian response for a ward or group of wards. It can also be used to record personal or non-patient related entries.
+119.1,UNITS,^FH(119.1,This file consists of a list of units used by the ingredient file to indicate the dietetic issue unit.
+119.4,ISOLATION/PRECAUTION TYPE,^FH(119.4,"This file contains the list of isolation/precaution types, as commonly identified by medical personnel, and"

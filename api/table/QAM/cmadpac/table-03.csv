@@ -1,0 +1,14 @@
+"TR-8a,b","TR-8a,b Trauma patients undergoing laparotomy for wounds penetrating the abdominal wall, subcategorized by gunshot and/or stab wounds."
+Condition 1,PTF DIAGNOSIS/OPERATION CODES ICD Diagnosis group: TR-8A/B DIAG GROUP (GUNSHOT)/(KNIFE) ICD Procedure group: Leave blank
+Condition 2,PTF DIAGNOSIS/OPERATION CODES ICD Diagnosis group: Leave blank ICD Procedure group: TR-8 PROC GROUP
+Fall Out Relationship,C1&C2
+Sample Size Relationship,C1
+Condition for Date of Event,2 (Date of procedure)
+,
+,
+TR-10,TR-10 Adult trauma patients with femoral diaphyseal fractures treated by a non-fixation technique.
+Condition 1,PTF DIAGNOSIS/OPERATION CODES ICD Diagnosis group: TR-10 DIAG GROUP ICD Procedure group: Leave blank
+Condition 2,PTF DIAGNOSIS/OPERATION CODES ICD Diagnosis group: Leave blank ICD Procedure group: TR-10 PROC GROUP
+Fall Out Relationship,C1&'C2
+Sample Size Relationship,C1
+Condition for Date of Event,1 (Admission date)

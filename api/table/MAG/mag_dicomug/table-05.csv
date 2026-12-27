@@ -1,0 +1,62 @@
+Group,Field Name,Description
+Basic Information,"Information about the HDIG: the host on which the HDIG is installed, the license it uses and the studies that it needs to correct.",
+Update the HDIG service account credentials,Link for updating the HDIG service account. Users with the MAG VIX ADMIN key can use this link to update the credentials of the HDIG service account for the specific HDIG.,
+Update the Administrator email address(es),Link for updating the e-mail addresses that receive notifications that the HDIG service account has invalid credentials. Users with the MAG VIX ADMIN key can use this link to update the address for e-mail notifications.,
+,Hostname,The name of the host on which the HDIG is installed.
+,Site Number,The identifier of the site.(The Site ID code that the HDIG is associated with.)
+,Site Name,The name of the site. (The Site Name that corresponds to the Site Number.)
+,Version,The version of the HDIG.
+,JVM Start Time,The date and time when the Java Virtual Machine (and the HDIG) started.
+,JVM Up Time,The time the Java Virtual Machine (and the HDIG) have been running.
+,DCF Version,Version of the DICOM Toolkit (DCF) license.
+,DCF License Expiration Date,Expiration date of the DICOM Toolkit (DCF) license in the format YYYYMMDD.
+,RAD objects in DICOM FAILED IMAGES File (#2006.575) from this HDIG,The number of radiology objects that need to be corrected.
+,CON objects in DICOM FAILED IMAGES File (#2006.575) from this HDIG,The number of Consult objects that need to be corrected.
+,Total New DICOM Correct Work Items,The number of new DICOM Correct work items waiting to be reconciled.
+,Total New Network Import Work Items,The number of network import work items waiting to be reconciled.
+,Total New Staged Media Work Items,The number of new staged media work items waiting to be reconciled.
+,Total Failed Work Items,The total number of work items that failed processing on the HDIG after they were submitted by the client GUI.
+Inbound Activity,Information about inbound activity of the HDIG.,
+DICOM Listening Ports,,"Information about the TCP/IP ports on which the DICOM listener listens for incoming DICOM objects (such as images, structured reports and other DICOM objects). The ports are configured in the file INSTRUMENT.DIC and set during installation."
+,Port Number,The port number.
+,Status,The current status of the port. The possible values are LISTENING and NOT LISTENING.
+,Listening Since,The length of time since the DICOM listener was restarted for the specific port. The time is in the format YYYYMMDD.
+Inbound Associations,,Information about the inbound associations (connections) between the remote devices and the HDIG. There must be an association for the HDIG to receive images from a modality device. The HDIG can receive multiple images using one association.
+,Application Entity (AE) Title,The DICOM name of the device. Implementation not case sensitive.
+,IP Address,The IP address of the device.
+,Total Accepted Associations,The total number of associations between the device and the HDIG that the HDIG accepted.
+,Total Rejected Associations,The total number of associations between the device and the HDIG that the HDIG rejected.
+,Last Access Timestamp,The date of the last association between the HDIG and the device in the format YYYYMMDD. Example:20100824.
+Inbound DIMSE Messages,,Statistics for the inbound messages of DICOM message service elements (DIMSE). The statistics are for device (AE Title) and DIMSE service pair.
+,AE Title,The DICOM name of the device that sent the message. Implementation not case sensitive.
+,DIMSE Service,"The name of the DIMSE service. The values can be C-STORE, C-MOVE, or C-FIND."
+,Total DIMSE Messages Processed,The total number of DIMSE messages the HDIG processed from the device.
+,Total DIMSE Messages Rejected,The total number of DIMSE messages from the device the HDIG rejected.
+Inbound Objects,,Statistics about the Storage functionality of the HDIG. The statistics are since the HDIG was restarted and relate to the activity between the HDIG and a specific device.
+,AE Title,The DICOM name of the device that sent the object. Implementation not case sensitive.
+,Total Objects Processed,Total number of DICOM objects that the HDIG processed.
+,Total Objects Rejected,Total number of DICOM objects that the HDIG rejected (did not store).
+,Total Objects Passed to Legacy DGW,Total number of DICOM objects that the HDIG sent to the Legacy DICOM Gateway. These studies contain the SOP classes that were supported before MAG*3.0*34.
+,Total Objects Passed to HDIG Data Structure,The total number of DICOM objects that the HDIG sent to the new data structure (the data structure that was introduced in in MAG*3.0*34 and that the HDIG uses to store the SOP classes for which support was added in MAG*3.0*34). These objects contain the SOP classes for which support was added in MAG*3.0*34.
+,Total Duplicate Objects (RESENDs),"The total number of duplicate DICOM objects that the HDIG received. A duplicate object is an object with the same Study, Series, and SOP Instance UID. The HDIG does not store duplicate objects."
+Inbound Modality Devices,,Statistics about the modality devices that connect to the HDIG.
+,Manufacturer,The manufacturer of the modality device. Example: Siemens.
+,Model,The model of the modality device. Example: SOMATOM.
+,Total Objects Processed,The total number of DICOM objects from the device that the HDIG processed (includes the objects that the HDIG rejected).
+,Total Objects Rejected,The total number of DICOM objects from the device that the HDIG rejected.
+,Total Duplicate Objects (RESENDs),"The total number of duplicate DICOM objects that the HDIG received. A duplicate object is an object with the same Study, Series, and SOP Instance UID. The HDIG does not store duplicate objects."
+,Total Objects with a Duplicate Instance UIDs,The total number of DICOM objects (such as images and structured reports) with duplicate instance UIDs (unique identifiers) that the HDIG received from the device.
+,Total Objects with IOD Violations,The total number of DICOM objects with IOD (Information Object Definition) violations. Such objects are objects that do not conform to the DICOM standard. They may have malformed headers or other violations.
+Inbound SOP Classes,,Statistics about DICOM objects that the HDIG stores grouped by service-object pair (SOP) class.
+,SOP Class,The name of the SOP class.
+,Total Objects Processed,The total number of DICOM objects of the SOP class that the HDIG processed.
+,Total Objects Rejected,The total number of DICOM objects of the SOP class that the HDIG rejected.
+Outbound Activity,Statistics about the outbound activity of the HDIG.,
+Outbound Associations,,"Statistics about the outbound associations (connections) between the remote devices and the HDIG, grouped by device."
+,AE Title,The DICOM name of the device that received the object. Implementation not case sensitive.
+,Total Accepted Associations,The total number of associations between the device and the HDIG that the device accepted.
+,Total Rejected Associations,The total number of associations between the device and the HDIG that the device rejected.
+Outbound Objects,,Statistics about the Storage functionality of the HDIG. The statistics relate to the activity between the HDIG and a specific device.
+,AE Title,The DICOM name of the device that received the object. Implementation not case sensitive.
+,Total Objects Transmitted,The total number of DICOM objects that the HDIG sent to the device that the device received.
+,Total Objects Rejected,The total number of DICOM objects that the HDIG sent to the device that the device rejected.

@@ -1,0 +1,13 @@
+Internal Entry Name,Option Name,Description
+[FHMGROM],OM: Outpatient Meals Main Menu,This menu allows access to all options pertaining to the outpatient meals functionality.
+[FHOMSMGR],SM: Special Meals Menu,This menu allows yo access to all special meals options within the outpatient meals menu
+[FHOMSR],RO: Request a Meal,This option allows the request of a special meal.
+[FHOMSA],AM: Authorize a Meal,This option allows an authorized user to authorize a special meal request.
+[FHOMSP],PM: Print Meal Voucher,This option allows you to print a special meal voucher ticket.
+[FHOMSC],CM: Cancel a Meal,This option allows the user to cancel a special meal.
+[FHOMSS],MS: Meal Status Report,This option allows to prints a list of existing special meals and their current status
+[FHOMRMGR],RM: Recurring Meals Menu,This menu allows access to all recurring meals options within the outpatient meals or the editing of existing outpatient meals.
+[FHOMRO],OD: Order/Edit Outpatient Meals,Option to order recurring outpatient meals or edit existing outpatient meals.
+[FHOMRE],EL: Early/Late Tray,This option allows you to enter an early/late tray for an outpatient recurring meal
+[FHOMRR],RO: Review Outpatient Meal,Use this option to display/review recurring outpatient meals
+[FHORD9],PP: Patient Profile,"This option will produce a comprehensive display of most dietetic orders and data associated with a patient's admission. It includes diet orders, active or saved consults, early/late tray requests for the next 72 hours, standing orders, tube feedings, supplemental feedings, etc. As of Version 5.5, this report will include outpatient data as well, including recurring meals, special meals and guest"

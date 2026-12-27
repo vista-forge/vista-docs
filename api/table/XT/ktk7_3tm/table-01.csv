@@ -1,0 +1,97 @@
+XDRCNT,Tally records by STATUS and MERGE STATUS fields.
+XDRDADD,"This routine makes the entries in the DUPLICATE RECORD file (#15). Called by: XDRDUP Calls: FILE^DICN, DIE, EN^XDRMAIN"
+XDRDADJ,"This routine is executed by a MUMPS cross-reference on the MERGE STATUS field of the DUPLICATE RECORD file (#15) only when the STATUS is set to Merged. This routine checks for entries in the file that are affected by the merging of this entry, and adjusts their .01 and .02 fields accordingly. The problem being addressed is as follows: 1 to 5 If 5 to 10 merged first, 1 to 10 5 to 10 then other entries would 5 to 10 5 to 20 be adjusted as follows: 10 to 20 Or, if both 1 to 5 and 1 to 10 existed at the time of the merge, the 1 to 5 entry would be deleted."
+,"The STATUS field (.03) is re-indexed because it sets cross-references based on the values in the .01 and .02 fields. Triggers are not fired for the .01, .02, or .03 fields. Entries previously resolved are ignored. Called by: Cross-reference on MERGE STATUS field of DUPLICATE RECORD file (#15) entry. Calls: EN^XDRDUP, DIK"
+XDRDCOMP,"This routine compares two file records via the Duplicate Checker algorithm. Calls: %ZIS, %ZISC, %ZTLOAD, DIC, DIR, EN^DITC, FILE^XDRDQUE, XDRDSCOR, XDRDUP"
+XDRDFPD,Find all potential duplicates for an entry in a file.
+XDRDLIST,"This routine is responsible for the printing of various reports from the DUPLICATE RECORD file (#15). It prints listings of potential duplicates, ready, and not ready to merge verified duplicates. Calls: EN1^DIP, DIR, FILE^XDRDQUE"
+XDRDMAIN,"This is the main driver for the duplicate checking routines. Calls: NOW^%DTC, DIE, DIK, XDRDPDTI, XDRDUP, XDREMSG, XDRMAINI"
+XDRDOC,Additional routine documentation.
+XDRDOC1,XDRDOC continued.
+XDRDOC2,XDRDOC continued.
+XDRDPDTI,"This routine is called by XDRDMAIN when the Potential Duplicate threshold has been raised. This routine $ORDERs through the ""APOT"" cross-reference on the DUPLICATE RECORD file (#15), and deletes all entries that have a DC Dupe Match Score that does not meet the Potential Duplicate Threshold value. It also updates the DC POTENTIAL DUPE THRESHOLD%. It should be noted that if a person changes the weights of the Duplicate Tests, they should delete all Potential Duplicates, Unverified and rerun the Duplicate Resolution search. Called by: XDRDMAIN Calls: DIE, DIK, EN^XDRDUP"
+XDRDPRGE,"This routine enables the Duplicate Resolution manager to purge the DUPLICATE RECORD file (#15). They may purge Potential Duplicates, Verified Non-Duplicates, or both. Verified Duplicates cannot be purged until FileMan institutes some sort of archival or merged node. Calls: %ZTLOAD, DIC, DIR, DIK"
+XDRDQUE,"This routine starts and stops the Duplicate Checking software when it is running in the background. If no search is running, it allows the user to queue a search to start up. If a search has been halted they may continue the search starting at the point they halted. Called by: XDRDCOMP, XDRDLIST, XDRDSCOR, XDRMADD (All these calls by above are if XDRFL is undefined) Calls: %ZTLOAD, DIC, Y^DIQ, DIR, CHECK^XDRU1, XDRCNT, XDRDFPD"
+XDRDSCOR,"This routine sets the scores for the Duplicate Checking algorithm. Called by: XDRDCOMP, XDRDFPD, XDRDUP, XDRMADD, XDRMAINI Calls: FILE^XDRDQUE, XDREMSG"
+XDRDSTAT,"This routine displays the status of a particular search for duplicates. Calls: DIC, Y^DIQ"
+XDRDUP,"This routine does the actual checking of two records and makes the determination if they are potential duplicates. Called by: XDRDADJ, XDRDCOMP, XDRDMAIN, XDRMADD Calls: EN^DIQ1, XDRDADD, XDRDSCOR, XDREMSG"
+XDREMSG,"This routine is responsible for either sending error messages to the user, or if the calling routine is running in the background, it sends a bulletin to the people in the duplicate manager mail group if one is defined. The meanings of XDRERR are as follows: 1 = The candidate collection routine is undefined. 2 = The candidate collection routine is not present. 3 = The potential duplicate threshold is undefined. 4 = There are no duplicate tests entered for this duplicate resolution entry. 5 = The global root node in DIC is undefined. 6 = No entry in DUPLICATE RESOLUTION file (#15.1) for this file. 7 = The From and To records are undefined. 8 = The test routine is not present. 9 = The routine defined as the pre-merge routine is not present. 10 = The routine defined as the post-merge routine is not present. 11 = The routine defined as the verified msg routine is not present. 12 = The routine defined as the merged msg routine is not present."
+,"13 = Non-interactive merge style not allowed with DINUM files for merge entries. Called by: XDRDMAIN, XDRDSCOR, XDRDUP, XDRMAINI, XDRU1 Calls: XMB"
+XDRHLP,Contains code for executable help from the DUPLICATE RECORD (#15) and DUPLICATE RESOLUTION (#15.1) files.
+XDRMADD,"Adds entries to the DUPLICATE RECORD file (#15) with a status of Verified Duplicates. Calls: DIC, FILE^DICN, DIE, FILE^XDRDQUE, XDRDSCOR, XDRDUP, EN^XDRMAIN"
+XDRMAIN,"Main Driver for the merge portion of the duplicate merge utilities. Called by: XDRDADD, XDRMADD Calls: DIC, DIE, DIR, XDRMAINI, XDRMPACK, XDRMRG, XDRMSG, XDRMVFY EN Entry point for automatic merge. EN1 Entry point for looping through verified ready to merge duplicates. EN2 Entry point to select verified ready to merge duplicate pair. EN3 Entry point to select unverified potential duplicate pair."
+XDRMAINI,"Initialization routine for XDRMAIN and XDRDMAIN. Called by: XDRDMAIN, XDRMAIN Calls: DIC, XDRDSCOR, XDREMSG"
+XDRMPACK,"This routine is responsible for checking PACKAGE file (#9.4) for unique package merges and for checking these package's files to see if they have data for the merged ""from"" record. Called by: XDRMAIN Calls: DIE"
+XDRMRG,"This is the routine that does the actual merging of the duplicate records. Called by: XDRMAIN Calls: DIE, DIK, EN^DIT0, DITM2, EN^DITMGMRG, LOCK^XDRU1"
+XDRMRG1,"This routine is the error trap for XDRMRG. Calls: %ET, DIE"
+XDRMSG,This routine is responsible for the sending of the verified and merged messages. Called by: XDRMAIN Calls: XMB
+XDRMVFY,"This routine is responsible for verifying potential duplicates. Called by: XDRMAIN Calls: DIE, DIR, EN^DITC"
+XDRPREI,This is a pre-init routine for the XDR package that deletes the DUPLICATE RECORD (#15) and DUPLICATE RESOLUTION (#15.1) files' dictionaries.
+XDRU,"This routine is a utility routine for the merge software; it does some testing for the merge software and provides the locking subroutines for the merge. Called by: XDRDQUE, XDRMRG Calls: XDREMSG"
+XINDEX,The XIND* series of routines is the VA Cross-referencer. These routines are saved in the Manager's account as %IND* routines.
+XINDX1,%INDEX continued.
+XINDX2,%INDEX continued.
+XINDX3,%INDEX continued.
+XINDX4,%INDEX continued.
+XINDX5,%INDEX continued.
+XINDX6,%INDEX continued.
+XINDX7,%INDEX continued.
+XINDX8,%INDEX continued.
+XINDX9,%INDEX continued.
+XINDX10,%INDEX continued.
+XINDX11,%INDEX continued.
+XINDX51,%INDEX continued.
+XINDX52,%INDEX continued.
+XINDX53,%INDEX continued.
+XPDKEY,This routine provides a library of extrinsic MUMPS functions for security keys.
+XTBASE,This routine is used in the [XT-NUMBER BASE CHANGER] option to calculate the base of a number and output the result.
+XTCMFILN,Move Host file to mail message.
+XTEDTVXD,This routine works with entries in the ALTERNATE EDITOR file (#1.2) to allow use of the VAX-VMS EDT and TPU editors.
+XTFC0,Flow chart generator.
+XTFC1,Flow chart generator.
+XTFCE,This routine is used in the [XTFCE] option to display a flow chart of a routine from a given entry point.
+XTFCE1,Display flow charts by entry points.
+XTFCR,This routine is used in the [XTFCR] option to produce a flow chart of an entire routine.
+XTFCR1,Display flowchart.
+XTINEND,Post-init
+XTINOK,Environment check of Init.
+XTKERM1,Send a file using the Kermit protocol.
+XTKERM2,Receive a file using the Kermit protocol.
+XTKERM3,Kermit protocol send/receive.
+XTKERM4,Utility parts of the Kermit protocol.
+XTKERMIT,This routine is used in the [XT-KERMIT RECEIVE] option and in the [XT-KERMIT SEND] option to receive and send files using the Kermit protocol.
+XTLATSET,"This routine is used in the [XTLATSET] option to build VMS command files to coordinate the Kernel and VMS device tables. It reads from the Kernel's DEVICE file (#3.5) for _LTA devices and writes three VMS command files. The first file, LT_LOAD.COM, sets up printers in LATCP. The second, LT_PRT.DAT, is read by SYSPRINT.COM to set VMS parameters for printers and other devices and can optionally set up VMS spooling. The third, TSC_LOAD.COM, establishes printer parameters to be used in the DEC server's device tables."
+XTLKDICL,"This is the ""special look-up"" routine called from the DIC node of the file using MTLU."
+XTLKEFOP,"This routine contains the logic for editing keywords, shortcuts, and synonyms. It also contains the logic to kill and set Local Look-up Data Dictionaries."
+XTLKKSCH,Processes user input and initiates the search.
+XTLKKWL,These routines contain the logic that is the actual engine of the package.
+XTLKKWL1,These routines contain the logic that is the actual engine of the package.
+XTLKKWL2,These routines contain the logic that is the actual engine of the package.
+XTLKKWLD,These routines contain the logic that is the actual engine of the package.
+XTLKMGR,Procedure calls for developers using MTLU.
+XTLKPRT,"This routine prints the LOCAL KEYWORD (#8984.1), LOCAL SHORTCUT (#8984.2), and LOCAL SYNONYM (#8984.3) files."
+XTLKPST,This is the postinit routine to set up the LOCAL LOOKUP file (#8984.4).
+XTLKTICD,This routine is used to test the look-up option.
+XTLKTOKN,Converts the user's input line to tokens.
+XTLKWIC,This routine is used to set and kill the cross-references from the description fields.
+XTNTEG,Routines containing exported checksum values. Call ^XTNT to determine what's changed since package installation.
+XTNTEG0,XTNTEG continued.
+XTNTEG1,XTNTEG continued.
+XTRCMP,This routine is used in the [XT-ROUTINE COMPARE] option to compare two routines of different names in the current account and list the differences.
+XTRGRPE,This routine provides editing of a group of routines with the %Z editor.
+XTRTHV,Produces a useful RTHIST summary.
+XTSPING,This routine is part of a Server option that takes any message sent to it and sends it back to the sender. This shows that servers are working at a site.
+XTSUMBLD,"This routine builds an integrity checker of the form <namespace>NTEG. It gets the namespace from the PACKAGE file (#9.4). It then asks for a list of routines to include. There is an entry point CHECK that calculates the current checksum and displays it for selected routines. When the <namespace>NTEG routine runs, it loads the routines and recalculates the checksum, then compares it to its internal checksum. It reports ""OK"" if there is a match, or reports the current value if there is a difference. The ASCII value of the routine is determined as follows: 1) Any comment line with a single semicolon is presumed to be followed by comments and only the line tag is included. 2) Line 2 is excluded from the count. 3) The total ASCII value of the routine is determined by taking, excluding the exceptions noted above, and multiplying the ASCII value of each character by its position on the line being checked."
+XTVCHG,This routine is used in the [XT-VARIABLE CHANGER] option to change all occurrences of a variable to another.
+XTVGC1,This routine is used by the [XTVG COMPARE] option to enter data on the global structure associated with a package into the XTV GLOBAL CHANGES file (#8991.2).
+XTVGC1A,XTVGC1 continued.
+XTVGC2,"This routine is used by the [XTVG COMPARE] option to generate a list of current global entries which differ from those previously entered into the XTV GLOBAL CHANGES file (#8991.2). The globals may differ by deletion, insertion, or by a change in content."
+XTVGC2A,XTVGC2 continued.
+XTVGC2A1,XTVGC2 continued.
+XTVNUM,This routine is used in the [XT-VERSION NUMBER] option to create or update the version number of a set of routines.
+XTVRC1,"This routine is used by the [XTVR UPDATE] option to enter selected routine(s) into the XTV ROUTINE CHANGES file (#8991), or to determine whether any changes have occurred since the file was last updated. The most current version of the routine is maintained along with sufficient information about any changes to permit a detailed listing of changes in the routine."
+XTVRC1A,This routine is used by the [XTVR MOST RECENT CHANGE DATE] option. It searches the XTV ROUTINE CHANGES file (#8991) for the most recent updating date on which a change was logged into the file.
+XTVRC1Z,"This routine is called automatically when .F is entered in the %Z editor, and calls XTVRC1 to log the changes in the routine."
+XTVRC2,"This routine is used by the [XTVR COMPARE] option, and generates a list of the changes to the program as they have been monitored by the [XTVR UPDATE] option. The changes are listed from most recent back through the number of change dates requested."
+XTVRCRES,Restores a routine back to an older version.
+XUCMBR1,Bernstein Response Time reports/graphs.

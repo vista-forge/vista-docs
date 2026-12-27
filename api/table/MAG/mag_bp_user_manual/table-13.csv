@@ -1,0 +1,32 @@
+Name,Description
+[Purge Run Summary],
+Start Date,Start date of purge.
+Start Time,Start time of purge.
+Run Time,Time to complete the purge (hrs: mins: secs:).
+Total Files,Number of files checked.
+JB Queues,"Number of files that were purge candidates, but not found on Tier 2 A JUKEBOX queue entry was created to copy the file to the archive. The file is not deleted."
+[Purge Site Parameters],
+"Site File Prefix: DM, IE, QRT",Namespace and multi-namespace names for the site.
+Abstract keep days,Purge parameter indicating the time frame for keeping abstract files on Tier 1.
+Full keep days,Purge parameter indicating the time frame for keeping Full files on Tier 1.
+Big keep days,Purge parameter indicating the time frame for keeping BIG files on Tier 1.
+Photo ID keep days,Purge parameter indicating the time frame for keeping Photo ID files on Tier 1. (Includes Advance Directives)
+Purge Criteria: DATE MODIFIED Other possible values: DATE ACCESSED DATE CREATED,Date criterion used to determine which files to delete.
+Express Purge,Indicates if the Express Purge feature was used in this purge.
+Express Purge Term,This value is file count. The purge will stop on a share when it processes this number of files and none have met the purge criteria to be deleted.
+[Tier 1 Share Count],
+Total Share Files,Total number of files traversed on the shares.
+Total Abstracts,Total number of .ABS files found.
+Total Full,Total number of Full files found.
+Total Big,Total number of .BIG files found.
+Total Text,Total number of .TXT files found /TXT refers to File Types (extensions).
+Total Photo ID,Total number of Photo ID files found.
+Total Advance Directive,Total number of Advance Directive files found.
+[Purge File Count],
+Total Share Files Deleted,Total number of files deleted on all the shares processed.
+Purged Abstracts,Total number of .ABS files deleted on all the shares.
+Purged Full,Total number of Full files deleted on all the shares.
+Purged Big,Total number of .BIG files deleted on all the shares.
+Purged TXT,Total number of .txt files deleted on all the shares. /TXT refers to File Types (extensions).
+Purged Photo ID,Total number of Photo IDs deleted on all shares.
+Purged Advance Directive,Total number of Advance Directives deleted on all shares.

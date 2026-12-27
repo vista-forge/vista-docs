@@ -1,0 +1,13 @@
+Term or Acronym,Description
+V,
+VERA,See Veterans Equitable Resource Allocation
+Vergence,"Vergence® software from Sentillion provides a single, secure, efficient and safe point of access throughout the healthcare enterprise, for all types of caregivers and applications. Vergence unifies single sign-on, role-based application access, context management, strong authentication and centralized auditing capabilities into one fully integrated, out-of-the box clinical workstation solution."
+Verify Code,"With each sign-on to VistA, the user must enter two codes to be recognized and allowed to proceed: the Access Code and Verify Code. Like the Access Code, the Verify Code is also generally assigned by IRM Service and is also encrypted. This code is used by the computer to verify that the person entering the access code can also enter a second code correctly. Thus, this code is used to determine if users can verify who they are. See also Access Code"
+Veterans Equitable Resource Allocation (VERA),"Since 1997, the VERA System has served as the basis for allocating the congressionally appropriated medical care budget of the Department of Veterans Affairs (VA) to its regional networks. A 2001 study by the RAND Corporation showed that “[in] spite of its possible shortcomings, VERA appeared to be designed to meet its objectives more closely than did previous VA budget allocation systems.” See http://www.rand.org/pubs/monograph_reports/MR1419/"
+Veterans Health Information Systems and Technology Architecture (VistA),"VistA is a comprehensive, integrated health care information system composed of numerous software modules. ."
+Veterans Health Administration (VHA),"VHA administers the United States Veterans Healthcare System, whose mission is to serve the needs of America’s veterans by providing primary care, specialized care, and related medical and social support services."
+VHA,See Veterans Health Administration
+Veterans Integrated Service Network (VISN),"VHA organizes its local facilities into networks called VISNS (VA Integrated Service Networks). At the VISN level, VistA data from multiple local facilities may be combined into a data warehouse."
+VISN,See Veterans Integrated Service Network
+VistA,See Veterans Health Information Systems and Technology Architecture
+BACK,to Glossary Contents

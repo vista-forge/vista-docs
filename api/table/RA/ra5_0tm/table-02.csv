@@ -1,0 +1,14 @@
+Piece,Description
+,IEN to File #79.1 [Imaging Location] - used to stuff proper location in registration record
+,how many flash cards to produce per patient visit
+,flash card printer name - used to automatically queue flash cards and exam labels without having to ask the user the device question
+,how many jacket labels to print per visit
+,jacket label printer name - used to automatically queue jacket labels without having to ask the user the device question
+,IEN to File #79.2 [Imaging Type] - used to stuff proper imaging type in registration record (always Rad/Nuc Med's internal number)
+,default flash card format IEN to File #78.2 [LBL/HDR/FTR Formats] used when queuing a flash card to print; this format is the default flash card for the current location
+,"how many exam labels to produce for each exam - when flash cards are queued to print, the system must also be told how many exam labels to print."
+,default exam label format IEN to File #78.2 [LBL/HDR/FTR Formats] used when queuing an exam label to print; this format is the default 'exam label' for the current location Note: Exam labels always print after flash card labels are printed.
+,report printer name - used to automatically queue reports without having to ask the user the device question
+,default jacket label format IEN to File #78.2 [LBL/HDR/FTR Formats] used when queuing a jacket label to print; this format is the default jacket label for the current location
+,default report header format IEN to File #78.2 [LBL/HDR/FTR Formats] used when queuing a report to print; this format is the default 'header' for the current location
+,default report footer format IEN to File #78.2 [LBL/HDR/FTR Formats] used when queuing a report to print; this format is the default footer for the current location

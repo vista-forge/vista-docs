@@ -1,0 +1,15 @@
+SRS#,Functionality,Description
+P12,Patient - General,"Displays patient transfusion record in reverse chronological order for a specified date range (in either detailed or summary format), including any history of previous transfusion reactions and entries in the LAB DATA file (#63), Antibodies Identified field (#075.01) or Blood Bank Comments field (#.076). User can also specify the component if so desired."
+P13,Patient - General,Limits access to those units currently assigned to the same division as the user.
+P14,Patient - General,Accommodates the use of a bar code reader for entry of the unit ID.
+P15,Patient - General,Tracks changes in verified data for specific data elements defined for the LAB DATA file (#63).
+P16,Patient - General,Tracks verified data entered for critical data elements as detailed for the LAB DATA file (#63) when entered via the supervisory edit options requiring a higher level of security.
+P17,Patient - General,Tracks the person entering the data into the computer.
+P18,Patient - General,Eliminates the need for duplicate data entry by also updating the unit record immediately upon data entry.
+P19,Patient - General,"Displays patient demographics, including first and last names, social security number, date of birth, ABO/Rh of record (if one exists), and admitting diagnosis."
+P20,Patient - General,"Displays alert message for any patients with a previous antibody history, regardless of division, based on entries in the LAB DATA file (#63), Antibodies Identified field (#.075.01)."
+P21,Patient - General,"Displays previous transfusion reactions, regardless of division, for both unit specific and non-unit specific reactions."
+P22,Patient - General,"Displays alert message for any patients who have autologous and/or directed units in inventory, regardless of the division, based on a match in the BLOOD INVENTORY file (#65), Restricted For field (#8) of the unit."
+P23,Patient - General,Limits component selection to those components for which the Can Be Requested field (#15) in the BLOOD PRODUCT file (#66) = YES and are assigned to the appropriate division.
+P24,Patient - General,"Provides variety of reports which can be used for supervisory review, including one which details the patient’s ABO/Rh, AB Screen results, DAT results and serum/eluate antibodies, for the current specimen and a specified number of previous specimens, as well as entries in the LAB DATA file (#63), Antibodies Identified field (#.075) and Blood Bank Comments field (#.076)."
+P25,Patient - General,"Allows entry of special instructions in the LAB DATA file (#63), Blood Bank Comments field (#.076) regarding specific component requirements."

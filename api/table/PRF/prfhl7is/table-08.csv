@@ -1,0 +1,10 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION
+1,20,ST,R,Y,,Where Subject Filter,Always ‘PRF’
+2,26,TS,O,,,When Data Start Date/Time,Not used
+3,26,TS,O,,,When Data End Date/Time,Not used
+4,60,ST,O,Y,,What User Qualifier,Social Security Number field .09/file 2
+5,60,ST,O,Y,,Other QRY Subject Filter,Date of Birth field .03/file 2
+6,12,ID,O,Y,0156,Which Date/Time Qualifier,Not used
+7,12,ID,O,Y,0157,Which Date/Time Status Qualifier,Not used
+8,12,ID,O,Y,0158,Date/Time Selection Qualifier,Not used
+9,60,TQ,O,,,When Quantity/Timing Qualifier,Not used

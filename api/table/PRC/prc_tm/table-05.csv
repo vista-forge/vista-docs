@@ -1,0 +1,59 @@
+Routine,Description
+PRCB0A,Help Execution Utility
+PRCB0B,Utility Recalculate FCP Balance
+PRCB0C,"Utility For Fiscal User's Station, Substation, FY, Qtr, FCP, BBFY"
+PRCB1A,Control Point Enter/Edit
+PRCB1A1,PRCB1A Continued
+PRCB1A2,FCP Activate/Deactivate
+PRCB1B,Rollover Fund Control Point Balance
+PRCB1B1,PRCB1B Continued
+PRCB1C,FMS Documents Inquiry/Regenerate Rejected SA/ST/AT
+PRCB1D,Reset FCP Yearly FMS Accounting Element And BBFY Act Code
+PRCB1E,Quarterly Carry Forward
+PRCB1E1,PRCB1E Continued
+PRCB1E2,PRCB1E Continued
+PRCB1F,IFCAP Monthly Accrual
+PRCB1F1,PRCB1F Continue
+PRCB1G,IFCAP Current Detail Accrual
+PRCB1G1,PRCB1G Continue
+PRCB1GE,Year To Date Accrual Extract
+PRCB1GE1,PRCB1GE Continue
+PRCB2A,Routine To Print Receiving Report Pending Action
+PRCB2B,"Entered, Not Approved Requests Rpt"
+PRCB8A,Auto Generate FMS Documents
+PRCB8A1,PRCB8A Continued
+PRCB8A2,PRCB8A Continued
+PRCB8B,Auto Generate FMS VT-Documents
+PRCBAFCP,Adjust FCP
+PRCBBUL,Bulletin For Fund Distribution
+PRCBCC,Cost Center Edit
+PRCBCPE,Control Point Edit
+PRCBCPR,Control Point Report
+PRCBCS,Create Code Sheets From Released TRX
+PRCBE,Edit Routine For Budget Module Of Admin Activities Package
+PRCBE0,285 Distribution
+PRCBES1,ESIG Maintenance Routine
+PRCBFCP,Control Point Edit
+PRCBFCP1,Edit Control Point Cont.
+PRCBMT,Multiple Transactions
+PRCBMT1,Multiple Trans Continued
+PRCBP,Print Options For PRCB
+PRCBP1,Print Options For RD 2-285 Reports
+PRCBR,Routine To Release Fund Distribution Transactions
+PRCBR0,Continuation Of ^PRCFBR
+PRCBR1,Routine To Release Transactions From Fund Distribution File
+PRCBR2,Enter Ceiling Transaction By Fiscal
+PRCBRBR,Running Balance For Fiscal
+PRCBRCP,Recalculate All Control Point Balances For Fiscal
+PRCBSA,BOC Edit
+PRCBSTF,Transfer Funds To Another FCP
+PRCBSUT,Get Station Info
+PRCBVE,Add/Edit Calm Vendor File
+PRCBVE1,Vendor Add/Edit Cont
+PRCD1A,Define/Print Defined Standard Dictionary
+PRCD1B,Load Standard Dictionary
+PRCD1C,Fund Enter/Edit
+PRCD1D,Document Required Data Element
+PRCD1E,Fund/Appropriation Enter/Edit
+PRCD1F,Substation Enter/Edit
+PRCD3A,Generate FUND FILE & REQUIRED TABLE For A New Fiscal Year

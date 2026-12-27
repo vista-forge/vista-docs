@@ -1,0 +1,11 @@
+Segment,SEQ#,LEN,DT,R/O,RP,ELEMENT NAME
+RX1,1,20,TX,R,,Prescription Index
+,12,11,CQ,R,,Quantity Dispensed
+,14,48,CE,R,,Drug ID (locally defined)
+,19,3,NM,,,Number of Refills
+,20,8,DT,R,,Issue Date
+,21,3,NM,,,Refills Remaining
+,24,8,DT,R,,Expiration Date
+,25,8,DT,,,Last Refill Date
+,26,20,ST,R,,Rx Number
+,30,80,TX,R,,Instructions (SIG)

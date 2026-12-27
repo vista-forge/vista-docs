@@ -1,0 +1,10 @@
+STEP,ACTION,EXPECTED RESULT,OUTCOME,COMMENTS
+11,Enter “ANTI e” at the prompt,ANTIBODY: ANTI e CORRESPONDING ANTIGEN: e SNOMED CODE: 52050 IS THIS CORRECT? NO//,,
+12,Enter “^” at the prompt,AA Edit Corresponding Antigen/Antibody BD Edit blood bank descriptions file BP Edit blood product file BU Edit blood bank utility file CR Edit Blood Component Request File LL Edit lab letter file MS Maximum surgical blood order edit SP Edit blood bank site parameters VD Blood bank validation documentation Select Edit blood bank files Option::,,
+13,Select AA [Edit Corresponding Antigen/Antibody],This option is case sensitive. Enter data using the EXACT case of the ANTIBODY or ANTIGEN. Select ANTIGEN or ANTIBODY:,,
+14,Enter “ANti e” at the prompt,1. ANTI E 52030 2. ANTI E(w) 52110 CHOOSE 1-2:,,
+15,Enter “^” at the prompt,Select ANTIGEN or ANTIBODY:,,
+16,Enter “ANTI C” at the prompt,1. ANTI C 52020 ANTI Ce 52070 ANTI Cw 52080 ANTI Cx 52090 CHOOSE 1-4:,,
+17,Enter “1” at the prompt,ANTIBODY: ANTI C CORRESPONDING ANTIGEN: C SNOMED CODE: 52020 IS THIS CORRECT? NO//,,
+18,Enter <CR> a the prompt,Select ANTIGEN or ANTIBODY:,,
+19,Enter “ANTi c” at the prompt,1. ANTI C 52020 ANTI Ce 52070 ANTI Cw 52080 ANTI Cx 52090 CHOOSE 1-4:,,

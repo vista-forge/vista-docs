@@ -1,0 +1,22 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+second and further given names or initials thereof,3,ST,30,RE,,0,1,,,,R,
+suffix,4,ST,3,NS,,0,0,,,,,
+prefix,5,ST,3,NS,,0,0,,,,,
+degree,6,ST,3,NS,,0,0,0360,,,,
+name type code,7,ID,3,NS,,0,0,0200,,,,
+name representation code,8,ID,3,NS,,0,0,0465,,,,
+name context,9,CE,0,NS,,0,0,,,,,
+name validity range,10,DR,3,NS,,0,0,,,,,
+name assembly order,11,ID,3,NS,,0,0,0444,,,,
+Patient Name_rep,5,XPN,3,NS,False,0,0,,,,,
+Patient Name_rep,5,XPN,3,NS,False,0,0,,,,,
+Patient Name_rep,5,XPN,3,NS,False,0,0,,,,,
+Mother's Maiden Name,6,XPN,3,NS,False,0,0,,,,,6.5.7.40
+Date/Time of Birth,7,TS,26,NS,False,0,0,,,,,15.4.6.6
+Administrative Sex,8,IS,1,NS,False,0,0,0001,,,,15.4.6.5
+Patient Alias,9,XPN,250,NS,False,0,0,,,,,3.4.2.9
+Race,10,CE,250,NS,False,0,0,0005,,,,15.4.6.27
+Patient Address,11,XAD,250,NS,False,0,0,,,,,3.4.2.11
+Phone Number - Home,12,XTN,3,NS,False,0,0,,,,,3.4.2.13
+Phone Number - Business,13,XTN,3,NS,False,0,0,,,,,3.4.2.14

@@ -1,0 +1,10 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+4,The following is displayed: Enter TEST COMMENT(s) ? NO//<CR> Enter by invoice# (batch) Entry by unit ID Select 1 or 2: 2,"Select <CR> at the prompt and enter ""2"" (Entry by Unit ID).",,
+5,"The following is displayed: UNIT ID: (Bar code) UNIT ID: W123400053813 ANEG RED BLOOD CELLS, LEUKOCYTES REDUCED RED BLOOD CELLS, LEUKOCYTES REDUCED NEG A NEG RED BLOOD CELLS, LEUKOCYTES REDUCED ABO: A Rh: NEG",Scan an ISBT 128 Unit ID (W123400053813).,,
+6,The following is displayed: ABO INTERPRETATION: A A,Enter “A” at the prompt.,,
+7,The following is displayed: RH INTERPRETATION: NEG NEGATIVE,Enter “NEG” at the prompt.,,
+8,"The following is displayed: Date/time work completed: NOW// <CR> (DEC 22, 2000@13:42) note: current date is displayed.",Accept the default of NOW for the Date/time work completed.,,
+9,"The following is displayed: UNIT ID: (Bar code) UNIT ID: W123400053814 ANEG R ED BLOOD CELLS, LEUKOCYTES REDUCED RED BLOOD CELLS, LEUKOCYTES REDUCED NEG A NEG RED BLOOD CELLS, LEUKOCYTES REDUCED ABO: A Rh: NEG",Scan an ISBT 128 Unit ID (W123400053814).,,
+10,The following is displayed: ABO INTERPRETATION: A A,Enter “A” at the prompt.,,
+11,The following is displayed: RH INTERPRETATION: NEG NEGATIVE,Enter “NEG” at the prompt.,,
+12,"The following is displayed: Date/time work completed: NOW// <CR> (DEC 22, 2000@13:42) note: current date is displayed.",Accept the default of NOW for the Date/time work completed.,,

@@ -1,0 +1,11 @@
+Menu Option,Synonym,Option Name,Description
+Pull over Scheduled Clinic Visits,PL,RMPR PULL SCHED,This option will allow scheduling clinic visits to be pulled over to VAF 10-2527.
+Edit Form 10-2527 Information,25,RMPR EDIT 2527,Enter referral and action information to patient's clinic visits.
+Delete Scheduled Prosthetic Clinic Visits,DL,RMPR SCHED DEL,This option will allow the user to delete Prosthetics clinic visits that have been pulled over to the VAF 10-2527.
+Enter/Edit Closed Time for Clinic Visits,CA,RMPR CLOSE APP,Clinic team member may enter or change time that a scheduled clinic appointment was completed.
+Appointment Roster and Action Sheet,AP,RMPR PRT 2527,Prints VAF 10-2527 for single clinic after information has been pulled over from MAS scheduled clinic visits.
+Open Home/Liaison Visits,OP,RMPR H/L OPEN,Open home or liaison visits for Prosthetics.
+Close Home/Liaison Visits,CO,RMPR H/L CLOSE,Close open home or liaison visits by entering the date closed and the total hours of the visit.
+Edit/Delete Home/Liaison Visits,ED,RMPR H/L EDIT,Edit/delete home or liaison visits.
+Print Closed Home/Liaison Visits,PC,RMPR H/L PRINT CLOSED,Print closed home/liaison visits.
+Print Open Home/Liaison Visits,PO,RMPR H/L PRINT OPEN,Print open home or liaison visits.

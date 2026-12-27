@@ -1,0 +1,11 @@
+Value,Description
+A01,Admit/visit notification
+A02,Transfer a patient
+A03,Discharge/end visit
+A04,Register a patient
+A08,Update patient information
+A11,Cancel admission
+A12,Cancel transfer
+A13,Cancel discharge
+A40,Merge patient – patient identifier list
+A47,Change patient identifier list

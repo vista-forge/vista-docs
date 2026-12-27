@@ -1,0 +1,13 @@
+Missed Medications Report,A report that lists information about Continuous and One-Time Unit Dose and IV Piggyback medications that were *not* administered to a patient.
+National Drug Code,"Also called “NDC,” the number assigned by a manufacturer to each item/medication administered to a patient."
+Not Given,"The status that a scanned medication marked as “Given,” but *not* actually taken by a patient, is changed to on the VDL. The administration will display on the VDL as it appeared *before* it was marked as “Given.” BCMA notes the status change only in the Audit Trail section of the Medication Log (*not* on the VDL)."
+NOW Order,"A medication order given ASAP to a patient, entered as a One-Time order by Providers and Pharmacists. This order type displays for a fixed length of time on the VDL, as defined by the order Start and Stop Date/Time."
+On-Call Order,"A specific order or action dependent upon another order or action taking place *before* it is carried out. For example, “Cefazolin 1gm IVPB On Call to Operating Room.” Since it may be unkn when the patient will be taken to the operating room, the administration of the On-Call Cefazolin is dependent upon that event."
+One-Time Order,"A medication order given one time to a patient such as a STAT or NOW a order. This order type displays for a fixed length of time on the VDL, as defined by the order Start and Stop Date/Time or until it is Given."
+Orderable Item,"A drug whose name does NOT have the strength associated with it (e.g., Acetaminophen 325 mg). The name with a strength is called the “Dispensed Drug Name.”"
+PRN Effectiveness List Report,A report that lists PRN medications administered to a patient that needs Effectiveness comments.
+Provider,"Another name for the “Physician” involved in the presecription of a medication (i.e., Unit Dose or IV) to a pateint."
+PSB INSTRUCTOR,"The name of the security “key” that must be assigned to nursing instructors, supervising nursing students, so they can access user options within BCMA V. 3.0."
+PSB STUDENT,"The name of the security “key” that must be assigned to nursing students, supervised by nursing instructors, so they can access user options with BCMA V. 3.0. This key requires that a nursing instructor sign on to BCMA V. 3.0."
+Refused,The status for an IV bag or Unit Dose to indicate that the patient refused to take the dose.
+Removed,"The status for a patch (i.e., Nitroglycerin, Fentanyl, or Nicotine) to indicate that it has been removed from a patient. Once removed, the letters “RM” (for “Removed”) display in the Status column of the VDL."

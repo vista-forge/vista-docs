@@ -1,0 +1,20 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+Document Completion Status,17,ID,2,RE,False,0,1,0271,,,LA,9.6.1.17
+HL7 Definition:,,,,,,,,,,,,
+Signed document: This field should be set to LA/Legally Authenticated if it is to be stored as a signed document. The document must be signed manually or electronically in the vendor package by the individual who is legally responsible for that document (TXA.Originator) and who has signature authority in VistA.,,,,,,,,,,,,
+"If the author has an electronic signature in VistA, it will be applied to the document. If the VistA user does not have a valid electronic signature, the document can still be created, but it will not be signed. TIU will get the date/time of the signature from TXA Authentication Person, Time Stamp.",,,,,,,,,,,,
+TIU will ignore this field if it is blank or any other value.,,,,,,,,,,,,
+Document Confidentiality Status,18,ID,2,NS,False,0,0,0272,,,,9.6.1.18
+Document Availability Status,19,ID,2,RE,False,0,1,0273,,,AV,9.6.1.19
+HL7 Definition:,,,,,,,,,,,,
+Progress Note: TIU will use this field to determine if a document should be stored when an existing visit cannot be located,,,,,,,,,,,,
+"AV - Available: create document. If a visit cannot be located, a new historical visit will be created using today's date (NOW). The document will be attached to this new visit.",,,,,,,,,,,,
+"CA - Cancel (or blank): do not create document. If a visit cannot be located, the document will not be created and a reject Application ACK will be returned.",,,,,,,,,,,,
+Document Storage Status,20,ID,2,NS,False,0,0,0275,,,,9.6.1.20
+Document Change Reason,21,ST,30,NS,False,0,0,,,,,9.6.1.21
+"Authentication Person, Time Stamp",22,PPN,250,RE,True,0,\*,,,,,9.6.1.22.1
+Implementation Note:,,,,,,,,,,,,
+"must be in order, signer first, cosigner second",,,,,,,,,,,,
+HL7 Definition:,,,,,,,,,,,,
+"Signed date/time: Used in conjunction with TXA.9 Originator Code/Name field. Contains date and time document was signed by EXPECTED SIGNER in the vendor package. If TXA.17 Document Completion Status is LA - legally authenticated, TIU will look for TXA.22.15 Date/Time Action Performed and will apply VistA electronic signature information to the TIU field EXPECTED SIGNER.",,,,,,,,,,,,

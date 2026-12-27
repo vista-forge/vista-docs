@@ -1,0 +1,29 @@
+col_1,col_2
+BANNER,"A line of text with a user's name and domain, which is displayed to everyone who sends mail to the user."
+BLOB,**B**inary **L**arge **Ob**jects.
+BSCP,**B**lock Mode **S**imple **C**ommunications **P**rotocol. A procedure used for message transmission with error checking.
+BULLETIN,"Electronic mail messages that are automatically delivered by MailMan under certain conditions. For example, a bulletin can be set up to fire when database changes occur, such as adding a record to the file of users."
+DOMAIN,A site for sending and receiving mail.
+LOCAL,The system to which a user is currently signed on.
+MAIL BASKET,"Mail baskets provide a way of saving messages in a sorted fashion similar to a filing system. Mail baskets are created at the ""message action"" prompt by typing an ""S"" to save and then the name you wish to call the basket. If the basket already exists, the message will be put in it. If the basket does not exist, you will be asked if you want it created. Placing a message in a mail basket other than the ""IN"" or ""WASTE"" baskets protects the message from being automatically purged when the IN BASKET PURGE is run."
+MAILMAN,"The VistA software that provides a mechanism for handling electronic communication, whether it is user-oriented mail messages, automatic firing of bulletins, or initiation of server-handled data transmissions."
+MESSAGE-ID,A message identifier which shows the message number and the domain name of the message.
+MIME,**M**ultipurpose **I**nternet **M**ail **E**xtension. A standard that allows you to create structured message bodies.
+MULTIMEDIA MAIL,"Multimedia Mail gives the capability of attaching Binary Large Objects (BLOBs) to electronic messages so that images, spreadsheets, graphs, and other operating system files that are not pure ASCII text, can be sent and received either locally or across the network."
+PERIPHERAL DEVICE,"Any hardware device other than the computer itself (central processing unit plus internal memory). Typical examples include card readers, printers, CRT units, and disk drives."
+PHYSICAL LINK DEVICE,Hardware used to establish outgoing communication.
+"""PLAYING A SCRIPT""",A method of opening a transmission link for a message. It is used to force message transmission and testing.
+POLLER,"An option that opens the transmission line to all domains with ""P"" in the Flags field."
+POSTMASTER,"The basket where message queues are stored. Also, the person who manages this basket for a particular site."
+PROTOCOL,"Code containing logic for opening and closing links, and for sending/receiving transmissions."
+PURGE,"In VistA MailMan, a procedure used to delete messages or message pointers."
+QUEUE,A list that stores messages destined for a given domain.
+QUEUING,"Requesting that a job be processed in the background rather than in the foreground within the current session. Jobs are processed sequentially (first-in, first-out). The Kernel's TaskMan handles the queuing of tasks."
+REMOTE,Any system which a user is not signed on to.
+SCRIPT,A set of MailMan commands and transmission scripts to a remote domain in the DOMAIN file (#4.2).
+SERVER,"In VistA MailMan, an automatic mail reader for internal messages."
+SMTP,**S**imple **M**ail **T**ransport **P**rotocol. The primary transport protocol for MailMan
+SURROGATE,A person who is authorized to read and/or send mail in another user's name.
+TRANSMISSION SCRIPT,List of commands for directing a message stored in the TRANSMISSION SCRIPT field.
+VALIDATION NUMBER,A security check number that *must* be in both the sending and receiving sites' domains.
+WRAP-AROUND MODE,"Text that is fit into available column positions and automatically wraps to the next line, sometimes by splitting at word boundaries (spaces)."

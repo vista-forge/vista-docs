@@ -1,0 +1,18 @@
+Run This Report:,Report Option,Purpose,To Meet Regulatory Requirements:
+Daily,Audit Trail,Quality assurance (QA) report details data changes in system.,"Print, review, sign, date, and save hard copy."
+Blood Availability,Inventory report,This report may not be needed by transfusion-only or other sites.,
+Exception Report,QA report details overrides of system rules processed by users.,"Print, review, sign, date, and save hard copy.",
+Testing Worklist Report,QA report displays all testing within a division.,"Print Patient Testing, Unit testing, Rack QC and miscellaneous reagent QC. Print, review, sign, date, and save hard copy.",
+Daily or Weekly,Issued/Returned Report,QA report displays all relocation transactions.,Review for anomalies and take corrective action.
+"Daily, Weekly, and Monthly",Transfusion Requirements Report,"A compendium of patient blood types, SIs, and TRs are printed for use during downtime.",Days 1–6: print report daily. Day 7: print report for previous week; discard daily reports. Start of month: print report for previous month; discard weekly reports. Start of year: print report for previous year; discard monthly reports. Generate cumulative reports starting with the date of first data entry through the current date to include all patient records. Store reports so that they are easily accessible.
+Weekly,Prolonged Transfusion Time Report,Details units that were not infused within the required time frame.,Generate these reports for blood utilization committee and other quality management activities.
+Transfusion Effectiveness Report,Compares transfusions with user-configured lab data indicators to monitor appropriate blood usage.,,
+Weekly or Monthly,C:T Ratio Report,Details crossmatch-to-transfusion ratio by physician or treating specialty.,
+Transfusion Complications Report,Compares transfusions with user configured lab data indicators to monitor adverse effects from transfusion.,,
+Inappropriate Transfusion Request Report,Details requests for blood products that did not meet the facility’s transfusion criteria.,,
+Monthly,Administrative Data Report,"Management report details products received, transfused, and returned.",Generate these reports for administrative purposes.
+Cost Accounting Report,Management report of expenditure by invoice number.,,
+Division Transfusion Report,Details of units transfused during a selected period.,,
+Division Workload Report,Totals workload types for one or all divisions.,,
+Transfusion Reaction Count Report,"Details transfusion reactions that are ordered, pending, completed, or finalized for one or all divisions.",Generate this report for blood utilization committee and other quality management activities.,
+As needed,Finalize/Print TRW,Patient Transfusion Reaction Report details a transfusion reaction episode.,"Print, review, sign, date, and save hard copy."

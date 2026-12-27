@@ -1,0 +1,53 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,Field Name,CCR
+1,4,SI,O,,,Set ID - PV1,See Notes
+2,1,IS,R,,0004,Patient Class,See Notes
+3,80,PL,O,,,Assigned Patient Location,See Notes
+4,2,IS,O,,0007,Admission Type,See Notes
+5,250,CX,O,,,Preadmit Number,N/A
+6,80,PL,O,,,Prior Patient Location,See Notes
+7,250,XCN,O,Y,0010,Attending Doctor,See Notes
+8,250,XCN,O,Y,0010,Referring Doctor,N/A
+9,250,XCN,B,Y,0010,Consulting Doctor,N/A
+10,3,IS,O,,0069,Hospital Service,N/A
+11,80,PL,O,,,Temporary Location,N/A
+12,2,IS,O,,0087,Preadmit Test Indicator,N/A
+13,2,IS,O,,0092,Re-admission Indicator,N/A
+14,6,IS,O,,0023,Admit Source,N/A
+15,2,IS,O,Y,0009,Ambulatory Status,N/A
+16,2,IS,O,,0099,VIP Indicator,N/A
+17,250,XCN,O,Y,0010,Admitting Doctor,N/A
+18,2,IS,O,,0018,Patient Type,N/A
+19,30,CX,O,,,Visit Number,See Notes
+20,50,FC,O,Y,0064,Financial Class,N/A
+21,2,IS,O,,0032,Charge Price Indicator,N/A
+22,2,IS,O,,0045,Courtesy Code,N/A
+23,2,IS,O,,0046,Credit Rating,N/A
+24,2,IS,O,Y,0044,Contract Code,N/A
+25,8,DT,O,Y,,Contract Effective Date,N/A
+26,12,NM,O,Y,,Contract Amount,N/A
+27,3,NM,O,Y,,Contract Period,N/A
+28,2,IS,O,,0073,Interest Code,N/A
+29,1,IS,O,,0110,Transfer to Bad Debt Code,N/A
+30,8,DT,O,,,Transfer to Bad Debt Date,N/A
+31,10,IS,O,,0021,Bad Debt Agency Code,N/A
+32,12,NM,O,,,Bad Debt Transfer Amount,N/A
+33,12,NM,O,,,Bad Debt Recovery Amount,N/A
+34,1,IS,O,,0111,Delete Account Indicator,N/A
+35,8,DT,O,,,Delete Account Date,N/A
+36,3,IS,O,,0112,Discharge Disposition,See Notes
+37,25,CM,O,,0113,Discharged to Location,N/A
+38,250,CE,O,,0114,Diet Type,N/A
+39,2,IS,O,,0115,Servicing Facility,N/A
+40,1,IS,B,,0116,Bed Status,N/A
+41,2,IS,O,,0117,Account Status,N/A
+42,80,PL,O,,,Pending Location,N/A
+43,80,PL,O,,,Prior Temporary Location,N/A
+44,26,TS,O,,,Admit Date/Time,See Notes
+45,26,TS,O,,,Discharge Date/Time,See Notes
+46,12,NM,O,,,Current Patient Balance,N/A
+47,12,NM,O,,,Total Charges,N/A
+48,12,NM,O,,,Total Adjustments,N/A
+49,12,NM,O,,,Total Payments,N/A
+50,250,CX,O,,0203,Alternate Visit ID,N/A
+51,1,IS,O,,0326,Visit Indicator,See Notes
+52,250,XCN,B,Y,0010,Other Healthcare Provider,N/A

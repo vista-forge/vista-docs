@@ -1,0 +1,13 @@
+SRS#,Functionality,Description
+P26,Patient - Old Records,"Allows entry of previous transfusion history, ABO/Rh, clinically significant antibodies, red cell phenotyping and transfusion reactions."
+P27,Patient - Old Records,Provides access to fields for entry of comments/special instructions that might be relevant for future reference.
+P28,Patient - Old Records,Prevents entry of historical unit information if unit is in current the BLOOD INVENTORY file (#65).
+P29,Patient - Old Records,"Provides the ability to edit information entered from old records before computerization, (i.e., cannot access units in the BLOOD INVENTORY file (#65)). (Requires a higher level of security access)."
+P30,Patient - Specimen Receipt and Order Entry,"Provides the ability for the site to define Blood Bank tests in the LABORATORY TEST file (#60) which can be ordered by both Blood Bank personnel and other hospital personnel, (e.g., transfusion request, type and screen, etc.)."
+P31,Patient - Specimen Receipt and Order Entry,Displays test description information based on entries for the specific test in the LABORATORY TEST file (#60).
+P32,Patient - Specimen Receipt and Order Entry,Provides the ability to accept orders for Blood Bank tests which are entered through other software packages and to update the status of the order as appropriate.
+P33,Patient - Specimen Receipt and Order Entry,"Displays a listing of accessions for the patient for a specified accession area, including previous transfusion reaction information and data from the LAB DATA file (#63), Antibodies Identified field (#.075.01) and Blood Bank Comments field (#.076), if data exists."
+P34,Patient - Specimen Receipt and Order Entry,"Provides the ability for the Blood Bank personnel to enter component requests, for those which can be requested, for a specific patient (entries in the BLOOD PRODUCT file (#66) for which CAN BE REQUESTED = YES). (Requires specific security key)."
+P35,Patient - Specimen Receipt and Order Entry,"Checks for previous specimens within 72 hours, regardless of division based on a search of the Date/Time Specimen Taken field (#.01) in the LAB DATA file (#63) for specimens = BLOOD."
+P36,Patient - Specimen Receipt and Order Entry,"Evaluates age of patient specimens available for the specific accession area and appropriate division to determine whether any meet the requirements based on the entry in the Patient Specimen Age Allowed field (#16) of the BLOOD PRODUCT file (#66) for the specific component, preventing selection of a specimen which is too old."
+P37,Patient - Specimen Receipt and Order Entry,Displays most recent lab values for specified tests to allow auditing of the request based on locally defined parameters.

@@ -1,0 +1,22 @@
+**FILE**,**NAME**,**DESCRIPTION**
+70,RA DAILY LOG,This template is used to print a daily log of registered examinations.
+70,RA OUTSIDE LIST,This template is used to generate the Delinquent Outside Film Report for outpatients.
+71,RA ALPHA LIST OF ACTIVES,This template produces an alphabetic listing of all active Radiology/Nuclear Medicine procedures.
+71,RA PROCEDURE BY AMIS,This template is used to generate the Short Active Procedure List.
+71,RA PROCEDURE LIST,This template is used to generate the Long Procedure List.
+71,RA PROCEDURE SHORT LIST,This template is used to generate the Inactive Short Procedure List.
+74.1,RA STANDARD REPORTS LIST,This template is used in the Standard Reports Print option.
+74.3,RA DISTRIBUTION,This template is used in the Report Distribution List.
+74.4,RA ALL UNPRINTED REPORTS,This template is used to generate a list of reports in the distribution queue that have not been printed.
+74.4,RA PRINTED REPORTS,This template is used in the List Reports in a Batch option.
+74.4,RA UNPRINTED REPORTS,This template is used to generate reports in the distribution queue that have not yet been printed
+75.1,RA REQ REJECTED PRINT,This template generates reports that identify orders rejected by CPRS within a date range determined by the date desired.
+78.2,RA FLASH PRINT,This template is used to generate the Flash Card/Label List.
+78.3,RA DIAGNOSTIC CODE PRINT,This template is used to print the Diagnostic Code List.
+78.4,RA FILM SIZE,"This template is used to provide information about types of film (e.g., inactivation date)."
+79,RA IMAGE DIV LIST,This template is used to generate a list of divisions.
+79.1,RA EXAM ROOM LIST,This template is used to generate an exam room list.
+79.1,IMAGE LOC LIST,This template is used to generate a list of imaging locations.
+79.2,RA ACTIVITY LOG,This template is used to print the activity log from File \#79.2.
+200,RA PERSONNEL LIST,"This template is used to generate a list of personnel who have a Radiology/Nuclear Medicine classification and their inactivation date, if applicable."
+200,RA RESIDENT RADIOLOGIST,"This template is used to generate a list of personnel who have a Radiology/Nuclear Medicine classification, their inactivation date and whether a staff review is required."

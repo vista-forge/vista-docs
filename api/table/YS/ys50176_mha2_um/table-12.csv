@@ -1,0 +1,12 @@
+col_1,col_2
+**Terms**,**Descriptions**
+,
+**RPC:**,"Remote Producers Call, a message-passing facility that allows a distributed application to call services available on various computers in a network. Used during remote administration of computers."
+,
+**Save to File (Save AS):**,This is a standard feature of Microsoft applications where the user can type the name of the file to be saved. The user can also define the drive and directory where the file is to be saved. In some cases the file name presented in the edit box is sufficient and the user merely needs to click on the “Ok” button to save the file.
+,
+**SHARE:**,"To make resources, such as directories, printers, and ClipBook pages, available to network users."
+,
+**Status Bar:**,A line of information related to the application running in the window. Usually located at the bottom of a window. Not all windows have a status bar.
+,
+**Task List:**,A window that shows all running applications and enables you to switch between them. You can open Task List by choosing Switch To from the Control menu or by pressing CTRL=ESC.

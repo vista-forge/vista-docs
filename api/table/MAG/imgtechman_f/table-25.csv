@@ -1,0 +1,17 @@
+**Number**,**Reason**,**Type**,**Code**
+1,Clinical care for the patient whose images are being downloaded,CP,1
+2,Clinical care for other VA patients,CP,2
+3,For use in approved research by VA staff,CP,3
+4,For approved teaching purposes by VA staff,CP,4
+5,For use in approved VA publications,CP,5
+6,Authorized release of medical records or health information (ROI),CP,6
+7,Corrupt image,D,7
+8,Low quality image,DS,8
+9,Wrong case/exam/accession number,DS,9
+10,Wrong note title,D,10
+11,Wrong patient,D,11
+12,Image is incorrectly included in an image group,D,12
+13,All images were removed from the group,D,13
+14,HIMS document correction When a document or image needs to have the patient or image data corrected,DS,14
+15,Rescinded TIU Note,SD,15
+16,For use in Veterans Benefits Administration claims processing.,CP,16

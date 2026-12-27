@@ -1,0 +1,40 @@
+Field Name,Tool Tip Info,Section
+Clinic Name (\*Required),Examples: SGV-PACT BLUE TEAM 1 PA or MIA/CVT DERMATOLOGY PRO,Mandatory
+Patient Friendly Name (\*Required),Example: MOREHEAD VA VIDEO CONNECT PACT 3 DOCTOR SMITH,Mandatory
+Stop Code (Primary)(\*Required),Three digit stop code number assigned to specific location. Each stop code number represents a type of care or Service/treating specialty (clinics only). Example: 001 - 999 Please confirm with your MCA Representative on using the correct stop code.,Mandatory
+Medical Center Division (\*Required),Division name assigned to each entry in this file to identify where the specific location is. Only one division per location.,Mandatory
+Select Provider(s) (\*Required),Provider must be active and have an active entry in the NEW PERSON file for PERSON CLASS,Mandatory
+Length of Appointments (\*Required),Length of appointment designated for clinic. Type a whole number between 10 and 240 - must be a multiple of 10 or 15.,Mandatory
+Telephone (\*Required),Example: 303-555-1212 or 303 555 1212,Mandatory
+Telephone Extension (\*Required),"Example: 542. If no extension is available, use N/A or n/a",Mandatory
+Physical Location (\*Required),"Where the Veteran will check-in for an appointment. Limit 25 characters. If the location does not require the patient to travel to a VA facility for the appointments, the service must ensure that the location reflects PHONE for telephone appointments and VIDEO CONNECT for VA connect appoints within all reminders (Pre-Appointment Letters, VEText, AudioCare)",Mandatory
+Clinic meets at this facility?,Enter YES unless non-VA care,Preselected Default
+Allow Direct Patient Scheduling?,"This field will determine if patients can self-schedule into this clinic. A ""Yes"" in this field will enable patients to directly schedule appointments into this clinic. Default selection is set to Yes.",Preselected Default
+Non-count Clinic?,Is this clinic to be a non-count clinic for workload purposes? OR are visits to this clinic to be included in workload statistics? Default selection is set to Yes,Preselected Default
+Variable Appointment Length?,"Does the clinic have variable appointment lengths? If length of appointment is 10 minutes, can user make longer appointments in increments of 10 minutes when scheduling appointment?",Preselected Default
+Display Appointments to Patients?,The Office of Community Care recommends that all appointments are viewable to our Veterans. Allows patients to view appointments in My HealtheVet and VA Online Scheduling. Default selection is set to Yes',Preselected Default
+Schedule on Holidays?,Should the user be able to schedule appointments on holidays for this location?,Preselected Default
+Hour Clinic Display Begins,The hour clinic will begin displaying availability (e.g. 8 AM),Preselected Default
+Default Appointment Type,The default or usual appointment type to be associated with this clinic,Preselected Default
+Max Days for Future Booking,Maximum number of days that can be available when clerk searching for open clinic slots in the future. Allows for 11 to 999 days in advance for future bookings.,Preselected Default
+Display Increments Per Hour,Select the increment that best fits the length of appointment. Choose from: 60-Min; 30-Min; 15-Min; 20-Min; 10-Min.,Preselected Default
+Overbooks Per Day Maximum,"Number of allowable overbooks per day. If overbooks are not allowed, the number should be set to zero. Only Numeric values of 0 to 9999 are only allowed.",Preselected Default
+Pre-Checkin Allowed?,This field will determine if PRE-Checkin is allowed for this clinic,Preselected Default
+E-Checkin Allowed?,This field will determine if E-Checkin is allowed for the clinic.,Preselected Default
+Administer Inpatient Meds?,This field should contain a YES only if the clinic location is authorized to dispense inpatient medications to outpatients.,Preselected Default
+Workload Validation at Check Out?,Yes or 1 will result in a validation being performed on each checked out encounter for this clinic. No or zero will stop the validation of the encounters as they are checked out for this clinic. This validation is to help ensure that the workload data is acceptable to the Austin National Patient Care Database.,Preselected Default
+Service Code,"Enter the Service Line. Example would be Medicine, Surgery, etc.",Preselected Default
+Abbreviations,Consistency will help schedulers have easy access to the clinic. Example: Community Care clinics must enter abbreviation COMCARE. This will be utilized for reporting.,Optional
+Credit Stop Code (Secondary),Enter the Stop Code which should be credited for an appointment to this clinic (only if Code different than the one assigned to this clinic). Appointments to this clinic will receive this stop code credit in addition to the 'normal' stop code credit if a stop code different from the 'normal' stop code for this clinic is entered here. Example: 001 - 999,Optional
+Select Default Provider,Please select one default for Provider,Optional
+Clinic Cancellation Letter,"Enter the clinic cancellation letter to be associated with this clinic, so if clinic is cancelled, this letter will print as opposed to generic clinic cancellation letter.",Optional
+No Show Letter,"Enter the no-show letter to be associated with this clinic, so if patient does not show for appointment, this specific no-show letter will print as opposed to the generic no-show letter.",Optional
+Pre-Appointment Letter,"Enter the pre-appointment letter to be associated with this clinic, so if letters are generated, this specific pre-appointment letter will print as opposed to the generic pre-appointment letter",Optional
+Appointment Cancellation Letter,"Enter appointment cancellation letter to be associated with this clinic, so if veteran cancels appointment, this letter will print as opposed to generic appointment cancellation letter.",Optional
+Special Instructions,"Special instructions (free text) entered by clerk at time of making the appointment. If you have new instructions, please remove the old ones. It is preferable to keep this as short and simple as possible. Example instructions: SCHEDULE CONSULTS IN PM, FOLLOW-UPS IN AM.",Optional
+Prohibit Access to Clinic?,Should only privileged users have access to book to this clinic?,Optional
+Add/Remove Privileged User(s) (\*Required),Current list shows existing Privileged Users associated to this facility/clinic. Please select a name to remove any users from current list.,Optional
+Select Day of Week (\*Required),Select week for date range from Sunday through Saturday to view Timeslots of the week.,Clinic Configuration Clinic Availability accordion panel
+Single Day,Single Day allows new timeslot entries that will not repeat. Can add multiple entries for that day.,Add/Modify Timeslot Modal
+Indefinite,Indefinite allows new timeslot entries that will repeat indefinitely until new timeslots overwrite any pre-existing entries. Can add multiple entries for that day.,Add/Modify Timeslot Modal
+Multi-select,Multi-Select allows timeslot entries associated to that day to repeat in multiple weeks as needed. Can add multiple entries for that day.,Add/Modify Timeslot Modal

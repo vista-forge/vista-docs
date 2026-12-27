@@ -1,0 +1,16 @@
+Action Code,Description
+B,Backup—Back up to review the message you're editing.
+C,Confidential (Toggle)—Only the designated recipient and not their surrogates can read it.
+D,Delivery Basket Set—Specify the delivery basket for all recipients (dependent on each recipient's basket privileges).
+ER,Edit Recipients—Add or remove recipients.
+ES,Edit Subject—Edit the subject text.
+ET,Edit Text—Edit the message text.
+I,Information Only (Toggle)—Don't allow recipients to reply to it.
+L,Transmit Later—Send it to all recipients at a specified date and time.
+P,Priority Delivery (Toggle)—Send it priority.
+R,Confirm Receipt (Toggle)—MailMan notifies you when a recipient has opened your message.
+S,Scramble Text—Scramble the text when passing sensitive or private information (recipients must know the password to unscramble the text).
+T,Transmit Now—Send it now.
+V,Vaporize Date Set—Automatically set it to be deleted from a recipient's mailbox at a specified date and time (recipients can modify or remove this date).
+X,Closed Message (Toggle)—Prevent recipients from forwarding it.
+^,Cancel the message.

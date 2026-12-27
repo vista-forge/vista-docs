@@ -1,0 +1,53 @@
+SEQ,LEN,DT,OPT,RP/#,ELEMENT NAME,COMMENTS
+1,4,SI,O,,Set ID - PV1,NV
+2,1,IS,R,,Patient Class,See Notes
+3,80,PL,O,,Assigned Patient Location,NV
+4,2,IS,O,,Admission Type,See Notes
+5,20,CX,O,,Preadmit Number,NV
+6,80,PL,O,,Prior Patient Location,NV
+7,60,XCN,O,Y,Attending Doctor,NV
+8,60,XCN,O,Y,Referring Doctor,NV
+9,60,XCN,O,Y,Consulting Doctor,NV
+10,3,IS,O,,Hospital Service,NV
+11,80,PL,O,,Temporary Location,NV
+12,2,IS,O,,Preadmit Test Indicator,NV
+13,2,IS,O,,Readmission Indicator,NV
+14,3,IS,O,,Admit Source,NV
+15,2,IS,O,Y,Ambulatory Status,NV
+16,2,IS,O,,VIP Indicator,NV
+17,60,XCN,O,Y,Admitting Doctor,NV
+18,2,IS,O,,Patient Type,NV
+19,20,CX,O,,Visit Number,NV
+20,50,FC,O,Y,Financial Class,NV
+21,2,IS,O,,Charge Price Indicator,NV
+22,2,IS,O,,Courtesy Code,NV
+23,2,IS,O,,Credit Rating,NV
+24,2,IS,O,Y,Contract Code,NV
+25,8,DT,O,Y,Contract Effective Date,NV
+26,12,NM,O,Y,Contract Amount,NV
+27,3,NM,O,Y,Contract Period,NV
+28,2,IS,O,,Interest Code,NV
+29,1,IS,O,,Transfer to Bad Debt Code,NV
+30,8,DT,O,,Transfer to Bad Debt Date,NV
+31,10,IS,O,,Bad Debt Agency Code,NV
+32,12,NM,O,,Bad Debt Transfer Amount,NV
+33,12,NM,O,,Bad Debt Recovery Amount,NV
+34,1,IS,O,,Delete Account Indicator,NV
+35,8,DT,O,,Delete Account Date,NV
+36,3,IS,O,,Discharge Disposition,NV
+37,25,CM,O,,Discharged to Location,NV
+38,2,IS,O,,Diet Type,NV
+39,2,IS,O,,Servicing Facility,NV
+40,1,IS,B,,Bed Status,NV
+41,2,IS,O,,Account Status,NV
+42,80,PL,O,,Pending Location,NV
+43,80,PL,O,,Prior Temporary Location,NV
+44,26,TS,O,,Admit Date/Time,See Notes
+45,26,TS,O,,Discharge Date/Time,See Notes
+46,12,NM,O,,Current Patient Balance,NV
+47,12,NM,O,,Total Charges,NV
+48,12,NM,O,,Total Adjustments,NV
+49,12,NM,O,,Total Payments,NV
+50,20,CX,O,,Alternate Visit ID,NV
+51,1,IS,O,,Visit Indicator,NV
+52,60,XCN,O,Y,Other Healthcare Provider,NV

@@ -1,0 +1,19 @@
+**New ICR \#**,**Old ICR \#**,**Component**,**Description**
+1878,N/A,EN^PSOORDER,Open subscription for Outpatient Pharmacy prescription data.
+4820,920,PROF^PSO52API,"This component returns PRESCRIPTION file (#52) data elements by using the “P” & “A” cross reference (^PS(55,DFN,“P”,“A”)) on the PHARMACY PATIENT file (#55)."
+,"53, 90, 523, 591, 678, 780, 785, 824, 885, 1079, 1977,2020, 2471, 2512, 2513, 2680, 2905, 3792, 4182",RX^PSO52API,"This API has defined one entry point by parameter passing, to return prescription data from the PRESCRIPTION file (#52)."
+4821,2906,PEN^PSO5241,Returns data elements for the PENDING OUTPATIENT ORDERS file (#52.41).
+4822,"786, 4703",SUS^PSO525AP,Returns data elements for the RX SUSPENSE file (#52.5).
+4823,782,EN^PSO5252,Returns data elements for the CLOZAPINE PRESCRIPTION OVERRIDES file (#52.52).
+4824,4223,PSO^PSO5291,Returns data elements for the TPB ELIGIBILITY file (#52.91).
+4825,"1975, 2511",PSO^PSO53,Returns data elements for the RX PATIENT STATUS file (#53).
+4827,"1976, 2621",PSS^PSO59,Returns data elements for the OUTPATIENT SITE file (#59).
+4858,N/A,DIC^PSODI,Accepts input values and returns output values as defined by VA FileMan Lookup call ^DIC.
+,N/A,DIQ^PSODI,Accepts input values and returns output values as defined by VA FileMan Data Retrieval call EN^DIQ1.
+,N/A,GET1^DIQ,Accepts input values and returns a single field from either the PRESCRIPTION file (#52) or its sub-files as defined by the VA FileMan DBS call \$\$GET1^DIQ.
+,N/A,STATUS^PSODI,Accepts input values and returns the specific field-attribute “POINTER” as defined by VA FileMan Data Retrieval call FIELD^DID. Restricted to only the STATUS field (#100) of the PRESCRIPTION file (#52).
+4902,N/A,ARXREF^PSO52EX,"This API indicates if the RELEASED DATE/TIME, IEN, and FILL NUMBER from the PRESCRIPTION file (#52) exists in the “AR” cross-reference. The “AR” cross-reference in the format of ^PSRX(“AR”,RELEASED DATE/TIME,IEN,FILL NUMBER) will be used where: RELEASE DATE/TIME is either RELEASED DATE/TIME field (#31) for an Original Fill or RELEASED DATE/TIME field (#17) for a refill, IEN is the Internal Entry Number from the PRESCRIPTION file (#52), and FILL NUMBER is 0 for Original Fill, 1 for Refill 1, 2 for Refill 2, etc."
+,N/A,EXTRACT^PSO52EX,"This API accepts date parameters in FileMan format and returns original fill, refill, and partial fill information using the “AL” and “AM” cross references from the PRESCRIPTION file (#52)."
+,N/A,REF^PSO52EX,This API accepts date parameters in FileMan format and returns the “AD” cross-reference from the PRESCRIPTION file (#52).
+5000,N/A,N/A,Allows package to store a pointer to PRESCRIPTION file (#52)
+5014,4963,N/A,Allows package to store a pointer to OUTPATIENT SITE file (#59)

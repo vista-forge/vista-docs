@@ -1,0 +1,4 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,ITEM#,ELEMENT NAME
+1,10,NM,O,,,01436,Candidate Confidence
+2,2,IS,O,Y,0392,01437,Match Reason Code
+3,250,CE,O,,0393,01438,Algorithm Descriptor

@@ -1,0 +1,32 @@
+**Source**,**Type Value**
+Admissions,405
+Allergies,120.8
+Anatomic pathology,63AP
+Blood bank,63BB
+Exams,9000010.13
+Health factors,9000010.23
+Immunizations,9000010.11
+Lab tests,63
+"Medication, BCMA",53.79
+"Medication, Inpatient",55
+"Medication, Non-VA",55NVA
+"Medication, Outpatient",52
+Medicine,690
+Mental health,601.2
+Microbiology,63MI
+Notes,8925
+Orders,100
+Patient education,9000010.16
+Problems,9000011
+Procedures,9000010.18
+Purpose of visit,9000010.07
+Radiology exams,70
+"Registration, DX",45DX
+"Registration, OP/Proc",450P
+Skin tests,9000010.12
+Surgery,130
+Visits,9000010
+Vitals,120.5
+**The following two data types are for grouping**,**The following two data types are for grouping**
+Drug class,500.605
+Reminder Taxonomy,811.2

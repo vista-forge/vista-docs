@@ -1,0 +1,20 @@
+col_1,col_2,col_3
+**Call**,**Variable**,**Alpha Translation**
+**SVC^VADPT**,VASV(1),"VASV(""VN"")"
+,"VASV(1,#)","VASV(""VN"",#)"
+,VASV(2),"VASV(""AO"")"
+,"VASV(2,#)","VASV(""AO"",#)"
+,VASV(3),"VASV(""IR"")"
+,"VASV(3,#)","VASV(""IR"",#)"
+,VASV(4),"VASV(""PW"")"
+,"VASV(4,#)","VASV(""PW"",#)"
+,VASV(5),"VASV(""CS"")"
+,"VASV(5,#)","VASV(""CS"",#)"
+,VASV(6),"VASV(""S1"")"
+,"VASV(6,#)","VASV(""S1"",#)"
+,VASV(7),"VASV(""S2"")"
+,"VASV(7,#)","VASV(""S2"",#)"
+,VASV(8),"VASV(""S3"")"
+,"VASV(8,#)","VASV(""S3"",#)"
+,VASV(9),VASV(“PH”)
+,"VASV(9,#)","VASV(“PH”,#)"

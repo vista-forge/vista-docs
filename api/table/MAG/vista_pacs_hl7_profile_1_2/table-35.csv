@@ -1,0 +1,13 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,60,EI,R,[1..1],,01206,Role Instance ID
+2,2,ID,R,[1..1],0287,00816,Action Code
+3,250,CE,R,[1..1],0443,01197,Role-ROL
+4,250,XCN,R,[1..1],,01198,Role Person
+5,26,TS,X,[0..0],,01199,Role Begin Date/Time
+6,26,TS,X,[0..0],,01200,Role End Date/Time
+7,250,CE,X,[0..0],,01201,Role Duration
+8,250,CE,X,[0..0],,01205,Role Action Reason
+9,250,CE,X,[0..0],,01510,Provider Type
+10,250,CE,X,[0..0],0406,01461,Organization Unit Type
+11,250,XAD,X,[0..0],,00679,Office/Home Address
+12,250,XTN,RE,[0..8],,00678,Phone

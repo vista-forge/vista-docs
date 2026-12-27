@@ -1,0 +1,52 @@
+Term,Definition
+AP,Anatomic Pathology.
+API,Application Program Interface.
+CAP,College of American Pathologists.
+Collecting Facility,"The Collecting facility is the laboratory that collects the patient's specimen. To use LEDI after the specimen is collected, the Collecting facility must: Create an electronic Shipping Manifest, specifying the lab tests to be performed by the Host facility laboratory). Transmit the Shipping Manifest List to the Host facility laboratory. Transport the specimen by carrier to the Host facility laboratory."
+Creatinine,"Blood and urine tests, used to determine kidney function and for monitoring treatment for kidney disease."
+CY,Cytology
+Data Fields,The information base associated with a segment.
+Data Type (DT),Restrictions on the contents of the data field as defined by the HL7 Standard.
+DoD,Department of Defense.
+eGFR,"(eGFR) is Estimated Glomerular Filtration Rate test. A test for kidney function. Specifically, it estimates how much blood passes through the tiny filters in the kidneys, called glomeruli, each minute."
+Electronic Catalog,The electronic catalog contains laboratory tests available for the Collecting facility to order.
+Element Name,Globally unique descriptive name for the field.
+EM,Electron Microscopy.
+Feeder Configuration,"A shipping configuration that allows the site to indicate certain tests are eligible for a manifest related to the shipping configuration, when the specimen/test is received via the designated feeder shipping configuration used to receive the specimen."
+HDI,Health Data Informatics.
+HDR,Health Data Repository.
+HL7,Health Level Seven. Standard for electronic data exchange/messaging protocol.
+Host facility,The Host facility is the laboratory that receives the patient's specimen and performs the requested testing and analysis on the specimen.
+IEN,Internal Entry Number.
+IP,Internet Protocol.
+IRM,Information Resource Management.
+KIDS,Kernel Installation and Distribution System.
+LDSI,Laboratory Data Sharing and Interoperability.
+LEDI,Laboratory Electronic Data Interchange.
+LEN (length),Length is the maximum number of characters that one occurrence of the data field may occupy.
+LIM,Laboratory Information Manager.
+MI,Microbiology.
+NLT,National Laboratory Test.
+NLTS,VA National Laboratory Test File.
+OIFO,Office of Information Field Office.
+P&LMS,Pathology and Laboratory Medicine Service.
+PID,Patient Identifier.
+R/O/C (optional),"R/O/C indicates whether the data field is required, optional, or conditional in a segment: R—required O (null) —optional C—conditional on the trigger event"
+RP/# (repetition),Repetition indicates the number of times you can repeat a field: N (null)—No repetition allowed. Y—Field may repeat an indefinite or site-determined number of times. (Integer)—You can repeat the field the number of times specified by the integer.
+Segment,A logical grouping of data fields.
+SEQ (sequence number),Sequence Number is the ordinal position of a data field within a segment. This number refers to the data field in the comments text that follows the segment definition table.
+Shipping Configuration,"Shipping configuration is an entry in the LAB SHIPPING CONFIGURATION file (#62.9) that defines and describes a relationship between two facilities—a Collecting facility and a Host facility. It is for the collecting, processing, receipting, and reporting of the laboratory testing of clinical specimens. It controls the building of shipping manifests, which are used as shipping documents for the transport of clinical specimens between the facilities and make up the configuration. It controls how the specimens are processed at both facilities, as well as, the means and methods used to communicate test orders and results for the two entities."
+Shipping Manifest,The shipping manifest is a document that lists the lab specimens sent outside the facility to a reference lab for processing.
+SNOMED CT,Systemized Nomenclature of Medicine Clinical Terms.
+SP,Surgical Pathology.
+SSN,Social Security Number.
+TBL# (table),Table attribute of the data field defined by the HL7 standard (for a set of coded values) or negotiated between the VistA Laboratory application and the vendor system. Local tables used by the VA begin with the prefix 99VA.
+UI,Universal Interface.
+UID,Unique identifier assigned to each laboratory accession.
+VA,Veterans Affairs.
+VAMC,Veterans Affairs Medical Center.
+VDL,VA Software Document Library.
+VHA,Veterans Health Administration.
+VIE,Vitria Interface Engine.
+VISN,Veterans Integrated Service Network.
+VistA,Veterans Information System and Technology Architecture.

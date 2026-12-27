@@ -1,0 +1,10 @@
+col_1,col_2,col_3
+**Field**,**X-ref ID**,**Description**
+MERGE STATUS,"""ADJ""","This cross-reference is fired only when an entry has been merged. The routine ^XDRDADJ then looks at the file to determine if any other file entry pairs need to be adjusted. For example, using the PATIENT file (#2), if patient 5 was merged to patient 10, and there was a potential duplicate entry for patient 5 and patient 15, that entry would be changed to patient 10 and patient 15. There are other possible situations that are far more complex than the above example."
+MFI CONTROLLED,\#2,This trigger sets the MFI RESOLVED field to 0=Unresolved when a value is entered into this field. It has no effect on the change/delete side because this field is not editable.
+,,
+MFI RESOLVED,"""AMFIP2""","This cross-reference sets the value of the ""AMFIP"" cross-reference to 1 once this entry is resolved. It sets it back to """" if this field is changed from resolved."
+,,
+STATUS (subfield of MERGE PACKAGES multiple),"""ANR""","This cross-reference is set only when the status is ""Not Ready"". It is used to determine when all entries in this subfile are ready, which means the primary file entries in the DUPLICATE RECORD file (#15) entry may now be merged."
+,,
+STATUS (subfield of MERGE PACKAGES multiple),\#2,This TRIGGER sets the MERGE STATUS field in this subfiles parent file. The MERGE STATUS field is set to a value computed by the computed field READY in this subfile. The value will compute to 0=Not Ready if there is any entry in this subfile that is not ready. It will compute to 1=Ready only after all entries in this subfile have said they are ready. This TRIGGER must not be modified to fire on the kill side.

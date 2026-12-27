@@ -1,0 +1,19 @@
+**Field/Column**,**Definition**
+**IEN**,Internal Entry Number. TIU DOCUMENT \# in detailed view of CPRS.
+**ADDITIONAL SIGNER\***,NEW PERSON in the TIU MULTIPLE SIGNATURE file.
+**SERVICE/SECTION\***,Service/Section of the Additional Signer \[optional\].
+**DIVISION\***,Division of the Additional Signer \[optional\].
+**DISUSER**,YES indicates the Additional Signer is currently disabled \[optional\].
+**TERMINATED**,Termination Date of the Additional Signer \[optional\].
+**PATIENT\***,"LASTNAME,FIRSTNAME (L####) – last/first limited to 22 characters (30 total)."
+**LOCAL TITLE\***,TIU DOCUMENT TITLE (File \#8925.1).
+**PARENT TITLE\***,TIU DOCUMENT TITLE if LOCAL TITLE is addendum \[conditionally optional\].
+**PARENT DATE**,REFERENCE DATE of PARENT TITLE \[conditionally optional\].
+**STATUS**,DOCUMENT STATUS.
+**ENTRY DATE**,Actual date document is created.
+**REFERENCE DATE**,This date may differ from the ENTRY DATE. Used for sorting in CPRS.
+**EXPECTED SIGNER\***,"File \#8925, Field \#1204."
+**EXPECTED COSIGNER\***,"File \#8925, Field \#1208."
+**REMOVED**,Date additional signer entry was removed.
+**REMOVED BY\***,NEW PERSON responsible for creating & removing the additional signer entry.
+\* Indicates this field may be truncated if the length of the data exceeds the 255-character limit.,

@@ -1,0 +1,15 @@
+List conditions that will trigger the execution of the rule (fill in all that apply): Exam modality of: Off hours/holiday coverage (specify hours/days) Other
+Rule Impact/Review (to be completed by Imaging Coordinator)
+Estimated amount of storage needed at each destination for this rule:
+Bandwidth available between sending and receiving sites:
+Total number of exams expected to be transmitted per month:
+Rule adheres to routing policies established by sending site (circle one): Yes No
+Rule adheres to routing policies established by receiving site (circle one): Yes No
+Rule Implementation (to be completed by staff responsible for Routing G/W)
+Rule as entered into the Route.dic file: (sample rules listed below)
+""
+""
+""
+""
+Route.dic imported to Routing Gateway (circle one): Yes No
+Rule tested and found to be functional (circle one): Yes No Date

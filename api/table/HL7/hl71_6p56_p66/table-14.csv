@@ -1,0 +1,12 @@
+col_1,col_2
+**Variable**,**Description**
+"**HL(""PID"")**","The HL7 processing ID for the message received. (P for production, T for Training, D for Debug.) Applications can use this to branch to ""production"" code if the processing ID is ""P"", or to other code (e.g., quit without processing), if the processing ID is ""D"" or ""T""."
+"**HL(""Q"")**","This variable is set to two quotation marks: """" It can be used to insert a null value in an HL7 field when building HL7 segments."
+"**HL(""RAN"")**","Name of the receiving application from the HL7 Application Parameter file (#771)(e.g., Radiology)."
+"**HL(""SAF"")**",Name of the sending facility from the HL7 Application Parameter file (#771).
+"**HL(""SAN"")**","Name of the sending application (e.g., Radiology) from the HL7 Application Parameter file (#771)."
+"**HL(""VER"")**",Version number of the HL7 protocol that was used to build the message being sent/received.
+**HLMTIENS**,"IEN of the message entry (File \#773 for messages received over TCP links, File \#772 for all others)."
+**HLNEXT**,M code an application can execute to \$O through a message's segments.
+**HLNODE**,"A node from a message, provided by executing HLNEXT."
+**HLQUIT**,"A variable to check after executing HLNEXT when processing a message. If HLQUIT is not greater than zero, there is no more text to \$O through."

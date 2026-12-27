@@ -1,0 +1,16 @@
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Tbl**,**Ex Val**
+Requisition Line Number,1,SI,4,NS,False,,
+Item Code - Internal,2,CE,478,R,False,,
+identifier,1,ST,20,R,,,111999
+Item Code - External,3,CE,478,R,False,,
+identifier,1,ST,20,R,,,12345678
+text,2,ST,199,R,,,Haloperidol
+Hospital Item Code,4,CE,483,NS,False,,
+Requisition Quantity,5,NM,6,R,False,,2
+Requisition Unit of Measure,6,CE,478,R,False,,
+identifier,1,ST,0,NS,,,
+text,2,ST,199,R,,,Tablet
+Dept. Cost Center,7,IS,30,NS,False,0319,
+Item Natural Account Code,8,IS,30,NS,False,0320,
+Deliver To ID,9,CE,483,NS,False,,
+Date Needed,10,DT,8,NS,False,,

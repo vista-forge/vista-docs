@@ -1,0 +1,16 @@
+Action,Abbreviation,Description
+Next Screen,+,Move to the next screen
+Previous Screen,-,Move to the previous screen
+Up a Line,UP,Move up one line in the list
+Down a Line,DN,Move down one line in the list
+Shift View to Right,>,Move the screen to right if the screen width is more then 80 characters
+Shift View to Left,<,Move the screen to left if the screen width is more then 80 characters
+First Screen,FS,Move to the first screen
+Last Screen,LS,Move to the last screen
+Go to Page,GO,Go to a selected page in the list
+Re-Display Screen,RD,Clear and re-display the current screen
+Print Screen,PS,Print the header area and the portion of the list currently displayed
+Print,PL,Print the header area and all the items on the list
+Search List,SL,Search for text in list area
+Auto-Display(On/Off),ADPL,Turns on/off display of actions at bottom of screen
+Quit,Q,Quit this screen

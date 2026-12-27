@@ -1,0 +1,18 @@
+No.,Data Type,Description
+1,DATE/TIME,Dates with or without time stamps.
+2,NUMERIC,"DATA TYPE fields of **NUMERIC**, including dollar values."
+3,SET OF CODES,"Codes that represent values (e.g., **1=MALE**/**2=FEMALE**)."
+4,FREE TEXT,A single alphanumeric string of characters.
+5,WORD-PROCESSING,A Multiline document of text.
+6,COMPUTED,"A virtual field, values *not* stored."
+7,POINTER TO A FILE,Referencing an entry in some other file.
+8,VARIABLE-POINTER,Referencing an entry in a defined set of files.
+9,MUMPS,Used by developers to enter M code.
+10,BOOLEAN,Boolean field.
+11,LABEL REFERENCE,Label Reference field.
+12,TIME,Time field.
+13,YEAR,Year field.
+14,UNIVERSAL TIME,Universal Time field.
+15,FT POINTER,Free Text Pointer field.
+16,FT DATE,Free Text Date field.
+17,RATIO,Ratio field.

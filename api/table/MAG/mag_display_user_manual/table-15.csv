@@ -1,0 +1,10 @@
+**Menu Option**,**Description**
+Viewer Settings,"Enables you to set default values for the number of rows and columns, and the maximum number of images to display in the viewer."
+Refresh,Refreshed the current view in the Full Resolution Viewer.
+Realign Images,Realigns the images that are in the Full Resolution Viewer.
+Lock Image Size,Locks the image size while it is being viewed.
+Toolbar,Displays the toolbar.
+Show Hints,Displays Hints when the cursor is over a control in VistA Imaging.
+Pan Window,Opens a Pan Window.
+GoTo Main Menu,Displays the VistA Imaging Display main window.
+Active windows,Displays the active windows currently open in VistA Imaging Display.

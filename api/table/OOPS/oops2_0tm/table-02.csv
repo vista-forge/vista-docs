@@ -1,0 +1,13 @@
+col_1,col_2,col_3,col_4
+**File \#**,**Global**,**Name**,**Description**
+2261.7,"^OOPS(2261.7,",ASISTS DEVICE/EQUIPMENT,This file contains a list of terms used in describing the device or item that caused the injury. File data is exported with the package and should not be edited by the site.
+2261.8,^OOPS(2261.8,ASISTS RESULTS,"This file contains a list of phrases describing the type event (e.g., spills, contaminated sheets, person contact) that resulted in a body fluid exposure. File data is exported with the package and should not be edited by the site."
+2261.9,"^OOPS(2261.9,",ASISTS SAFETY CHARACTERISTICS,This file contains valid responses for describing the safety characteristics of the device that was being used when the incident occurred.
+2262,"^OOPS(2262,",ASISTS SITE PARAMETER,"This file contains default values for the OWCP District Office and for Physician information by Station number. If Physician information is entered for a Station number, then that data will be used as the default value for physician information in the CA1 or CA2."
+2262.1,"^OOPS(2262.1,",ASISTS DOL DISTRICT OFFICE,This file contains the valid District Office codes that must be used for the submission of CA1/CA2 claims to DOL (Department of Labor). This file MUST NOT be altered as doing so may cause DOL to reject the submission.
+2262.2,"^OOPS(2262.2,",ASISTS DEVICE SIZE,"This file contains valid device sizes for the needle or syringe, if the object causing injury were either one. Needle size would be the gauge and syringe size would be cc."
+2262.3,"^OOPS(2262.3,",ASISTS NEEDLESTICK BRANDS,This file contains the brand names of devices that are used in incidents involving needlesticks and sharps.
+2262.4,^OOPS(2262.4,ASISTS REASON FOR CONTROVERT,This file contains the list of the 9 valid Department of Labor reasons an agency may controvert a workers’ compensation claim.
+2262.5,^OOPS(2262.5,ASISTS ADDITIONAL PAY TYPES,This file contains the list of valid pay types that can be used when completing a CA7 form.
+2262.6,^OOPS(2262.6,ASISTS STANDARD INDUSTRIAL CLASS. (SIC),This file contains the list of industry class codes that are applicable for use by medical centers when completing an OSHA 300A Summary Log.
+2262.7,^OOPS(2262.7,ASISTS N.A. INDUSTRIAL CLASSIFICATION (NAICS),This file contains the list of North America industry class codes that are applicable for use by medical centers when completing an OSHA 300A Summary Log.

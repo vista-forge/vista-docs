@@ -1,0 +1,11 @@
+Filed Name and Number,Description
+NAME (#.01),"The NAME field contains the dictionary name followed by the field name with the underscore (**\_**) connecting the two. If the field is a Multiple, then the Multiple name is included."
+LOOKUP TERM (#.02),The LOOKUP TERM is the final field name.
+DATA DICTIONARY NUMBER (#.03),This is the internal entry number (IEN) for the dictionary represented.
+FIELD NUMBER (#.04),This is the internal entry number (IEN) for the field represented.
+DATA (#.05),This is an indicator that the field contains data.
+OBJECT NAME (#.06),The OBJECT NAME is a CamelCase representation of the NAME field.
+LAST UPDATED (#.07),This indicates the last date/time this field was last edited.
+DESCRIPTION (#1),This is the field description.
+BUILD(S) (#9.6),This field displays all the builds where this field was included.
+TYPE (#25),This is the field Data Type.

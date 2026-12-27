@@ -1,0 +1,27 @@
+SUBSCRIPT,DESCRIPTION,REQ/OPT,DATA FORMAT
+"“DX/PL”,i,”DIAGNOSIS”)",Diagnosis code,O,Code or Pointer to ICD Diagnosis file (80)
+"“DX/PL”,i,”PRIMARY”)",Code that specifies that the diagnosis is the “primary” diagnosis for this encounter. Only one “primary” diagnosis is recorded for each encounter,N/A,“P”::=Primary “S”::=Secondary Alternatively 1::=Primary 0::=Secondary
+"“DX/PL”,i,”ORD/RES”)",Code that specifies that the diagnosis is either an “ordering” diagnosis or is a “resulting” diagnosis or both for this encounter,N/A,“O”::=Ordering “R”::=Resulting “OR”::=Ordering and Resulting
+"“DX/PL”,i,”LEXICON TERM”)",This is a term that is contained in the Clinical Lexicon,O,Pointer to the Expressions file (757.01)
+"“DX/PL”,i,”PL IEN”)",This is the problem IEN that is being acted upon. *This node is required to edit an existing problem on the Problem List,*O,Pointer to Problem List file (9000011)
+"“DX/PL”,i,”PL ADD”)",*This is required to Add a diagnosis/problem to the Problem List. “1” indicates that the entry should be added to the Problem List,O,[ 1 | 0 | null ]
+"“DX/PL”,i,”PL ACTIVE”)",This documents whether a problem is active or inactive. The Default is Active if not specified,O,A::=Active I::=Inactive
+"“DX/PL”,i,”PL ONSET DATE”)",The date that the problem began,O,FileManager Internal Format for date
+"“DX/PL”,i,”PL RESOLVED DATE”)",The date that the problem was resolved,O,FileManager Internal Format for date
+"“DX/PL”,i,”NARRATIVE”)","The provider’s description of the diagnosis/problem. *If NARRATIVE is not passed for a diagnosis/problem, the Description from the ICD Diagnosis file (80) will be used as the default",*O,Free text (2-245 characters)
+"“DX/PL”,i,”CATEGORY”)",A term that denotes a grouping or category for a set of related diagnosis/problem,N/A,Free text (2-245 characters)
+"“DX/PL”,i,”ORD PROVIDER”)","If the ICD code documents a procedure, this is the provider who ordered it.",O,Pointer to New Person file (200)
+"“DX/PL”,i,”ENC PROVIDER”)",Provider who documented the diagnosis/problem,R/Add,Pointer to New Person file (200)
+"“DX/PL”,i,”EVENT D/T”)",Date/Time Diagnosis was documented,N/A,FileManager Internal Format for date/time
+"“DX/PL”,i,”COMMENT”)",Comment,O,DX Free Text (1-245 char) PL Free Text (3-60 char)
+"“DX/PL”,i,”PKG”)",Package,O,"A pointer to the Package file #(9.4), or the name of the package, or the Prefix. This only needs to be included if it is different than the Package stored with the Visit. Note that this field is uneditable. Once it has been set, it cannot be changed"
+"“DX/PL”,i,”SOURCE”)",Source,O,"A pointer to the PCE Data Source file (#839.7) or a string of text (3-64 characters) identifying the source of the data. The text is the SOURCE NAME field (.01) of the PCE Data Source file (#839.7). If the SOURCE currently does not exist in the file, it will be added. This only needs to be included if it is different than the Data Source stored with the Visit. Note that this field is uneditable. Once it has been set, it cannot be changed"
+"“DX/PL”,i,”DELETE”)",This is a delete flag used to denote deletion of the diagnosis entry,N/A,[ 1 | null ]
+"“DX/PL”,i,”PL SC”)",This problem is related to a service connected condition,O,[ 1 | 0 | null ]
+"“DX/PL”,i,”PL AO”)",This problem is related to Agent Orange exposure,O,[ 1 | 0 | null ]
+"“DX/PL”,i,”PL IR”)",This problem is related to Ionizing Radiation exposure,O,[ 1 | 0 | null ]
+"“DX/PL”,i,”PL EC”)",This problem is related to SW Asia Conditions,O,[ 1 | 0 | null ]
+"“DX/PL”,i,”PL MST”)",This problem is related to Military Sexual Trauma,O,[ 1 | 0 | null ]
+"“DX/PL”,i,”PL HNC”)",This problem is related to Head and/or Neck Cancer,O,[ 1 | 0 | null ]
+"“DX/PL”,i,”PL CV”)",This problem is related to Combat Veteran,O,[ 1 | 0 | null ]
+"“DX/PL”,i,”PL SHAD”)",This problem is related to Project 112/SHAD,O,[ 1 | 0 | null ]

@@ -1,0 +1,13 @@
+col_1,col_2,col_3
+**Entry Point**,**Description**,**Chapter**
+RECEIVE^XTKERMIT,Receive File Using Kermit,Tools
+SEND^XTKERMIT,Send File Using Kermit,Tools
+\$\$SY^XTLKMGR,Add synonyms to LOCAL SYNONYM file (#8984.3),MTLU
+\$\$K^XTLKMGR,Add keywords to LOCAL KEYWORD file (#8984.1),MTLU
+\$\$SH^XTLKMGR,Add shortcuts to LOCAL SHORTCUT file (#8984.2),MTLU
+\$\$L^XTLKMGR,Add entries to LOCAL LOOKUP file (#8984.4),MTLU
+\$\$DSH^XTLKMGR,Delete shortcuts,MTLU
+\$\$DSY^XTLKMGR,Delete synonyms,MTLU
+\$\$DK^XTLKMGR,Delete keywords,MTLU
+\$\$DLL^XTLKMGR,Delete entry from LOCAL LOOKUP file (#8984.4),MTLU
+\$\$LKUP^XTLKMGR,General Lookup Utility,MTLU

@@ -1,0 +1,20 @@
+Column # & Heading,Data Presented / Explanation
+1,Date
+2,PO
+3,Method
+4,Cost
+5,Status
+6,FCP
+7,Cost Center
+8,Agent Assigned PO
+9,Ship To
+10,# Line Item
+11,Vendor
+12,FOB
+13,App
+14,Primary 2237
+"Note: There are two horizontal sliders: one which affects only the Main Grid (at the bottom of the Main Grid) and (if detail information is displayed) one which affects only the Detail Grid (at the bottom of that grid). Use the grid slider button(s) to see all the information displayed. Even if none of the columns have been expanded (see 4.9.7 below), the elements shown below this row can usually be seen only by sliding the button to the right. Depending on the size of your window, there may also be a third slider at the bottom of the window, which affects everything in that window.",
+15,Purchase Card Holder
+16,Liq Amount
+17 18 19,[varies] [varies] [varies]
+20,IEN 442

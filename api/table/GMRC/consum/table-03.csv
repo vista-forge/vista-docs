@@ -1,0 +1,12 @@
+Consult Actions,Status after Action
+CPRS Released Order,PENDING
+Discontinued,DISCONTINUED
+Incomplete Report,PARTIAL RESULTS
+Completed,COMPLETE
+Edited/Resubmit,PENDING
+Schedule,SCHEDULED
+Forwarded,PENDING
+Canceled,CANCELLED
+Added Comment,No change in status
+Received,ACTIVE
+Printed,No change in status

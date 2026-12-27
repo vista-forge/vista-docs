@@ -1,0 +1,17 @@
+Seq,Len,DT,R/O/C,VA R/O/C,RP#,TBL#,Element Name
+1,4,SI,C,R,,,Set ID - Observation Request
+2,22,EI,C,R,,,Placer Order Number
+4,250,CE,R,R,,,Universal Service ID
+7,26,TS,C,R,,,Observation Date/Time
+8,26,TS,C,RE,,,Observation End Date/Time
+9,20,CQ,O,RE,,,Collection Volume
+11,1,ID,O,RE,,0065,Specimen Action Code
+12,60,CE,O,RE,,,Danger Code
+13,300,ST,O,RE,,,Relevant Clinical Info
+14,26,TS,C,RE,,,Specimen Received Date/Time
+15,300,CM,O,R,,0070,Specimen Source
+16,60,XCN,O,RE,Y,,Ordering Provider
+18,60,ST,O,RE,,,Placer Field \#1
+19,60,ST,O,RE,,,Placer Field \#2
+27,200,TQ,O,RE,Y,,Quantity/Timing
+34,200,CM,O,RE,Y,,Technician

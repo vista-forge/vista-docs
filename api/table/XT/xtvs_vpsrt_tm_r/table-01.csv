@@ -1,0 +1,10 @@
+Template,Description
+XTVS PACKAGE MANAGER,This template uses the **VistA Package Mgr Menu** \[XTVS PACKAGE MANAGER MENU\] menu protocol.
+XTVS PKG EXT CRT PARAM,This template uses the **New Parameter File Menu** \[XTVS PKG MGR NEW PARAM MENU\] menu protocol.
+XTVS PKG MGR EXT DISP,This template uses the **Extract Display/Delete** \[XTVS PKG MGR EXT DISP MENU\] menu protocol.
+XTVS PKG MGR EXTRACT MNGR,This template uses the **Extract Manager Menu** \[XTVS PKG MGR EXTRACT MENU\] menu protocol.
+XTVS PKG MGR PARAM CAPTN DISP,This template uses the **Parameter Caption Display Menu** \[XTVS PKG MGR PARAM DISP CAPTN MENU\] menu protocol.
+XTVS PKG MGR PARAM COMPARE,This template uses the **Compare Parameters to Existing File** \[XTVS PKG MGR PARAM CMPR MENU\] menu protocol.
+XTVS PKG MGR PARAM DISPLAY,This template uses the **Package Parameter Display Menu** \[XTVS PKG MGR PARAM DISP MENU\] menu protocol.
+XTVS PKG MGR PARAM ERROR DISP,This template uses the **List Package Errors** \[XTVS PKG MGR PARAM ERROR MENU\] menu protocol.
+XTVS PKG MGR VISTA SIZE RPT,This template uses the **VistA Size Report Menu** \[XTVS PKG MGR RPT MENU\] menu protocol.

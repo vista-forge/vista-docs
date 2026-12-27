@@ -1,0 +1,32 @@
+***Directory Name***,***Description***
+/,"Root directory contains entry, home, layout, tile definition and other root level pages"
+Admin,BR Administrative pages
+assessmentTrainingEncounter,BR Assessment and Training pages
+benefitsChecklist,BR Benefit Checklist pages
+Brstaff,BR Staff (User setup) pages
+clinicalAssessment,BR Clinical Assessment Pages
+Common,BR Common pages and JavaScript files
+Css,BR Stylesheet files
+educationInService,BR Education and In-service pages
+Encounters,BR Encounter pages
+eyeExam,BR Eye Exam pages
+help,BR Help pages and resources
+images,BR Web related images
+letters,BR Letter pages
+lib,Sentillion CCOW applet resources
+menu,BR Menu pages
+patient,BR and PLU(PSL) patient related pages
+plu,PLU related patient resources
+referrals,BR Referral pages
+reports,BR Report criteria and Individual report response pages
+reviews,BR Reviews (Annual Outcome Survey and Pre-Post Review) pages
+stylesheets,PLU Stylesheet files
+test,BR Various development test pages
+user,BR Login pages prior to integration (deprecated)
+varo,BR VARO Claim pages
+vista,BR Various development test pages for VistA functions
+vistAnnualReview,BR VIST Annual Review pages
+vistFieldVisits,BR VIST Visits pages
+waitlist,"BR Waitlist Record search, list, and edit pages"
+WEB-INF,"Various deployment descriptor, tag library descriptor, tile definition descriptor, struts config, and other descriptor files"
+WEB-INF/classes,BR Java Classes used by the Web module

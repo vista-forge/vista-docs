@@ -1,0 +1,23 @@
+Error,Reason
+A needed RPC XXXXXXXX is not available.,Contact your IRM. The 'XWB IS RPC AVAILABLE' remote procedure call returned FALSE for RPC XXXXXXXXX. IRM needs to install this RPC in order for the action to be workable.
+"A problem was encountered accessing VistA, RPC XXXXX.",Contact your IRM Service. The Broker call to remote procedure XXXXX failed.
+A problem was encountered communicating with the server.,"The RPCBroker call to the server was tried for a remote procedure, but it failed."
+A problem with the RPC call - no data to graph.,The expected data for the selected entry was not returned by the remote procedure call.
+Application Canceled. Or unable to access RPCBroker.,Broker.Connected returned False.
+Cannot continue without Patient.,Patient identification number DFN is undefined or nil.
+Broker Server could not be determined.,The program did not pick up the name of the broker server or the port.
+Connection to Broker Server could not be established.,The server and port selected could not be activated.
+No Charts to Show! Audiogram Terminating.,Called the View Audiogram option for a patient that has no data in file 509850.9.
+No Patient to lookup.,An attempt was made to continue without a patient selected. (DFN undefined or nil).
+Patient not selected.,An attempt was made to continue without a patient selected.
+Problem encountered in setting up message - no data sent!,XMZ < 1 was returned from the MailMan setup call.
+Problem saving entries for Acoustic Immittance!,A change on the Acoustic Immittance tab was not saved because the database would not accept it. Exiting and coming back to the page causes the faulty entry to be missing.
+Problem saving entries for Left Ear!,A change to the Left Ear was not saved because the database would not accept it. Exiting and coming back to the page causes the faulty entry to be missing.
+Problem saving entries for Right Ear!,A change to the Right Ear was not saved because the database would not accept it.
+Record NOT sent to Denver ALC.,The setup of the transfer message failed after entering a DATE SIGNED. Another attempt could be made by having IRM remove the entry in the DATE SIGNED field in 509850.9. Then use the GUI again to sign the audiogram edit.
+The Audiogram Option is not approved for this user.,Someone is attempting to access option ACKQROES3E when it is not on their menu tree.
+The XXXXXXXX program[option name] could not be accessed.,Terminating application. The CreateContext for the application failed - not in user's menu tree.
+There was a problem deleting the record.,"The delete button was pressed, but the DIK call returned an error."
+User identification could not be established.,"The DUZ was not defined, or the XUS GET USER INFO RPC returned an error"
+You are not authorized to use the Audiogram Enter/Edit program [ACKQROES3E]. Terminating application…,Someone is attempting to access option ACKQROES3E when it is not on their menu tree.
+Users station not added. Station in record is blank.,The program picked up an invalid pointer to the Institution file.

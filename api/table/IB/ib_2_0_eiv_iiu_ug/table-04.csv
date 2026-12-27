@@ -1,0 +1,30 @@
+Term,Definition
+AITC,Austin Information Technology Center.
+EC,Eligibility Communicator – this refers to the National Health Insurance database that is housed at the FSC. The eIV software communicates with the Eligibility Communicator directly through HL7.
+EDI,Electronic Data Interchange.
+EICD,Electronic Insurance Coverage Discovery.
+eIV,Electronic Insurance Verification. It is also the Insurance buffer entry source name in the Insurance Buffer List to signal entry processing by Electronic Insurance Verification.
+Freshness Days,"FRESHNESS DAYS (#350.9,51.01) is a general site parameter that determines how recent the insurance verification must be before eIV seeks to electronically re-verify it."
+FSC,"VA Financial Services Center – Austin, TX."
+HL7,"Health Level Seven, a standardized application level communications protocol that enables systems to exchange information."
+HMO,Health Maintenance Organization.
+HPID,Health Plan Identifier.
+IIU,"Interfacility Insurance Update. This term refers to the automated push of active, verified insurance information in real time from the VistA instance used to verify to the account, to other VistA instances where the Veteran has received care."
+IIV,"Insurance Identification and Verification. This nomenclature was used during initial software development. The official title of the software is now eIV, although some programming options are still labeled with the old IIV nomenclature."
+Insurance Buffer,"The data store within the VistA database that holds proposed permanent insurance file changes for review and acceptance and upon acceptance, merges the changes into the permanent insurance files. The IBCN Insurance Buffer Process option available in VistA is also known as Process Insurance Buffer."
+IRM,Information Resource Management.
+MailMan,"MailMan is an integrated data channel in VistA for the distribution of: Patches (KIDS builds), software releases (KIDS builds), computer-to-computer communications (HL7 transfers, Servers, etc.), Person-to-person messaging (Email)."
+MCCF,Medical Care Cost Fund.
+MCCR,Medical Care Cost Recovery. This term has been officially replaced by MCCF though both are used interchangeably.
+OEID,Other Entity Identifier.
+Payer,"An entity that makes third party payments (the patient is the first party, VHA is the second party) for health care services. Health care insurance companies are payers."
+Provider,A term used to describe both human and organizational entities that provide health care.
+SRS,Software Requirements Specification.
+Trusted Payer,"A payer whose responses, the FSC determines can be used for Automatic Updates. It is also referred to as the Automatic Update Setting."
+VA,Veterans Administration.
+VAMC,Veterans Administration Medical Center.
+VHA,Veterans Health Administration.
+VISN,Veterans Integrated Service Network.
+VistA,"Veterans Health Information Systems & Technology Architecture, which includes the systems formerly known as the Decentralized Hospital Computer Program (DHCP) System."
+WNR,Will not reimburse.
+X12,A standardized application level communications protocol that enables systems to exchange information.

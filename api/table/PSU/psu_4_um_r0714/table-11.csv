@@ -1,0 +1,11 @@
+INPATIENT PTF RECORD STATISTICS DATA FIELD SPECIFICATIONS
+DATA ELEMENT
+Sender (facility #)
+Unique PTF ID
+Admission Date for Inpatient Encounter
+Discharge Date for Inpatient Encounter
+Patient SSN
+ICN
+ICD codes – Diagnosis
+CPT Codes
+Code Set Indicator

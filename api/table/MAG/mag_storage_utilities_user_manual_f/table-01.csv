@@ -1,0 +1,10 @@
+Log Message,Explanation,Action
+"2005 file IEN referenced filename1 file size is 0, but found filename2",The pointer in VistA references a file of zero length. (Generate Report only),Take no action on this log message
+Cannot verify the off-line image file to process filename,The RAID or jukebox share at the VistA network location is OFFLINE. Cannot verify if it is an orphan.,Determine why the share is OFFLINE and set it back ONLINE for Orphan file checking.
+cleared or updated 2005 file pointer,The file contents are empty. The file was deleted. Its RAID pointer in VistA was cleared.,Take no action on this log message.
+Delete candidate,a file was found that was identified as an orphan. It is not deleted ( Generate Report only option),Take no action on this log message.
+deleted file,Orphan file found. File was deleted,Take no action on this log message.
+Error - cannot delete the file filename.,File was marked an orphan for deletion but could not be deleted.,Examine permissions or lock on the share/file itself.
+"error clearing or updating 2005 file pointer with RAID ptr, filename",The file contents are empty. The file was deleted. But its RAID pointer in VistA database could not be cleared.,Log a Remedy ticket.
+file deleted - cannot find associated 2005 file IEN for filename,No IEN was found in VistA for the file name.,Take no action on this log message.
+file deleted since the same file was found on other RAID name,"Same copy of file found on another share, deleted duplicate",Take no action on this log message.

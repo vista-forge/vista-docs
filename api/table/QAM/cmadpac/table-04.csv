@@ -1,0 +1,12 @@
+Question:,What is the Clinical Monitoring System?
+,
+Answer:,The Clinical Monitoring System is a software program that nightly scans the VistA data base for selected conditions and provides a list of fall outs (patient names) that meet the conditions.
+,______________
+Question:,"All I want from the auto enroll monitor I'm developing is a list of patients. I'm not interested in numerator/denominator information, thresholds, time frames, etc. Can I ignore these fields?"
+,
+Answer:,"You must answer the fields: 1. Auto Enroll Monitor as YES, 2. Fall Out Relationship, 3. Condition for Date of Event, and 4. Start Date. And you must mark the monitor as Finished and turn it On. You may bypass the fields: 1. Contributes to Sample, 2. Sample Relationship, 3. Time Frame, 4. Threshold, 5. Other Data to Capture, and 6. Bulletin Mail Group. You also do not need to enter a: 1. Service, 2. Standard of Care, 3. Clinical Indicator, or 4. Rationale."
+,______________
+Question:,I have built some monitors that I don't want to keep. How do I get rid of them?
+,
+Answer:,"IRM was given a programming option, Monitor File Edit, that can be used to delete monitors."
+,______________

@@ -1,0 +1,16 @@
+Name,Description
+Façade Bytes Retrieved,"The number of bytes returned to the requestor, where the requestor could be Clinical Display, VistARad, another VIX, or the CVIX."
+Data Source Bytes Returned,"The number of bytes returned from the data source, where the data source could be a remote VistA system, a VIX, the CVIX, or a DoD data source such as DAS or DES or ECIA."
+Machine Name,Name of the VIX server that performed the transaction.
+Requesting Site,The ID of the site that originated the request; this value is also shown in the Query Type column.
+Exception Class Name,Internal data used for debugging and support.
+Time to First Byte,Number of milliseconds elapsed from the point where the VIX opens a connection to a remote site until the remote site begins responding to the request.
+Responding Site,The ID of the site that filled the request; this value is also shown in the Query Type column.
+Command ID,Internal ID used for debugging and support.
+Parent Command ID,Internal ID used for debugging and support.
+Façade Image Format Sent,The format of the image VIX returns to the requester.
+Façade Image Quality Sent,"The quality of the image VIX returns to the requester; in some cases, this quality is better than the quality requested (as indicated in the ""Quality"" column)."
+Data Source Image Format Received,The format of the image VIX receives from its source.
+Data Source Image Quality Received,The quality of the image VIX receives from its source.
+Debug Information,Internal messaging used for debugging and support.
+Thread ID,The name of the thread that processed the transaction.

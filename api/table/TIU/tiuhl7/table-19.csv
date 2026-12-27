@@ -1,0 +1,16 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+point of care,1,IS,30,C,,0,1,0302,"For Progress Notes: a new HISTORICAL visit will be created, otherwise a NEW VISIT will be created. - HOSPITAL LOCATION is required for new, NON- HISTORICAL vists (will reject).",,EXAMPLE LOCATION,44; .01 NAME (0;1) \[RF\]
+Implementation Note:,,,,,,,,,,,,
+"Only the first component, point of care, is",,,,,,,,,,,,
+supported as the free text name of the,,,,,,,,,,,,
+HOSPTIAL LOCATION (file \# 44). Do not,,,,,,,,,,,,
+add any component separators.,,,,,,,,,,,,
+room,2,IS,3,NS,,0,0,0303,,,,
+bed,3,IS,3,NS,,0,0,0304,,,,
+facility (HD),4,HD,3,NS,,0,0,,,,,
+location status,5,IS,3,NS,,0,0,0306,,,,
+person location type,6,IS,3,NS,,0,0,0305,,,,
+building,7,IS,3,NS,,0,0,0307,,,,
+floor,8,IS,3,NS,,0,0,0308,,,,
+Location description,9,ST,3,NS,,0,0,,,,,

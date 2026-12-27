@@ -1,0 +1,11 @@
+Condition,Value of Y,Comments
+**Timeout**,**Y=“”**,--
+**Caret (^)**,**Y=^**,In all cases except end-of-page reads.
+**Y=0**,Upon end-of-page reads.,--
+**Double Caret (“^^”)**,**Y=^^**,In all cases except end-of-page reads.
+**Return**,**Y=“”**,For optional reads (reads allowing a **NULL** response).
+,**Y=-1**,For **POINTER** reads.
+,**Y=0**,For **YES/NO** type when **NO** is the default.
+,**Y=1**,For **YES/NO** type when **YES** is the default.
+,**Y=1**,For end-of-page reads.
+,**Y=default**,When a default is provided other than for **YES/NO** type questions.

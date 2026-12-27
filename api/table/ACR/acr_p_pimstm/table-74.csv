@@ -1,0 +1,8 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VISTA DESCRIPTION
+1,20,ST,R,,,Provider Assignment ID,Facility – number Example:500-234 Where:500 = Facility number 234 = Pointer to full IDin PCMM HL7 IDfile (404.49).
+2,90,XCN,R,,,Provider ID,14 Components 2 Sub-Components Pointer to entry in NEW PERSON file (#200) Facility Number Not used Not used Not used Not used Not used Not used This will always be VA200 (NEW PERSON file) Not used Not used Not used Not used Not used Not used
+3,26,TS,R,,,Date Provider Assigned,"File POSITION ASSIGNMENT HISTORY (404.52), field .02 –or-PRECEPTOR ASSIGNMENT HISTORY (404.53), field .02."
+4,26,TS,O,,,Date Provider Unassigned,"Date is derived from STATUS field (.04) in both POSITION ASSIGNMENT HISTORY (404.52), and PRECEPTOR ASSIGNMENT HISTORY (404.53)."
+5,3,ID,R,,,Provider Type Code,PCP = Primary Care Provider AP = Associate Provider
+6,20,CE,O,,,Provider Person Class,3 Components Provider Type Code Not used This will always be VA8932.1 (PERSON CLASS file)
+7,4,SI,R,,,Set ID*,This field is used to sequentially number multiple Primary Care (ZPC) segments.

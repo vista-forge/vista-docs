@@ -1,0 +1,13 @@
+anchor marks,Cross-hair or angle marks appearing on a scannable form. They are used by the commercial scanning engine to align the form.
+,
+block,"A form is composed of blocks. Blocks are a rectangular region on the form. Attributes include position, size, outline type, and header. All other form components are contained within a particular block, and their position is relative to the block's position."
+,
+bubbles,"Marking areas on a form. They are filled in to indicate a selection, and will be read by the scanner."
+,
+column,"A selection list contains one or more columns, a column being a rectangular area that contains a portion of the entries on a selection list. Attributes include position and height."
+,
+comb,Marking areas on a form to guide a user into entering one character per box.
+,
+conversion,Refers to the conversion of forms designed using IB V. 2.0 to forms that can be scanned.
+,
+CSV,"Code Set Versioning. This package is mandated under the Health Information Portability and Accountability Act (HIPAA). It contains routines, globals and data dictionary changes to recognize code sets for the International Classification of Diseases, Clinical Modification (ICD‑9‑CM and ICD-10-CM), Current Procedural Terminology (CPT) and Health Care Financing Administration (HCFA) Common Procedure Coding System (HCPCS). When implemented, certain applications will allow users of these three code systems to select codes based upon a date that an event occurred with the Standards Development Organization (SDO)-established specific code that existed on that event date."

@@ -1,0 +1,5 @@
+Seq,Len,DT,R/O/C,VA R/O/C,RP#,TBL \#,Element Name
+1,4,SI,O,R,,,Set ID - Notes And Comments
+2,8,ID,O,R,,0105,Source Of Comment
+3,64k,FT,O,R,Y,,Comment
+4,250,CE,O,R,,0364,Comment Type

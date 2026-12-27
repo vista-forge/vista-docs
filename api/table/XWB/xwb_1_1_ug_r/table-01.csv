@@ -1,0 +1,13 @@
+Property,Description
+**ClearParameters**,"If **True**, the **Param** property is cleared *after* every invocation of the **Call**, **strCall**, or the **lstCall** methods."
+**ClearResults**,"If **True**, the **Results** property is cleared *before* every invocation of the **Call** method, thus assuring that only the results of the last call are returned."
+**Connected**,Setting this property to **True** connects your application to the server.
+**ListenerPort**,"Sets server port to connect to a Broker Listener process (mainly for development purposes; for end-users, determine on the fly with **GetServerInfo** method.)"
+**Param**,**RunTime** array in which you set any parameters to pass as input parameters when calling an RPC on the server.
+**RemoteProcedure**,"Name of a **RemoteProcedure** entry that the **Call**, **lstCall**, or **strCall** method should invoke."
+**Results**,"This is where any results are stored after a **Call**, **lstCall**, or **strCall** method completes."
+**Server**,"Name of the server to connect to (mainly for development purposes; for end-users, determine on-the-fly with **GetServerInfo** method.)"
+**SSHPort**,"Holds a specific port number for Secure Shell (SSH) Tunneling if the **UseSecureConnection** property is set to “**SSH**” or “**PLINK**”. If *not* specified, uses the RPC Broker listener port for the remote server."
+**SSHPw**,Holds a password for SSH Tunneling if the **UseSecureConnection** property is set to “**PLINK**”.
+**SSHUser**,"Holds a specific username for SSH Tunneling if the **UseSecureConnection** property is set to “**SSH**”. For VA VistA servers, the username is typically of the form ***xxx*vista** where the ***xxx*** is the station’s three letter abbreviation."
+**UseSecureConnection**,Used to specify whether SSH Tunneling is to be used when making the connection.

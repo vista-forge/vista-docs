@@ -1,0 +1,10 @@
+#,Description,Type
+1,Create two new Local Registries; Transgender and Frailty. The new local registries will be defined using ICD-9 and ICD-10 codes.,E
+2,This patch adds the following new medication: HEP C registry: GLECAPREVIR/PIBRENTASVIR HIV registry: DOLUTEGRAVIR/RILPIVIRINE The new medication has been added to the ROR GENERIC DRUG (#799.51) file and can now be selected on reports to provide information about the patients who are taking the new medication.,E
+3,"In the CCR GUI, a new “Admitting Diagnosis” column has been added to the Current Inpatient List report. The new column will be located after the “Room-Bed” column.",E
+4,"On the Hepatitis A and Hepatitis B Immunity reports, the report results have been modified to look at the most recent immune status.",F
+5,The Patient Medication History report has been modified to include all medications even if the drugs are unmatched to the VA Products. To resolve this issue the following changes have been made: The post install routine of the patch has been designed to collect existing drug matching on daily basis and store them in ROR files. A nightly job which will be executed automatically is called Schedule ROR Drug Match [ROR DRUG MATCH] The Patient Medication report has been modified to check the new matching nodes created by this patch if they do not exist in pharmacy side.,F
+6,"In the CCR GUI, the title on the Patient Data Editor screen has been modified to display the correct registry name when a local registry is selected.",F
+7,"In the CCR GUI, the BMI by Range and Renal Function by Range CSV report output has been modified to not display ""No data has been found"" when the Summary only option was selected for the report.",F
+8,"In the CCR GUI, a ""More"" button has been added after the ""Patients found"" count when there are more patients than the maximum number of patients to retrieve setting is set for.",M
+9,The version of the CCR software is updated to 1.5.32,E

@@ -1,0 +1,14 @@
+SRS#,Functionality,Description
+P38,Patient - Specimen Receipt and Order Entry,"Provides the ability for the site to define, by specific surgical procedure in the OPERATIONS (MSBOS) file (#66.5), by specific blood component, the maximum number of units which may be requested without additional justification."
+P39,Patient - Specimen Receipt and Order Entry,Evaluates pre-operative component requests against audit criteria as defined by the facility in the OPERATIONS (MSBOS) file (#66.5).
+P40,Patient - Specimen Receipt and Order Entry,"Provides the ability for the site to define specific audit criteria for pre-op and non pre-op requests, by blood component in the BLOOD PRODUCT file (#66)."
+P41,Patient - Specimen Receipt and Order Entry,"Evaluates request against facility defined audit criteria, as defined in the BLOOD PRODUCT file (#66) for the specific component, and current lab results, flags requests which may be potentially inappropriate and allows for input of additional justification for those requests."
+P42,Patient - Specimen Receipt and Order Entry,Captures appropriate data for evaluation of ordering practices by treating specialty through a variety of different reports.
+P43,Patient - Specimen Receipt and Order Entry,Prevents deletion of accession if there is verified data entered for that accession.
+P44,Patient - Test Result Entry (other than crossmatching),Creates the patient's historical ABO/Rh record based on the first entry of ABO/Rh results for the patient.
+P45,Patient - Test Result Entry (other than crossmatching),Requires the use of a separate option to edit the patient's historical ABO/Rh record. (Requires a higher level of security access).
+P46,Patient - Test Result Entry (other than crossmatching),Compares current ABO/Rh interpretations to patient history and displays a warning message if a discrepancy exists.
+P47,Patient - Test Result Entry (other than crossmatching),Displays warning message on those patients who have no previous history to be used for comparison with current results.
+P48,Patient - Test Result Entry (other than crossmatching),Automatically displays current listing of patient medications based on entries in the INPATIENT PHARMACY and the OUTPATIENT PHARMACY files if data entry in the DIRECT AHG INTERPRETATION field = POSITIVE.
+P49,Patient - Test Result Entry (other than crossmatching),"Upon request, displays/prints current listing of patient medications based on entries in the INPATIENT PHARMACY and the OUTPATIENT PHARMACY files."
+P50,Patient - Test Result Entry (other than crossmatching),Tracks data entry errors for ABO/Rh when comparisons with previous history fail to match even if data is corrected since such errors might adversely affect the patient if not caught.

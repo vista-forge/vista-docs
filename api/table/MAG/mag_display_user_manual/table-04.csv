@@ -1,0 +1,14 @@
+Menu Option,Description
+Image List Filters,Displays the Image Filter Add/Edit window.
+User Preferences,Displays the User Preferences window.
+Set Workstation’s Alternate Video Viewer,"Opens the Windows Open File dialog box to select a video file viewer to use for all video files. VistA Imaging displays video files in the VistA Imaging Video Display window by default. For an alternate video viewer to be used for video files, the 'Use Alternate Video Player' radio button must be selected in the Video File Options window. If ‘Use Alternate Video Player' is selected, all video files will be opened in the video file viewer that is associated with files defined through the operation system."
+Remote Image Views Configuration,Opens the Remote Image Views Configuration window.
+Refresh Patient Images,Refreshes the Image List and all Abstracts windows that are open when the refresh was initiated.
+Pre Fetch Patient Images,All images for the patient are queued to be copied from the Jukebox to the Magnetic Image server for faster loading of images. User must have a MAG PREFETCH Security Key.
+Save Settings Now,Equivalent to the Windows Save button to explicitly save settings as you go along.
+Save Settings On Exit,"On or off option: When selected the settings are saved on exiting Clinical Display. When not selected, all changes to settings are lost on exiting if you do not manually save the changes."
+Show Hints,Show Hints has the following options: Main Imaging Display Window - When selected a check mark appears and hints are displayed. Turn Hints OFF for all windows - When selected a check mark appears and hints are not shown. Turn Hints ON for all windows - When selected a check mark appears and hints are displayed.
+CPRS Link Options,Allows user to break the Link to CPRS. It is only enabled if VistA Imaging was started from the CPRS Tools menu.
+ShortCut Key Legend,Opens the Short Cut Key Legend which is shown in the System References section of this manual.
+Message Log,Opens the Imaging Session Message History window. (available as a button on the Toolbar)
+Disable Automatic Color Channel,"By disabling the automatic separation, color images will load and display faster. When disabled, the user can choose to show color channels on an image by image basis."

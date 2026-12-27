@@ -1,0 +1,10 @@
+Action,Key Sequence
+Move one column left or right.,<Arrow Left> or <Arrow Right>
+Move one line up or down.,<Arrow Up> or <Arrow Down>
+Move one word left or right.,<Ctrl>J or <Ctrl>L
+Move to next tab stop to the right.,<Tab>
+Move cursor left or right one screen.,<PF1><Arrow Left> or <PF1><Arrow Right>
+Move cursor to beginning or end of line.,<PF1><PF1><Arrow Left> or <PF1><PF1><Arrow Right> Or: <Find> or <Select> Or: <Home> or <End>
+Move cursor one screen up or down.,<PF1><Arrow Up> or <PF1><Arrow Down> Or: <Prev Screen> or <Next Screen> Or: <Page Up> or <Page Down>
+Move to top or bottom of document.,<PF1>T or <PF1>B
+"Go to a specific screen, line, or column.",<PF1>G

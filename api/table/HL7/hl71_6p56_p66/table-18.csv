@@ -1,0 +1,10 @@
+Usage,"GENACK^HLMA1(EID, HLMTIENS, EIDS, ArrayType, 1, .Result, [MTIEN], [.Options])"
+Input,EID
+HLMTIENS,(required) The IEN of the message for the receiving (subscriber) application. This can be pulled from current environment; it is defined when processing a message.
+EIDS,"(required) IEN of receiving (subscriber) protocol from the Protocol file. Get this value from HL(""EIDS"")."
+ArrayType,(required) Array type. One of the following codes: LM local array containing a single message LB local array containing a batch of messages GM global array containing a single message GB global array containing a batch of messages
+1,"(required) This parameter specifies whether the HLA array is pre-formatted in HL7 format. At this time, always set it to 1."
+Result,(required) Pass by reference. The message ID assigned to this message and/or an error message will be returned in this parameter.
+MTIEN,(optional) For batch acknowledgments only. The IEN of the entry in the HL7 Message Text file (#772) created by the call to the entry point CREATE^HLTF.
+Options,"(optional) Pass by reference. The Options parameter and each of the following array nodes within it are optional: Options(""CONTPTR""): Set to a value to go in the continuation pointer field of the Message Header segment for the message being sent. Options(""SECURITY""): Set to any security information to include in the Security field (#8) of the HL7 MSH segment."
+Output,Result

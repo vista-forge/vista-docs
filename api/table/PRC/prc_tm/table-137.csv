@@ -1,0 +1,36 @@
+**Field Name**,**Optionality**,**Data Type**,**Value**,**Comments**
+Segment ID,M,AN 3/3,‘ISA’,
+Field delimiter,M,AN,‘^’,
+Authorization Information Qualifier,M,ID 2/2,‘00’,No Authorization Information Present
+Field delimiter,M,AN 1,‘^’,
+Authorization Information,M,AN 10/10,‘ ‘,10 spaces
+Field delimiter,M,AN 1,‘^’,
+Security Information Qualifier,M,ID 2/2,‘00’,No Security Information Present
+Field delimiter,M,AN 1,‘^’,
+Security Information,M,AN 10/10,‘ ‘,10 spaces
+Field delimiter,M,AN 1,‘^’,
+Interchange ID Qualifier,M,ID 2/2,‘ZZ’,Mutually Defined
+Field delimiter,M,AN 1,‘^’,
+Interchange Sender ID,M,AN 15/15,‘36001200NIF ‘,Padded with spaces on right
+Field delimiter,M,AN 1,‘^’,
+Interchange ID Qualifier,M,ID 2/2,‘ZZ’,Mutually Defined
+Field delimiter,M,AN 1,‘^’,
+Interchange Receiver ID,M,AN 15/15,‘IFCAPNIF~nnn ‘,"Where nnn is the intended receiving station number or the string ‘ALL’. Between ‘NIF’ and ‘nnn’ is a tilde, the Subelement Separator. Value padded with spaces on right"
+Field delimiter,M,AN 1,‘^’,
+Interchange Date,M,DT 6/6,,Format YYMMDD
+Field delimiter,M,AN 1,‘^’,
+Interchange Time,M,TM 4/4,,Format HHMM
+Field delimiter,M,AN 1,‘^’,
+Interchange Control Standards Identifier,M,ID 1/1,‘U’,U.S. EDI Community of ASC X12
+Field delimiter,M,AN 1,‘^’,
+Interchange Control Version Number,M,ID 5/5,‘00304’,X12 Standards Draft
+Field delimiter,M,AN 1,‘^’,
+Interchange Control Number,M,N0 9/9,,
+Field delimiter,M,AN 1,‘^’,
+Acknowledgement Request,M,ID 1/1,‘0’,No Acknowledgement Requested
+Field delimiter,M,AN 1,‘^’,
+Test Indicator,M,ID 1/1,‘P’,Production Data (‘T’ would be Test Data)
+Field delimiter,M,AN 1,‘^’,
+Subelement Separator,M,AN 1/1,‘~’,Tilde for separating components in field
+Field delimiter,M,AN 1,‘^’,
+Segment Terminator,M,AN 1,‘|’,Pipe (vertical bar) for separating segments

@@ -1,0 +1,27 @@
+Action,Activity Code,Description
+RS - Review Status,,Displays and allows for editing the current Encounter or Bill's status: Open / In-progress / Closed
+AA - ACC Activity,,Gives user a view only screen that displays the Encounter or Bill's previous activities from all groups.
+VS - View SC/SA Status,,"Gives user a view only screen that displays the Patient's Service Connection and Special Authority status. The VS action will display a screen showing the MST, SHAD, HN CA, Rated Disabilities, and Combat Veteran information."
+EE - ACC Expand Encounter,,"Allows the user to select a single encounter or claim from the worklist, view details and take any action available on the original ACC Claims worklist landing page for the user role. Users can see all encounters or ACC Bill information."
+VE - View ACC Encounter,,"Gives user a view only screen that displays the encounter imported data. If multiple CPT and ICD10 codes and descriptions are on the encounter, they are displayed. The VE screen includes all the Action and Activity codes that are available on the RUR worklist to allow the user to take actions on encounters/bills directly from this screen."
+CB - Cancel Bill,,Allows user to Cancel Bill - Takes the user to the Menu Option Cancel Bill
+EB - Edit Bill,,"Takes the user to the Menu Option Enter/Edit Bill. Will include options to authorize, print, or both the claim."
+TE - Transfer Encounter,,"Allows the user to reassign the Encounter or Bill to another group (FR, IV, RUR) for additional work so that the encounter can be completed."
+TE - Transfer Encounter,13 - PENDING FRT MISSING OCCURRENCE CODES,Reassign to FRT.
+TE - Transfer Encounter,14 - PENDING FRT MISSING DX,Reassign to FRT.
+TE - Transfer Encounter,15 - PENDING FRT MISSING UNITS,Reassign to FRT.
+TE - Transfer Encounter,16 - PENDING FRT ANESTHESIA INFO,Reassign to FRT.
+TE - Transfer Encounter,17 - PENDING FRT OTHER MISSING / INCORRECT DATA,Reassign to FRT.
+TE - Transfer Encounter,503 – Reassign to IV,Reassign to IV.
+TE - Transfer Encounter,504 – Assign to RUR,Reassign to RUR.
+NB - Non-Billable – Close,,Allows the User to Cancel the encounter and add the NB Activity codes for reason closed. Record drops from the worklist. Will display a message that encounter cannot be closed if the K# is not canceled.
+NB - Non-Billable – Close,30 - UNBILLABLE - OTHER,N/A PROCESS COMPLETE. Encounter is marked non-billable.
+NB - Non-Billable – Close,31 - UNBILLABLE MEDICARE EXCLUDED,N/A PROCESS COMPLETE. Encounter is marked non-billable.
+NB - Non-Billable – Close,32 - UNBILLABLE NO POLICY COVERAGE,N/A PROCESS COMPLETE. Encounter is marked non-billable.
+NB - Non-Billable – Close,33 - UNBILLABLE PROVIDER/NPI ISSUE,N/A PROCESS COMPLETE. Encounter is marked non-billable.
+NB - Non-Billable – Close,34 - UNBILLABLE DATA ELEMENT NOT AVAILABLE,N/A PROCESS COMPLETE. Encounter is marked non-billable.
+NB - Non-Billable – Close,35 - UNBILLABLE CVD MEDICARE 100%,N/A PROCESS COMPLETE. Encounter is marked non-billable.
+NB - Non-Billable – Close,39 - UNBILLABLE - DIALYSIS ISSUE,N/A PROCESS COMPLETE. Encounter is marked non-billable.
+NB - Non-Billable – Close,72TF - UNBILLABLE 6 YEAR TIMELY FILING,N/A PROCESS COMPLETE. Encounter is marked non-billable.
+PI - Patient Insurance,,Takes the user to the Menu Option Patient Insurance Info View/Edit Menu
+RA – Resubmit for Autogeneration,,Allows the user to resubmit an encounter for auto generation when no K# exists.

@@ -1,0 +1,23 @@
+Field Name,Field Number,Format,Description
+Patient,"702,.01",Pointer to Patient (#2) file,This field contains a pointer to the Patient (#2) file for this study.
+SSN,"702,.011",Computed,This field contains the computed value of the patient’s SSN from the Patient (#2) file.
+DOB,"702,.012",Computed,This field contains the computed value of the patient’s date of birth from the Patient (#2) file.
+Created Date/Time,"702,.02",Date,This field contains the date/time the study was created within the CP User executable.
+Created By,"702,.03",Pointer to New Person (#200) file,This field contains the DUZ of the user that created this study.
+CP Definition,"702,.04",Pointer to CP Definition (#702.01) file,This field contains a pointer to the CP Definition (#702.01) file of the procedure definition that this study represents.
+Consult Number,"702,.05",Free Text 1-20 characters in length,This field contains an IEN of the Consult (#123) file representing the Consult order that is matched up to this study.
+TIU Note,"702,.06",Pointer to TIU Document (#8925) file,This field contains a pointer to the TIU Document (#8925) file representing the note that contains the interpretation of this study as well as the links to the associated images.
+Vstring,"702,.07",Free Text 1-50 characters in length,This field contains This field contains the vstring. The vstring is in the following format: Visit Type_”;”_Visit Date/Time_”;”_Hospital Location (internal entry number of the visit).
+Field Name,Field Number,Format,Description
+Transaction Message,"702,.08",Free Text 1-80 characters in length,Contains the message returned from the VistA Imaging API’s for storing the images on the server.
+Transaction Status,"702,.09",Set: 0 - New 1 - Submitted 2 - Error 3 - Complete,This field contains the status of this study.
+Error Messages (multiple),"702.091,.01","Number between 1-9999, 0 decimal digits",Error message number.
+Date Received,"702.091,.02",Date,Date and time this error message was generated.
+Received From,"702.091,.03",Free Text 1-30 characters in length,Where the error was generated.
+Message,"702.091,.09",Free Text 1-150 characters in length,Text of the error message.
+Image (multiple),"702.1,.01","Number between 1-999, 0 decimal digits",Index of attached image for this study.
+Type,"702.1,.02",Set: I - Instrument data U - User supplied file,Type of attachment to be processed.
+Result Report,"702.1,.03",Pointer to CP Result Report (#703.1) file,Pointer to the CP Result Report (#703.1) file containing the attachment from the instrument.
+Status,"702.1,.09",Set: 0 - Submitted to server 1 - Error in submission 2 - Error in filing 3 - Copied to server,Status of this image.
+UNC,"702.1,.1",Free Text 1-245 characters in length,Contains the Universal naming Convention (UNC) for this attachment.
+Submitted to Instrument,"702,.11",Pointer to CP Instrument (#702.09) file,Points to the instrument definition that this study was submitted to at the time of check-in.

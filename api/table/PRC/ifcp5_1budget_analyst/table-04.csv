@@ -1,0 +1,16 @@
+AMENDMENT TYPE,SO Format Selected,AR Format Selected
+,,
+Cancel,SO.X to decrease $,AR.X to cancel accrual
+,SO.X to cancel PO,SO.X to decrease $
+,,SO.X to cancel PO
+,,
+Fund Control Point or Vendor Edit,SO.X to decrease $,AR.X to cancel accrual
+,SO.X to cancel PO,SO.X to decrease $
+,SO.E to re-establish PO,SO.X to cancel PO
+,,SO.E to re-establish PO
+,,
+Change PO Number,SO.X to decrease $,AR.X to cancel accrual
+,SO.X to cancel PO,SO.X to decrease $
+,SO.E to establish new PO,SO.X to cancel PO
+,,SO.E to establish new PO
+,,

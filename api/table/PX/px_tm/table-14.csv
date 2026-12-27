@@ -1,0 +1,23 @@
+File Number,Name,User,Coordinator
+811.1,PCE Code Mapping,R,R
+815,PCE Parameters,R,RW
+839.01,PXCA Device Interface Module Errors,RWDL,RWDL
+839.7,PCE Data Source,RL,RL
+9000001,Patient/HIS,RWL,RWL
+9000010.06,V Provider,RWDL,RWDL
+9000010.07,V POV,RWDL,RWDL
+9000010.11,V Immunization,RWDL,RWDL
+9000010.12,V Skin Test,RWDL,RWDL
+9000010.13,V Exam,RWDL,RWDL
+9000010.15,V Treatment,RWDL,RWDL
+9000010.16,V Patient Ed,RWDL,RWDL
+9000010.18,V CPT,RWDL,RWDL
+9000010.23,V Health Factors,RWDL,RWDL
+9999999.06,Location,R,R
+9999999.09,Education Topics,R,RWL
+9999999.14,Immunization,R,RWL
+9999999.15,Exam,R,RWL
+9999999.17,Treatment,R,RWL
+9999999.27,Provider Narrative,RWL,RWL
+9999999.28,Skin Test,R,RWL
+9999999.64,Health Factors,R,RWL

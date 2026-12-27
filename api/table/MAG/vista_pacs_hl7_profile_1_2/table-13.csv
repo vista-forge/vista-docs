@@ -1,0 +1,7 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,4,SI,R,[1..1],,00203,Set ID – AL1
+2,2,IS,R,[1..1],0127,00204,Allergy Type
+3,250,CE,R,[1..1],,00205,Allergy Code/Mnemonic/Description
+4,2,IS,X,[0..0],0128,00206,Allergy Severity
+5,250,ST,RE,[0..99],,00207,Allergy Reaction
+6,8,DT,RE,[0..1],,00208,Identification Date

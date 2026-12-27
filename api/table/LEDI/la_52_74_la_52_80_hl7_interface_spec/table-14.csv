@@ -1,0 +1,10 @@
+Seq,Len,DT,Usage,VA R/O/C,RP/#,TBL#,Element Name
+1,4,SI,O,R,,,Set ID – OBX
+2,3,ID,C,R,,0125,Value Type
+3,250,CWE,R,R,,,Observation Identifier
+4,20,ST,C,RE,,,Observation Sub-ID
+5,240,\*,O,R,,,Observation Value
+6,250,CE,O,RE,,,Units
+11,1,ID,R,R,,0085,Observ Result Status
+14,26,TS,O,RE,,,Date/Time Of The Observation
+15,250,CE,O,R,,,Producer’s ID

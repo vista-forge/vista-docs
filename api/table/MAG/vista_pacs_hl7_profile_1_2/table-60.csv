@@ -1,0 +1,12 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Element Name
+1,250,ST,RE,[0..1],,Street Address
+2,250,ST,RE,[0..1],,Other Designation
+3,250,ST,RE,[0..1],,City
+4,250,ST,RE,[0..1],,State or Province
+5,250,ST,RE,[0..1],,ZIP or Postal Code
+6,20,ID,X,[0..0],,Country
+7,20,ID,X,[0..0],0190,Address Type
+8,250,ST,X,[0..0],,Other Geographic Designation
+9,20,IS,X,[0..0],0289,County/Parish Code
+10,20,IS,X,[0..0],0288,Census Tract
+11,20,ID,X,[0..0],4000,Address Representation Code

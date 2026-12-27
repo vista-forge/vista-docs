@@ -1,0 +1,54 @@
+Elements,Attributes,Content
+collected,value,VA FileMan **date.time**
+comment,value,string
+document **\***,id,TIU DOCUMENT (#8925) ien
+(document only returned for MI and AP types),localTitle,TIU DOCUMENT DEFINITION (#8925.1) Name
+,nationalTitle,TIU VHA ENTERPRISE STANDARD TITLE (#8926.1)
+,vuid,VUID number
+,content,word-processing text
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+groupName,value,accession number string
+id,value,LAB DATA (#63) ien string
+labOrderID,value,number
+name,value,ACCESSION (#68) Area
+pathologist,code,NEW PERSON (#200) ien
+(pathologist only returned for AP types),name,NEW PERSON (#200) Name
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200) Service/Section
+provider,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200 Service/Section
+resulted,value,VA FileMan **date.time**
+sample,value,COLLECTION SAMPLE (#62) Name
+specimen,code,TOPOGRAPHY (#61) SNOMED Code
+,name,TOPOGRAPHY (#61) Name
+status,value,**completed** or **incomplete**
+type,value,"**CH**, **MI**, **CY**, **EM**, **SP**, or **AU**"
+value **\***,id,LAB DATA (#63) file ien string
+,test,LAB TEST (#60) Name
+,result,string
+,interpretation,"**L**, **L\***, **H**, **H\***, or **NULL**"
+,units,string
+,low,string
+,high,string
+,localName,LAB TEST (#60) Print Name
+,loinc,LOINC code
+,vuid,VUID number
+,order,ORDER (#100) ien
+,performingLab,string

@@ -1,0 +1,28 @@
+col_1,col_2
+AC,Acute Care Unit
+,
+Action,Corrective or referral response taken as a result of an adverse finding on a review of an occurrence.
+,
+Adverse findings,Any findings above Level 1 care or any system and/or equipment problem.
+,
+AMA,Against Medical Advice
+,
+ASIH,Absent Sick In Hospital (nursing home patient).
+,
+Attending physician,The staff physician responsible for the care of the patient involved in the occurrence.
+,
+Attribution,"Individuals, medical teams, or hospital locations involved in an occurrence. This is used for documentation and trend analysis, and is not necessarily used to assign blame."
+,
+Auto enrollment,"The computer process that automatically extracts Occurrence Screens from daily admissions, transfers, and discharges."
+,
+Auto-print,The computer process that produces printed documentation or reports without a specific request from the user. This is a part of auto enrollment.
+,
+Closed occurrence,An occurrence for which final disposition was made.
+,
+Committee,"Any committee, such as Safety, that may be asked to review an occurrence involving a system and/or equipment problem."
+,
+Database,(See File)
+,
+Data dictionary,A description of the file containing the categories of data that the user requires to produce the desired reports and printed documentation.
+,
+Deleted occurrence,"An occurrence record that is considered not to be a valid item, such as an error in data entry, and is eliminated from the statistics. It is not actually deleted from the file, but marked to be ignored (this is a security precaution) in the gathering of data."

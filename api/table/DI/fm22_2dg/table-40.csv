@@ -1,0 +1,12 @@
+Description
+Date/Time parameter is missing.
+Institution parameter cannot include Country or Timezone parameter.
+Timezone parameter must include Country parameter.
+Country parameter must include Timezone parameter.
+Extended parameter must be **NULL** or a **1** for extended output.
+Cannot determine Country and Timezone from the Institution.
+Cannot determine User location.
+Cannot determine Country and Timezone from User location.
+Invalid Timezone.
+Invalid Country.
+Mismatch of Country and Timezone.

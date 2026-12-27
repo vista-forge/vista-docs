@@ -1,0 +1,48 @@
+#,Description,Type
+1,Adds new ICD-9 diagnosis groups to the Common Templates:,M
+HCC,155.0,"MAL NEO LIVER, PRIMARY"
+Esophageal Varices,456.0,ESOPHAG VARICES W BLEED
+456.1,ESOPH VARICES W/O BLEED,
+456.20,BLEED ESOPH VAR OTH DIS,
+456.21,ESOPH VARICE OTH DIS NOS,
+2a,Adds LOINC codes to CCR:HIV Patient ID:,M
+LOINC_NUM,SHORTNAME,LONG_COMMON_NAME
+34591-8,HIV1 Ab Fld Ql EIA,HIV 1 Ab [Presence] in Body fluid by Immunoassay
+34592-6,HIV1 Ab Fld Ql IB,HIV 1 Ab [Presence] in Body fluid by Immunoblot (IB)
+43009-0,HIV1+2 IgG Ser Ql,HIV 1+2 IgG Ab [Presence] in Serum
+43010-8,HIV1+2 Ab XXX Ql,HIV 1+2 Ab [Presence] in Unspecified specimen
+43185-8,HIV 1 & 2 Ab Patrn Ser IB-Imp,HIV 1 & 2 Ab band pattern [interpretation] in Serum by Immunoblot (IB)
+43599-0,HIV1 Ab Ser IF-aCnc,HIV 1 Ab [Units/volume] in Serum by Immunofluorescence
+44533-8,HIV1+2 Ab Ser Donr Ql,HIV 1+2 Ab [Presence] in Serum from donor
+44607-0,HIV1 Ser EIA-Imp,HIV 1 [interpretation] in Serum by Immunoassay
+44873-8,HIV1+2 Ab Ser Ql IB,HIV 1+2 Ab [Presence] in Serum by Immunoblot (IB)
+49580-4,HIV1+2 Ab XXX Ql Rapid,HIV 1+2 Ab [Presence] in Unspecified specimen by Rapid test
+49905-3,HIV1 Ab XXX Ql Rapid,HIV 1 Ab [Presence] in Unspecified specimen by Rapid test
+5221-7,HIV1 Ab Ser Ql IB,HIV 1 Ab [Presence] in Serum by Immunoblot (IB)
+53379-4,HIV1 Ab XXX Ql,HIV 1 Ab [Presence] in Unspecified specimen
+54086-4,HIV1+2 IgG Bld.Dot Ql,HIV 1+2 IgG Ab [Presence] in Blood dot (filter paper)
+2b,Adds LOINC Codes to CCR:HEPC Patient ID:,M
+LOINC NUM,SHORTNAME,LONG_COMMON_NAME
+47365-2,HCV Ab Ser Donr Ql EIA,Hepatitis C virus Ab [Presence] in Serum from donor by Immunoassay
+47441-1,HCV Ab Ser Donr Ql,Hepatitis C virus Ab [Presence] in Serum from donor
+48576-3,HCV RNA XXX Ql bDNA,Hepatitis C virus RNA [Presence] in Unspecified specimen by Probe & signal amplification method
+51655-9,HCV RNA Fld Ql PCR,Hepatitis C virus RNA [Presence] in Body fluid by Probe & target amplification method
+51657-5,HCV Ab Fld Ql,Hepatitis C virus Ab [Presence] in Body fluid
+3,"Updates (by changing date selection criteria) the Microbiology data extraction code to capture missing Microbiology data. Extract now uses “completion date” and/or “date collected.” Prior to this patch, the Microbiology data extraction was pulling data based on the 'completion date' (DATE REPORT COMPLETED, #.03 in the MICROBIOLOGY sub-file #63.05 of the LAB DATA file #63) alone. It was found that many sites do not populate that field, causing microbiology data to be omitted from the nightly extract to the central registry. The extract will now pull data based on the 'date collected' (DATE/TIMESPECIMEN TAKEN, #.01) if the 'completion date' is null.",E
+4,"Corrects Problem List Extraction by using DATE RESOLVED versus DATE RECORDED. Previously, the Problem List Extraction was pulling data from the wrong field (DATE RECORDED, #1.09) to populate the 'date resolved' field in the extract. Data is now correctly pulled from the DATE RESOLVED field (#1.07) of the PROBLEM file (#9000011).",F
+5,"Adds new OBR and OBX segments to the nightly extract to pull Immunization data and Skin Test data for Registry patients (see CCR Technical Manual). The nightly and historical extracts have been enhanced to include OBR and OBX segments for Immunization data and Skin Test data for registry patients. Immunization data and Skin Test data will be pulled if the DATE LAST MODIFIED (#.13 in the VISIT file (#9000010) is within the extract range. For details of the data included in the segments, please refer to the CCR Technical Manual.",E
+6,"Changes nightly data extract to include patients on the Pending list. The CCR data extract (both nightly and historical) previously included data for 'confirmed' patients only. It will now include data for 'pending' patients as well. Previously, the DON'T SEND field (#11) in the ROR REGISTRY RECORD file (#798) was set to 'true' when a pending patient was added to the registry. With patch 10, the DON'T SEND field will be set to 'true' for test patients only.",E
+7,Adds three new reports:,E
+Model for End-Stage Liver Disease (MELD) Score by Range,,
+Body Mass Index (BMI) by Range,,
+Renal Function by Range,,
+These reports can be executed from the GUI application. See the User Manual for additional report information.,,
+8,Modifies existing report headers to reflect the Other Diagnosis filter (added by ROR*1.5*8),E
+9,"Adds ALL REGISTRY MEDICATIONS to the Medications Selection panel via a new [ All Registry Meds] button. This is included in the Combined Meds and Labs, Patient Medication History, and Pharmacy Prescription Utilization reports.",E
+10,"Adds new checkbox to display Pending Comments on the List of Registry Patients report. The ""List of Registry Patients"" report has been enhanced to include a ""Pending Comments"" column added to the Report Options. If this option is checked, an additional column called Pending Comments will be added as the right-most column of the report. If the Registry Status' Pending check box is not checked, the Pending Comments option will be disabled.",E
+11,"Replaces Direct global and FileMan reads to the International Classification of Diseases, 9th Revision, Clinical Modification (ICD-9-CM) files with calls using supported Application Program Interfaces (APIs). To support encapsulation of data in the ICD-9-CM package, direct global and FileMan reads previously used in the ROR namespace were replaced with calls using supported ICD-9-CM APIs. These supported APIs retrieve Diagnosis information needed by the CCR application for the extracts and reports.",E
+12,"Modifies Other Diagnosis filter to allow the user to remove group header from the “selected” box when the user removes a group from the “selected” panel. If the user highlights the header and presses the delete key, the header will be deleted. In addition, if the user highlights the header and hits the left arrow, the header will be deleted. Previously, the header was not being removed from the selected box. Reports with the 'Other Diagnoses' filter have been modified to display the selected diagnoses in the report header. One of the three formats shown below will be displayed on the report, depending on what the user selected. Diagnoses: All Diagnoses: Include abc, def, etc. Diagnoses: Exclude abc, def, etc.",M
+13,"Modifies the “Help About” popup to conform to VA standards, including hyperlinks to reference documents.",E
+14,Modifies the online help file to make it context-sensitive.,E
+15,Updates the GUI application to work toward adherence to the Section 508 standards.,M
+16,Reports XML code have been updated to address a bug introduced in Internet Explorer 7 that was causing page breaks to not work correctly.,F

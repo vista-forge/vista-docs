@@ -1,0 +1,10 @@
+Finding Type,Results File,Result Fields that can be used in CONDITION,Data example,CONDITION field example
+Drug (50),,"NONE – but you can use EFFECTIVE PERIOD of 0D, 0M, OR 0Y in the reminder definition to restrict view to current medications only",,
+Education Topic (9999999.09),V PATIENT ED (9000010.06),LEVEL OF UNDER-STANDING,1 for Poor 2 for Fair 3 for Good 4 for Group-no Assessment 5 for Refused,I V=1 I V=2 I V=3 I V=4 I V=5
+Exam (9999999.15),V EXAM (9000010.13),RESULT,A for Abnormal N for Normal,"I V=""A"" I V=""N"""
+Health Factor (9999999.64),V HEALTH FACTOR (9000010.23),LEVEL/SEVERITY,M for Minimal MO for Moderate H for Heavy/Severe,"I V=""M"" I V=""MO"" I V=""H"""
+Immunization (9999999.14),V IMMUNIZATION (9000010.11),SERIES,P for Partially Complete C for Complete B for Booster 1 for Series 1 2 for Series 2 3 for Series 3 4 for Series 4 5 for Series 5 6 for Series 6 7 for Series 7 8 for Series 8,"I V=""P"" I V=""C"" I V=""B"" I V=1 I V=2 I V=3 I V=4 I V=5 I V=6 I V=7 I V=8"
+Laboratory Test (60),LAB RESULTS in “CH” node,Number returned from the Lab API as the lab result,180,I V>130
+Location List,VISIT (9000010),SERVICE CATEGORY,‘A' for AMBULATORY 'H' for HOSPITALIZATION ‘I' for IN HOSPITAL 'C' for CHART REVIEW 'T' for TELECOMMUNICATIONS 'N' for NOT FOUND 'S' for DAY SURGERY 'O' for OBSERVATION 'E' for EVENT (HISTORICAL) 'R' for NURSING HOME 'D' for DAILY HOSPITALIZATION DATA 'X' for ANCILLARY PACKAGE DAILY DATA,"I V=""A"" I V=""H"" I V=""I"" I V=""C"" I V=""T"" I V=""N"" I V=""S"" I V=""O"" I V=""E"" I V=""R"" I V=""D"" I V=""X"""
+Mental health Instrument (601),,RAW SCORE from API based on a scale,3 (CAGE),I V>2
+Orderable Item (101.43),,,,

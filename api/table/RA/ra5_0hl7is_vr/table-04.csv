@@ -1,0 +1,20 @@
+Seq,Len,DT,OPT,RP/#,Element Name,Comments
+1,2,ID,R,,Order Control,See Notes
+2,22,EI,O,,Placer Order Number,NV
+3,22,EI,O,,Filler Order Number,NV
+4,22,EI,O,,Placer Group Number,See Notes
+5,2,ID,O,,Order Status,See Notes
+6,1,ID,O,,Response Flag,NV
+7,200,TQ,O,,Quantity/Timing,NV
+8,200,CM,O,,Parent,See Notes
+9,26,TS,O,,Date/Time of Transaction,See Notes
+10,120,XCN,O,,Entered By,NV
+11,120,XCN,O,,Verified By,NV
+12,120,XCN,O,,Ordering Provider,NV
+13,80,PL,O,,Enterer’s Location,NV
+14,40,XTN,O,Y/2,Call Back Phone Number,NV
+15,26,TS,O,,Order Effective Date/Time,NV
+16,200,CE,O,,Order Control Code Reason,NV
+17,60,CE,O,,Entering Organization,NV
+18,60,CE,O,,Entering Device,NV
+19,120,XCN,O,,Action By,NV

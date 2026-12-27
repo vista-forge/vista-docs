@@ -1,0 +1,13 @@
+FIELD NAME,BRIEF DESCRIPTION
+,
+COMPRESSED/FLEXITIME CODE,"Indicates an employee is working a tour that is approved as a compressed or flextime schedule. The field can be blank or coded with a ""C"" for Compressed or ""F"" for flextime."
+,
+FLSA,Code identifies whether an employee is covered under the Fair Labor Standards Act (FLSA) minimum wage and overtime provisions.
+,
+ANNUAL LEAVE CURRENT BALANCE,The annual leave balance this leave year to date.
+,
+PAY PERIOD,This field contains the year-pay period in the form of YY-PP where YY represents the year and PP represents the pay period. This field reflects the pay period that was selected by the part-time physician from the action pick list.
+,
+START DATE,The Start Date of the part-time physician’s 364 Memorandum of Service Level Expectations. The Start Date will always be the first day of a pay period. The memorandum will cover exactly 26 full pay periods.
+,
+END DATE,The End Date of the part-time physician's 364 day Memorandum of Service Level Expectations. The End Date will always be the last day of a Pay Period.

@@ -1,0 +1,11 @@
+col_1,col_2,col_3,col_4,col_5
+,,,,
+"D27, D29, and D31",D27\>0 and D29 and/or D31=0,"In an earlier question (D27), you recorded that the patient had experienced some days with drug problems in the past 30 days. If this is true, then we would expect the patient would be at least slightly bothered or slightly in need of treatment for these problems. Do you want to change your code on D2 and/or D31?",Yes/No,"Pop-up after D31 is entered. If **""Yes""**, the cursor moves to D29. If **""No""**, cursor moves to D32."
+,,,,
+"D27, D29, and D31",D27=0 and D29 or D31\>0.,"In an earlier question (D27), you recorded that the patient had no problems with drugs in the past 30 days. Since they report being troubled or wanting treatment, it is fair to expect that they had some problem days. Go back to D27 and identify the number of days the problem has bothered them.",OK,Pop-up after D31 is entered. Cursor moves to D27.
+,,,,
+L3-L16 and L17,L3 through L16 total \> L17,You recorded the patient had more convictions than the total number of times they were arrested and charged (L3 to L16). This is unusual. Do you want to change L17?,Yes/No,"Pop-up after L17 is entered. If **""Yes""**, the cursor does not move. If **""No""**, cursor moves to L18."
+,,,,
+"L2 and L3-L16, L18-L20.",L2=1 and all L3-L16 and L18-L20=0 or 00.,"In an earlier question (L2), you indicated the patient is on probation or parole. However, no arrests or charges are documented in items L3-L20. Do you want to recode any legal charges?",Yes/No,"Pop-up after L20 is entered. If **""Yes""**, the cursor moves to L3. If **""No""**, cursor moves to L21."
+,,,,
+"L24 and L3-L16, L18-L20","L24=1, and L3-L16 and L18-L20=0 or 00","You recorded the patient is awaiting charges, trial or sentence (L24), but no arrests and/or charges are coded in L3-L16 or L18-L20. Do you want to recode any of the charges?",Yes/No,"Pop-up after L24 is entered. If **""Yes""**, the cursor moves to L3. If **""No""**, cursor moves to L25."

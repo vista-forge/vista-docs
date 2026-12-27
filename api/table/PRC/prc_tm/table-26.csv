@@ -1,0 +1,31 @@
+Routine,Description
+PRCV442A,Used to compile an array of data and send it to the messaging routine ^PRCVPOSD.
+PRCV442B,Passes the EIN of the purchase order to the message routine so it can pull data from ^TMP.
+PRCVBLD,Builds HL7 messages using templates from File 414.01.
+PRCVCKS,This algorithm is intended to be used to compute checksum (hashes) for hierarchically structured files.
+PRCVEE1,Passes Inventory Messages from IFCAP to DynaMed.
+PRCVEX1,"Produces a host file with records containing delimited, variable length fields in the mutually agreed upon format to provide item sourcing data for the initialization of DynaMed. This routine will be invoked by OIT from the MUMPS Command Prompt to extract vendor data for active items potentially used in the DynaMed inventory systems."
+PRCVEX2,Will be invoked by OIT from the MUMPS Command Prompt to extract vendor-specific item data for active items potentially used in the DynaMed inventory systems.
+PRCVIBF,Called by PRCVIB1 when DynaMed transfer Issue Book Fund information to IFCAP. This routine will perform Issue Book Fund Commitment and Posting.
+PRCVIBH,Receives/Parses Issue Book Fund Transfer Messages from DynaMed. Generates/Sends acknowledgement back to DynaMed.
+PRCVIMF,"Called by IFCAP routines which update ITEM record from time to time. Or, daily batch run for any updates in the ITEM Mater File."
+PRCVINIT,Allows users to initialize the checksums for the item and vendor files.
+PRCVLIC,Provides code to send update to DynaMed notifying of canceled line item in 2237.
+PRCVMON,"This utility will run as a background process. For each subscribed fund (in File \#414.03), it periodically fetches all uncommitted balances for the control point from file 420. It then compares those values with balances stored in file 414.03, updating those balances at the same time. If any change in an uncommitted balance is detected, the new balances will be published to DynaMed"
+PRCVNDR,"Designed to create and send Vendor file update HL7 messages when transmission is needed either immediately after the file update, or periodically as required."
+PRCVPOSD,This newly created routine will utilize data passed via the input array (PRCVINP) to construct a properly formatted HL7 message of the ORM^O01 event type which will be passed to the VistA HL7 package through a call to INIT^HLFNC2. Some FileMan calls and manipulation of format is necessary to prepare the data properly for the agreed upon messaging specifications. Response messages of the ORR^O02 event type will also be routed through the VistA HL7 package to this routine and parsed for processing accordingly.
+PRCVPOU,Called from Purchase Order Amendment process to transfer the information in the form of HL7 message through routine PRCVPOSD to DynaMed.
+PRCVRC1,"Using requisition passed from DynaMed, silently builds a Repetitive Item List (RIL)."
+PRCVRC2,Continuation of PRCVRC1.
+PRCVRC3,Continuation of PRCVRC2.
+PRCVRCA,Extracts RIL cancellation data and passes it to Routine PRCVEE1 which formats data into HL7 Message and then sends data to DynaMed. It also updates relevant info in Audit File \#414.02. A bulletin is sent if DM DOC ID is missing from an item or if record doesn't get updated properly in Audit File.
+PRCVRCG,Parses incoming messages from Subscription Activity on DynaMed.
+PRCVRE1,Receives an HL7 message from DynaMed and processes it to IFCAP.
+PRCVEE5,Receives an HL7 ACK message from DynaMed and processes it to IFCAP.
+PRCVFMS2,Generates Supply Voucher from data passed by DynaMed.
+PRCVREA,Receives an HL7 message from DynaMed and processes it to IFCAP.
+PRCVRRA,Called from Receiving Report Adjustment process to transfer the information in the form of HL7 message through routine PRCVPOSD to DynaMed.
+PRCVSUB,Used to add or delete subscription to control point fund update messages passed from IFCAP to DynaMed.
+PRCVTAP,Extracts 2237 APPROVED data and passes that info to routine PRCVEE1 which formats data into HL7 Message and then sends data to DynaMed. It also updates relevant info in Audit File \#414.02. A bulletin is sent if DM DOC ID is missing from an item or if record doesn't get updated properly in Audit File.
+PRCVTCA,Extracts 2237 data when a user enters thru an option Cancel a Permanent Transaction (PRCSCT) and passes that info to routine PRCVEE1 which formats data into HL7 Message and then sends data to DynaMed. It also updates relevant info in Audit File \#414.02. A bulletin is sent if DM DOC ID is missing from an item or if record doesn't get updated properly in Audit File.
+PRCVVMF,Used to build an HL7 message to pass to an external inventory system for purposes of communicating a Vendor Update in the form of an MFN^M01 HL7 version 2.4 Master File Update message.

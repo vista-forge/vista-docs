@@ -1,0 +1,11 @@
+Date,Rev,Notes
+02 February 2018,10,Additional updates for MAG*3.0*185. REDACTED
+14 November 2017,9,Updated for MAG*3.0*185 and incorporated comments from reviewers. REDACTED
+05 October 2017,8,"Updated for P170 and 177, including VIX image viewer. REDACTED"
+9 September 2013,7,"Added section ROI VIX Operation, Configuration and Statistics; REDACTED"
+01 August 2013,6,"Renamed for joint rollup of MAG*3.0*34/116/118, MAG*3.0*119, MAG*3.0*127, MAG*3.0*129. REDACTED"
+15 July 2013,5,Updated for Imaging patch MAG*3.0*119. Updated sections on Related Information; The VIX Transaction Log; Caching of Metadata and Images. REDACTED
+14 September 2012,4,"Updated for Imaging patch MAG*3.0*118. Minor grammar and wording corrections. Added DICOM Importer Application Services, updated VIX Transaction log location, Added new VIX Interfaces, Added new RPCs related to VIX/Importer II, REDACTED"
+14 Oct 2011,3,Updated for Imaging patch MAG*3.0*104 to reflect expanded image sharing and involvement of CVIX. Reorganized to support future revisions. REDACTED
+20 Jan 2011,2,Updated for Imaging patch MAG*3.0*115. Clarified “site number” references to properly indicate station #. Added new VistARad-related information in descriptions of the 100 node in file #2006.95. Minor wording corrections. REDACTED
+22 Apr 2010,1,Document created for Imaging patch MAG*3.0*83. REDACTED

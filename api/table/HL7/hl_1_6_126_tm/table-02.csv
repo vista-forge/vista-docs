@@ -1,0 +1,7 @@
+**SEQ**,**LEN**,**DT**,**OPT**,**RP/#**,**TBL#**,**ITEM#**,**ELEMENT NAME**
+1,4,S,O,,,00104,Set ID - PID
+2,20,CX,B,,,00105,Patient ID
+3,250,CX,R,Y,,00106,Patient Identifier List
+4,20,CX,B,Y,,00107,Alternate Patient ID - PID
+**5**,**250**,**XPN**,**R**,**Y**,,**00108**,**Patient Name**
+6,250,XPN,O,Y,,00109,Mother’s Maiden Name

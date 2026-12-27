@@ -1,0 +1,42 @@
+Message,Explanation,Action
+0^Accusoft Control creation error : < error message >,"The Import API uses the AccuSoft Image Gear Toolkit to create the watermarked image. If an error occurs during the creation of AccuSoft controls, the error message displays describing the error.","The AccuSoft controls are installed during MAG client installation. If this error message occurs, contact the VistA Imaging system manager."
+0^Image is missing from input data.,The image to be watermarked is not in the Import Queue Data.,Check the IMAGE file (#2005) to see if the data is corrupt.
+0^Watermark failure : <error message>,The process of burning the “Rescinded” watermark onto the image file failed.,The AccuSoft ToolKit could not create the watermarked image. Check if the rescinded bitmap exists in the image directory C:\Program Files (x86)\VistA\Imaging\BackProc\MagRescinded.bmp. You may need to reinstall the Current KIDS to correct AccuSoft ImageGear problems.
+"An Abstract for this file is on the Jukebox, a JBTOHD is being queued",ABSTRACT - The abstract pointer on the Tier 1 is empty. The abstract will be copied from the jukebox,None
+Could not complete,DELETE - file could not be deleted,Check permissions on Tier 1 share
+Could not complete/Requeued,DELETE - file could not be deleted,Check permissions on Tier 1 share
+Current Tier 1 Shares^Exception: No RAID group Assigned,The Tier 1 share must be assigned to a RAID Group,"On the BP main window, use Edit > Network Location Manager to assign the Tier 1 share(s) to a RAID Group."
+"False Positive Copy filename(Source), filenames source file size, file size(jukebox)",File sizes on source and destination don’t match. File not copied.,Determine if images are for different patients
+File copied was of size zero,IMPORT - The file size is zero,Resend image from import source
+File of size zero created then deleted,MAKEABS - file of zero length was created by Mag_MakeAbs.exe. It was deleted.,"Follow your local, VISN, or regional procedures for problem resolution/escalation"
+File was not found,IMPORT - file does not exist on the image share,Resend image from import source
+filename Source file does not exist.,Could not find source file,Run Verifier to correct VistA pointers
+fileshare: Cannot connect to the Export Share.,EXPORT - Cannot map to the remote share,Check for network connectivity. Check permissions.
+ForceDirectories failed:,DELETE - could not create directory on Tier 2 share,Check permissions on Tier 2 share
+Image File type: filename.ext is an Unsupported Format,ABSTRACT - The Full file is not a supported Imaging file type so the abstract cannot be created.,"Examine the ""foreign"" file and determine if the extension was misnamed."
+Invalid Imaging Network Username or Password.,"The BP processor operator does not have write permissions on Tier 1, Tier 2, the Network Log file share, or the IMPORT share.",Check permissions on the share the write share associated with this error.
+Jukebox is not available: filepath Volume label,JUKEBOX – The Tier 2 share is not available,Ping the Tier 2 server. Check the Tier 2 share permissions.
+Jukebox sourcefile unavailable,JBTOHD - There is no abstract file on the jukebox. The abstract pointer in VistA is not set.,None
+JUKEBOX: queue _pointer ^file_extension Not copied,JUKEBOX - Alternate file extension (i.e. .TXT) was not copied,Check file permissions
+Login Message^Pausing 3 minutes and will then retry,AUTOLOGIN - could not relog into the Broker,Check for network connectivity.
+Login Message^Silent Login attempt failed!,AUTOLOGIN - could not relog into the Broker,"In Imaging Site Parameters, re-enter the VistA Access and VistA Verify codes for the BP User. Also check that this user has only one Division assigned in file 200, New Person file."
+Make AbstractError / abs is already present,ABSTRACT- file already exists at the Tier 1 location specified in VistA,None
+Make AbstractError / filename,MAKEABS- the Mag_MakeAbs.exe could not create the abstract file,"Follow your local, VISN, or regional procedures for problem resolution/escalation"
+NetConError Using User credentials WIN32_Error,GCC - Could not logon to the remote location with the Username/Password in VistA,Correct the Username/Password for the GCC location in Network Location Manager.
+"NetConError, There is no password associated with this Network Location: share_name",GCC - The password field is empty for this Network Location,Enter a password for this GCC location
+No Image file entry was created!,IMPORT - an IEN was not created in the image file,Resend image from import source
+No Jukebox sourcefile available / Attempting Abstract Queue,JBTOHD - There is no abstract file on the jukebox. The abstract pointer in VistA is set. The Queue Processor will attempt to make one from the Full or BIG file.,None
+No Tracking ID IMPORT failed,IMPORT - unique Tracking ID parameter is missing from IMPORT,Resend image from import source. Use the Queue Manager to check the Import Queue Properties for failed IMPORTS.
+Problem renaming log file: filename,Could not rename log file to a versioned copy,Check permissions on the existing folder/files
+queue_pointer ^Size Mismatch queue_type copy not overwritten.,File sizes on source and destination don’t match. File not copied.,Determine if images are for different patients
+SetFileTime Failed,Could not set Access date on the log file.,None
+The BP Queue executed a scheduled RAID Group Advance,The Queue Processor performed a scheduled RAID Group Advance to the next group with adequate free space per the site parameter configuration,Verify that the tape backup schedule is synchronized with this Tier 1 write location update
+The BP Queue executed an automatic RAID Group Advance,The Queue Processor performed an automatic RAID Group Advance to the next group with adequate free space per the site parameter configuration,Verify that the tape backup schedule is synchronized with this Tier 1 write location update
+The jukebox copy: filename does not exist -- attempting a copy...,DELETE -Could not find the file on jukebox shares. Try to copy from Tier 1 shares to jukebox,None
+The RAID share is not on-line,IMPORT - The Tier 1 share is not available,Check the permissions on the image share indicated
+The src_filename to dest_filename copy failed.,EXPORT - file could not be copied,Check for network connectivity. Check permissions.
+The VistA cache file: filename not found,DELETE -Could not find the file on Tier 1 share to delete,None
+This Server is not yet configured!,A BP Server has not been associated with this server.,Create a BP Server entry for this processor using Edit | BP Servers
+Unable to copy to the Jukebox: Not enough write cache available,JUKEBOX - The Tier 2 share is not available or is full,Determine why the Tier 2 share is full. Possibly add new platters to the jukebox or add storage. Check network connection.
+Zero size queue_type copy NOT overwritten,Zero size file on the destination could not be overwritten,Remove zero size file
+No Connection to VISTA,The VistA Access and Verify codes of the user or service account are invalid.,Update the Access and Verify codes on the BP Site parameter window.

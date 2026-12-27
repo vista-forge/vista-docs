@@ -1,0 +1,14 @@
+FM Field Type,FM Internal Format,"SQL Domain, Data Type, Base Format",SQL External Format
+Computed,Date valued:,"CHARACTER domain, data type.",
+Multiline-valued:,Base format: same as FM internal format.,Same as base format.,
+Free Text:,,,
+Boolean-valued:,,,
+Numeric-valued:,See Numeric FM Field Type.,,
+Date,yyymmdd.hhmmss yyy: #yrs. since 1700 mm: month (00-12) dd: day (00-31) hh: hour (00-23) mm: minute (01-59) ss: seconds (01-59),"Date only: FM_DATE domain; DATE data type. Date w/Time optional: FM_MOMENT domain, MOMENT data type. Date w/Time required: FM_DATE_TIME domain, MOMENT data type. Base format is date/time in $HOROLOG format.","User-friendly version of date. For example: JUL 31, 1997"
+Free Text,Free text.,"CHARACTER domain, data type. Base format: same as FM internal format.",Same as base format.
+MUMPS,Free text.,"FM_MUMPS domain, CHARACTER data type. Base format: same as FM internal format.",Same as base format.
+Numeric,Numeric.,NUMERIC or INTEGER domain and data type. Base format: same as FM internal format.,Same as base format.
+Pointer,Integer IEN of the pointed-to entry.,POINTER domain. INTEGER data type.,External .01 field value of pointed-to entry (pointer chain must be followed) (provided by an output format).
+Set of Codes,"Internally stored ""code"", typically shorter than the external form.",SET_OF_CODES domain; CHARACTER data type. Base format: same as FM internal format.,External value that the code stands for (provided by an output format).
+Variable Pointer,"IEN;global file root For example: 4;DIC(42,",VARIABLE_POINTER domain; CHARACTER data type. Base format: External .01 field value of pointed-to entry at end of pointer chain.,External .01 field value of pointed-to entry (pointer chain must be followed) (provided by an output format).
+Word-processing,"Memo-type field, no size limit, stored in a subfile.","WORD_PROCESSING domain and data type. Base format: A set of rows in a table, one row per textline.","Optionally make available as a memo field; otherwise, same as base format."

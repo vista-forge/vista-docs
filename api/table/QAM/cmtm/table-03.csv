@@ -1,0 +1,19 @@
+Input Variables,col_2
+,
+**QAMDO**,The internal entry number of a record in the QA Monitor file (#743). This variable should NOT be changed.
+,
+**QAMD1**,The internal entry number of a record in the Condition multiple in the QA Monitor file (#743). This variable should NOT be changed.
+,
+**QAMTODAY**,The date which auto enroll is scanning. This date is in VA FileMan format. This variable should NOT be changed.
+,
+**QAMZERO**,"The zero node of a monitor in the QA Monitor file (#743), (i.e., ^QA(743,QAMD0,0)). This variable should NOT be changed."
+,
+**QAMONE**,"The one node of a monitor in the QA Monitor file (#743), (i.e., ^QA(743,QAMD0,1)). This variable should NOT be changed."
+,
+Condition Output,"\[In ^UTILITY(\$J,""QAM CONDITION"",...\]"
+,
+**Dfn**,This is a variable that is a pointer to a record in the Patient file (#2).
+,
+**Date/Time**,"This is a variable that is a VA FileMan date/time. This date/time will be used as the date of the event, for example, admission date, date of death, date of lab test, etc."
+,
+**D0^D1^D2^...**,"These represent pointers to the data that was found to meet the criteria of the condition. If the condition was SEX, this string would simply be a top level pointer to the Patient file (#2) (""Dfn^"")."

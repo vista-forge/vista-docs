@@ -1,0 +1,23 @@
+Prompt/User Response,Discussion
+Division Parameter Set-up Select Division: NEW DIVISION ILLINOIS VAMC 234 Are you adding 'NEW DIVISION' as a new RAD/NUC MED DIVISION (the 2ND)? Y (YES),Enter the name or station number of the Division you want to set up.
+Division-wide Order Entry Parameters: ------------------------------------ ASK 'IMAGING LOCATION': yes// <RET>,"Answering ""yes"" is recommended so that all requests will be associated with an Imaging Location for report sorting and request tracking purposes."
+CLINICAL HISTORY MESSAGE: Enter clinical history relevant to the procedure.,
+Exam Entry/Edit Parameters: --------------------------- DETAILED PROCEDURE REQUIRED: no// <RET>,
+ASK 'CAMERA/EQUIP/RM': no// yes,
+AUTO USER CODE FILING: yes// <RET>,
+ASK EXAM STATUS TIME: no// Y yes,
+TIME LIMIT FOR FUTURE EXAMS: 12,We will allow cases to be registered 12 hours in advance of the current date/time.
+Films Reporting Parameters: --------------------------- ALLOW STANDARD REPORTS: no// Y yes,
+ALLOW BATCHING OF REPORTS: yes// <RET>,
+ALLOW COPYING OF REPORTS: yes// <RET>,
+,
+IMPRESSION REQUIRED ON REPORTS: yes// <RET>,The impression is saved even though report texts and clinical histories may be purged. Respond YES to this prompt to prevent verifying and completing reports before an impression is entered.
+ALLOW VERIFYING BY RESIDENTS: no// <RET>,
+ALLOW RPTS ON CANCELLED CASES?: no// <RET>,"If you answer NO to this prompt, only users with the RA MGR key may enter reports on cancelled cases."
+WARNING ON RPTS NOT YET VERIF?: yes// <RET>,"If this field is set to YES, the status of the results report will be printed on the output."
+AUTO E-MAIL TO REQ PHYS? yes// <RET>,"If this field is set to YES, the report will be automatically sent to the Requesting Physician via e-mail at the time it is verified."
+1ALLOW E-SIG ON COTS HL7 RPTS: yes// <RET>,"If this field is set to YES, the electronic signature of the verifying physician is printed on COTS HL7 reports."
+Miscellaneous Division Parameters: ------------------------------------------------- FACILITY PHONE NUMBER: PRINT FLASH CARD FOR EACH EXAM: no// <RET> PRINT JACKET LBLS W/EACH VISIT: no// <RET>,Enter the phone number for this facility in the format NNN-NNN-NNNN or (NNN) NNN-NNNN.
+"CONTRAST REACTION MESSAGE: ***WARNING*** THIS PATIENT HAS HAD CONTRAST MEDIA REACTIONS RPHARM DOSE WARNING MESSAGE: THIS DOSE DEVIATES FROM THE PRESCRIBED RANGE AS OUTLINED IN THE DEPARTMENTAL PROCEDURES MANUAL, AND REQUIRES A SIGNED, DATED, AND WRITTEN DIRECTIVE BY AN AUTHORIZED PHYSICIAN.",This message cannot exceed 70 characters. This is a word processing field and may be as long as you like.
+2HL7 Applications Associated with this Division: ---------------------------------------------- Select HL7 RECEIVING APPLICATION: RA-TALKLINK-TCP ACTIVE Select HL7 RECEIVING APPLICATION: <RET>,"Example shows how to restrict HL7 messages for this Division to TalkStation Voice Recognition tool only. If no HL7 applications are being used, or only one HL7 application, then leave this field blank."
+"Imaging Locations Associated with this Division: ------------------------------------------------ Select IMAGING LOCATION: ? Answer with IMAGING LOCATIONS You may enter a new IMAGING LOCATIONS, if you wish Enter a location for this Division. Answer with IMAGING LOCATIONS, or TYPE OF IMAGING","To obtain a list of locations available to you, enter a ? at this prompt. The entries in the Imaging Location file display with their Imaging Types in parentheses to the right. Entering ?? will display a list of all possible selections. If you do not see the location that you want, it is either not in the Hospital Location file or the Type field of the Hospital Location file does not contain CLINIC."

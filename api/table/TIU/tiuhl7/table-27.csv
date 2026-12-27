@@ -1,0 +1,20 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13,col_14,col_15,col_16,col_17,col_18,col_19,col_20,col_21,col_22
+**Name**,**Seq**,,**DT**,,**Len**,,**Opt**,,**Rep**,,**Min**,,**Max**,,**Tbl**,,**Predicate**,,**Fixed Val**,**Ex Val**,**Reference**
+code identifying the check digit scheme employed,12,ID,,3,,NS,,,,0,,0,,0061,,,,,,,
+identifier type code (IS),13,IS,,10,,NS,,,,0,,0,,0203,,,,,,,
+assigning facility,14,HD,,3,,NS,,,,0,,0,,,,,,,,,
+Name Representation code,15,ID,,3,,NS,,,,0,,0,,0465,,,,,,,
+name context,16,CE,,15,,NS,,,,0,,0,,0448,,,,,,,
+name validity range,17,DR,,3,,NS,,,,0,,0,,,,,,,,,
+name assembly order,18,ID,,3,,NS,,,,0,,0,,0444,,,,,,,
+Assigned Document Authenticator,10,XCN,,250,,RE,,True,,0,,\*,,,,,,,,,9.6.1.10
+HL7 Definition:,,,,,,,,,,,,,,,,,,,,,
+"Expected cosigner: Identifies expected co-signer. Will be used to look up user in NEW PERSON file \#200. Pointer to the person will be store in TIU DOCUMENT file \#8925, field 1208 EXPECTED COSIGNER",,,,,,,,,,,,,,,,,,,,,
+"If the Document Completion Status is LA/Legally Authenticated, TIU will check for a date in the cosigner field TXA.22(1).15.1 Authentication Person, Time Stamp_rep. If the date is there, TIU will use the signature block information for this person to apply an electronic signature to this note for EXPECTED COSIGNER. The date of signature in VistA will be NOW.",,,,,,,,,,,,,,,,,,,,,
+ID number (ST),1,ST,,13,,RE,,,,0,,1,,,,,,,,666554444,
+HL7 Definition:,,,,,,,,,,,,,,,,,,,,,
+"SSN or DUZ of a person in VistA NEW PERSON file \#200. Must have value in TXA 10.9.1 assigning authority namespace ID to determine what this number represents: USVHA for DUZ, USSSA for SSN.",,,,,,,,,,,,,,,,,,,,,
+family name,2,FN,,35,,RE,,,,0,,1,,,,,,,,,
+¦nbsp; surname,1,ST,,30,,R,,,,1,,1,,,,,,,,TIUPROVIDER,
+¦nbsp; own surname prefix,2,ST,,3,,NS,,,,0,,0,,,,,,,,,
+¦nbsp; own surname,3,ST,,3,,NS,,,,0,,0,,,,,,,,,

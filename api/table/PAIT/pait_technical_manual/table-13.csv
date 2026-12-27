@@ -1,0 +1,26 @@
+SEQ,LEN,DT,R/O/C,RP/#,TBL#,ITEM#,Element Name,VistA Description
+1,75,EI,R,,,00860,Placer Appointment ID,Sequential Number
+2,75,EI,C,,,00861,Filler Appointment ID,Not used
+3,5,NM,C,,,00862,Occurrence Number,Not used
+4,75,EI,O,,,00863,Placer Group Number,Not used
+5,200,CE,O,,,00864,Schedule ID,Not used
+6,3,CE,O,,5-29,00883,Event Reason,Component Scheduling Event Reason codes.
+7,1,CE,O,,5-24,00866,Appointment Reason,Appointment Reason
+8,3,CE,O,,5-23,00867,Appointment Type,Appointment Type Codes
+9,20,NM,O,,,00868,Appointment Duration,Not used
+10,200,CE,O,,,01304,Appointment Duration Units,Not used
+11,200,TQ,O,Y,,00884,Appointment Timing Quantity,In the following order: Date Appt Created Desired Date Appt Date (time) Check-out Date (time) Cancellation Date (time) Auto-rebook Date(time) Rescheduled Date(time)
+12,48,XCN,O,,,00874,Placer Contact Person,Not used
+13,40,XTN,O,,,00875,Placer Contact Phone Number,Not used
+14,106,XAD,O,,,00876,Placer Contact Address,Not used
+15,80,PL,O,,,00877,Placer Contact Location,Not used
+16,38,XCN,R,,,00885,Filler Contact Person,Not used
+17,40,XTN,O,,,00886,Filler Contact Phone Number,Not used
+18,106,XAD,O,,,00887,Filler Contact Address,Not used
+19,80,PL,O,,,00888,Filler Contact Location,Not used
+20,48,XCN,R,,,00878,Entered by Person,Not used
+21,40,XTN,O,,,00879,Entered by Phone Number,Not used
+22,80,PL,O,,,00880,Entered by Location,Not used
+23,75,EI,O,,,00881,Parent Placer Appointment ID,Not used
+24,75,EI,O,,,00882,Parent Filler Appointment ID,Not used
+25,200,CE,R,,5-26,00889,Filler Status Code,Appointment Status

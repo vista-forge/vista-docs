@@ -1,0 +1,10 @@
+Option Name,Menu Text,Description
+TIU PARAMETERS MENU,TIU Parameters Menu,This option allows the Clinical Coordinator or IRMS Application Specialist to set up either the Basic or Upload Parameters for TIU
+TIUF DOCUMENT DEFINITION,Document Definitions,"Document Definitions menu, which includes: Edit Document Definitions Sort Document Definitions Create Document Definitions Create Objects Create Post-Signature Alerts"
+USR CLASS MANAGEMENT MENU,User Class Management,Menu of options for managing User Class Definition and Membership
+TIU IRM TEMPLATE MGMT,TIU Template Mgmt Functions,Menu options for managing pre-defined templates created by your medical center.
+TIUHL7 Message Manager,TIUHL7 MSG MGR,Utility for viewing message going in and out of the TIU Generic HL7 Interface.
+TIU TEXT EVENT EDIT,Text Event Edit,"Menu option to set up a text event in the TIU TEXT EVENTS file (#8925.71) so that an alert will be sent to the team(s) specified in the TIU TEXT EVENTS file immediately after a TIU document (progress note, consult, etc.) is created and signed."
+TIU ABBV ENTER EDIT,TIU Unauthorized Abbreviation (Enter/Edit),"Allows local sites to enter/edit their LOCAL unauthorized abbreviation(s) in the ""TIU UNAUTHORIZED ABBREVIATION"" File (#8927.9). “CLASS” (# .02) field defaults to LOCAL, ""ABBREVIATION EXACT MATCH"" (#.03) field defaults to YES, and “STATUS” (#.04) field defaults to ACTIVE when staff enter a new abbreviation. Local sites can only edit the ABBREVIATION EXACT MATCH and the STATUS fields when the CLASS field is set to LOCAL. Sites cannot edit an entry when the CLASS field is set to NATIONAL."
+TIU ABBV LIST,List Unauthorized Abbreviations,"Produces a printed copy of all unauthorized abbreviations, active only or active with inactive."
+TIU DOWNTIME BOOKMARK PN,Contingency Downtime Bookmark Progress Notes,"Menu option to set up notes to alert clinicians of computer downtime during defined time periods so that clinicians can check patients’ paper records, if necessary."

@@ -1,0 +1,71 @@
+Routine,Description
+**%ZIS**,Device Handler.
+**%ZIS1**,Device Handler: Device input.
+**%ZIS2**,Device Handler: Checks.
+**%ZIS3**,Device Handler: Device types and parameters.
+**%ZIS5**,Device lookup.
+**%ZIS6**,Device Handler: Resources.
+**%ZIS7**,Device Handler: Help.
+**%ZISC**,Close logic for devices.
+**%ZISP**,Collect screen parameters: Graphic set.
+**%ZISS**,Collect screen parameters.
+**%ZISS1**,Collect screen parameters (continued).
+**%ZISS2**,Collect screen parameters: Graphic set.
+**%ZISUTL**,Device Handler: Utility routine.
+**%ZTER**,Kernel Error Trap to log errors.
+**%ZTER1**,Kernel Error Trap to log errors (continued).
+**%ZTLOAD**,TaskMan: Application Program Interface: Entry Points.
+**%ZTLOAD1**,TaskMan: Application Program Interface: Part **1**: Queue.
+**%ZTLOAD2**,TaskMan: Application Program Interface: Part **2**: Queue.
+**%ZTLOAD3**,TaskMan: Task Requeue.
+**%ZTLOAD4**,TaskMan: Application Program Interface: Is Queued?
+**%ZTLOAD5**,TaskMan: Application Program Interface: Task status.
+**%ZTLOAD6**,TaskMan: Application Program Interface: Dequeue.
+**%ZTLOAD7**,TaskMan: Utilities.
+**%ZTM**,TaskMan: Manager: Part **1**: Main Loop.
+**%ZTM0**,TaskMan: Manager: Part **2**: Begin.
+**%ZTM1**,TaskMan: Manager: Part **3**: Validate Task.
+**%ZTM2**,TaskMan: Manager: Part **4**: Link Handling **1**.
+**%ZTM3**,TaskMan: Manager: Part **5**: Link Handling **2**.
+**%ZTM4**,TaskMan: Manager: Part **6**: Waiting List.
+**%ZTM5**,TaskMan: Manager: Part **7**: Short Subroutines.
+**%ZTM6**,TaskMan: Manager: Part **8**: Load Balancing.
+**%ZTMOVE**,Easier multi-CPU routine transfers.
+**%ZTMS**,TaskMan: Submanager: Part **1**: Entry and Trap functions.
+**%ZTMS0**,TaskMan: Submanager: Part **2**: Trap functions.
+**%ZTMS1**,TaskMan: Submanager: Part **3**: Loop and Get Task.
+**%ZTMS2**,"TaskMan: Submanager: Part **4**: Unload, Get Device."
+**%ZTMS3**,TaskMan: Submanager: Part **5**: Run Task.
+**%ZTMS4**,"TaskMan: Submanager: Part **6**: Setup, Cleanup."
+**%ZTMS7**,TaskMan: Submanager: GetNext.
+**%ZTMSH**,TaskMan: Submanager: Utility: Header Page.
+**XUCIDTM**,Swap UCIs DSM-11.
+**XUCIMSM**,Swap UCIS for MSM-UNIX.
+**XUCIMSQ**,Swap UCIs M/SQL.
+**XUCIVXD**,Swap UCIs VAX/DSM.
+**ZIS4VXD**,Device Handler: Spool specific code (VAX DSM).
+**ZISETDTM**,Initialize DEVICE (#3.5) file for **D7**. This routine initializes the DEVICE (#3.5) file with the current port number or updates the device file if new hardware has been added.
+**ZISETMSM**,Initialize DEVICE (#3.5) file for MSM-68. This routine initializes the DEVICE (#3.5) file with the current port number.
+**ZISETVXD**,Initialize DEVICE (#3.5) file. This routine initializes the DEVICE (#3.5) file with the current port number.
+**ZISFMSM**,HOST files: Code for MSM.
+**ZISFVXD**,HOST files: Code for VAX DSM.
+**ZISHMSM**,Host files: Control for MSM.
+**ZISHVXD**,VAX DSM Host file control.
+**ZISX**,Executes nodes in the **^%ZIS** global.
+**ZOSFMSM**,Sets up **^%ZOSF** for MSM-UNIX systems.
+**ZOSFVXD**,"**ZOSF** table for VAX DSM 3.3, 4, and 6."
+**ZOSV2VXD**,Capacity Management: Performance Data.
+**ZOSVMSM**,MSM-PC/PLUS: **\$View** commands.
+**ZOSVVXD**,**View** commands and special functions.
+**ZTBKCDTM**,DTM: Block count.
+**ZTBKCMSM**,MSM: Block count.
+**ZTBKCVXD**,VAX DSM: Block count.
+**ZTMB**,TaskMan: Manager: Boot/ Option: **ZTMRESTART**.
+**ZTMCHK**,TaskMan: Option: **ZTMCHECK**: Part **1**.
+**ZTMCHK1**,TaskMan: Option: **ZTMCHECK**: Part **2**.
+**ZTMDCL**,TaskMan: Run TaskMan with a DCL context.
+**ZTMGRSET**,Set up the Production account for the system.
+**ZTMKU**,TaskMan: Option: **ZTMWAIT/RUN/STOP**.
+**ZTMON**,TaskMan: Option: **ZTMON**: Part **1**: Main Loop.
+**ZTMON1**,TaskMan: Option: **ZTMON**: Part **2**: Main Loop.
+**ZUA**,Audit access.

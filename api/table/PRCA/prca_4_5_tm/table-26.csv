@@ -1,0 +1,28 @@
+\#,Field Name,Value,Value Status,Description
+1,Segment ID,DOC,HC,Segment identifier
+2,Segment ID,CR1,HC,Segment identifier
+3,Trans code,WR,HC,WR indicates a Write Off document
+4,Trans Number,11A,VAR,Station(3) + Fiscal Year(1) + K + Sequential(5) + 0
+5,Header XDivision,4N,HC,"VHA = 10, VHB = 20"
+6,Segment ID,CR2,HC,Segment identifier
+7,Record Year,2N,VAR,Calendar year of write-off
+8,Record Month,2N,VAR,Calendar year of write-off
+9,Record Day,2N,VAR,Calendar year of write-off
+10,Fisc Month,null,HC,
+11,Fisc Year,null,HC,
+12,Beg Budget FY,null,HC,
+13,End Budget FY,null,HC,
+14,Document Type,null,HC,
+15,Document Action,E,HC,E is for original entry document
+16,Acctg Trans Type,null,HC,
+17,Offset Cash Account,null,HC,
+18,Deposit Number,12’9s’,HC,Deposit Number
+19,Fund,null,HC,
+20,Document Total,15N,VAR,Write-off “unassigned” amount (Each write-off will generate a separate document)
+21,Billed Fund,null,HC,
+22,Accomplished Year,2N,VAR,Current calendar year
+23,Accomplished Month,2N,VAR,Current calendar month
+24,Accomplished Day,2N,VAR,Current day of current calendar month
+25,Disbursing Office,null,HC,
+26,HDR Ref Trans Code,null,HC,
+27,HDR Ref Trans null Number,null,HC,

@@ -1,0 +1,16 @@
+Product,Connection type,Used in (Medical Center) Service/Section,Restriction
+Electron Microscope with JVC video camera mounted with an adapter,Video output,Pathology Lab,Imaging procedure keys
+Multi-headed microscope with JVC video camera mounted with an adapter,RGB analog output,Hematology (can also be used for live conferencing),Imaging procedure keys
+Document Scanners - HP Desktop - Microtek – Fujitsu,TWAIN/ SCSI inter- face,"Tumor Registry, Medical Libraries, Scanned Advance Directives, Consent Forms",Imaging procedure keys
+Siemens Cardiac Catheterization system,RGB (may require a composite to RGB converter),Cath Lab,Imaging procedure keys
+Echocardiograph Ultra Sound unit,RGB analog output,Echo Lab,Imaging procedure keys
+Video Endoscopy Unit via probe (Fuji & Olympus),RGB analog output,GI Lab,Imaging procedure keys
+Pulmonary Endoscope,RGB analog output,Bronc Lab,Imaging procedure keys
+Endoscopic retrograde cholangiopancreato-graphy (ERCP) procedure to C-ARM,Import to floppy disk,Radiology equipment used during endoscopic procedure,Imaging procedure keys
+Regular VCR viewer with calibration,Video output,Neurology for sleep studies,Imaging procedure keys
+Arthroscope,Video output,Orthopedics,Imaging procedure keys
+Laparoscope,Video output,"Vascular, Surgery",Imaging procedure keys
+SLIT Lamp,Video output,Ophthalmology,Imaging procedure keys
+Cystoscope,RGB analog output,Urology,Imaging procedure keys
+"Digitized scanners: Lumisys 75, Lumisys 100, 150",SCSI port or TWAIN interface,Radiology,Imaging procedure keys
+"Portable hand held cameras: Olympus, Polaroid, Kodak","Via import function from USB 2.0 or higher, FireWire, or Thunderbolt","Dermatology, Plastic Surgery, operating rooms, Orthopedics, emergency rooms, wards, clinics (Example of types of images: lesions, bedsores, skin pigmentation, etc.)",Imaging procedure keys

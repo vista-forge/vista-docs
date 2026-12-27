@@ -1,0 +1,25 @@
+Glossary of Terms,Descriptions
+,
+IKE,Internet Key Exchange
+IP,Internet Protocol
+IRM,Information Resource Management
+,
+LDSI,Laboratory Data Sharing and Interoperability
+LEDI,Laboratory Electronic Data Interchange
+Length (LEN),The maximum number of characters that one occurrence of the data field may occupy.
+LIM,Laboratory Information Manager
+,
+NLT,National Laboratory Test
+NLTS,VA National Laboratory Test File
+,
+OIFOs,Office of Information Field Offices
+Optionally (R/O/C),"Whether the data field is required, optional, or conditional in a segment. The designations are: *R - required *O (null) - optional *C - conditional on the trigger event"
+,
+PID,Patient Identification
+,
+Repetition (RP/#),Whether the field may repeat. The designations are: N (null) - for no repetition allowed; Y - the field may (null) - for no repetition allowed; Y - the field may repeat an indefinite or site determined number of times; and (integer) - the field may repeat up to the number of times specified in the integer. The ordinal position of the data field within.
+,
+Segments,A logical grouping of data fields.
+Sequence Number (SEQ),The ordinal position of the data field within the segment. This number is used to refer to the data field in the text comments that follow the segment definition table.
+Shipping Manifest,The shipping manifest is a document listing of lab specimens sent outside the facility to a reference lab for processing.
+SSN,Social Security Number

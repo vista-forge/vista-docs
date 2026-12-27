@@ -1,0 +1,40 @@
+File Number,Name,DD,RD,WR,DEL,LAY
+150.1,ANCILLARY DSS ID,@,,@,@,@
+150.2,VSIT SITE CODES,@,,@,@,@
+150.9,VISIT TRACKING PARAMETERS,@,,,@,@
+811.1,PCE Code Mapping,@,,@,@,@
+815,PCE Parameters,@,,,@,@
+818,Compact Act Episode of Care File,@,@,@,@,@
+839.01,PXCA Device Interface Module Errors,@,,,,
+839.7,PCE Data Source,@,,,@,
+920,Vaccine Information Statement,@,,@,@,@
+920.05,Imm Default Responses,@,@,@,@,@
+920.1,Immunization Info Source,@,@,@,@,@
+920.2,Imm Administration Route,@,,@,@,@
+920.3,Imm Administration Site (Body),@,,@,@,@
+920.4,Imm Contraindications Reasons,@,,@,@,@
+920.5,Imm Refusals Reasons,@,,@,@,@
+920.6,Imm Routes To Sites,@,@,@,@,@
+920.71,Imm External Agency,@,@,@,@,@
+9000001,Patient/HIS,@,,,,
+9000010.06,V Provider,@,,,,
+9000010.07,V POV,@,,,,
+9000010.11,V Immunization,@,,,,
+9000010.12,V Skin Test,@,,,,
+9000010.13,V Exam,@,,,,
+9000010.15,V Treatment,@,,,,
+9000010.16,V Patient Ed,@,,,,
+9000010.18,V CPT,@,,,,
+9000010.23,V Health Factors,@,,,,
+9000010.707,V Imm Contra/Refusal Events,@,@,@,@,@
+9000080.11,V Immunization Deleted,@,@,@,@,@
+9999999.04,Imm Manufacturer,@,,@,@,@
+9999999.06,Location,@,,,,
+9999999.09,Education Topics,@,,,@,
+9999999.14,Immunization,@,,@,@,@
+9999999.15,Exam,@,,,@,
+9999999.17,Treatment,@,,,@,
+9999999.27,Provider Narrative,@,,,@,
+9999999.28,Skin Test,@,,@,@,@
+9999999.41,Immunization Lot,@,@,@,@,@
+9999999.64,Health Factors,@,,,@,

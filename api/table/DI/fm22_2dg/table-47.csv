@@ -1,0 +1,27 @@
+Character,Meaning
+a,The field has been marked for auditing all the time.
+e,The auditing is only on edit or delete.
+A,"For Multiples, a user entering a new subentry is not Asked for verification."
+BC,The data is BOOLEAN COMPUTED (true or false).
+C,The data is COMPUTED.
+Cm,The data is multiline COMPUTED.
+D,The data is Date-valued.
+DC,"The data is Date-valued, COMPUTED."
+F,The data is FREE TEXT.
+I,The data is uneditable.
+Jn,To specify a print length of n characters.
+"Jn,d",To specify printing n characters with decimals.
+K,The data is M code.
+M,"For Multiples, after selecting or adding a subentry, the user is asked for another subentry."
+N,The data is NUMERIC-valued.
+O,The field has an OUTPUT transform.
+Pn,The data is a POINTER reference to file “n”.
+Pn’,LAYGO to the Pointed-to file is not (`) allowed.
+R,Entry of data is Required.
+S,The data is from a discrete SET OF CODES.
+V,The data is a VARIABLE POINTER.
+W,The data is WORD-PROCESSING.
+WL,"The WORD-PROCESSING data is normally printed in Line mode (i.e., without word wrap)."
+X,"Editing is not allowed under the Modify File Attributes [DIMODIFY] option, because the INPUT transform has been modified by the Input Transform (Syntax) [DIITRAN] option on the Utility Functions [DIUTILITY] menu. To make a field uneditable, you need the X (uppercase) flag in the 2nd piece of the Zero node. For example: ^DD(200,501.2,0) = SUBJECT ALTERNATIVE NAME^FaX^^501;2^K:$L(X)>50!($L(X)<3 = )!'(X[""@"") X I $D(X) N XUSSAN S XUSSAN=$O(^VA(200,""ASAN = "",X,"""")) K:(XUSSAN>0)&(XUSSAN'=DA) X"
+x,"WORD-PROCESSING text that contains the vertical bar (|) is displayed exactly as they are stored, (i.e., no window processing takes place)."
+*,If there is a screen associated with a DATA TYPE field with values of POINTER or SET OF CODES.

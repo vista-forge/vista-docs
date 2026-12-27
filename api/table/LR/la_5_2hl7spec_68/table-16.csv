@@ -1,0 +1,10 @@
+Test,Order NLT,Result NLT,LOINC Code
+Specimens (#.012),88597.0000,88057.0000,22633-2
+Brief clinical history (#.013),88597.0000,88542.0000,22636-5
+Preoperative diagnosis (#.014),88597.0000,88544.0000,10219-4
+Operative findings (#.015),88597.0000,88542.0000,10215-2
+Postoperative diagnosis (#.016),88597.0000,88547.0000,10218-6
+Gross description (#1),88597.0000,88549.0000,22634-0
+Microscopic examination (#1.1),88597.0000,88563.0000,22635-7
+Supplementary report (#1.2),88597.0000,88589.0000,22639-9
+EM diagnosis (#1.4),88597.0000,88571.0000,22637-3

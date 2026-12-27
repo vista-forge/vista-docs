@@ -1,0 +1,11 @@
+Term or Acronym,Description
+M,
+M,"M is a procedural, interpreted, multi-user, general-purpose programming language designed to build and control massive databases. It provides a simple abstraction that all data values are strings of characters, and that all data can be structured as multiple dimensional arrays. MUMPS data structures are sparse, using strings of characters as subscripts. M was formerly (and is still commonly) called MUMPS, for Massachusetts General Hospital Utility Multiprogramming System."
+Massachusetts General Hospital Utility Multi-Programming System,See M.
+MDI,See Multiple Document Interface
+Medical SAS Datasets,"The VHA Medical SAS Datasets are national administrative data for VHA-provided health care utilized primarily by Veterans, but also by some non-Veterans (e.g., employees, research participants)."
+Message (HL7),"A message is the atomic unit of data transferred between systems. It is comprised of a group of segments in a defined sequence. Each message has a message type that defines its purpose. For example, the ADT (admissions/discharge/transfer) Message type is used to transmit portions of a patient’s ADT data from one system to another. A three character code contained within each message identifies its type. Source: Health Level Seven, Health Level Seven, Version 2.3.1, copyright 1999, p. E-18., quoted in See CCR Redacted document."
+Middleware,"In computing, middleware consists of software agents acting as an intermediary between different application components. It is used most often to support complex, distributed applications. The software agents involved may be one or many."
+Multiple Document Interface (MDI),"MDI is a Windows function that allows an application to display and lets the user work with more than one document at the same time. This interface improves user performance by allowing them to see data coming from different documents, quickly copy data from one document to another and many other functions. These files have the .MDI filename extension."
+MUMPS,See M
+BACK,to Glossary Contents

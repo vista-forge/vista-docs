@@ -1,0 +1,10 @@
+Option,Description
+Entry of Progress Note,This is the main option for entering a new progress note. You can also edit patient progress notes.
+Review Progress Notes by Patient,"This option allows you to review, edit, or sign a selected patient’s progress notes, by selected criteria."
+Review Progress Notes,"This option allows clinicians to get quickly to a patient’s list of notes, without preliminary prompts to select criteria for displaying notes."
+All MY UNSIGNED Progress Notes,"This option retrieves all your unsigned progress notes for review, edit, or signature."
+Show Progress Notes Across Patients,"This option allows you to search for and review progress notes by many different criteria: status, type, date range, and category. **Caution:** Avoid selecting too large a date range or too general a category, as big searches are very system-intensive. This means that not only might it slow down your work, but everyone else’s as well."
+Progress Notes Print Options ...,"The options on this menu support the printing of chart or work copies, by author, location, patient, or ward. These options are described in Chapter 8."
+List Notes By Title,This option allows you to look up progress notes by title within a specified date range.
+Search by Patient AND Title,"This option allows you to search for and review progress notes by patient, as well as many other criteria: status, type, date range, and category."
+Personal Preferences...,"The two options on this menu let you customize the way TIU operates for you; that is, which prompts will appear, what lists you will see to select from, etc. You can also specify the way documents are displayed on your review screens, by patient, by author, by type, in chronological or reverse chronological order, etc."

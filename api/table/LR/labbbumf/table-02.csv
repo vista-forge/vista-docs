@@ -1,0 +1,17 @@
+.01 ANTISERUM,Field,Not,in,Use
+.02 LOT #,Field,Not,in,Use
+.03 INTERPRETATION,Field,Not,in,Use
+.04 IS,Field,Not,in,Use
+.05 37 C,Field,Not,in,Use
+.06 AHG,Field,Not,in,Use
+.07 CONTROL CELL,Field,Not,in,Use
+.08 ROOM TEMP,Field,Not,in,Use
+.09 12-18 C,Field,Not,in,Use
+.1 4 C,Field,Not,in,Use
+8.1 DONOR CELLS+ANTI A,Field,Not,in,Use
+8.2 DONOR CELLS+ANTI B,Field,Not,in,Use
+"8.3 DONOR CELLS+ANTI A,B",Field,Not,in,Use
+8.4 DONOR PLASMA/SERUM+A1 CELLS,Field,Not,in,Use
+8.5 DONOR PLASMA/SERUM+B CELLS,Field,Not,in,Use
+9.1 DONOR CELLS+ANTI D,Field,Not,in,Use
+9.2 DONOR CELLS+RH CONTROL,Field,Not,in,Use

@@ -1,0 +1,12 @@
+Button,Description
+Select a Patient,Opens the Patient Lookup window.
+Refresh Patient Images,"Refreshes the list of images for the selected patient Note: If both the Tree View and List View (and optionally the Abstracts) are visible, all data is updated when the patient images are refreshed."
+Select/Create an Image Filter,Opens the Image Filter Add/Edit window.
+Configure User Preferences,Opens the User Preferences window.
+Show/Hide Abstracts,Displays or hides image abstracts in the Image List window.
+Open the Image,Opens the selected image.
+Open the Report,Opens the report associated with the selected image.
+Preview Abstract of selected list item,Previews the abstract of the selected image.
+Preview Report of selected list item,Previews the report of the selected image.
+Fit Columns to Text,Select to resize the columns so that they will display the longest entry.
+Fit Columns in Window,Adjusts the columns to fit in the Image List window.

@@ -1,0 +1,45 @@
+Elements,Attributes,col_3,Content
+admitClass,value,,"**1**, **2**, or **3**"
+admitted,value,,FileMan
+assessment **\***,type,,"**admission**, **discharge**, **interim**, **follow up**, or **goals**"
+,cognitiveScore,,"number, **5-35**"
+,motorScore,,"number, **13-91**"
+,totalScore,,"number, **18-126**"
+,values,eat,"number, **1-7**"
+,,groom,"number, **1-7**"
+,,bath,"number, **1-7**"
+,,dressUp,"number, **1-7**"
+,,dressLo,"number, **1-7**"
+,,toilet,"number, **1-7**"
+,,bladder,"number, **1-7**"
+,,bowel,"number, **1-7**"
+,,transChair,"number, **1-7**"
+,,transToilet,"number, **1-7**"
+,,transTub,"number, **1-7**"
+,,locomWalk,"number, **1-7**"
+,,locomStair,"number, **1-7**"
+,,comprehend,"number, **1-7**"
+,,express,"number, **1-7**"
+,,interact,"number, **1-7**"
+,,problem,"number, **1-7**"
+,,memory,"number, **1-7**"
+,,walkMode,"**W**, **C**, or **B** (walk, wheelchair, or both)"
+,,comprehendMode,"**A**, **V**, or **B** (auditory, visual, or both)"
+,,expressMode,"**V**, **N**, or **B** (vocal, non-vocal, or both)"
+care,value,,"CONTINUUM OF CARE, ACUTE, or SUBACUTE"
+case,value,,number
+discharged,value,,VA FileMan date
+document **\***,id,,TIU DOCUMENT (#8925) ien
+,localTitle,,TIU DOCUMENT DEFINITION (#8925.1) Name
+,nationalTitle,,TIU VHA ENTERPRISE STANDARD TITLE (#8926.1)
+,vuid,,VUID number
+,content,,word-processing text
+facility,code,,INSTITUTION (#4) Station Number
+,name,,INSTITUTION (#4) Name
+id,value,,FUNCTIONAL INDEPENDENCE (#783) ien
+impairmentGroup,value,,string
+interruption **\***,transfer,,VA FileMan date
+,return,,VA FileMan date
+interruptionCode,value,,string
+name,value,,Functional Independence Measurement
+onset,value,,VA FileMan date

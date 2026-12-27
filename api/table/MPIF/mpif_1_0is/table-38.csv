@@ -1,0 +1,23 @@
+**Field**,**HL7 Field#**,**Data Type**,**Max Length**,**Notes**
+Last Name,00108.1,ST,30,Must be present
+SSN,00122,ST,9,Not sent if null
+DOB,00110,TS,8,Not sent if null
+First Name,00108.2,ST,30,Not sent if null
+Date of Death,00740,TS,8,Not sent if null
+Middle Name,00108.3,ST,16,Not sent if null
+Sex,00111,ST,1,Not sent if null
+POB- City,00126.1,ST,30,Not sent if null
+POB – State,00126.2,ST,3,Not sent if null
+Name Suffix,00108.4,ST,10,Not sent if null
+Permanent Physical Address,00114,XAD,250,Not sent if null
+Physical Address Line 2,00114,,,Not sent if null
+Physical Address Line 3,00114,,,Not sent if null
+Physical Address City,00114,,,Not sent if null
+Physical Address State,00114,,,Not sent if null
+Physical Address Zip Code,00114,,,Not sent if null
+Home Phone,00116,XTN,250,Not sent if null
+Last Activity Date,,,,Not sent if null
+Multiple Birth Indicator,00127,ID,1,Not sent if null
+Race,00113,CE,250,Not sent if null
+Ethnicity,00125,CE,250,Not sent if null
+Marital Status,00119,CE,250,Not sent if null

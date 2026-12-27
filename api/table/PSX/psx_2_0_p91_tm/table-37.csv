@@ -1,0 +1,14 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+Rx Number,1,20,ST,R,N,,,This is the Rx Index number as assigned by the originating pharmacy. This number has to match the Prescription Number field on the preceding RXE segment.
+Rx Patient Status,2,20,CE,R,N,,,The patient's status.
+Renewable,3,1,ST,O,N,,,A flag indicating whether this prescription is renewable. A 1 in this field indicates that the prescription is renewable. Null means the prescription is not renewable.
+Copayment,4,1,ST,O,N,,,A flag indicating whether this patient will be charged a copay for this prescription. A 1 means a copay charge is due. Null means no copay charge is due.
+Safety Cap,5,1,ST,O,N,,,"A flag to indicate the patient's preference for a safety cap. A 1 will indicate safety cap, null will be no safety cap."
+Refill Text,6,8,ST,R,N,,,This is the free text. It will be formatted as refill number of maximum refills. Example: (1of10).
+Clinic,7,40,ST,R,N,,,The free text name of the clinic where the prescription originated. (DoD Group Pharmacy).
+Days Supply,8,3,NM,R,N,,,The days supply for the prescription.
+Rx Barcode Value,9,20,ST,R,N,,,This field is used by the VA pharmacy system to produce a barcode value that is recognized on the medical system. This barcode is used to enter the next refill. Barcode Data—Institution ID—Internal entry number from prescription file. (DoD – Letters RX then number “RX12345”.
+Drug Warning,10,35,ST,O,R,5,APP B,This field contains the record number of the corresponding drug warning from the Drug Warning table.
+Mail Flag,11,2,ST,O,N,,,This field is reserved for future use.
+Rx Expiration Date,12,26,TS,R,N,,,The date the prescription expires.
+PMIS Data,13,10,ST,O,N,,,This is the record number for the PMIS sheet that will print with the prescription. This field is included for future enhancements.

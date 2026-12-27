@@ -1,0 +1,11 @@
+Menu Option Name,Synonym,Description
+Associate Test to NDS MLTF,ATM,Enter a Specimen name that is associated to the test that you wish to associate to the MLTF.
+Walk Associate Test to MLTF,WAT,This option allows you to associate lab test/specimens to the MASTER LABORATORY TEST file.
+Managed Items Edit,MIE,"This option is used for updating the 66.4 managed items file. It contains the NTRT control items. For example, mail groups and test types. This file is initially populated at the patch load with certain defaults assigned."
+Print NDS Audits in File 60,PNA,Report. The Print NDS Audits in File 60 report option prints edits to file 60 items that relate to the NDS process.
+Print Specimens Without VUIDS,PSV,Report that displays an extract of tests/specimens to identify those items that do not have a MLTF VUID associated.
+Print Specimens with Inactive VUIDS,PTI,Report that displays an extract of tests/specimens that’s associated VUID is inactive.
+Lab to MLTF Extract,LME,Report. This option is a download extract that enables you to capture what prints on the screen. You can capture the same data as the lab server side MISSING MLTF export request.
+Purge NDS File 60 Audits,PRG,NTRT PURGE FILE 60 AUDITS. The purge is the trimming mechanism to control the growth of 60 file. The minimum is 220 days (retain 220 days of tracked edits).
+EDIT Inactive DT Multiple – ETIOLOGY File,LIME,This option allows you to modify the INACTIVE DATE field within file 61.2 for multiple entries in one session.
+EDIT Inactive DT Single – ETIOLOGY File,LISE,This option allows you to modify the INACTIVE DATE field within file 61.2 for a single entry in one session.

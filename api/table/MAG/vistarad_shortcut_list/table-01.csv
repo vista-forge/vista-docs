@@ -1,0 +1,11 @@
+Shortcut,Description
+ALT + P,Select Patient Exams tab
+ALT + U,Select Unread Exams tab
+ALT + C,Select Custom Exams tab
+ALT + E,Select Exam History tab
+ALT + R,Select Recent Exams tab
+ALT + A,Select All Active Exams tab
+ALT + T,Selects leftmost subtab under Patient Exams tab or Custom List tab
+← or →,"If any subtab is selected, the left or right arrow keys can be used to navigate through all the tabs."
+ALT + O,Select Open/Reserved Exams list
+ALT + L,Select Exams list in the current tab

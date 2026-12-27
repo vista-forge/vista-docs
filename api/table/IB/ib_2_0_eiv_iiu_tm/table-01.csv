@@ -1,0 +1,22 @@
+Sub-namespace,Description
+IBCNEAM,Auto Match routines
+IBCNEBF,eIV to create entry the Buffer File
+IBCNEDE,Data Extract routines and main driver for the eIV Nightly Process \[IBCNE IIV BATCH PROCESS\]
+IBCNEDST,HL7 Registration Message Statistics (reports statistics to FSC)
+IBCNEHL,Processing inbound or outbound HL7 messages
+IBCNEHLM,Registration message and associated acknowledgement
+IBCNEHLK,Registration message and associated acknowledgement
+IBCNEHLU,HL7 related utilities
+IBCNEK,"Purge eIV data from IIV files (#365, \#365.1, and \#365.18)"
+IBCNEML,Mailman notification to link Payers
+IBCNEMS,Mailman messages for eIV processing (location to store the body of messages to generate thus allowing reuse from multiple places and improve maintenance)
+IBCNEP,Payer related routines (related to PAYER file \#365.12)
+IBCNEQ,Request Electronic Inquiry (ad hoc QUERY requests)
+IBCNERP,Reports
+IBCNERTC,"Related to ‘Covered by Health Insurance?’ field (#2, .3192)"
+IBCNERTQ,Makes eIV real-time insurance verification.
+IBCNERTU,eIV real-time insurance verification utilities
+IBCNES,(excluding IBCNESI) Eligibility/Benefit display and summary from eIV responses and summary.
+IBCNESI,Potential Medicare worklist
+IBCNETST,eIV Gate-keeper test scenarios
+IBCNEUT,Utilities

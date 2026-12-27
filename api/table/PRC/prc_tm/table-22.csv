@@ -1,0 +1,283 @@
+Routine,Description
+PRCPAGP0,Autogenerate Primary Or Warehouse Order
+PRCPAGP1,Autogenerate Primary Or Warehouse Order
+PRCPAGP2,"Autogenerate Primary Or Warehouse Order (Build, Reports)"
+PRCPAGPR,Autogenerate Primary Or Warehouse Order (Rep Item List
+PRCPAGPV,Autogenerate Primary Or Warehouse Order (Select Vendor)
+PRCPAGRE,Autogenerate Print Error Report
+PRCPAGRG,Autogenerate Print Items With Groups Not Selected
+PRCPAGRI,Autogenerate Print Items Not On Order
+PRCPAGRO,Autogenerate Print Suggested Distribution Order
+PRCPAGRV,Autogenerate Print Items With Vendors Not Selected
+PRCPAGS0,Autogenerate Secondary Order
+PRCPAGS1,Autogenerate Secondary Order
+PRCPAGS2,"Autogenerate Secondary Order (Build, Reports)"
+PRCPAGSS,Autogenerate Scheduled Secondary Order Builder
+PRCPAGU1,Autogenerate Utilities
+PRCPAGU2,Autogenerate Find Quantity
+PRCPAODI,Enter/edit On-Demand users for Primary/Secondary inventory points
+PRCPAQOH,Let Staff Replace Inventory Quantities
+PRCPAUTH,Receive Purchase Order (List Manager)
+PRCPAWA0,Adjust Warehouse Inventory Point
+PRCPAWAP,Adjustment Approval
+PRCPAWC0,Adjustment Code Sheets Create And Trans
+PRCPAWI0,Adjust Inventory Level – Issue Adjustment
+PRCPAWI1,Adjust Inventory Level – Issue Adjustment Cont
+PRCPAWN0,Adjust Inventory Level To or From Non-Issuable
+PRCPAWO0,Adjust Inventory Level – Other Adjustment
+PRCPAWR0,Print Register Approval Form
+PRCPAWR1,Print Register Approval Form (End Of Report)
+PRCPAWS0,Adjust Inventory Level – Supply Only Adjustment
+PRCPAWU0,Adjustment Utilities
+PRCPBAL1,Process Barcode Data
+PRCPBAL2,Autogenerate Orders For Secondaries Uploaded
+PRCPBAL3,"Release, Print The Pick Ticket For Barcode Orders"
+PRCPBALB,Process Barcode Data (Build Array)
+PRCPBALM,Process Barcode Data
+PRCPCASC,Assemble Case Cart
+PRCPCASK,Assemble Instrument Kit
+PRCPCASR,Assemble CC Or IK (Print List Of Items)
+PRCPCDIC,Disassemble Case Cart
+PRCPCDIK,Disassemble Instrument Kit
+PRCPCDIR,Disassemble CC Or IK (Print Items)
+PRCPCED0,Enter Edit Case Cart Or Instrument Kit
+PRCPCRDC,Case Cart Definition
+PRCPCRDK,Instrument Kit Definition
+PRCPCRLO,Specific Item Or IK Locator Report
+PRCPCROC,Operation Code Case Cart Link Report
+PRCPCRPL,CC And IK Preparation List
+PRCPCRU1,CC & IK Report Utilities: Select
+PRCPCSO1,Surgery Order Supplies
+PRCPCSOR,Surgery Order Supplies
+PRCPCSOU,Surgery Order Supplies Utilities
+PRCPCSP,Convert Secondary To Primary
+PRCPCSP1,Convert Secondary To Primary
+PRCPCSPX,Undo Secondary To Primary Conversion
+PRCPCUDI,FileMan Input Transforms For Case Carts
+PRCPCUT1,Case Cart & Instrument Kit Utilities
+PRCPDAP1,Drug Accountability/Prime Vendor (Process Data)
+PRCPDAP2,Drug Accountability/Prime Vendor (Check Items)
+PRCPDAP3,Drug Accountability/Prime Vendor (Print Items)
+PRCPDAPB,Drug Accountability/Prime Vendor (Build RILs)
+PRCPDAPE,Drug Accountability/Prime Vendor (Errors)
+PRCPDAPI,Drug Accountability/Prime Vendor (Check Item)
+PRCPDAPV,Drug Accountability/Prime Vendor
+PRCPE441,Enter Edit Master Item File
+PRCPECPP,Copy Items From Primary To Secondary
+PRCPECPS,Copy Items From Secondary To Secondary
+PRCPEGRP,Group Categories
+PRCPEIL0,Edit Inventory Items (Build Arrays)
+PRCPEIL1,Edit Inventory Item (List Manager) Calls
+PRCPEILM,Edit Inventory Items (List Manager)
+PRCPEIPS,Procurement Sources Edit
+PRCPEIPU,Procurement Source Update Utilities
+PRCPEIQT,"Edit Quantities, Dueins, Costs"
+PRCPEITD,"Enter, Edit Items For Distribution Point"
+PRCPEITE,Enter/Edit Inventory Items
+PRCPEITF,Enter/Edit Inventory Items
+PRCPEITG,Enter/Edit On-Demand flag for Primary/Secondary inventory items
+PRCPEIUI,Units Per Issue
+PRCPENE1,Enter/Edit Inv Parameters (List Manager)
+PRCPENE2,Enter/Edit Inv Parameters (List Manager)
+PRCPENEU,Add And Delete Users From Inventory Points
+PRCPENL1,Edit Inventory Parameters (List Manager)
+PRCPENLM,Edit Inventory Parameters (List Manager
+PRCPENU1,Utility For Distribution Point Edit
+PRCPESTO,Storage Locations
+PRCPHL1,Update GIP files from data in 447.1 transaction
+PRCPHL70,Process Queued Incoming Orders
+PRCPHLFM,Build HL7 messages for item maintenance
+PRCPHLM0,Notify Users Of HL7 Transaction Problems
+PRCPHLP,Process HL7 TXN On Refills and Order Posting
+PRCPHLPO,Refill and Post Order From 447.1 Entry
+PRCPHLQ,Process HL7 QOH Transactions From Supply Station
+PRCPHLQU,Build/receive HL7 messages for QOH queries
+PRCPHLSO,Build HL7 messages for distribution order
+PRCPHLU,Process HL7 TXN on Item Utilization at the Supply Station
+PRCPHLUT,Process activity information from file 447.1
+PRCPRDIS,supply station quantity discrepancy report
+PRCPRISS,inventory sales (secondary)
+PRCPSSQA,Enter/edit privileged secondary IP users
+PRCPSSQT,Request GIP QOH be overwritten by supply station values
+PRCPLO,CLRS Days of Stock on Hand Report Extractor
+PRCPLO1,CLRS GIP Reporting Utility
+PRCPLO2,CLRS Stock Status Report Extractor
+PRCPLO2A,CLRS Stock Status Report Format and Output Utility
+PRCPLO3,CLRS GIP Report Tasker
+PRCPLO4,CLRS System Parameter Edit
+PRCPOPD,Delete Distribution Order
+PRCPOPEC,"Distribution Order Error Report For CC, IK Items"
+PRCPOPEE,Edit Distribution Order Items
+PRCPOPER,Distribution Order Error Report
+PRCPOPL,Distribution Order Processing List Manager
+PRCPOPP,Post Distribution Order
+PRCPOPP1,Case Cart/Instrument Kit Post Utilities
+PRCPOPP2,Case Cart/Instrument Kit Post Items
+PRCPOPP3,Case Cart/Instrument Kit Post (Cont)
+PRCPOPPC,Post Items In A Case Cart Or Instrument Kit
+PRCPOPPP,Move Item From Primary To Secondary To Patient
+PRCPOPR,Release Distribution Order
+PRCPOPT,Picking Ticket For Distribution Order
+PRCPOPT1,Picking Ticket For Distribution Order
+PRCPOPU,Distribution Order Utilities
+PRCPOPUS,Utility: Distribution Order Selection
+PRCPPOL0,Receive Purchase Order (List Manager)
+PRCPPOL1,Receive Purchase Order (List Manager)
+PRCPPOLB,Receive Purchase Order (Build Array)
+PRCPPOLM,Receive Purchase Order (List Manager)
+PRCPPOU1,Receive Purchase Order (Utilities)
+PRCPRADJ,"Adjustment Voucher Recap (Option, Warehouse)"
+PRCPRADP,"Adjustment Voucher Recap (Primary, Secondary)"
+PRCPRAIP,"Abbreviated Item Report (Primary, Second)"
+PRCPRAIR,"Abbreviated Item Report (Option, Warehouse)"
+PRCPRAL1,Automatic Level Setter (Print Report)
+PRCPRALS,Automatic Level Setter
+PRCPRAVL,"Availability List Report (Option, Warehouse)"
+PRCPRAVP,Availability List Report (Primary)
+PRCPRCAT,Order Form
+PRCPRCFP,"Conversion Factor Report (Primary, Secondary)"
+PRCPRCFR,"Conversion Factor Report (Option, Warehouse)"
+PRCPRCOM,Comprehensive Item List
+PRCPRCOS,Unit Costing Report (Warehouse)
+PRCPRCTA,"Cost Trend Analysis (Option, Warehouse)"
+PRCPRCTP,Cost Trend Analysis (Primary)
+PRCPRDC0,Dietetics Cost Report (Continued)
+PRCPRDCR,Dietetics Cost Report
+PRCPRDI0,Update/Print Due-Ins From 410 And 442
+PRCPRDI1,"Update/Print Due-Ins From 410,442 (Build TMP)"
+PRCPRDI2,Print Calculated Due-Ins
+PRCPRDIN,Due In Report
+PRCPRDO1,Distribution Due in And Due out Reports
+PRCPRDOR,Distribution Due in And Due out Reports
+PRCPREME,Emergency Stock Report
+PRCPRGRA,Graph Using List Manager
+PRCPRGRU,Get Graph In Variable
+PRCPRIB0,Issue Book Request Form(Called From IFCAP Only)
+PRCPRIB1,Issue Book Request Form (Print ^TMP)
+PRCPRIIP,"Inactive Items Report (Primary, Second)"
+PRCPRIIR,"Inactive Item Report (Option, Warehouse)"
+PRCPRINQ,Inquire To Inventory Files
+PRCPRINV,Inventory Control Parameters Report
+PRCPRISP,Inventory Sales (Primary)
+PRCPRISR,"Inventory Sales (Option, Warehouse)"
+PRCPRISW,Inventory Sales (Print Warehouse)
+PRCPRIT0,Display Item
+PRCPRIT1,Display Item (Print)
+PRCPRKWZ,Items Flagged ‘Kill When Zero’ Report
+PRCPRLAS,Last Procurement Source For Item Report
+PRCPRLDO,List Distribution Orders
+PRCPRNON,Nonissuable Item Report
+PRCPRODA,"On-Demand Audit Activity Report (Primary, Secondary)"
+PRCPRODM,On-Demand Conflicts Report (Primary)
+PRCPRODS,On-Demand Conflicts Report (Secondary)
+PRCPRPC1,Patient Distribution Costs (Sort)
+PRCPRPC2,Patient Distribution Costs (Print Report)
+PRCPRPC3,Patient Distribution Costs (Print Report Totals)
+PRCPRPCR,Patient Distribution Costs
+PRCPRPDH,Distribution Cost Report (To Or From Primary)
+PRCPRPH1,Physical Count Form For Prim And Sec (Cont)
+PRCPRPHP,Physical Count Form For Prim And Sec
+PRCPRPHW,Physical Count Form
+PRCPRPIQ,Print Picking Ticket End Of Report
+PRCPRPIR,Print Picking Ticket From TMP Global
+PRCPRPIT,Reprint Picking Ticket From TR
+PRCPRPK1,Packaging Discrepancy Report (Find Errors)
+PRCPRPK2,Packaging Discrepancy Report (Print Errors)
+PRCPRPKG,Packaging Discrepancy Report
+PRCPRPOS,Posted Stock Report
+PRCPRQDP,Quantity Distribution Report (Primary)
+PRCPRQDR,"Quantity Distribution Report (Option, Warehouse)"
+PRCPRSO1,Days Of Stock On Hand Report (Print)
+PRCPRSOH,Days Of Stock On Hand Report
+PRCPRSS0,Stock Status Report Print
+PRCPRSS1,Stock Status Report
+PRCPRSSP,Stock Status Report
+PRCPSSQA,Let Staff Replace Inventory Quantities
+PRCPRSSR,"Stock Status Report (Option, Warehouse)"
+PRCPRSTK,Where Is An Item Stocked
+PRCPRSUB,Substitute Listing For Warehouse
+PRCPRTR1,Transaction Register Report (Print)
+PRCPRTRA,Transaction Register Report
+PRCPRUS1,"Usage Increase, Decrease Usage Report"
+PRCPRUS2,"Usage Increase, Decrease Usage Report"
+PRCPRUSE,Usage Demand Item Report
+PRCPRUSP,Usage Demand Item Report (Print Report)
+PRCPRVS0,Voucher Summary (Continued)
+PRCPRVSR,"Voucher Summary (Option, Warehouse)"
+PRCPSFIU,FMS Utility (Lookup FCP Data)
+PRCPSFIV,Create FMS Iv Issues Code Sheet
+PRCPSFR0,FMS Regenerate And Retransmit Document
+PRCPSFSV,Create FMS SV Adjustment Code Sheet
+PRCPSFU0,FMS Code Sheet Utilities (Find Iv Line)
+PRCPSLOI,"Create And Transmit 663,669 Code Sheets"
+PRCPSLOR,Receiving Code Sheets To Log
+PRCPSMA0,Isms Adjustment Transaction
+PRCPSMB0,Isms Transaction: Balance Update
+PRCPSMB1,Isms Transaction: Balance Update (Create Cs)
+PRCPSMCL,Create And Transmit Log Code Sheet From TMP
+PRCPSMCS,Create And Transmit Isms Code Sheet From TMP
+PRCPSMGO,"Create, Batch, Transmit Code Sheet"
+PRCPSMPI,Issue Code Sheets To Isms
+PRCPSMPR,Receiving Code Sheets To Isms
+PRCPSMS0,"Isms Trans, Build Segments: Control, Line Count"
+PRCPSMSD,Delete Inventory Item
+PRCPSMSI,Isms Issue Transaction
+PRCPSMSP,Isms Purchase Order Transaction
+PRCPSMST,Transfer Order Isms Code Sheet
+PRCPU441,Master Item File Utilities
+PRCPUBAL,Update Beginning Item Balances
+PRCPUCC,Update Distribution History File 446 (Cost Center)
+PRCPUDPT,Distribution Point Selection
+PRCPUDUE,"Due in, Due out Utilities"
+PRCPUEMS,Nightly Task To Set Emergency Stock Level
+PRCPUFCP,Select Fund Control Point Utility
+PRCPUINV,Inventory Point Selection
+PRCPUITM,Select Items Utility
+PRCPULAB,Print Barcode Labels
+PRCPULOC,Lock File Management Utilities
+PRCPUMAN,Lookup For Mandatory Source Field .4 File 445
+PRCPUPAT,Move Item From Primary To Secondary To Patient
+PRCPUREP,Printing Report Utilities
+PRCPURS0,"Ask Sort, Select Account, Select NSN, Select Item"
+PRCPURS1,Select Group Category List
+PRCPURS2,Select Dates
+PRCPURS3,Select Distribution Points
+PRCPURS4,Select Item List
+PRCPUSA,Utility Program For Updating Inventory Point
+PRCPUSAG,Usage And Receipts History
+PRCPUSEL,Utilities: Setup Inventory Variables
+PRCPUTIL,GIP Utilities
+PRCPUTRA,Outstanding Transaction And Due-in Update
+PRCPUTRS,Transaction History File Selection
+PRCPUTRX,Transaction History File 445.2 Sets
+PRCPUUIP,Utility Update Item Prim To Secondary
+PRCPUUIW,Utility Update Item Warehouse To Prim
+PRCPUVEN,"Add, Update, Delete Procurement Sources"
+PRCPUX1,Extrinsic Functions
+PRCPUX2,Extrinsic Functions
+PRCPUXRE,Xref For File 445.2 And 445.3
+PRCPUYN,"Yes, No Reader"
+PRCPWDOR,Print Outstanding (Due-Outs) Items
+PRCPWDOU,Update Due-Outs @ Warehouse
+PRCPWI,Increment/Decrement Due-Ins/Due-Outs For A 2237
+PRCPWIU,Update Due in (Difference Between PO And 2237
+PRCPWPL0,Warehouse Post Issue Book (Options)
+PRCPWPL1,Warehouse Post Issue Book (Substitute)
+PRCPWPL2,Warehouse Post Issue Book (Cancel)
+PRCPWPL3,Warehouse Post Issue Book (Post)
+PRCPWPL4,Warehouse Post Issue Book (Post Cont)
+PRCPWPL5,Warehouse Post Issue Book (Post End)
+PRCPWPLB,Warehouse Post Issue Book (Build Array)
+PRCPWPLM,Warehouse Post Issue Book (List Manager)
+PRCPWPP0,Primary Receive Issue Book (Options)
+PRCPWPP3,Primary Receive Issue Book (Receive)
+PRCPWPPB,Primary Receive Issue Book (Build Array)
+PRCPWPPL,Primary Receive Issue Book (List Manager)
+PRCPWPU1,Get Number Series For Issue Books
+PRCPXALL,Purge All Automatically By TaskManager
+PRCPXDIS,Purge Distribution Usage History
+PRCPXODI,Purge On-Demand Audit Activity
+PRCPXREC,Purge Receipts
+PRCPXTRA,Purge Transaction Register
+PRCPXTRM,"User Termination, Add, Build Array, Utilities"
+PRCPXUSE,Purge Usage/Distribution Totals Back 13 Months

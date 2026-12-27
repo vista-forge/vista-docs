@@ -1,0 +1,10 @@
+Routine Name,Description
+SCMCMHTC,"Input Attribute Name: DFN Definition: Patient Identification Number Output Attribute Name: MHTC Definition: Pass the MHTC for a patient to CPRS for display, including IEN and PCMM Team, Position and Role."
+SCMCMH,Input Attribute Name: DFN and TEAM IEN Definition: Patient Identification Number and Team IEN from file (404.57) Output Attribute Name and Definition: True or False (0 or 1) is returned.
+SCRPU4,"Input Attribute Name: DFN Definition: Patient Identification Number Modified Logic: Adds call to display MHTC, primary care team, primary care provider and team phone for patient DFN on date ADATE in CPRS."
+SCMCMHE,Related Options: SCMC MH PCMM ENCOUNTER RPT Current Logic: This report will allow for the identification of patients who need a MH assignment. This will be done using DSS Identifiers to determine if a patient has been seen in a MH clinic.
+SCMCMHPP,Related Option: SCMC MH PCMM CLINICIAN PAT RPT Current Logic: This report identifies the size and constituents of a Mental Health Clinician within PCMM.
+SCMCMHP2,Related Option: SCMC MH PCMM CLINICIAN PAT RPT Current Logic: This report identifies the size and constituents of a Mental Health Clinician within PCMM.
+SCMCMHHP,Related Option: SCMC MH PCMM HIST PAT RPT Current Logic: This report is a history of Mental Health patient assignments within PCMM.
+SCMCMHHT,Related Option: SCMC MH PCMM HIST TEAM SUMMARY Current Logic: This report will display Mental Health PCMM Team Assignment history. The report is a summary of the assignment history.
+SCMCMHU1,Related Option: SCMC MH PCMM CLINICIAN PAT RPT Current Logic: This report identifies the size and constituents of a Mental Health Clinician within PCMM.

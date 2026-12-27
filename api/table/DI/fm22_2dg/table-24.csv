@@ -1,0 +1,39 @@
+Error,Description
+110,The record is currently locked.
+111,The File Header Node is currently locked.
+120,Error occurred during execution of a FileMan hook.
+202,An input parameter is missing or not valid.
+205,The File and IENS represent different subfile levels.
+301,The passed flags are unknown or inconsistent.
+302,Entry already exists.
+304,The IENS lacks a final comma.
+307,The IENS has an empty comma-piece.
+308,The IENS is syntactically incorrect.
+310,The IENS conflicts with the rest of the FDA.
+311,The new record lacks some required identifiers.
+330,The value is not valid.
+351,FDA Node has a bad IENS.
+352,The new record lacks a .01 field.
+401,The file does not exist.
+402,The global root is missing or not valid.
+403,The file lacks a header node.
+405,Entries in file cannot be edited.
+406,The file has no .01 field definition.
+407,A word-processing field is not a file.
+408,The file lacks a name.
+501,The file does not contain that field.
+502,The field has a corrupted definition.
+510,The data type cannot be determined.
+520,That kind of field cannot be processed by this utility.
+601,The entry does not exist.
+602,The entry is not available for editing.
+603,The entry lacks a required field.
+630,The field value is not valid.
+701,The value is not valid for that field.
+703,The value cannot be found in the file.
+712,The value in that field cannot be deleted.
+730,The value is not valid according to the DD definition.
+740,New values are invalid because they would create a duplicate key.
+742,Deletion was attempted on a key field.
+744,A key field was not assigned a value.
+746,"The K flag was used, but no primary key fields were provided in the FDA for Finding and **LAYGO** Finding nodes."

@@ -1,0 +1,10 @@
+**Finalize/Print TRW**,col_2,col_3,col_4
+The user cannot invalidate or change a finalized TRW. Contact the Service Desk if a TRW needs to be updated after finalization. Defect 212150,,,
+Transfusion reaction reports are not available to clinicians through CPRS: they must be printed and filed with patient charts.,,,
+"VBECS displays these default values for transfusion reactions converted from VistA to VBECS. They do not reflect actual interpretations or results: (DR 2,724)",,,
+,**Converted Transfusion Reaction**,**Default**,
+,"Pre-Transfusion Specimen Checks, Hemolysis Checks OK?",Yes,
+,"Post-Transfusion Specimen Checks, Hemolysis Checks OK?",Yes,
+,Symptoms,No symptoms identified.,
+,Implicated units,No units implicated in reaction.,
+,Serologic tests,No serologic tests performed.,

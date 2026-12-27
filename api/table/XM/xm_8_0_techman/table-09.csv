@@ -1,0 +1,22 @@
+**File \#**,**File Name**,**DD**,**RD**,**WR**,**DEL**,**LAYGO**,**AUDIT**
+3.4,COMMUNICATIONS PROTOCOL,**\#**,**@**,**\#**,**\#**,**\#**,**\#**
+3.51,SPOOL DOCUMENT,**@**,**@**,**@**,**@**,**@**,**@**
+3.519,SPOOL DATA,,,,,,
+3.6,BULLETIN,**\#**,,**\#**,**\#**,,**\#**
+3.7,MAILBOX,**\#**,,**\#**,**\#**,**\#**,**\#**
+3.73,MESSAGES TO BE NEW AT A LATER DATE,**@**,**\#**,**\#**,**\#**,**\#**,**@**
+3.8,MAIL GROUP,**\#**,,**\#**,**\#**,,**\#**
+3.816,DISTRIBUTION LIST,,,,,,
+3.9,MESSAGE,**^**,**^**,**^**,**^**,**\#**,**^**
+4.2,DOMAIN,**\#**,**\#**,**\#**,**\#**,**\#**,**\#**
+4.281,INTER-UCI TRANSFER,,,,,,
+4.2995,MAILMAN OUTSTANDING FTP TRANSACTIONS,,,,,,
+4.2996,INTERNET SUFFIX,,,,,,
+4.2997,REMOTE USER DIRECTORY,,,,,,
+4.2998,MESSAGE DELIVERY STATS,,,,,,
+4.2999,MESSAGE STATISTICS,,,,,,
+4.3,MAILMAN SITE PARAMETERS,**@**,**\#**,**\#**,**\#**,**\#**,**@**
+4.4,MAILMAN TIME ZONE,,,,,,
+4.5,NETWORK TRANSACTION,,,,,,
+4.501,NETWORK SENDERS REJECTED,,,,,,
+4.6,TRANSMISSION SCRIPT,,,,,,

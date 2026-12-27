@@ -1,0 +1,10 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+8,"The following is displayed: Jan 04, 2001 13:04 DALLAS CIOFO TS Pg: 2 BLOOD BANK SHIPPING INVOICE#: AA To: DoD",Select <CR> until you return to the Blood Bank menu.,,
+,inspected when packed for shipment and found to be satisfactory in color and appearance.,,,
+,Signature Date/time packed,,,
+,Temperature upon receipt: degrees C,,,
+,Container and contents: Satisfactory Unsatisfactory,,,
+,Received date/time: Signature:,,,
+,DN Disposition -not transfused DR Disposition -relocation LR Log-in regular (invoices) LT Enter blood inventory typing charges PD Pediatric unit preparation SH Shipping invoices for blood components TR Transfer unit to new division UC Unit ABO/Rh confirmation UP Unit phenotyping UR Units release to stock (cancel) by patient UW Inventory ABO/Rh testing worksheet,,,
+,Select Inventory Option: <CR>,,,
+,note: Division and text are site specific.,,,

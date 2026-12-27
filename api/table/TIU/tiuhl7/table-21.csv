@@ -1,0 +1,17 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+ID,1,ST,30,RE,,0,1,,,,1900,"VISIT file \#9000010, field .001 IEN"
+HL7 Definition:,,,,,,,,,,,,
+"Contains the DFN/IEN to VISIT file \#9000010, which will be stored in TIU DOCUMENT file \#8925, field .03 VISIT.",,,,,,,,,,,,
+Check digit,2,ST,0,NS,,0,0,,,,,
+code identifying the check digit scheme employed,3,ID,3,NS,,0,0,0061,,,,
+assigning authority,4,HD,3,NS,,0,0,,,,,
+identifier type code (ID),5,ID,3,NS,,0,0,0203,,,,
+assigning facility,6,HD,3,NS,,0,0,,,,,
+effective date (DT),7,DT,3,NS,,0,0,,,,,
+expiration date,8,DT,3,NS,,0,0,,,,,
+Financial Class,20,FC,50,NS,False,0,0,0064,,,,3.4.3.20
+Charge Price Indicator,21,IS,2,NS,False,0,0,0032,,,,3.4.3.21
+Courtesy Code,22,IS,2,NS,False,0,0,0045,,,,3.4.3.22
+Credit Rating,23,IS,2,NS,False,0,0,0046,,,,3.4.3.23
+Contract Code,24,IS,2,NS,False,0,0,0044,,,,3.4.3.24

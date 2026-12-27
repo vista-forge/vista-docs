@@ -1,0 +1,81 @@
+OPTION,MENU TEXT
+PSA ACTIVE DRUGS/ITEM FILE,"Active, Unlinked Drugs in the ITEM MASTER file"
+PSA BALANCE ADJUSTMENTS,Balance Adjustments Locked by the PSAMGR key
+PSA BALANCE ADJUSTMENTS REPORT,Balance Adjustments History
+PSA BALANCE INITIALIZE,Balance Initialization
+PSA COMPARISON REPORT,DRUG file/ITEM MASTER file Comparison Report
+PSA CONNECTION MENU,Connection Menu (DRUG file/ITEM MASTER file)
+PSA CP TRANSACTION REVIEW,Control Point Transaction Review
+PSA CREDIT RESOLUTION,Credit Resolution Locked by the PSAMGR key
+PSA DELETE INVOICES,Delete Un-processed Invoices
+PSA DISPENSING MENU,Dispensing Menu
+PSA DISPLAY CONNECTED DRUG,Display Connected Drug and Procurement History
+PSA DISPLAY LOCATION,Drug Balances by Location
+PSA DRUG ACCOUNTABILITY MENU,Drug Accountability Menu
+PSA DRUG DISPLAY,Drug Transaction History
+PSA DRUG ENTER/EDIT,Enter/Edit a Drug
+PSA DRUG HISTORY,Drug Receipt History Review
+PSA DRUG INQUIRE,Inquire/Compare DRUG file/ITEM MASTER file
+PSA DRUGS NOT IN INVENTORY,Drugs Not Found in Linked Inventory
+PSA EDIT VERIFIED INVOICE,Edit Verified Invoices
+PSA FSN AUTO LOOP,Automated DRUG/ITEM MASTER file Link by FSN
+PSA FSN CONTROL LOOP,Controlled Connection by FSN Match
+PSA FSN MENU,FSN Menu
+PSA FSN REPORT,Report Potential FSN Matches
+PSA GIP COMPARE,Physical Inventory Balance Review
+PSA GIP CONT BAL UPDATE,Update Prices
+PSA GIP DISCREPANCIES,Compare Prices (DA/GIP)
+PSA GIP INTERFACE MENU,GIP Interface Menu
+PSA GIP LINK REPORT,Report of Inventory Items' Link to DRUG file
+PSA GIP LOCATION MENU,Pharmacy Location Maintenance Menu
+PSA GIP MAINTENANCE RPT MENU,Maintenance Reports Menu
+PSA GIP MENU,Inventory Interface
+PSA GIP POPULATE,Populate Pharmacy Location with Inventory Items
+PSA GIP REPORT,Loadable Inventory Items Report
+PSA GUI UPLOAD,UPLOAD UTILITY
+PSA INVOICE COST SUMMARY,Invoice Cost Summary
+PSA INVOICE REVIEW,Invoice Review
+PSA IV ALL DRUGS,IV Dispensing (All Drugs)
+PSA IV ALL LOCATIONS,All Location Dispense/Purge
+PSA IV SINGLE,IV Dispensing (Single Drug)
+PSA LOCATION EDIT,Set Up/Edit a Pharmacy Location
+PSA MONTHLY SUMMARY,Monthly Summary
+PSA MSG RECIPIENTS,Setup Mail Message Recipients
+PSA NDC AUTO LOOP,Automated DRUG/ITEM MASTER file Link by NDC
+PSA NDC CONTROL LOOP,Controlled Connection by NDC Match
+PSA NDC DUPLICATE REPORT,NDC Duplicates Report (ITEM MASTER file)
+PSA NDC MENU,NDC Menu
+PSA NDC REPORT,Report Potential NDC Matches
+PSA OP ALL DRUGS,Outpatient Dispensing (All Drugs)
+PSA OP SINGLE,Outpatient Dispensing (Single Drug)
+PSA ORDERS ALERT,Prime Vendor Processing/Verifying Alerts at Signon
+PSA ORDERS MENU,Orders Menu Locked by the PSA ORDERS key
+PSA OUTDATED MEDICATIONS,Outdated Medications
+PSA OUTSTANDING CREDITS,Outstanding Credits
+PSA POSTED DRUG REPORT,Posted Drug Procurement History
+PSA PRIME VENDOR INTERFACE,Prime Vendor Interface Menu
+PSA PRINT ORDERS,Print Orders Locked by the PSA ORDERS key
+PSA PROCESS PRIME VENDOR DATA,Process Uploaded Prime Vendor Invoice Data Locked by the PSA ORDERS key
+PSA PROCESSOR AND VERIFIER,Processor and Verifier Locked by the PSA ORDERS key
+PSA PURCHASE ORDER REVIEW,Purchase Order Review
+PSA PV DRUG ENTER/EDIT,Enter/Edit a Drug
+PSA PV LOCATION MENU,Pharmacy Location Maintenance Menu
+PSA PV MAINTENANCE RPT MENU,Maintenance Reports Menu
+PSA RECEIPT MENU,Receiving Menu
+PSA RECEIPTS MENU,Receipts Menu
+PSA RECEIVING,Receiving Directly into Drug Accountability
+PSA RET DRG BAT COMPLETE LIST,Batch Complete List
+PSA RET DRG BATCH WORKLIST,Batch Work List
+PSA RET DRG MENU,Return Drug Credit Menu
+PSA RET DRG REPORT,Return Drug Credit Report
+PSA RET DRG VIEW/UPDATE BATCH,View/Update Batch
+PSA SINGLE DRUG MATCH,Single Drug Match
+PSA STOCK & REORDER LEVEL RPT,Stock and Reorder Level
+PSA STOCK AND REORDER LEVELS,Enter/Edit Stock and Reorder Levels
+PSA TRANSFER DRUGS,Transfer Drugs Between Pharmacies Locked by the PSAMGR key
+PSA TRANSFER SIGNATURE SHEET,Transfer Signature Sheet
+PSA UNLINKED LOOP,Connect Unlinked DRUG/ITEM MASTER file Entries
+PSA UNLINKED REPORT,Report of Unlinked DRUG/ITEM MASTER file Entries
+PSA UNPOST PROCUREMENT HISTORY,Unposted Procurement History
+PSA UPLOAD PRIME VENDOR DATA,Upload and Process Prime Vendor Invoice Data Locked by the PSA ORDERS key
+PSA VERIFY INVOICES,Verify Invoices Locked by the PSA ORDERS key

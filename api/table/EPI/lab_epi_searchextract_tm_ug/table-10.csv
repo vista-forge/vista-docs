@@ -1,0 +1,12 @@
+ERROR NUMBER,FIELD NAME,EDIT DESCRIPTION,ERROR MESSAGE
+500 Series DG1 Segment,,,
+500,Diagnosis Code,Required. Must be a valid code.,Invalid Diagnosis Code.
+600 Series OBX Segment,,,
+600,Observation Nat Lab Num.,"If not blank, must be a valid code.",Invalid Observation Nat Lab Num. (Also see W09)
+605,Final Result Date,Must be blank or a valid date. Must be numeric date. Must be a less than or equal to the processing date.,Final Result. Date is invalid or after the date of transmission.
+W00 Series Warnings,,,
+W03,Patient Date of Birth,Must not be all spaces.,Patient Date of Birth is all spaces. (Also see 205)
+W04,Patient Date of Birth,Year must not be all zeros.,Patient Date of Birth Year is all zeros. (see also 205)
+W05,Patient Date of Birth,Must be a valid date.,Patient Date of Birth is not in a valid date format. (Also see 205)
+W07,Specimen Source Code,Blanks in code.,Specimen Source code is blank. (see also 310)
+W09,Observation Nat Lab Num.,Blanks in code.,Observation Nat Lab Num is blank. (Also see 600)

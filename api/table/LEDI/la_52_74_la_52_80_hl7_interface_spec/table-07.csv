@@ -1,0 +1,10 @@
+Subscript,Subfile,Field,Comments
+CH,63.04,Date Report Completed (#.03),
+CY,63.09,Report Release Date/Time (#.11),
+EM,63.02,Report Release Date/Time (#.11),
+MI - Bacteriology,63.05,Date Report Completed (#.03) or Bact Rpt Date Approved (#11),"If both the ‘Date Report Completed’ field and the ‘xxx Rpt Date Approved’ field are populated, the latter field will be used."
+MI - Virology,63.05,Date Report Completed (#.03) or Virology Rpt Date (#33),
+MI - Mycology,63.05,Date Report Completed (#.03) or Mycology Rpt Date Approved (#18),
+MI - Parasitology,63.05,Date Report Completed (#.03) or Parasite Rpt Date Approved (#14),
+MI - Mycobacteriology,63.05,Date Report Completed (#.03) or Tb Rpt Date Approved (#22),
+SP,63.08,Report Release Date/Time (#.11),

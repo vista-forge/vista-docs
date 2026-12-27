@@ -1,0 +1,10 @@
+Name,Seq,DT,Len,Opt,Rep,Min,Max,Tbl,Predicate,Fixed Val,Ex Val,Reference
+Event Type Code,1,ID,3,RE,False,0,1,0003,,,,3.4.1.1
+HL7 Definition:,,,,,,,,,,,,
+TIU will not use this field. This field has been retained for backward compatibility only. Use the second component (trigger event) of MSH-9 - Message Type to transmit event type code information.,,,,,,,,,,,,
+Recorded Date/Time,2,TS,26,NS,False,0,0,,,,,3.4.1.2
+Date/Time Planned Event,3,TS,26,NS,False,0,0,,,,,3.4.1.3
+Event Reason Code,4,IS,0,NS,False,0,0,0062,,,,3.4.1.4
+Operator ID,5,XCN,250,NS,False,0,0,0188,,,,3.4.1.5
+Event Occurred,6,TS,26,NS,False,0,0,,,,,3.4.1.6
+Event Facility,7,HD,180,NS,False,0,0,,,,,3.4.1.7

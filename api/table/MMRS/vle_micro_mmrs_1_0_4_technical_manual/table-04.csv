@@ -1,0 +1,10 @@
+**Step \#**,**Description**,**Responsible**,****
+**1**,"Install patch LR\*5.2\*463 and perform post-installations as outlined in the Deployment, Installation, Back-out, and Rollback Guide.",IRM,
+**2**,Install patch MMRS \*1.0\*4,IRM,
+**3**,Assign users the appropriate menus and keys.,IRM,
+**4**,"Using option MDRO Tools Parameter Setup (Main), add the division(s) that the facility will require. For integrated or co-located sites more than one division will most likely need to be added. After the division is added, answer the prompts based on the business rules in place for that division.",MPC/IRM,
+**5**,"Using option MDRO Tools Lab Parameter Setup, add the appropriate lab parameters for the different MDROs.",MPC/LIM,
+**6**,"Using option MDRO Tools Ward Mapping Setup, setup the ward mappings. (Remember to separate out OBS units from the geographical units and to create all OBS units as separate units).",MPC,
+**7**,"Using option MDRO Historical Days Edit, enter the time frame to search for the last positive MDRO result?",MPC,
+**8**,Using option Isolation Orders Add/Edit add the orders that are used for isolation purposes. (Only needed if the site uses Isolation Orders).,MPC,
+**9**,Setup the tasked options: Print Isolation Report (Tasked)and Print Nares Screen Compliance List (Tasked) to the appropriate printers (optional).,IRM/MPC,

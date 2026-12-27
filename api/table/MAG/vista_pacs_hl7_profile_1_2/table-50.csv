@@ -1,0 +1,27 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+13,250,XTN,RE,[0..1],,00116,Phone Number - Home
+14,250,XTN,RE,[0..1],,00117,Phone Number - Business
+15,250,CE,X,[0..0],0296,00118,Primary Language
+16,250,CE,X,[0..0],0002,00119,Marital Status
+17,250,CE,X,[0..0],0006,00120,Religion
+18,250,CX,X,[0..0],,00121,Patient Account Number
+19,16,ST,R,[1..1],,00122,SSN Number - Patient
+20,25,DLN,X,[0..0],,00123,Driver's License Number - Patient
+21,250,CX,X,[0..0],,00124,Mother's Identifier
+22,250,CE,RE,[0..1],0189,00125,Ethnic Group
+23,250,ST,X,[0..0],,00126,Birth Place
+24,1,ID,X,[0..0],0136,00127,Multiple Birth Indicator
+25,2,NM,X,[0..0],,00128,Birth Order
+26,250,CE,X,[0..0],0171,00129,Citizenship
+27,250,CE,X,[0..0],0172,00130,Veterans Military Status
+28,250,CE,X,[0..0],0212,00739,Nationality
+29,26,TS,X,[0..0],,00740,Patient Death Date and Time
+30,1,ID,X,[0..0],0136,00741,Patient Death Indicator
+31,1,ID,X,[0..0],0136,01535,Identity Unknown Indicator
+32,20,IS,X,[0..0],0445,01536,Identity Reliability Code
+33,26,TS,X,[0..0],,01537,Last Update Date/Time
+34,40,HD,X,[0..0],,01538,Last Update Facility
+35,250,CE,X,[0..0],0446,01539,Species Code
+36,250,CE,X,[0..0],0447,01540,Breed Code
+37,80,ST,X,[0..0],,01541,Strain
+38,250,CE,X,[0..0],0429,01542,Production Class Code

@@ -1,0 +1,12 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+5,The following is displayed: Select: (A)ll units or (S)pecific ABO/Rh: A DEVICE: HOME// <CR> TELNET note: the following is a partial representation of a multiple screen display. Unit ID’s are the only data pieces being confirmed.,"Enter “A” at the prompt, followed by <CR> through the DEVICE prompts. Then select <CR> until you return to the Blood Bank menu.",,
+,"Jan 24, 2001 16:32 REGION 7 ISC,TX (DEMO) Pg: 1 Transfusion Service REGION 7 ISC,TX (DEMO) Units of CPDA-1 RED BLOOD CELLS in & out date (no disposition) *Autologous/Directed ABO Rh ID Expiration Date Location Patient Assigned Spec Date",,,
+,"O POS 633336 Feb 13, 2001 Bld Bank O POS 654321 Feb 13, 2001 BLOOD BA O POS Z1 Feb 13, 2001 Bld Bank CPDA-1 RED BLOOD CELLS Total units: 21",,,
+,"B POS 49LZ02274 Feb 13, 2001 Bld Bank B POS 49LZ02275 Feb 13, 2001 Bld Bank *Autologous/Directed",,,
+,"Total A POS units: 1 A NEG W123400053813 Feb 13, 2001 BLOOD BA A NEG W123400053814 Feb 15, 2001 Bld Bank A NEG W123400053815 Feb 15, 2001 Bld Bank A NEG W123400053816 May 14, 2001 Bld Bank",,,
+,"B NEG W123400053819 Jan 23, 2001 Bld Bank",,,
+,"A NEG W123400053816 Jan 20, 2001 Bld Bank",,,
+,"O POS Z1PA Jan 23, 2001 Bld Bank O POS Z1PB Jan 23, 2001 Bld Bank",,,
+,DU Disposition-not transfused SU Single unit (display/print) information ... UA Units available (indate/no disposition) UN Units with no disposition UX Units on Xmatch by date/time xmatched,,,
+,Select Blood inventory status reports Option: <CR>,,,
+,Note: this is not intended to be an all-inclusive list. Additional unit ID’s may display.,,,

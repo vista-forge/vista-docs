@@ -1,0 +1,11 @@
+[SEQ](#_Toc144362940),[LEN](#_Toc144362940),[DT](#_Toc144362940),[R/O](#_Toc144362940),[TBL#](#_Toc144362940),[Element Name](#_Toc144362940),[VistA Description](#_Toc144362940)
+[1](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[R](#_Toc144362940),[0286](#_Toc144362940),[Provider Role](#_Toc144362940),[RP for Referring Provider](#_Toc144362940)
+[2](#_Toc144362940),[250](#_Toc144362940),[XPN](#_Toc144362940),[O](#_Toc144362940),,[Provider Name](#_Toc144362940),[Provider Last Name^Provider First Name^Provider Middle Initial^^^^^^Provider DUZ](#_Toc144362940)
+"[Provider from File 123, field 10](#_Toc144362940)",,,,,,
+[3](#_Toc144362940),[250](#_Toc144362940),[XAD](#_Toc144362940),[O](#_Toc144362940),,[Provider Address](#_Toc144362940),"[Street Address 1^Street Address 2^City^State^Zip from File 200, fields .111, .112, .114, .115, .116](#_Toc144362940)"
+[4](#_Toc144362940),[60](#_Toc144362940),[PL](#_Toc144362940),[NS](#_Toc144362940),,[Provider Location](#_Toc144362940),[Not used](#_Toc144362940)
+[5](#_Toc144362940),[250](#_Toc144362940),[XTN](#_Toc144362940),[O](#_Toc144362940),,[Provider Communication Information](#_Toc144362940),"[^^^Email Address^^Office Phone Area Code^Office Phone Number from File 200, fields .151, .132](#_Toc144362940)"
+[6](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[NS](#_Toc144362940),,[Preferred Method of Contact](#_Toc144362940),[Not used](#_Toc144362940)
+[7](#_Toc144362940),[100](#_Toc144362940),[PLN](#_Toc144362940),[NS](#_Toc144362940),,[Provider Identifiers](#_Toc144362940),[Not used](#_Toc144362940)
+[8](#_Toc144362940),[26](#_Toc144362940),[TS](#_Toc144362940),[NS](#_Toc144362940),,[Effective Start Date of Provider Role](#_Toc144362940),[Not used](#_Toc144362940)
+[9](#_Toc144362940),[26](#_Toc144362940),[TS](#_Toc144362940),[NS](#_Toc144362940),,[Effective End Date of Provider Role](#_Toc144362940),[Not used](#_Toc144362940)

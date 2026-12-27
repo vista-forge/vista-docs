@@ -1,0 +1,13 @@
+File Name,Field
+ED Log file (#230),ARRIVAL MODE field (#.1)
+ED Log file,DELAY REASON field (#1.2)
+ED Log file,STATUS field (#3.2)
+ED Log file,ACUITY field (#3.3)
+ED Log History file (#230.1),ARRIVAL MODE field (#.1)
+ED Log History file,DISPOSITION field (#.11)
+ED Log History file,DELAY field (#.12)
+ED Log History file,STATUS field (#3.2)
+ED Log History file,ACUITY field (#3.3)
+Tracking Room-Bed file (#233.1),DEFAULT STATUS field (#.08)
+Tracking Code file (#233.1),NATIONAL CODE field (#.04)
+Tracking Code Set (#233.2),CODE field (#.02) of the CODES subfield (233.21)

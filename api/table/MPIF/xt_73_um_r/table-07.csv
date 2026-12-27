@@ -1,0 +1,14 @@
+How Do I?,Use The Menu Option
+Assign reviewers to mail groups?,"Edit Site Parameters, Ancillary Service Information"
+Assign reviewers to receive alerts?,"Edit Site Parameters, Ancillary Service Information"
+Check for errors in the selected file being searched?,Preliminary Scan of File for Errors
+Check for errors in the selected file being searched?,Preliminary Scan of File for Errors
+"Generate a list of patient records with missing zero nodes, missing identifiers, with bad SSN values, or with invalid fields?",List File Entries Identified in Preliminary Scan
+Merge verified duplicate record pairs?,Schedule Process to Merge Verified Duplicates
+Print reports?,List File Entries Identified in Preliminary Scan
+Purge all duplicate entries in the XDR MERGE PROCESS file (#15.2)?,Purge Merge Process File
+Restart a Merge Process?,Restart a Merge Process
+Search a primary file for potential duplicate pairs?,"Start/Halt Duplicate Search NOTE: As of Patch XT*7.3*113, this option can no longer be used on the PATIENT file (#2)."
+Set up ancillary services?,"Edit Site Parameters, Ancillary Service Information"
+Set up the Patient Merge site parameters?,Edit Site Parameters
+Stop a merge process?,STOP an Active Merge Process

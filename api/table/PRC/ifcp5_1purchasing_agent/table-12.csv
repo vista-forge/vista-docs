@@ -1,0 +1,13 @@
+PRJ exception code (Level II transactions),PRJ exceptions
+1,Data exceeds maximum field length.
+2,Required data elements missing.
+3,Invalid data element. Blank field.
+4,Number of line items does not equal total count.
+5,Invalid vendor identification number.
+6,Invalid ship to suffix.
+7,Invalid telephone number.
+8,Unauthorized purchase order (No E/S on order).
+9,Invalid PO/RFQ number.
+10,Number of description lines does not equal total count.
+11,Number of text lines does not equal total count.
+12,Invalid data. Contact EDI Help Desk.

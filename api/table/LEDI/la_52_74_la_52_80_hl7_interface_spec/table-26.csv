@@ -1,0 +1,10 @@
+ORM,General Order Message
+MSH,Message Header
+{PID,Patient Identification
+\[PV1\],Patient Visit
+{ORC,Common Order
+OBR,Observations Report ID
+{\[NTE\]},Laboratory Note or Comment
+{\[OBX\]},Observation Segment
+},
+},

@@ -1,0 +1,15 @@
+SRS#,Functionality,Description
+D13,Donor - General,Locks donor record during data entry to prevent access by another terminal/user for specified options.
+D14,Donor - General,"Tracks the person performing various steps in the process (i.e., person entering data into the computer)."
+D15,Donor - General,Accommodates the use of a bar code reader for entry of the unit ID.
+D16,Donor - General,Tracks changes in verified data for specific data elements defined in the BLOOD DONOR file (#65.5). See Section IX for listing by data element.
+D17,Donor-Old Records,Accommodates entry of historical donor information if deemed appropriate and identifies the specific donation dates for which data was entered via that option.
+D18,Donor-Old Records,"During data entry of each unit ID, checks the unit IDs already in existence in the BLOOD INVENTORY file (#65) to identify potential duplicates/inappropriate entries."
+D19,Donor-Old Records,"Once the donor record has been created, prevents access to donor through the ‘Old records’ option."
+D20,"Donor-Registration, Screening and Collection","During the registration of each blood donor, checks existing entries in the BLOOD DONOR file (#65.5) for duplicate donors, based on comparison of the name and/or a combination of the first letter of the last name, sex, and date of birth."
+D21,"Donor-Registration, Screening and Collection",Prevents assignment of “duplicate” unit IDs based on a search of existing entries in the BLOOD DONOR file (#65.5).
+D22,"Donor-Registration, Screening and Collection","Calculates age of donor based on his/her date of birth, then checks age of donor to see if outside limits and uses algorithm to display warning message if donor is <17 or >65 years of age."
+D23,"Donor-Registration, Screening and Collection","If the DONATION TYPE = HOMOLOGOUS, checks the previous donation date to determine if at least 8 weeks has elapsed between the last donation date and the current donation date being entered. Requires additional security access and different option to enter data if collection has already been completed and tracks entry of data for inclusion on audit trail."
+D24,"Donor-Registration, Screening and Collection",Allows editing of donor history questions at the discretion of the facility in order to meet changes in regulatory and accrediting agency requirements. (Requires higher security level).
+D25,"Donor-Registration, Screening and Collection",Allows editing of the donor consent at the discretion of the facility in order to meet changes in regulatory and accrediting agency requirements. (Requires higher security level).
+D26,"Donor-Registration, Screening and Collection",Provides a report of permanently deferred donors for use at remote sites where the computer system is not accessible and preprinted donor history forms may not be available for all potential donors.

@@ -1,0 +1,11 @@
+**Issue Blood Components**
+VBECS does not check for restricted units (not assigned to the patient) received between selection and issue.
+All issue-to locations must be valid entries in the VistA HOSPITAL LOCATION (#44).
+"If VistA link is not available, the user may proceed with the issue process but the current issue-to hospital location is not recorded. All of the associated report records display “VistALink Down” in the Issue To location field. DR 5073"
+"ISBT 128 tables include blood product codes labeled as not for manufacturing or transfusion. VBECS does not restrict such products from being entered, issued, or transferred (local policy controls their use) and does not accommodate blood modification for these products."
+"When a site has configured subservient VistA institutions to the VBECS division, users can only issue units to locations in the primary VistA. Sites may add locations to VistA to account for the relocations to the subservient VistA institutions. DR 2,880"
+BCE information applies ONLY when a BCE COTS product is available for communication and is configured.
+"Changing a patient's transfusion requirements (component requirements, antigen negative requirement or antibody identified) after a unit is crossmatched does not provide an alert at Issue Unit regarding the type of crossmatch (electronic or serologic) performed on a unit available for issue."
+VBECS asks for a comment when issuing a unit that is assigned to two different patients. Enter a comment to issue the unit or release one of the patient assignments before issuing. The comment will appear on the Unit History Report in the Issue section. Defect 208730
+Users should issue units in a timely manner to avoid the units being released from patient assignment by another user prior to the issue unit process completion. Defect 127720
+"When no VistA order is available, the user must process the request manually until VistA provides them to VBECS. The user must print blank Caution Tags and Blood Transfusion Record Forms (BTRF) to accommodate this rare occurrence. When VistA does not provide a pseudonym or associated pseudo-ID for the patient that allows placement of a VistA order, VBECS cannot create a patient order for emergency issue of blood."

@@ -1,0 +1,21 @@
+**Record Type**,**Action Code**,**Description**
+**H – Header Record**,\-,\-
+**1 – Debt Record**,A,Add New Debt
+,U,Update Debt
+,L,Debt Recall
+,,
+**2 – Debtor Record**,A,Add new Debtor
+,U,"Update Debtor, Update Debtor TIN"
+,L,Debtor Recall
+,B,Add New Debt to Existing Debtor
+,,
+**2A – Individual Debtor Record**,A,Add New Individual Debtor
+,U,Update Individual Debtor
+,,
+**2C – Debtor Contact Information**,A,Add new Debtor Contact Info
+,,
+**3 – Case Record**,A,Add Case Info
+,,
+**5B - Creditor Agency Financial Transactions (Adjustments)**,U,CA Financial Transaction (Adjustment)
+,,
+**Z – Trailer Record**,\-,\-

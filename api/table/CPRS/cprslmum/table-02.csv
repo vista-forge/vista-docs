@@ -1,0 +1,17 @@
+Option,Description
+1. Display Your Patient List Source,This option lets you display a user’s default patient list source.
+2. Set My Preferred Clinic Friday,This option lets you specify the clinic that will be the default source of Friday's patient list.
+3. Set My Preferred Clinic Monday,This option lets you specify the clinic that will be the default source of Monday's patient list.
+4. Set My Preferred Clinic Saturday,This option lets you specify the clinic that will be the default source of Saturday's patient list.
+5. Set My Preferred Clinic Start Date,Patients with appointment dates as early as this date will be added to the Clinic List. Patients will be added with appointment dates between START DATE and STOP DATE.
+6. Set My Preferred Clinic Stop Date,Patients with appointment dates as recent as this date will be added to the Clinic List.Patients will be added with appointment dates between START DATE and STOP DATE.
+7. Set My Preferred Clinic Sundays,This option lets you specify the clinic that will be the default source of Sunday's patient list.
+8. Set My Preferred Clinic Thursday,This option lets you specify the clinic that will be the default source of Thursday's patient list.
+9. Set My Preferred Clinic Tuesday,This option lets you specify the clinic that will be the default of Tuesday's patient list.
+10. Set My Preferred Clinic Wednesday,This option lets you specify the clinic that will be the default source of Wednesday's patient list.
+11. Set My Preferred List Source,This option lets you specify the default preference for patient list source.
+12. Set My Preferred Provider,Provider who is basis for building the Provider List of patients.
+13. Set My Preferred Sort Order for Patient List,"This option lets you specify the default sort order for the patient list. Room/Bed is valid only for inpatients list (Ward, Team/Personal, Provider, Specialty). Appointment Date is valid only for outpatient lists (Clinic)"
+14. Set My Preferred Team List,This option lets you specify the Team/Personal list to be the default source of patients.
+15. Set My Preferred Treating Specialty,This option lets you specify the Treating Specialty used as a source for patients on the Specialty List.
+16. Set My Preferred Ward,This option lets you specify the Ward that will be the default list of patients.

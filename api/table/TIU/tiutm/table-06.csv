@@ -1,0 +1,27 @@
+Field #,Field Name,X-ref,Description
+.01,NAME,B,"This KWIK cross-reference on document name will allow look-up based on sub-names, etc."
+,,C,This cross-reference will be used by the router/filer to identify a given report type
+.03,PRINT NAME,AM1 D,This MUMPS-type cross-reference is used to update the TIMESTAMP on both the current document and its parents when its PRINT NAME changes. This REGULAR FileMan cross-reference by PRINT NAME will facilitate look-up.
+.04,TYPE,AT,This regular cross-reference is used for listing Document Definitions by Type.
+.05,PERSONAL OWNER,AP,This regular cross-reference is used for listing Document Definitions by Personal Owner.
+.06,CLASS OWNER,AC,This regular cross reference is used to list Document Definitions by Class Owner.
+.07,STATUS,AS,This regular cross-reference is used to list Document Definitions by Status.
+"1,.14",POSTING INDICATOR,APOST,This REGULAR FileMan Cross-reference by Posting Indicator will help to identify which Document Classes are associated with each of the currently supported Posting Types.
+"1,.01",HEADER PIECE,B,"The REGULAR ""B"" cross-reference."
+"1,.02",ITEM NAME,C,This REGULAR FileMan cross-reference on the ITEM NAME is used in the look-up and edit process.
+"1,.03",FIELD NUMBER,D,This REGULAR FileMan cross-reference by field number is used by the filer-router to identify header-pieces with field numbers in the target file.
+"1,.04",LOOKUP LOCAL VARIABLE NAME,E,This cross-reference is used by the router/filer to determine which pieces of the header should be set into special variables which may be required by the lookup routine.
+"2,.01",CAPTION,B,"The REGULAR ""B"" cross-reference."
+"2,.02",ITEM NAME,C,This REGULAR FileMan cross-reference on the ITEM NAME is used in the look-up and filing processes.
+"2,.03",FIELD NUMBER,D,This REGULAR FileMan cross-reference is used by the filer-router to identify header-fields with field numbers in the target file.
+"2,.04",LOOKUP LOCAL VARIABLE NAME,E,This REGULAR FileMan cross-reference is used by the router/filer-to determine which fields of the header should be set into special variables which may be required by the lookup routine.
+"4,.01",ITEM,B AD AMM,"The REGULAR ""B"" cross-reference. This cross-reference facilitates traversal from child to parent, up the class hierarchy. This MUMPS-type cross-reference will update the timestamp on the parent document when the ITEM, MNEMONIC, or SEQUENCE changes."
+"4,2",MNEMONIC,AMM,"This MUMPS-type cross-reference will update the timestamp on the parent document when the ITEM, MNEMONIC, or SEQUENCE changes."
+"4,.3",SEQUENCE,AMM AC,"This MUMPS-type cross-reference will update the timestamp on the parent document when the ITEM, MNEMONIC, or SEQUENCE changes. This REGULAR FileMan cross-reference is used to list items by sequence number."
+"4,4",MENU TEXT,AMM C,"This MUMPS-type cross-reference will update the timestamp on the parent document when the ITEM, MNEMONIC, or SEQUENCE changes. This M cross-reference would be regular but it truncates to 40 characters instead of 30. It is used to display items with no sequence in alpha order by Menu Text."
+"11,.01",STAT AUTO PRINT EVENT,B,"The REGULAR ""B"" cross-reference."
+"12,.01",ROUTINE AUTO PRINT EVENT,B,"The REGULAR ""B"" cross-reference."
+"13,.01",PROCESSING STEP,B,"The REGULAR ""B"" cross-reference."
+"14,.01",DIALOGUE PROMPT,B,"The REGULAR ""B"" cross-reference."
+"14,.03",SEQUENCE,AS,This REGULAR FileMan Cross-reference on the sequence sub-field of the Dialog Multiple will facilitate appropriate serialization of prompts.
+",99",TIMESTAMP,AM,"This cross-reference invokes menu compilation in ^XUTL(""XQORM"", DA;TIU(8925.1, when the TIMESTAMP field is modified."

@@ -1,0 +1,19 @@
+col_1,col_2
+Reason \#:,Value
+1,Agitation
+2,Apical Pulse Out of Range
+3,Authorized Absence
+4,Blood Pressure Out of Range
+5,Blood Sugar Out of Range
+6,Constipation
+7,Diarrhea
+8,NPO
+9,Obtunded
+10,Off Ward
+11,On Pass
+12,Provider Ordered
+13,Respirations Out of Range
+14,Sleeping
+15,Somnolent
+16,Temperature Out of Range
+17,HEALED

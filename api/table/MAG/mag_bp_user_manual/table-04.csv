@@ -1,0 +1,10 @@
+Field,Description
+NETWORK LOCATION,Name of a share on the MUSE server where the EKG data is stored. Note: Use names to reflect the type of transfer for these shares.
+IEN,The record number in VistA for this Network Location.
+PHYSICAL REFERENCE,The UNC (Universal Naming Convention) containing the MUSE server and share name.
+USER NAME,MUSE Network Administrator Name
+PASSWORD,MUSE Network Administrator password (encrypted)
+STORAGE TYPE,“MUSE-EKG”
+OPERATIONAL STATUS,"Logical state of the share (“ONLINE"" or “OFFLINE”)"
+MUSE SITE #,"MUSE EKG network location number. Typically, a site with a single MUSE server that holds EKGs for one site would use 1."
+MUSE VERSION #,MUSE software version

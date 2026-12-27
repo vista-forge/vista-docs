@@ -1,0 +1,10 @@
+Menu Option,Description
+Mouse,Performs one of the following tasks by selecting one of the available mouse options: Pan – Selecting this option displays a Pan tool that enables you to pan to different areas of the image. Magnify – Selecting this option displays a Magnifier tool that enables you to magnify areas of the image Zoom – Selecting this option displays a Zoom tool that enables you to draw an area on the image and zoom into it. Annotations – Selecting this option displays the Annotation Toolbar Auto Window/Level – Selecting this option displays a tool that allows you to adjust the levels of the image.
+Window/Level,Adjusts the contrast and brightness of the image in the window by selecting one of the following options: Window + – Increases the contrast of the image. Window – –Decreases the contrast of the image. Level + – Increases the brightness of the image. Level – –Decreases the brightness of the image.
+Invert (Reverse),Inverts the colors of the image in the window.
+Reset Image,"Resets the currently selected image to its original display settings including zoom, window/level, and orientation."
+Scroll,Scroll has the following options: Top Left – Scroll to the top left corner of the image. Top Right – Scroll to the top right corner of the image. Bottom Left – Scroll to the bottom left corner of the image. Bottom Right – Scroll to the bottom right corner of the image. Left – Scroll to the left. Right – Scroll to the right. Up – Scroll up. Down – Scroll down.
+First Image,Moves to the first image in the study.
+Previous Image,Moves to the first image in the study.
+Next Image,Moves to the next image in the study.
+Last Image,Moves to the last image in the study.

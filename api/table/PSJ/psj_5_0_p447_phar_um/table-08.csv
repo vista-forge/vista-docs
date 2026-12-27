@@ -1,0 +1,11 @@
+Pharmacist does not want to override,"If the pharmacist selects No and does not want to override the Moderate to Severe condition, a hard stop is issued and it is returned to Pending status or in the case of a written order, the order is deleted and not processed."
+,
+Pharmacist prompted to enter Approving Member,The pharmacist is prompted to enter the name of an Approving Member of the Clozapine team. The list of authorized users with the PSOLOCKCLOZ key is retrieved with entering a partial name or entering two question marks (??) Approving member
+,
+Pharmacist enters Remarks/Special Instructions,The pharmacist is required to enter free text in the Remarks/Special Instructions field with a limit of 200 characters. Remarks/Special Instructions
+,
+Dispense Clozapine,The pharmacist is prompted to verify the order and dispense the Clozapine.
+,
+Auto-notification to Provider and Approving Member,The system sends an auto notification to the provider and Approving Member via VistA Alerts that the order has been dispensed. See Auto-Notify Provider and Approving Member.
+,
+Store and transmit patient data,"Patient data is stored in the long-term temporary global and transmitted to the National Clozapine data files nightly, including the override reason code: (7) NCCC AUTHORIZED See VistA Daily Clozapine Transmission."

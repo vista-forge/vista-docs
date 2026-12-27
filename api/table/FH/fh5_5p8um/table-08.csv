@@ -1,0 +1,14 @@
+BEG,INV,GRP,1:,2000//,1000 <RET>,col_7
+,,,,,,"Edit, as shown here, or <RET> for default total cost for Food Groups 1 through 6 in each of these fields."
+BEG,INV,GRP,2:,5000//,<RET>,
+BEG,INV,GRP,3:,4000//,<RET>,
+BEG,INV,GRP,4:,4500//,<RET>,
+BEG,INV,GRP,5:,7500//,<RET>,
+BEG,INV,GRP,6:,5500//,<RET>,
+ISSUE,COST,GRP,1:,800//,<RET>,
+,,,,,,Enter 0 to 9999999 or <RET> for the default value of Issue Cost of Food Groups 1 thru 6.
+ISSUE,COST,GRP,2:,700//,<RET>,
+ISSUE,COST,GRP,3:,900//,<RET>,
+ISSUE,COST,GRP,4:,1230//,<RET>,
+ISSUE,COST,GRP,5:,1140//,<RET>,
+ISSUE,COST,GRP,6:,1320//,<RET>,

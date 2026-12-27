@@ -1,0 +1,25 @@
+col_1,col_2,col_3,col_4,col_5
+,FIELD,Data,,
+SEGMENT,SEQUENCE,Type/Length,FIELD ELEMENT NAME,USER/HL7
+,NUMBER,HL/7,,DEFINED
+DG1,1,4/SI,Set ID-Diagnosis (Sequence \#),HL7
+,3,60/CE,"Diagnosis Code (Code(id) <span id=""P421_362"" class=""anchor""></span>~Text (St.) ~Name of coding system (st)",HL7
+,4,19/TS,Admission Date,HL7
+,6,2/IS,Diagnosis Type (PR=DXLS),HL7
+MSH,1,1/ST,Field Separator,HL7
+,2,4/ST,Encoding Characters,HL7
+,3,180/HD,Sending Application,HL7
+,4,180/HD,Sending Facility,HL7
+,5,180/HD,Receiving Application,HL7
+,6,180/HD,Receiving Facility,HL7
+,7,19/TS,Date/Time of Message,HL7
+,8,40/SY,Security,HL7
+,9,7/CM,Message Type,HL7
+,10,20/ST,Message Control ID,HL7
+,11,3/PT,Processing ID,HL7
+,12,8/ID,Version ID,HL7
+OBR,1,4/SI,Set ID-Observation Request (Seq \#),HL7
+,4,200/CE,Universal Service ID (identifier ~ text ~ name of coding system ~ alt id ~ alt text ~ alt coding system),HL7
+,7,19/TS,Observation Date/Time,HL7
+,15,300/CM,Specimen Source (Specimen source code (CE) \~~ text (TX) ),HL7 (Table 0070)
+,26,400/CM,Parent Results (OBX observation id of parent ^OBX sub ID,HL7

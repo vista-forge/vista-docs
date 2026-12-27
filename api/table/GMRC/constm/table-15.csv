@@ -1,0 +1,31 @@
+[SEQ](#_Toc144362940),[LEN](#_Toc144362940),[DT](#_Toc144362940),[R/O](#_Toc144362940),[TBL#](#_Toc144362940),[Element Name](#_Toc144362940),[VistA Description](#_Toc144362940)
+,[4](#_Toc144362940),[SI](#_Toc144362940),[O](#_Toc144362940),,[Set ID – PID](#_Toc144362940),[Sequential Number](#_Toc144362940)
+[2](#_Toc144362940),[20](#_Toc144362940),[CX](#_Toc144362940),[R](#_Toc144362940),,[Patient ID](#_Toc144362940),"[ICN, including V checksum for backwards compatibility](#_Toc144362940)"
+[3](#_Toc144362940),[250](#_Toc144362940),[CX](#_Toc144362940),[R](#_Toc144362940),,[Patient Identifier List (list is not in any specified order)](#_Toc144362940),
+[Following are PID.3.5 Identifier Type Codes:](#_Toc144362940),,,,,,
+[NI=ICN](#_Toc144362940),,,,,,
+[PI=Patient DFN](#_Toc144362940),,,,,,
+[SS=SSN](#_Toc144362940),,,,,,
+[PN=Claim Number](#_Toc144362940),"[Integration Control Number (including V and checksum), Social Security Number, DFN, Claim Number, all entries in the ICN History Multiple, and all alias SSNs which will correspond directly to the alias name in the name field (pid-5).](#_Toc144362940)",,,,,
+[4](#_Toc144362940),[20](#_Toc144362940),[CX](#_Toc144362940),[NS](#_Toc144362940),,[Alternate Patient ID – PID](#_Toc144362940),[Not used](#_Toc144362940)
+[5](#_Toc144362940),[250](#_Toc144362940),[XPN](#_Toc144362940),[R](#_Toc144362940),,[Patient Name](#_Toc144362940),[Patient Name and all Alias entries](#_Toc144362940)
+[6](#_Toc144362940),[250](#_Toc144362940),[XPN](#_Toc144362940),[O](#_Toc144362940),,[Mother’s Maiden Name](#_Toc144362940),[Mother’s Maiden Name](#_Toc144362940)
+[7](#_Toc144362940),[26](#_Toc144362940),[TS](#_Toc144362940),[O](#_Toc144362940),,[Date/Time of Birth](#_Toc144362940),[Date of Birth](#_Toc144362940)
+[8](#_Toc144362940),[1](#_Toc144362940),[IS](#_Toc144362940),[O](#_Toc144362940),[0001](#_Toc144362940),[Administrative Sex](#_Toc144362940),[Sex](#_Toc144362940)
+[9](#_Toc144362940),[250](#_Toc144362940),[XPN](#_Toc144362940),[NS](#_Toc144362940),,[Patient Alias](#_Toc144362940),[Not used. Alias is passed in PID-5](#_Toc144362940)
+[10](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[O](#_Toc144362940),[0005](#_Toc144362940),[Race](#_Toc144362940),[Race Information. Example: 2106-3-SLF^^0005^2106-3^^CDC See Appendix A for coded values. 0005 and CDC are hardcoded.](#_Toc144362940)
+[11](#_Toc144362940),[250](#_Toc144362940),[XAD](#_Toc144362940),[O](#_Toc144362940),,[Patient Address](#_Toc144362940),[P=Permanent Address~N=Place of Birth~Confidential Address](#_Toc144362940)
+[12](#_Toc144362940),[4](#_Toc144362940),[IS](#_Toc144362940),[O](#_Toc144362940),[0289](#_Toc144362940),[County Code](#_Toc144362940),[County](#_Toc144362940)
+[13](#_Toc144362940),[250](#_Toc144362940),[XTN](#_Toc144362940),[O](#_Toc144362940),,[Phone Number – Home](#_Toc144362940),[Home Phone~Work Phone~Cell Phone~Pager^NET^INTERNET^email](#_Toc144362940)
+[14](#_Toc144362940),[250](#_Toc144362940),[XTN](#_Toc144362940),[O](#_Toc144362940),,[Phone Number – Business](#_Toc144362940),[Work Phone (backward compatibility)](#_Toc144362940)
+[15](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[NS](#_Toc144362940),[0296](#_Toc144362940),[Primary Language](#_Toc144362940),[Not used](#_Toc144362940)
+[16](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[O](#_Toc144362940),[0002](#_Toc144362940),[Marital Status](#_Toc144362940),[Marital Status^^^^^^M](#_Toc144362940)
+[17](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[O](#_Toc144362940),[0006](#_Toc144362940),[Religion](#_Toc144362940),[Religious Preference (code)](#_Toc144362940)
+[18](#_Toc144362940),[250](#_Toc144362940),[CX](#_Toc144362940),[NS](#_Toc144362940),,[Patient Account Number](#_Toc144362940),[Not used](#_Toc144362940)
+[19](#_Toc144362940),[16](#_Toc144362940),[ST](#_Toc144362940),[R](#_Toc144362940),,[SSN Number – Patient](#_Toc144362940),[SSN](#_Toc144362940)
+[20](#_Toc144362940),[25](#_Toc144362940),[DLN](#_Toc144362940),[NS](#_Toc144362940),,[Driver’s License Number – Patient](#_Toc144362940),[Not used](#_Toc144362940)
+[21](#_Toc144362940),[250](#_Toc144362940),[CX](#_Toc144362940),[NS](#_Toc144362940),,[Mother’s Identifier](#_Toc144362940),[Not used](#_Toc144362940)
+[22](#_Toc144362940),[250](#_Toc144362940),[CE](#_Toc144362940),[O](#_Toc144362940),[0189](#_Toc144362940),[Ethnic Group](#_Toc144362940),[Ethnicity Information. Example: 2186-5-SLF^^0189^2186-5^^CDC](#_Toc144362940)
+[See Appendix A for coded values. 2186 and CDC are hardcoded.](#_Toc144362940),,,,,,
+[23](#_Toc144362940),[250](#_Toc144362940),[ST](#_Toc144362940),[O](#_Toc144362940),,[Birthplace](#_Toc144362940),[Place of birth city and place of birth state](#_Toc144362940)
+[24](#_Toc144362940),[1](#_Toc144362940),[ID](#_Toc144362940),[O](#_Toc144362940),[0136](#_Toc144362940),[Multiple Birth Indicator](#_Toc144362940),[[Multiple Birth Indicator \[Y for multiple birth\]](#_Toc144361730)](#_Toc144362940)

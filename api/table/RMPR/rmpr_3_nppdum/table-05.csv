@@ -1,0 +1,13 @@
+Term,Description
+HCPCS,Healthcare Financing Administration Common Procedure Coding System. A code that represents an item or service.
+Item,An Item or Appliance kept in the Pros Master Item file.
+MCCF,Medical Care Cost Funds.
+NPPD,National Prosthetics Patient Database.
+NPPD New Code,"Used in mapping the HCPCS. If used, appears under New Activities on the NPPD worksheets."
+NPPD Repair Code,Used in mapping the HCPCS. Appears under Repair Activities on the NPPD worksheets.
+Pre-determined Lab Time,Used to track lab employee time and salary for dispensing stock.
+PSAS,Prosthetics Sensory Aids Service.
+PSAS Item,"An item that can be issued to a patient. There may be multiple PSAS items associated with one HCPCS: 1 - Sling, arm extra large 2 - Sling, arm medium 3 - Sling, arm small"
+Qty,Number issued.
+Status,Active or Inactive when referring to a HCPCS PSAS. An Active HCPCS is selectable when entering a HCPCS for a new transaction.
+Type of Transaction,"A first time issue, a repair of a previous issue, a spare, or a replacement of a stock item: Initial = I Repair = X Spare = S Replace = R"

@@ -1,0 +1,10 @@
+Value,OBX Value Type,Description
+A,TX,Allergies
+D,ST,Signifies a locally defined Diagnosis code
+F,"TX ,FT",Report Findings/Text History Impression Text
+H,TX,Modifiers
+I,TX,CPT Modifiers
+M,TX,Procedure
+C4 [^3],CE,Report Text
+P,CE,Allergies
+R,TX,Signifies a locally defined Diagnosis code

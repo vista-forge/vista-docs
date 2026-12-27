@@ -1,0 +1,10 @@
+BLOOD PRODUCT File (#66)
+"NOTE: Additions to the file can be made; however, no entries should be deleted as this is a file which has extensive pointer relationships. Editing of the file entries can be done using the “Edit blood products file [LRBLSEB]” option in the “Edit blood bank files [LRBLEF]” submenu of the “Supervisor [LRBLS]” menu."
+Field # and Name
+".01 NAME free text, 2-40 characters"
+".02 ABBREVIATION free text, 1-4 characters"
+.03 CAN BE MODIFIED set; yes/no
+.04 IDENTIFIER set; BB AB T
+".05 PRODUCT CODE free text, 1-8 characters"
+".055 DOD CODE free text, 2-5 characters"
+.06 MODIFICATION CRITERIA set; DIVIDED POOLED WASHED FROZEN LEUKOCYTE POOR REJUVENATED DEGLYCEROLIZED IRRADIATED SEPARATED

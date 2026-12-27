@@ -1,0 +1,12 @@
+Operation Code,Identifying code for reporting medical services and procedures performed by physicians. See CPT Code.
+PACU,Post Anesthesia Care Unit.
+Postoperative Occurrence,Perioperative occurrence following the procedure.
+Procedure Occurrence,Occurrence related to a non-O.R. procedure.
+Requested,Operation has been slotted for a particular day but the time and operating room are not yet firm.
+Risk Assessment,Part of the Surgery software that provides medical centers a mechanism to track information related to surgical risk and operative mortality. Completed assessments are transmitted to the VASQIP national database for statistical analysis.
+Scheduled,"Operation has both an operating room and a scheduled starting time, but the operation has not yet begun."
+Screen Server,A format for displaying data on a cathode ray tube display. Screen Server is designed specifically for the Surgery Package.
+Screen Server Function,The Screen Server prompt for data entry.
+Service Blockouts,The reservation of an operating room for a particular service on a recurring basis. The reservation is charted on a blockout graph.
+Transplant Assessments,Part of the Surgery software that provides medical centers a mechanism to track information related to transplant risk and operative mortality. Completed assessments are transmitted to the VASQIP national database for statistical analysis. The Transplant Assessment Menu has been removed with patch SR*3*184.
+VASQIP,Veterans Affairs Surgery Quality Improvement Program.

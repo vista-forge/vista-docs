@@ -1,0 +1,35 @@
+Piece,Description/Field Name,Data,Data Type
+1,SEGMENT NAME,DATAO,Free Text
+2,"File - In this case, it’s DRUG INGREDIENTS file (#50.416)",50.416,Number
+3,Sequence Number,1,Number
+1,"IEN to the file, IEN to the multiple fields.","10013,1",Pointer
+2,Date,3141218.24481,Date
+3,"Multiple field number, field number within the multiple. In this example, it’s EFFECTIVE DATE/TIME multiple field (#99.991) and STATUS field (#.02).","99.991,.02",Number
+4,PPS-N user ID,360,Number
+1,"Value for the field. In this case, its 1 for ACTIVE for STATUS field (#.02) of the EFFECTIVE DATE/TIME multiple (#99.991).",1,Number
+1,SEGMENT NAME,DATAO,Free Text
+2,"FILE - In this case, it’s VA PRODUCT file (#50.68)",50.68,Number
+3,Sequence Number,1,Number
+1,IEN to the file,22780,Pointer
+2,Date,3141218.24481,Date
+3,"Field IEN for the file. In this case, it’s the HAZARDOUS TO HANDLE field (#101) for VA PRODUCT file (#50.68)",101,Pointer
+4,PPS-N user ID,360,Number
+1,"Value. In this case, it’s 1 for YES",1,Number
+1,SEGMENT NAME,DATAO,Free Text
+2,"File. In this case, NDC/UPN file (#50.67)",50.67,Number
+3,Sequence Number,1,Number
+1,IEN for the file,222551,Pointer
+2,Date,3160219.32985,Date
+3,Field Number,1,Number
+4,PPS-N user ID,360,Number
+1,SEGMENT NAME,DATAO,Free Text
+2,"File. In this case, NDC/UPN file (#50.67)",50.67,Number
+3,Sequence Number,1,Free Text
+1,IEN for the file,222551,Pointer
+2,Date,3160219.32985,Date
+3,Field number for the file,10,Number
+4,PPS-N user ID,360,Number
+1,SEGMENT NAME,DATAO,Free Text
+2,File,50.67,Number
+3,Sequence Number,2,Number
+1,NDC,068094010961,Number

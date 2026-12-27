@@ -1,0 +1,42 @@
+Data item,Length,Type,Definition,HL7
+Integration Control Number,10,Alpha-numeric,"ICN is a VHA wide internal key, uniquely assigned to each PATIENT. The ICN is a 10 digit.",PID.3
+Patient’s DFN,8,Numeric,The internal number of the patient from within the Patient file.,PID.3
+Patient’s SSN,10,"9 Numeric, 1 Alpha",The social security number or the generated pseudo SSN of the patient.,PID.19
+Last Name First Name Middle Name,45,Text,The name of the patient. Held as three distinct names with a combined maximum length of 45 characters.,PID.5
+Date Of Birth,8,Date,The date of birth of the patient.,PID.7
+Current SC status,1,Text,"Current service connected status, Y/N.",ZSP.2
+Current SC percentage,3,Numeric,Current service connected percentage.,ZSP.3
+Date Appointment Created,8,Date,The date the appointment was created.,SCH.11
+Desired Appointment Date,8,Date,The date the appointment was requested to take place.,SCH.11
+Appointment Date,12,Date/time,The date the appointment was scheduled to be kept.,SCH.11
+Appointment status,3,Text,See Table 5-26.,SCH.25
+Next Available Request Flags,1,Numeric,See Table 5-24.,SCH.7
+Cancellation Date,12,Date/time,"If the appointment was cancelled by the clinic or the patient, the date of cancellation.",SCH.11
+Reschedule Date,12,Date/time,The date an appointment was rescheduled for without auto-rebooking.,SCH.11
+Auto-rebook Flag,1,Numeric,See Table 5-24.,SCH.7
+Auto-rebook Date,12,Date/time,Date of the auto-rebooked appointment.,SCH.11
+New to Facility/Clinic Flag,1,Text,NTF if the patient did not have a prior appointment at this facility in the past 24 months. SHB or OPN otherwise – see Table 5-21.,PV2.24
+Enrollment Priority,1,Alpha numeric,See Table 5-30.,ZEN.9
+Service Connection Condition Flag,1,Numeric,See Table 5-28.,ZCL.2
+Agent Orange Exposure,1,Numeric,See Table 5-28.,ZCL.2
+Ionizing Radiation Exposure,1,Numeric,See Table 5-28.,ZCL.2
+Environmental Contaminants,1,Numeric,See Table 5-28.,ZCL.2
+Military Sexual Trauma,1,Numeric,See Table 5-28.,ZCL.2
+Head and/or Neck Cancer,1,Numeric,See Table 5-28.,ZCL.2
+Clinic IEN Number,7,Numeric,Internal Identifier of the Hospital Location for which the appointment was scheduled.,AIL.3.1
+Clinic Name,30,Text,Name of Clinic from File 44.,AIL.3.9
+DSS Identifier of Clinic,3,Numeric,Stop code of the Hospital Location file for which the appointment was scheduled.,AIL.4
+DSS Credit Stop of Clinic,3,Numeric,Credit stop code of the Hospital Location file.,AIL.5
+Facility Number,6,Three digit numeric station number plus any modifiers,"Station Number, field #99 from the Institution file.",PV1.39
+Provider,,Text,IEN and name of provider associated with the Hospital Location.,AIP.3
+Check out Date,12,Date/time,Date of appointment checkout. It is considered to be a kept appointment.,SCH.11
+Appointment Type,3,Alpha,See Table 5-25.,SCH.8
+Scheduling Event Reason,3,Alpha,See Table 5-31.,SCH.6
+Admission Type,4,Numeric,See Table 5-29.,PV1.4
+Consult Request Date,12,Date,The request date and time of the related consult if applicable – the date/time of the Date of Request field (#3) of the Request/ Consultation file (#123).,SCH.11
+CV Eligibility,1,Alpha,Combat Veteran Status. See Section 1.2.1 in PAIT User Manual.,ZEL.37
+CV End-Date,8,Date,See Section 1.2.2 in PAIT User Manual.,ZEL.38
+CV Appointment Indication,2,Numeric,See Section 1.2.3 in PAIT User Manual.,ZCL.2
+Military History Type,,,See Section 1.2.4 in PAIT User Manual. See Table 5-16.,ZMH.2
+Service Indicator,,,See Section 1.2.4 in PAIT User Manual. See Table 5-16.,ZMH.3
+Service Separation Date,,,See Section 1.2.4 in PAIT User Manual. See Table 5-16.,ZMH.4

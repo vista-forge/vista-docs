@@ -1,0 +1,10 @@
+**Option Text**,**Option Name**,**Description**,**Assignment**
+User Class Management Menu,USR CLASS MANAGEMENT MENU,This is the menu of options for management of User Class Definition and Membership.,"IRMS, Clinical Coordinators"
+User Class Definition,USR CLASS DEFINITION,"This option allows review, addition, editing, and removal of User Classes.","IRMS, Clinical Coordinators"
+List Membership by User,USR LIST MEMBERSHIP BY USER,"This option allows you to review, add, and edit individual members of User Classes.","IRMS, Clinical Coordinators, AO’s & Service Chiefs"
+List Membership by Class,USR LIST MEMBERSHIP BY CLASS,"This option allows review, addition, editing, and removal of individual members in User Classes.","IRMS, Clinical Coordinators, AO’s & Service Chiefs"
+Show Class Membership,USR SHOW MEMBERSHIP,This menu option contains the following two options which allow review only of class membership.,End users
+Show Membership by User,USR SHOW MEMBERSHIP BY USER,This option lists User Classes an individual is a member of.,End users
+Show Membership by Class,USR SHOW MEMBERSHIP BY CLASS,This option lists the members of a selected User Class.,End users
+Edit Business Rules,USR EDIT BUSINESS RULES,"This option allows the user to enter Business Rules authorizing specific users or groups of users to perform specified actions on documents in particular statuses (e.g, an UNSIGNED PROGRESS NOTE may be EDITED by a PROVIDER who is also the EXPECTED SIGNER of the note, etc.).","IRMS, Clinical Coordinators"
+Manage Business Rules,USR BUSINESS RULE MANAGEMENT,"This option allows you to list the Business rules defined by ASU, and to add, edit, or delete them, as appropriate.","IRM, Clinical Coordinators"

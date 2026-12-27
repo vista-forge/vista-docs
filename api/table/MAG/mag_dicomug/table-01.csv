@@ -1,0 +1,46 @@
+Date,Revision
+7 January 2026,Rev 21 Updated for information related to MAG*3.0*333 Automatic Retrieve Montor and screenshot updates
+17 March 2022,Rev 20: Updated for information related to MAG*3.0*305 DICOM Exporter Enhancements
+5 March 2021,Rev 19: Updated for information relating to Study Tracker MAG*3.0*231 Retired Sections: 4.54 Receive PACS Exam Complete Messages 4.55 Send PACS Request Image Transfer Messages 4.5.14 Re-Transmit Images from PACS 4.5.15 Query/Retrieve User Chapter 14 Image Transfer from Commercial PACS – DICOM Exam Compete Added Sections 4.5.15 Query Retrieve User 9.1 Study Tracker Menu
+16 July 2019,"Rev 18: Updated title page, footers, revision history, and table of contents for MAG*3.0*204"
+24 January 2019,Rev 17: Updated for MAG*3.0*218 to sections: 1.3.1 Cache Database 1.3.2 Legacy DICOM Gateway 2.2 VistA Imaging Windows Menu 2.3.1 Cache Cube 2.3.2 Cache Terminal 2.3.3 VistA DICOM Viewer 2.4 Starting the Cache Server 2.7 Legacy DICOM Gateway Shutdown 3.2 Text Gateway Folder Icons and Screen Layouts 3.3 Starting the Cache Server 3.5 Start Processing Text Messages from HIS 3.5.2 Configuration without a Commercial PACS or Broker 3.6 Send DICOM Text Messages to a Commercial PACS or Broker 3.7 Display Text Gateway Statistics 3.8 Display Modality Worklist Statistics 3.9 Modality Worklist Query 3.10 Display a HL7 Message 3.11 Display an Unprocessed DICOM Message 3.12 Modify the HL7 Message Pointer 3.13 Generate a Daily Summary Report 3.14 Purge Old Modality Worklist Entries 3.15 Purge Old DICOM Message Files 3.16 Purge Old HL7 Transaction Global Nodes 3.17 Purge Old Audit Records 4.2 Starting the Cache Server 4.5.1 Viewing Rejected Images on the Gateway 4.5.12.1 Send DICOM Images to Another Storage Server 5.5 HDIG Components 5.6 Stopping and Starting the HDIG 8.3.2.15 Commercial PACS 8.3.2.18 CPT Modifiers 8.3.2.19 Dashes in Social Security Numbers 8.3.2.28 DICOM Message Logs 14.5 Startup Sequence for Commercial PACS Interface
+23 March 2017,"Rev 16: Updated for MAG*3.0*176 throughout and edits and updated screenshots to Sections 2.2, 3.5, 3.6, 3.8, 3.8, 3.14, 3.15, 3.16, 3.17, 4.5.4, 4.5.12.3."
+13 Sept 2013,"Rev 15: Updated for MAG*3.0*138. Changed Healthcare Providers to Clinical Specialties, added Anatomic Pathology to Section 4.1.3, changes Quick PID to Short PID, changed section 5.5.11.1 Select DICOM Images for Transmission and added 5.5.11.7 Display Export Transmission Statistics. Added new 9.1 Edit CLINICAL SPECIALTY DICOM & HL7 file and new Display DICOM OBJECT EXPORT file Entries paragraphs. Peter Kuzmak"
+04 June 2013,"Rev 14: Updates for MAG*3.0*34, 116, 118 (Sections 1.5, 3.3, 3.4, 3.5, 5.4, 5.5, 7.2, 7.3, 7.8, 7.9, 7.11, 8.3, 8.6, 9 Intro, 9.1) P. Yeager, R. Seabolt, C. Titton, B. Peterson, M. Mitchell"
+10 May 2013,"Rev 13: Updates for MAG*3.0*34, 116, 118 (Sections 1.2, 2.5, 3.3, 3.4, 3.5, 5.4, 7.2, 7.3, 7.11, 8.6) P. Yeager, R. Seabolt, C. Titton, B. Peterson, M. Mitchell"
+06 Feb 2013,"Rev 12: Updates for MAG*3.0*34, 116, 118 (Sections 1.2, 1.4, 1.5, Chapter 2, New Chapter 3, Chapter 5 changes in most sections all sections renumbered, Chapter 6, Chapter 7, Sections 8.1, 8.3.2, 8.3.4, 8.3.13, Chapter 9 Introduction, Sections 12.1, 12.4, 12.4.1, 14.4.3, 14.5, 15.1.2, Appendix A deleted) P. Yeager, R. Seabolt, C. Titton, B. Peterson, M. Mitchell"
+07 Sept 2012,"Rev 11: Updates for MAG*3.0*34, 116, 118 (Sections 1.6, 2.1, Chapter 3, 5.3, 5.4, 5.5, 5.6, 5.8, 5.11.3, 5.19, Chapter 7, 8.1, 8.3.2.18, 8.3.2.27, 8.3.12, Chapter 9, 14.5) J. Lewis, P. Yeager, M. Mitchell"
+1 Sept 2011,"Rev 10: Updates for MAG*3.0*49 (Sections 3.1, 3.1.1, 3.6, 3.9.2.1, 4.11.3, 4.17, 10.3.3, and 10.4.2.3) and MAG*3.0* 99 (Sections 4.11.1, 4.11.2, 4.12, 4.13, 4.16, 6.3.5, 10.1, 10.3.3, 10.3.4, 10.4, 10.4.1, 10.4.2, 10.4.2.1, 10.4.2.2, 10.4.2.3, 10.4.2.4, 10.4.2.5, and 10.5) L. Scorza, L. Jenkins."
+1 Dec 2010,"Rev 9: Updates for MAG*3.0*53 (Sections 1.6, 4.8, 6.1., 6.3.3, 6.3.4, 6.3.5, 6.3.6, 6.3.7, 6.3.8, 6.3.9, 6.3.11, 6.3.12, and 7.9) and MAG*3.0* 66 (Sections 6.4.2 and Appendix A) L. Scorza, L. Jenkins."
+20 Oct 2009,"Rev 8: Updates for Patch 54. Also removed obsolete information from section 6.2.7. Typo and document convention corrections throughout. A. McFarren, S. Littles."
+28 June 2007,"Rev 7: updates for Patch 69. Updated content in sections 1.6, 2.1, 2.2.1, 2.3, 3.2, 3.3, 4.1.2, 4.2, 6.2.7, 6.3.2.17, 6.3.2.28-29, 6.4.1, 6.4.2, 6.4.3, 6.4.5, and 12.5. Additional cosmetic updates reflecting shift to Caché made throughout manual. E. deMoel, A. McFarren."
+07 May 2007,"Rev 6: new material for Patch 65. Added sections 10.6 and 10.7. A. McFarren, J. Christensen."
+20 Jul 2006,"Rev 5: updates for Patch 50: updates sections 4.16, and 4.16.1. Added new sections: 4.16.5 and 4.16.6. S. Davis, A. McFarren, R. Coney."
+30 Jun 2006,"Updates for Patch 51, updated section 4.18. A. McFarren, R. Coney."
+12 Dec 2005,"Rev 4: updates for Patch 57: Updated obsolete screen shots in sections 6.3.1, 6.4.3, 6.4.4, 14.1, 14.4, and 14.7. Removed NT references, verified sensitive data removal throughout. A. McFarren, C. Huesman."
+16 Apr 2004,Rev 3: changes for final release of Patch 11
+31 Mar 2004,Changes for final release of Patch 11
+12 Feb 2004,Changes for final release of Patch 11
+12 Nov 2003,Rev 2: changes for final release of Patch 10
+3 Nov 2003,Changes for final release of Patch 10
+23 June 2003,Changes for final release of Patch 10
+13 Nov 2002,Changes for Patch 9 – inserted new chapter on Routing (Chapter 5)
+31 Oct 2002,Changes for Patch 10 – replaced references to Clinical Specialties with Healthcare Providers
+6 Aug 2002,Changes for Patch 10 – DICOM Interface for Healthcare Providers
+21 Mar 2002,Rev 1: Final revision for Version 3.0
+12 Sept 2001,Added radiology report corruption error
+29 Sept 2000,Final revision for Version 2.5
+9 Aug 2000,Add troubleshooting information from Support Database
+31 May 2000,"Made corrections suggested by Lisa C. Barnett, Mt. Home, TN"
+2 May 2000,Peter Kuzmak added PACS Image Transfer appendixes
+Apr 2000,Extensive editing by Ed de Moel and Pete Kuzmak
+24 Feb 2000,Incorporated Peter Kuzmak’s review comments
+2 Feb 2000,"Remove chapter about automated routing, to be re-included when routing will be included in product"
+28 Jan 2000,Add new site parameter: Send CPT Modifiers
+3 Jan 2000,Added more trouble shooting details
+18 Aug 1999,Incorporated more of Peter Kuzmak’s additions
+29 Jul 1999,Added Amy Padgett’s Standard Operating Procedures
+21 Jul 1999,"Incorporated Lucille Barrios’ additions, re-arranged menu-options"
+23 Jun 1999,"Incorporated Peter Kuzmak’s additions, distributed for comments"
+10 Jun 1999,"Almost complete version, reviewed by Peter Kuzmak"
+1 Jun 1999,Initial Version

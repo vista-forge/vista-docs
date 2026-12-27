@@ -1,0 +1,10 @@
+Field Name,Field Number,Format,Description
+TERM_ID,"704.106,.01",POINTER TO TERM FILE (#704.101),"This identifies the primary observation/term for complex term pairs. A sample TERM_ID could identify ""blood pressure"" as a primary term."
+CHILD_ORDER,"704.106,.02",NUMBER (between 1 and 999),This represents the order of the child pair in association with a complex term.
+CHILD_ID,"704.106,.03",POINTER TO TERM FILE (#704.101),"This identifies the child term for a complex term pair. A sample CHILD_ID could identify ""systolic"" as a child term of ""blood pressure""."
+CHILD_UNIT_ID,"704.106,.04",POINTER TO TERM FILE (#704.101),"This is the unit(s) to present this child term. A sample CHILD_UNIT_ID could identify ""MILLIMETERS OF MERCURY""."
+VALUE_TYPE,"704.106,.05",SET '0' FOR Extract; 1' FOR Delimited;,This field will indicate whether the observation values are delimited or not.
+VALUE_DELIMIT ER,"704.106,.06",NUMBER (ASCII 32-126),"This is the number between 32 and 126 (0 Decimal Digits) of the ASCII value for the character to be used as the delimiter per delimited values. A sample VALUE_DELIMITER could be ""47"" to signify the use of the character ""/"" as delimiter."
+VALUE_START_P OSITION,"704.106,.07",NUMBER (Between 1 and 250),"The ""child values"" may be presented in a string of data. This field is either the position or the delimited piece, of the data to begin extracting child values."
+VALUE_STOP_PO SITION,"704.106,.08",NUMBER (Between 1 and 250),"The ""child values"" may be presented in a string of data. This field is either the last position or the last delimited piece of the data. This is where extracting of child values is to stop."
+DESCRIPTION,"704.106,.09",FREE TEXT (1-50 char),"This is a DESCRIPTION of this observation/child term pair. A sample DESCRIPTION could be ""Systolic pressure""."

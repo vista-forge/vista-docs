@@ -1,0 +1,10 @@
+Package,Keys
+Outpatient Pharmacy,PSORPH
+Inpatient Medications,PSJU MGR
+Inpatient Medications,PSJI MGR
+Automatic Replenishment/Ward Stock,PSGWMGR
+Drug Accountability/Inventory Interface,PSAMGR
+Drug Accountability/Inventory Interface,PSA ORDERS
+Controlled Substances,PSDMGR
+National Drug File,PSNMGR
+Consolidated Mail Outpatient Pharmacy,PSXCMOPMGR

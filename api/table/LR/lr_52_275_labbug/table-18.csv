@@ -1,0 +1,10 @@
+STEP,ACTION,EXPECTED RESULT,OUTCOME,COMMENTS
+22,Enter <CR> at the prompt,Select RBC ANTIGENS PRESENT:,,
+23,Enter <CR> at the prompt,Select RBC ANTIGENS ABSENT:,,
+24,Enter <CR> at the prompt,Select HLA ANTIGEN PRESENT:,,
+25,Enter <CR> at the prompt,Select HLA ANTIGENS ABSENT:,,
+26,Enter <CR> at the prompt,BLOOD BANK COMMENTS: No existing text Edit? NO//,,
+27,Enter <CR> at the prompt,Select TRANSFUSION RECORD TRANSFUSION DATE/TIME:,,
+28,Enter <CR> at the prompt,Select Patient Name:,,
+29,Enter <CR> at the prompt,CD Change to new division DA Remove an accession DT Blood transfusion results ET Enter test data PR Previous records RS Request/select/xmatch blood components ... SI Special instructions SL Specimen log-in TA Add tests to a given accession. TD Delete test from an accession TL Test worklist WL Accession area worklist Select Blood bank patient Option:,,
+30,Enter <CR> at the prompt,D Donor ... I Inventory ... P Blood bank patient ... Q Inquiries ... Reports ... Supervisor ... W Ward ... Select Blood bank Option:,,

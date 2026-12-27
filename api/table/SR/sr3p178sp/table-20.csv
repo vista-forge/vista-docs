@@ -1,0 +1,15 @@
+col_1,col_2,col_3
+**Data**,**Segment/Sequence \#**,**V*IST*A Mapping**
+**Observation Results:**,,
+Number of Milliliters of Replacement Fluid Given Intravascularly During Operative Procedure,OBX-5 and 6,Surgery field: QTY OF FLUID (ml) (#1 of Subfile \#130.04)
+Time Monitor Applied to Patient,OBR-6,Surgery field: TIME INSTALLED (#1 of Subfile \#130.41)
+Time Monitor Removed from Patient,OBR-7,Surgery field: TIME REMOVED (#2 of Subfile \#130.41)
+Type of Physiologic Monitor Used During Case,OBX-3,Surgery field: MONITORS (#.01 of Subfile \#130.41)
+Person Applying the Monitor,OBX-16,Surgery field: APPLIED BY (#3 of Subfile \#130.41)
+Name of Medication,OBR-4,Surgery field: MEDICATIONS (#.01 of Subfile \#130.33)
+Date/Time Medication Administered,OBR-7,Surgery field: TIME ADM (#.01 of Subfile \#130.34)
+Medication Ordered By,OBR-16,Surgery field: ORDERED BY (#2 of Subfile \#130.34)
+Medication Dosage,OBX-5,Surgery field: DOSE (#1 of Subfile \#130.34)
+Medication Administered By,OBX-16,Surgery field: ADMIN BY (#3 of Subfile \#130.34)
+Medication Route,OBX-5,Surgery field: ROUTE (#4 of Subfile \#130.34)
+Anesthesia Technique Used During Case,OBR-4,Surgery field: ANESTHESIA TECHNIQUE (#.01 of Subfile \#130.06)

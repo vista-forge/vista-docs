@@ -1,0 +1,13 @@
+Menu Option,Description
+Enter Delivery Order,Use this option to create a delivery order
+Edit Delivery Order,"Use this option to edit a delivery order. You can edit delivery orders until you authorize the order with your electronic signature code. Once the order has been authorized and electronically signed, editing (amending) can only be done in the ‘Amendment to Delivery Order’ option."
+Enter Pharmaceutical PV Order,Use this option to place pharmaceutical delivery orders.
+Edit Pharmaceutical PV Order,Use this option to edit an existing pharmaceutical delivery order.
+Create Delivery Order from Repetitive Item List,Use this option to create delivery orders from a repetitive item list.
+Receive Delivery Order,Use this option to record the receipt of items on a delivery order
+Amendment to Delivery Order,Use this option to make changes to a delivery order after the IFCAP user has authorized the order with their electronic signature code.
+Adjustment Voucher to Delivery Order,Use this option to decrease the quantity received on a receiving report for a delivery order.
+Convert a Delivery Order to a 2237 Request (CD2),"Use this option to convert a delivery order into a VA Form 90-2237 (Request, Turn-in and Receipt for Property or Services.)"
+Convert a Delivery Order to a Purchase Card Order (CDP),Use this option to convert a delivery order into a purchase card order
+Cancel an Incomplete Delivery Order,Use this option to cancel an incomplete delivery order.
+Display Delivery Order,Use this option to display a delivery order.

@@ -1,0 +1,17 @@
+**File**,**Description**
+BabyFace.dcm,Ultrasound image (640x480 pixels)
+BoneScrw.dcm,CR image (2048x2577 pixels)
+Carotid.dcm,Ultrasound image (640x480 pixels)
+EyeCLens.dcm,(640x560 pixels)
+EyeClot.dcm,(640x560 pixels)
+EyeLens.dcm,(640x560 pixels)
+EyeSttch.dcm,(640x560 pixels)
+Fillings.dcm,IO image (811x644 pixels)
+GoldGate.dcm,"Picture of the Golden Gate Bridge in San Francisco, labeled as modality type OT (other) (640x480 pixels)."
+Implant.dcm,IO image (811x644 pixels)
+PaceMkr.dcm,CR image (1716x1910 pixels)
+Retina.dcm,(640x480 pixels)
+Roots.dcm,IO image (811x644 pixels)
+Skull.dcm,CR mage (2048x2577 pixels)
+Spine.dcm,CR image (2048x2495 pixels)
+test.txt_new,"Sample command file, used for modifying information in image headers."

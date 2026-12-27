@@ -1,0 +1,110 @@
+Workload Process to Use Case Mapping Table
+VBECS Process
+ABO Forward and reverse typing (patient)
+Record Testing: Patient ABO-Rh
+Invalidate Patient Testing: Patient ABO/Rh
+ABO Forward and reverse typing (patient) Repeat Test
+Invalidate Patient Testing: Patient ABO/Rh
+ABO forward typing (unit)
+Invalidate Unit ABO/RH Confirmation test
+ABO/Rh forward typing (unit)
+Invalidate Unit ABO/RH Confirmation test
+Accept Order
+Antibody identification Work-Up
+Invalidate ABID Test
+Antibody Screen (patient)
+Record Testing: Patient ABS test
+Invalidate Patient Testing ABS test
+Antibody Screen (patient) Repeat Test
+Invalidate Patient Testing ABS test
+"Antigen phenotyping, Single Test phase (QC)"
+"Antigen phenotyping, Multiple Test phases (QC)"
+Cancel Order
+Cancel Order
+"Crossmatch unit, electronic"
+"Crossmatch unit, serologic immediate spin"
+"Invalidate Patient Testing, serologic crossmatch"
+"Crossmatch unit, serological Coombs"
+Record Testing: Patient serologic crossmatch
+"Invalidate Patient Testing, serologic crossmatch"
+"Crossmatch, Repeat Test"
+"Invalidate Patient Testing, serologic crossmatch"
+Daily Rack Quality Control (QC)
+DAT (QC)
+Direct Antiglobulin Test (DAT)
+Record Testing: Patient DAT
+"Invalidate Patient Testing, DAT"
+Direct Antiglobulin Test (DAT) Repeat test
+"Invalidate Patient Testing, DAT"
+Deglycerolize unit
+"Invalidate Unit Status, Deglycerolize"
+Discard unit
+"Invalidate Unit Status, Discard"
+Freeze unit
+"Invalidate Unit Status, Freeze"
+Irradiate unit
+"Invalidate Unit Status, Irradiate"
+Leukoreduce unit
+"Invalidate Unit Status, Leukoreduce"
+Split unit
+"Invalidate Unit Status, Split"
+Rejuvenate unit
+"Invalidate Unit Status, Rejuvenate"
+Thaw
+"Invalidate Unit Status, Thaw"
+Wash unit
+"Invalidate Unit Status, Wash"
+Volume Reduce
+"Invalidate Unit Status, Volume Reduce"
+Issue unit
+Justification
+Login Equipment
+Login Reagent
+Login Supply
+Maintain Specimen
+Patient antigen phenotype (multiple phases)
+"Invalidate, Patient Antigen typing"
+Patient antigen phenotype (single phase)
+"Invalidate, Patient Antigen typing"
+Pool unit
+"Edit Unit, Inactive Unit (that was in a Pool)"
+"Invalidate unit status, Pool"
+Quarantine unit
+Release directed unit
+Release unit from patient back to inventory
+Release unit from Quarantine
+Return Issued unit
+Thaw/pool Cryo
+"Edit, Unit, Inactivate Unit (that was in a Thaw/Pool)"
+"Invalidate Unit status, Thaw/Pool"
+Transfuse Unit
+"Invalidate Unit Status, Transfused"
+Transfusion Reaction Investigation
+"Invalidate Patient Testing, TRW"
+"Unit Antigen phenotyping, Multiple Test phases"
+"Edit Unit, Invalidate Unit Antigen Typing"
+"Unit Antigen phenotyping, Single Test phase"
+"Edit Unit, Invalidate Unit Antigen Typing"
+Unit login
+"Edit Unit, Invalidate Unit Antigen Typing"
+Unit logout
+"Invalidate Unit Status, Transferred"
+Update Equipment Record
+Update Reagent Inventory
+Update Supply Inventory
+Patient ABO Automated
+"Invalidate patient testing, ABO/Rh"
+Antibody Screen/Indirect Coombs Automated
+"Invalidate patient testing, Antibody Screen"
+"Serologic Crossmatch, Major, Automated"
+"Invalidate patient testing, crossmatch"
+Direct Antiglobulin Test Automated
+"Invalidate patient testing, Direct Antiglobulin test"
+Patient Antigen Typing Automated
+"Invalidate patient testing, patient antigen typing"
+Blood Unit ABO Confirmation Test Automated
+"Invalidate unit testing, ABO Test"
+Blood Unit ABO/Rh Confirmation Test Automated
+"Invalidate unit testing, ABO/Rh"
+Blood Unit Antigen Typing Automated
+"Invalidate unit testing, Antigen Typing"

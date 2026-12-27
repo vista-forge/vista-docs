@@ -1,0 +1,10 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+10,"The following is displayed: EXPIRATION DATE/TIME: T+35 (JAN 31, 2001) note: displayed date will be current +35.",Enter “T+35” for the EXPIRATION DATE/TIME.,,
+11,The following is displayed: UNIT ID: UNIT ID: LZ02274,Scan a previously unused CODABAR Unit ID barcode label (49LZ 02274).,,
+12,The following is displayed: ABO/Rh: (Bar code) B POS,Scan a CODABAR barcode label representing B POSITIVE as the ABO/RH.,,
+13,"The following is displayed: EXPIRATION DATE/TIME: T+35 (JAN 31, 2001) note: displayed date will be current +35.",Enter “T+35” for the EXPIRATION DATE/TIME.,,
+14,The following is displayed: UNIT ID: (Bar code) UNIT ID: 49LZ02275,Scan a previously unused CODABAR Unit ID barcode label (49LZ 02275).,,
+15,The following is displayed: ABO/Rh: (Bar code) B POS,Scan a CODABAR barcode label representing B POSITIVE as the ABO/RH.,,
+16,"The following is displayed: EXPIRATION DATE/TIME: T+35 (JAN 31, 2001) note: displayed date will be current +35.",Enter “T+35” for the EXPIRATION DATE/TIME.,,
+17,The following is displayed: UNIT ID: (Bar code) UNIT ID: LZ022776,Scan a previously unused CODABAR Unit ID barcode label (49LZ 02276).,,
+18,The following is displayed: ABO/Rh: (Bar code) B POS,Scan a CODABAR barcode label representing B POSITIVE as the ABO/RH.,,

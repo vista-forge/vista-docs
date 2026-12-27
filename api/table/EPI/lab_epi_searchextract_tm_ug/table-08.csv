@@ -1,0 +1,19 @@
+ERROR NUMBER,FIELD NAME,EDIT DESCRIPTION,ERROR MESSAGE
+000 Series Miscellaneous,,,
+001,Message Control ID,Must not be blank,Message control ID was blank
+002,Batch Sending Facility,Sending Station not valid. (Refer to table AA001),Invalid Batch Sending Facility.
+003,Segment Name,PID Segment missing. Do not edit for the existence of PID when NTE segments are present.,PID Segment missing.
+004,Segment Name,PV1 Segment missing. Do not edit for the existence of PV1 when NTE segments are present.,PV1 Segment missing.
+005,Segment Name,Invalid Segment name.,Invalid HL7 Segment name.
+006,Message Creation Date,Must a valid date.,Message Creation Date is invalid.
+007,Message Creation Time,Must a valid time.,Message Creation Time is invalid.
+100 Series NTE Totals Segment,,,
+100,Action Ind,Currently not being used.,Currently not being used.
+105,Totals Total Count,"Must be numeric, if Action Ind is 'T '.",NTE Totals Total Count was not numeric.
+110,Negative Input Ind,"Must be 'N', if Action Ind is not 'T '.",Negative Input Ind was not 'N'.
+200 Series PID Segment,,,
+200,Patient Name,Required. Must be alpha numeric. Must not be all numeric. Must not be all blanks.,"Patient Name is missing, or not alphanumeric, or all numeric, or all blanks."
+205,Patient Date of Birth,Not required. Must be less than the processing year.,"Date of Birth is after the Date of transmission. (Also see W03, W04, and W05)"
+210,Patient Sex,Not required. Must be blank or match table. (Refer to table 0001),Sex code is not blank or a valid code. (Refer to table 0001)
+215,Patient Race,Not required. Must be blank or a valid code. (Refer to table VA07),Race code is not blank or a valid code. (Refer to table VA07)
+220,Patient Address,Must be blank or 'H'.,Patient Address is not blank or 'H'.

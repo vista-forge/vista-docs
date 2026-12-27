@@ -1,0 +1,21 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+Primary Activity Provider Code/Name,5,XCN,250,NS,False,0,0,,,,,9.6.1.5
+Origination Date/Time,6,TS,0,NS,False,0,0,,,,,
+Transcription Date/Time,7,TS,26,RE,False,0,1,,,,,9.6.1.7
+HL7 Definition:,,,,,,,,,,,,
+This field is required if the the document was transcribed. This field will not be stored in TIU.,,,,,,,,,,,,
+Date/Time,1,NM,26,RE,,0,1,,,,200602281530,8925; 1307 DICTATION DATE (13;7) \[D\]
+Implementation Note:,,,,,,,,,,,,
+YYYYMMDD\[HHHMM\[SS\[.SSSS\]\]\]\[+-ZZZZ\],,,,,,,,,,,,
+degree of precision,2,ST,0,NS,,0,0,,,,,
+Edit Date/Time,8,TS,0,NS,False,0,0,,,,,9.6.1.8
+Originator Code/Name,9,XCN,250,R,False,1,1,,,,,9.6.1.9
+HL7 Definition:,,,,,,,,,,,,
+"Author & expected signer. This field identifies the person who originated (i.e., dictated) the document and is expected to enter the first-line signature for the document. TIU will use this field to populate two fields in TIU DOCUMENT file \#8925: field 1202 AUTHOR/DICTATOR; field 1204 EXPECTED SIGNER",,,,,,,,,,,,
+"If the Document Completion Status is LA/Legally Authenticated, TIU will check for a date in the signer field TXA.22.15.1 Authentication Person, Time Stamp. If the date is there, TIU will use the signature block information for this person to apply an electronic signature to this note for EXPECTED SIGNER. The date of signature in VistA will be NOW.",,,,,,,,,,,,
+ID number (ST),1,ST,30,R,,1,1,,,,33234,"NEW PERSON file \#200, field .001 IEN"
+HL7 Definition:,,,,,,,,,,,,
+SSN or DUZ of a person in VistA NEW PERSON file \#200. Must have value in TXA 9.9.1 Originator Code/name namespace to determine which number: USVHA for DUZ; USSSA for SSN,,,,,,,,,,,,
+family name,2,FN,30,R,,1,1,,,,,
+HL7 Definition: Test data must conform to confidentiality rules.,,,,,,,,,,,,

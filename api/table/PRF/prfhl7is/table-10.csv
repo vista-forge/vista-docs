@@ -1,0 +1,9 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION
+1,4,SI,R,,,Set ID – NTE,“1”
+3,80,FT,O,1,,Comment,“A” for approval or “D” for denial in RSP^K11 message. Request reason in QBP^Q11 message
+3,80,FT,O,2,,Comment,"Response reason in RSP^K11 message. This field is used in RSP^K11 message only, it’s blank in QBP^Q11 message"
+4,2,CWE,O,,,Comment Type,“RE”
+5,50,XCN,O,,,Entered by,In QBP^Q11 message: Requester’s name from field 200/.01 In RSP^K11 message: Approver’s name from field 200/.01
+5.14,8,HD,R,,,Assigning Facility,
+5.14.2,7,FT,R,,,Universal ID,Station # of facility or division.
+6,24,DTM,O,,,Entered Date/Time,In QBP^Q11 message: Request timestamp In RSP^K11 message: Approval/denial timestamp

@@ -1,0 +1,15 @@
+FIELD NAME,BRIEF DESCRIPTION
+,
+EMPLOYEE NAME,"The employee’s name in the following format: LAST NAME followed by a comma; FIRST NAME or INITIAL; followed by a blank space; MIDDLE NAME or INITIAL; if applicable a blank space, JR, SR or INITIAL. Example: LASTNAME,FIRSTNAME MI JR No periods are placed after either initials or titles."
+,
+STATION NUMBER,The number assigned to a Department of Veterans Affairs (VA) Installation for identification and control purposes.
+,
+T & L UNIT,Time and Leave Unit. A number that identifies a specific group of employees for time and leave tracking purposes.
+,
+SSN,The number used for identification and control purposes to refer to an employee.
+,
+NORMAL HOURS,This field contains the number of normal hours an employee is scheduled to work in a pay period
+,
+DUTY BASIS,"Code identifies the time basis that an employee is scheduled to work. An employee may have a full-time (1), part-time (2), intermittent (3) basis work schedule."
+,
+PAY PLAN,Code identifies the pay system under which the employee's Compensation is determined.

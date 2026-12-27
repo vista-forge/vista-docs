@@ -1,0 +1,15 @@
+IU#,Functionality,Description of Intended Uses
+I1,Inventory - General,Provision of a unique cumulative unit history record for each individual blood component based on the data elements detailed above for the BLOOD INVENTORY file (#65).
+I2,,Maintenance of patient record confidentiality for test results/transfusion histories by providing different levels of security access such that the type of data access can be defined by individual user.
+I3,Inventory - General,Site specific control to set up the entries in the BLOOD PRODUCT file (#66) for component specific requirements and algorithms to reflect the facility operating procedures. See Section IX for a listing of the data elements and the descriptions of their use.
+I4,Inventory - General,Record updates immediately upon data entry.
+I5,Inventory - General,Limited simultaneous access by multiple terminals/ users to the same unit record for purposes of data entry in specified options.
+I6,Inventory - General,Accommodation of the use of a bar code reader for entry of the unit ID
+I7,Inventory - General,Accommodation of the use of a bar code reader for entry of the component (blood product code)
+I8,Inventory - General,Accommodation of the use of a bar code reader for entry of the expiration date
+I9,Inventory - General,"Limited access to only units assigned to the same division as the user, based on a comparison of the division assigned to the unit and the division currently assigned to the user."
+I10,Inventory - General,"Tracking of the person entering test results and/or performing various steps in the process, (i.e., the person entering the computer)."
+I11,Inventory - General,Tracking of changes in verified data for specific data elements defined for the BLOOD INVENTORY file (#65)- see Section IX for listing by data element
+I12,Inventory - General,Tracking of verified data entered for specific data elements defined for the BLOOD INVENTORY file (#65) and LAB DATA file (#63) when data is entered/edited via the supervisory edit options requiring a higher level of security.
+I13,"Inventory-Receipt, Shipment and Discard of Units",Entry of an exact date and time for the date/time received.
+I14,"Inventory-Receipt, Shipment and Discard of Units",Check of the existing entries in BLOOD INVENTORY file (#65) during the entry of a unit ID to prevent entry of a duplicate unit ID of the same component.

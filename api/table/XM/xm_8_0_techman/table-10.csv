@@ -1,0 +1,31 @@
+col_1,col_2
+BANNER,"A line of text with a user's name and domain, which is displayed to everyone who sends mail to the user."
+BSCP,"Block Mode Simple Communications Protocol, a procedure used for message transmission with error checking."
+BULLETIN,A form letter often triggered by a VA FileMan field.
+DEVICE,"A terminal, printer, modem, or other type of hardware or equipment associated with a computer. A host file of an underlying operating system may be treated like a device in that it may be written to (e.g., for spooling)."
+DOMAIN,A site for sending and receiving mail.
+INITIALIZATION,The process of setting variables in a program to their starting value.
+INPUT TRANSFORM,An executable string of M code that is used to check the validity of input and converts it into an internal form for storage.
+KEYWORD,A reference name that calls a help frame when entered at a message prompt.
+LINE EDITOR,This is VA FileMan's special line-oriented text editor. This editor is used for the word-processing data type.
+LOCAL,The system that a user is currently signed on to.
+LOG IN/ON,The process of gaining access to a computer system.
+LOG OUT/OFF,The process of exiting from a computer system.
+MAIL BASKET,"Mail baskets provide a way of saving messages in a sorted fashion similar to a filing system. Mail baskets are created at the ""Message action"" prompt by typing in ""S"" to save, then the name you wish to call the basket. If the basket already exists, the message will be sent to it. If the basket does *not* exist, you will be asked if you want it created. Placing a message in a mail basket other than the IN or Waste baskets protects the message from being automatically purged when the IN BASKET PURGE is run."
+MESSAGE-ID,"A message identifier that shows the time of transmission, the message number, and the domain name of the message."
+MULTIMEDIA MAIL,"Multimedia Mail gives the capability of attaching Binary Large OBjects (BLOBs) to electronic messages so that images, spreadsheets, graphs, and other operating system files that are not pure ASCII text, may be sent and received either locally or across the network."
+PHYSICAL LINK DEVICE,Hardware used to establish outgoing communication.
+"""PLAYING A SCRIPT""","A method of opening a transmission link for a message, used to force message transmission of message and testing."
+POLLER,"An option that opens the transmission line to all domains with ""P"" in the Flags field."
+POSTMASTER,"The basket where message queues are stored. Also, the person who manages this basket for a particular site."
+PROTOCOL,"Code containing logic for opening and closing links, and for sending/receiving transmissions."
+PURGE,A procedure used to delete messages or message pointers.
+QUEUE,A list that stores messages destined for a given domain.
+REMOTE,Any system that a user is not signed on to.
+SCRIPT,A set of MailMan commands and transmission scripts to a remote domain in the DOMAIN file (#4.2).
+SERVER,An automatic mail reader for internal messages.
+SMTP,Simple Mail Transport Protocol. The primary transport protocol for MailMan.
+SWP,**S**liding **W**indow **P**rotocol.
+TRANSMISSION SCRIPT,List of commands for directing a message stored in the TRANSMISSION SCRIPT field.
+VALIDATION NUMBER,A security check number that must be in the domains of both the sending and receiving sites.
+WRAP-AROUND MODE,"Text that is fit into available column positions and automatically wraps to the next line, sometimes by splitting at word boundaries (spaces)."

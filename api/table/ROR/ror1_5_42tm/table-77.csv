@@ -1,0 +1,22 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,Field Name,CCR
+1,10,NM,R,,,Key,See Notes
+2,8,DT,O,,,Treatment “From” Date,See Notes
+3,8,DT,O,,,Treatment “To” Date,See Notes
+4,2,NM,O,,,Discharge Type Code,See Notes
+5,9,ST,O,,,Billed Charges,See Notes
+6,8,ST,O,,,Amount Paid,See Notes
+7,8,DT,R,,,Date Finalized,See Notes
+8,30,ST,O,,,Discharge DRG,See Notes
+9,8,DT,O,,,Date of Admission,See Notes
+10,8,DT,O,,,Date of Discharge,See Notes
+11,5,NM,O,,,Covered Days,See Notes
+12,7,ST,O,,,ICD 1,See Notes
+13,7,ST,O,,,ICD 2,See Notes
+14,7,ST,O,,,ICD 3,See Notes
+15,7,ST,O,,,ICD 4,See Notes
+16,7,ST,O,,,ICD 5,See Notes
+17,6,ST,O,,,Procedure 1,See Notes
+18,6,ST,O,,,Procedure 2,See Notes
+19,6,ST,O,,,Procedure 3,See Notes
+20,6,ST,O,,,Procedure 4,See Notes
+21,6,ST,,,,Procedure 5,See Notes

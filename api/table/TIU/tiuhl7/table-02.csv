@@ -1,0 +1,15 @@
+col_1
+Implementation Note:
+This MWB profile defines the HL7 MDM T02 message COTS applications can use to upload text data into VistA Text Integration Utilities (TIU) documents. The COTS application must have access to the VA WAN and must have a relationship with a VHA site . The COTS package must also have patient specific information that the site wants uploaded into a TIU document.
+"The vendor should work closely with their VHA contact as they prepare their HL7 message. The COTS package will establish a trigger event that creates an unsolicited MDM/T02 message and sends it to VistA. The HL7 message will contain document text in a format approved by their VA contact, along with the exact title of a TIU document that exists at the receiving VHA site."
+"Important: The location of the title in the TIU hierarchy determines the document type, not the content of the HL7 message. The following TIU document types are supported:"
+Progress Note TIU PROGRESS NOTES document class must be associated with a visit
+Consult Note TIU CONSULTS document class must be linked to an existing consult
+Discharge Summary TIU DISCHARGE SUMMARY document class must be associated with an admission
+Surgery Report TIU SURGICAL REPORTS document class must be an existing TIU stub note
+Other TIU document classes with special processing are not supported by this software:
+Not Supported: Patient Record Flags document class
+Not Supported: Addendum document class
+Not Supported: Clinical Procedures document class
+"The HL7 message will be processed if, at the receiving VistA location, TIU can: Identify a unique patient; Identify a unique person who is the author or cosigner of the document; Locate the exact document title; Locate other information required for the specific TIU document types. The HL7 message can also include specific user information to create a signed document."
+"If the HL7 message passes all TIU validations and TIU is able to create/update a TIU document, an Application Acknowledgement HL7 message will be returned to the COTS package."

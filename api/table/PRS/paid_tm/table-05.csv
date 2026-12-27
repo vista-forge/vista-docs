@@ -1,0 +1,19 @@
+col_1,col_2,col_3,col_4
+452,STUDENT NAME,AB,"Indicates the latest time/date a particular type of inservice class was taken. It includes the class type, the class, the \#200 File pointer for the employee, and the inverse start date for the class."
+452,PROGRAM/ CLASS TITLE,AC,"Indicates the latest time/date a particular type of inservice class was taken. It includes the class type, the class, the \#200 File pointer for the employee, and the inverse start date for the class."
+452,BEGINNING DATE,AD,"Indicates the latest time/date a particular type of inservice class was taken. It includes the class type, the class, the \#200 File pointer for the employee, and the inverse start date for the class."
+452,STUDENT NAME,AE,Indexes continuing education classes by type (local/non-local).
+452,PROGRAM/ CLASS TITLE,AF,Indexes Student Tracking File entries by each class/date occurrence.
+452,PROGRAM/ CLASS TITLE,AK,This is used to look up each class which has been entered in the Education Tracking File.
+452,BEGINNING DATE,AL,Indexes Student Tracking File entries by class/date occurrence.
+452,PROGRAM/ CLASS TITLE,CLS,This is an inverted date MUMPS cross reference by class/date.
+452,BEGINNING DATE,D,This is an inverted date MUMPS cross reference by class/date.
+452,PROGRAM/ CLASS TITLE,D1,This is an inverted date MUMPS cross reference by class/date.
+452,PROGRAM/ CLASS TITLE,E,"Indicates the latest time/date a particular type of inservice class was taken. It includes the class type, the class, the \#200 File pointer for the employee, and the inverse start date for the class."
+452,BEGINNING DATE,H,Indexes Student Tracking File entries by beginning date.
+452,LOCAL NON-LOCAL,LOC1,"Indexes continuing education classes by type (local-non/local) employee, and internal entry number."
+452,TYPE OF EDUCATION,F,"Indicates the latest time/date a particular type of inservice class was taken. It includes the class type, the class, the \#200 File pointer for the employee, and the inverse start date for the class."
+452,TYPE OF EDUCATION,LOC2,"Indexes continuing education classes by type (local-non/local) employee, and internal entry number."
+452,SERVICE/ SECTION/ LOCATION,SER,Indexes Student Tracking File entries by employee service.
+452.1,TYPE OF EDUCATION,C,Used to sort/lookup inservice class types.
+452.1,SERVICE,TRIG-GER,This trigger updates the sponsoring service field in the PRSE Education Registration File (452.8).

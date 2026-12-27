@@ -1,0 +1,15 @@
+Abbreviation,Full Name,Control Code
+ET,End Text,N/A
+ETF,End Text Field,N/A
+EB,End Barcode,"W ""\<STX\>H8;o50,40;f3;c7;h2;w2;d0,80;\<ETX\>"",!"
+EBF,End Barcode Field,N/A
+EL,End Label,"W ""\<STX\>\<ETB\>\<ETX\>"",!"
+FE,Format End,N/A
+FI,Format Initialization,"W ""\<STX\>\<ESC\>C\<ETX\>"",!,""\<STX\>\<ESC\>P\<ETX\>"",!,""\<STX\>E2;F2\<ESC\>\<ETX\>"",!"
+FI1,Format Initialization 1,"W ""\<STX\>H7;o30,260;f3;c7;h2;w2;d0,80;\<ETX\>"",!,""\<STX\>H6;o50,440;f3;c7;h2;w2;d0,20;\<ETX\>"",!,""\<STX\>H5;o50,260;f3;c7;h2;w2;d0,20;\<ETX\>"",!,""\<STX\>H4;o70,260;f3;c7;h2;w2;d0,20;\<ETX\>"",!"
+FI2,Format Initialization 2,"W ""\<STX\>H3;o90,260;f3;c7;h2;w2;d0,20;\<ETX\>"",!,""\<STX\>H2;o110,260;f3;c7;h2;w2;d0,20;\<ETX\>"",!,""\<STX\>H1;o110,40;f3;c7;h2;w2;d0,20;\<ETX\>"",!,""\<STX\>H0;o130,40;f3;c7;h2;w2;d0,40;\<ETX\>"",!"
+SB,Start Barcode,"W ""\<STX\>""\_TEXT\_""\<ETX\>"",!"
+SBF,Start Barcode Field,"S PSBTYPE=\$S(PSBSYM=""I25"":""c2,0"",PSBSYM=""128"":""c6,0"",1:""c0,0"") W ""\<STX\>B8;o85,40;f3;""\_PSBTYPE\_"";i1;do,25;p@;\<ETX\>"",!,""\<STX\>I8;h1;w1;\<ETX\>"",!"
+SL,Start Label,"W ""\<STX\>R;\<EXT\>"",!,""\<STX\>\<ESC\>E2\<EXT\>"",!"
+ST,Start Text,"W ""\<STX\>""\_TEXT\_""\<CR\>\<ETX\>"",!"
+STF,Start Text Field,N/A

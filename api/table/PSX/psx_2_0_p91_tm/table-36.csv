@@ -1,0 +1,3 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+Set ID = 7,1,4,ST,R,N,,,
+Patient Medication Instructions,2,100,FT,R,N,,,This is field is limited to 100 characters.

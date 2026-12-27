@@ -1,0 +1,13 @@
+FIELD NAME,BRIEF DESCRIPTION
+,
+ESR SPECIAL CODE,A code which further describes the TYPE OF TIME entered. Only the appropriate choices that correspond to the TYPE OF TIME entered will be allowed. Enter a ? for a list of the appropriate choices.
+,
+ESR MEAL TIME,"The amount of time, if any, you took for a meal time."
+,
+DAILY ESR REMARKS,Any further comments you would like to enter.
+,
+ESR DAILY STATUS,The status of the part-time physician's daily Electronic Subsidiary Record (ESR). The possible values are: NOT STARTED PENDING SIGNED RESUBMIT APPROVED DAY OFF.
+,
+PT PHYSICIAN DATE/TIME STAMP,The Date and Time the part-time physician electronically signed their daily ESR record.
+,
+ESR SUPERVISOR REMARKS,Comments entered by the Supervisor after they have marked a daily ESR as RESUBMIT. This can be text up to 17 characters.

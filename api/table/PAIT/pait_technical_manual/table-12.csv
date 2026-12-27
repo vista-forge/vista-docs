@@ -1,0 +1,13 @@
+SEQ,LEN,DT,R/O/C,RP/#,TBL#,ITEM#,Element Name,VistA Description
+1,4,SI,R,,,00902,Set ID - AIL,Sequential Number
+2,1,ID,C,,,00763,Segment Action Code,Not used
+3,90,PL,C,,,00903,Location Resource ID,Clinic Name Components 1. Clinic IEN (20) 2. Null 3. Null 4. Null 5. Null 6. Null 7. Null 8. Null 9. Clinic name (60)
+4,100,CE,R,,5-33,00904,Location Type,DSS ID Components DSS Clinic ID code (3) Description (40) ‘DSS Clinic ID” (13)
+5,100,CE,O,,5-33,00905,Location Group,DSS credit stop DSS credit stop code (3) Description (40) “DSS Credit Stop” (15)
+6,26,TS,C,,,01202,Start Date/Time,Not used
+7,20,NM,C,,,00891,Start Date/Time Offset,Not used
+8,200,CE,C,,,00892,Start Date/Time Offset Units,Not used
+9,20,NM,O,,,00893,Duration,Not used
+10,200,CE,O,,,00894,Duration Units,Not used
+11,10,IS,C,,,00895,Allow Substitution Code,Not used
+12,200,CE,C,,,00889,Filler Status Code,Not used

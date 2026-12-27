@@ -1,0 +1,272 @@
+IEN,VA Code,X12 Code,Provider Type,Classification,Area of Specialization,Date Inactivated
+359,V010300,103S00000N,Behavioral Health and Social Service,Psychoanalyst,,7/1/2005
+360,V010301,103SA1800N,Behavioral Health and Social Service,Psychoanalyst,Affiliate,7/1/2005
+361,V010302,103SA1400N,Behavioral Health and Social Service,Psychoanalyst,Associate,7/1/2005
+335,V040100,1327D0700N,Dietary and Nutritional Service,Dietary Manager,Dietary Management,7/1/2005
+233,V060801,152WC0800N,Eye and Vision Services,Optometrist,Contact Lens,7/1/2005
+309,V070935,163WX1000N,Nursing Service,Registered Nurse,Operating Room,7/1/2005
+320,V070946,163WP2200N,Nursing Service,Registered Nurse,Post-Anesthesia,7/1/2005
+680,V082200,173W00000X,Other Service,Registered Nurse,,7/1/2005
+252,V090200,1847P3400N,Pharmacy Service,Technician,Pharmacy,7/1/2005
+684,V090201,184700000X,Pharmacy Service,Technician,,7/1/2005
+537,V100316,364SN0004N,Physician Assistants & Advanced Practice Nursing,Clinical Nurse Specialist,"Neonatal, High-Risk",7/1/2005
+549,V100332,364SR1300N,Physician Assistants & Advanced Practice Nursing,Clinical Nurse Specialist,Rural Health,7/1/2005
+561,V100612,363LP0223N,Physician Assistants & Advanced Practice Nursing,Nurse Practitioner,Pediatrics: Acute Care,7/1/2005
+1,V110000,203B00000N,Physicians (M.D. and D.O.),Physician/Osteopath,,7/1/2005
+2,V110100,203BA0401N,Physicians (M.D. and D.O.),Physician/Osteopath,Addiction Medicine,7/1/2005
+5,V110200,203BA0200N,Physicians (M.D. and D.O.),Physician/Osteopath,Allergy,7/1/2005
+3,V110300,203BA0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,Allergy & Immunology,7/1/2005
+4,V110301,203BI0005N,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory: Allergy & Immunology",7/1/2005
+6,V110400,203BA0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,Anesthesiology,7/1/2005
+7,V110401,203BC0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,Critical Care Medicine: Anesthesiology,7/1/2005
+8,V110402,203BP0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pain Management - Anesthesiology,7/1/2005
+685,V110403,203BA0004X,Physicians (M.D. and D.O.),Physician/Osteopath,Anesthesiology: Pediatric Anesthesiology,7/1/2005
+695,V110404,203BP0000X,Physicians (M.D. and D.O.),Physician/Osteopath,Pain Management,7/1/2005
+9,V110500,203BB0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Body Imaging,7/1/2005
+10,V110600,203BC0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Cardiology,7/1/2005
+11,V110700,203BD0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatology,7/1/2005
+12,V110701,203BI0002N,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory Dermatological",7/1/2005
+13,V110702,203BD0901N,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatopathology: Dermatology,7/1/2005
+686,V110703,203BD0002X,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatology: Pediatric Dermatology,7/1/2005
+14,V110800,203BE0004Y,Physicians (M.D. and D.O.),Physician/Osteopath,Emergency Medicine,7/1/2005
+15,V110801,203BT0002Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Toxicology, Medical: Emergency Medicine",7/1/2005
+17,V110803,203BS0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine: Emergency Medicine,7/1/2005
+687,V110804,203BE0005X,Physicians (M.D. and D.O.),Physician/Osteopath,Emergency Medicine: Undersea and Hyperbaric Medicine,7/1/2005
+18,V110900,203BF0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Family Practice,7/1/2005
+19,V110901,203BG0301Y,Physicians (M.D. and D.O.),Physician/Osteopath,Geriatric Medicine: Family Practice,7/1/2005
+20,V110902,203BS0002Y,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine: Family Practice,7/1/2005
+21,V111000,203BG0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,General Practice,7/1/2005
+22,V111100,203BG0302Y,Physicians (M.D. and D.O.),Physician/Osteopath,Geriatric Medicine: General Practice,7/1/2005
+23,V111200,203BH0003Y,Physicians (M.D. and D.O.),Physician/Osteopath,Hematology & Oncology,7/1/2005
+26,V111500,203BI0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine,7/1/2005
+27,V111501,203BA0002Y,Physicians (M.D. and D.O.),Physician/Osteopath,Adolescent Medicine: Internal Medicine,7/1/2005
+28,V111502,203BC0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,Cardiac Electrophysiology,7/1/2005
+29,V111503,203BC2500Y,Physicians (M.D. and D.O.),Physician/Osteopath,Cardiovascular Disease,7/1/2005
+30,V111504,203BI0006N,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory: Internal Medicine",7/1/2005
+31,V111505,203BC0202Y,Physicians (M.D. and D.O.),Physician/Osteopath,Critical Care Medicine: Internal Medicine,7/1/2005
+32,V111506,203BE0101Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Endocrinology, Diabetes & Metabolism",7/1/2005
+33,V111507,203BG0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Gastroenterology,7/1/2005
+34,V111508,203BG0303Y,Physicians (M.D. and D.O.),Physician/Osteopath,Geriatric Medicine: Internal Medicine,7/1/2005
+35,V111509,203BH0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Hematology: Internal Medicine,7/1/2005
+36,V111510,203BI0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,Infectious Diseases,7/1/2005
+37,V111511,203BX0202Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Oncology, Medical",7/1/2005
+38,V111512,203BN0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,Nephrology,7/1/2005
+39,V111513,203BP1001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pulmonary Diseases,7/1/2005
+40,V111514,203BP1003Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pulmonary Medicine,7/1/2005
+41,V111515,203BR0500Y,Physicians (M.D. and D.O.),Physician/Osteopath,Rheumatology,7/1/2005
+42,V111516,203BS0003Y,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine: Internal Medicine,7/1/2005
+688,V111517,203BI0008X,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Hepatology,7/1/2005
+691,V111518,203BI0011X,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Interventional Cardiology,7/1/2005
+689,V111519,203BI0009X,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Pediatrics,7/1/2005
+708,V111520,203BP3700X,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Peripheral Vascular Disease,7/1/2005
+690,V111521,203BI0010X,Physicians (M.D. and D.O.),Physician/Osteopath,Internal Medicine: Pulmonary Critical Care Medicine,7/1/2005
+43,V111600,203BL0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,Laboratory Medicine,7/1/2005
+692,V111610,203BL0001X,Physicians (M.D. and D.O.),Physician/Osteopath,Legal Medicine,7/1/2005
+45,V111800,203BM0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,Medical Diseases of the Chest,7/1/2005
+46,V111900,203BG0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Medical",7/1/2005
+47,V111901,203BG0202Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Clinical Biochemical",7/1/2005
+48,V111902,203BG0204Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Clinical Biochemical/ Molecular",7/1/2005
+49,V111903,203BC0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Cytogenetics, Clinical",7/1/2005
+50,V111904,203BG0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Clinical (M.D.)",7/1/2005
+51,V111905,203BG0203Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Genetics, Clinical Molecular",7/1/2005
+693,V111906,203BM0001X,Physicians (M.D. and D.O.),Physician/Osteopath,Medical Genetics: Molecular Genetic Pathology,7/1/2005
+52,V112000,203BN0200N,Physicians (M.D. and D.O.),Physician/Osteopath,Neopathology,7/1/2005
+53,V112100,203BN0400Y,Physicians (M.D. and D.O.),Physician/Osteopath,Neurology,7/1/2005
+694,V112101,203BN0006X,Physicians (M.D. and D.O.),Physician/Osteopath,Neurological Surgery: Pediatric Neurological Surgery,7/1/2005
+55,V112200,203BN0402Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Neurology, Child",7/1/2005
+54,V112300,203BN0700Y,Physicians (M.D. and D.O.),Physician/Osteopath,Neuroradiology,7/1/2005
+58,V112400,203BN0901Y,Physicians (M.D. and D.O.),Physician/Osteopath,Nuclear Cardiology,7/1/2005
+59,V112500,203BN0902Y,Physicians (M.D. and D.O.),Physician/Osteopath,Nuclear Imaging & Therapy,7/1/2005
+56,V112600,203BN0900Y,Physicians (M.D. and D.O.),Physician/Osteopath,Nuclear Medicine,7/1/2005
+57,V112601,203BN0903Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Nuclear Medicine, In Vivo & In Vitro",7/1/2005
+66,V112800,203BX0000N,Physicians (M.D. and D.O.),Physician/Osteopath,Obstetrics,7/1/2005
+61,V112900,203BX0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Obstetrics & Gynecology,7/1/2005
+62,V112901,203BC0203Y,Physicians (M.D. and D.O.),Physician/Osteopath,Critical Care Medicine: OB/GYN,7/1/2005
+63,V112902,203BX0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Oncology, Gynecologic",7/1/2005
+64,V112903,203BM0101Y,Physicians (M.D. and D.O.),Physician/Osteopath,Maternal & Fetal Medicine,7/1/2005
+65,V112904,203BE0102Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Endocrinology, Reproductive",7/1/2005
+67,V113000,203BX0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,Ophthalmology,7/1/2005
+718,V113001,203BX0006X,Physicians (M.D. and D.O.),Physician/Osteopath,Opthalmology: Pediatric Opthalmology,7/1/2005
+69,V113200,203BX2100Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Osteopathic Manipulative Medicine, Special Proficiency",7/1/2005
+70,V113300,203BX0500Y,Physicians (M.D. and D.O.),Physician/Osteopath,Otolaryngology,7/1/2005
+71,V113301,203BX0901N,Physicians (M.D. and D.O.),Physician/Osteopath,Otology & Neurotology,7/1/2005
+72,V113302,203BP0212Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Otolaryngology,7/1/2005
+73,V113400,203BX0900N,Physicians (M.D. and D.O.),Physician/Osteopath,Otology,7/1/2005
+74,V113500,203BX0600Y,Physicians (M.D. and D.O.),Physician/Osteopath,Otorhinolaryngology,7/1/2005
+75,V113600,203BS0130Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Otorhinolaryngology & Facial Plastic Surgery",7/1/2005
+76,V113700,203BP0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pathology,7/1/2005
+77,V113701,203BP0102Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Anatomic & Clinical",7/1/2005
+78,V113702,203BP0101Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Anatomic",7/1/2005
+79,V113703,203BP0103Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Anatomic & Laboratory Medicine",7/1/2005
+80,V113704,203BB0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Blood Banking & Transfusion Medicine,7/1/2005
+81,V113705,203BP0104Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Chemical",7/1/2005
+82,V113706,203BP0105Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Clinical",7/1/2005
+83,V113707,203BC0500Y,Physicians (M.D. and D.O.),Physician/Osteopath,Cytopathology,7/1/2005
+84,V113708,203BD0900Y,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatopathology,7/1/2005
+85,V113709,203BF0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,Forensic Pathology,7/1/2005
+86,V113710,203BH0002Y,Physicians (M.D. and D.O.),Physician/Osteopath,Hematology: Pathology,7/1/2005
+87,V113711,203BI0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Immunopathology,7/1/2005
+88,V113712,203BM0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,Medical Microbiology,7/1/2005
+89,V113713,203BN0500Y,Physicians (M.D. and D.O.),Physician/Osteopath,Neuropathology,7/1/2005
+90,V113714,203BP0213Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Pathology,7/1/2005
+697,V113715,203BP0003X,Physicians (M.D. and D.O.),Physician/Osteopath,Pathology: Selective Pathology,7/1/2005
+701,V113716,203BP0007X,Physicians (M.D. and D.O.),Physician/Osteopath,Pathology: Molecular Genetic Pathology,7/1/2005
+91,V113800,203BP0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Allergy & Immunology,7/1/2005
+92,V113900,203BP0209Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Intensive Care,7/1/2005
+93,V114000,203BP0211Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Neurology,7/1/2005
+702,V114001,203BP0008X,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatrics: Neurodevelopmental Disabilities,7/1/2005
+700,V114002,203BP0006X,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatrics: Developmental - Behavioral Pediatrics,7/1/2005
+94,V114100,203BP0806N,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Pediatric",7/1/2005
+96,V114200,203BP0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatrics,7/1/2005
+97,V114201,203BA0003Y,Physicians (M.D. and D.O.),Physician/Osteopath,Adolescent Medicine: Pediatrics,7/1/2005
+98,V114202,203BI0007N,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory: Pediatric",7/1/2005
+99,V114203,203BP0220N,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Medical Toxocology,7/1/2005
+100,V114204,203BN0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Neonatal-Perinatal Medicine,7/1/2005
+101,V114205,203BP0202Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Cardiology,7/1/2005
+102,V114206,203BP0203Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Critical Care Medicine,7/1/2005
+103,V114207,203BP0204Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Emergency Medicine,7/1/2005
+104,V114208,203BP0205Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Endocrinology,7/1/2005
+105,V114209,203BP0206Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Gastroenterology,7/1/2005
+106,V114210,203BP0207Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Hematology Oncology,7/1/2005
+107,V114211,203BP0208Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Infectious Diseases,7/1/2005
+108,V114212,203BP0210Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Nephrology,7/1/2005
+109,V114213,203BP0214Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Pulmonology,7/1/2005
+110,V114215,203BP0216Y,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Rheumatology,7/1/2005
+111,V114216,203BS0004Y,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine: Pediatrics,7/1/2005
+95,V114300,203BP0215N,Physicians (M.D. and D.O.),Physician/Osteopath,Pediatric Radiology,7/1/2005
+112,V114400,203BP2600N,Physicians (M.D. and D.O.),Physician/Osteopath,"Pharmacology, Clinical",7/1/2005
+113,V114500,203BP0400Y,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine & Rehabilitation,7/1/2005
+703,V114501,203BP0009X,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine & Rehabilitation: Pain Management,7/1/2005
+704,V114502,203BP0010X,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine & Rehabilitation: Pediatric Rehabilitation Medicine,7/1/2005
+713,V114503,203BS0010X,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine & Rehabilitation: Sports Medicine,7/1/2005
+698,V114504,203BP0004X,Physicians (M.D. and D.O.),Physician/Osteopath,Physical Medicine and Rehabilitation: Spinal Cord Injury,7/1/2005
+114,V114600,203BP0500Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Preventive Medicine, General",7/1/2005
+115,V114601,203BA0101Y,Physicians (M.D. and D.O.),Physician/Osteopath,Aerospace Medicine: Preventive Medicine,7/1/2005
+116,V114602,203BT0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Toxicology, Medical: Preventive Medicine",7/1/2005
+117,V114603,203BX0104Y,Physicians (M.D. and D.O.),Physician/Osteopath,Occupational Medicine: Preventive Medicine,7/1/2005
+118,V114604,203BX0105Y,Physicians (M.D. and D.O.),Physician/Osteopath,Occupational-Environmental Medicine: Preventive Medicine,7/1/2005
+119,V114605,203BP0901N,Physicians (M.D. and D.O.),Physician/Osteopath,Public Health & General Preventive Medicine,7/1/2005
+120,V114606,203BU0300Y,Physicians (M.D. and D.O.),Physician/Osteopath,Underseas Medicine: Preventive Medicine,7/1/2005
+712,V114607,203BS0009X,Physicians (M.D. and D.O.),Physician/Osteopath,Preventive Medicine: Sports Medicine,7/1/2005
+705,V114608,203BP0011X,Physicians (M.D. and D.O.),Physician/Osteopath,Preventive Medicine: Undersea and Hyperbaric Medicine,7/1/2005
+121,V114700,203BP0600Y,Physicians (M.D. and D.O.),Physician/Osteopath,Proctology,7/1/2005
+123,V114800,203BP0801Y,Physicians (M.D. and D.O.),Physician/Osteopath,Psychiatry & Neurology,7/1/2005
+124,V114801,203BP0802Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Addiction",7/1/2005
+125,V114802,203BP0804Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Child & Adolescent",7/1/2005
+126,V114803,203BN0600Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Neurophysiology, Clinical",7/1/2005
+127,V114804,203BF0202N,Physicians (M.D. and D.O.),Physician/Osteopath,Forensic Psychiatry,7/1/2005
+128,V114805,203BP0805Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Geriatric",7/1/2005
+131,V114808,203BP0800Y,Physicians (M.D. and D.O.),Physician/Osteopath,Psychiatry,7/1/2005
+699,V114809,203BP0005X,Physicians (M.D. and D.O.),Physician/Osteopath,Psychiatry & Neurology: Neurodevelopmental Disabilities,7/1/2005
+707,V114810,203BP0014X,Physicians (M.D. and D.O.),Physician/Osteopath,Psychiatry & Neurology: Pain Management,7/1/2005
+122,V114900,203BP0803Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Psychiatry, Child",7/1/2005
+133,V115100,203BR0002Y,Physicians (M.D. and D.O.),Physician/Osteopath,Radiation Therapy,7/1/2005
+142,V115200,203BP0107N,Physicians (M.D. and D.O.),Physician/Osteopath,"Pathology, Radioisotopic",7/1/2005
+134,V115300,203BR0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,Radiology,7/1/2005
+135,V115301,203BR0202Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Radiology, Diagnostic",7/1/2005
+136,V115302,203BN0904Y,Physicians (M.D. and D.O.),Physician/Osteopath,Nuclear Radiology,7/1/2005
+138,V115304,203BR0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,Radiation Oncology,7/1/2005
+139,V115305,203BR0205N,Physicians (M.D. and D.O.),Physician/Osteopath,Radiological Physics,7/1/2005
+141,V115307,203BR0204N,Physicians (M.D. and D.O.),Physician/Osteopath,"Radiology, Vascular & Interventional",7/1/2005
+709,V115308,203BR0004X,Physicians (M.D. and D.O.),Physician/Osteopath,Radiology: Abdominal Radiology,7/1/2005
+710,V115309,203BR0005X,Physicians (M.D. and D.O.),Physician/Osteopath,Radiology: Musculoskeletal Radiology,7/1/2005
+143,V115400,203BR0402Y,Physicians (M.D. and D.O.),Physician/Osteopath,Rehabilitation Medicine,7/1/2005
+168,V115701,203BS0129Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, General Vascular",7/1/2005
+170,V115703,203BS0120Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Pediatric",7/1/2005
+171,V115704,203BS0105Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Hand",7/1/2005
+172,V115705,203BS0102Y,Physicians (M.D. and D.O.),Physician/Osteopath,Surgical Critical Care: Surgery,7/1/2005
+146,V115800,203BS0133N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Cardiovascular",7/1/2005
+147,V115900,203BS0101Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Colon & Rectal Surgery",7/1/2005
+148,V116000,203BD0101Y,Physicians (M.D. and D.O.),Physician/Osteopath,Dermatology Micrographic Surgery,7/1/2005
+149,V116100,203BS0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, General",7/1/2005
+150,V116200,203BS0108N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Head & Neck",7/1/2005
+152,V116400,203BS0110Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Neurological",7/1/2005
+154,V116500,203BS0111Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Obstetric & Gynecologic",7/1/2005
+155,V116600,203BS0113Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic",7/1/2005
+156,V116700,203BS0114N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Adult Reconstructive",7/1/2005
+157,V116800,203BS0106Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Hand: Orthopedic Surgery",7/1/2005
+714,V116801,203BS0134X,Physicians (M.D. and D.O.),Physician/Osteopath,Surgery: Micrographic Surgery,7/1/2005
+158,V116900,203BS0115N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Musculoskeletal Oncology",7/1/2005
+159,V117000,203BS0116N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Pediatric",7/1/2005
+160,V117100,203BS0117N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Spine",7/1/2005
+162,V117300,203BS0119N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Orthopedic, Trauma",7/1/2005
+165,V117400,203BS0121Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Plastic",7/1/2005
+166,V117401,203BS0107Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Hand: Plastic Surgery",7/1/2005
+696,V117402,203BP0002X,Physicians (M.D. and D.O.),Physician/Osteopath,Plastic Surgery: Craniofacial Surgery,7/1/2005
+706,V117403,203BP0013X,Physicians (M.D. and D.O.),Physician/Osteopath,Plastic Surgery: Plastic Surgery Within the Head and Neck,7/1/2005
+163,V117500,203BS0122Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Plastic & Reconstructive",7/1/2005
+174,V117700,203BS0125Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Thoracic",7/1/2005
+173,V117800,203BS0126Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Thoracic Cardiovascular",7/1/2005
+175,V117900,203BS0127N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Traumatic",7/1/2005
+176,V118000,203BS0128Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Urological",7/1/2005
+177,V118100,203BU0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Ultrasound, Diagnostic",7/1/2005
+178,V118200,203BU0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Urology,7/1/2005
+715,V118201,203BU0002X,Physicians (M.D. and D.O.),Physician/Osteopath,"Urology, Pediatric Urology",7/1/2005
+569,V118301,203BA0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,Adolescent Medicine,7/1/2005
+570,V118302,203BA0001N,Physicians (M.D. and D.O.),Physician/Osteopath,Adolescent Medicine: Family Practice,7/1/2005
+571,V118303,203BA0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Aerospace Medicine,7/1/2005
+572,V118304,203BA0202N,Physicians (M.D. and D.O.),Physician/Osteopath,Allergy & Immunology: Internal Medicine,7/1/2005
+573,V118305,203BA0501N,Physicians (M.D. and D.O.),Physician/Osteopath,"Adolescent Only, Under 16",7/1/2005
+574,V118306,203BA0502N,Physicians (M.D. and D.O.),Physician/Osteopath,"Adolescent Only, Under 21",7/1/2005
+575,V118307,203BA0503N,Physicians (M.D. and D.O.),Physician/Osteopath,"Age Specific, Greater than 1 Year Old",7/1/2005
+576,V118308,203BA0504N,Physicians (M.D. and D.O.),Physician/Osteopath,"Age Specific, Newborns Only",7/1/2005
+577,V118309,203BB0000N,Physicians (M.D. and D.O.),Physician/Osteopath,Blood Banking,7/1/2005
+578,V118310,203BC0001Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Cardiac Electrophysiology, Clinical",7/1/2005
+579,V118311,203BC0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,Critical Care Medicine,7/1/2005
+580,V118312,203BD0300N,Physicians (M.D. and D.O.),Physician/Osteopath,Diabetes,7/1/2005
+581,V118313,203BE0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Endocrinology,7/1/2005
+582,V118314,203BG0300N,Physicians (M.D. and D.O.),Physician/Osteopath,Geriatric Medicine,7/1/2005
+583,V118315,203BG0400N,Physicians (M.D. and D.O.),Physician/Osteopath,Gynecology,7/1/2005
+584,V118316,203BH0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,Hematology,7/1/2005
+585,V118317,203BI0001N,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Clinical & Laboratory",7/1/2005
+586,V118318,203BI0003Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology, Dermatological",7/1/2005
+587,V118319,203BI0004Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Immunology: Laboratory, Diagnostic",7/1/2005
+588,V118320,203BI0400N,Physicians (M.D. and D.O.),Physician/Osteopath,Infertility,7/1/2005
+589,V118321,203BN0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Neonatology,7/1/2005
+590,V118322,203BP0903Y,Physicians (M.D. and D.O.),Physician/Osteopath,Public Health: Preventive Medicine,7/1/2005
+591,V118323,203BP1200N,Physicians (M.D. and D.O.),Physician/Osteopath,Pharmacotherapy,7/1/2005
+592,V118324,203BP1300N,Physicians (M.D. and D.O.),Physician/Osteopath,Psychopharmacy,7/1/2005
+593,V118325,203BP2900N,Physicians (M.D. and D.O.),Physician/Osteopath,Pain Medicine,7/1/2005
+594,V118326,203BR0201Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Radiology, Angiography & Interventional",7/1/2005
+595,V118327,203BR0203N,Physicians (M.D. and D.O.),Physician/Osteopath,"Radiology, Therapeutic",7/1/2005
+596,V118328,203BR0300N,Physicians (M.D. and D.O.),Physician/Osteopath,Radium Therapy,7/1/2005
+597,V118329,203BR0600N,Physicians (M.D. and D.O.),Physician/Osteopath,Rhinology,7/1/2005
+598,V118330,203BR0700Y,Physicians (M.D. and D.O.),Physician/Osteopath,Roentgenology,7/1/2005
+599,V118331,203BR0701Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Roentgenology, Diagnostic",7/1/2005
+600,V118332,203BS0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine,7/1/2005
+601,V118333,203BS0104N,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Abdominal",7/1/2005
+602,V118334,203BS0123Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Surgery, Facial Plastic",7/1/2005
+603,V118335,203BT0000Y,Physicians (M.D. and D.O.),Physician/Osteopath,"Toxicology, Medical",7/1/2005
+604,V118336,203BT0100N,Physicians (M.D. and D.O.),Physician/Osteopath,Thermography,7/1/2005
+605,V118337,203BX0100Y,Physicians (M.D. and D.O.),Physician/Osteopath,Occupational Medicine,7/1/2005
+606,V118338,203BX0200Y,Physicians (M.D. and D.O.),Physician/Osteopath,Oncology,7/1/2005
+607,V118339,203BX0601N,Physicians (M.D. and D.O.),Physician/Osteopath,Otorhinolaryngology & Head-Neck,7/1/2005
+608,V118340,203BX0800N,Physicians (M.D. and D.O.),Physician/Osteopath,Orthopedic,7/1/2005
+716,V118341,203BX0004X,Physicians (M.D. and D.O.),Physician/Osteopath,Orthopedic Surgery: Foot and Ankle Orthopedics,7/1/2005
+717,V118342,203BX0005X,Physicians (M.D. and D.O.),Physician/Osteopath,Orthopedic Surgery: Sports Medicine,7/1/2005
+711,V118343,203BS0008X,Physicians (M.D. and D.O.),Physician/Osteopath,Sports Medicine - OMM,7/1/2005
+617,V130104,225XC0400N,"Respiratory, Rehabilitative and Restorative Service",Occupational Therapist,Case Management,7/1/2005
+611,V130310,2251C0400N,"Respiratory, Rehabilitative and Restorative Service",Physical Therapist,Case Management,7/1/2005
+376,V130508,225900000N,"Respiratory, Rehabilitative and Restorative Service",Respiratory Therapist,,7/1/2005
+614,V130511,2259P1700N,"Respiratory, Rehabilitative and Restorative Service",Respiratory Therapist,Perinatal,7/1/2005
+441,V150203,246VC2901N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Cardiovascular: Invasive Technology,7/1/2005
+442,V150204,246VC0100N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Cardiology,7/1/2005
+443,V150205,246VC2400N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Cardiopulmonary-Cardiovascular,7/1/2005
+445,V150207,246VP3600N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Perfusionist,7/1/2005
+446,V150208,246WE0400N,"Technologists, Technicians and Other Technical Service","Technician, Cardiology",ECG,7/1/2005
+462,V150304,246VS1301N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology","Sonography, Diagnostic Cardiac",7/1/2005
+469,V150311,2471R0003N,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Radiation Physicist,7/1/2005
+471,V150313,2471R1500N,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Radiographer,7/1/2005
+474,V150316,2471D1300N,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,"Dosimetrist, Medical",7/1/2005
+641,V150320,2471M1201N,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Magnetic Resonance Imaging (MRI): Radiation Therapy,7/1/2005
+644,V150323,2471Q0002N,"Technologists, Technicians and Other Technical Service",Radiologic Technologist,Quality Management: Radiographer,7/1/2005
+629,V150701,246VC2902N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Cardiovascular: Noninvasive Technology,7/1/2005
+630,V150702,246VC2903N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Cardiovascular: Vascular Technology,7/1/2005
+631,V150703,246VV0100N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",Vascular,7/1/2005
+725,V150704,246V00000X,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Cardiology",,7/1/2005
+632,V150801,246WC3000N,"Technologists, Technicians and Other Technical Service","Technician, Cardiology",Cardiographic,7/1/2005
+636,V151002,246ZF0200N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Other",Forensic,7/1/2005
+638,V151004,246ZV0500N,"Technologists, Technicians and Other Technical Service","Specialist/Technologist, Other",Virology,7/1/2005
+732,V160100,353B00000X,Physicians (Other Roles),Physician/Osteopath (Other Roles),,7/1/2005
+645,V160101,353BL0002N,Physicians (Other Roles),Physician/Osteopath,Laboratory Service Provider,7/1/2005
+646,V160102,353BS0900N,Physicians (Other Roles),Physician/Osteopath,Supplier,7/1/2005

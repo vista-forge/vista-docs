@@ -1,0 +1,10 @@
+Field Name,Field Number,Format,Description
+Upload ID,"703.1,.01",Free Text 1-30 characters in length,Unique identifier assigned for each upload.
+Patient,"703.1,.02",Pointer to Patient (#2) file,Pointer to the Patient (#2) file of the patient uploaded from the result of the instrument.
+Date/Time Performed,"703.1,.03",Date,Date/time the procedure was performed on the instrument.
+Instrument,"703.1,.04",Pointer to CP Instrument (#702.09) file,Pointer to the CP Instrument (#702.09) file of the instrument that produced these reports.
+Study Reference Number,"703.1,.05",Pointer to CP Transaction file (#702),This field is used as a reference to the transaction.
+HL7 Reference Number,"703.1,.06",Free Text 1-30 characters in length,This field is used to keep the IEN of the HL7 message. It serves as a reference to the message that will be purged once the data has been successfully moved to the VistA Imaging server.
+Status,"703.1,.09",Set: U - Unmatched M - Matched,Status of the results: U - Unmatched M - Matched
+Upload Item (multiple),"703.11,.01",Set: 1 - Impression Text 2 - Report Text 3 - Attachment UNC 4 - Attachment URL 5 - UUEncoded Data 6 - DLL 7 - XML Data 8 - XML Style Sheet,This field contains the type of data element that was uploaded from the instrument.
+Attachment UNC,"703.11,.02",Free Text 1-240 characters in length,This field contains the Universal Naming Convention (UNC) for this attachment. This indicates where the attachment is located.

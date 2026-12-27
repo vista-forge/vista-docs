@@ -1,0 +1,17 @@
+Data Type,Data Type Name,Notes/Format
+CE,Coded Element,identifier ^ text ^ name of coding system ^ alternate identifier ^ alternate text ^ name of alternate coding system
+CM,Composite,Combination of components of varying data types
+CQ,Composite quantity with units,quantity (NM) ^ units (CE)
+CX,Extended composite ID with check digit,ID ^ check digit ^ code identifying the check digit scheme employed
+EI,Entity identifier,entity identifier ^ namespace ID ^ universal ID ^ universal ID type
+FT,Formatted text,See page 3 for a list of escape sequences and allowed formatting commands.
+HD,Hierarchic designator,namespace ID ^ universal ID ^ universal ID type
+ID,Coded value for HL7 defined tables,Valued from a table of HL7 legal values
+IS,Coded value for user-defined tables,Valued from a table of site legal values
+PT,Processing type,Processing ID ^ processing mode
+ST,String,Data is left justified with trailing blanks optional.
+TQ,Timing quantity,Utilizes the Priority component for order priority
+TS,Time stamp,YYYYMMDDHHMMSS
+TX,Text data,String data meant for user display.
+XCN,Extended composite id number and name for persons,ID ^ family name ^ given name ^ middle initial or name
+XPN,Extended person name,family name ^ given name ^ middle initial or name

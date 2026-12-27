@@ -1,0 +1,9 @@
+Func tional Area,Menu Option Name,Menu Option Abbrev,Type of Control,Control Function Brief Description (see User Manual for details),Warn- ing Mess?,Over- ride Capab?,valid- ation
+Patient,[LRDELOG],P-DA,Process control,Prevents deletion of accession if there is verified data,Yes,No,
+Patient,[LRBLPT],P-DT,Process control,Limits access to those units currently assigned to the same division as the user,No,No,
+Patient,[LRBLPT],P-DT,Process control,Prevents entry of future transfusion dates,No,No,
+Patient,[LRBLPT],P-DT,Process control,Updates patient transfusion record,No,No,
+Patient,[LRBLPET],P-ET,Decision support,Compares current ABO/Rh to patient history,Yes,Yes,
+Patient,[LRBLPET],P-ET,Decision support,"Displays previous antibody history, regardless of the division",Yes,NA,
+Patient,[LRBLPER],P-PR,Process control,Prevents entry of unit info if unit is in current Inventory (File 65),Yes,No,
+Patient,[LRBLPCS],P-RS-CR,Process control,"Limits component selection to those which ""can be requested"" and which are assigned to the appropriate division",No,Limited,

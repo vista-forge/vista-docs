@@ -1,0 +1,23 @@
+Action,Description
+,
+Recess Hours Summary [RS],Enter RS to see a summary screen with recess totals. Be sure to scroll down to see the whole report.
+,
+Next Screen [+],Move to the next screen.
+,
+Previous Screen [-],Move to the previous screen.
+,
+Up a Line [UP],Move up one line.
+,
+Down a Line [DN],Move down one line.
+,
+Shift View to Right [>],Move the screen to the right if the screen width is more than 80 characters.
+,
+Shift View to Left [<],Move the screen to the left if the screen width is more than 80 characters.
+,
+First Screen [FS],Move to the first screen.
+,
+Last Screen [LS],Move to the last screen.
+,
+Go to Page [GO],Move to any selected page in the list.
+,
+Re Display Screen [RD],Redisplay the current screen.

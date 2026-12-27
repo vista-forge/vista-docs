@@ -1,0 +1,11 @@
+Command Name,Command Description
+OPEN,"Open a Device, Queue and Protocol"
+SEND,Send some text to the Device
+LOOK,Look for text from the Device
+CALL,Call a Script Subroutine
+WAIT,Wait for a specific Number of Seconds
+FLUSH,Flush a Line
+DIAL,Dial a Modem
+ERROR,Set an Error Message
+XECUTE,Xecute M Code
+MAIL,Initiate Mail Transmission

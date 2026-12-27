@@ -1,0 +1,15 @@
+Segment,ADT Message,Usage,Cardinality,HL7 Chapter
+MSH,Message Header,R,[1..1],2
+EVN,Event Type,R,[1..1],3
+PID,Patient Identification,R,[1..1],3
+[ PD1 ],Additional Demographics,X,[0..0],3
+PV1,Patient Visit,R,[1..1],3
+[ PV2 ],Patient Visit – Additional Info.,X,[0..0],3
+[ { ROL } ],Role,RE,[0..2],12
+[ { DB1 } ],Disability Information,X,[0..0],3
+[ { DG1 } ],Diagnosis Information,RE,[0..1],6
+[ DRG ],Diagnosis Related Group,X,[0..0],6
+[ { PR1,Procedures,X,[0..0],6
+[ { ROL } ],Role,X,[0..0],12
+} ],,,,
+[ { OBX } ],Observation,X,[0..0],7

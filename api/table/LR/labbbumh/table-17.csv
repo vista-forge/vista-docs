@@ -1,0 +1,12 @@
+SRS#,Functionality,Description
+P1,Patient - General,Provides data dictionary for the file used by the patient related menu options/routines. See Appendix F for a listing of the data elements and the descriptions of their intended use.
+P2,Patient - General,Provides the ability to set up the entries in the BLOOD PRODUCT file (#66) for component specific requirements and algorithms to reflect the facility- operating procedures. See Appendix G for a listing of the data elements and the descriptions of their use.
+P3,Patient - General,"Provides the ability set up a site parameter to indicate whether the fields for direct antiglobulin testing should be included in the edit template for entering ABO/Rh and antibody screening results. (LABORATORY SITE file #69.9, FIRST DEFAULT for PATIENT)."
+P4,Patient - General,Provides the ability for the site to define standardized canned comments in the LABORATORY DESCRIPTIONS file (#62.5) which are accessible during data entry based on the entry in the Screen field (#5). See Appendix F for a listing of the data elements and the specific screen.
+P5,Patient - General,"Provides the ability for the site to define consultation reports in the LAB LETTER file (#65.9) for both serum antibodies and positive direct antiglobulin tests, specifying standardized text to be included."
+P6,Patient - General,"Provides the ability for the site to define (i.e., in the FUNCTION FIELD file (#61.3)) which antibodies are clinically significant and to designate what corresponding antigen should be lacking in units of red blood cells selected for a patient possessing that antibody."
+P7,Patient - General,Provides the ability for the site to define which test results should be displayed when accessioning blood bank specimens/entering blood component requests.
+P8,Patient - General,"Provides the ability for the site to define types of transfusion reactions (i.e., in the BLOOD BANK UTILITY file (#65.4)) for use in data entry."
+P9,Patient - General,Creates a unique cumulative record for each individual patient.
+P10,Patient - General,Locks the patient record during data entry to prevent simultaneous access via a different terminal/user for specified options.
+P11,Patient - General,"Updates cumulative patient data/transfusion record, including data on clinically significant antibodies, transfusion reactions and units transfused, immediately upon data entry."

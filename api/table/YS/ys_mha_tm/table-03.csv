@@ -1,0 +1,39 @@
+Term,Definition
+@,The at symbol (@) is used to delete an entry in a FileMan file.
+ADT,"ADMISSIONS DISCHARGES, and TRANSFERS (part of the PIMS package)."
+ABBREVIATED RESPONSE,Data entry by typing only the first few characters for the desired response. This feature will not work unless the information is already stored in the computer.
+AXIS 4,A numeric representation of the severity of psychological stressors.
+AXIS 5,A numeric representation of the global assessment of functioning. AXIS 5 is a clinician’s overall judgment of a patient’s social/psychological and occupational functioning on a continuum of mental health-illness.
+CRISIS NOTES,A note containing patient information that displays automatically wherever the patient’s name is entered into the system.
+CROSS- REFERENCE,An index of file entries. For a description see the VA File Manager documentation.
+DEFAULT,"A response the considered the most probable answer to the prompt being displayed. A default is identified by two slash marks (//) immediately following the computer-displayed response. You may accept the default answer by pressing the ENTER (or RETURN) key. To change the default answer, type in your response."
+DELETE,The key on your keyboard that enables deletion of individual characters. Place the CURSOR immediately after the last character of the string of characters you wish to delete and press the DELETE or RUBOUT key.
+DRG,"DIAGNOSIS RELATED GROUP is a prospective payment system, based on a complex set of criteria, which established a reimbursement fee determined by the primary diagnosis. Each diagnosis is assigned a DRG number."
+DUZ,A user identification number assigned by Vista. It is the IEN of the NEW PERSON file (#200).
+DX,Diagnosis.
+DXLS,Diagnosis Length of Stay. The diagnosis most responsible for the patient’s length of stay during the current admission.
+ENTER,Press the RETURN or ENTER key to instruct the system to store the information you just entered.
+FIELD,"A FIELD is similar to questions on a questionnaire. It is a statement that requests information. Your response is the value entered into that field. For example, the prompt, “DOB” is a field in which you enter your birth date."
+GLOBAL VARIABLE,"Usually referred to as a global. A disc-resident structure (e.g. ^YTT(601), used to store data in the VistA database."
+HELP,"Assistance displayed on your terminal screen. The HELP function displays menus and describes options. To obtain HELP, enter 1-4 question marks in response to a prompt. The level of help you receive increases with the number of question marks you enter."
+IEN,The INTERNAL ENTRY NUMBER of a record in a File Manager file.
+KERNEL,"The VA kernel is the software suite that integrates the operating system with other software applications such as Mental Health, Laboratory, and Pharmacy."
+LOS,Length of stay.
+LEVEL,"Patients are assigned a LEVEL, a scaled position. The definition of each level is up to the local station. For example, a level 1 patent may require staff supervision when involved in off-ward activities, whereas a level 2 patient may leave the ward when accompanied by a level 3 patient."
+MASTER TREATMENT PLAN,The comprehensive Treatment Plan for the TREATMENT of an individual patient during each hospitalization. The plan is reviewed at regular intervals and adjusted to accommodate the needs of the patient.
+MH,Mental Health
+MENU,A list of options that may include submenus or options.
+NOK,Next of kin.
+ONSET,The beginning of a symptom or disease.
+OPTION NAME,"The formal name of an option. By convention, it is displayed in brackets and is the .01 field of the OPTION file (#19)."
+PATIENT MESSAGE,"Information concerning a patient that is not part of the permanent clinical record. If a message has been entered for a patient, a notation indicating that a PATIENT MESSAGE exists is displayed every time the patient’s name is entered into the system. A Patient Message may be transferred to a Progress Note where, it becomes part of the permanent clinical record."
+PRIMARY,The condition that is chiefly responsible for the DIAGNOSIS the patient’s treatment.
+PRIORITY CATEGORY,Codes used to denote the order in which a patient’s acceptance into a program or clinic is determined.
+PROGRESS NOTES,"A note containing information concerning a patient. There are numerous kinds of progress notes such as admission, discharge, pre-operative, social work, nursing, etc. A progress note is included in the patient’s permanent clinical record."
+PSYCHOSIS,Gross impairment in reality testing.
+PROMPT,"The system interacts with the user by issuing questions and statements called PROMPTS, and the user enters a response."
+SIGNATURE BLOCK,Used with electronic signatures. A SIGNATURE BLOCK indicates the author’s complete name and title.
+SSN,Social Security Number.
+TEAM,"An organizational sub-unit of a ward which is often composed of residents, medical students, psychologists, social workers, nurses, etc."
+VA FileManager,The Database Management System (DBMS) used by Vista. It is often referred to as FileMan.
+VERIFY CODE,"An additional security precaution used in conjunction with ACCESS CODE. Like the access code, it is also 6-11 digits in length and if entered incorrectly, the user is not allowed access to the computer. Both codes are invisible on the terminal screen to provide user-protection."

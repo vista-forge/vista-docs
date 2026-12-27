@@ -1,0 +1,17 @@
+Protocol Name,Protocol Description
+VALM DOWN A LINE,Move down a line.
+VALM UP ONE LINE,Move up a line.
+VALM FIRST SCREEN,This action will display the first screen.
+VALM LAST SCREEN,The action will display the last items.
+VALM NEXT SCREEN,"This action will allow the user to view the next screen of entries, if any exist."
+VALM PREVIOUS SCREEN,"This action will allow the user to view the previous screen of entries, if any exist."
+VALM PRINT LIST,This action allows the user to print the entire list of entries currently being displayed.
+VALM PRINT SCREEN,This action allows the user to print the current List Manager display screen. The header and the current portion of the list are printed.
+VALM REFRESH,This actions allows the user to re-display the current screen.
+VALM SEARCH LIST,Finds text in list of entries.
+VALM TURN ON/OFF MENUS,This toggles the menu of actions to be displayed/not displayed automatically.
+VALM GOTO PAGE,This protocol will allow the user to move to any page in the list.
+VALM RIGHT,This protocol allows the user to move the screen to the right if the List Template is set up for a width of more than 80 characters.
+VALM LEFT,This protocol allows the user to move the screen to the left if the List Template is set up for a width of more than 80 characters.
+VALM QUIT,This protocol can be used as a generic “Quit” action.
+VALM HIDDEN ACTIONS,This menu protocol contains all the above action protocols. You usually would specify this protocol as the “Hidden Menu” protocol in the List Template set up. The Workbench automatically designates this protocol as the “Hidden Menu” protocol when a List Template is initially created.

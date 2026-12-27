@@ -1,0 +1,12 @@
+col_1,col_2
+Field,Description
+Short Name,Name used most often in reports and for selection.
+CPT (if available),The Current Procedural Terminology Code assigned to the HCPCS.
+Status,Active or Inactive. An active HCPCS is selectable when entering a HCPCS for a new transaction.
+NPPD Repair Code,Used in mapping the HCPCS. This appears under Repair Activities on the NPPD worksheets.
+NPPD New Code,Used in mapping the HCPCS. This appears under New Activities on the NPPD worksheets.
+Inventory or Calculation Flag (if shown),"Determines whether or not a HCPCS is used as a Main Component to display the entire cost of a purchase, when multiple items within the purchase make up a whole (e.g., when purchasing a limb or surgical implants). Depending on the HCPCS code selected whether there will be an Inventory flag or a Calculation flag that displays in the output."
+Pre-determined Lab Time,Used to track lab employee time and salary for dispensing stock. (**Note**: This field is available but does not currently display in the output; may be used for future development.)
+Synonym,Another name for the HCPCS.
+Description,A longer name/description of the HCPCS.
+Item,An Item or Appliance kept in the Pros Master Item file.

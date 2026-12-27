@@ -1,0 +1,13 @@
+**Code**,**Description**
+FI,Format Initialization
+FE,Format End
+SL,Start of Label
+EL,End of Label
+SB,Start of Bar Code
+EB,End of Bar Code
+SBF,Start of Bar Code Field
+EBF,End of Bar Code Field
+ST,Start of Text
+ET,End of Text
+STF,Start of Text Field
+ETF,End of Text Field

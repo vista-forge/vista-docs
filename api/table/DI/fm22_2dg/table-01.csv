@@ -1,0 +1,16 @@
+Global,Description
+**^DD**,All attribute dictionaries.
+**^DDA**,Data dictionary audit trail.
+**^DI**,Data types.
+**^DIA**,Data audit trail.
+**^DIAR**,Archival activity and Filegrams.
+**^DIBT**,**SORT** templates and the results of file searches.
+**^DIC**,Dictionary of files.
+**^DIE**,**INPUT** templates.
+**^DIPT**,**PRINT** templates and **FILEGRAM** templates.
+**^DIST**,ScreenMan forms and blocks and Alternate Editors.
+**^DISV**,Most recent lookup value in any file or subfile (by **DUZ**).
+**^DIZ**,Default location for new data files as they are created.
+**^DOPT**,Option lists.
+**^DOSV**,Statistical results.
+**^%ZOSF**,M vendor-specific executable code.

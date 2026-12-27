@@ -1,0 +1,10 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Element Name
+1,30,IS,R,\[1..1\],,Point of Care
+2,30,IS,X,\[0..0\],,Room
+3,30,IS,X,\[0..0\],,Bed
+4,30,HD,RE,\[0..1\],,Facility
+5,30,IS,X,\[0..0\],,Location Status
+6,30,IS,X,\[0..0\],,Person Location Type
+7,30,IS,X,\[0..0\],,Building
+8,30,IS,X,\[0..0\],,Floor
+9,199,ST,X,\[0..0\],,Location Description

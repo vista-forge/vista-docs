@@ -1,0 +1,57 @@
+Term,Definition
+AE,Application Entity
+BP,Background Processor
+BSE,Broker Security Exchange
+CPRS,Computerized Patient Record System
+CPU,Central Processing Unit
+CRUD,"Create, Read, Update, and Delete"
+CSV,Comma-Separated Values
+CT,Computerized Tomography
+CVIX,Centralized VistA Imaging eXchange
+DES,Data Exchange Service
+DAS,Data Access Service
+DICOM,Digital Imaging and Communications in Medicine
+DCF,DICOM Connectivity Framework
+DFN,Data File Number
+DoD,Department of Defense
+DUZ,Designated User
+ECIA,Enterprise Clinical Imaging Archive
+EDIPI,Electronic Data Interchange Personal Identifier
+FDA,Food and Drug Administration
+FQDN,Fully Qualified Domain Name
+GUI,Graphical User Interface
+GUID,Globally Unique Identifier
+HAIMS,Healthcare Artifact and Imagery Management Solution
+HDIG,Hybrid DICOM Gateway
+HIPAA,Health Insurance Portability and Accountability Act
+IAM,Identity and Access Management
+ICN,Integration Control Number
+IEN,Internal Entry Number
+ICR,Integration Control Registrations
+IVS,Integrated Visualization System
+JLV,Joint Legacy Viewer / Joint Longitudinal Viewer
+JMX,Java Management Extensions
+JRE,Java Runtime Environment
+MAG,VistA Imaging
+MVI,Master Veteran Index
+OI&T,Office of Information and Technology
+PACS,Picture Archiving and Communication System
+Q/R,Query Retrieve
+ROI,Release of Information
+RPC,Remote Procedure Calls
+RTF,Rich Text Format
+SCP,Service Class Provider
+SCU,Service Class User
+SOP,Service-Object Pair
+SMB,Server Message Block
+STS,Secure Token Service
+TCP/IP,Transmission Control Protocol/Internet Protocol
+TIU,Text Integration Utility
+TSV,Tab-Separated Values
+UID,Unique Identifier
+URN,Universal Resource Name
+VA,Department of Veterans Affairs
+VIX,VistA Imaging eXchange
+VM,Virtual Machine
+VISN,Veterans Integrated Service Networks
+WAN,Wide Area Network

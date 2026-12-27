@@ -1,0 +1,16 @@
+DoD objects not displayable at the VA (metadata and reports remain accessible)
+DICOM Modality Description
+Audio
+Document (Used for DICOM encapsulated secondary captures and scanned documents. Not equivalent to MS Word .doc files )
+Cardiac Electrophysiology (waveforms)
+Fiducials
+Hemodynamic Waveform
+Key Object Selection
+MR Spectroscopy
+Presentation State (all types)
+Respiratory Waveform
+Radiotherapy Structure Set
+RT Treatment Record
+Radiotherapy Dose
+Radiotherapy Plan
+Structured Report (all types)

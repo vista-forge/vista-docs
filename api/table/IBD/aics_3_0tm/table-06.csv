@@ -1,0 +1,16 @@
+col_1,col_2
+form tracking,"Tracks the processing status of forms. Each printed form will be assigned an ID, allowing it to be tracked while it's being processed. The lists of forms printed, their status, and statistics can be obtained from the Form Tracking option."
+,
+hand print field,Allow input of hand printing.
+,
+intelligent character recognition,(ICR) The ability to read hand written characters (usually printed) in combs or boxes.
+,
+item number,"An attribute that must be specified when defining a data field if the data field's package interface returns a list. The item number is used to specify which item on the list should be printed to the data field. For example, there is a package interface for returning service connected conditions. The first data field created for a form for displaying a service connected condition would specify item number one."
+,
+operator fill field,A field that is completed by an operator once it’s scanned.
+,
+optical character recognition,(OCR) The ability for scanning software to read characters printed by a printer on a form.
+,
+package interface,"A table that is the method by which the encounter form utilities interface with other packages. Presently there are three types of package interfaces: for printing reports via the print manager, printing data to data fields, and for entering data to selection lists. Attributes include entry point, routine, entry action, exit action, protected variables, required variables, data type, data description, and custodial package."
+,
+place holders,A component of a selection list. They can contain text and serve as subheaders for the selections that follow within a group.

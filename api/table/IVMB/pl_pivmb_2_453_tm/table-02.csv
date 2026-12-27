@@ -1,0 +1,11 @@
+col_1,col_2
+**API**,**Function**
+**LTRST^AYCBLTR1**,Ensure that the new letter has been activated
+**QUE^AYCBUTL4**,Queue the process to run in the background if the user so chooses
+**STOPIT^AYCBUTL4**,Check if user requested task to stop
+**FINDCUR^AYCBENA**,Get the current enrollment record
+**GENR^AYCBLTRI**,Get the current enrollment data
+**DUP^AYCBLTRV**,Check for duplicates
+**CHK062^IVMBDUP**,Check for duplicates
+**SSNDUP1^IVMBDUP**,Check for duplicates
+**UPDTTRCK^AYCBLTRU**,Create record and update record in the ENROLLMENT CORRESPONDENCE file (#742027)

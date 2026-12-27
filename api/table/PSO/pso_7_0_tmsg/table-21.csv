@@ -1,0 +1,27 @@
+Segment,Element ID,Element Name,Requirement
+TH: Transaction Header (required),,,
+,TH01,4.2A,R
+,TH02,123456,R
+,TH05,20150101,R
+,TH06,223000,R
+,TH07,P,R
+,TH09,\\,R
+IS: Information Source (required),,,
+,IS01,7705555555,R
+,IS02,PHARMACY NAME,R
+,IS03,Date Range of Report \#YYYYMMDD#-#YYYYMMDD#,R
+PHA: Pharmacy Header (required),,,
+,PHA03,ZZ1234567,R
+PAT: Patient Information (required),,,
+,PAT07,REPORT,R
+,PAT08,ZERO,R
+DSP: Dispensing Record (required),,,
+,DSP05,20150101,R
+PRE: Prescriber Information (required; can be null as follows: PRE\*\*\*\*\*\*\*\\,,,
+CDI: Compound Drug Ingredient Detail,,,
+AIR: Additional Information Reporting,,,
+TP: Pharmacy Trailer (required),,,
+,TP01,7,R
+TT: Transaction Trailer (required),,,
+,TT01,123456,R
+,TT02,10,R

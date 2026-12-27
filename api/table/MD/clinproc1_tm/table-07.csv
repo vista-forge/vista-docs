@@ -1,0 +1,12 @@
+Field Name,Field Number,Format,Description
+ID,"704.202,.01",Pointer to CP Transaction file (#702),This field contains the IEN of the CP STUDY (File #702) for this dialysis treatment. (Required)
+Patient,"704.202,.02",Pointer to Patient file (#2),Pointer to the PATIENT (File #2) of the patient for this dialysis treatment.
+Study_DateTime,"704.202,.03",Computed date,Computed field used to allow automated XML creation with appropriate tag/value pairs.
+Study_Location,"704.202,.04",Computed,Computed field used to allow automated XML creation with appropriate tag/value pairs.
+Status,"704.202,.09",Set: 0 - Closed 1 - Active,Contains the status of this procedure.
+Study Data,"704.202,.1",Word Processing,Contains the study data XML document in UUEncoded format.
+Summary,"704.202,.2",Word Processing,Contains the summary data XML document in UUEncoded format.
+Flowsheet,"704.202,.3",Word Processing,Contains the flowsheet data XML document in UUEncoded format.
+Med Log,"704.202,.4",Word Processing,Contains the med log data XML document in UUEncoded format.
+Note List,"704.202,.5",Word Processing,This field contains the Note List data XML document in UUEncoded format.
+Event Log,"704.202,.6",Word Processing,This field contains the Event Log data XML document in UUEncoded format.

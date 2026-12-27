@@ -1,0 +1,5 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9
+SEQ,,LEN,DT,OPT,RP/#,TBL#,Field Name,CCR
+1,10,,ST,R,,,Batch Message Count,See Notes
+2,80,,ST,O,,,Batch Comment,N/A
+3,100,,NM,O,Y,,Batch Totals,N/A

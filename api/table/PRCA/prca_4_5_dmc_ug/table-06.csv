@@ -1,0 +1,69 @@
+Term,Description
+1017G Form,Financial form used to send funds to a medical center.
+Account,A record established for a debtor in the AR Debtor file (#340). The account can contain multiple bills for an individual debtor.
+Account Profile,A screen display or printout showing an activity summary for an entire account.
+Accounting Technician,A person with who is responsible for processing accounting transactions.
+Accounts Receivable,"In the broadest sense, debts owed to the Department of Veterans Affair are referred to as Accounts Receivable. Synonymous with the abbreviation ‘AR’ In this document, AR also refers to VA’s automated system designed to process first party medical co- payment debt referred electronically to the Debt Management Center. This software is developed and maintained by the VHA Office of Information."
+Accounts Receivable Clerk,"A person who establishes, audits, and maintains the debt collection files of the medical center."
+Accounts Receivable Section,"The staff responsible, as a group, for establishment and maintenance of debtor account records."
+Active Bill,Bills that are in an “active” status are available for collection. Bills must be in an active status in order to be forwarded for collection.
+Address Unknown,"This field is set in the AR Debtor file (#340) to indicate that site has not been able to obtain a correct address for the debtor. If this field is set to YES, the debtor’s account will NOT be forwarded for offset."
+Adjustment,A transaction that makes an administrative change to the principal balance of a bill or an account.
+Admin Charge,"An administrative charge incurred during the debt collection process and added to an account’s principal balance. Fees for locator searches, marshal fees, and court costs are administrative charges."
+Agent Cashier,A person who receives and applies payments to debtor accounts and issues official receipts.
+Aid and Attendance (A&A),"A VA compensation or pension benefit awarded to a Veteran determined to be in need of the regular aid and attendance of another person to perform basic functions of everyday life. A Veteran may qualify for aid and attendance benefits if he or she: Is blind or so nearly blind as to have corrected visual acuity of 5/200 or less, in both eyes, or concentric contraction of the visual field to 5 degrees or less; or Is a patient in a nursing home because of mental or physical incapacity; or Proves a need for aid and attendance under established criteria"
+AITC,See Austin Information Technology Center
+AR,See Accounts Receivable
+Austin Information Technology Center (AITC),"The AITC (formerly the Corporate Franchise Data Center) is VA’s data center site located in Austin, Texas. The AITC receives the transmission files for referred debts and updates to existing referrals from the VistA Accounts Receivable system on a scheduled basis. The AITC compiles this information and forwards it to the Debt Management Center (DMC). The AITC also transmits both confirmation and reject messages to the AR system at each medical center via Mailman."
+Bill,A receivable.
+BIRLS,"Beneficiary Identification and Records Locator System is located at the Austin Data Processing Center. This system contains basic identification and related data for millions of Veterans and beneficiaries and, also, provides information on the location of records. The system assigns claims numbers; processes death notices and manages the transfer of records."
+C&P Mini-Master file,"Compensation and Pension mini-master file contains VBA compensation, pension, and education claims information."
+C&P Reason Codes,"Set of codes that relate to the type of debt being referred to the DMC. (i.e., Pharmacy Co-Pay, Means Testing, etc.)"
+CAROLS,See CARS
+CARS,"Centralized Accounts Receivables System for Veterans Benefit Administration (VBA) provides information on the status of compensation, pension, education, and loan guaranty accounts receivable."
+Catastrophically Disabled,"A Veteran is classified as Catastrophically Disabled if a medical evaluation determines they have a severely disabling injury, disorder, or disease that permanently compromises their ability to perform daily living activities. The disability must also require personal or mechanical assistance for the Veteran to leave their home or bed."
+CCPC,Consolidated Copayment Processing Center System located at the Austin. CCPC receives station data from which monthly statements are generated and mailed to patients who incur first party debts.
+Debt Collection,This is the official name given to the process of sending out bills and collecting payments.
+Debt Management Center,The nationwide debt collection operation for VA located at the St. Paul VA Regional Office.
+Debtor,"A patient, person, vendor, insurance company, or institution that owes the VA money."
+Default,A suggested response provided by the system.
+Diary Code,"Set of codes assigned to a debt in CARS to convey the status of the debt. (Debt established, waiver granted, Veteran is deceased, etc.)"
+DMC,See Debt Management Center
+Full Debt Balance,Amount that the DMC will set up for collection/offset. This includes the principal amount of bill(s) plus interest and administrative costs.
+G.DMR,"Mail group that receives the entire monthly master account information that is transmitted to DMC. Also receives the Patient Deleted from DMC, Death notice, and Address Unknown/Corrected messages."
+G.DMX,Mail group that receives the all the weekly update information on accounts that have been referred to DMC for collection.
+Housebound Benefit,"The VA’s Housebound benefit is an additional amount available to eligible Veterans and dependents who are entitled to VA pension or VA compensation. The housebound allowance may be paid to Veterans, dependent spouses, or surviving spouses who because of their physical limitations, are unable to walk or travel beyond their home and are reasonably certain the disabilities or confinement will continue throughout his or her lifetime. Certain restrictions apply. For more information and eligibility criteria on this benefit call REDACTED or go to REDACTED"
+Interest,Amount charged to an account being paid on a repayment plan for carrying the account or on delinquent accounts.
+Lesser Withholding Amount,"If it would be a financial hardship for a patient to make a payment-in-full or have the full amount of the past due debt deducted from the benefit check, the Veteran may negotiate a lesser withholding amount be entered for the DMC debt. (The amount cannot less than $25.) This information is recorded in VistA and the DMC."
+Mail Groups,List of e-mail recipients who can all be addressed at once by reference to a mail group name defined in VistA. DMC messages are sent to the G.DMX and G.DMR mail groups.
+Master File,Mail message containing all the delinquent accounts that are eligible for referral to the DMC. The master file compiled on the last Thursday of each month and transmitted from the VistA system to the DMC via the AITC.
+Master Record Printout (RPO),BIRLS master records used by DMC staff.
+National Service Center,Processes requests to Centralized Accounts Receivables System (CARS/CAROLS).
+Patient Statement of Account,"The monthly statement for patient type debtors, reflecting all activity (both charges and payments) recorded for that patient since his last statement was printed."
+Pension Benefit,"VA pension is a monetary award paid on a monthly basis to Veterans with low income who are permanently and totally disabled, or are age 65 and older, may be eligible for monetary support if they have 90 days or more of active military service, at least one day of which was during a period or war. Payments are made to qualified Veterans to bring their total income, including other retirement or social security income, to a level set by Congress annually. Veterans of a period of war who are age 65 or older and meet service and income requirements are also eligible to receive a pension, regardless of current physical condition."
+PRCA Nightly Process,"Set of AR routines scheduled to run at the same time every night. These routines update all actions completed through the AR VistA software. In addition, this set of routines includes those that create, record, and transmit the DMC Weekly Update and Monthly Master information to the AITC and the local VistA mail groups (G.DMR and G.DMX)."
+Processing Date,The date when benefit checks are actually debited for the amount owed. This date varies from month-to- month based on the number of days in the month and if there are holidays in that month.
+Profile of Accounts Receivable,Accounts Receivable option that displays information on debtor accounts. This profile shows if an account has been forwarded to the DMC.
+Regional Counsel,VA office responsible for all account receivables requiring litigation.
+Repayment Plan,"If a debt is so large that the debtor can’t repay it in a lump sum a repayment plan may be established to pay it in regularly scheduled installments. Can be established by the fiscal officer, or designee, as the result of negotiations with the District Counsel or Department of Justice."
+Revenue Coordinator,"Individual at a medical center who provides leadership, supervision, and expertise for all aspects of administrative operations that directly affect reimbursement for medical services. (Also known as MCCF Coordinator or Business Office Coordinator.)"
+Service Connected,A disability that VA determines was incurred or aggravated while on active duty in the military and in the line of duty. A service-connected rating is an official ruling by VA that your illness/condition is directly related to your active military service. Service-connected ratings are established by VA Regional Offices located throughout the country.
+Service Connected Veteran,A Veteran who has an illness or injury incurred in or aggravated by military service as determined by VA.
+Site Deletion Flag,Field in AR Debtor file (#340) that is set to ‘1’ when the Accounts Receivable option called Remove Debtor from DMC is used to stop any collection by the DMC.
+SPY,Letter sent by DMC notifying debtor of delinquent account and subsequent offset of benefit check.
+Suspended Status,"AR status that will prevent transmission of bill information to DMC for collection. Sites are cautioned NOT to place bills in this status. (This action is usually performed when setting up repayment plans, etc.)"
+Suspense Account,"A general ledger account designed to hold payments where the specific account number is unknown. In the case of DMC payments, payments are received via Transfer of Disbursing Authority (TDA) to the facility suspense account, and the facility is responsible for posting the payment amount to the debtor’s account."
+TDA,See Transfer of Disbursing Authority
+TOP,See Treasury Offset Program
+Transaction,Any action that affects a bill or an account. All transactions are numbered sequentially and can be examined individually.
+Transaction Number,"A number assigned by the computer for an activity against a debt (such as increase adjustment, decrease adjustment, payment, etc.)"
+Transaction Profile,A screen display or printout that shows a summary of a single transaction.
+Transfer of Disbursing Authority (TDA),"Official notification sent to medical center that a certain amount of funding has been forwarded to them. In the case of the DMC payments, the date of the TDA is the actual date payments were received and should be used when posting payments to debtor accounts."
+Treasury Offset Program (TOP),"Mandatory government wide delinquent debt matching and payment offset system. Debts that cannot be collected by the DMC must be forwarded to this collection program where delinquent debts may be recovered by offset of income tax refunds; Federal salary pay, including military pay; Federal retirement, including military retirement pay; Federal benefit payments; and other Federal payments."
+VACCESS,Database located at the Austin Automation Center where financial information is stored. Special software and access codes are required to access this database.
+VAVBASPL/DMC/MCCR,Outlook mail group designated to send and receive messages regarding DMC accounts.
+VBA Regional Office of Jurisdiction,The VBA Regional Office that is the “owner” of the Veteran’s VBA record.
+VistA,Veterans Health Information Systems and Technology Architecture. The VA developed computer system that supports day-to-day operations at local VA health care facilities.
+Waiver,Waivers are only given by the DMC for debts other than those sent by the medical centers. If a debtor receives a waiver on a DMC debt and then is owed a refund on this debt – this amount will be applied to any outstanding VAMC debts that they may have.
+Weekly Update File,"Each Tuesday, Accounts Receivable software looks at accounts currently referred to the DMC and sends an update message for those accounts where the total principal, interest, and administrative costs for referred bills is different than the amounts currently on file in the DMC or if a message was received that the debtor’s account was reduced to $0 (zero) at the DMC."
+Withholding,Action performed by the DMC which deducts the amount owed from a debtor’s benefit check.

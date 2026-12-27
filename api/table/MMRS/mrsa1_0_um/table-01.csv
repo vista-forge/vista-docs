@@ -1,0 +1,17 @@
+**Font**,**Used for…**,**Examples:**
+"Blue text, underlined",Hyperlink to another document or URL,"“For further instructions on using KIDS, please refer to the [*Kernel Version 8.0 Systems Manual*](http://www.hardhats.org/kernel/docs/KRN8_0SM.PDF).”"
+"Green text, dotted underlining",Hyperlink within this document,"“For instructions on how to set task these reports, see Print Isolation Report (Tasked).”"
+Arial,Text inside tables,(This table)
+Courier New,Menu options,MRSA Tools Parameter Setup
+,Screen prompts,Want KIDS to INHIBIT LOGONs during the install? YES//
+,Patch names,MMMS\*1.0\*1
+,VistA filenames,XYZ file \#798.1
+,VistA field names,"“In the Indicator field, enter the logic that is to be used to determine if the test was positive for the selected MDRO.”"
+"Courier New, bold",User responses to screen prompts,**NO**
+Franklin Gothic Demi,Keyboard keys,"\< F1 \>, \< Alt \>, \< L \>, \<Tab\>, \<Enter\>"
+Microsoft Sans Serif,Software Application names,MRSA Program Tools
+,Report names,Procedures report
+Times New Roman,Body text (Normal text),“There are no changes in the performance of the system once the installation process is complete.”
+Times New Roman Italic,Text emphasis,“It is *very* important…”
+,National and International Standard names,*International Statistical Classification of Diseases and Related Health Problems*
+,Document names,*MRSA Program Tools User Manual*

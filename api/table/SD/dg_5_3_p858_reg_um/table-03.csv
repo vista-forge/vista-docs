@@ -1,0 +1,23 @@
+**Field Number**,**Field Name**,**Appears on the Report as**
+.093,PLACE OF BIRTH \[STATE\],Place of Birth
+.115,STATE,Permanent Address - State
+.117,COUNTY,Permanent Address - County
+.1215,TEMPORARY STATE,Temporary Address - State
+.12111,TEMPORARY COUNTY,Temporary Address - County
+.1415,CONFIDENTIAL ADDRESS STATE,Confidential Address - State
+.14111,CONFIDENTIAL ADDRESS COUNTY,Confidential Address - County
+.1654,INELIGIBLE TWX STATE,Ineligible TWX
+.1659,MISSING PERSON TWX STATE Missing,Person TWX
+.217,K-STATE,Next of Kin
+.2197,K2-STATE,Next of Kin 2
+.256,SPOUSE'S EMPLOYER'S STATE,Spouse's Employer
+.2917,STATE (VA),VA Guardian
+.2927,STATE (CIVIL),Civil Guardian
+.3117,EMPLOYER STATE,Employer
+.3317,E2-STATE,Emergency Contact 2
+.337,E-STATE,Emergency Contact
+.347,D-STATE,Designee
+2.06,INS TYPE-EMPLOYER CLAIMS STATE,Insurance Type - Emp Claims
+3.09,INS TYPE-INSURED'S STATE,Insurance Type - Insured's
+13,INS TYPE-AGENT'S STATE,Insurance Type - Agent's
+35,INS TYPE-A-STATE,Attorney

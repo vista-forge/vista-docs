@@ -1,0 +1,10 @@
+699.81,Results,This file holds results for Endoscopic procedures.
+699.82,Consultation Type,This file holds the consultation types for use in the Consult enter/edits.
+699.83,Location of Pain/Pneumonias,This file stores the location of pain for GI Endoscopies and location of pneumonia for Pulmonary Endoscopy with a screen to differentiate them.
+699.84,Disease Evaluation,This file holds disease evaluations for use with GI/Pulmonary.
+699.85,Followup Device/Therapy,This file holds the various types of follow- up devices and therapies for use with GI/Pulmonary modules.
+699.86,Surveillance,This file stores the type of surveillance for use by GI/Pulmonary modules.
+699.88,Non-Endoscopic Procedure,This file stores the types of Non-endoscopic procedures for use with GI module.
+700,Pulmonary Function Tests,This file stores the data on Pulmonary Function Tests performed on the patient.
+700.1,PFT Predicted Values,This file holds the set of Predicted Value and Correction formulas for use by the PFT report. The formulas are selected from the PFT Formula file (700.2). There are 2 sets present (Male and Female). The Male and Female sets can be changed through the Pulmonary Managers' menu.
+700.2,PFT Formula,This file contains the master list of predicted value and correction formulas for use in Pulmonary Function Tests.

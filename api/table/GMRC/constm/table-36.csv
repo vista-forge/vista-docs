@@ -1,0 +1,14 @@
+[Value](#_Toc144362940),[Description](#_Toc144362940),[Comment](#_Toc144362940)
+[0](#_Toc144362940),[Message Accepted](#_Toc144362940),"[Success. Optional, as the AA conveys success. Used for systems that must always return a status code.](#_Toc144362940)"
+[100](#_Toc144362940),[Segment Sequence Error](#_Toc144362940),"[Error: The message segments were not in proper order, or required segments are missing.](#_Toc144362940)"
+[101](#_Toc144362940),[Required Field Missing](#_Toc144362940),[Error: A required field is missing from a segment.](#_Toc144362940)
+[102](#_Toc144362940),[Data Type Error](#_Toc144362940),"[Error: The field contained data of the wrong data type, e.g., an NM field contained “FOO”.](#_Toc144362940)"
+[103](#_Toc144362940),[Table Value Not Found](#_Toc144362940),"[Error: A field of data type ID or IS was compared against the corresponding table, and no match was found.](#_Toc144362940)"
+[200](#_Toc144362940),[Unsupported Message Type](#_Toc144362940),[Rejection: The Message Type is not supported.](#_Toc144362940)
+[201](#_Toc144362940),[Unsupported Event Code](#_Toc144362940),[Rejection: The Event Code is not supported.](#_Toc144362940)
+[202](#_Toc144362940),[Unsupported Processing ID](#_Toc144362940),[Rejection: The Processing ID is not supported.](#_Toc144362940)
+[203](#_Toc144362940),[Unsupported Version ID](#_Toc144362940),[Rejection: The Version ID is not supported.](#_Toc144362940)
+[204](#_Toc144362940),[Unknown Key Identifier](#_Toc144362940),"[Rejection: The ID of the patient, order, etc., was not found. Used for transactions other than additions, e.g., transfer of a non-existent patient.](#_Toc144362940)"
+[205](#_Toc144362940),[Duplicate Key Identifier](#_Toc144362940),"[Rejection: The ID of the patient, order, etc., already exists. Used in response to addition transactions (Admit, New Order, etc.)](#_Toc144362940)"
+[206](#_Toc144362940),[Application Record Locked](#_Toc144362940),"[Rejection: The transaction could not be performed at the application storage level, e.g., database locked.](#_Toc144362940)"
+[207](#_Toc144362940),[Application Internal Error](#_Toc144362940),[Rejection: A catchall for internal errors not explicitly covered by other codes.](#_Toc144362940)

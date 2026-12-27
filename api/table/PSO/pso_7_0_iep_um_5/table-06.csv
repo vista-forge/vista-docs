@@ -1,0 +1,11 @@
+Status Code,Description
+REM01,Drug out of stock or on backorder and unavailable for processing
+REM02,Patient was not able to pick up
+REM03,Prescription canceled by provider
+REM04,Prescription processed manually
+REM05,Provider will cancel this eRx and submit another
+REM06,Unable to mail prescription and patient unable to pick up
+REM07,Unable to contact patient
+REM08,Unable to contact provider
+REM91,Undefined system error
+REM92,Other

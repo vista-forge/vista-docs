@@ -1,0 +1,26 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,Field Name,CCR
+1,2,ID,R,N,0119,Order Control,See Notes
+2,22,EI,C,,,Placer Order Number,See Notes
+3,22,EI,C,,,Filler Order Number,N/A
+4,22,EI,O,,,Placer Group Number,N/A
+5,2,ID,O,N,0038,Order Status,See Notes
+6,1,ID,O,,0121,Response Flag,N/A
+7,200,TQ,O,Y,,Quantity/Timing,N/A
+8,200,CM,O,,,Parent,N/A
+9,26,TS,O,,,Date/Time of Transaction,See Notes
+10,250,XCN,O,Y,,Entered By,N/A
+11,250,XCN,O,Y,,Verified By,N/A
+12,250,XCN,O,Y,,Ordering Provider,See Notes
+13,80,PL,O,,,Enterer’s Location,N/A
+14,250,XTN,O,Y/2,,Call Back Phone Number,N/A
+15,26,TS,O,,,Order Effective Date/Time,See Notes
+16,250,CE,O,,,Order Control Code Reason,See Notes
+17,250,CE,O,,,Entering Organization,See Notes
+18,250,CE,O,,,Entering Device,N/A
+19,250,XCN,O,Y,,Action By,N/A
+20,250,CE,O,,0339,Advanced Beneficiary Notice Code,N/A
+21,250,XON,O,Y,,Ordering Facility Name,N/A
+22,250,XAD,O,Y,,Ordering Facility Address,N/A
+23,XTN,O,Y,,XTN,Ordering Facility Phone Number,N/A
+24,XAD,O,Y,,XAD,Ordering Provider Address,N/A
+25,CWE,O,N,,CWE,Order Status Modifier,N/A

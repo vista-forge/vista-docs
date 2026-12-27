@@ -1,0 +1,19 @@
+col_1,col_2,col_3
+Error Number,Field Name,Edit Description
+262M,Address Line 1,Must not be all numerics
+263M,Address Line 2,Must not be all numerics
+264M,Address - City,Must be alphanumeric. Must not be all numeric.
+270M,Religion,Must be blank or a valid code. (Refer to table VA08).
+280M,Address - Zip Code,"Must be numeric. First five digits must not be all zeros. If last four digits exist, them must be numeric."
+290M,Social Security Number,Required. Must be numeric. Must be greater than zeros.
+291M,Social Security Number,Required. Last byte must be 'P' or blank.
+***300 Series***,,
+*ZPC Segment* *Updates*,,
+300M,Provider Assignment ID,Required. Must be a valid station number followed by a dash then all numerics.
+310M,Provider ID,Required. Must be numeric ID followed by a valid facility number.
+320M,Date Provider Assigned,Required. Must be a valid date and can be a future date.
+330M,Date Provider Unassigned,Optional
+340M,Provider Type Code,Required. Must be 'PCP' or 'AP'.
+350M,Provider Person Class (seq 6 comp1),Optional. If present the Provider Type Code must be a valid Practitioner Type Code (table T0133).
+360M,Provider Person Class (seq 6 comp 2),Required. Must be VA8932.1
+370M,Provider SSN,Required. SSN not numeric or all zeros.

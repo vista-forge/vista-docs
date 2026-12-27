@@ -1,0 +1,13 @@
+Field Name,Type,Node; Piece,Description
+DM_NAME*,Free Text,0;1,Domain name (valid SQL identifier).
+DM_DATA_TYPE*,Pointer to SQLI_DATA_ TYPE,0;2,Pointer to the SQL data type to use for this domain.
+DM_COMMENT,Free Text,0;3,Brief description.
+DM_TABLE,Pointer to SQLI_TABLE,0;4,"If this domain is for a primary or foreign key, points to the table of the primary key."
+DM_WIDTH,Numeric,0;5,Maximum width of external value.
+DM_SCALE,Numeric,0;6,"Default number of decimal places, for NUMERIC data types only."
+DM_OUTPUT_FORMAT,Pointer to SQLI_OUTPUT_FORMAT,0;7,Not implemented in the first version of SQLI. Pointer to an Output Format to use for columns that use this domain.
+DM_INT_EXPR,Mumps,"Extract Storage Node 1, 1-245",M expression to convert base value to internal (VA FileMan) format.
+DM_INT_EXEC,Mumps,"Extract Storage Node 2, 1-245",M execute statement to convert base value to internal (VA FileMan) format.
+DM_BASE_EXPR,Mumps,"Extract Storage Node 3, 1-245",M expression to convert internal (VA FileMan) value to base format.
+DM_BASE_EXEC,Mumps,"Extract Storage Node 4, 1-245",M execute statement to convert internal (VA FileMan) value to base format.
+DM_FILEMAN_FIELD_ TYPE,Set of codes,0;8,"'F' FOR FREE TEXT 'N' FOR NUMERIC 'P' FOR POINTER 'D' FOR DATE 'W' FOR WORD-PROCESSING 'K' FOR MUMPS 'C' FOR CALCULATED 'B' FOR BOOLEAN 'S' FOR SET 'V' FOR VARIABLE POINTER Original VA FileMan field type for all elements using this domain, for domains derived from VA FileMan fields. Boolean means Boolean Computed."

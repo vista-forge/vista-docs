@@ -1,0 +1,14 @@
+LAB INFORMATION STATISTICS DATA FIELD SPECIFICATIONS
+DATA ELEMENT
+Sender (facility # and suffix)
+Patient SSN
+IV Order #
+UD Order #
+Prescription #
+Generic Drug Name
+Laboratory Test Name
+Results + Units
+Hi/Lo Flag
+""
+""
+Date/Time Specimen Collected

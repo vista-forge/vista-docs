@@ -1,0 +1,6 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+Species Code,34,CE,3,NS,False,0,0,0446,,,,3.4.2.35
+Breed Code,35,CE,3,NS,False,0,0,0447,,,,3.4.2.36
+Strain,36,ST,3,NS,False,0,0,,,,,3.4.2.37
+Production Class Code,37,CE,3,NS,False,0,0,0429,,,,3.4.2.38

@@ -1,0 +1,13 @@
+SEQ,LEN,DT,R/O,RP/#,TBL #,ELEMENT NAME,VistA ELEMENT NAME VistA Field or Expression
+1,4,SI,R,,,SET ID,Sequential number
+2,8,DT,*R,,,INCOME YEAR,YEAR (.01) Individual Annual Income (#408.21 ) file.
+3,2,ID,,,,CLIENT ID ERROR MESSAGE,No corresponding VistA field at this time.
+4,16,ST,,,,NEW CLIENT SSN,SSN (.09) Patient (#2) file.
+5,2,ID,,,,SPOUSE ID ERROR MESSAGE,No corresponding VistA field at this time.
+6,16,ST,,,,NEW SPOUSE SSN,SSN (.09) Income Person (#408.13 ) file.
+7,16,CK,,,,SPOUSE ID (INTERNAL ENTRY NUMBER),Internal Entry Number of PATIENT RELATION (#408.12) file.
+8,2,ID,,,,IVM CASE STATUS,No corresponding VistA field at this time.
+9,16,CK,,,,IVM ID (INTERNAL),No corresponding VistA field at this time.
+10,1,ID,,,,INSURANCE UPLOAD STATUS,"Computed (1=Uploaded, 0=Rejected)"
+11,2,ID,,,,REASON INS. NOT UPLOADED,REASON CODE (.01) of IVM Reasons for Not Uploading Ins. (#301.91) file
+12,19,TS,,,,CLIENT DATE OF DEATH,DATE OF DEATH (.351) Patient (#2) file.

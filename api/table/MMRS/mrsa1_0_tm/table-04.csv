@@ -1,0 +1,87 @@
+Term or Acronym,Description
+,A
+ADPAC,See Automated Data Processing Application Coordinator
+ANTIMICROBIAL SUSCEPTIBILITY file #62.6,Antimicrobial used to determine sensitive/resistant etiologies.
+Automated Data Processing Application Coordinator (ADPAC),"The ADPAC is the person responsible for planning and implementing new work methods and technology for employees throughout a medical center. ADPACs train employees and assist users when they run into difficulties, and needs to know how all components of the system work. ADPACs maintain open communication with their supervisors and Service Chiefs, as well as their counterparts in Fiscal and Acquisitions and Materiel Management (A&MM), or Information Resource Management (IRM). Also, the designated individual responsible for user-level management and maintenance of an application package (e.g., Laboratory)."
+,B
+Begin Date/Time,The date that the report is to start.
+,C
+CLC,See Community Living Center
+Client-server,"A common form of distributed system in which software is split between server tasks and client tasks. A client sends requests to a server, according to some protocol, asking for information or action, and the server responds. This is analogous to a customer (client) who sends an order (request) on an order form to a supplier (server) who dispatches the goods and an invoice (response). The order form and invoice are part of the “protocol” used to communicate in this case."
+Community Living Center (CLC),"A CLC provides a dynamic array of services in person-centered environments that meet the individual needs of residents, providing excellent health care and quality of life. Formerly known as VA Nursing Home Care Units (NHCU)."
+Computerized Patient Record System (CPRS),"A Computerized Patient Record (CPR) is a comprehensive database system used to store and access patients’ healthcare information. CPRS is the Department of Veteran’s Affairs electronic health record software. The CPRS organizes and presents all relevant data on a patient in a way that directly supports clinical decision making. This data includes medical history and conditions, problems and diagnoses, diagnostic and therapeutic procedures and interventions. Both a graphic user interface version and a character-based interface version are available. CPRS provides a single interface for health care providers to review and update a patient’s medical record, and to place orders, including medications, special procedures, x-rays, patient care nursing orders, diets, and laboratory tests. CPRS is flexible enough to be implemented in a wide variety of settings for a broad spectrum of health care workers, and provides a consistent, event-driven, Windows-style interface."
+CPRS,See Computerized Patient Record System
+CPT,See Current Procedural Terminology
+Current Procedural Terminology (CPT),"CPT® is the most widely accepted medical nomenclature used to report medical procedures and services under public and private health insurance programs. CPT codes describe a procedure or service identified with a five-digit CPT code and descriptor nomenclature. The CPT code set accurately describes medical, surgical, and diagnostic services and is designed to communicate uniform information about medical services and procedures among physicians, coders, patients, accreditation organizations, and payers for administrative, financial, and analytical purposes. The current version is the CPT 2009. Note: CPT® is a registered trademark of the American Medical Association. See also ICD-9."
+,D
+Database Integration Agreement (DBIA),"A formal understanding between two or more application packages which describes how data is shared or how packages interact. This agreement maintains information between package Developers, allowing the use of internal entry points or other package-specific features."
+DBIA,See Database Integration Agreement
+Domiciliary,"The VHA Domiciliary Residential Rehabilitation and Treatment program provides coordinated, integrated rehabilitative and restorative clinical care in a bed-based program, with the goal of helping eligible veterans achieve and maintain the highest level of functioning and independence possible. Domiciliary Care, as an integral component of VHA's continuum of health care services, is committed to providing the highest quality of clinical care in a coordinated, integrated fashion within that continuum."
+,E
+End Date/Time,The date the report is to stop.
+Etiology,"The cause or causes of a disease or abnormal condition; also, a branch of medical science dealing with the causes and origin of diseases."
+ETIOLOGY FIELD file #61.2,This file is used to select the etiology/organism.
+,F
+FileMan,"FileMan is a set of M utilities written in the late 1970s and early 1980s which allow the definition of data structures, menus and security, reports, and forms. Its first use was in the development of medical applications for the Veterans Administration (now the Department of Veterans Affairs). Since it was a work created by the government, the source code cannot be copyrighted, placing that code in the public domain. For this reason, it has been used for rapid development of applications across a number of organizations, including commercial products."
+File Transfer Protocol (FTP),"A client-server protocol which allows a user on one computer to transfer files to and from another computer over a TCP/IP network. Also the client program the user executes to transfer files. It is defined in Internet Standard 9, Request for Comments 959."
+FREE TEXT field,"You can enter almost any character from your keyboard in a FREE TEXT-type field. The program will accept numbers, letters, and most of the symbols that can be entered. The FREE TEXT field places a restriction on the number of characters that you can enter. If you enter a question mark (""?"") in response to the prompt for a FREE TEXT field, you'll learn how many characters you are allowed to enter. For example, a FREE TEXT field would probably be used to hold a patient's street address: ADDRESS: 235 Begonia Street In some places, even though the field is FREE TEXT, checks are applied to make sure what is entered matches a certain format. For example, if you're entering a Social Security Number (which is stored as a FREE TEXT, not NUMERIC, field), your input would typically be checked to make sure it is nine characters in length, and contains all digits:"
+FTP,See File Transfer Protocol
+,G
+Geographical Unit,A field in the Ward Mapping setup file used to assign an arbitrary name to a group of units (wards) to run the reports.
+Global,"M uses globals: variables which are intrinsically stored in files and which persist beyond the program or process completion. Globals appear as normal variables with the caret character in front of the name. For example, the M statement… SET ^A(“first_name”)=”Bob” …will result in a new record being created and inserted in the persistent just as a file persists in an operating system. Globals are stored, naturally, in highly structured data files by the language and accessed only as M globals. Huge databases grow randomly rather than in a forced serial order, and the strength and efficiency of M is based on its ability to handle all this flawlessly and invisibly to the programmer. For all of these reasons, one of the most common M programs is a database management system. FileMan is one such example. M allows the programmer much wider control of the data; there is no requirement to fit the data into square boxes of rows and columns."
+,I
+ICD-9,"International Statistical Classification of Diseases and Related Health Problems, ninth edition (commonly abbreviated as “ICD-9”) provides numeric codes to classify diseases and a wide variety of signs, symptoms, abnormal findings, complaints, social circumstances and external causes of injury or disease. Every health condition can be assigned to a unique category and given a code, up to six characters long. Such categories can include a set of similar diseases. The “9” refers to the ninth edition of these codes; the tenth edition has been published, and VA expects to begin using ICD-10 in the future. On January 15, 2009, the U.S. Department of Health and Human Services (HHS) published a final rule establishing ICD-10 as the new national coding standard. The implementation date, initially proposed for October 2011, has been set for October 1, 2013. See also Current Procedural Terminology"
+Indicated Value,"Code to determine how to compare data (e.g., “R” equals “resistant”)."
+Indicator,Code to determine how to match results/interpretations.
+Information Resources Management (IRM),"The service which is involved in planning, budgeting, procurement and management-in-use of VA's information technology investments."
+Inpatient Evaluation Center (IPEC),"The IPEC is a national program to improve outcomes (risk adjusted mortality and length of stay) in VA Intensive Care Units (ICUs) and eventually in inpatient care through feedback of outcomes and implementation of evidenced-based practices. Currently two of the initiatives deal with issues related to infection prevention— catheter-related bloodstream infections and ventilator-associated pneumonias— both of which may involve resistant organisms. These data are reported back immediately to the local facilities who can track their rates over time and compliance with performance, as well as see the national mid-range statistical analysis results."
+IPEC,See Inpatient Evaluation Center
+IRM,See Information Resources Management
+Isolate,"(noun) An individual (as a spore or single organism), a viable part of an organism (as a cell), or a strain that has been isolated (as from diseased tissue, contaminated water, or the air); also: a pure culture produced from such an isolate."
+Isolation Order,"Ordered by the provider to place a patient in a certain type of precaution (e.g., Contact Precautions, Airborne Precautions, etc.) based on the patient’s clinical status."
+,K
+Kernel Installation and Distribution System (KIDS),"The Kernel system permits any VistA software application to run without modification to its base structure no matter what hardware or software vendor the application was built on. The Kernel contains a number of building management supplies which provide its foundation, including device, menu, programming, operations, security/auditing, task, user, and system management. Its framework provides a structurally sound computing environment that permits controlled user access, menus for choosing various computing activities, the ability to schedule tasks, application development tools, and numerous other management and operation tools."
+Keys,See Security Keys
+KIDS,See Kernel Installation and Distribution System
+,L
+LAB DATA file #63,This file is used to store the patient’s laboratory data.
+Laboratory Information Manager,"The LIM manages the laboratory files in VistA. Additional duties include creation of new tests, interface set-up and maintenance of instruments, coordination with staff outside of lab to create quick orders, order sets and other Computerized Patient Record System (CPRS) functions."
+LABORATORY TEST file #60,"This is the file that holds the names and ordering, display of tests."
+LIM,See Laboratory Information Manager
+,M
+M,"M is a procedural, interpreted, multi-user, general-purpose programming language designed to build and control massive databases. It provides a simple abstraction that all data values are strings of characters, and that all data can be structured as multiple dimensional arrays. MUMPS data structures are sparse, using strings of characters as subscripts. M was formerly (and is still commonly) called MUMPS, for Massachusetts General Hospital Utility Multiprogramming System."
+MAS,See Medical Administration Service
+Massachusetts General Hospital Utility Multi-Programming System (MUMPS),See M
+MailMan,"MailMan is an electronic messaging system that transmits messages, computer programs, data dictionaries, and data between users and applications located at the same or at different facilities. Network MailMan disseminates information across any communications medium."
+MDRO,See Multi-Drug Resistant Organism
+Medical Administration Service (MAS),"The Chief, MAS at health care facilities is responsible for administrative aspects of the hospital including determination of eligibility, maintenance and reconciliation of records, review of claims for payment, and compliance with VA Regulations."
+Methicillin-resistant Staphylococcus aureus (MRSA),A type of bacterium that is resistant to certain antibiotics.
+Methicillin-Resistant Staphylococcus aureus Prevention Initiative,"The initiative involves establishment of a national MRSA Prevention Initiative for all VA Medical Centers. In January 2007 VHA administration took strong directive action in plan to address infection with MRSA nationwide as a prototype agent for multidrug resistance issues; this national plan employs a bundle approach which includes hand hygiene, contact precautions, active surveillance culturing and cultural change. Seventeen VA medical centers (""beta-sites"") across the country are also participating in a cooperative evaluation of this process with the Centers for Disease Control and Prevention (CDC). The initiative was implemented in January 2007; by December 31, 2007 all inpatient acute care units nationwide in VHA had begun the initiative. This work is ongoing, with evaluation for expansion into additional settings such as the long-term care/nursing home/community living center area. National data collection has begun for areas of prevalence of MRSA infection/colonization on admission, healthcare-associated infection with MRSA and MRSA transmission."
+MMRS SETUP,The name of the key that is given to a user to lock the MRSA Tools Setup Menu and all its options. The user(s) assigned to this key is allowed to run the MRSA Tools Parameter Setup Menu and setup/change the system parameters.
+MPC,See MRSA Prevention Coordinator
+MRSA,See Methicillin-resistant Staphylococcus aureus
+MRSA Prevention Coordinator (MPC),Individual responsible with oversight of the MRSA Prevention Program at their facility.
+Multi-Drug Resistant Organism,A bacterium that is resistant to multiple antibiotics.
+MUMPS,See M
+,N
+Namespace,"A logical partition on a physical device that contains all the artifacts for a complete M system, including globals, routines, and libraries. Each namespace is unique, but data can be shared between namespaces with proper addressing within the routines. In VistA, namespaces are usually dedicated to a particular function. The MMMS namespace, for example, is designed for use by MRSA-PT."
+Nares Screening,One method used to detect the presence of MRSA in humans is by means of a sample taken from the nares (nose) using a swab. The sample taken is then tested for the presence of MRSA.
+NHCU,See Community Living Centers
+Nursing Home Care Units (NHCU),See Community Living Centers
+,P
+PackMan,A specific type of MailMan message used to distribute KIDS builds.
+,S
+Security Keys,"Codes which define the characteristic(s), authorization(s), or privilege(s) of a specific user or a defined group of users. The VistA option file refers to the security key as a “lock.” Only those individuals assigned that “lock” can use a particular VistA option or perform a specific task that is associated with that security key/lock. In MRSA-PT, keys are used to access specific options that are otherwise “locked” without the security key. Only users designated as “Holders” may access these options."
+Selected Etiology,Organism or final microbial diagnosis/isolate.
+,T
+Tasked Report,Reports that can be scheduled via TaskMan.
+TaskMan,The Kernel module that schedule and processes background tasks (aka Task Manager)
+TCP/IP,See Transmission Control Protocol over Internet Protocol
+Transmission Control Protocol over Internet Protocol (TCP/IP),"The de facto standard Ethernet protocols, TCP/IP was developed for internetworking and encompasses both network layer and transport layer protocols. While TCP and IP specify two protocols at specific protocol layers, TCP/IP is often used to refer to the entire Department of Defense protocol suite based upon these, including telnet, File Transfer Protocol (FTP), User Datagram Protocol (UDP), and Reliable Data Protocol (RDP)."
+,V
+Value,Code used to determine how to compare results.
+Veterans Health Information Systems and Technology Architecture (VistA),"VistA is a comprehensive, integrated health care information system composed of numerous software modules. See http://www.va.gov/VistA_monograph/docs/2008VistAHealtheVet_Monograph.pdf and http://www.virec.research.va.gov/DataSourcesName/VISTA/VISTA.htm."
+VistA,See Veterans Health Information Systems and Technology Architecture
+,W
+WARD LOCATION File #42,"This file contains all of the facility ward locations and their related data (e.g., operating beds, bed section, etc.). The wards are created/edited using the Ward Definition option of the ADT module."
+Ward Mapping,Ward mapping indicated inpatient units (wards) that have been mapped together to create one geographical unit to facilitate data collection.

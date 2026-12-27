@@ -1,0 +1,21 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+alternate identifier,4,ST,3,NS,,0,0,,,,,
+alternate text,5,ST,3,NS,,0,0,,,,,
+name of alternate coding system,6,IS,3,NS,,0,0,0396,,,,
+Observation Sub-Id,4,ST,20,NS,False,0,0,,,,,7.4.2.4
+Observation Value,5,TX,80,R,True,1,\*,,,,This is the first line of the note| The patient shows signs of....,7.4.2.5
+Implementation Note:,,,,,,,,,,,,
+One Observation Value for each line of text,,,,,,,,,,,,
+HL7 Definition:,,,,,,,,,,,,
+Text of TIU document. Only one OBX segment will be included in the message.,,,,,,,,,,,,
+"This text will be stored in TIU DOCUMENT file \#8925, field 2 REPORT TEXT",,,,,,,,,,,,
+The Observation Value element is repeatable and is Used to transmit document text. Each Observation Value should contain a single line of the text document. Leading spaces should be included. Trailing spaces should be removed.,,,,,,,,,,,,
+The sending package will substitute the appropriate escape sequences for every field separator and encoding character in this and any other text field in the message. The receiving package will change every escape sequence back to the appropriate special character.,,,,,,,,,,,,
+Observation Value_rep,5,TX,80,R,False,1,1,,,,Line 2 test special characters: ^ \\ | ~ &,
+Observation Value_rep,5,TX,80,R,False,1,1,,,,This is the third line of the report... the patient has symptoms of...,
+Observation Value_rep,5,TX,80,R,False,1,1,,,,,
+HL7 Definition:,,,,,,,,,,,,
+This is a blank line for testing,,,,,,,,,,,,
+Observation Value_rep,5,TX,80,R,False,1,1,,,,"This is the last line of the report...in conclusion,...",
+Units,6,CE,250,NS,False,0,0,,,,,7.4.2.6

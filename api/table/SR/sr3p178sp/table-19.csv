@@ -1,0 +1,15 @@
+col_1,col_2,col_3
+**Data**,**Segment/Sequence \#**,**V*IST*A Mapping**
+**Observation Results:**,,
+Estimated Number of Milliliters of Blood Lost During Procedure,OBX-5 and 6,Surgery field: BLOOD LOSS (ML) (#.25)
+Temperature in Centigrade at End of Anesthesia Care,OBX-5 and 6,Surgery field: FINAL ANESTHESIA TEMP (#.65)
+Number of Milliliters of Urine Output During Operative Procedure,OBX-5 and 6,Surgery field: TOTAL URINE OUTPUT (ML) (#.255)
+Patient’s Pulse Rate at End of Operative Procedure,OBX-5,Surgery field: END PULSE (#.84)
+Patient’s Rate of Respiration at End of Operative Procedure,OBX-5 and 6,Surgery field: END RESP (#.86)
+Patient’s Systolic/Diastolic Blood Pressure at End of Operative Procedure,OBX-5,Surgery field: END BP (#.85)
+Date/Time Tourniquet Applied,OBR-5,Surgery field: TIME TOURNIQUET APPLIED (#.01 of Subfile \#130.02)
+Date/Time Tourniquet Released,OBR-6,Surgery field: TIME TOURNIQUET REL. (#3 of Subfile \#130.02)
+Site Tourniquet Applied,OBX-3,Surgery field: SITE APPLIED (#1 of Subfile \#130.02)
+Tourniquet Pressure Applied (in TORR),OBX-5 and 6,Surgery field: PRESSURE (#4 of Subfile \#130.02)
+Person Applying the Tourniquet,OBX-16,Surgery field: TOURNIQUET APPL. BY (#2 of Subfile \#130.02)
+Type of Fluid Given Intravascularly During Operative Period,OBX-3,Surgery field: REPLACEMENT FLUID TYPE (#.01 of Subfile \#130.04)

@@ -1,0 +1,20 @@
+Seq,Len,DT,OPT,RP/#,Element Name,Comments
+1,1,ST,R,,Field Separator,See Notes
+2,4,ST,R,,Encoding Characters,See Notes
+3,180,HD,O,,Sending Application,See Notes
+4,180,HD,O,,Sending Facility,See Notes
+5,180,HD,O,,Receiving Application,See Notes
+6,180,HD,O,,Receiving Facility,See Notes
+7,26,TS,O,,Date/Time Of Message,See Notes
+8,40,ST,O,,Security,NV
+9,7,CM,R,,Message Type,See Notes
+10,20,ST,R,,Message Control ID,See Notes
+11,3,PT,R,,Processing ID,See Notes
+12,8,ID,R,,Version ID,See Notes
+13,15,NM,O,,Sequence Number,NV
+14,180,ST,O,,Continuation Pointer,NV
+15,2,ID,O,,Accept Acknowledgment Type,NV
+16,2,ID,O,,Application Acknowledgment Type,NV
+17,2,ID,O,,Country Code,See Notes
+18,6,ID,O,Y/3,Character Set,NV
+19,60,CE,O,,Principal Language Of Message,NV

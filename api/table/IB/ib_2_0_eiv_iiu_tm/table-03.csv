@@ -1,0 +1,15 @@
+List Manager Template,Description
+IBCNB INSURANCE BUFFER ENTRY,Protocol type List Manager template to display an expanded Insurance Buffer Entry.
+IBCNB INSURANCE BUFFER LIST,Protocol type List Manager template to display Insurance Buffer entries.
+IBCNB INSURANCE BUFFER PAYER,Protocol type List Manager template to display Eligibility Benefits Payer Summary information.
+IBCNB INSURANCE BUFFER PROCESS,Protocol type List Manager template to process an Insurance Buffer Entry.
+IBCNE AUTO MATCH BUFFER LIST,List Manager template for the IBCNE AUTO MATCH BUFFER option.
+IBCNE ELIGIBILITY/BENEFIT INFO,Protocol type List Manager template for Insurance Buffer Process screen.
+IBCNE MEDICARE COB DISPLAY,Protocol type List Manager template for the display of the MEDICARE POTENTIAL COB worklist.
+IBCNE MEDICARE COB LIST,Protocol type List Manager template for the display of the MEDICARE POTENTIAL COB worklist.
+IBCNE PAYER EXPAND LIST,List Manager template to show detail information about a Payer and Insurance Companies to link.
+IBCNE PAYER MAINT LIST,List Manager template that shows the number of Insurance Companies with a matching EDI number that does not link to a Payer.
+IBCNE REQUEST INS INQUIRY LIST,List Manager template to lists the Veteran’s active and inactive insurance policies not including any ineligible (Medicare or Medicaid) policies.
+IBCNP PHARMACY ELIG,Protocol List Type. Used by IBCNP for Insurance Verification of Pharmacy policies. It is the main entry point for E1 Pharmacy Eligibility.
+IBJP MCCR PARAMETERS,List Manager template that controls the main screen for the IB Site Parameters. This template includes the action that allows one to access the eIV and IIU site parameter controls.
+IBJP IIV SITE PARAMETERS,List Manager template for the Insurance Verification screen that allows the user to control / edit certain eIV and IIU general parameters.

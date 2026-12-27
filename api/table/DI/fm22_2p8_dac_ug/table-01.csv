@@ -1,0 +1,14 @@
+Protocol Name,Protocol Text,Description
+DIAC ACTION MENU,Policy Action Menu,This action menu contains options that allow creation and management of Data Access Control policies for VistA files. It includes the following action items (listed in sequence order): Add/Remove Members [DIAC MEMBERS] Edit a Policy [DIAC EDIT] Delete a Policy [DIAC DELETE] Blank Line [DIAC BLANK LINE] Expand/Collapse [DIAC EXPAND] Inquiry [DIAC INQUIRE] Functions [DIAC FUNCTIONS] Link to Appl Action [DIAC LINK ACTION] Test Policy [DIAC TEST] Select New Policy [DIAC CHANGE] Quit [DIAC QUIT]
+DIAC BLANK LIN,Blank Line,N/A
+DIAC CHANGE,Select New Policy,This action allows the user to change the policy that is displayed in the list for editing.
+DIAC DELETE,Delete a Policy,"This action completely removes a rule or policy from the POLICY (#1.6) file, and cleans up all pointers to that item."
+DIAC DISABLE,Disable a Policy,This action changes the value of the DISABLE (#.03) field in the POLICY (#1.6) file.
+DIAC EDIT,Edit a Policy,"This action invokes a ScreenMan form, which allows reviewing and editing of any rule or policy in the list."
+DIAC EXPAND,Expand/Collapse,This action toggles the display to expanding a policy to see all of its rules or collapsing the members.
+DIAC FUNCTIONS,Functions,This action reviews existing functions or creates new ones.
+DIAC INQUIRE,Inquiry,This action displays a snapshot of the selected item in VA FileMan captioned format. It also lists all policies or sets to which the selected item is itself a member.
+DIAC LINK ACTION,Link to Appl Action,This action assigns the policy to an Application Action.
+DIAC MEMBERS,Add/Remove Members,This action creates a rule for the Preliminary (P) status.
+DIAC QUIT,Quit,This action quits an action.
+DIAC TEST,Test Policy,"This action tests a policy. It has an optional trace feature that shows the details of policy execution, including local variables."

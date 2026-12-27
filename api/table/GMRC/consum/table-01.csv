@@ -1,0 +1,14 @@
+ACTION NAME,SYNONYM,GUI Menu Action
+Next Screen,\+,
+Previous Screen,\-,
+Add Comment,CM,Action|Consult Tracking|Add Comment
+Change Date Range,CV;DT,View|Consults by Date Range
+Detailed Display,DD,Action|Consult Tracking|Detailed Display
+Edit/Resubmit,ER,Action|Consult Tracking|Edit Resubmit\*
+Redisplay Screen,RD,
+Select Patient,SP,File|Select New Patient
+Select Service,CV;SS,View|Consults by Service
+Print Form 513,PF,File|Print
+Quit,Q,File|Exit
+Results Display,RT,Action|Consult Tracking|Display Results
+View By Status,CV;ST,View|Consults by Status

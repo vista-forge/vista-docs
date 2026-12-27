@@ -1,0 +1,12 @@
+Group,Field,Description
+ROI Statistics,,
+,Disclosure Requests,The number of requests made to the VIX for ROI disclosures.
+,Disclosures Completed Successfully,The number of successfully completed ROI disclosures.
+,Studies Sent to Export Queue,The number of studies sent to the export queue to be processed. A disclosure may contain several studies that are sent to the export queue (among others that may be processed by the VIX).
+,Disclosures Failed Processing,The number of ROI disclosures that did not complete successfully.
+,Disclosures Cancelled,The number of ROI disclosures that were cancelled before completion.
+Periodic Processing,,"When periodic processing is enabled, the VIX processes ROI disclosures in the periodically in the background. Periodic processing requires an account with ROI processing credentials, which is configured when the VIX is installed. For more information about periodic processing, see Periodic Processing of ROI Disclosure Requests."
+,Configuration Enabled,"When this parameter is set to true, periodic processing is enabled and the VIX processes ROI requests periodically in the background."
+,Current Status,Indicates the current status of periodic processing. The values are: Disabled – Indicates that periodic processing is disabled. Enabled – Indicates that periodic processing is enabled and that there is an account with valid ROI processing credentials.
+Completed Disclosures Purge Processing,,"When completed disclosures purge processing is enabled, the VIX purges old ROI disclosures after the number of days specified in its configuration. Completed disclosures purge processing requires an account with ROI processing credentials. For more information, see Purging Completed Disclosures."
+,Configuration Enabled,"Indicates if completed disclosures purge processing is enabled. When this parameter is set to true, completed disclosures purge processing is enabled."

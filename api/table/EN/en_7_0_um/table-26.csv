@@ -1,0 +1,15 @@
+compiling the data............,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9
+BED-ELECTRIC Equipment Type History,,,,,,,MAR,"26,1997"
+Equipment Type: BED-ELECTRIC,,,,,,,,
+Number of Units: 9,,,,,,,,
+Average Age: 0.73 Years,,,,,,,,
+EQUIPMENT COSTS LABOR MATERIAL,,,,,,VENDOR,TOTAL,HOURS
+PER ITEM 4.33 0.00,,,,,,0.00,4.33,0.27
+PER YEAR 53.09 0.00,,,,,,0.00,53.09,3.27
+PER ITEM,PER,YEAR,5.90,0.00,,0.00,5.90,0.36
+TOTAL,,,38.95,0.00,,0.00,38.95,2.40
+VISITS,REPAIR,,,PMI,VENDOR,OTHER,TOTAL,
+PER ITEM,0.0,,,0.3,0.0,0.0,0.3,
+PER YEAR,,,0.0,4.1,0.0,0.0,4.1,
+PER ITEM,PER,YEAR,0.0,0.5,0.0,0.0,0.5,
+TOTAL,,,0.0,3.0,0.0,0.0,3.0,

@@ -1,0 +1,11 @@
+Variable,Description
+SRSITE,This variable is the internal file number of the site in the SURGERY SITE PARAMETERS file (#133).
+"SRSITE(""AML"")",This variable represents the mail code for the institution's anesthesia department as defined in the SURGERY SITE PARAMETERS file (#133).
+"SRSITE(""DIV"")",This variable represents the division selected. It is the institution number in the INSTITUTION file (#4).
+"SRSITE(""IV"")",This variable will equal 1 if IV orders are deleted upon admission to surgery. The value of this variable is derived from the SURGERY SITE PARAMETERS file (#133).
+"SRSITE(""NRPT"")",This variable will equal 1 if the Nurse Intraoperative Report is to print all field titles. The value of this variable is derived from the SURGERY SITE PARAMETERS file (#133).
+"SRSITE(""OPTION"")","This variable holds the internal file number of the entry option into the Surgery package. When this option is exited, the package-wide variables will be killed."
+"SRSITE(""REQ"")",This variable represents the cut-off time for making operation requests as defined in the SURGERY SITE PARAMETERS file (#133).
+"SRSITE(""RISK"")",This variable represents whether the Surgery Risk Assessment Module is being used. The value of this variable is derived from the SURGERY SITE PARAMETERS file (#133).
+"SRSITE(""SITE"")",This variable represents the name of the institution in the INSTITUTION file (#4).
+SRTN,This variable is the internal entry number in the SURGERY file (#130). It also serves as the case number.

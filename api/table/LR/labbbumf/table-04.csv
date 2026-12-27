@@ -1,0 +1,17 @@
+IU#,Functionality,Description of Intended Uses
+D1,Donor-General,Provision of a unique cumulative donor record for each individual blood donor/patient based on data elements detailed above for the BLOOD DONOR file (#65.5).
+D2,Donor - General,Provision of a unique cumulative donation sub-record for each individual donation/deferral date.
+D3,Donor- General,"Tracking of the donation type for each donation, i.e., homologous, autologous, therapeutic, or directed."
+D4,Donor - General,Record updates immediately upon data entry.
+D5,Donor - General,"Tracking of the person performing various steps in the process, i.e., the person entering the data into the computer."
+D6,Donor - General,Accommodation of a bar code reader for entry of the unit ID.
+D7,Donor-General,Tracking of changes in verified data for specific data elements defined for the BLOOD DONOR file (#65.5) as detailed in Section IX under Functional Requirements
+D8,Donor-General,Maintenance of donor confidentiality by providing different levels of security access such that the type of data access can be defined by individual user.
+D9,Donor-General,Minimal potential for data entry errors based on control of the data type and the input format through the use of a highly structured data dictionary and input transforms.
+D10,Donor - General,Limited simultaneous access by multiple terminals/ users to the same donor record for purposes of data entry in specified options.
+D11,Donor-Old Records,Entry of historical donor information if deemed appropriate and identification of the specific donation dates for which data was entered via that option.
+D12,Donor-Old Records,"Check of the unit IDs during data entry of each unit ID, to determine if that unit ID is already in existence in the BLOOD INVENTORY file (#65) in order to identify potential duplicates/inappropriate entries."
+D13,Donor-Old Records,Restricted access to donor through the ‘Old records’ option once the donor record has been created.
+D14,"Donor-Registration, Screening and Collection","Check the existing entries in the BLOOD DONOR file (#65.5) during the registration of each blood donor, to identify potential duplicate donors."
+D15,"Donor - Registration, Screening and Collection",Evaluation of the donation intervals for allogeneic (homologous) blood donors.
+D16,"Donor-Registration, Screening and Collection","Calculation of the age of donor based on his/her date of birth and subsequent evaluation of the age of the donor to see if outside defined limits, (i.e., <17 or >65 years of age)."

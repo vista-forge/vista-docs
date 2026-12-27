@@ -1,0 +1,10 @@
+PARMS These subscripts are used:,Required,Used to pass in various parameters.
+,“COUNTRY”,Optional
+“CONTINUATION POINTER”,Optional,Indicates a fragmented message.
+“EVENT”,Required,A three-character event type.
+“FIELD SEPARATOR”,Optional,"Field separator that defaults to ""|""."
+“ENCODING CHARACTERS”,Optional,"Four HL7 encoding characters that defaults to ""^~\&""."
+“MESSAGE STRUCTURE”,Optional,"MSH-9, component 3 - a code from the standard HL7 table."
+“MESSAGE TYPE”,Required,A three-character message type (required).
+“PROCESSING MODE”,Optional,"MSH-11, component 2 – A one character code."
+“VERSION”,Optional,"The HL7 Version ID, for example, ""2.4"", defaults to 2.4."

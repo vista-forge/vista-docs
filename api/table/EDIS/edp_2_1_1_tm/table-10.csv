@@ -1,0 +1,10 @@
+Field Number,Field Name,Pointers,Cross References,Description
+.01,VALIDATOR,Pointer to EDP,232.727^B,Free-text field:
+,NAME,COMPONENT,,
+,,VALIDATORS,,
+,,(#232.74),,
+.02,PROPERTY,,,Set of codes: ‘1’ - text ‘2’ - selectedIndex ‘3’ - _SelectedDate
+.03,MAX LENGTH,,,Number
+.04,REUQIRED,,,Set of codes: ‘1’ – true ‘0’ – false
+.05,MIN VALUE,,,Free-text
+.06,LOWER THAN MIN ERROR,,,Free-text

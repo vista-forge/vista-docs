@@ -1,0 +1,10 @@
+[Protocol](#_Toc144362940),[Description](#_Toc144362940)
+[GMRC CONSULTS TO HCP](#_Toc144362940),"[Creates and sends an REF^12, REF^13, or REF^14 HL7 message to the HCPS application when a consult is generated for Non-VA Care.](#_Toc144362940)"
+[GMRC HCP REF-I12 SERVER](#_Toc144362940),[Sends REF^I12 HL7 messages to the HCPS application for new Non-VA Care Referrals.](#_Toc144362940)
+[GMRC HCP REF-I12 CLIENT](#_Toc144362940),[Sends REF^I12 HL7 messages to the HCPS application for new Non-VA Care referrals.](#_Toc144362940)
+[GMRC HCP REF-I13 SERVER](#_Toc144362940),[Sends HL7 REF^I13 messages to CPRS application for updated Non-VA Care Referrals originating in HCPS (RAS).](#_Toc144362940)
+[GMRC HCP REF-I13 CLIENT](#_Toc144362940),[Sends HL7 REF^I13 messages from HCPS to CPRS application for updated Non-VA Care Referrals originating in HCPS (RAS).](#_Toc144362940)
+[GMRC HCP RRI-I13 SERVER](#_Toc144362940),[Sends HL7 RRI^I13 messages to CPRS application for updated Non-VA Care Referrals originating in HCPS (RAS).](#_Toc144362940)
+[GMRC HCP RRI-I13 CLIENT](#_Toc144362940),[Sends HL7 RRI^I13 messages from HCPS to CPRS application for updated Non-VA Care Referrals originating in HCPS (RAS).](#_Toc144362940)
+[GMRC HCP REF-I14 SERVER](#_Toc144362940),[Sends REF^I14 HL7 messages to the HCPS application for canceled or discontinued Non-VA Care referrals.](#_Toc144362940)
+[GMRC HCP REF-I14 CLIENT](#_Toc144362940),[Sends REF^I14 HL7 messages to the HCPS application for cancelled or discontinued Non-VA Care referrals.](#_Toc144362940)

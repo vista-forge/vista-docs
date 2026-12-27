@@ -1,0 +1,15 @@
+**Field \#**,**Field Name**,**X-ref**,**Description**
+.01,SETTING,B,This Regular FileMan cross-reference will facilitate look-up and sorting by Setting.
+,,KWIC,This Key Word In Context (KWIC) cross-reference will facilitate look-up by partial names.
+.02,ALTERNATE EXPRESSION,SMD,This REGULAR FileMan Cross-reference on Alternate Expression allows for look-up and sorting by synonym.
+99.98,MASTER ENTRY FOR VUID,AMASTERVUID,"If multiple entries have the same VUID in the file, this cross-reference can be used to identify the Master entry for a VUID associated with a Term/Concept."
+99.99,VUID,AVUID,This cross-reference is by VUID.
+,,AMASTERVUID,"If multiple entries have the same VUID in the file, this cross-reference can be used to identify the Master entry for a VUID associated with a Term/Concept."
+"99.991, .01",EFFECTIVE DATE/TIME,B,This cross-reference is by Effective Date/Time.
+.01,SERVICE,B,This Regular FileMan cross-reference will facilitate look-up and sorting by Service.
+,,KWIC,This Key Word In Context (KWIC) cross-reference will facilitate look-up by partial names.
+.02,ALTERNATE EXPRESSION,SMD,This REGULAR FileMan Cross-reference on Alternate Expression allows for look-up and sorting by synonym.
+99.98,MASTER ENTRY FOR VUID,AMASTERVUID,"If multiple entries have the same VUID in the file, this cross-reference can be used to identify the Master entry for a VUID associated with a Term/Concept."
+99.99,VUID,AVUID,This cross-reference is by VUID.
+,,AMASTERVUID,"If multiple entries have the same VUID in the file, this cross-reference can be used to identify the Master entry for a VUID associated with a Term/Concept."
+"99.991, .01",EFFECTIVE DATE/TIME,B,This cross-reference is by Effective Date/Time.

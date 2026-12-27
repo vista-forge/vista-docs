@@ -1,0 +1,18 @@
+Term,Definition
+Image Set,Includes the FULL/ABS/TXT files and possibly the BIG file
+Imaging server,Server used to store the most recently acquired and accessed image files
+Internal Entry Number,"Unique record number for a specific entry in a FileMan file. Depending on the context, IENs can serve as identifiers for an image set, a single site, or other unique records in files in the VistA database."
+IRM,"Acronym for Information Resources Management, the Imaging support staff at a VA hospital"
+Jukebox,Long-term storage device in VistA that holds multiple optical discs or platters and can load and unload them as needed. Also called Archive.
+Magnetic cache,Same term as RAID. See RAID.
+Namespace,First three characters of the 14-character name given to image files captured at a site. Each VHA facility has its own unique 3-character namespace.
+Offline,VistA Imaging shares designation used to isolate shares from auto- write candidacy and the purge function.
+Online,"Connected to, served by, or available through a system and especially a computer or telecommunications system (as the Internet)."
+PACS,"Acronym for Picture Archiving and Communication System. If a site has integrated a commercially available PACS with VistA Imaging, images from that PACS are treated in a manner similar to images produced by modalities such as a CT or MR."
+Pointer,Reference to a RAID pointer used generically to indicate the RAID storage location referenced in the IMAGE file (#2005).
+RAID or RAID shares,"Acronym for Redundant Array of Inexpensive Disks, the primary storage area for recently acquired and recently accessed clinical images. Also the term used to identify a specific type of Network Location defined using the Background Processor Queue Manager."
+Referenced network files,Image file pointers to the network locations of each of the file types stored within the VistA Imaging System.
+RPCs,Acronym for Remote Procedure Calls
+RPC Broker,"Short name for the VA Kernel RPC Broker, the Client-Server interface component. RPC Broker 1.1 is required for interfacing with the hospital database."
+Site Parameters,A set of specifications that is configurable to meet the individual needs of each VistA Imaging System implementation.
+UID,"Acronym for Unique Identifier referring to the DICOM UID, which groups images into a series"

@@ -1,0 +1,6 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION
+1,32,ST,C,,,Query Tag,Query ID – sequential query number
+2,2,ID,O,,0208,Query Response Status,"“OK” if patient + PRF flag combo has been found, “AR” otherwise."
+3,250,CE,R,,0471,Message Query Name,
+3-1,20,ST,R,,,Identifier,“PRFREQ01”
+3-2,50,ST,R,,,Text,“PRF Ownership Transfer Request”

@@ -1,0 +1,417 @@
+RPC NAME,DESCRIPTION
+SDEC ACCGPTYG,Get access group types
+SDEC ACCGROUP,Return active entries from the SDEC ACCESS GROUP file #409.822
+SDEC ACCTYPE,Return active entries from the SDEC ACCESS TYPE file 409.825
+SDEC ADDACCG,Access Group IEN that was added or edited
+SDEC ADDACCTY,SDEC ACCESS TYPE IEN of the entry added or edited
+SDEC ADDAGI,Add access group item
+SDEC ADDRES,Add/Edit Resource
+SDEC ADDRESU,Add Resource
+SDEC ADDRG,Add/Edit Resource Group
+SDEC ADDRGI,Adds RESOURCE ID to RESOURCE GROUP entry SDECIEN
+SDEC APBLKALL,List of all appointments for all resources (Deleted in SD*5.3*745)
+SDEC APBLKOV,Appointment Blocks Overlap (Deleted in SD*5.3*745)
+SDEC APPADD,Add New Appointment
+SDEC APPDEL,Cancel Appointment
+SDEC APPIDGET,Get SDEC APPOINTMENT IEN for a given External ID
+SDEC APPSDGET,Get appointment entries from SDEC APPOINTMENT file #409.84
+SDEC APPSLOTS,Return global array of available appointment slots
+SDEC APPT STATUS,Returns patient appointment status from the PATENT file #2
+SDEC APPTEVLG,PATIENT ID pointer to PATIENT file #2
+SDEC APPTLETR,"Print Appointment Letter. Currently supports No-Show, Cancel by Patient and Cancel by Clinic"
+SDEC ARCLOSE,Remove a patient from the appointment requested by setting the STATUS to CLOSED and updating the DISPOSITION fields
+SDEC ARDGET,Get values for the disposition field of the SDEC APPT REQUEST file #409.85
+SDEC ARGET,Appointment Request GET
+SDEC ARMRTGET,Pointer to SDEC APPT REQUEST file #409.85
+SDEC ARMRTSET,Set MRTC CALC PREF DATES – clears the multiple and sets the new ones that are passed in
+SDEC AROPEN,Set Appointment Request Open/Re-Open
+SDEC ARPCSET,Set/update patients’ contracts in SDEC APPT REQUEST file #409.85
+SDEC ARSET,Appointment Request SET
+SDEC AVADD,Create entry in SDEC ACCESS BLOCK
+SDEC AVDEL,Cancel availability – Deletes Access Block
+SDEC AVDELDT,Cancel availability in a date range
+SDEC BOOKHLDY,Returns value of field 1918.5 (can book on holiday) for a clinic (file #44)
+SDEC CANCKOUT,Cancel checkout appointment
+SDEC CANCMT,"Returns list of cancellation comments (hashtag, type and text) from the SDEC CANCELLATION COMMENT file (#409.88)."
+SDEC CANREAS,Return entries from the CANCELLATION REASONS file #409.2
+SDEC CGET,Get active Countries form the COUNTRY CODE file #779.004
+SDEC CHECKIN,Check in Appointment
+SDEC CHECKOUT,Check out Appointment
+SDEC CLINALL,Return the IEN and NAME for all entries in the SD WL CLINIC LOCATION file #409.32
+SDEC CLINDIS,Return formatted text output of the Clinic Schedules Report between dates SDECBEG and SDECEND for each clinic in SDECCLST
+SDEC CLINDISW,Return formatted text output of the Clinic Schedules Report between dates SDECBEG and SDECEND for each clinic in SDECCLST for Walk-ins only
+SDEC CLINIC GROUP LOOKUP,Look up VSE Clinic Groups
+SDEC CLINIC GROUP RETURN,Returns specific VSE Clinic Group
+SDES CLINIC RSC SEARCH JSON,"GIVEN A STRING, RETURNS MATCHING CLINIC IENS AND NAMES"
+SDEC CLINLET,Return record set of patient appointments
+SDEC CLINLETW,Return record set of patient walk-in appointments
+SDEC CLINSET,Return CLINIC SETUP PARAMETERS for clinics that are active in the HOSPITAL LOCATION file #44
+SDEC CLINSTOP,Return entries from the CLINIC STOP file #40.7
+SDEC CONTACT DISPLAY,Return zero node from SDEC CONTACT file #409.86 for display in the VSE vs GUI
+SDEC CONTACT DISPLAY SINGLE,Returns a single Contact Attempt (CA) from the SDEC CONTACT (#409.86) file
+SDEC CONTACT MULTI-DISPLAY,Return SDEC CONTACT (#409.86) for contact multiple
+SDEC CONTACT NEW,Used to enter new contact entries into the SDEC CONTACT file #409.86
+SDEC CONTACT SEQUENCE SINGLE,Returns the Internal Entry Number (IEN) of the newly created contact record in the SDEC CONTACT (#409.86) file
+SDEC CONTACT STOP CODE,Return Stop Code and Credit Stop to VSE vs GUI
+SDEC CONTACT UPDATE,Updates entries in the SDEC CONTACT file #409.86 when a new contact is added to a current entry
+SDEC COPYAPPT,Copy appointments from HOSPITAL LOCATION entry SDEC44 to SDEC RESOURCE entry SDECRES. Returns count of records copied and error message
+SDEC CPSTAT,Copy Appointment Status
+SDEC CREATE WALKIN APPT JSON,"Auto creates a request, creates walkin appointment, and checks in the appointment."
+SDEC CRSCHED,Create Resource Appointment Schedule
+SDEC CSLOTSCH,Resource ID pointer to SDEC RESOURCE file #409.831
+SDEC CURFACG,Get current division/facility for given user
+SDEC CVARAPPT,Return Boolean to represent that a clinic allows variable appointment length – RPC: 0 = Clinic does not allow; 1 = Clinic does allow
+SDEC DELAG,Deletes entry having IEN SDECGRP from SDEC ACCESS GROUP file #409.822. Also deletes all entries in SDEC ACCESS GROUP TYPE file #409.825 that points to this group
+SDEC DELAGI,Delete entry with the given Access Group and Access Type from the SDEC ACCESS GROUP TYPE file #409.825
+SDEC DELRESGP,Deletes entry name SDECGRP from SDEC RESOURCE GROUP file #409.832
+SDEC DELRGI,Deletes entry SDECIEN1 from entry SDECIEN in the SDEC RESOURCE GROUP file #409.832
+SDEC EDIT PAT PRE-REGISTRATION,Updates patient pre-registration and associated files when a Vetlink Kiosk pre-register event occurs
+SDEC EDITAPPT,Edit appointment (only ‘note text’ and ‘appointment length’ can be edited)
+SDEC EHRPT,Raise patient selection event to HER
+SDEC ELIG RETURN,Returns eligibility information form ELIGIBILITY file #8 and MAS ELIGIBILITY file #8.1 for the passed in IEN
+SDEC ELIGIBILITY,Returns patient eligibility to the VSE vs GUI
+SDEC EP CLASSIFICATION,Provide expanded entry patient classification information for display in the VS GUI
+SDEC EP CPT,Provides procedures performed during a patient appointment to the VS GUI
+SDEC EP DEMOGRAPHICS,Returns patient information to display using expanded entry
+SDEC EP DIAGNOSIS,Returns patient diagnosis information to display using expanded entry
+SDEC EP EVENT LOG,"Returns event information to display using expanded entry (check-in, check-out, no-show/cancel)"
+SDEC EP PROVIDER,Returns patient appointment provider information to display using expanded entry
+SDEC EP PT INFO,Returns patient information to display using expanded entry
+SDEC EP STOP CODE,Returns stop code information to display using expanded entry
+SDEC EP WAIT TIME,Returns wait time to display using expanded entry
+SDEC ETHCMGET,"Return the ID, Name and Abbreviation for each entry in the RACE AND ETHNICITY COLLECTION METHOD file #10.3"
+SDEC ETHGET,Return all active entries from the ETHNICITY file #10.2
+SDEC FACLIST,Return a list of remote facilities for patient
+SDEC FAPPTGET,Get future appointments for a given patient and date range from the APPOINTMENT multiple of the PATIENT file #2
+SDEC GET APPT REQ BY IEN JSON,Get appointment request data for the Request Management (RM) grid for a specific IEN
+SDEC GET ICN,Returns Patient IEN
+SDEC GET INSTITUTION,Get the current Institution ID and Name.
+SDEC GETFAC,Return the currently assigned facilities/divisions for a given user
+SDEC GETVVSMAKEINFO JSON,"Get patient info, default provider info, and system info needed to make a Video Visit Service (VVS) appointment in JSON format."
+SDEC GET PAT CONSULT BY IEN,"This Remote Procedure Call (RPC) returns a global array of output parameters for given Consult ID with a Computerized Patient Record System (CPRS) STATUS of ""ACTIVE"" or ""PENDING"""
+SDEC GET PATIENT APPT REQ JSON,Get appointment request details. This is similar to SDEC ARGET but it only returns Appt request specific data in JSON format
+SDEC GET PATIENT CONSULT JSON,Returns one ACTIVE or PENDING CONSULT for a patient in JSON format for the Internal Entry Number (IEN) passed in.
+SDEC GET PATIENT DEMOG,"This RPC is a ""LITE"" version of the RPC ""SDEC PTLOOKRS-Patient info lookup"" (in rtn SDEC28). This RPC (in rtn SDEC28L) finds up to ""SDECC"" number of patients that match the ""SDECP"" Patient Identification criteria, which can be any one of the following types of input: a)#DFN, b)DOB, c)SSN, d)First letter of LastName followed by L4SSN, e)PartialName or f)NULL for ALL"
+SDEC GET PATIENT RECALL BY IEN,GET entry from the RECALL REMINDERS file 403.5 for a given IEN
+SDEC GET PATIENT RECALLS,GET entries from the RECALL REMINDERS file 403.5 for a given Patient
+SDEC GET PATIENT RECALLS JSON,Returns all OPEN recalls associated with a patient in JSON format
+SDEC GET RECALL BY IEN JSON,Get single entry from RECALL REMINDERS File 403.5 in JSON format for a given patient
+SDEC GET RECALLRMV BY DFN JSON,Get LATEST single entry from RECALL REMINDERS REMOVED File #403.56 in JSON for a given patient
+SDEC GET STATION ID JSON,RETURNS THE STATION ID FROM THE DUZ ARRAY
+SDEC GETPRER,Returns all entries in the prerequisite multiple from the SDEC APPT REQUEST file #409.85
+SDEC GETREGA,Return basic reg info/demographics for given patient
+SDEC GETVVSMAKEINFO,"Get patient info, default provider info, and system info needed to make a VVS appointment"
+SDEC GETWLIEN,Returns Wait List Entry IEN
+SDEC HIDE,Returns a list of IENs and NAMEs of the clinics that are flagged to be hidden from the display in the scheduler
+SDEC HLTHSUMM,Returns the text for a Health Summary Report
+SDEC HOLIDAY,Returns data for the HOLIDAY file #40.5
+SDEC HOSPLOC,Returns Hospital Locations from file #44
+SDEC IMHERE,Returns a simple value to client. Used to establish continued existence of the client to the server; resets the server READ timeout
+SDEC NETLOC,Get data from the NETWORK LOCATION file #2005.2
+SDEC NEWPERS,Return entries from the NEW PERSON file #200 that are ‘active’ and have PROVIDER CLASS defined
+SDEC NOAVAIL,Returns whether the clinic has availability defined
+SDEC NOSHOPAT,Returns NO-SHOW data for the Patient
+SDEC NOSHOW,Sets appointment no-show flag in SDEC APPOINTMENT file #409.84
+SDEC OVBOOK,Check if overbook is allowed for given clinic and date
+SDEC PATAPPTD,Return record set of patient appointments used in listing a patient’s appointments and generating patient letters
+SDEC PATAPPTH,Returns the patient appointment history
+SDEC PCSGET,Gets clinics for a service/specialty (clinic stop)
+SDEC PCST2GET,Get patient clinic status for a service/specialty (clinic stop) for a given time frame – has the patient been seen by the given service/specialty (clinic stop) in the past 24 months
+SDEC PCSTGET,Get patient clinic status for a clinic stop for a given time frame – has the patient been seen by the given Clinic Stop code in the past 24 months
+SDEC PREFGET,Returns patient preferences and special needs from the SDEC PREFERENCES AND SPECIAL NEEDS file #409.845
+SDEC PREFGETV,Returns all valid preference text from SDEC PREFERENCES AND SPECIAL NEEDS file #409.845
+SDEC PREFSET,Set value in the SDEC PREFRENCES AND SPECIAL NEEDS file #409.845
+SDEC PRIV,Returns whether this user is in the PRIVELEGED USE multiple for the clinic
+SDEC PROV,Return the Providers that are assigned to a clinic
+SDEC PROVALL,Returns all providers for a given clinic form the HOSPITAL LOCATION file #44
+SDEC PROVCLIN,Returns the providers that are assigned to a given clinic
+SDEC PTINQ,Return the data from ORWPT PTINQ in datable format
+SDEC PTLOOKRS,GET patients that match the partial lookup
+SDEC PTSET,SET patient demographics
+SDEC PWH,Return a list of entries form the HEALTH SUMMARY PWH TYPES file
+SDEC RACEGET,Return the active entries in the RACE file #10
+SDEC RAISEVNT,Return raise event
+SDEC REBKLIST,Return patient appointments used in listing re-booked appointments
+SDEC REBNEXT,GET – find next ACCESS BLOCK in resource SDECRES after SDECSTART
+SDEC RECAPGET,GET entries from the RECALL REMINDERS APPT TYPE file #403.51
+SDEC RECDSET,Delete an entry to the RECALL REMINDERS file #403.5
+SDEC RECGET,GET entries from the RECALL REMINDERS file #403.5 for a given Patient and Recall Date range
+SDEC RECPRGET,GET entries from the RECALL REMINDERS PROVIDERS file #403.54
+SDEC RECSET,SET/EDIT an entry to the RECALL REMINDERS file #403.5
+SDEC REP1GET,GET clinic data for report
+SDEC REQGET,"GET entries with an ACTIVITY of RECEIVED, but do have an ACTIVITY of SCHEDULED from the REQUEST/CONSULTATION file #123"
+SDEC RESCE,Returns all active clinics
+SDEC RESGPUSR,Returns all ACTIVE GROUP/RESOURCE combinations to which a user has access based on entries in SDEC RESOURCE USER file #409.833
+SDEC RESGRPUS,Returns all ACTIVE resource group names to which a user has access based on entries in the SDEC RESOURCE USER file #409.833
+SDEC RESLETERS,Return RESOURCES and associated LETTERS. Used in generating rebook letters for a clinic
+SDEC RESOURCE,Returns ALL RESOURCE names including inactive
+SDEC RESUSER,Returns entries from the SDEC RESOURCE USER file #409.833
+SDEC RSLETRF,"Return formatted text output of the Resource’s letter – either LETTER TEXT, NO SHOW LETTER or CLINIC"
+SDEC SCHUSR,Returns all users in NEW PERSON file #200 having the SDECZMENU and/or SDECZMGR keys
+SDEC SEARCH VVS PROVIDERS,Search providers and get data needed to make VVS appointment
+SDEC SEARCH VVS PROVIDERS JSON,Search providers and get data needed to make Video Visit Service (VVS) Appointment in JSON format.
+SDEC SEARCHAV,Searches availability database for availability blocks between SDECSTRT and SDECEND for each of the resources in SDECRES
+SDEC SETFAC,SET the current facility/division for a given user
+SDEC SETRBOOK,SET rebook date into appointment
+SDEC SPACEBAR,Update ^DISV with the most recent lookup value SDECVAL from file SDECDIC
+SDEC SPACEBAR VVS PRO,"Gets the video visit provider from the ^TMP(DUZ,""SDECPROIEN"") that is stored from the GETPROINFO^SDECVVS TAG"
+SDEC SUMMGET,GET audit summary for a given date range (Deleted in SD*5.3*745)
+SDEC SUMMGET2,GET audit summary for a given data range
+SDEC SUSRINGO,GET scheduling user information
+SDEC SVSPALL,Return the IEN and NAME for all entries in the SD WL SERVICE/SPECIALTY file #409.31
+SDEC SYSSTAT,Return system status
+SDEC TPBLKOV,Return type blocks overlap
+SDEC UNDOCANA,UnCancel a Cancelled appointment (Deleted in SD*5.3*745)
+SDEC UNREGEV,Unregister client’s interest in SDECEVENT
+SDEC VVC_APPT,"If an appointment is for a VVC clinic, return the URL of the VVC Web app."
+SDEC VVS DELETE ID,This RPC deletes the Video Visit ID from the SDEC APPOINTMENT (#409.84) file
+SDEC VVS GET ID,This RPC returns the VVS ID
+SDEC VVS SAVE ID,"This RPC saves the VVS appointment ID in the SDEC APPOINTMENT (#409.84), field (#2)"
+SDEC WAITLIST,Collect wait list for a given resource
+SDEC WLCLOSE,Remove a patient form the wait list by setting the STATUS to CLOSED and updating the DISPOSITION fields
+SDEC WLGET,GET Waitlist
+SDEC WLHIDE,GET waitlist entries in which the associated clinic’s HIDE FROM DISPLAY IN VSE GUI? Field is YES
+SDEC WLOPEN,Returns the Waitlist ID – pointer to SD WAIT LIST file #409.3
+SDEC WLPCSET,SET update patient contacts in SD WAIT LIST file #409.3
+SDEC WLSET,SET Waitlist
+SDEC01 CLINICS,GET clinics for a given stop code or matching stop code for a given clinic
+SDEC57 OBM,GET overbook status
+SDECAPP GETYPE,GET appointment type for the given SDEC APPOINTMENT
+SDECAR ARAPPT,GET appointment request for give SDEC APPOINTMENT ID
+SDECAR ARMRTC,GET the number of MRTC appointments made for this request
+SDECAR ARMULT,SET MULT APPTS MADE multiple in SDEC APPT REQUEST file #409.85
+SDECAR AUDITGET,Pointer to SDEC APPT REQUEST file #409.85
+SDECAR1 ARGUID,Returns Appointment Request data (same as SDEC ARGET) for a VA Online Scheduling (VAOS) request. Lookup is done on the GUID value
+SDECAR3 AREDIT,"SET the values for Appointment Type, Requested By, Provider, Comment, Fast/Non-Fasting, Length of Appt., Clinic, and Service Specialty to the appropriate file based on the request type. Request types are Appointment Request, Electronic Wait List, and Recall Reminders"
+SDECCAP CAN,SET AMIE C&P EXAM TRACKING entry as cancel
+SDECCAP SET,SET entries to AMIE C&P EXAM TRACKING file #396.95 and update 2507 REQUEST file #396.3
+SDECCPCANC,Copy Appointment Cancel
+SDECDEM MARITAL,GET Marital status entries from the MARITAL STATUS file #11
+SDECDEM RELIGION,GET religious preference entries from the RELIGION file #13
+SDECDEM ZIPLINK,GET linked cities/state/etc. for a given zip code
+SDECDERU,Delete Resource User from SDEC RESOURCE USER file #409.833
+SDECDEV DEV,GET devises of the given type
+SDECDEV DEVICE,GET a list of devices in the DEVICE file that are active printers
+SDECDEV PRINT,Print patient letters
+SDECDIS DISABIL,GET rated disabilities for the given patient
+SDECIDX GETREC,"Returns content from the ^XTMP(“SDEC”,”IDX” global and serves as the default start-up list"
+SDECIDX RECCNT,"Returns the number of entries in the ^XTMP(“SDEC”,”IDX”,”COUNT”) node"
+SDECLK LOCK,Attempts to lock a request record
+SDECLK UNLOCK,Unlocks the request records that was locked using SDECLK LOCK RPC
+SDECLOC PRIVLOC,Returns privileged user data for hospital locations
+SDECLOC UPDPRIV,Supports updating the list of privileged users for a hospital location. Will purge existing entries and populate with the passed array
+SDECRMG RECCNT,"Returns the number of entries in the filter call in ^TMP(“SDECIDX”,$J,”COUNT”) node"
+SDECRMG RMG,"Returns data from the ^XTMP(“SDECIDX”,$J,”XREF” global. It uses the filter and sort arrays passed in to return data in the desired format. Returns a list of items by a key"
+SDECRMG2 URGENCY,GET valid urgency protocol values that are used in the URGENCY filed #5 of the REQUEST/CONSULTATION file #123
+SDECRMGP GETRMGUP,"Return the value set for the user preference of the Request Manager Grid Filter, Column Order and Sort Order"
+SDECRMGP PUTRMGUP,"Store the user’s preferences for the Request Manager Grid Filer, Column Order and Sort Order"
+SDECSTNG HELPLINK,Returns list of Help Link display names and associated URLs from the SDEC SETTINGS file #409.98. Entry 1 in file contains National Settings and Entry 2 in file contains Local Settings
+SDECU4 PUTFONT,Save the VistA Scheduling letters default font size based on Entity provided
+SDECWL AUDITGET,GET entries from VS AUDIT field of SD WAIT LIST file #409.3
+SDES ADD CLNGRP ITEM,ADD NEW RESOURCE TO RESOURCE GROUP
+SDES ADD PRIV USER,Add a privileged user to Hospital Location #44.
+SDES ADDEDIT CLINIC GRP,ADD/EDIT CLINIC GROUP IN FILE #409.832
+SDES BLOCK AND MOVE,This RPC allows the user to block and move an appointment. This will block the availability in the slot the appointment was originally in and move it to a new clinic.
+SDES CANCEL APPOINTMENT,"This RPC will cancel appointments in file 409.84, file 44, and file 2. All appointments will be cancelled, or no appointments will be cancelled."
+SDES CANCEL CLIN AVAILABILITY,Cancel Clinic Availability.
+SDES CANCEL CLIN PRECAN LIST,Pre-cancellation appointment list for cancelling clinic availability.
+SDES CHECKOUT,This RPC is used to check out a single appointment.
+SDES CREATE APPT BLK AND MOVE,"APPOINTMENT BLOCK AND MOVE. THIS WILL MOVE AN APPOINTMENT TO A NEW CLINIC AND DATE/TIME, CANCEL THE ORIGINAL APPOINTMENT AND KEEP THE ORIGINAL SLOT BLOCKED SO IT CAN NOT BE REBOOKED."
+SDES CREATE APPT REQ,CREATE A NEW APPOINTMENT REQUEST IN FILE 409.85
+SDES CREATE APPOINTMENTS,"This RPC creates an appointment entry in File 409.84, File 44, and File 2."
+SDES CREATE CLIN AVAILABILITY,Set the clinic availability.
+SDES CREATE RECALL REQ,CREATE A NEW ENTRY INTO THE RECALL REMINDERS (#403.5) FILE FOR PATIENT DFN.
+SDES CREATE RECALL REQ 2,CREATE A NEW ENTRY INTO THE RECALL REMINDERS (#403.5) FILE FOR PATIENT DFN.
+SDES CREATE VET REQ SCHED APPT,"This RPC performs the following events: 1. Creates a NEW APPOINTMENT REQUEST in File #409.85, 2. Creates an appointment entry in File 409.84, File 44, and File 2, 3. Dispositions/Closes the appointment request in File #409.85"
+SDES CREATE WALKIN APPT,"Creates appointment request, appointment, and does check-in for walk-in appointments."
+SDES DELETE CLINIC GROUP,Delete Clinic/Resource Group from the SDEC RESOURCE GROUP FILE #409.832.
+SDES DELETE CLNGRP ITEM,ADD A NEW RESOURCE TO RESOURCE GROUP.
+SDES DELETE PRIV USER,Delete a Privileged User from Hospital Location #44.
+SDES DELETE PRIV USERS,Deletes all Privileged users from Hospital Location #44.
+SDES DISPOSITION APPT REQ,Dispositioning/closing an appointment request
+SDES DISPOSITION RECALL REQ,"DISPOSITION and DELETE an entry from the RECALL REMINDERS (#403.5) file. During the deletion of the entry, the new-style x-ref in 403.5 will trigger the move of the data from 403.5 to the RECALL REMINDERS REMOVED (#403.56) file."
+SDES EDIT APPT REQ,UPDATE AN EXISTING ENTRY IN FILE 409.85 BASED ON THE IEN PASSED IN.
+SDES EDIT CHECK-IN STEP,EDIT STATUS ENTRY IN 409.842
+SDES EDIT CLINIC AVAILABILITY,CREATE NEW SCHEDULING PATTERN FOR A CLINIC THAT HAS AN EXISTING PATTERN.
+SDES EDIT RECALL REQ,UPDATE AN EXISTING ENTRY IN RECALL REMINDERS (#403.5) FILE BASED ON THE IEN PASSED IN.
+SDES EDIT RECALL REQ 2,UPDATE AN EXISTING ENTRY IN RECALL REMINDERS (#403.5) BASED ON THE IEN PASSED IN.
+SDES GET ALL CLINIC HASHES,Returns back JSON return with SHA-1 hashes for all clinics.
+SDES GET APPT BY IEN,Get a single appointment by IEN.
+SDES GET APPT BY REQ/APPT TYP2,"This RPC returns an appointment when given a request IEN, and an appointment type."
+SDES GET APPT BY REQ/APPT TYPE,"This RPC returns an appointment when given a request IEN, and an appointment type."
+SDES GET APPT CHECK-IN STEP,Returns status if match is found in 409.843
+SDES GET APPT CHECK-IN STEP 2,Returns status if match is found in 409.843.
+SDES GET APPT CHECK-IN STEPS,GET ALL STATUSES ASSOCIATED WITH AN APPOINTMENT IEN
+SDES GET APPT CHECK-IN STEPS 2,Get all statuses associated with an appointment IEN.
+SDES GET APPT REQ BY IEN,Get a specific appointment request based on IEN (409.85)
+SDES GET APPT REQ BY PAT ALL,Returns a list of appointment requests based on patient DFN regardless of status.
+SDES GET APPT REQ BY PAT OPEN,Returns a list of appointment requests with a status of Open based on patient DFN.
+SDES GET APPT REQ BY PATIENT,Returns a list of appointment requests based on patient DFN
+SDES GET APPT REQ BY TYPE VET,This RPC returns the first 200 records that have a REQUEST TYPE of VETERAN.
+SDES GET APPT REQ LIST BY DFN,"This RPC will return all appointment requests, of all types (appt req, consult, recall) based on a patient DFN."
+SDES GET APPT REQS BY IENS,RPC to allow up to 50 Appt Req IENs and returning Appt Req details.
+SDES GET APPT REQS BY IENS2,Return the list of Appt Reqs for the given array of Appt Req iens
+SDES GET APPT TYPES,This RPC will return the types of appointment that are available.
+SDES GET APPTREQ BY INST2,"Returns all the open Appt Reqs from file #409.85, #123, #403.5 under the given institution number and year. Returns appropriate error if unsuccessful."
+SDES GET APPTS BY CLINIEN LIST,Accepts array of clinic IENs and returns appointments for today. Today is defined by the clinic's time zone.
+SDES GET APPTS BY CLIN IEN,"This RPC retrieves and returns appointments from SDEC APPOINTMENT File #409.84, HOSPITAL LOCATION File #44, and Appointment Multiple Patient File #2 for a given clinic within a given date range in JSON format."
+SDES GET APPTS BY CLIN IEN 2,"This RPC retrieves and returns appointments from SDEC APPOINTMENT File #409.84, HOSPITAL LOCATION File #44, and Appointment Multiple Patient File #2 for a given clinic within a given date range in JSON format."
+SDES GET APPTS BY CLIN IEN 3,"This RPC retrieves and returns appointments from SDEC APPOINTMENT File #409.84, HOSPITAL LOCATION File #44, and Appointment Multiple Patient File #2 for a given clinic within a given date range in JSON format."
+SDES GET APPTS BY CLIN LIST2,Accepts array of clinic IENs and returns appointments for today.
+SDES GET APPTS BY CLINIC,"For a given clinic and date range, return general appointment data in JSON format"
+SDES GET APPTS BY PATIENT,Returns a list of appointments for a patient based on DFN
+SDES GET APPTS BY PATIENT DFN,"This RPC retrieves and returns appointments from SDEC APPOINTMENT File #409.84, HOSPITAL LOCATION File #44, and Appointment Multiple Patient File #2 for a given patient DFN within a given date range in JSON format."
+SDES GET APPTS BY PATIENT DFN3,"This RPC retrieves and returns appointments from SDEC APPOINTMENT File #409.84, HOSPITAL LOCATION File #44, and Appointment Multiple Patient File #2 for a given patient DFN within a given date range in JSON format."
+SDES GET APPTS BY IEN,"For a given appointment IEN, this RPC retrieves and returns appointments from SDEC APPOINTMENT File #409.84, HOSPITAL LOCATION File #44, and Appointment Multiple Patient File #2 in JSON format."
+SDES GET APPTS BY IENS2,Returns Appointment details based on list of Appointment IENS Currently set to take in SDEAS numbers from an array in corresponding nodes.
+SDES GET APPTS BY RESOURCE,"For a given clinic and date range, return general appointment data in JSON format"
+SDES GET AVAIL BY STOP CODE,"This RPC will get clinic availability given a primary stop code, secondary stop codes, beginning date and ending date."
+SDES GET CANCEL REASONS,Return entries from the CANCELLATION REASONS (#409.2) file.
+SDES GET CHECK-IN STEP,GET STATUS ENTRY FROM 409.842
+SDES GET CHECK-IN STEPS,GET ALL STATUS ENTRIES IN 409.842
+SDES GET CLIN AVAILABILITY,This RPC returns available appointment slots within a given timeframe for a given clinic in JSON format.
+SDES GET CLINIC INFO,RPC to Read clinic information from HOSPITAL LOCATION file (44)
+SDES GET CLINIC INFO2,Read clinic information from HOSPITAL LOCATION file (44)
+SDES GET CLINIC INFO3,Read clinic information from HOSPITAL LOCATION file (44)
+SDES GET CLINIC ORIGINAL AVAIL,"This RPC will return an unmodified version of a clinic’s appointment slots. Unlike, SDEC APPTSLOTS which decrements the availability to indicate that appointments have been made, this RPC will only return the original, unmodified copy of the days schedule."
+SDES GET CLINIC STOPCD,Return entries from SDEC CLINIC STOP FILE #40.7
+SDES GET CLINIC STORED HASH,Return clinic hash information for given clinic.
+SDES GET CLINICS BY CLIN LIST,"New RPC to allow batch up to 50 Clinic IENs, returning Clinic Details."
+SDES GET CLINICS BY PROVIDER,This RPC will return the clinics that a provider is associated with.
+SDES GET COMP/PEN 2507,This RPC returns a list of 2507 Compensation and Pension requests for a patient.
+SDES GET CONSULTS BY DFN,RPC returns list of Active or Pending Consults/Procedures by Patient DFN.
+SDES GET CONSULTS BY IEN,Returns one ACTIVE or PENDING CONSULT for a patient in JSON format for the Internal Entry Value (IEN) passed in.
+SDES GET DIVISION LIST,"This RPC returns a list of division, given search the search text provided. The division list comes from the MEDICAL CENTER DIVISION file (#40.8)."
+SDES GET INSURANCE VERIFY LIST,"Given a list of Patient Data File Numbers (DFNs), return a list of indicators."
+SDES GET INSURANCE VERIFY REQ,DETERMINE IF A PATIENT'S INSURANCE NEEDS VERIFIED
+SDES GET LETTER BY IEN,"This RPC returns the full letter information from the LETTER file (#407.5), given the letter IEN."
+SDES GET LETTER TYPES,This RPC returns a list of the letter types from the LETTER TYPE file (#407.6).
+SDES GET LETTERS BY TYPE,"This RPC will retrieve a list of letters from the LETTER file (#407.5), given the letter type (required), and text to match (optional)."
+SDES GET MISSION ACT ELIG,"Create an RPC to calculate whether patient is mission act eligible based on their appt request IEN, PID, and selected appointment date."
+SDES GET MISSION ACT ELIG FEDT,"This RPC calculates whether patient is mission act eligible based on the file entry date of the appointment request, PID, selected appointment date, and clinic ID."
+SDES GET PATIENT FLAGS,This RPC will return the national flags and fugitive/felon flag for a given patient.
+SDES GET PATIENT REGISTRATION,Given a DFN returns Patient registration information.
+SDES GET PATIENT REGISTRATION2,Given a DFN returns Patient registration information.
+SDES GET PATREG BY DFNICN,Given a DFN returns Patient registration information.
+SDES GET RECALL BY IEN,Returns a single recall based on the IEN that is passed in.
+SDES GET RECALLS BY DFN,Returns a list of recall requests based on patient DFN.
+SDES GET SPEC NEEDS AND PREFS,This RPC returns the special needs and preferences associated with a patient.
+SDES GET USER PROFILE BY DUZ,RPC to get User Profile by DUZ.
+SDES GET USRPROFILE,"SDES RPC to return IEN, user name, scheduling options and keys for VSE GUI user."
+SDES GET VISTA DEVICES,Get list of vista devices.
+SDES GETVVSMAKEINFO JSON,"Get patient info, default provider info, and system info needed to make a Video Visit Service (VVS) appointment in JSON format."
+SDES INACTIVATE/ZZ CLINIC,Create new RPC to INACTIVATE clinic from HOSPITAL LOCATION file (44) - single IEN
+SDES PATIENT SEARCH,"This RPC will return patients and their associated data based on search criteria passed in by the user (PARTIAL NAME, DOB, SSN, FIRST INITIAL OF LAST NAME+LAST4 OF SSN)."
+SDES PRINT APPT LETTER,Print single appointment letter.
+SDES PRINT APPT LETTERS,Print list of appointment letters.
+SDES PRINT APPT LETTER VISTA,Print single appointment letter. Pre-appointment Cancellation No-show
+SDES PRINT APPT LETTERS VISTA,Print list of appointment letters to a vista device.
+SDES PRINT PATIENT APPTS,"Print All of a given patients appointments for the a given time range, if time range not provided, will default to begin date of today (now) and then 90 days from begin date."
+SDES REACTIVATE CLINIC,This RPC reactivate a clinic from HOSPITAL LOCATION File #44.
+SDES READ CLINIC GROUP,READ A SINGLE CLINIC GROUP.
+SDES READ PRIV USERS,Returns all privileged users from Hospital Location file #44.
+SDES SEARCH CLINIC,"GIVEN A STRING, RETURNS MATCHING CLINIC IENS AND NAMES."
+SDES SEARCH CLINIC ATTRIBUTES,"Given a whole or partial Clinic Name, Station Number (Opt) and Date (Opt) return the matching clinics and their key attributes."
+SDES SEARCH CLINIC GRP,SDES RPC to SEARCH for CLINIC Groups (#409.832) using Search String.
+SDES SEARCH PRIVILEGED USER,"This RPC that allows users to search a person's name either partially or fully. The RPC will perform a search that matches the search criteria (3-35 characters), and then, retrieves and returns a list of ACTIVE users from the NEW PERSON File #200 regardless of if they are already a privileged user or not. Users that are DISUSER and TERMINATED will be skipped."
+SDES SEARCH PROVIDERS,Retrieve list of active providers with a given string.
+SDES SEARCH RECALL CLINICS,"This RPC allows users to search the RECALL REMINDERS (#403.5) file based on a full or partial clinic name. The RPC will perform a search that matches the search criteria (3-35 characters), and then, retrieves and returns a list of recall related clinics and their associated recall reminders. (3-35 characters), and then, retrieves and returns a list of ACTIVE Recall Providers."
+SDES SEARCH RECALL PROVIDERS,"This RPC allows users to search a recall provider's name either partially or fully. The RPC will perform a search that matches the search criteria (3-35 characters), and then, retrieves and returns a list of ACTIVE Recall Providers."
+SDES SEARCH VVS PROVIDERS JSON,Search providers and get data needed to make Video Visit Service (VVS) appointment in JSON format.
+SDES SET APPT CHECK-IN STEP,SET CHECK-IN STATUS FOR PATIENT IN 409.843
+SDES SET APPT REQ CREATE,CREATE A NEW APPOINTMENT REQUEST IN FILE 409.85
+SDES SET APPT REQ UPDATE,UPDATE AN EXISTING ENTRY IN FILE 409.85 BASED ON THE IEN PASSED IN
+SDES SET CHECK-IN STEP,CREATE NEW STATUS IN FILE 409.842
+SDES SET COMP/PEN AMIE TRKNG,This RPC allows the setting and updating of an AMIE Compensation and Pension tracking record.
+SDES UPDATE CLINIC HASH,Update hash for one clinic.
+SDES2 ADD CONTACT ATTEMPT,"This RPC serves two functions. 1.) If no record exists for the given appointment request, it will create a NEW record in the SDEC CONTACT file (#409.86), and add the first contact attempt to the Date/Time of Contact subfile (#409.863) 2.) If there is already a contact in the SDEC CONTACT file for this appointment request, a new entry will be added to the Date/Time of Contact subfile (#409.863), but will not change any values for the SDEC CONTACT entry (#409.86). The parent record is not editable, only new contact attempts may be added."
+SDES2 BLOCK AND MOVE,This RPC allows the user to block and move an appointment. This will block the availability in the slot the appointment was originally in and move it to a new clinic.
+SDES2 CANCEL APPOINTMENT,"This RPC will cancel an appointment from the SDEC APPOINTMENT (409.84) file, the PATIENT (#2) file, and the HOSPITAL LOCATION (#44) file."
+SDES2 CANCEL CLINIC AVAIL,This RPC will cancel clinic availability.
+SDES2 CREATE APPT REQ,Creates new appointment request in the SDEC APPT REQUEST file (#409.85).
+SDES2 CREATE LETTER 2,This RPC will allow for the addition of a new letter in the LETTER (#407.5) file.
+SDES2 CREATE PROVIDER RESOURCE,This RPC allows the creation of a Provider Resource.
+SDES2 CREATE WALKIN APPT,"Creates the SDEC APPT REQUEST (#409.85) file record, the SDEC APPOINTMENT (#409.84) file record, and completes the check-in process for a walk-in appointment."
+SDES2 GET CONTACT ATTEMPTS,This RPC returns the patient contact information stored in the SDEC CONTACT (#409.86) file for the given appointment request.
+SDES2 CHECK CLIN AVAIL DEFINED,"Returns a flag of 1 if availability has been defined in the past for a given clinic and a 0 if availability has never been defined. Note: if a clinic currently doesn't have availability, but availability has been defined in the past, the result is 1."
+SDES2 CHECKIN,This RPC is used to check in a single appointment.
+SDES2 CREATE APPOINTMENT,"This RPC will create appointments within files 409.84, 44, and 2."
+SDES2 CREATE CLINIC,This RPC will add and define a new clinic in the HOSPITAL LOCATION file (#44).
+SDES2 CREATE LAST SELECTED PAT,This RPC will store the patient in ^DISV against the user. This will allow the last selected patient by the user to be accessed at a later time.
+SDES2 CREATE RECALL REQUEST,CREATE A NEW ENTRY INTO THE RECALL REMINDERS (#403.5) FILE FOR PATIENT DFN.
+SDES2 CREATE SPEC NEEDS PREFS,This RPC will create special needs and preferences for a given patient.
+SDES2 CREATE VET REQ AND APPT,"This RPC will generate both an appointment request and an appointment, disposition the appointment request, then return the new request IEN and appointment IEN."
+SDES2 DELETE LETTER,This RPC will allow for the deletion of an existing letter in the LETTER (#407.5) file.
+SDES2 DISPOSITION APPT REQ,Dispositioning/closing an appointment request.
+SDES2 DISPOSITION RECALL REQ,"DISPOSITION and DELETE an entry from the RECALL REMINDERS file (403.5). During the deletion of the entry, the new-style xref in 403.5 will trigger the move of the data from 403.5 to the RECALL REMINDERS REMOVED file (403.56)."
+SDES2 EDIT APPT REQ,This RPC allows the editing of an appointment request.
+SDES2 EDIT CLINIC,This RPC allows clinic definition to be edited.
+SDES2 EDIT LETTER 2,This RPC will allow for the edit of an existing letter in the LETTER (#407.5) file.
+SDES2 EDIT PAT DEMOGRAPHICS,This RPC allows the user to edit demographics associated with a patient.
+SDES2 EDIT PAT PRE-REG,Updates patient pre-registration and associated files when a Vetlink Kiosk pre-register event occurs.
+SDES2 EDIT PROVIDER RESOURCE,This RPC allows the Provider Resource Hospital location to be modified.
+SDES2 EDIT RECALL REQUEST,UPDATE AN EXISTING ENTRY IN RECALL REMINDERS (#403.5) BASED ON THE IEN PASSED IN.
+SDES2 EDIT SPEC NEEDS PREFS,This RPC allows editing of the special needs and preference associated with a patient.
+SDES2 GET APPT BY APPT IEN,This RPC returns the Appointment Object for the given Appointment IEN.
+SDES2 GET APPT REQ BY DFN,This RPC returns a list of appointment requests for a given patient.
+SDES2 GET APPT REQ BY IEN,"This RPC will return the details of an appointment request, based on the IEN provided."
+SDES2 GET APPT REQ LIST BY DFN,"This RPC returns a list of appointment requests (appointment request, recall, and consults), given the patient DFN."
+SDES2 GET APPT REQ BY TYP VET,This RPC returns up to 200 veteran appointment requests.
+SDES2 GET APPT TYPES BY DFN,This RPC will return the active appointment types for a patient specified by the DFN.
+SDES2 GET APPTS BY APPT IENS,This RPC will take in a list of up to 50 appointment IENS values and returns an appointment object for each given appointment IEN.
+SDES2 GET APPTS BY CLIN LIST,Accepts array of clinic IENs and returns appointments for today. Today is defined by clinic's time zone.
+SDES2 GET APPTS BY CLINIC IEN,This RPC returns back the appointments for a give clinic during a given time range.
+SDES2 GET APPTS BY CLINIC LIST,This RPC returns back all the appointments for the clinics passed in for today.
+SDES2 GET APPTS BY CLN RES IEN,This RPC will return back the appointment for a given clinic resource for a given time range.
+SDES2 GET APPTS BY PAT DFN2,This RPC returns appointments for a give Patient within a given date range.
+SDES2 GET APPTS BY PATIENT DFN,This RPC returns appointments for a give Patient within a given date range.
+SDES2 GET CANCELLED SLOTS,This RPC returns cancelled slots within a given timeframe for a given clinic in JSON format.
+SDES2 GET CLINIC AVAIL BY SVC,"This RPC returns clinic availability given station number, start/end dates, and primary/secondary AMIS code(s)."
+SDES2 GET CLINIC INFO,New RPC to get the clinic details by Clinic IEN and allow the user to update the clinic hash if specified
+SDES2 GET CLINICS BY PROVIDER,This RPC will return the clinics that a provider is associated with.
+SDES2 GET CLINICS BY STATION,This RPC returns a list of clinics for a given station number.
+SDES2 GET CONSULT BY IEN,This RPC will return consult details when supplied the consult IEN.
+SDES2 GET CONSULTS BY DFN,This RPC returns consults for the provided patient.
+SDES2 GET CONSULT CLINIC INFO,This RPC returns information related to the clinic that is associated with the consult.
+SDES2 GET DEMOGRAPHICS,"This RPC returns all of the valid external values associated with RACE, ETHNICITY, RELIGION, and MARITAL STATUS."
+SDES2 GET ELIGIBILITY CODES,This RPC returns the Eligibility Code information if an Eligibility Code Name is sent in - or - all Eligibility Code information if no Name is sent in.
+SDES2 GET EXPANDED ENTRY,This RPC returns the expanded entry fields associated with the appointment/patient.
+SDES2 GET HELP LINKS,"This RPC returns data from the SDEC SETTINGS File (#409.98), HELP LINK TEXT field (#1) multiple."
+SDES2 GET HOLIDAYS,"This RPC returns the Holidays from the holiday file. Start date and end date may be passed, and are optional."
+SDES2 GET INFO FOR VIDEO VISIT,"Get patient info, default provider info, and system info needed to make a Video Visit Service (VVS) appointment in JSON format."
+SDES2 GET LAST SELECTED PAT,This RPC returns the last selected patient by the user as well as associated data.
+SDES2 GET PAT DEMOGRAPHICS,This RPC will return demographic information associated with a patient.
+SDES2 GET PATIENT CLIN STATUS,"This RPC returns whether a patient is ""NEW"" or ""ESTABLISHED"" within a clinic."
+SDES2 GET PATIENT EP,Provide Patient information when Patient DFN is given as input. The following fields are returned by the RPC: POS (Period of Service) information Status Combat veteran Prisoner of War Last Admit / Lodger Date SW Asia Conditions Pager Number
+SDES2 GET PATIENT INFO,This RPC will return assorted patient information based on the DFN.
+SDES2 GET PATIENT MED LIST,An SDES2 Wrapper of the ORQQPS LIST RPC
+SDES2 GET RECALL APPT TYPES,This RPC returns a list of the Recall reminder appointment types from the RECALL REMINDERS APPT TYPE file (#403.51).
+SDES2 GET RECALL BY IEN,Returns a single recall based on the IEN passed in from the RECALL REMINDERS file (#403.5)
+SDES2 GET RECALL DELETE REASON,This returns the set of codes from the DELETE REASON (field 203) from RECALL REMINDERS REMOVED (file 403.56).
+SDES2 GET RECALLS BY DFN,Returns a list of RECALL REMINDER file (#403.5) requests based on PATIENT file (#2) DFN passed to the RPC.
+SDES2 GET REQUESTS BY INST,"This RPC returns all open appointment requests (up to 200 per request type). If the station number is passed in, only records for that station/institution will be returned."
+SDES2 GET RESOURCE IEN,"Given a Resource Type and IEN, will return the SDEC RESOURCE (#409.831) IEN."
+SDES2 GET RESOURCE GROUP,This RPC will return the details associated with a resource group.
+SDES2 GET SCHEDULING USERS,This RPC returns back a list of users with the SDECZMENU and SDECZMGR keys.
+SDES2 GET SPEC NEEDS PREFS,This returns the set of codes from the DELETE REASON (field 203) from RECALL REMINDERS REMOVED (file 403.56).
+SDES2 GET VIDEO VISIT PROV,"Gets the video visit provider from the ^TMP(DUZ,""SDECPROIEN"") that is stored from the GETPROINFO^SDESVVS TAG."
+SDES2 GET VVC STOP CODES,Returns VVC Stop Code information from the SDEC SETTINGS (#409.98) File.
+SDES2 INACTIVATE CLINIC,This RPC inactivates a clinic from HOSPITAL LOCATION File #44 IEN. It will mark an associated SDEC RESOURCE File 409.831 entry as inactive if there is a link to the resource.
+SDES2 NO-SHOW,This RPC will set an appointment into a no-show status.
+SDES2 PATIENT SEARCH,"This RPC will return patients and their associated data based on search criteria passed in by the user (PARTIAL NAME, DOB, SSN, FIRST INITIAL OF LAST NAME+LAST4 OF SSN)."
+SDES2 PRINT APPT LETTER,Print single appointment letter.
+SDES2 PRINT APPT LETTERS,"A list of appointment IENs for which letters are to be printed. This RPC is intended to be used to print a list of letters for actions such as cancelling clinic availability, where multiple letters need to be printed at one time."
+SDES2 QUERY APPT REQUESTS,"This RPC allows the user to query appointment requests, consults and recall requests. The query supports multiple filter criteria such as patient(s), clinic(s)/service(s), request types, origination date, priority group, PID date, wait time, and urgency (consults only)."
+SDES2 REACTIVATE CLINIC,This RPC reactivates a clinic from HOSPITAL LOCATION File #44 IEN. It will remove the leading 'ZZ' from the clinic name if it doesn't create a name conflict.
+SDES2 RESTORE CLIN AVAIL,"This RPC will allow the restore of clinic availability. If the day was a full day cancel, will restore full day. If time periods (partial) day cancellation were cancelled, then the RPC will restore a partial day for the time period start time sent in."
+SDES2 SEARCH CLIN BY STOP CODE,Returns detailed clinic information based on a search on Medical Center Division (Station Number) and/or Stop Code and/or Stop Code range.
+SDES2 SEARCH CLINIC ATTRIBUTES,"Given a whole or partial Clinic Name, Station Number (Opt), Date (Opt) and Return Active Flag (Opt) return the matching clinics and their key attributes."
+SDES2 SEARCH CLINIC SLOTS,"This RPC will identify consecutive, recurring slots in a clinic based on search criteria."
+SDES2 SEARCH RECALL PROVIDERS,"This RPC allows users to search a recall provider's name either partially or fully. The RPC will perform a search that matches the search criteria (3-35 characters), and then, retrieves and returns a list of ACTIVE Recall Providers."
+SDES2 SEARCH CLIN BY STOP CODE,This RPC Returns detailed clinic information based on a search on Medical Center Division (Station Number) and/or Stop Code and/or Stop Code range.
+SDES2 SET APPT CHECKIN,"This RPC allows the user to query appointment requests, consults and recall requests. The query supports multiple filter criteria such as patient(s), clinic(s)/service(s), request types, origination date, priority group, PID date, wait time, and urgency (consults only)."
+SDES2 SET CHECK-IN STEP,Create new status in #409.842
+SDES2 QUERY APPT REQUESTS,"This RPC allows the user to query appointment requests, consults and recall requests. The query supports multiple filter criteria such as patient(s), clinic(s)/service(s), request types, origination date, priority group, PID date, wait time, and urgency (consults only)."
+SDES2 UNDO CHECKOUT,This RPC will undo a checkout that has occurred against an appointment.
+SDES2 UNDO NO-SHOW,This RPC will undo a no-show that has been applied to an appointment.
+,

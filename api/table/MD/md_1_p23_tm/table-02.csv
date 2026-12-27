@@ -1,0 +1,11 @@
+Field Name,Field Number,Format,Description
+Name,"702.09,.01",Free Text 3-30 characters in length,Name or mnemonic of instrument. Used by vendor in HL7 message header.
+Notification Mailgroup,"702.09,.02",Pointer to Mail Group (#3.8) file,Mail group that will receive error messages and other notifications dealing with this device from the interface routines.
+Description,"702.09,.03",Free Text 1-50 characters in length,This field contains a short informational description for the instrument.
+Delete when Submitted,"702.09,.05",Set: - No - Yes,Select Yes if you want files created by this instrument deleted once they are successfully copied to the VistA Imaging RAID. Deletion will be performed by the VistA Imaging application.
+Printable Name,"702.09,.06",Free Text 3-30 characters in length,"Name of instrument that is printed on the reports, etc."
+Default File Ext,"702.09,.07","Free Text (e.g., .txt)","Default file extension for vendor instrument reports (e.g., .doc, .pdf)."
+Serial Number,"702.09,.08",Free Text 1-50 characters in length,Vendor serial number of the instrument (for reference only).
+Active,"702.09,.09",Set: - No - Yes,Whether or not the instrument is active on the network.
+1ID,"702.09,.1",Free Text (Required) (Key field),"This is a Globally Unique IDentifier (GUID) for this instrument. This is maintained nationally so it is the same throughout the enterprise. A sample ID could be ""{69DBD11E-9A8C-4ECE- AFA4-73947218807D}""."
+Processing Routine,"702.09,.11",Free Text 1-8 characters in length,MUMPS routine used to process interface information.

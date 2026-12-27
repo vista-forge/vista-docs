@@ -1,0 +1,11 @@
+FMS Cash Receipt Document: CR-111K9A0468 Status: QUEUED FOR TRANSMI
+CTL^ARS^FMS^111^DOC^CR^10 ^ ^111K9A0468 ^19990819^123619^001^001^001^~
+DOC^~CR1^CR^111K9A0468 ^10 ^N^~
+CR2^99^08^19^^^^^^E^^^123456^^86.50^^99^08^19^~
+LIN^~CRA^001^99^^5287^111^^^85CZ^^^^^^^^MCCFVALUE^^86.50^I^^23^~
+"+ Receipt processed on AUG 19, 1999@12:36"
+NP (New Payment) AP Account Profile
+EP (Edit Payment) RR Reprint Receipt
+CP (Cancel Payment) CU Customize
+MP (Move Payment) ER (Edit Receipt)
+Select Action: Quit//

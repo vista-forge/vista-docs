@@ -1,0 +1,10 @@
+Package,Minimum Version for initial Installation,Recommended Version as of Patch 49
+ICD-10 Lexicon Utility,N/A 1.0,ICD*18*67 2*112
+Kernel,7.1,8.0
+Toolkit (MTLU),7.2,7.3
+List Manager,1.0,1.0
+OE/RR,2.5,3.0
+PCE,1.0,1.0
+PIMS/MAS,5.3,5.3
+Fileman,20.0,22.2
+Unwinder,7.1,Kernel 8.0

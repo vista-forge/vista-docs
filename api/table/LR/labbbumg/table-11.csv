@@ -1,0 +1,12 @@
+SCR#,Functionality,Description
+P23,Patient - Unit selection and pretransfusion testing,Recipients shall receive ABO specific whole blood or pretransfusion testing ABO compatible red blood cell components.
+P24,Patient - Unit selection and pretransfusion testing,Rh negative recipients should receive Rh negative red pretransfusion testing blood cells.
+P25,Patient - Unit selection and pretransfusion testing,Criteria for selection of units for transfusion must be pretransfusion testing defined and should be component specific and deviations must be approved and documented per the facility’s SOP.
+P26,Patient - Unit selection and pretransfusion testing,Criteria for required testing must be defined and pretransfusion testing should be component specific.
+P27,Patient - Unit selection and pretransfusion testing,The rationale for the release of units which are not pretransfusion testing ABO/Rh compatible must be provided by the requesting physician and must be documented.
+P28,Patient - Unit selection and pretransfusion testing,Required compatibility testing must be performed and pretransfusion testing results acceptable before the unit is made available for issue for subsequent transfusion.
+P29,Patient - Unit selection and pretransfusion testing,"Before a unit is released for transfusion, current test pretransfusion testing results should be compared with the patient history to detect possible errors in ABO/Rh or a previous history of a clinically significant antibody."
+P30,Patient - Unit selection and pretransfusion testing,"A label or tie tag with the recipients first and last pretransfusion testing names and identification number, the donor unit number and the interpretation of the compatibility tests, if performed, must be attached to the unit before it is issued for transfusion."
+P31,Patient - Unit selection and pretransfusion testing,"If clinically significant antibodies are demonstrated or pretransfusion testing if there is a history of such, units should lack the corresponding red cell antigen."
+P32,Patient - Investigation of adverse effects,A mechanism must exist to record and evaluate all diverse effects cases of suspected transmitted disease.
+P33,Patient - Investigation of adverse effects,Each facility shall have a system for documenting adverse effects transfusion complications in the patient's record.

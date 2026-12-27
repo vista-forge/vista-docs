@@ -1,0 +1,20 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,4,SI,R,[1..1],,00375,Set ID - DG1
+2,2,ID,X,[0..0],0053,00376,Diagnosis Coding Method
+3,250,CE,R,[1..1],0051,00377,Diagnosis Code - DG1
+4,40,ST,X,[0..0],,00378,Diagnosis Description
+5,26,TS,X,[0..0],,00379,Diagnosis Date/Time
+6,2,IS,RE,[0..1],0052,00380,Diagnosis Type
+7,250,CE,X,[0..0],0118,00381,Major Diagnostic Category
+8,250,CE,X,[0..0],0055,00382,Diagnostic Related Group
+9,1,ID,X,[0..0],0136,00383,DRG Approval Indicator
+10,2,IS,X,[0..0],0056,00384,DRG Grouper Review Code
+11,250,CE,X,[0..0],0083,00385,Outlier Type
+12,3,NM,X,[0..0],,00386,Outlier Days
+13,12,CP,X,[0..0],,00387,Outlier Cost
+14,4,ST,X,[0..0],,00388,Grouper Version And Type
+15,2,ID,X,[0..0],0359,00389,Diagnosis Priority
+16,250,XCN,X,[0..0],,00390,Diagnosing Clinician
+17,3,IS,X,[0..0],0228,00766,Diagnosis Classification
+18,1,ID,X,[0..0],0136,00767,Confidential Indicator
+19,26,TS,X,[0..0],,00768,Attestation Date/Time

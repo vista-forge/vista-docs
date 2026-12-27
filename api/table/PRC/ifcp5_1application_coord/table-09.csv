@@ -1,0 +1,20 @@
+**P**,col_2
+**Term**,**Definition / Discussion**
+**Partial**,A Receiving Report (VA document that shows receipt of goods) for only some of the items ordered on a Purchase Order.
+**Partial Date**,The date that a warehouse clerk created a receiving report for a shipment.
+**PAT Number**,Pending Accounting Transaction number – the primary FMS reference number. See also Obligation Number.
+**Personal Property Management**,"A section of A&MM Service that’s responsible for screening all requests for those items available from a Mandatory Source, VA Excess or Bulk sale. They also process requisitions for goods from Federal Agencies and equipment requests. In addition, they maintain the inventory of Warehouse stocked items and all equipment (CMRs) at the facilities they support."
+**POA**,Purchase Order Acknowledgment. The message that’s received electronically from an EDI vendor acknowledging the placement of an order.
+**PPM**,"Personal Property Management, now referred to at most sites as Acquisition and Materiel Management Service."
+**Program Code**,Accounting element that identifies the VA initiative or program that the purchase will support.
+**Prompt Payment Terms**,"The discount given to the VA for paying the vendor within a set number of days (e.g., 2% 20 days means the VA will save 2% of the total cost of the order if the vendor is paid within 20 days of receipt of goods)."
+**Purchase Card**,"A card, like a credit card that Purchase Card Users use to make purchases. Purchase Cards are not credit cards but debit cards that spend money out of a deposited balance of VA funds."
+**Purchase Card Coordinator**,"A person authorized by a VA station to monitor and resolve delinquent purchase card orders, help VA services record, edit and approve purchase card orders in a timely manner, assign purchase cards to IFCAP users, and monitor the purchase card expenses of VAMC services."
+**Purchase Card Orders**,Orders funded by a purchase card.
+**Purchase Card User**,A person who uses a purchase card. Purchase Card Users are responsible for recording their purchase card orders in IFCAP.
+**Purchase History Add (PHA)**,Information about purchase orders which are automatically sent to Austin for archiving. This same transaction is also used to send a PO for EDI processing.
+**Purchase History Modify (PHM)**,Information about amendments which is automatically sent to Austin for archiving.
+**Purchase Order**,A government document authorizing the purchase of the goods or services at the terms indicated.
+**Purchase Order Acknowledgment**,"Information returned by the vendor describing the status of items ordered (e.g., 10 CRTs shipped, 5 CRTs backordered)."
+**Purchase Order Status**,"The status of completion of a purchase order (e.g., Pending Contracting Officer’s Signature, Pending Fiscal Action, Partial Order Received, etc.)."
+**Purchasing Agents**,A&MM employees who are legally empowered to create purchase orders to obtain goods and services from commercial vendors.

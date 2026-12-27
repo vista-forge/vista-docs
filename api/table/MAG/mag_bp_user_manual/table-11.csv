@@ -1,0 +1,13 @@
+Name,Description
+Image_IEN,IMAGE record currently being processed
+Patient_Name_1,Patient name for current IEN
+DFN_1,Patient file IEN for current record
+SSN_1,Social Security Number for current patient
+Patient_Name_2,Patient name in linked Radiology report/TIU Note
+DFN_2,IMAGE file (#2005) IEN in linked report
+SSN_2,Social Security Number of Patient in linked report
+Package,"PROCEDURE, field (#6) in IMAGE file (#2005)"
+Package_IEN,"PARENT GLOBAL ROOT, field (#17) in IMAGE file (#2005), (the number in the left column) 3.9: MAIL MESSAGE 63: AUTOPSY (MICROSCOPIC) 63.02: ELECTRON MICROSCOPY 63.08: SURGICAL PATHOLOGY 63.09: CYTOLOGY 63.2: AUTOPSY (GROSS) 74: RADIOLOGY 130: SURGERY 691: ECHOCARDIOGRAM 691.1: CARDIAC CATHETERIZATION 691.5: ELECTROCARDIOGRAPHY 694: HEMATOLOGY 699: ENDOSCOPY 699.5: GENERIC MEDICINE 8925: TIU"
+Image_Class,"Hierarchy in a study (parent, child)"
+Error_Level,Severity level: 1= highest 2 = high
+Memo,Integrity issues to resolve

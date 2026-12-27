@@ -1,0 +1,16 @@
+Action,Description
+Next Screen \[+\],Move to the next screen.
+Previous Screen \[-\],Move to the previous screen.
+Up a Line \[UP\],Move up one line.
+Down a Line \[DN\],Move down one line.
+Shift View to Right \[\>\],Move the screen to the right if the screen width is more than **80** characters.
+Shift View to Left \[\<\],Move the screen to the left if the screen width is more than **80** characters.
+First Screen \[FS\],Move to the first screen.
+Last Screen \[LS\],Move to the last screen.
+Go to Page \[G0\],Move to any selected page in the list.
+Re Display Screen (RD),Redisplay the current screen.
+Print Screen \[PS\],Prints the header and the portion of the list currently displayed.
+Print List \[PL\],Prints the list of entries currently displayed.
+Search List \[SL\],Finds selected text in list of entries.
+Auto Display(On/Off) \[ADPL\],Toggles the menu of actions to be displayed/not displayed automatically.
+Quit \[QU\],Exits the screen.

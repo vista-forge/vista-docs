@@ -1,0 +1,13 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,ITEM#,Element Name,VistA Description
+1,4,SI,R,,,906,Set ID - AIP,Segment Sequence Number.
+2,3,ID,C,,206,763,Segment Action code,A—Add D—Delete U—Update
+3,250,XCN,C,Y,,913,Personnel Resource ID,Provider DUZ^^Provider Last. Name^Provider First Name.
+4,250,CE,R,,,907,Resource Role,Will be Provider.
+5,250,CE,O,,,899,Resource Group,Not used.
+6,26,TS,C,,,1202,Start Date/Time,Not used.
+7,20,NM,C,,,891,Start Date/Time Offset,Not used.
+8,250,CE,C,,,892,Start Date/Time Offset Units,Not used.
+9,20,NM,O,,,893,Duration,Not used.
+10,250,CE,O,,,894,Duration Units,Not used.
+11,10,IS,C,,279,895,Allow Substitution Code,Not used.
+12,250,CE,C,,278,889,Filler Status Code,Not used.

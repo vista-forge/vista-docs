@@ -1,0 +1,12 @@
+Field Name,Field Number,Format,Description
+Name,"702.01,.01",Free Text 3-30 characters in length,This field contains the name of the procedure. It should be descriptive of the procedure and contain 3-30 alphanumeric characters. The first character MUST be a letter. To maintain consistency it is recommended that all procedures be entered in UPPERCASE letters as well.
+Treating Specialty,"702.01,.02",Pointer to Facility Treating Specialty (#45.7) file,This field defines the specialty that this procedure falls under.
+Require External Data,"702.01,.03",Set: 0 - No 1 - Yes,Setting this field to Yes will force a consult for this procedure to be processed via the CP User executable for matching whether or not there are instruments associated with it.
+Default TIU Note,"702.01,.04",Pointer to TIU Document Definition (#8925.1) file,This field contains a TIU Note Title to use as the default when CP creates a note for interpretation for this procedure.
+Hospital Location,"702.01,.05",Pointer to Hospital Location (#44) file,This is the location that will be used when creating the TIU Note for interpretation.
+1Processing Application,"702.01,.06",Set: 1 - Default 2 – Hemodialysis,"This field is used to indicate if this is a Hemodialysis procedure or not. The field is a set of codes, 1=DEFAULT so it will be processed by Clinical Procedures or 2=HEMODIALYSIS and the procedure will be processed by the Hemodialysis application."
+Auto Submit,"702.01,.07",Set: 0 - No 1 - Yes,This field only applies to bi-directional instruments. It is used to indicate whether or not the image attachment should be automatically submitted to VistA Imaging once the procedure is performed and the result is passed to CP.
+External Data Directory,"702.01,.08",Free Text 3-150 characters in length,This field contains a reference to a network share where user supplied attachments are located for this procedure.
+Active,"702.01,.09",Set: 0 - No 1 - Yes,Yes/No to indicate active procedures that can be linked to Consults.
+Instrument (multiple),"702.011,.01",Pointer to CP Instrument (#702.09) file,Contains a pointer to an instrument that generates results for this procedure.
+2Processed Result,"702.01,.12",Set: 0 - Final Result 1 - Multiple Results 2 – Cumulative Result,"This field is a flag which indicates whether a final result, multiple results, or cumulative result is associated with this procedure."

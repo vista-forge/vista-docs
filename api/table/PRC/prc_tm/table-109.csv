@@ -1,0 +1,85 @@
+Subscribing Package,DBIA #,Overview
+,10085,Advertises routine ^PRCPUSA as a utility program to update internal usage history if variables outlined in the DBIA description are supplied by the subscribing package
+Accounts Receivable,285,Allows use of the IFCAP Vendor File (File 440) to support CALM code sheets
+Accounts Receivable,804,Allows access to files # 423 and 442 to re-point AR Debtor File 412 pointers to the AR V4.0 AR Debtor File #340
+Accounts Receivable,805,Allows pointer from AR Debtor File 340 to the Vendor File # 440
+Accounts Receivable,806,Allows pointer from AR File 430 to the Procurement & Accounting Transaction File # 442
+Accounts Receivable,807,Routine ^PRCHPAT is called at tag EN1 by the Appropriation Symbol Field
+Accounts Receivable,808,"File # 420.3 is pointed to by the ALD Code Field 430.01, 4"
+Accounts Receivable,809,"File # 420.5 is pointed to by the Unit Field 430.02, 5"
+Accounts Receivable,810,"Allows global call to field 411.02,1 by the AR V4.0 PRCACV* conversion routines"
+Accounts Receivable,954,Routine ^PRCSREC2 is called on to provide a list of all cost centers linked with a given control point which is pulled from file # 420
+Accounts Receivable,2526,Routine ^PRCHUTL is called at tags $$VENSEL and $$VEN to draw information from the IFCAP Vendor File
+Accounts Receivable,2859,Routine ^RCTOP1 uses a EN1^DIQ reference to pull data from fields 38 and 39 in file # 440
+Accounts Receivable,3007,Allows read access to fields .01 (Transaction ID) and 1 (Transaction) in File # 423.6
+Controlled Substances,198,Creates an interim interface for the Controlled Substances module using a lookup to file 442 through Purchase Order receipts
+Controlled Substances,682,"Allows various calls to files # 410, 441, and 442 as part of an interim interface"
+Drug Accountability,214,"Allows DA package read access to several IFCAP files, see agreement for a summary of those files"
+Drug Accountability,259,Calls to IFCAP extrinsic will replace DA version 1.0 lookups to ^PRC globals using extensive calls throughout the DA package to routine ^PRCPUX1
+Engineering,245,Engineering can export the following files: # 446.4 BARCODE PROGRAM and 446.6 SPECIALTY COMMANDS
+Engineering,319,Routine ^PRCSP13 is called by Engineering to display control point activity
+Engineering,1483,Establishes a pointer to file # 420.8 SOURCE CODE
+Engineering,1484,Establishes a pointer to file # 420.1 COST CENTER
+Engineering,1485,Establishes a pointer to file # 441.2 FEDERAL SUPPLY CLASSIFICATION
+Engineering,1497,Establishes a pointer to file # 420.2 BUDGET OBJECT CODE
+Engineering,1498,Establishes a pointer to the Vendor file # 440
+Engineering,1499,"Allows read access to several fields in file # 442, descriptions of each field are present on the DBIA description"
+Engineering,1500,Routine ^PRC0C is called at tag $$ACC
+Equipment Turn In Request,1520,"Routine ^PRCFSITE is called to return the current fiscal year, zero node of the parameter file, user information, current fiscal quarter, and the site / station number"
+Equipment Turn In Request,1521,Routine ^PRCSEB is called to determine the fund control point balance for 2237 approval
+Equipment Turn In Request,1522,Routine ^PRCSUT is called from an input template to obtain 2237 information
+Equipment Turn In Request,1523,Routine ^PRCSUT3 is called when creating 2237's to a record in file # 410 and process all checks on a created 2237
+Equipment Turn In Request,1524,"Allows access to file # 410 to create / edit 2237's, also include the addition of two templates to file # 410 (PRCN2237 and PRCN2237E)"
+Equipment Turn In Request,1525,Grants read access to the .01 field (Name) in file # 440
+Equipment Turn In Request,1549,Allows read access to the .01 field (Station Number) in file # 411
+Equipment Turn In Request,1550,Allows read access to the .01 field (Name) in file # 410.2
+Equipment Turn In Request,1551,Allows read access to the .01 field (Name) in file # 410.7
+Equipment Turn In Request,1552,Routine ^PRCUESIG is called to check for electronic signature code
+Event Capture,492,Read access to the Cost Center file # 420.1 for processing for DMMS units
+Fee Basis,43,Allows a call to global ^PRCFSITE
+Fee Basis,315,"Routine ^PRCS58 is called by Fee Basis in several areas for utility reads, specific descriptions are on the DBIA description"
+Fee Basis,831,Routine ^PRCS58CC is called by Fee Basis
+Fee Basis,832,Routine ^PRCSUT31 is called by Fee Basis at tag EN1
+Fee Basis,2071,Establishes pointers to several fields in file # 420.6 CODE INDEX
+Fee Basis,5573,"Allows a subscriber to call API: UOKCERT^PRCEMOA. This API verifies that a person would not violate segregation of duty when certifying an invoice associated with a 1358 obligation by ensuring that they have not previously acted as a requestor, approving official, or obligator on that 1358."
+Fee Basis,5574,"Allows a subscriber to call API: $$EV1358^PRCEMOA. The API provides information on the events (initial obligation and increase/decrease adjustments) and IFCAP actors (requestor, approving official, obligator) for a specified 1358."
+Integrated Billing,127,Adds a charge a patient account via routine ^PRCASER
+Integrated Billing,353,A short description from the Item Master File is pulled by reading through routine ^PRCPUX1
+Integrated Billing,593,"Routine ^PRCASER1 makes several read calls into file # 430, the Accounts Receivable file"
+Integrated Billing,594,Allows read access to files # 430.2 and # 350.1 from a post initialization routine
+Integrated Billing,595,Allows a lookup into file # 430 as part of an option to print by Charge ID (bill number)
+Integrated Billing,596,"A blanket DBIA for the export of several files, functions, options, routines, templates, and security keys for version 1.0 of Integrated Billing"
+Integrated Billing,597,Continuation of DBIA 596 to cover updated pointer values for a post initialization routine
+Integrated Billing,598,"Allows write access to global ^PRC (412,) to set the Statement Day field as part of a post initialization routine"
+Integrated Billing,599,"Direct reference to global ^PRCA (430.6,) to determine and set pointer values in the Accounts Receivable Category file and in the IB Action Type file in a post initialization routine"
+Integrated Billing,600,"Direct reference to global ^PRCA (430.3,) to determine the internal number for increase or decrease adjustment type, this is required for input to a supported call in routine ^PRCASER1"
+Integrated Patient Funds,2005,Routine ^PRCGPM1 is called at tag ADD by routines ^PRPFPURG and ^PRPFSCV2
+Library,988,Access granted to file # 440
+MCCR Back billing,54,"Exported routine ^PRCASVC3 makes calls to IFCAP routines ^PRCAUT2, ^PRCALST, ^PRCASVC1, and ^PRCASVC"
+Pharmacy Benefits Mgmt.,1020,Allows read access to several fields in file # 442
+Pharmacy Benefits Mgmt.,1021,Allows read access to the DISPENSING UNIT and DISPENSING UNIT CONV fields in file # 445
+Pharmacy Benefits Mgmt.,1022,Allows read access to the UNIT OF PURCHASE field in file # 420.5
+Pharmacy Benefits Mgmt.,2345,Allows read access to field 4 (Inventory Distribution) in file # 410
+Pharmacy Benefits Mgmt.,2409,Allows read access to the .01 field (Transaction Number) in file # 410
+Pharmacy Benefits Mgmt.,2606,Allows read access to the .01 field (Name) in file # 440
+"Pharmacy, Mental Health",89,"Covers read access for File 411, Admin. Activity Site Parameter"
+Prosthetics,141,Allows routine ^PRCSDIC to perform a lookup into file 410
+Prosthetics,227,Allows Prosthetics package read only access to 4 separate elements of file # 445
+Prosthetics,282,Routine ^PRCS58 is called by Prosthetics to check for fund control point user authorization access
+Prosthetics,318,"Routine ^PRCS58 is called by Prosthetics in several areas for utility reads, specific descriptions are on the DBIA description"
+Prosthetics,375,Allows for several reads from file # 424 because of patch RMRP*2*4
+Prosthetics,376,Allows for reads from file #442.3 to check if the procurement and accounting transaction has been completed
+Prosthetics,377,Continuation of DBIA 375 extending access to file # 424.1
+Prosthetics,378,"Continuation of DBIA 375 which allows for updating of field # 96 in file # 442, the Estimated 1358 Balance"
+Prosthetics,390,Continuation of DBIA 375 extending read access to the Primary 2237 and Supply Status fields of file # 442
+Prosthetics,698,Read access to the .01 field of file # 445 to get the IEN of the Inventory Point
+Prosthetics,704,Allows read access to fields # 94 and 96 in file # 442 to determine the amount remaining on an original 1358 obligation
+Prosthetics,797,Access granted to tags EN1 and EN2 in routine ^PRCS58
+Prosthetics,798,Access granted to routine ^PRCS58CC to support the close / complete action on a 1358 daily record
+Prosthetics,799,"Read access to file # 420.5, Unit of Issue field"
+Prosthetics,800,"Grants read, write, and LAYGO access to files # 440 and 441 through options PRCHPC ITEM EDIT and PRCHRC VEN EDIT"
+Prosthetics,801,Continuation of DBIA 801 which expands field accessed
+Prosthetics,802,Grants read access to file # 410 to check the status of 2237's
+Prosthetics,803,Grants read access to file #442 to get the obligation number
+Prosthetics,2135,Routine ^PRCFSITE is called to set several IFCAP related variables used by the Prosthetics package
+Prosthetics,2897,"Routine ^PRCH7D is called by the Prosthetics package to be used as an interface to the Administrative Home Oxygen Module to add, edit, and obligate purchase card transactions"

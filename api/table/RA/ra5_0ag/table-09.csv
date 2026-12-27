@@ -1,0 +1,11 @@
+Prompt/User Response,Discussion
+Label/Header/Footer Formatter >>> Exam Label/Report Header/Report Footer/Flash Card Formatter <<< Note: re-compilation will remove all local modifications,Note: The system refers to anything you design as a Flash Card Format even if it is a label or report header.
+Select FLASH CARD FORMATS FORMAT NAME: FLASH & COMMENT Are you adding 'FLASH & COMMENT' as a new FLASH CARD FORMATS (the 7TH)? Y (Yes) FORMAT NAME: FLASH & COMMENT// <RET>,"Enter ""??"" to obtain a list of formats already designed by your site. We'll call our format, FLASH & COMMENT. This is the 7th one we have on file. They can be selected and edited at any time."
+Select FIELD: FREE TEXT Are you adding 'FREE TEXT' as a new PRINT FIELDS (the 1ST for this FLASH CARD FORMATS)? Y (Yes) ROW: 5,
+COLUMN: 2,
+Select FIELD: REQUESTING PHYSICIAN Are you adding 'REQUESTING PHYSICIAN' as a new PRINT FIELDS (the 2ND for this FLASH CARD FORMATS)? Y (Yes),Requesting Physician will be another field.
+ROW: 10 COLUMN: 2 TITLE (OPTIONAL): REQUESTING PHYS:<sp>,"It will print in row 10, column 2 as ""REQUESTING PHYS: "". We added a space after the colon before hitting the <RET> key."
+Select FIELD: NAME OF PATIENT Are you adding 'NAME OF PATIENT' as a new PRINT FIELDS (the 3RD for this FLASH CARD FORMATS)? Y (Yes) ROW: 1 COLUMN: 2 TITLE (OPTIONAL): NAME<sp><sp><sp><sp><sp>:<sp>,We are using five spaces between NAME and the colon and one space after the colon to line up colons and data.
+Select FIELD: SSN OF PATIENT Are you adding 'SSN OF PATIENT' as a new PRINT FIELDS (the 4TH for this FLASH CARD FORMATS)? Y (Yes) ROW: 1 COLUMN: 40 TITLE (OPTIONAL): SSN<sp>:<sp>,There's one space between SSN and the colon and one after the colon.
+Select FIELD: DATE OF EXAM Are you adding 'DATE OF EXAM' as a new PRINT FIELDS (the 5TH for this FLASH CARD FORMATS)? Y (Yes) ROW: 2 COLUMN: 2 TITLE (OPTIONAL): EXAM DATE:<sp>,
+Select FIELD: PROCEDURE Are you adding 'PROCEDURE' as a new PRINT FIELDS (the 6TH for this FLASH CARD FORMATS)? Y (Yes) ROW: 3 COLUMN: 2 TITLE (OPTIONAL): PROCEDURE:<sp>,

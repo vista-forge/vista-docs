@@ -1,0 +1,38 @@
+File #,File Name
+,Contents/Description
+410,CONTROL POINT ACTIVITY
+,"This is the main file in the Control Point Activity package. It contains information concerning every control point transaction. There are four basic transaction types: Ceiling, Obligation, Adjustment and Canceled. Each transaction type has a set of fields in this file that relate to it. Some fields relate to all four transaction types. This file should only be edited through the Control Point Activity package."
+410.1,TRANSACTION NUMBER
+,Keeps track of the last sequential number used for each transaction number series. A transaction number series consists of the following elements separated by hyphens: Station Number - Fiscal Year - Control Point Number.
+410.2,CLASSIFICATION OF REQUEST
+,A list of request types. Control Point Activity users have LAYGO (“learn as you go”) access to this file and will populate it as they use the Control Point Activity package.
+410.3,REPETITIVE ITEM LIST
+,"Used to build a list of repetitive (purchase request card type) items. The Control Point Clerk can then generate requests automatically from the entries in this file. At the time requests are generated, the items are pre-sorted by vendor before being entered in the Control Point Activity file as requests. Note: For sites using DynaMed, the RIL is built automatically via input from DynaMed. This file will include the DynaMed Document Number (which feeds to the IFCAP DM DOC ID field), the DynaMed date needed by, and the date and time that a requisition was created in DynaMed."
+410.4,SUB-CONTROL POINT
+,Contains the names of sub-control points used by Control Point Clerks and Control Point Officials to sub-divide the funds allocated to them by Fiscal Service. Entries in this file are established by entering a new sub-control point name in the Sub-Control Point field of the Control Point Activity file (#410).
+410.5,CPA FORM TYPE
+,"Contains the type of Control Point Activity form types. For each type of form, certain transaction data is required when creating and editing a request."
+410.6,DELIVERY SCHEDULE
+,"Contains all the delivery schedules for items that the Control Point wishes to distribute on a request. For each item of a request, they can distribute by date, quantity, Sub-Control Point and/or Delivery Point. It also contains all delivery schedules for each item of a request for a repetitive, non-repetitive or a non-repetitive/repetitive form type. If the Sub-Control Point is entered, the dollar amount of the item's cost is calculated for that Sub-Control Point and all delivery schedules' cost distribution to Sub-Control Points is totaled and the Sub-Control Point Multiple of the request is updated with the Sub-Control Point and its associated dollar amount. If the distributed quantities and the request's transaction dollar amount matches, then entry into the Sub-Control Point Multiple is not required. When the Control Point Official signs the request, this delivery schedule's Sub-Control Point dollar amount distribution updates the Sub-Control Point Balance."
+410.7,SORT GROUP
+,Contains the Control Point's Sort Group. This is used as a sorting mechanism of requests to categorize their particular or specific cost distribution. Each Control Point specifies a Sort Group and only sees their Sort Group. This is one of the files that are pointed-to from the Sort Group field of the Control Point Activity File (#410). The other file that the Sort Group field points to is the Engineering Work Order File.
+410.8,DELIVERY POINT
+,"Contains the multiple delivery schedule Delivery Points under the request's item multiple. This is any reference that the Control Point wishes to enter. This entry can be a room, building, location, or point that items will be delivered or distributed by the Control Point."
+410.9,"AUTHORITY OF REQUEST This file contains a list of officially approved authorities for 1358 creation. Entries in this file are populated via national patches only, no data should be entered, edited or deleted within this file."
+411,ADMIN. ACTIVITY SITE PARAMETER
+,"Contains parameters that allow each Site to tailor the IFCAP system to meet their needs. Use of this file also allows the users to run multiple, independent stations on a single computer."
+411.2,FACILITY TYPE (TEMPORARY)
+,This temporary file will be replaced by new fields on the Institution File. It is used only for printing the facility type on IFCAP generated forms and reports (such as Purchase Orders and Receiving Reports).
+411.3,IFCAP CONVERSION DISCREPANCY
+,Contains information pertaining to incorrectly converted FMS VENDOR UPDATE. This file is populated during the IFCAP vendor conversion process when a record cannot be properly converted.
+411.4,IFCAP CONVERSION ERROR
+,"Contains a list of error messages. Rather than burying the error messages in a routine, the messages are available here to review or change."
+411.5,IFCAP PARAMETERS
+,Contains entries that are not site-specific for IFCAP. Entries are specific to the computer that is running IFCAP.
+414.02,DYNAMED IFCAP INTERFACE AUDIT
+,"Contains data held for HL7 message transmission audit purposes. Includes the DynaMed document number, information about (or pointers to) item information, vendor number and repetitive item list (RIL) number. Also includes the Vendor number, the RIL number, 2237 number, purchase card order number, receiving data, various dates and times for specified transactions, and information about the person(s) who performed the operations."
+414.03,PRCV SUBSCRIPTION [COTS INVENTORY SUBSCRIPTION CONTROL]
+,"If an external system needs to be notified when an event of some type occurs, a publish/subscribe interface allows messages to be sent to that system when the event occurs. Contains a list of active subscriptions, and records are added or deleted in response to ""subscribe"" or ""cancel"" messages received from the external system. More than one type of subscription is supported."
+414.04,RECORD CHECKSUM
+,This file is used to store checksums associated with objects such as file records. The reason for this level of generality is that it is at times convenient to associate a checksum with a subset of fields in a file (or possibly other objects). This means it may be necessary to support more than one checksum on the same file or other type of object class. See 0.
+414.06 414.07,"IFCAP/ECMS TRANSACTION This file is designed to hold the various types of transactions that support communication for the IFCAP and the Electronic Contract Management System (eCMS) interface. Reports from this file will be used by IFCAP users to follow the interface activity to assure that communication with the eCMS vendor portal is timely and effective, and to provide contact information if needed. IFCAP/ECMS EVENT TYPE This file contains the list of event types that describe the various transactions between IFCAP and the Electronic Contract Management System (eCMS). The event types describe the messages from the IFCAP perspective."

@@ -1,0 +1,11 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+3,The following is displayed: DU Disposition-not transfused SU Single unit (display/print) information ... UA Units available (indate/no disposition) UN Units with no disposition UX Units on Xmatch by date/time xmatched,Select DU (Disposition-not transfused).,,
+,Select Blood inventory status reports Option: DU,,,
+4,The following is displayed: Select DISPOSITION: S SEND ELSEWHERE,Enter “S” at the prompt.,,
+5,"The following is displayed: Start with Date TODAY// T-15 (JAN 09, 2001) Go to Date TODAY// <CR> DEVICE: HOME// <CR> TELNET",Enter “T-15” at the prompt followed by <CR> until the report is displayed.,,
+6,The following is displayed:,Select <CR> until you return to the Blood Bank menu.,,
+,"Jan 24, 2001 15:31 REGION 7 ISC,TX (DEMO) Pg: 1 BLOOD BANK REGION 7 ISC,TX (DEMO) UNIT DISPOSITION: SEND ELSEWHERE (from Jan 09, 2001 to Jan 24, 2001) UNIT ID DISP DATE SHIPPED TO ABO/Rh INVOICE",,,
+,CPDA-1 RED BLOOD CELLS ABC123DEF456 01/11/01 15:49 SELF O+ TEST 12,,,
+,AS-3 APHERESIS RED BLOOD CELLS E0693000 W123400053820 01/11/01 15:44 SELF B- TEST 10,,,
+,DU Disposition-not transfused SU Single unit (display/print) information ... UA Units available (indate/no disposition) UN Units with no disposition UX Units on Xmatch by date/time xmatched,,,
+,Select Blood inventory status reports Option: <CR>,,,

@@ -1,0 +1,10 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+5,The following is displayed: Enter by invoice# (batch) Entry by unit ID Select 1 or 2: 2,Enter “2” at prompt.,,
+6,The following is displayed: UNIT ID: (Bar code) UNIT ID: LZ02273 49LZ02273 BPOS AS-1 RED BLOOD CELLS AS-1 RED BLOOD CELLS POS B POS AS-1 RED BLOOD CELLS ABO: B Rh: POS,Scan a CODABAR Unit ID (49LZ 02273).,,
+7,The following is displayed: ABO INTERPRETATION: B B,Enter “B” at the prompt.,,
+8,The following is displayed: RH INTERPRETATION: POS POSITIVE,Enter “POS” at the prompt.,,
+9,"The following is displayed: Date/time work completed: NOW// <CR> (DEC 22, 2000@13:42) note: displayed date will be current.",Select <CR> at the prompt.,,
+10,The following is displayed: UNIT ID: (Bar code) UNIT ID: LZ02274 49LZ02274 BPOS AS-1 RED BLOOD CELLS AS-1 RED BLOOD CELLS POS B POS AS-1 RED BLOOD CELLS ABO: B Rh: POS,Scan a CODABAR Unit ID (49LZ 02274).,,
+11,The following is displayed: ABO INTERPRETATION: B B,Enter “B” at the prompt.,,
+12,The following is displayed: RH INTERPRETATION: POS POSITIVE,Enter “POS” at the prompt.,,
+13,"The following is displayed: Date/time work completed: NOW// <CR> (DEC 22, 2000@13:42) note: displayed date will be current.",Select <CR> at the prompt.,,

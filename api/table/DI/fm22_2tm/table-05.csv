@@ -1,0 +1,50 @@
+Term,Description
+**ANSI Standard Mumps**,American National Standards Institute (ANSI) computer language used by VA FileMan. Also called M. The acronym MUMPS stands for Massachusetts General Hospital Utility Multiprogramming System.
+**Archiving**,The storing of historical or little used data offline (often on tape).
+**Auditing**,The monitoring and recording of computer use. VA FileMan audits can log changes to data values in files and to the structure of the file itself.
+**Browser**,An interactive application in VA FileMan that displays ASCII text on a terminal that supports a scroll region. The text can be in the form of a VA FileMan **WORD-PROCESSING**-type field or sequential local or global array. The user is allowed to navigate freely within the document.
+"<span id=""Callable_Entry_Points_Glossary"" class=""anchor""></span>**Callable Entry Points**",Places in a VA FileMan routine that can be called from an application program.
+**Checksum Value**,A number computed for each routine in a package. The number is used to verify that the routine is uncorrupted and unchanged. Any coding change to a routine changes its checksum value.
+**Cross-Reference**,"In VA FileMan, an attribute of a field that identifies an action to take place when the value of the field is changed. Often, the action is the placement of the field’s value into an index. Beginning in Version 22.0 of VA FileMan, the INDEX file allows creation of indexes that contain more than one data field. Thus, they become an attribute of the file, rather than of a single field. The action described in the INDEX file entry happens when any of the involved fields is changed."
+**Data Dictionary**,"A data dictionary (DD) contains the definitions of a file’s elements (fields or data attributes), relationships to other files, and structure or design."
+**Database Management System**,"A collection of software that handles the storage, retrieval and updating of records in a database."
+**DBS**,Database Server: An Application Programming Interface (API) for VA FileMan that updates the database in a non-interactive mode. VA FileMan passes information that needs to be displayed to the user to the calling routine in arrays.
+**DBMS**,Database Management System.
+**Device**,"A terminal, printer, modem or other type of hardware or equipment associated with a computer. A Host file of an underlying operating system may be treated like a device in that it can be written to (e.g., for spooling)."
+**DHCP**,"The Decentralized Hospital Computer Program, see “VistA.”"
+**Direct Mode Utility**,"An entry point into a routine that can only be called from **Programmer** mode, see “Callable Entry Points.”"
+**DSM For OpenVMS**,The current name for **VAX DSM(V6)**. One of the M operating systems that is supported by VA FileMan.
+**Entry**,"For VA FileMan, an instance of a file; a set of logically related data in a file; a record."
+**Field**,"In an entry, a specified area used for the value of a data attribute. The data specifications of each VA FileMan field are documented in the file’s data dictionary."
+**File**,A set of related records (or entries) treated as a unit.
+**Filegrams**,A VA FileMan feature that stores file information in a sequential format in preparation for archiving or for sending it to a corresponding database in another computing location.
+**Global**,"In M, global may refer to a variable stored on disk (“**global** variable”) or the array to which the **global** variable may belong (“**global** array”)."
+**Help Frames**,Online screens of documentation made possible by the Kernel’s Help Processor.
+**Impliciting**,Term used by M/SQL operating system for global translation.
+**Init**,A step in the installation process that builds VA FileMan files from a set of routines (the “**init** routines”). Shortened form for “**initialization**.”
+**Index**,"A part of the data global whose subscripts are one or more fields from a single record in the file, along with the internal entry number (or numbers) that locate the record. An ordered list of all or a subset of the records in the file used to facilitate lookup and sorting."
+**Index File**,This file was introduced with VA FileMan 22.0. Contains the information that describes an index on a file. Old-style index information is stored descendent from the description of the indexed field in the data dictionary. The INDEX file allows the creation of more complex indexes.
+**Journaling**,The capturing of changes to files to facilitate the restoring of files from a known prior state.
+**Kernel**,"A set of VistA software utilities that function as an intermediary between the host operating system and VistA application packages (e.g., Laboratory, Pharmacy, IFCAP, etc.). Kernel provides a standard and consistent user and programmer interface between application packages and the underlying M implementation."
+**Key**,"A group of one or more fields that uniquely identifies a record in a file. Each key field *must* have a value, and fields that make up a key *must* in combination be unique for all records in the file. VA FileMan enforces key integrity."
+**Key Variable**,See “Package-Wide Variable”.
+**LAYGO Access**,A user’s authorization to create a new entry when editing a computer file. **L**earn **A**s **Y**ou **GO**: the ability to create new entries.
+**MailMan**,An electronic mail system (e-mail) that allows you to send messages to and receive them from other users via the computer. It is part of VistA.
+**Mapping**,See “Routine Mapping”.
+**Operating System**,"A basic program that runs on the computer, controls the peripherals, allocates computing time to each user, and communicates with terminals. Some M implementations take over the functions of an operating system completely; others run on top of another host operating system."
+**Package**,"The set of programs, files, documentation, online help, and installation procedures required for a given software application package identified by a unique namespace. Elements include routines, files, and file entries from the OPTION, KEY, HELP FRAME, BULLETIN, FUNCTION, SORT TEMPLATE, PRINT TEMPLATE, INPUT TEMPLATE, FORM, and BLOCK files. Packages are transported using VA FileMan’s **DIFROM** routine, which creates **initialization** (**init**) routines to bundle the files and entries for export."
+"<span id=""Package_Wide_Variable_Glossary"" class=""anchor""></span>**Package-Wide Variable**","For VistA, a variable that, for a particular application package, has a standard and documented meaning. Some package-wide variables may need to be always defined during package use. Also called Key Variable."
+**Pointer Relationships**,"In VA FileMan, links between files that are created by use of the **POINTER TO A FILE** or **VARIABLE POINTER** DATA TYPEs."
+**Programmer Access**,"The ability to use VA FileMan features that are reserved for application developers. Referred to as “having the at-sign (**@**)”, because **@** is the **DUZ(0)** value that grants **Programmer** access."
+**Programmer Mode**,"Entry into VA FileMan directly from the M prompt instead of from Kernel’s menu system (e.g., by entering **D P^DI** at the M prompt)."
+**Replication (Of Globals)**,The practice of keeping and maintaining identical copies of the same global in different physical locations.
+**Routine**,"A program or a sequence of instructions called by a program that may have some general or frequent use. M routines are groups of program lines that are saved, loaded, and called as a single unit via a specific name."
+"<span id=""Routine_Mapping_Glossary"" class=""anchor""></span>**Routine Mapping**",The placement of routines into main memory. Frequently used routines are mapped to reduce disk access and thereby increase efficiency.
+**SAC Exemption**,An exception specifically granted by the Standards and Conventions Committee of the Programming Standards and Conventions requirements.
+**ScreenMan**,"A VA FileMan screen-oriented utility that supports creation, alteration, and presentation of screens for data editing and data display."
+**SDP Space**,Sequential Disk Processor space is an area on disk set aside for temporary storage of data during copying of the data. SDP is implemented by some M systems.
+**Spacebar Return or Spacebar Enter**,The use of the key combination **\<Spacebar\>\<Return\>** or **\<Spacebar\>\<Enter\>** at a prompt. VA FileMan retrieves the user’s last response to that prompt.
+**Standalone**,"Referring to VA FileMan, the use of VA FileMan without the complete Kernel. The rest of Kernel adds functionality; however, VA FileMan can be used alone."
+**Template**,"A means of storing report formats, data entry formats, and sorted entry sequences. A template is a permanent place to store selected field specifications for use later."
+**Translation (of Globals)**,The pointing to a physical disk storage location in another UCI for location of a global. Allows the same globals to be accessed from multiple UCIs.
+"<span id=""VistA_Glossary"" class=""anchor""></span>**VistA**","The Veterans Health Information Systems and Technology Architecture, within the Department of Veterans Affairs, is the component of the Veterans Health Administration that develops software and installs, maintains, and updates compatible computer systems in VA medical facilities. (Previously known as the Decentralized Hospital Computer Program \[DHCP\].)"

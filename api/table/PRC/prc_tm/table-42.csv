@@ -1,0 +1,28 @@
+User,Menu Text (seen by user),Menu Name (used by software),Associated Security Key(s)
+Service Chief or designated Control Point Official,Control Point Official's Menu,PRCSCP OFFICIAL,PRCSCPO
+Control Point Clerk,Control Point Clerk's Menu,PRCSCP CLERK,
+Requestor (a person who requests goods but doesn't have access to Control Point Records),Requestor's Menu,PRCSREQUESTOR,
+"Chief, Personal Property Management or designee/ Accountable Officer",Accountable Officer Menu,PRCHUSER PPM,PRCHADVOUCHER PRCHPM CS PURGE CODE SHEETS PRCHPM CS PURGE ALL PRCHPM CS TRANSMIT PRCPW MGRKEY PRCH TRANSACTION COMPLETE PRCPW ADJAPPR
+PPM Clerk or other person responsible for creating requisitions and LOG I code sheets,Requisition Clerk Menu,PRCHPM REQUISITION CLK MENU,PRCHADVOUCHER PRCHPM CS PURGE CODE SHEET PRCHPM CS PURGE ALL PRCHPM CS TRANSMIT PRCH TRANSACTION COMPLETE
+"Chief, Purchasing and Contracting or designee",Purchasing Agent Menu,PRCHUSER PA,PRCHADVOUCHER PRCHASSIGN PRCHIMP PRCHRPT PRCH TRANSACTION COMPLETE
+Purchasing Agent,Purchasing Agent Menu,PRCHUSER PA,PRCHADVOUCHER PRCHIMP PRCHRPT PRCH TRANSACTION COMPLETE
+"Chief, Warehouse or designee",Warehouse Menu,PRCHUSER WAREHOUSE,PRCHRECDEL
+Warehouse Worker,Warehouse Menu,PRCHUSER WAREHOUSE,
+IFCAP Application Coordinator,Funds Distribution & Accounting Menu,PRCF MASTER,PRCFA SUPERVISOR PRCFA PURGE CODE SHEETS PRCFA TRANSMIT PRCFA VENDOR EDIT
+,Combined A&MM Menus,PRCHUSER MASTER,PRCPAQOH PRCPODI
+Budget Analyst,Fund Distribution Program Menu,PRCB MASTER,PRCFA SUPERVIOR
+"Chief, Accounting or designee",Accounting Technician Menu,PRCFA ACCTG TECH,PRCFA SUPERVISOR PRCFA PURGE CODE SHEETS PRCFA TRANSMIT PRCFA VENDOR EDIT PRCHPM CS PURGE CODE SHEETS PRCHPM CS PURGE ALL PRCHPM CS TRANSMIT
+Accounting Technician,Accounting Technician Menu,PRCFA ACTTG TECH,PRCHPM CS PURGE CODE SHEETS PRCHPM CS PURGE ALL PRCHPM CS TRANSMIT
+,Setup AR selected vendors,PRCO AR VENDOR EDIT,PRCFA VENDOR EDIT
+Item File Managers,Item File Edit,PRCPPC ITEM EDIT,PRCHITEM MASTER
+Voucher Auditor,Payment /Invoice Tracking Menu,PRCFD PAYMENTS MENU,PRCFA VENDOR EDIT
+Inventory Manager or another person in A&MM responsible for Warehouse Inventory,Warehouse Inventory,PRCPW MAIN MENU,PRCP MGRKEY (Manager Only) PRCPW ADJAPPR
+Primary (person in Primary Inventory Point responsible for maintaining Inventory),Primary—General Inventory/Distribution Menu,PRCP MAIN MENU,PRCP MGRKEY (Manager Only)
+Secondary (person on the ward/ clinic responsible for maintaining Inventory),Secondary—General Inventory/Distribution Menu,PRCP2 MAIN MENU,PRCP2 MGRKEY (Manager Only) PRCPSSQOH (selected Managers only)
+Service Personnel responsible for performing Inventory,Barcode User,PRCT BARCODE USER,
+,Labels,PRCT LABELS,
+OIT Service Personnel,Barcode Programmer,PRCT PROGRAMMER,PRCT MGR
+Purchase Card User,Purchase Card Menu,PRCH PURCHASE CARD MENU,
+Purchase Card Approving Official,Purchase Card Menu,PRCH PURCHASE CARD MENU,
+,Approving Official Menu,PRCH APPROVE,PRCH AR
+Station Purchase Card Coordinator,Purchase Card Coordinator’s Menu,PRCH CARD COORDINATOR MENU,

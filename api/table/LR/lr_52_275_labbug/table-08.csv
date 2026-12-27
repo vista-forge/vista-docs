@@ -1,0 +1,13 @@
+STEP,ACTION,EXPECTED RESULT,OUTCOME,COMMENTS
+11,Enter “1” at the prompt Note: the input must reflect the 5th specimen received during setup.,Select UNIT:,,
+12,Enter “??” at the prompt,PMD003 A NEG mm/dd/yy PMD004 A NEG mm/dd/yy PMD005 A NEG mm/dd/yy PMD006 A NEG mm/dd/yy Note: mm/dd/yy represents the expiration date of the unit. Select UNIT:,,
+13,Enter “PMD004” at the prompt,"UNIT OK for DOE,JOHN 111-11-1111 ? YES//",,
+14,Enter <CR> at the prompt,Select UNIT:,,
+15,Enter <CR> at the prompt,Blood component for unit selection:,,
+16,Enter <CR> at the prompt,Select Patient Name:,,
+17,Enter <CR> at the prompt,CR Blood component requests CT Unit CAUTION tag labels US Select units for patients XM Enter crossmatch results Select Request/select/xmatch blood components Option:,,
+18,Enter XM [Enter crossmatch results],Enter crossmatch results Select Patient Name:,,
+19,Enter “DOE.JOHN” at the prompt,Select units (1-7) to enter XMATCH results: Note: in this example there were multiple specimen available for xmatch and a list was displayed. This will vary from site to site.,,
+20,Select unit “PMD004”,"Sorry, must have ABO/Rh results to enter XMATCH results Select Patient Name:",,
+21,Enter “^” at the prompt,Do you want to print caution tag labels ? YES//,,
+22,Enter “N” at the prompt,CR Blood component requests CT Unit CAUTION tag labels US Select units for patients XM Enter crossmatch results Select Request/select/xmatch blood components Option:,,

@@ -1,0 +1,10 @@
+Menu Option,Description
+Duplicate Selected Image,Creates a copy of the selected image inside the Full Resolution Viewer. The duplicate image is treated as a unique and separate image.
+Copy Image to Clipboard,Copies the selected image to the Clipboard. See Printing and Copying Images for details.
+Print Image,Prints the selected image. See Printing and Copying Images for details.
+Print Options,Opens the Image Print Options window.
+Image Report,Opens the Image Report for the selected image.
+Image Delete,Delete the selected image. See Appendix C for deleting images.
+Close Selected Image,Closes the selected image. If a duplicate was made of the image the duplicate will remain open.
+Close All Images,Closes all of the images in the Full Resolution Viewer.
+Image Information,If an image is selected the option opens the Image Information window.

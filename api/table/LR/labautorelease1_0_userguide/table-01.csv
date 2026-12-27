@@ -1,0 +1,19 @@
+col_1,Term and/or Definition
+ACK,Acknowledgement
+Auto Release,Results automatically released from VistA upon receipt from GIM
+Auto Verify,"Results verified and released from the GIM that satisfy the set rules and algorithms defined for said test, and sent to VistA"
+DI,Data Innovations – Corporation that develops the Instrument Interface Manager used with VistA Laboratory Universal Interface
+DUZ,Unique Identifier of a VistA User
+ERR,Error Segment in an Health Level 7 (HL7) Interface Transmission
+GIM,Generic Interface Manager
+HL7,Health Level 7 Interface Standard
+IM,"Instrument Manager, product that manages the interface of orders and results between VistA and Laboratory Analyzers"
+LIM,Laboratory Information Manager
+MSA,Message Acknowledgment
+Msg,Message
+MSH,Message Header
+OI&T,Office of Information and Technology
+UID,Unique Identifier
+UI,Universal Interface
+VA,Department of Veterans Affairs
+VistA,Veterans Health Information Systems and Technology Architecture

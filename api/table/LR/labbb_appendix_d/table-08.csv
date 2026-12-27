@@ -1,0 +1,5 @@
+Func- tional Area,Menu Option Name,Menu Option Abbrev,Type of Control,Control Function Brief Description (see User Manual for details),Warn- ing Mess?,Over- ride Capab?,Valid- ation
+Donor,[LRBLDRR],D-DU-LR,Process control,Assigns the division of the user who is labeling/releasing the unit into inventory to the unit when it is moved from File 65.5. to 65,No,NA,
+Donor,[LRBLDRR],D-DU-LR,Process control,Restricts access to changes in status from 'quarantine',Yes,Limited,
+Donor,[LRBLDRR],D-DU-LR,Process control,Flags auto units released to inventory with positive/ incomplete testing,No,NA,
+Donor,[LRBLDRR],D-DU-LR,Process control,Flags homologous units released to inventory with incomplete testing,No,NA,

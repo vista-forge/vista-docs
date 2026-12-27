@@ -1,0 +1,10 @@
+**Menu Option**,**Description**
+Image Report,Opens the Image Report for the selected image.
+Image Delete,Deletes an image only if you hold the proper security keys. See *Appendix C: Deleting Images*
+Image Information,Opens the *Image Information Window*
+Image Information Advanced,Opens the *Image Information/Properties Window*
+Font Size,Selectable font sizes from 6pt to 12pt.
+Toolbar,Displays or hides the toolbar in the Abstracts window.
+Show Hints,Activates or deactivates the Hints.
+Go to Main Window,Displays the *VistA Imaging Display Main Window*.
+Help,Displays online help.

@@ -1,0 +1,16 @@
+Variable,Description
+**DILOCKTM**,"VA FileMan's LOCK time out value. This variable is defined and set to **5 seconds** when **^XUP** is executed, and it is part of the standard VistA Symbol table. All incremental LOCKS *must* have a timeout; the timeout *must not* be less than the value of **DILOCKTM**. The developer is *not* responsible for defining nor killing **DILOCKTM**."
+**DT**,Current date in VA FileMan internal format.
+**DTIME**,Integer value of the number of seconds the user must respond to a timed read. The developer is *not* responsible for defining nor killing **DTIME**.
+**DUZ**,Internal entry number (IEN) from the NEW PERSON (#200) file.
+**DUZ(0)**,User’s FILE MANAGER ACCESS CODE string.
+**DUZ(2)**,User’s institutional affiliation. It is the internal entry number from the Institution file.
+**DUZ(“AG”)**,User’s agency code.
+**IO**,Hardware name (**\$I**) of the last selected input/output device.
+**IOF**,Contains the code to issue a form feed for the last selected input/output device.
+**IOM**,"Column position of the right margin, for the last selected input/output device."
+**ION**,Name of the last selected input/output device from the DEVICE (#3.5) file (**.01** field value).
+**IOSL**,Variable indicating the number of lines on the last selected input/output device (such as screen or page length).
+**IOST**,The last selected input/output device’s subtype from the TERMINAL TYPE (#3.2) file (**.01** field value).
+**IOT**,"Type of the last selected input/output device, such as **TRM** for terminal."
+**U**,"This variable is always defined. It is set to the “**^**” character, which is used as the field separator for data stored in VA FileMan files."

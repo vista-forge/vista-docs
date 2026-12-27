@@ -1,0 +1,16 @@
+eIV Parameters (Non-editable),Definition
+Freshness Days,How frequently should insurance information be re-verified in days? 7–180 Days This value is controlled by FSC via an HL7 message.
+Medicare Freshness Days,How frequently should Medicare insurance information be re-verified in days? 181-545 Days This value is controlled by FSC via an HL7 message.
+Timeout Days,Number of days that will define a communication timeout. 1–7 Days This value is controlled by FSC via an HL7 message.
+Retry Flag,Should an eIV Inquiry retransmit if no response is received? YES / NO This value is controlled by FSC via an HL7 message.
+Timeout Mailman Msg,Send a mail message for each communication timeout? YES / NO
+Number of Retries,Number of times to retry an eIV transmission. 0–5 Days
+Default STC,Default Service Type Code to be used on the eIV 270 transmissions.
+Mail Group,To which mail group should the eIV Statistical Report and other eIV messages be sent?
+Master Switch Realtime,”YES” allows real time 270 transactions to be created and transmitted to the Eligibility Communicator (EC). YES / NO This value is controlled by FSC via an HL7 message.
+Master Switch Nightly,"YES / NO. ”YES” allows the following to occur when the eInsurance Night Process is run: eIV extracts run and create 270 transactions, an eIV registration message is sent to the EC, eIV sends 270 transactions upon successful exchange of eIV registration message, the morning statistical report is scheduled to run at a given time (Daily Mailman Msg), the morning eIV registration message with statistics is scheduled to be created and sent to EC at a given time (Daily Mailman Msg). “NO” prevents all of the tasks listed above from occurring. This value is controlled by FSC via an HL7 message."
+CMS MBI Payer,The National Payer used for MBI transactions. This field stores a pointer to the Payer File (#365.12). This value is controlled by FSC via an HL7 message.
+HL7 Max #,Allows the restriction of the daily number of HL7 messages created and sent during the HL7 process for eIV during the eInsurance Night Process. 1–99999 Messages This value is controlled by FSC via an HL7 message.
+EICD Payer (Electronic Insurance Coverage Discovery),The National Payer used for EICD transactions. This field stores a pointer to the Payer File. This value is controlled by FSC via an HL7 message.
+Send MailMan Message if Communication Problem,Defines whether a MailMan message will be sent if a communication problem/failure occurs. YES / NO
+"Receive MailMan Message, Daily Statistical","Defines whether the eIV Statistical Report will be sent in a MailMan message each day and the statistical data to FSC at the time specified. YES / NO It also defines the time this message would be sent (set to be sent at 7:00 a.m., local time, each day) “at 0700”. If the system is set to send an eIV Statistical Report it will be sent to the Messages Mail Group (listed above as ‘Mail Group’)."

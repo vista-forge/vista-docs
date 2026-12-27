@@ -1,0 +1,18 @@
+SUBSCRIPT,DESCRIPTION,REQ/OPT,DATA FORMAT
+"“SKIN TEST”,i,”TEST”)",Skin Test code,R,Pointer to Skin Test file (9999999.28)
+"“SKIN TEST”,i,”READING”)",Numeric measurement of the surface area tested (in millimeters),O,Whole number between 0 and 40 inclusive
+"“SKIN TEST”,i,”RESULT”)",Results of the Skin Test,O,P ::=Positive D ::=Doubtful N ::=Negative O ::=No Take
+"“SKIN TEST”,i,”D/T READ”)",Date/Time Skin Test was read,O,FileManager Internal Format for date/time
+"“SKIN TEST”,i,”PLACEMENT”)",Placement entry that this reading entry should be linked to. (It should only be passed in when recording a reading.),O,Pointer to V Skin Test file (9000010.12)
+"“SKIN TEST”,i,”ENC PROVIDER”)",Provider who performed the Skin Test,O,Pointer to New Person file (200)
+"“SKIN TEST”,i,”EVENT D/T”)",Date/Time Skin Test was done,O,FileManager Internal Format for date/time
+"“SKIN TEST”,i,”COMMENT”)",Comment,O,Free Text (1-245 characters)
+"""SKIN TEST"",i,""READER"")",The person who read the skin test,O,Pointer to New Person file (200)
+"""SKIN TEST"",i,""ORD PROVIDER"")",The provider who ordered this skin test,O,Pointer to New Person file (200)
+"""SKIN TEST"",i,""D/T PLACEMENT RECORDED"")",The date and time of documentation of the placement of the skin test.,O,FileMan Internal Format for date/time
+"""SKIN TEST"",i,""ANATOMIC LOC"")",The anatomic location of skin test placement,O,Pointer to Imm Administration Site (Body) file (920.3)
+"""SKIN TEST"",i,""D/T READING RECORDED"")",The date and time of documentation of the reading of the skin test.,O,FileMan Internal Format for date/time
+"""SKIN TEST"",i,""READING COMMENT"")",Comment related to the reading of the patient's skin test,O,Free Text field (1-245 characters)
+"“SKIN TEST”,i,”PKG”)",Package,O,"A pointer to the Package file #(9.4), or the name of the package, or the Prefix. This only needs to be included if it is different than the Package stored with the Visit. Note that this field is uneditable, once it has been set, it cannot be changed"
+"“SKIN TEST”,i,”SOURCE”)",Source,O,"A pointer to the PCE Data Source file (#839.7) or a string of text (3-64 characters) identifying the source of the data. The text is the SOURCE NAME field (.01) of the PCE Data Source file (#839.7). If the SOURCE currently does not exist in the file, it will be added. This only needs to be included if it is different than the Data Source stored with the Visit. Note that this field is uneditable, once it has been set it, cannot be changed"
+"“SKIN TEST”,i,”DELETE”)",This is a flag that denotes deletion of the Skin Test entry,O,[ 1 | null ]

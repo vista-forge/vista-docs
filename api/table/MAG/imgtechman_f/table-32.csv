@@ -1,0 +1,21 @@
+Message,Explanation,Action
+No ABS file VC Share OFF- Line,Image share is offline at location of abstract file,Set share back online and re-run Verifier
+No ABS JB Files,No abstract file found on Tier 2,"Check shares for existence of ABS file. If not found, restore ABS file from backup tapes"
+No Acquisition Site in Image file,The ACQUISITION SITE field #100 in the IMAGE file (#2005) is missing. This is a required field.,Contact IRM Update the field with the proper site ID.
+No FULL JB Files,FULL file not found on the Tier 2,"Check shares for existence of Full file. If not found, restore Full file from backup tapes"
+No FULL VC Files,FULL file not found on the Tier 1 share,None
+No jukebox BIG Files,BIG file not found on the Tier 2,"Check shares for existence of BIG file. If not found, restore BIG file from backup tapes."
+No jukebox FULL Files,FULL file not found on the Tier 2,"Check shares for existence of Full file. If not found, restore Full file from backup tapes."
+No Network References,No IMAGE file (#2005) record exists for this image,Re-import image thru the Capture client
+No Network References: Archived Image,"Image has been archived, resides in the IMAGE AUDIT file (#2005.1)",None
+No VC BIG Files,Could not find the BIG file on the Tier 1 share,None
+Not Certed,Could not find/create file type on Tier 2,"Check shares for existence of BIG file. If not found, restore BIG file from backup tapes."
+Problem rename log file:,Permission problem with log file,Set WRITE permissions set on share/folder/file for Windows login account.
+Text file Patient ID not in VistA,Could not locate patient ID in VistA,Contact IRM
+TXT to BIG VC,Copy TXT file to same share as BIG file,None
+TXT to FULL VC,Copy TXT file to same share as FULL file,None
+"""Check Text"" Option Messages",,
+Text File Corruption Error Type 1:,Text file is binary or unreadable,Restore file from Tier 2/backup tapes
+Cannot determine Text file type:,Foreign text file was not likely generated on the image gateway,Restore file from Tier 2/backup tapes
+Text File Corruption Error Type 2:,Text file is ASCII but has unprintable characters or truncated,Restore file from Tier 2/backup tapes
+Text/Image DFN Mismatch:,Patient ID in text file does not match that in VistA,Future utility patch

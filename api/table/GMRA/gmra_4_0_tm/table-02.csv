@@ -1,0 +1,33 @@
+Name,Description
+GMRA ASSESS DET ALL EIE New,These protocols are used by the GMRA ASSESSMENT UTILITY
+GMRA ASSESS DET ASSESSMENT New,
+GMRA ASSESS DET MENU New,
+GMRA ASSESS DET REVIEW New,
+GMRA ASSESS MENU New,
+GMRA ASSESS SELECT PATIENT New,
+"<span id=""GMRA_453_Protocols_assess_change"" class=""anchor""></span>GMRA ASSESSMENT CHANGE",This protocol will be invoked whenever a patient’s assessment value changes.
+"<span id=""GMRA_Edit_Verified_Data"" class=""anchor""></span>GMRA EDIT VERIFIED DATA","This protocol is activated whenever a user edits a verified allergy, including adding or editing observations."
+GMRA ENTERED IN ERROR,This protocol will be invoked whenever a reaction is Entered in Error.
+GMRA FIX DETAIL MENU,
+GMRA FIX ADD/EDIT ALLERGY FILE,Add/Edit Allergy File
+GMRA FIX ADD/EDIT ALLERGY FILE IN DETAIL,Add/Edit Allergy File
+GMRA FIX DETAIL IN DETAIL,Allergy Detailed Display
+GMRA FIX DETAIL LIST,Detailed Display
+GMRA FIX ENTERED IN ERROR,Mark entered in error
+GMRA FIX ENTERED IN ERROR IN DETAIL,Mark entered in error
+GMRA FIX FREE TEXT LIST,Free text entries
+GMRA FIX PATIENT A/AR EDIT IN DETAIL,Add/Edit Patient Reaction
+GMRA FIX UPDATE REACTANT,Update to new reactant
+GMRA FIX UPDATE REACTANT IN DETAIL,Update to new reactant
+GMRA MEDWATCH DATA COMPLETE,This protocol will be activated whenever a reaction has a MEDWatch form entered.
+GMRA RECEIVE,This protocol is invoked when a Health Level Seven (HL7) message is received from the OE/RR package.
+GMRA SIGN-OFF ON DATA,This protocol will be activated whenever a reaction is Signed (completed).
+GMRA VDEF ORU R01 ADV ASSESS HR,
+GMRA VDEF ORU R01 ADV ASSESS VS,
+GMRA VDEF ORU R01 ADV REACT HR,
+GMRA VDEF ORU R01 ADV REACT VS,
+GMRA VDEF ORU R01 ALLERGY HR,
+GMRA VDEF ORU R01 ALLERGY VS,
+GMRA VERIFY DATA,This protocol will be activated whenever a reaction is Verified.
+GMRADGPM MARK CHART,This protocol will hang off of the DGPM MOVEMENT EVENTS protocol and for a new admission will send a bulletin to mark that patient’s chart for all active allergies.
+GMRAOR ALLERGY ENTER/EDIT,This protocol will allow the user to enter/edit patient allergy/adverse reaction data.

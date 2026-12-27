@@ -1,0 +1,12 @@
+col_1,col_2,col_3
+**File IEN**,**Action**,**Comments**
+18,AMENDMENT,Involves the Privacy Act Amendment of a document by authorized individuals *after* electronic Signature. (Note that the old unamended document is kept in a retracted status.)
+25,ATTACH ID ENTRY,Rule applies to interdisciplinary PARENT notes and permits notes of this title to have child notes attached.
+24,ATTACH TO ID NOTE,Rule applies to individual ID CHILD entries and permits notes of this title to be attached (to a parent note).
+22,CHANGE TITLE,The title may be changed during the life of the document. This most often happens when the medical center is reorganizing their title structure.
+16,COPY RECORD,Allows an authorized user to copy a document from one patient or encounter to another.
+5,COSIGNATURE,This action occurs when a second-line signature is obtained for a document.
+15,DELETE RECORD,"The document is deleted. This only applies to unsigned documents. If the document has been signed, it is retracted and remains in the file as part of the audit trail."
+9,EDIT RECORD,Users authorized to perform this action may edit the text of the document. The text of completed documents may not be edited. Edit attempts result in scrambled electronic signature blocks.
+27,EDIT COSIGNER,Permits editing the Expected Cosigner of UNCOSIGNED and UNSIGNED documents using a new TIU VISTA List Manager action which does not include access to the text body.
+2,ENTRY,Used to permit the creation of new documents in the TIU Document File (#8925).

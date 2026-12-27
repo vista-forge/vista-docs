@@ -1,0 +1,44 @@
+Menu Text,Option Name
+IFCAP Application Coordinator Menu …,PRCHUSER COORDINATOR
+Site Parameters,PRCH SITE EDIT
+EDI Vendor Edit,PRCO EDI VENDOR
+Establish Common Number Series,PRCH COMNUM EDIT
+Add/Edit Supply Personnel,PRCH EMPLOYEE EDIT
+Barcode Manager Menu …,PRCT MGR
+Barcode User Menu …,PRCT BARCODE USER
+Download Barcode Program,PRCT DOWNLOAD BARCODE PROGRAM
+Upload Barcode Data,PRCT UPLOAD BARCODE DATA
+Data Manager Menu …,PRCT DATA MANAGER
+Enter/Edit/View,PRCT ENTER/EDIT/VIEW
+Schedule Data To Process,PRCT SCHEDULE DATA TO PROCESS
+Status Of Data,PRCT STATUS OF DATA
+Labels Menu …,PRCT LABELS
+Inquire Label,PRCT INQUIRE LABEL
+Print Labels,PRCT PRINT LABELS
+Programmer (Barcode) Menu …,PRCT PROGRAMMER (BARCODE)
+Comment Alignment,PRCT COMMENT ALIGNMENT
+Design Label,PRCT DESIGN LABEL
+Parameter Enter/Edit,PRCT PARAMETER ENTER/EDIT
+Program Enter/Edit,PRCT PROGRAM ENTER/EDIT
+Speciality Commands Enter/Edit,PRCT SPECIALITY COMMANDS
+Clear FMS Exception File Entries,PRCS EXCEPTION CLEAR
+FMS Exception Transaction Report,PRCS EXCEPTION REPORT
+PAT Status Report,PRCFA STATUS OF PAT REPORT
+Repost FMS Exceptions,PRCS REPOST
+Substation Enter/Edit,PRCD SUBSTATION ENTER/EDIT
+Reinstate IFCAP Terminated User,PRCS REINSTATE
+Clinical Logistics Office Menu …,PRCPLO CLO MENU
+CLO GIP Reports (CLRS),PRCPLO CLO GIP OPTION
+CLO Procurement Reports (CLRS),PRCHLO CLO PROCUREMENT
+CLO System Parameters (CLRS)2,PRCPLO CLO SYSTEM PARAM1
+[Parameter “Stock on Hand Report Range”],PRCPLO REPORT RANGE
+[Parameter “Stock on Hand Report Greater Than Range”],PRCPLO GREATER THAN RANGE
+[Parameter “Stock Status Report Inactivity Range”],PRCPLO INACTIVITY RANGE
+[Parameter “CLRS Extract Directory”],PRCPLO EXTRACT DIRECTORY
+Compliance Reports (1358),PRC 1358 COMPLIANCE REPORTS
+Separatio of Duties Violation Report (1358),PRC 1358 SEPARATION VIOL
+Let Staff Replace Inventory Quantities*,PRCP LET STAFF REPLACE QOH
+On-Demand Users Enter/Edit,PRCP ON-DEMAND USERS
+Posted Dietetic Cost Report,PRCP POSTED DIETETIC REPORT
+Quarterly Review of Vouchers,PRC REVIEW OF VOUCHERS
+Unposted Dietetic Cost Report,PRCH UNPOSTED DIETETIC REPORT

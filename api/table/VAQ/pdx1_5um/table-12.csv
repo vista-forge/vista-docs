@@ -1,0 +1,10 @@
+Term,Definition
+Data Segment,"Comprised of Health Summary, Means Test, Copay, and specially created PDX components."
+Domain,A facility’s electronic mail address.
+Mnemonic,A device or code intended to assist memory.
+Outgoing Group,"A group of remote facilities. Creating outgoing groups allows for expeditious sending of PDX requests as they may be sent to all the facilities contained in the group with one entry, the outgoing group name."
+PDX,Patient Data Exchange
+Release Group,"A group of sites defined in the VAQ - RELEASE GROUP file through FileMan. Requests for sites you enter in your release group will be processed automatically upon receipt. Conversely, your requests will be processed automatically by sites who have your site defined in their release group."
+Remote Site,"The facility with which your site is exchanging data. If you are requesting a PDX, the site you are requesting the data from would be the remote site. If you receive a request for a PDX, the site requesting the data would be the remote site."
+Segment Group,A group of selected data segments.
+Transaction,A number automatically assigned to a PDX request when the number message is originated and/or received.

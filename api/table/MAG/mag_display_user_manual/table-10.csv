@@ -1,0 +1,11 @@
+**Menu Option**,**Description**
+Open Image,"Opens the selected image in the appropriate viewer, Full Resolution, Radiology, or Group Abstracts."
+Image Report,Opens the *Image Report* for the selected image.
+Image Delete,\[security key required\] See *Appendix C: Deleting Images*.
+Image Index Edit,\[security key required\] See *Appendix B: Clinical Display Security Keys.*
+Image Information,Displays the image information for the image.
+Image Information Advanced,\[security key required\] Displays more detailed image information exclusively for system managers. See *Image Information.*
+Cache Images,"Caches images and marks the row in the image list with a <img src=""25ccfeaaa19e3c99210aa944612441ca98ff30c5294cd600fb9b8fc71835bd98.png"" style=""width:0.38542in;height:0.16667in"" alt=""cache image icon"" /> ."
+Select Columns,Displays the Column Selector window.
+Fit Columns to Text,Resize the column so that all text is visible.
+Fit Columns to Window,Resizes the columns so that they fit to the window size.

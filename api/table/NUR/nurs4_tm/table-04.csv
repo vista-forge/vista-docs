@@ -1,0 +1,16 @@
+.01,STUDENT NAME,0;1,Direct,Global,R/W
+1,PROGRAM/CLASS TITLE,0;2,Direct,Global,R/W
+2.1,PRSE PROGRAM/CLASS L,0;16,Direct,Global,R/W
+2.4,PROGRAM/CLASS SUPPLI,6;2,Direct,Global,Read
+4,PROGRAM/CLASS CATEGO,0;5,Direct,Global,Read
+5,TYPE OF EDUCATION,0;21,Direct,Global,R/W
+9,CONTACT HOURS,0;10,Direct,Global,R/W
+9.1,C.E.U.s,0;6,Direct,Global,Read
+12,SERVICE/SECTION,0;13,Direct,Global,R/W
+13,ENDING DATE,0;14,Direct,Global,R/W
+13.5,PROGRAM/CLASS LOCATI,0;15,Direct,Global,R/W
+14,LOCAL NON-LOCAL,6;1,Direct,Global,R/W
+16,HOURS A/A REQUESTED,0;17,Direct,Global,R/W
+17,HOURS A/A GRANTED,0;18,Direct,Global,R/W
+20,ROUTINE/NON-ROUTINE,0;4,Direct,Global,Read
+77,C.E.U. COMMENTS,5;0,Direct,Global,R/W

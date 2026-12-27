@@ -1,0 +1,14 @@
+Status Code,Description
+PTT01,Patient not eligible
+PTT02,Cannot resolve patient
+PVD01,Provider not eligible
+PVD02,Cannot resolve provider
+DRU01,Not eligible for refills
+DRU02,Non-formulary drug
+DRU03,Duplicate prescription found for this patient
+DRU04,Invalid quantity
+DRU05,Duplicate therapeutic class
+DRU06,Controlled substances are disallowed
+ERR01,"Multiple errors, please contact the pharmacy"
+ERR02,Incorrect pharmacy
+ERR03,"Issues with prescription, please contact the pharmacy"

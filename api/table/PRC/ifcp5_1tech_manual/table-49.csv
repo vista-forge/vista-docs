@@ -1,0 +1,62 @@
+NAME,Menu Text,Type
+,Entry Action / Exit Action / Lock / Routine,
+DESCR:,Description,
+PRCB MASTER,Funds Distribution Program Menu,M
+ENTRY:,"D INIT^PRCFQ1,VRQ S^PRCFQ1",EXIT:
+DESCR:,This option is the Master Menu for all fund distribution options.,
+PRCB MONTHLY ACCRUAL,Accrual (Monthly),R
+ROUTINE:,EN^PRCB1F,
+DESCR:,"This option will collect IFCAP purchase card orders accrual data. This option must be scheduled to run at 1:00AM of the first day of each month. Use the TaskMan Management menu to select “Schedule/Unschedule Options” option to enter the following prompts with values: QUEUED TO RUN AT WHAT TIME: DEC 1,2005@01:00 RESCHEDULING FREQUENCY: 1M(1@01:00) TASK PARAMETERS: 999",
+PRCB MULTIPLE CREATE/POST,Create/Post Multiple Transaction,R
+ROUTINE:,PRCBMT,
+DESCR:,This option will allow you to enter/edit/review multiple transactions and post them in the Fund Distribution file for release. For transaction with a TDA # the single transaction option should be used. Transaction can be entered now and posted later.,
+PRCB MULTIPLE MENU,Multiple Transaction Menu,M
+ENTRY:,,EXIT:
+DESCR:,Top level menu for creating multiple transaction and transferring funds within in control points.,
+PRCB MULTIPLE POST/EDIT,Post/Edit Temporary Transaction,R
+ROUTINE:,POST^PRCBMT,
+DESCR:,This option will allow you to edit an existing temporary transaction and posting into the Fund Distribution File ready for release.,
+PRCB PRINT OPTIONS,Print Menu,M
+ENTRY:,D INIT^PRCFQ1,EXIT:
+DESCR:,"Under this option the user may request a variety of reports including RD 285 reports, FTEE Summaries, Analysis Account summaries, Control Point reports and Disbursing Authority reports.",
+PRCB PRINT RANGE OF TRANS,Range of Transactions,R
+ROUTINE:,EN1^PRCBP,
+DESCR:,"Use this option to generate a listing of a range of funds distribution transactions that you select. This report prints the transaction number, Control Point number, TDA number, transaction date, and a breakdown of funding by quarter.",
+PRCB PRINT SELECTED FCP,Selected Control Points,R
+ROUTINE:,EN2^PRCBP,
+DESCR:,"This report shows quarterly obligations by transaction number for a set of Control Points, randomly selected by the originator.",
+PRCB PRINT TDA,Transfer of Disbursing Authority,R
+ROUTINE:,EN3^PRCBP,
+DESCR:,"This option prints a listing of all, or a selected range of Transfers of Disbursing Authority for a facility.",
+PRCB RECALCULATE ALL FCP,Recalculate All Fund Control Point Balances,R
+ROUTINE:,PRCBRCP,
+DESCR:,"Use this option to recalculate all Fund Control Balances for the Control Point Activity user. This option is included in your menu to update balances for all automated Fund Control Points. This recalculation is necessary when the computer ""crashes"" (loses power). The transactions being processed when a ""crash"" occurs do not update the Control Point records. Therefore, you may need to use this option to recalculate the Fund Control Point balances in Fiscal.",
+PRCB RELEASE TRANSACTIONS,Release Transaction,R
+ROUTINE:,PRCBR,
+DESCR:,This function releases transactions to the Fund Control Point Activity System.,
+PRCB ROLLOVER FCP BALANCE,Quarterly Rollover Fund Control Point Balance,R
+ROUTINE:,EN^PRCB1B,
+DESCR:,"This report allows you to determine the amount of rollover funds for the quarter, the Control Points from which the rollover came, and the Control Points that received the rollover funds.",
+PRCB RPT CPF ACC ELEMENTS,FCP Accounting Elements,P
+DESCR:,"This option will list all Fund Control Points and their FMS accounting elements (station, fund, administrative office, program, FCP/PRJ (project), object class, job).",
+"PRCB RPT ENTERED, NOT APP REQS","Entered, Not Approved Requests",R
+ROUTINE:,EN^PRCB2B,
+DESCR:,"This option is used to print all entered, not approved requests.",
+PRCB RPT FISCAL PENDING ACTION,Fiscal Pending Action,R
+ROUTINE:,EN^PRCB2A,
+DESCR:,"This option will print all 1358, Amendment and PO transactions with a status of Pending Fiscal Action.",
+PRCB SINGLE TRANSFER,Transfer From/To Control Point,R
+ROUTINE:,GETTRAN^PRCBSTF,
+DESCR:,This option will allow transferring of funds from control point to control point. The Fund Distribution file will then be updated and transaction made ready for release. You can transfer funds among Control Points if the Control Points receive their money from the same fund and the funds are for the same quarter.,
+PRCB TRANS MENU,Transaction Menu,M
+ENTRY:,D INIT^PRCFQ1,EXIT:
+DESCR:,This is the transaction menu for Funds Distribution (Budget Analyst).,
+PRCB UTILITIES,Budget Utilities Menu,M
+ENTRY:,D INIT^PRCFQ1,EXIT:
+DESCR:,Contains supporting options for the Budget Module.,
+PRCB YEAR TO DATE ACCRUAL,Year To Date Accrual,R
+ROUTINE:,EN^PRCB1G,
+DESCR:,"This report should be run after Carry Forward has been completed, and on the last business day for the month.",
+PRCB YTD ACCRUAL EXTRACT,Year to Date Accrual Extract,R
+ROUTINE:,EN^PRCB1GE,
+DESCR:,"This option produces an export of accrual data in comma separated, variable field length records and mails the data to an AITC queue for processing. The data compilation logic is consistent with the Year to Date Accrual [PRCB YEAR TO DATE ACCRUAL] report.",

@@ -1,0 +1,11 @@
+\#,Description,col_3,Type
+1,Conversion of GUI from Delphi 2006 to Embarcardero XE5.,E,
+2,Enhanced reporting functionality: A new Selection Panel on each report to allow the user to limit the report to Veterans based on the two categories of No SVR and SVR. This selection panel will not be included on the SVR report.,E,
+3,Enhanced reporting functionality: Updated the existing Potential Direct Acting Antiviral (DAA) Candidate report by adding an optional filter based on Fibrosis-4 (FIB-4) score and Liver Score Date Range filter(which are an options in the Liver Score by Range report) .,E,
+4,Enhanced reporting functionality: Updated the existing save as functionality so that when a user saves a report as a csv file that the information for all Veterans appears in one worksheet,E,
+5,Create New Diagnosis group for Liver Transplantation and add it to the Common Templates. The new group will be defined using ICD-9 and ICD-10 codes.,E,
+6,"Create two new Local Registries, Total Knee Replacement and Total Hip Replacement. The new local registries will be defined using ICD-9, ICD-10, and CPT Codes.",E,
+7,Update M version check,E,
+8,The version of the CCR software is updated to 1.5.26,E,
+9,Modified Custom Controls within the CCR GUI to ensure Section 508 Certification.,E,
+10,A situation reported in Remedy ticket INC000001240065 that involved the registry initialization job starting to run within a time period when it was supposed to be suspended has been fixed.,F,

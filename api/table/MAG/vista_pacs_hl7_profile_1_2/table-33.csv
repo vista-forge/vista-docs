@@ -1,0 +1,30 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,4,SI,X,[0..0],,00131,Set ID - PV1
+2,1,IS,R,[1..1],0004,00132,Patient Class
+3,80,PL,C,[0..1],,00133,Assigned Patient Location
+4,2,IS,X,[0..0],0007,00134,Admission Type
+5,250,CX,X,[0..0],,00135,Preadmit Number
+6,80,PL,X,[0..0],,00136,Prior Patient Location
+7,250,XCN,CE,[0..1],0010,00137,Attending Doctor
+8,250,XCN,RE,[0..1],0010,00138,Referring Doctor
+9,250,XCN,X,[0..0],0010,00139,Consulting Doctor
+10,30,IS,C,[0..1],0069,00140,Hospital Service
+11,80,PL,X,[0..0],,00141,Temporary Location
+12,2,IS,X,[0..0],0087,00142,Preadmit Test Indicator
+13,2,IS,X,[0..0],0092,00143,Re-admission Indicator
+14,6,IS,X,[0..0],0023,00144,Admit Source
+15,2,IS,RE,[0..2],0009,00145,Ambulatory Status
+16,2,IS,RE,[0..1],0099,00146,VIP Indicator
+17,250,XCN,X,[0..0],0010,00147,Admitting Doctor
+18,2,IS,X,[0..0],0018,00148,Patient Type
+19,250,CX,RE,[0..1],,00149,Visit Number
+20,50,FC,X,[0..0],0064,00150,Financial Class
+21,2,IS,X,[0..0],0032,00151,Charge Price Indicator
+22,2,IS,X,[0..0],0045,00152,Courtesy Code
+23,2,IS,X,[0..0],0046,00153,Credit Rating
+24,2,IS,X,[0..0],0044,00154,Contract Code
+25,8,DT,X,[0..0],,00155,Contract Effective Date
+26,12,NM,X,[0..0],,00156,Contract Amount
+27,3,NM,X,[0..0],,00157,Contract Period
+28,2,IS,X,[0..0],0073,00158,Interest Code
+29,1,IS,X,[0..0],0110,00159,Transfer to Bad Debt Code

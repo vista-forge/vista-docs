@@ -1,0 +1,3 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+Set Id = 8,1,4,ST,R,N,,,
+Additional Street Address,2,200,FT,R,N,,,

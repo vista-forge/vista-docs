@@ -1,0 +1,11 @@
+Log Message,Explanation,Action
+missing file extension,The current file has no extension,"Examine the file. If the proper extension can be determined, add the extension; If not, copy the file to another location for later reference and delete it from the share."
+"no IEN ""F"" x-ref for the filename","The current file record in VistA is missing a critical field - ‘FileRef’ cross-reference, or it can be just an orphan file miss- placed.",Log a Remedy ticket.
+no RAID or JB pointer,The current file has no references in VistA.,"If the file exists on the jukebox, run the Verifier over this IEN to set the jukebox pointer. Log a Remedy ticket."
+orphan file cannot be deleted because no archive copy exists for filename,There are no jukebox files or no jukebox pointer.,Run the Verifier to copy the files to the jukebox. .
+Orphan TXT file found and removed filename,A TXT file was found which matched another file of the same name/size. It was deleted,Take no action on this log message
+Orphan TXT file found filename,A TXT file was found which matched another file of the same name/size. File was not deleted (Generate Report only),Take no action on this log message
+Out of memory,The most likely problem is that either the system ran out of memory and prevented the task from continuing or the system disk drive ran out of space.,"You may use Windows Task Manager to check the process Image named “MagUtility.exe"" for Memory Usage. Verify that there is enough system memory/disk space for the operation before logging a VA Remedy support call."
+pointer needs to be updated,Found file with no VistA RAID pointer set or set to another empty RAID location. VistA pointer is not changed.,Take no action on this log message
+"pointer needs to be updated. IMAGE 2005 IEN referenced file does not exist, but found filename",The file referenced by Vista for this IEN does not exist. Change the pointer in Vista to this new location,Take no action on this log message
+reset 2005 file pointer,File found with no VistA pointer set. It updated VistA record pointer.,Take no action on this log message.

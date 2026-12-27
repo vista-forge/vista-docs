@@ -1,0 +1,10 @@
+Field Name,Field Number,Format,Description
+ID,"704.121,.01",FREE TEXT (38 char),"This value is the Global Unique IDentifier (GUID) for this entry. This value is maintained nationally and is the same throughout the enterprise. A sample ID could be ""{2E0C516D-3858-4A1F-A2F3- BF0AB9E3A7FC}""."
+TASK_ID,"704.121,.02",POINTER TO TERM FILE (#704.101),This identifies a task in the TERM File (#704.101).
+SCHEDULE_ID,"704.121,.03",POINTER TO CP_SCHEDULE FILE (#704.008),This identifies the schedule (#704.008) to use with the task (#.02).
+PATIENT_ID,"704.121,.04",POINTER TO PATIENT FILE (#2),This field identifies the patient (file #2) assigned to this task.
+START_DATE_TI ME,"704.121,.05",DATE,This is the date/time the execution of this task is permitted.
+STOP_DATE_TIM E,"704.121,.06",DATE,This is the date/time the execution of this task is no longer permitted.
+SCHEDULE_TYPE,"704.121,.07",SET '0' FOR Continuous; '1' FOR PRN; '2' FOR One-Time; '3' FOR Stat; '4' FOR Now;,This field indicates the type of schedule used for this task.
+PRN_TYPE,"704.121,.08",SET '0' FOR No PRN; '1' FOR PRN-And; '2' FOR PRN- AndNTE; '3' FOR PRN-Or;,This field indicates the Pro Re Nata (PRN) option for task.
+STATUS,"704.121,.09",SET '0' FOR Active; '1' FOR Expired; '2' FOR Discontinued; '3' FOR Held;,This field indicates the status of the task.

@@ -1,0 +1,18 @@
+Term,Description
+BLOCK,A unit of measure of the size of the disk used by both the operating system and M platforms. Caché BLOCKS are typically 8192 bytes (8k).
+CAPACITY PLANNING,The process of assessing a system’s capacity and evaluating its efficiency relative to workload in an attempt to optimize system performance.
+COLLECTION CYCLE,"Occurs when the SAGG background task begins obtaining data regarding the size and efficiency of the globals on the monitored volume sets. Additionally, software and file information is collected. Normally, a site should schedule the collection cycle for every 28 days."
+COMPLEXITY LEVEL,A ranking order for sites based on calculated workload needs. Four levels exist with 1 being the largest and 4 being the smallest type facility.
+DATA BLOCK,A component of the global tree-structure that is used by the M platform to contain the actual information.
+DATABASE,"A set of information, consisting of at least one file, which is specific for a given purpose. The VistA database is composed of a number of VA FileMan files."
+DISK MODEL RANK,A ranking order for sites based on calculated disk capacity needs.
+GLOBAL,Tree-structured system of nodes containing common data. M platforms store data on the disk in the form of global arrays. A global is composed of both pointer and data blocks.
+GLOBAL EFFICIENCY,"Determines the amount of space used within the entire block structure of a particular global. A higher efficiency indicates that the global is compacted, and therefore, using less disk space."
+GLOBAL SIZE,Determines the amount of pointer and data blocks used by a particular global.
+MAP,Composed of subunits called blocks. A map consists of 400 blocks.
+MODEL RANK,A ranking order for sites based on calculated VistA workload needs.
+POINTER BLOCK,A component of the global tree-structure that is used by the M platform to find the location of data blocks.
+SAGG,"Statistical Analysis of Global Growth. A fully automated support tool developed by the Capacity Planning (CP) team, which entails the monthly capture of global, database, software, and file size information from participating sites."
+SESSION NUMBER,Timestamp of when the collection cycle was run. The session number is defined from the +\$H system variable.
+TURN-AROUND MESSAGE,The mail message that is returned to the KMPS-SAGG mail group detailing the database and global growth over the previous reported session.
+ZEROTH NODE,The number of file entries is stored within the zeroth node of VistA software files. This information is used to determine software file growth statistics.

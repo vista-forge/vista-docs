@@ -1,0 +1,55 @@
+**Label Print Fields:**,**Requirement:**
+Age of Patient,Date of Birth entered in MAS
+Attending Physician at Order,Must be entered in MAS
+Attending Physician Current,Must be entered in MAS
+Case Number,Case must be registered
+Case Number Barcode,"Case must be registered, printer hardware must be capable of printing barcodes, printer device definition must be set up by IRM to support barcode printing"
+Current Date/Time,
+Current Patient Location,
+Date of Birth,Date of Birth entered in MAS
+Date of Exam,Case must be registered
+Date Report Entered,After report is entered
+Date Reported,After report is entered
+Diagnostic Code,After diagnostic codes are entered
+Exam Modifiers,Modifiers must be entered
+Free Text,
+Hospital Division (Institution),
+Imaging Location,Exam must be registered
+Last Time this Exam Performed,
+Last Visit for any Exam,
+Long Case Number,Case must be registered
+Long Case Number Barcode,
+Name of Patient,
+Page Number,
+☞Patient Address Line 1,First line of street address must be entered in MAS
+☞Patient Address Line 2,Second and third lines of address must be entered in MAS
+☞Patient Address Line 3,"City, State, and Zip must be entered in MAS"
+Primary Physician at Order,Must be entered in MAS
+Primary Physician Current,Must be entered in MAS
+Procedure,
+"Procedure Barcode, 30 chars","Printer hardware must be capable of printing barcodes, printer device definition must be set up by IRM to support barcode printing"
+"Procedure Barcode, 60 chars","Printer hardware must be capable of printing barcodes, printer device definition must be set up by IRM to support barcode printing"
+Report Status,Report must be entered
+Request Entered Date/Time,
+Requesting Area,
+Requesting Physician,
+Resident,Must be entered
+Resident Signature,Report must be entered and verified by resident
+☞Resident Signature Name,"Must be verified by resident, then looks for Signature Block Printed Name or defaults to name from the .01 field of File 200."
+Service,
+Sex of Patient,Must be entered in MAS
+SSN of Patient,Must be entered in MAS
+SSN of Patient Barcode,"Printer hardware must be capable of printing barcodes, printer device definition must be set up by IRM to support barcode printing"
+☞ [^12]SSN of Patient Barcode-No Dash,"Printer hardware must be capable of printing barcodes, printer device definition must be set up by IRM to support barcode printing"
+Staff Radiologist,Primary Staff must be entered
+Staff Signature,Report must be entered and verified by staff
+Staff Signature Name,"Must be verified by a staff member, then looks for Signature Block Printed Name or defaults to name from the .01 field of File 200."
+Technologist,Must be entered in Exam Edit option
+Usual Patient Category,Must be entered via Update Patient Record
+Verified Date,Report must be verified
+Verifying Electronic Signature,Report must be verified
+Verifying Radiologist,Report must be verified
+Verifying Signature,Report must be verified
+Verifying Signature Block,Report must be verified
+☞Verifying Signature Name,"Must be verified, then uses Signature Block Name."
+☞Verifying Signature Title,"Must be verified, then uses Signature Block Title from the New Person file \#200."

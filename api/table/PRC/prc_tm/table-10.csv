@@ -1,0 +1,31 @@
+Routine,Description
+PRCFGPF,Process General Post Funds 2237 Request In Fiscal
+PRCFHLP,Help Prompts For Dir
+PRCFINQ,Audit Reports
+PRCFOOR1,Snapshot Of Cp Balances
+PRCFOOR2,Update FCP Balances
+PRCFOOR3,Outstanding Obligation Reconciliation
+PRCFOOR4,850 Utilities
+PRCFOOR5,Calculate For 850 Reconciliation Report
+PRCFPAR,Partial Number Utility
+PRCFPR,Fiscal Reports
+PRCFPR1,Print From Stacked Documents List
+PRCFPR2,Purge Stacked Document Listing
+PRCFPR3,Queued Print Of Stack Documents
+PRCFPV21,"FMS Pv4, Pv5 Segments"
+PRCFQ,Queue Printouts
+PRCFQ1,Additional Utility Subroutines
+PRCFRET,Return PO And Amendments To Supply
+PRCFSCR,Automated Display Screen
+PRCFSDR,IFCAP 1358 Segregation of Duties Report
+PRCFSI1,Site Parameters Continued
+PRCFSITE,Returns PRC\* Variables
+PRCFU,Utility Routine Code Sheets
+PRCFU1,Fiscal Utility Program
+PRCFUO,850 Undelivered Orders
+PRCFUOA,850 Undelivered Orders Reconciliation
+PRCFUOM,850 Undelivered Orders Reconciliation
+PRCFUOMS,850 Undelivered Orders For Mandated Source
+PRCFWCAP,Enter Supply Fund Cap Into File 420
+PRCFY,Place FY Info Into Appropriation Symbol
+PRCFYN,Utility Yes/No Reader And Wait

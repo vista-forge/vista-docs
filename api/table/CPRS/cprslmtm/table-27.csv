@@ -1,0 +1,34 @@
+Field Number,Field Name,Description
+.01,NAME,This is the name of the auto-DC rule. It is visible in the Rule Editor only.
+.1,INACTIVATED,This rule will no longer apply after the date listed in this field.
+1.5,ACTIVATION HISTORY,
+"100.61,.01",ACTIVATION DATE/TIME,The date/time that this event was activated.
+"100.61,1",INACTIVATION DATE/TIME,This date/time that this event was inactivated.
+.2,TYPE OF EVENT,"This is the event that should cause orders to be automatically discontinued. For OR events, the orders will be discontinued when the TIME PAT IN OR field is entered in the Surgery package."
+.3,DIVISION,"This is the division that this auto-dc rule should be applied to. For a transfer across divisions, this field should contain the division that the patient is going to."
+.4,DC REASON,This field contains the reason the order was automatically discontinued.
+.5,DISPLAY TEXT,This field contains the name of the rule as it will appear to CPRS users.
+.6,EXCEPT FROM OBSERVATION,"The field indicates whether a patient leaving an observation treating specialty should be an exception to this rule. This field is only used in discharge rules. Note: Medication orders in a “Pending” status cannot be exceptions to Auto-Discontinue rules for a Discharge from an Observation Treating Specialty. If this field is set to “YES” or set to “If Readmitting” and the user inputs “YES,” a pending medication order will still be Auto-Discontinued upon Discharge from an Observation Treating Specialty. Only medication orders in an “Active” status will be reinstated if the Except from Observation field is set to “YES” or if the user enters “YES” to the question, “Will the patient be re-admitted immediately?” This field can be set in the following ways: Yes – if you set the field to yes, a discharge from an observation treating specialty will always be an exception to this rule (should not cause an order to be discontinued).[] No – if you set this field to no, this rule will be applied regardless of whether the patient is discharged from an observation treating specialty. If Readmitting – If you set this field to If Readmitting, the user will be prompted to enter whether the patient will be immediately readmitted. If the user answers yes, the order will not be automatically discontinued. If the user answers no, the rule will be applied.[]"
+.30,MAS MOVEMENT TYPES,"When the MAS movement types defined in this field occur, this rule will be processed (if it is active)."
+"100.63, .01",MAS MOVEMENT TYPE,"The MAS Movement Type field further defines the trigger event for this rule. This allows for different rules for various types of MAS events. For example, to define a rule for canceling orders when a patient dies, enter the movement types DEATH and DEATH WITH AUTOPSY. A MAS movement type may only be used in one active rule."
+40,EXCLUDED TREATING SPECIALTIES,These are treating specialties that will cause this rule to not be processed if the EXCEPT FROM and TO specialties match the patient's transfer.
+"100.64, .01",EXCEPT FROM SPECIALTY,This is a treating specialty that will prevent this rule from being applied. Specialty transfer rules will discontinue active orders unless the patient is being transferred from this specialty to one listed in the TO SPECIALTY multiple.
+"100.64,1",TO SPECIALTY,"These are treating specialties that will cause this rule to not be processed, if the EXCEPT FROM and TO specialties match the patient's transfer."
+"100.641, .01",TO SPECIALTY,This is a treating specialty that will prevent this rule from being applied; specialty transfer rules will discontinue active orders unless the patient is being transferred to this specialty from the EXCEPT FROM SPECIALTY.
+50,INCLUDED LOCATIONS,
+"100.62,.01",INCLUDED LOCATIONS ID,Enter an ID (free text) that will represent an entry in the FROM - TO location matrix. The value of the ID field is insignificant as it simply represents a placeholder. You can use any naming or numbering convention that you want. Orders will not auto-dc for location (ward) type transfers unless the transfer from and transfer to locations are identified within the INCLUDED LOCATIONS from - to entries. If the transfer from and to locations are found in this multiple then orders will auto-dc.
+"100.62,2",FROM LOCATION,If you did not select YES for the FROM ALL LOCATIONS field then you must select an individual field for the patient to be coming from.
+"100.62,3",TO ALL LOCATIONS,"If this field is set to yes, it identifies all locations as possible “to” locations for the from-to pair."
+"100.62,4",TO LOCATION,If you did not select YES for the TO ALL LOCATIONS field then you must select an individual field for the patient to be going to.
+60,INCLUDED DIVISIONS,"If the division the patient was transferred from matches a value in this field, and the division has changed, the rule will be processed."
+"100.66, 01",FROM DIVISION,"This is a division that will cause this rule to be applied. If a specialty change did not occur with the transfer, and the division has changed, then the patient must be moving from the division specified in this field in order for active orders to be discontinued."
+70,INCLUDED PACKAGES,Orders associated with the packages specified in this field will be automatically discontinued when this rule is processed.
+"100.67,.01",TYPE OF ORDERS TO DC,This is a package whose active orders are to be automatically discontinued when the conditions of this rule are satisfied.
+80,EXCLUDED ORDERABLE ITEMS,These are the orderable items that will not be automatically discontinued when this rule is processed.
+"100.68,.01",EXCEPT FOR ORDERABLE ITEM,The orderable items specified in this field are the orderable items that will not be automatically discontinued when this rule is processed
+81,EDIT HISTORY,
+"100.681,.01",EDIT HISTORY,This field tracks the entering and editing of rules.
+"100.681,1",WHO ENTERED/EDITED,Name of person who added or edited this rule
+"100.681,2",ACTION,This field contains what action was taken on the rule
+100,EXCLUDED DISPLAY GROUP,"Any order related to the display group entered in the EXCLUDED DISPLAY GROUP multiple will be exempt from any auto-discontinuing normally triggered by this rule. You can use the excluded display group to protect a group of orders from being auto-discontinued. If an order belonging to this display group is found while processing this rule, it will be skipped and will not be auto-discontinued."
+"100.65,.01",EXCEPT ORDERS IN DISPLAY GROUP,Orders related to this display group will not be auto-discontinued

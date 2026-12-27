@@ -1,0 +1,10 @@
+Options,Descriptions
+**Enter a Request (Section)**,Use this option to create a new request with a temporary number.
+**Edit a Request (Section)**,Use this option to change a temporary request that you already created. Control Point Requestors can only edit temporary requests.
+**Delete a Request (Section)**,Use this option to cancel the request and remove it from the IFCAP system. Control Point Requestors can only delete temporary requests.
+**New 1358 Request (Section)**,This option allows requestors to enter 1358 temporary requests.
+**Edit 1358 Request (Section)**,This option allows requestors to edit 1358 temporary requests that they have entered.
+**Request Status Report (Section)**,Use this option to determine what status your request has reached.
+**Print/Display Request Form (Section)**,Use this option to print or display a request.
+**Copy a Transaction (Section)**,"Use this option to copy a temporary request into a new temporary request, which may then be edited."
+**Item History**,This option prints/displays the history of an item in the Item file from the last five purchase orders on which the item appeared.

@@ -1,0 +1,24 @@
+**Glossary of Terms**,**Description**
+,
+**Electronic Signature:**,"A code, entered by a user, which represents his or her legally binding signature."
+,
+**Encryption:**,"Scrambling data or messages with a cipher or code so that they are unreadable without a secret key. In some cases encryption algorithms are one directional; they only encode and the resulting data cannot be unscrambled (e.g., access/verify codes)."
+,
+**Free Text:**,"The use of any combination of numbers, letters, and symbols when entering data."
+,
+**Global:**,"In the MUMPS language, a global is a tree-structured data file stored in the common database on the disk"
+,
+**HSD&D:**,Health Systems Design & Development
+,
+**ICD-9:**,"International Classification of Disease, 9<sup>th</sup> edition"
+,
+"<span id=""p422_54"" class=""anchor""></span>**ICD-10:**","International Classification of Diseases, 10<sup>th</sup> edition"
+,
+**NT:**,New Technology
+,
+**OI:**,Office of Information
+,
+**PCE:**,PATIENT CARE ENCOUNTER (PCE).
+**Sections:**,"Anatomic Pathology (AP) work is divided into four areas or sections: Surgical Pathology, Cytology (Cytopathology), Electron Microscopy, and Autopsy Pathology."
+,
+**Security Key:**,"Level of security that can be applied to menu options. Options can be locked with a security key. Only users given the appropriate key can use a locked option. If the user does not have the key, then even if the locked option is on the user's menu, the user cannot to use it. Options that provide specialized or supervisory access are usually locked with a security key."

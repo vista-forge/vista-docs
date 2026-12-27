@@ -1,0 +1,11 @@
+Status,Description
+Amended *,"The document has been completed and a privacy act issue has required its amendment. By design, only the following user classes are allowed to amend a Discharge Summary: CHIEF, MIS CHIEF, HIM PRIVACY ACT OFFICER"
+Completed *,The document has acquired all necessary signatures and is legally authenticated.
+deleted,Status DELETED is no longer operable. Before status RETRACTED was introduced deleting a document removed the text of the document leaving a stub with status DELETED.
+Retracted *,"When a signed document is reassigned, amended, or deleted, a retracted copy of the original is kept for audit purposes."
+uncosigned *,"The document is complete with the exception of cosignature (i.e., by the supervisor)."
+undictated,The document is required and a record has been created in anticipation of dictation and transcription but the system has not yet been informed of its dictation.
+unreleased,"The document is in the process of being entered into the system but has not yet been released by the originator (i.e., the person who entered the text directly online)."
+unsigned,The document is online in a draft state but the author hasn’t signed.
+untranscribed,The document is required and the system has been informed of its dictation but the transcription hasn’t been entered or received by upload.
+unverified,The document has been released or uploaded but must be verified before the document may be displayed.

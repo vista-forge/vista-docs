@@ -1,0 +1,13 @@
+Term or Acronym,Description
+E,
+EHR,See Electronic Health Record
+Electronic Health Record (EHR),"An evolving concept, defined as a longitudinal collection of electronic health information about individual patients or populations. It is a record in digital format that can be shared across different health care settings, by being embedded in network-connected enterprise-wide information systems."
+Embedded Metal Fragments Registry (EMFR),DoD system for tracking information relevant to injuries associated with embedded metal fragments.
+Embedded Metal Fragments Registry (EMFR) data extract,This extract includes the following read-only data: Social Security Number Lab ID Number Fragment ID Number (may be multiple IDs for each patient) Date Fragment Received at Lab Date of Fragment Producing Event Lab Report Date Fragment Description Mass of Fragment Units for Mass Units for Fragment Measurements Length of Fragment Height of Fragment Width of Fragment Indication that Fragment is Radioactive Results of Radioactivity Testing Comments For each Fragment ID Number: Analytical Method Code Analytical Method Description Other Analytical Method Description Analyte Name Analyte Results Analyte Comments Chemical Abstract Service (CAS) Number
+Epidemiology,"A branch of medical science that deals with the incidence, distribution and control of disease in a population."
+ESM,"Enterprise System Manager, Office of Enterprise Systems Management"
+ETL,"See Extract, Transform and Load"
+EVIR,See Military Eye/Vision Injury Registry
+Extensible Mark-up Language (XML),An initiative from the W3C defining an “extremely simple” dialect of SGML suitable for use on the World-Wide Web.
+"Extract, Transform and Load (ETL)",ETL is a process in database usage and especially in data warehousing that involves extracting data from outside sources; transforming it to fit operational needs (which can include quality levels); and loading it into the end target (database or data warehouse).
+BACK,to Glossary Contents

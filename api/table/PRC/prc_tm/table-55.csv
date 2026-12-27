@@ -1,0 +1,21 @@
+NAME,col_2,col_3,Menu Text,col_5,Type
+,,Entry Action / Exit Action / Lock / Routine,,,
+DESCR:,,Description,,,
+PRCFPC PO BLD LST,,,,Build List of POs to Reprint in Fiscal by Date,R
+ROUTINE:,EN3^PRCHRPT5,,,,
+DESCR:,"After user enters a beginning and ending date and time, IFCAP builds and prints a list of all Purchase Orders that were sent to the Fiscal Printer from Supply during the specified time frame.",,,,
+PRCFPC PO PRNT FROM LIST,,,,Reprint PO's in Fiscal from List,R
+ROUTINE:,EN3^PRCHRPT6,,,,
+DESCR:,"Allows user to reprint some or all the purchase orders from Supply that were previously printed in Fiscal, using the list built by the “Build List of POs to Reprint in Fiscal by Date” option (PRCFPC PO BLD LST).",,,,
+PRCFPC PO PRNT S,,,,Single PO Reprint in P&C,R
+ROUTINE:,EN^PRCHRPT,,,,
+DESCR:,Reprints Purchase Order on the Supply printer (as designated in File 411).,,,,
+PRCFUO,,,,Undelivered Orders Reconciliation Report,R
+ROUTINE:,PRCFUOM,,,,
+DESCR:,Prints the “850 Undelivered Orders Reconciliation Report.” User may limit the report by Station and range of dates.,,,,
+PRCFUO AUTO,,,,850 Undelivered Orders Reconciliation (Auto),R
+ROUTINE:,PRCFUOA,,,,
+DESCR:,This is a stand-alone menu option to be scheduled by OIT to be run in the evening or other off-peak times. This option is very resource intensive as it goes through the entire PROCUREMENT & ACCOUNTING TRANSACTION FILE (#442) starting with the first day.,,,,
+PRCFUOMS,,,,Mandatory Sources 850 Undelivered Orders,R
+ROUTINE:,PRCFUOMS,,,,
+DESCR:,Prints the “850 Undelivered Orders Reconciliation Report” from mandatory sources.,,,,

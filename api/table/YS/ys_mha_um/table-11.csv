@@ -1,0 +1,17 @@
+TERMS,DESCRIPTIONS
+PASSWORD,"A unique string of characters that must be entered before a logon or an access is authorized. A password is a security measure used to restrict logons to user accounts and access to computer systems and resources. For Windows NT, a password for a user account can be up to 14 characters long and is case-sensitive."
+PATH,"Specifies the location of a file within the directory tree. For example, to specify the path of a file named README.WRI located in the WINDOWS directory on drive C, you would type c:\windows\readme.wri."
+PID,Patient Identification
+PREVIOUS,Previous enable the user to return to a previously answered question so the answer can be changed.
+PSYCHOLOGIST,"Performs patient care duties in accordance with Clinical Privileges as assigned or granted by the appropriate governing committee in the area of Psychology and Mental Health. This may include individuals, family and group counseling and psychotherapy, assertiveness, and other behavior training, etc."
+RADIO BUTTON,"Radio buttons appear in sets. Each button represents a single choice and normally only one button may be selected at any one time. For example, MALE or FEMALE may be offered as choices through two radio buttons. Click in the button to select it."
+RIGHT MOUSE BUTTON or SHIFT F10,You may click the right mouse button or press Shift F10 for a popup box of menu items.
+RPC BROKER,Remote Producers Call Broker
+RPC,"Remote Producers Call, a message-passing facility that allows a distributed application to call services available on various computers in a network. Used during remote administration of computers."
+Save to File (Save AS),This is a standard feature of Microsoft applications where the user can type the name of the file to be saved. The user can also define the drive and directory where the file is to be saved. In some cases the file name presented in the edit box is sufficient and the user merely needs to click on the “Ok” button to save the file.
+SHARE,"To make resources, such as directories, printers, and ClipBook pages, available to network users."
+Status Bar,A line of information related to the application running in the window. Usually located at the bottom of a window. Not all windows have a status bar.
+Task List,A window that shows all running applications and enables you to switch between them. You can open Task List by choosing Switch To from the Control menu or by pressing CTRL=ESC.
+Tab Key,Use the TAB key or the mouse to move between fields. Do not use the RETURN key. The RETURN key is usually reserved for the default command button or action (except in menu fields).
+TCP/IP,Transmission Communication Protocol/Internet Protocol
+TEXT BOX,Type the desired characters into the edit box. The selected entry will not be effective until you tab off or exit from the text box.

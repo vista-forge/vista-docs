@@ -1,0 +1,65 @@
+Segment,Piece,Description / Field Name,Data Type / Description
+MSH,1,Field Separator,ST
+,2,Encoding Characters,ST
+,3,Sending Application,HD
+,4,Sending Facility,HD
+,5,Receiving Application,HD
+,6,Receiving Facility,HD
+,7,Date/Time of Message,TS
+,8,Security,ST
+,9,Message Type,CM
+,10,Message Control ID,ST
+,11,Processing ID,PT
+,12,Version ID,ID
+,13,Sequence Number,NM
+,14,Continuation Pointer,ST
+,15,Accept Acknowledgement,ID
+,16,Application Acknowledgement,ID
+appendi,17,Country Code,ID
+,18,Character Set,ID
+,19,Principal Language of Messages,CE
+MSA,1,Acknowledge Code,ID
+,2,Message Control ID,ST
+,3,Text Message,W
+,4,Expected Sequence Number,NM
+,5,Delayed Acknowledgement Type,W
+,6,Error Condition,W
+,7,Message Waiting Number,NM
+,8,Message Waiting Priority,ID
+QAK,1,Query Tag,
+,2,Query Response Status Code,
+,3,Message Query Name,
+,4,Count of RDT segments,
+QDP,1,Message Query Name,CE
+,2,Query Tag,ST
+,3,User Parameters,
+RDF,1,Site Number,Site Number of the facility where the veteran has or had a prescription
+,2,Rx Number,The prescription number
+,3,Drug Name (from the host site),The name of the drug
+,4,Quantity,The quantify of the prescription
+,5,Refills,The number of refills remaining
+,6,Days Supply,The number of days the prescription should be used
+,7,Expiration Date,The expiration date of the prescription
+,8,Issue Date,The issue date of the prescription
+,9,Stop Date,The end date for the prescription (same as expiration date)
+,10,Last Fill Date,The last date the prescription was refilled
+,11,Sig,
+,12,Detail,
+,13,Status,The status of the prescription
+,14,VA Product ID,The VA ID of the drug
+,15,FQDN/Port,The fully qualified domain name of the host where the prescription originated and its port.
+RDT,1,Site Number,Site Number of the facility where the veteran has or had a prescription
+,2,Rx Number,The prescription number
+,3,Drug Name (from the host site),The name of the drug
+,4,Quantity,The quantify of the prescription
+,5,Refills,The number of refills remaining
+,6,Days Supply,The number of days the prescription should be used
+,7,Expiration Date,The expiration date of the prescription
+,8,Issue Date,The issue date of the prescription
+,9,Stop Date,The end date for the prescription (same as expiration date)
+,10,Last Fill Date,The last date the prescription was refilled
+,11,Sig,
+,12,Detail,
+,13,Status,The status of the prescription
+,14,VA Product ID,The VA ID of the drug
+,15,FQDN/Port,The fully qualified domain name of the host where the prescription originated and its port.

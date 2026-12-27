@@ -1,0 +1,11 @@
+IU#,Functionality,Description of Intended Use
+P59,Patient- Unit Selection & Pretransfusion Testing,User controlled choice as to whether selection of units should be limited to those not currently assigned to another patient.
+P60,Patient- Unit Selection & Pretransfusion Testing,"Display of any entries in the LAB DATA file (#63), Blood Bank Comments field (#.01) including those which might detail specific component needs."
+P61,Patient- Unit Selection & Pretransfusion Testing,Display of a warning message if the current volume is less than the average volume for the component if it is a pediatric component.
+P62,Patient- Unit Selection & Pretransfusion Testing,Display of a message indicating the number of days left before expiration of unit.
+P63,Patient- Unit Selection & Pretransfusion Testing,Prevents access to units which have not been appropriately ‘selected’ unless data is entered via a different option with a higher level of security and an automatic audit trail.
+P64,Patient- Unit Selection & Pretransfusion Testing,Algorithm to evaluate confirmatory testing and display of a warning message if required testing has not been completed.
+P65,Patient- Unit Selection & Pretransfusion Testing,No change in the unit status to make the unit available for subsequent issue if the unit recheck results do not match the unit log- in information.
+P66,Patient- Unit Selection & Pretransfusion Testing,No ability to delete the patient’s historical record of ABO/Rh.
+P67,Patient- Unit Selection & Pretransfusion Testing,Comparison of the unit ABO/Rh to the patient history and prevents unit selection if there is no patient ABO/Rh on record.
+P68,Patient- Unit Selection & Pretransfusion Testing,Entry of crossmatch interpretation prevented if no ABO/Rh results have been entered on the current specimen.

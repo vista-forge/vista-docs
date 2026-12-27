@@ -1,0 +1,12 @@
+Laboratory Search/Extract Parameters Input Screen Prompts,Laboratory Search/Extract Parameters Input Screen Prompt Definitions
+Exclude,Select the Topography to screen out. Not to be used in conjunction with the Include Topography selection. Select from the TOPOGRAPHY file (#61).
+First Encounter:,Limits the output to the first encounter for the patient. Otherwise list all encounters. Choose: ‘1’ FOR YES ‘0’ FOR NO
+Follow PTF:,Indicates if the PTF record will be followed until a discharge has been entered. Choose: ‘1’ FOR YES ‘0’ FOR NO
+Before Date Of Birth:,"Enter a date to screen out patients born before the date entered. Examples of Valid Dates: JAN 20 1957 or 20 JAN 57 or 1/20/57 or 012057 T (for TODAY), T+1 (for TOMORROW), T+2, T+7, etc. T-1 (for YESTERDAY), T-3W (for 3 WEEKS AGO), etc."
+After Date Of Birth:,"A birthrate to screen patients (i.e., patients DOB after 1/1/1950)."
+Select SEX:,FOR FUTURE USE ONLY.
+Run Date:,Date that the last Auto Search/Extract processed.
+Protocol:,Defines the protocol used to define the output messages. Select from the LAB SEARCH/EXTRACT PROTOCOL file (#69.4).
+Run Cycle:,Enter the date that the last Auto Search/Extract processed.
+Lag Days:,Enter the numbers of lag days desired. The number allowed will vary depending on the cycle type.
+General Description:,To review or edit the General Description prompt use the <Tab> key.

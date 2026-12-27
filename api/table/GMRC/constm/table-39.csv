@@ -1,0 +1,16 @@
+[SEG](#_Toc144362940),[SEQ](#_Toc144362940),[Field Name](#_Toc144362940),[Example](#_Toc144362940),[HL7 Type](#_Toc144362940)
+[MSH](#_Toc144362940),[1](#_Toc144362940),[Field Separator](#_Toc144362940),[|](#_Toc144362940),[string](#_Toc144362940)
+,[2](#_Toc144362940),[Encoding Characters](#_Toc144362940),[^~\\](#_Toc144362940),[string](#_Toc144362940)
+,[3](#_Toc144362940),[Sending Application](#_Toc144362940),[PROCEDURES](#_Toc144362940),[string](#_Toc144362940)
+,[4](#_Toc144362940),[Sending Facility](#_Toc144362940),[660](#_Toc144362940),[string](#_Toc144362940)
+,[9](#_Toc144362940),[Message Type](#_Toc144362940),[MFN](#_Toc144362940),[ID](#_Toc144362940)
+,,,,
+[MFI](#_Toc144362940),[1](#_Toc144362940),[Master File ID](#_Toc144362940),[123.3^Procedures^99DD](#_Toc144362940),[coded element](#_Toc144362940)
+,[3](#_Toc144362940),[File-Level Event Code](#_Toc144362940),[REP](#_Toc144362940),[table 178](#_Toc144362940)
+,[6](#_Toc144362940),[Response Level Code](#_Toc144362940),[NE](#_Toc144362940),[table 179](#_Toc144362940)
+,,,,
+[{ MFE](#_Toc144362940),[1](#_Toc144362940),[Record-Level Event Code](#_Toc144362940),[MAD](#_Toc144362940),[table 180](#_Toc144362940)
+,[4](#_Toc144362940),[Primary Key](#_Toc144362940),[^^^1225^Electrocardiogram^99PRC](#_Toc144362940),[coded element](#_Toc144362940)
+,,,,
+[{ ZSY}](#_Toc144362940),[1](#_Toc144362940),[Set ID](#_Toc144362940),[1](#_Toc144362940),[numeric](#_Toc144362940)
+[}](#_Toc144362940),[2](#_Toc144362940),[Synonym](#_Toc144362940),[EKG](#_Toc144362940),[string](#_Toc144362940)

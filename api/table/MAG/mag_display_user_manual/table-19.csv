@@ -1,0 +1,12 @@
+Flip Horizontal,Flips the image horizontally.
+Rotate Left (counter -clockwise),Rotates the image counter clockwise.
+Rotate right (clockwise),Rotates the image clockwise.
+Invert Image,Inverts the image.
+Color Channel (all channels),Cycles through the color channels of a 24-bit image. The view of the button changes depending on the channel displayed. – View of the Color Channel button showing all channels – View of the Color Channel button showing the red channel – View of the Color Channel button showing the green channel – View of the Color Channel button showing the blue channel
+Pan Image with mouse,"Positions the cursor in the middle of this window. Select and hold down the left mouse button. The cursor will appear as a “hand”. When the cursor (“hand”) is moved up and down the middle of the window, the document will move upwards and downwards. Using this technique, you will be able to view all portions of the document image. Close the Document Image Window by selecting the “X” in the top right hand corner."
+Mouse Magnifier,Mouse pointer magnifier.
+Zoom in on Selected Area,Zoom button.
+Auto Window/Level,Auto Window Level control.
+Open a Pan Window,Opens a Pan Window.
+,
+Copy to clipboard,Copies the image to a clipboard.

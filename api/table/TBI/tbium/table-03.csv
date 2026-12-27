@@ -1,0 +1,21 @@
+**REPORTS**,**ACCESS BY ROLES**
+**Initial Screening Reports**,
+National Summary,Only visible to national users.
+VISN Summary,"Only visible for national or VISN users. If VISN user, viewing is determined by access privileges."
+Station Summary,"Visible to national, VISN, and station users. Constraints are determined by access privileges. Station users are limited to their station(s) and VISN users are limited to their VISN(s) and all child stations."
+Positive Screen Detail,"Visible to national, VISN, and station users. Constraints are determined by access privileges. Station users are limited to their station(s) and VISN users are limited to their VISN(s) and all child stations."
+Missed Screen Detail,"Visible to national, VISN, and station users. Constraints are determined by access privileges. Station users are limited to their station(s) and VISN users are limited to their VISN(s) and all child stations."
+Veteran Search/Questions,"Visible to national, VISN, and station users. Constraints are determined by access privileges. Station users are limited to their station(s) and VISN users are limited to their VISN(s)."
+**Comprehensive Evaluation Reports**,
+VHA Summary,Only visible to national users.
+VISN Summary,Visible to national and VISN users.
+VISN Comparison,Only visible to national users.
+VISN Facility Comparison,Visible to national users and VISN users.
+Facility Detail,"Visible to national, VISN, and station users. Constraints are determined by access privileges. Station users are limited to their station(s) and VISN users are limited to their VISN(s) and all child stations."
+**Appointment Tracking Reports**,
+Status Counts,"Visible to national, VISN, and station users. Constraints are determined by access privileges. Station users are limited to their station(s) and VISN users are limited to their VISN(s) and all child stations."
+TBI Diagnosis Counts,"Visible to national, VISN, and station users. Constraints are determined by access privileges. Station users are limited to their station(s) and VISN users are limited to their VISN(s) and all child stations."
+TBI Evaluation Team Counts,"Visible to national, VISN, and station users. Constraints are determined by access privileges. Station users are limited to their station(s) and VISN users are limited to their VISN(s) and all child stations."
+Time to Complete \>= 30 Counts,"Visible to national, VISN, and station users. Constraints are determined by access privileges. Station users are limited to their station(s) and VISN users are limited to their VISN(s) and all child stations."
+Average Time to Complete Eval.,"Visible to national, VISN, and station users. Constraints are determined by access privileges. Station users are limited to their station(s) and VISN users are limited to their VISN(s) and all child stations."
+Attempts Counts,"Visible to national, VISN, and station users. Constraints are determined by access privileges. Station users are limited to their station(s) and VISN users are limited to their VISN(s) and all child stations."

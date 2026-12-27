@@ -1,0 +1,12 @@
+IU#,Functionality,Description of Intended Use
+P35,Patient - Specimen Receipt & Order Entry,"Check to determine whether a previous specimen has been accessioned which was collected within the last 72 hours, regardless of division."
+P36,Patient - Specimen Receipt & Order Entry,Evaluation of the age of patient specimens available for the specific accession area and appropriate division to determine whether any meet the requirements based on the entry in the Maximum Specimen Age field (#16) of the BLOOD PRODUCT file (#66) for the specific component.
+P37,Patient - Specimen Receipt & Order Entry,Display of the most recent lab values for specified tests to allow auditing of the request based on locally defined parameters.
+P38,Patient - Specimen Receipt & Order Entry,"Ability for the site to define, by specific surgical procedure in the OPERATIONS (MSBOS) file (#66.5), by specific blood component, the maximum number of units which may be requested without additional justification."
+P39,Patient - Specimen Receipt & Order Entry,Evaluation of pre-operative component requests against audit criteria as defined by the facility.
+P40,Patient - Specimen Receipt & Order Entry,"Ability for the site to define specific audit criteria for pre-op and non pre-op requests, by blood component."
+P41,Patient - Specimen Receipt & Order Entry,"Evaluation of requests against facility defined audit criteria for the specific component and current lab results, flagging requests which may be potentially inappropriate and allowing for input of additional justification for those requests."
+P42,Patient - Specimen Receipt and Order Entry,Capture of appropriate data for evaluation of ordering practices by treating specialty through a variety of different reports.
+P43,Patient - Specimen Receipt and Order Entry,No deletion of accession if there is verified data entered for that accession.
+P44,Patient - Test Result Entry (other than crossmatching),Creation of the patient’s historical ABO/Rh record based on the first entry of ABO/Rh results for the patient.
+P45,Patient - Test Result Entry (other than crossmatching),Requirement for the use of a separate option to edit the patient’s historical ABO/Rh record. (Requires a higher level of security access).

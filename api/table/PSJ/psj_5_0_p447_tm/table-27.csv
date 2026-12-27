@@ -1,0 +1,5 @@
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Tbl**,**Ex Val**
+Set ID - NTE,1,SI,4,R,False,,1
+Source of Comment,2,ID,8,NS,False,0105,
+Comment,3,FT,65536,R,True,,The drug was removed from the dispensing device and given to the patient.
+Comment Type,4,CE,483,NS,False,0364,

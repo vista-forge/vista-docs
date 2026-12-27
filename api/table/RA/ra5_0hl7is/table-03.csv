@@ -1,0 +1,22 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,1,ST,R,[1..1],,00001,Field Separator
+2,4,ST,R,[1..1],,00002,Encoding Characters
+3,180,HD,R,[1..1],0361,00003,Sending Application
+4,180,HD,R,[1..1],0362,00004,Sending Facility
+5,180,HD,R,[1..1],0361,00005,Receiving Application
+6,180,HD,R,[1..1],0362,00006,Receiving Facility
+7,26,TS,R,[1..1],,00007,Date/Time of Message
+8,40,ST,X,[0..0],,00008,Security
+9,13,CM,R,[1..1],0076 0003,00009,Message Type
+10,20,ST,R,[1..1],,00010,Message Control ID
+11,3,PT,R,[1..1],,00011,Processing ID
+12,60,VID,R,[1..1],0104,00012,Version ID
+13,15,NM,X,[0..0],,00013,Sequence Number
+14,180,ST,X,[0..0],,00014,Continuation Pointer
+15,2,ID,X,[0..0]2F1,0155,00015,Accept Acknowledgment Type
+16,2,ID,X,[0..0]3F2,0155,00016,Application Acknowledgment Type
+17,3,ID,R,[1..1],,00017,Country Code
+18,16,ID,X,[0..0],0211,00692,Character Set
+19,250,CE,X,[0..0],,00693,Principal Language of Message
+20,20,ID,X,[0..0],0356,01317,Alternate Character Set Handling Scheme
+21,10,ID,X,[0..0],,01598,Conformance Statement ID

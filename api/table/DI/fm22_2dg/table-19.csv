@@ -1,0 +1,19 @@
+Code,Description
+120,Error occurred during execution of a FileMan hook.
+202,An input parameter is missing or not valid.
+204,The input value contains control characters.
+205,The File and IENS represent different subfile levels.
+206,The data requested for the record is too long to pack together.
+207,The value is too long to encode into HTML.
+301,The passed flags are unknown or inconsistent.
+304,The IENS lacks a final comma.
+306,The first comma-piece of the IENS should be empty.
+401,The file does not exist.
+402,The global root is missing or not valid.
+406,The file has no .01 field definition.
+407,A word-processing field is not a file.
+420,The index is missing.
+501,The file does not contain that field.
+520,That kind of field cannot be processed by this utility.
+8090,Pre-lookup transform (7.5 node).
+8095,"First lookup index is compound, so “M”ultiple index lookups not allowed."

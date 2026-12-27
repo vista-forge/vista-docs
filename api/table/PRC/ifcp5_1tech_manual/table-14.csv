@@ -1,0 +1,26 @@
+Routine,Description,col_3
+PRCHCARD,Purchase Card Reconciliation Report,
+PRCHCD0,TaskMan Job To Zero Out ‘Monthly Purchase Limit’ Each Month,
+PRCHCHK,IFCAP File Compare Utility,
+PRCHCHK3,IFCAP File 442.3 Data,
+PRCHCLN,Routine To Correct Food Groups In Item Master File,
+PRCHCNV,Covert Purchase Card Orders To Delivery Orders And Vice Versa,
+PRCHCON1,Convert Temp 2237 To PC Order,
+PRCHCON2,Convert Temporary 2237 To PC Order,
+PRCHCON3,Create Purchase Card From Temp Req,
+PRCHCORE,Correct ESIG \#5,
+PRCHCRD,Link Repetitive Item Data To PO Item Data,
+PRCHCRD1,Edit of PR Cards,
+PRCHCRD2,Link Item File Data Into Amendment File,
+PRCHCRD3,Link Repetitive Item Data To PO Item Data-After Amendment,
+PRCHCS,Edit Log Code Sheets,
+PRCHCS0,Log Code Sheet Edit—Called From PRCHCS,
+PRCHCS1,Log Code Sheet String General,
+PRCHCS2,Build Log Code Sheet Data,
+PRCHCS3,Edit Log Code Sheets,
+PRCHCS4,Log Code Sheet Edit—Called From PRCHCS,
+PRCHCS5,Log Code Sheet String Generator,
+PRCHCS6,Build Log Code Sheet Data,
+PRCHCS7,,Build Log Code Sheet Data
+PRCHCS8,,Edit Depot Receiving Log Code Sheets
+PRCHCS9,,Build Isms Code Sheet Data

@@ -1,0 +1,54 @@
+File #,File Name
+,Contents/Description
+443,REQUEST WORKSHEET
+,Contains a listing of the requests that have been transmitted to A&MM but not yet transferred onto a Purchase Order or Requisition.
+443.1,IFCAP PURGEMASTER WORKLIST
+,Contains the entries to be processed by PurgeMaster.
+443.2,IFCAP PURGE PARAMETERS
+,Contains the parameters for the PurgeMaster Utility.
+443.3,IFCAP PURGE INPROCESS
+,"This file is a temporary repository for transaction being processed by PurgeMaster. In the event of a system failure, these entries are restored into the PurgeMaster Worklist file."
+443.4,TYPE OF SPECIAL HANDLING
+,Contains the list of special handling instructions.
+443.5,PO/REQUEST/R.R. PRINT LOG
+,"The operator can reprint a batch of requests in Supply, or reprint a batch of Purchase Orders in either Fiscal or Supply, or reprint a batch of Receiving Reports in Fiscal that were previously printed within a date/time range. This option could be used if the printer was not working during those times. This file is used to keep lists of Requests or Purchase Orders printed, to allow the operator to review the list before reprinting."
+443.6,AMENDMENTS
+,"This is a temporary holding file used to store a purchase order while an Amendment is being created. Changes to a PO are made to this file, and not to the original PO. If the user completes and approves the Amendment, the changes are copied to the PO. Whether approved or not, the ""copy"" is deleted from this file when the user is finished. The file is also used for amendments to Requisitions."
+443.75,EDI SENDER
+,"This file has the information sent from Austin in the ACT or PRJ transactions. These transactions inform IFCAP if the EDI package accepted or rejected the PHA transaction sent to Austin. In addition, this file also has the POA status sent back from the vendor about the PHA order. The POA status is placed into the EDI STATUS CODE 1 or 2 and EDI STATUS QUANTITY 1 or 2 fields in the ITEM multiple of file 442 for the PHA order."
+443.76,EDI ERROR CODES
+,Holds list of REJECT REASON CODEs that are sent from Austin when a PHA or an RFQ is rejected. This file is pointed by a field (#9) in EDI STATUS FILE (#443.75).
+443.8,LOCAL PROCUREMENT REASON CODES
+,This file is a listing of the reasons for procuring items locally
+443.9,IFCAP PENDING ARCHIVE
+,"This file is a local Archive/Purge file that documents what records are pending archive. Prior to initiating an archive, this file should be empty. This file is populated by the menu option Find Archivable IFCAP Records [PRCG ARCHIVE FIND]."
+444,REQUEST FOR QUOTATION
+,This file serves as a worksheet for the Request for Quotation process. The Purchasing agent can edit data imported from one or more 2237s. This data is then the basis for the electronically submitted RFQ. Correspondence via 864 Transactions (Text Messages) are stored in a multiple of this file. The quotes submitted by vendors are also stored in a multiple of this file.
+444.1,RFQ VENDOR
+,"Contains vendors used in the RFQ process who are not found in the site's main VENDOR file (#440). Once a vendor is selected as the source during RFQ award, an entry for the vendor should be made in file 440 so that the firm will be acknowledged as a vendor (“vendorized”) by the Austin Automation Center and be made ready for payment transactions. In lookups for vendors in the RFQ module, File #440 is first searched for the vendor. If the vendor is not found, the search continues in File #444.1. If not present in this file, the user has the option to add a vendor to this file"
+444.2,SIC CODE
+,"Contains the Standard Industrial Classification Codes, which are used to classify organizations by economic activity."
+444.21,SIC CODE GROUPS
+,Contains categories for lumping SIC Codes and will be used to facilitate lookups.
+444.3,RFQ COUNTER
+,Contains counters for getting the next available sequence number. There is a separate counter for each combination of Station # and Fiscal Year. This sequence number is padded on the left with zeros to form the sequence number portion (fourth piece) of the RFQ number. (i.e. 688-96-RFQ-00014)
+444.4,RFQ EDITING PREFERENCE
+,This file stores the user's editing mode preference (FileMan Input Template or ScreenMan Form).
+445,GENERIC INVENTORY
+,"Contains descriptive and inventory information for any entity that wants to maintain a perpetual inventory, automate their item distribution function, and automatically generate stock replenishment orders based on inventory needs. There are three types of inventory points that can be on this file: Warehouses, Primary Distribution Points (locations that can order directly from supply), or Secondary Distribution Points (locations that must order through a Primary Distribution Point)."
+445.1,INVENTORY BALANCES
+,This file stores the beginning monthly balances for the items stored in the inventory points.
+445.2,INVENTORY TRANSACTION
+,"USED BY GENERIC INVENTORY PROGRAM (GIP). This file is used to keep a log of ANY transaction that affects the inventory level. The file will be updated ONLY if the flag on the inventory point “KEEP DETAILED TRX. HISTORY” is set to “Y” (YES). Records are then automatically added to the file during the processing of any transaction that affects the inventory level (receiving, distribution, usage, manual adjustments, etc.). NOTE: This file should be frequently purged!"
+445.3,INTERNAL DISTRIBUTION ORDER/ADJ
+,"USED BY GENERIC INVENTORY PROGRAM (GIP). This file is used to store distribution orders from a Primary Inventory/ Distribution point to a Secondary. An order can be entered either at the Primary, for the Secondary, or at the Secondary, if they are automated. When an order is posted, the inventory level at the affected inventory points are updated, history is updated, and the record is deleted from the file, unless items are backordered. Items on backorder are left on the record until the back-order function has been completed."
+445.4,STORAGE LOCATION
+,"This file is used to describe storage locations within any Generic Inventory Point (i.e. the Bins, Shelves, Rooms, etc. in which supplies are stored). The format for creating codes related to a storage location can be defined by each inventory point to meet their own needs."
+445.5,AUTOMATED SUPPLY STATION
+,This file contains information that assists GIP in communicating correctly with a supply station.
+445.6,GROUP CATEGORY
+,"USED BY GENERIC INVENTORY PROGRAM (GIP). This file stores codes and related descriptions used for grouping inventory items. Items might be grouped for printing catalogs, doing physical counts, or other reports. Each item on the inventory (file 445) should have a group category."
+445.7,CASE CARTS
+,This file is used to define items which make up a case cart.
+445.8,INSTRUMENT KITS
+,This file is used to define items which make up an instrument kit.

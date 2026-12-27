@@ -1,0 +1,10 @@
+ACTION NAME,SYNONYM,GUI Menu Command
+Complete (Update),CT,Action|Consult Results|Complete/Update Results
+Cancel (Deny),DY,Action|Consult Tracking |Deny
+Discontinue,DC,Action|Consult Tracking |Discontinue
+Forward,FR,Action|Consult Tracking |Forward
+Receive,RC,Action|Consult Tracking |Receive
+Remove Med Rslt,RM,Action| Consult Tracking|Remove Medicine Results
+Schedule,SC,Action|Consult Tracking|Schedule
+Significant Findings,SF,Action|Consult Tracking|Significant Findings
+Make Addendum,MA,Action|Consult Results|Make Addendum

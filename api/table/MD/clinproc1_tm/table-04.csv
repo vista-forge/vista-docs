@@ -1,0 +1,15 @@
+Field Name,Field Number,Format,Description
+Port,"702.09,.15","Number between 1000-99999, 0 decimal digits",This field contains the port number for this instrument.
+HL7 Instrument ID,"702.09,.16",Free Text 3-30 characters in length,This is the name of the actual device where the device name can be ‘”SMC St Louis”.
+HL7 Universal Service ID,"702.09,.17",Free Text 1-48 characters in length,This field defines what type of procedure the device can perform if the device can perform multiple types of procedures.
+HL7 Logical Link,"702.09,.18",Pointer to the HL Logical Link (#870) file,This field contains the HL7 logical link.
+CP - DICOM Interoperability,"702.09,.19",Set of Codes,0:No special action 1:Use VistA Imaging accession number sss-GMR-nnnnnnnn 2:Use VistA Imaging HL7 instead of CP's HL7
+Server Name,"702.09,.21",Free Text 1-30 characters in length,Network name of instrument server where the report is stored.
+Server Share,"702.09,.22",Free Text 1-30 characters in length,Share folder/drive of the instrument server where the report is stored.
+Server Path,"702.09,.23",Free Text 1-150 characters in length,Path on the network where the report is stored.
+Server Executable,"702.09,.24",Free Text 1-30 characters in length,Name of server program that is run to create the report for the interface.
+Process UNC,"702.09,.301",Set: 0 - No 1 - Yes,Enter Yes if this instrument produces UNC type data.
+Process Text,"702.09,.302",Set: 0 - No 1 - Yes,Enter Yes if this instrument produces text type data.
+Process URL,"702.09,.303",Set: 0 - No 1 - Yes,Enter Yes if this instrument produces URL type data.
+Process DLL,"702.09,.304",Set: 0 - No 1 - Yes,Enter Yes if this instrument produces DLL type data.
+Process UUEncode,"702.09,.305",Set: 0 - No 1 - Yes,Enter Yes if this instrument produces UUEncode type data.

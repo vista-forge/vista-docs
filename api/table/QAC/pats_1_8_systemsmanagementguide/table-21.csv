@@ -1,0 +1,11 @@
+**Fields Transferred**,**Format Information**,**Data Type**
+ROC Number,New: Station_Number.YYYYNNNNN,String (13:16)
+PT,Literal Value,String (2)
+SSN,"9 numeric, plus 'P' if pseudo",String (9:10)
+Sex,M or F,Char (1)
+DOB,MMDDYYYY,Integer (8 digits)
+Period of Service,,String (1:25)
+Eligibility Status,Set to **UNK** if null,String (1:30)
+Patient ICN,Internal Control Number (person identifier),String (1:29)
+Category,Current Means Test when ROC entered,String (1:30)
+Ethnicity,,String (1:30)

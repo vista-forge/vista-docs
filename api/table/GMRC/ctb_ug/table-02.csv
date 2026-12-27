@@ -1,0 +1,593 @@
+Consult Factor Type,Consult Factor Text
+A1,"Accept consult, schedule within 1 week, (OK to overbook)."
+A1M,"Accept consult, schedule within 1 month (OK to overbook)."
+A2,"Accept consult, schedule within 2 weeks, (OK to overbook)."
+AB,"Address bad or no address on file, unable to contact by letter."
+AC,"Accept consult, schedule routine appointment."
+ADT,"Accept consult, schedule on {mm/dd/yyyy}, (OK to overbook)."
+AFD,AFD-DST Forward to: {serviceName} /n/r
+AOK,Mailing Address Confirmed
+ARD,Appointment Request Date: {Appt Request Date}
+AS-,"Accept consult, schedule per instructions {Scheduling Instruction text}"
+ASD,Community Care Appointment scheduled date: <Appt Date>
+BRF,Patient record flag: No
+BRF,Patient record flag: Yes
+BST,Verified best Contact Number: {number}
+BVP,Basis for Veteran Preference: Existing relationship with provider
+BVP,Basis for Veteran Preference: Shorter wait time
+BVP,Basis for Veteran Preference: Shorter drive time
+BVP,Basis for Veteran Preference: Care preference
+BVP,Basis for Veteran Preference: Scheduling flexibility
+C1-,First call to Veteran: Left message with family
+C1-,First call to Veteran: Left voicemail
+C1-,First call to Veteran: No answer
+C1-,First call to Veteran: Other-{explanation 30 char max-----}
+C1C,First call to Veteran: {see options above}
+C1V,First VA Contact Attempt: Email
+C1V,First VA Contact Attempt: Letter
+C1V,First VA Contact Attempt: Secure message
+C1V,"First VA Contact Attempt: Telephone, left message with family"
+C1V,"First VA Contact Attempt: Telephone, left voicemail"
+C1V,"First VA Contact Attempt: Telephone, no answer"
+C1V,"First VA Contact Attempt: Telephone, Other {Explanation text - 30 char}"
+C1V,First VA Contact Attempt: VEText message requested
+C2-,Second call to Veteran: {see options above}
+C2C,Second call to Veteran: {see options above}
+C2V,Second VA Contact Attempt: Email
+C2V,Second VA Contact Attempt: Letter
+C2V,Second VA Contact Attempt: Secure message
+C2V,"Second VA Contact Attempt: Telephone, left message with family"
+C2V,"Second VA Contact Attempt: Telephone, left voicemail"
+C2V,"Second VA Contact Attempt: Telephone, no answer"
+C2V,"Second VA Contact Attempt: Telephone, Other {Explanation text - 30 char}"
+C2V,Second VA Contact Attempt: VEText message requested
+C3-,Third call or more to Veteran: {see options above}
+C3C,Third call or more to Veteran: {see options above}
+C3V,Third VA Contact Attempt: Email
+C3V,Third VA Contact Attempt: Letter
+C3V,Third VA Contact Attempt: Secure message
+C3V,"Third VA Contact Attempt: Telephone, left message with family"
+C3V,"Third VA Contact Attempt: Telephone, left voicemail"
+C3V,"Third VA Contact Attempt: Telephone, no answer"
+C3V,"Third VA Contact Attempt: Telephone, Other {Explanation text - 30 char}"
+C3V,Third VA Contact Attempt: VEText message requested
+C4V,Fourth or more VA Contact Attempt: Email
+C4V,Fourth or more VA Contact Attempt: Letter
+C4V,Fourth or more VA Contact Attempt: Secure message
+C4V,"Fourth or more VA Contact Attempt: Telephone, left message with family"
+C4V,"Fourth or more VA Contact Attempt: Telephone, left voicemail"
+C4V,"Fourth or more VA Contact Attempt: Telephone, no answer"
+C4V,"Fourth or more VA Contact Attempt: Telephone, Other {Explanation text - 30 char}"
+C4V,Fourth or more VA Contact Attempt: VEText message requested
+CA1,Consult has been reviewed for clinical appropriateness: No
+CA1,Consult has been reviewed for clinical appropriateness: Yes
+CAL,Clinically appropriate location for this consult: Local VA Facility
+CAL,Clinically appropriate location for this consult: Alt VA Facility
+CAL,Clinically appropriate location for this consult: DOD
+CAL,Clinically appropriate location for this consult: Other
+CAM,Clinically appropriate modality: In-person appointment
+CAM,Clinically appropriate modality: Video to Clinic Telehealth (CVT)
+CAM,Clinically appropriate modality: Video To Home Telehealth (VVC)
+CAM,Clinically appropriate modality: Telephone appointment
+CAM,Clinically appropriate modality: Store and Forward telehealth
+CAM,Clinically appropriate modality: Other <Explanation text>
+CAP,CC approved: Non-institutional Alternatives to Nursing Home Care - 1720C
+CAP,CC approved: Authorized/Pre-authorized VA Referral (not otherwise specified) - 1703
+CAP,CC approved: FY22 Beneficiary Travel 2119 BT Eligible
+CAP,CC approved: Caregiver-1720G
+CAP,CC approved: Dental - 1712
+CAP,CC approved: DoD Sharing - Air Force - 8111
+CAP,CC approved: DoD Sharing - DoD Sharing - Army - 8111
+CAP,CC approved: DoD Sharing - DC Facility - 8111
+CAP,CC approved: DoD Sharing - DoD Sharing - Navy - 8111
+CAP,CC approved: FY22 Caregiver Non-VA Oversight 1720G-8210
+CAP,CC approved: FY22 Caregiver Respite 1720G-8210
+CAP,CC approved: Emergency Non-SC - 1725
+CAP,CC approved: Emergency SC - 1728
+CAP,CC approved: In Vitro Fertilization/ Assisted Reproductive Technology
+CAP,CC approved: Indian Health Services
+CAP,CC approved: Local Contract-8153
+CAP,CC approved: Newborn - 1786
+CAP,CC approved: Other-{explanation text – 50 char max}
+CAP,CC approved: Respite Care - 1720B
+CAP,"CC approved: Transfers for Nursing Home Care, Adult Day Health Care - 1720"
+CAP,CC approved: Tribal Health Program
+CAP,CC approved: Treatment and Rehabilitative Services for Persons with Drug or Alcohol Dependency - 1720A
+CAP,CC approved: Urgent Care - 1725A
+CAP,CC approved: Dialysis National Contract (DNC)
+CAP,CC approved: Emergent Suicide Care (Compact Act) 1720J
+CAP,CC approved: Veterans Care Agreement (VCA)-1703A
+CAP,CC approved: FY21 Beneficiary Travel 2119 BT Eligible
+CAP,CC approved: FY21 Caregiver Non-VA Oversight - 1720G-8210
+CAP,CC approved: FY21 Caregiver Respite 1720G-8210
+CAP,CC approved: FY23 Beneficiary Travel 2119 BT Eligible
+CAP,CC approved: FY23 Caregiver Non-VA Oversight 1720G-8210
+CAP,CC approved: FY23 Caregiver Respite 1720G-8210
+CAS,Consult accepted for scheduling from UTS List
+CAT,SEOC CoC:
+CB-,Patient contacted but pt will call back to schedule later.
+CC1,First CC Contact Attempt: Email
+CC1,First CC Contact Attempt: Letter
+CC1,First CC Contact Attempt: Secure message
+CC1,"First CC Contact Attempt: Telephone, left message with family"
+CC1,"First CC Contact Attempt: Telephone, left voicemail"
+CC1,"First CC Contact Attempt: Telephone, no answer"
+CC1,"First CC Contact Attempt: Telephone, Other {Explanation text - 30 char}"
+CC1,First CC Contact Attempt: Text
+CC2,Second CC Contact Attempt: Email
+CC2,Second CC Contact Attempt: Letter
+CC2,Second CC Contact Attempt: Secure message
+CC2,"Second CC Contact Attempt: Telephone, left message with family"
+CC2,"Second CC Contact Attempt: Telephone, left voicemail"
+CC2,"Second CC Contact Attempt: Telephone, no answer"
+CC2,"Second CC Contact Attempt: Telephone, Other {Explanation text - 30 char}"
+CC2,Second CC Contact Attempt: Text
+CC3,Third CC Contact Attempt: Email
+CC3,Third CC Contact Attempt: Letter
+CC3,Third CC Contact Attempt: Secure message
+CC3,"Third CC Contact Attempt: Telephone, left message with family"
+CC3,"Third CC Contact Attempt: Telephone, left voicemail"
+CC3,"Third CC Contact Attempt: Telephone, no answer"
+CC3,"Third CC Contact Attempt: Telephone, Other {Explanation text - 30 char}"
+CC3,Third CC Contact Attempt: Text
+CCE,CC Eligibility Status: ELIGIBLE
+CCE,CC Eligibility Status: NO ELIGIBILITY FOUND
+CCE,CC Eligibility Status: NOT ELIGIBLE
+CCH,CC scheduling to be performed by: VA Facility CC Office
+CCH,CC scheduling to be performed by: Veteran (self-schedule)
+CCH,CC scheduling to be performed by: Community provider
+CCH,CC scheduling to be performed by: Community care contractor
+CED,CC Eligibility Status:
+CER,Clinical evaluation of RFS: Clinically appropriate
+CER,Clinical evaluation of RFS: Not clinically appropriate
+CLA,Admin Care Coordination Level: Basic
+CLA,Admin Care Coordination Level: Basic
+CLA,Admin Care Coordination Level: Moderate
+CLA,Admin Care Coordination Level: Complex/Chronic
+CLA,"Admin Care Coordination Level: Urgent Basic service: Cervical cancer screening (PAP Test) Basic service: Complementary and integrated medicine Basic service: Direct scheduling Basic service: Low dose CT scans Basic service: Routine laboratory and/or radiological service Basic service: Routine mammography Basic service: Routine screening colonoscopy Basic service: Routine therapeutic services (Dialysis, OT, PT, RT) Complex service: Chronic heart failure Complex service: Chronic obstructive pulmonary disease/pneumonia Complex service: Coronary artery bypass (CABG) Complex service: Inpatient hospitalization (any cause) Complex service: New cancer diagnosis Complex service: Outpatient surgery CAN Score: 50 (Risk assessment date: 07/1/2020) CAN Score: 0 to 74 CAN Score: 75 to 90 CAN Score: Over 90 CAN Score: Not available Clinical Triage: Required Clinical Triage: Not required Scheduling Staff to alert: {name} Clinical Staff to alert: {name} ""CLA---------- /r/n"""
+CLC,Clinical Care Coordination Level: Basic
+CLC,Clinical Care Coordination Level: Moderate
+CLC,Clinical Care Coordination Level: Complex/Chronic
+CLC,"Clinical Care Coordination Level: Urgent Veteran Comorbidities: No Veteran Comorbidities: Yes Psychosocial Factors: No Psychosocial Factors: Yes Activities of Daily Life support: No Activities of Daily Life support: Yes Scheduling Staff to alert: {name} CCM-Care Coordination Level manually set {reason multi-line text} ""CLC---------- /r/n"""
+COC,Category of Care: <Selected Category of Care>
+COM,Additional Comments: {multi-line text} COM----------
+COT,"CC appointment has occurred, waiting for records: Per Veteran"
+COT,"CC appointment has occurred, waiting for records: Per Provider"
+COT,"CC appointment has occurred, waiting for records: Other {explanation Text}"
+CPD,RFS date submitted by community provider:
+CPO,Is Community Provider Order applicable for this referral: Yes
+CPO,Is Community Provider Order applicable for this referral: No
+CRA,Requested care is clinically appropriate: Yes
+CRA,Requested care is clinically appropriate: No
+CRC,Canceled CC consult: Unable to contact Veteran after mandated effort
+CRC,Canceled CC consult: Care is no longer required per VA
+CRC,Canceled CC consult: Care is no longer required per Veteran {explanation text}
+CRC,Canceled CC consult: Care requested covered on existing CC referral
+CRC,Canceled CC consult: Care was provided by OHI
+CRC,Canceled CC consult: Care was provided by VA appointment
+CRC,Canceled CC consult: Duplicate request
+CRC,CRC-Canceled CC consult: Entered/requested in error
+CRC,Canceled CC consult: Not administratively eligible for VA care
+CRC,Canceled CC consult: Not eligible for community care
+CRC,Canceled CC consult: Veteran deceased or incapacitated
+CRC,Canceled CC consult: Incomplete work-up {explanation text - max 600 characters}
+CRC,Canceled CC consult: Other {explanationText-600 char max}
+CRG,Canceled GEC consult: Care is no longer required per VA
+CRG,Canceled GEC consult: Care is no longer required per Veteran
+CRG,Canceled GEC consult: Care requested covered on existing CC referral
+CRG,Canceled GEC consult: Care was provided by OHI
+CRG,Canceled GEC consult: Care was provided by VA
+CRG,Canceled GEC consult: Duplicate request
+CRG,Canceled GEC consult: Entered/requested in error
+CRG,Canceled GEC consult: Geographic area has no vendors available
+CRG,Canceled GEC consult: Lack of vendor capacity exceeds 180 days
+CRG,Canceled GEC consult: Unable to contact Veteran after mandated effort
+CRG,Canceled GEC consult: Veteran deceased
+CRG,Canceled GEC consult: Veteran does not meet clinical eligibility criteria
+CRG,Canceled GEC consult: Other {Explanation text max 60 char}
+CRM,Clinical Review Method: Provider Review
+CRM,Clinical Review Method: Local RCT triage tool
+CRM,Clinical Review Method: MCG guidelines
+CRM,Clinical Review Method: InterQual criteria
+CRM,Clinical Review Method: Chief of Staff approved protocol
+CRM,Clinical Review Method: Provider Review
+CRM,Clinical Review Method: Other-{explanation text - 30 char max}
+CRV,Canceled VA Consult: Failed mandated scheduling effort
+CRV,Canceled VA Consult: Provider instructed to cancel
+CRV,Canceled VA Consult: Appointment not wanted by Veteran
+CRV,Canceled VA Consult: Care is no longer needed
+CRV,Canceled VA Consult: Duplicate request
+CRV,Canceled VA Consult: Eligibility requirements not met
+CRV,Canceled VA Consult: Entered/Requested in error
+CRV,"Canceled VA Consult: Established pt, follow up appointment scheduled"
+CRV,Canceled VA Consult: Veteran deceased or incapacitated
+CRV,Canceled VA Consult: Does not meet criteria {explanation Text}
+CRV,Canceled VA Consult: Incomplete work-up {explanation Text}
+CRV,Canceled VA Consult: Incorrect service {explanation Text}
+CRV,Canceled VA Consult: Recommend alternative to consult {explanation Text}
+CRV,Canceled VA Consult: Other {explanation Text}
+CSC,Consult stop code: {stop code}
+CSN,Clinical service: {service-first 50 characters}
+CST,Consult service type: Primary Care/Mental Health
+CST,Consult service type: Specialty Care
+CUR,CTB User Role: Scheduler
+CUR,CTB User Role: RN
+CUR,CTB User Role: Provider
+CV1,COVID-19 Priority 1: Proceed with scheduling
+CV2,COVID-19 Priority 2: Schedule after clinical review
+CV3,COVID-19 Priority 3: Schedule per local department policy
+CV4,COVID-19 Priority 4: Schedule per local department policy
+CVE,Complete via eConsult: Yes
+CVE,Complete via eConsult: No
+D,Administratively closed without records {option Text}
+DAF,DST Forwarding: Yes
+DAF,DST Forwarding: No
+DCS,Discuss with clinical staff if no appt within wait time standard
+DDD,RFS DOA Decision Date <dd/mm/yyyy>
+DDF,DoD facility contacted to request care: {facility}
+DDR,Date community care records received: {mm/dd/yyyy}
+DDS,RFS Sent for DOA Review: {mm/dd/yyyy}
+DDU,Urgency: Urgent - 90 minutes
+DDU,Urgency: Routine - 2 Business days
+DLA,DOAMS List reviewed: Does not require clinical review
+DLC,DOAMS List reviewed: Clinical review required
+DLS,Date letter sent: {Date Sent}
+DOK,OK to leave appt. details with: Caregiver DOK ----------
+DOK,DOK-OK to leave appt. details with: Daughter DOK ----------
+DOK,DOK-OK to leave appt. details with: Family DOK ----------
+DOK,DOK-OK to leave appt. details with: Son DOK ----------
+DOK,DOK-OK to leave appt. details with: Spouse DOK ----------
+DOK,OK to leave appt. details with: Other-{explanation 600 char max} DOK ----------
+DOR,RFS supporting documentation reviewed
+DP,Scheduling plans discussed with ordering provider.
+DRS,Date community care records sent for scanning: {mm/dd/yyyy}
+DSP,DST data saved prior to signing consult
+DSR,RFS date Scanned: <mm/dd/yyyy>
+DT1,Veteran First Day Preference: Any Day
+DT1,Veteran First Day Preference: Weekdays
+DT1,Veteran First Day Preference: Weekends
+DT1,Veteran First Day Preference: Monday
+DT1,Veteran First Day Preference: Tuesday
+DT1,Veteran First Day Preference: Wednesday
+DT1,Veteran First Day Preference: Thursday
+DT1,Veteran First Day Preference: Friday
+DT1,Veteran First Day Preference: Saturday
+DT1,Veteran First Day Preference: Sunday
+DT2,Veteran Second Day Preference: {see options above}
+DT3,Veteran Third Day Preference: {see options above}
+DTP,Appointment day-time preference: No preference
+DU-,Documents uploaded to HSRM.
+DVE,DST VistA Error:
+EEF,Extra scheduling effort: 1 additional call
+EEF,Extra scheduling effort: 1 additional letter
+EEF,Extra scheduling effort: 2 additional calls
+EEF,Extra scheduling effort: Continue calling while waiting on response
+EEF,Extra scheduling effort: Other-{explanation text - 30 char max}
+EST,"Established patient, schedule appointment then cancel consult"
+FUD,Community Care Appointment scheduled/re-scheduled
+FUD,CC Provider needs more time to schedule appt. Follow up in 3 days
+FUD,"No answer, left message requesting return phone call. Follow up in 3 days."
+FUD,Unsuccessful Scheduling Effort made by CC Provider.
+FUV,Follow up communication with provider/vendor to check on status
+GAP,CC approved: Bowel & Bladder-1720C
+GAP,CC approved: CSP Community Adult Day Health Care Respite–1720G-8210
+GAP,CC approved: CSP Community Nursing Home Respite–1720G-8210
+GAP,CC approved: CSP Skilled Respite—1720G-8210
+GAP,CC approved: CSP Home Respite–1720G-8210
+GAP,CC approved: CSP Home Health Care Oversight–1720G-8210
+GAP,CC approved: Community Adult Day Health Care-1720
+GAP,CC approved: Community Adult Day Health Care Respite-1720B
+GAP,CC approved: Community Nursing Home-1720
+GAP,CC approved: Community Nursing Home Respite-1720B
+GAP,CC approved: Home Health Care-1720C
+GAP,CC approved: Home Health Care-(112)1720G
+GAP,CC approved: Home Infusion-1720C
+GAP,CC approved: Homemaker/Home Health Aide-1720C
+GAP,CC approved: Home Respite-1720B
+GAP,CC approved: Home Respite-(110)1720G
+GAP,CC approved: Hospice/Palliative Care-1720C
+GAP,CC approved: PACE-1720C
+GAP,CC approved: TBrain Injury Residential Rehabilitation–1703
+GAP,CC approved: Veteran Directed Care-1720C
+GDR,GEC DOA Review: Service is clinically appropriate
+GDR,GEC DOA Review: Service is NOT clinically appropriate
+GDR,GEC DOA Review: Waiting on DOA clinical review
+GDR,GEC referral will be managed using HSRM: Yes
+GDR,GEC referral will be managed using HSRM: No
+GVM,Clinical Review Method: MCG guidelines
+GVM,Clinical Review Method: InterQual criteria
+GVM,Clinical Review Method: Chief of Staff approved Protocol
+HAR,Hardship request approved by COS or designee: 6 months
+HAR,Hardship request approved by COS or designee: 12 months
+HDL,Hardship decision letter sent to Veteran: {mm/dd/yyyy}
+HDR,Hardship request disapproved by COS or designee
+HEC,Pending HEC update: {HEC text}
+HR-,"High risk consult, DO NOT CANCEL without clinical review"
+IAV,Veteran informed of appt via: Email
+IAV,Veteran informed of appt via: Mail
+IAV,Veteran informed of appt via: MyHealtheVet
+IAV,Veteran informed of appt via: Phone
+IAV,Veteran informed of appt via: Phone and mail
+IAV,Veteran informed of appt via: Text
+IAV,Veteran informed of appt via: Other-{text}
+ICR,Initiate Community Care Referral
+INF,Veteran informed of Community Care eligibility
+L1-,Unable to contact letter sent by mail to Veteran.
+L1C,Community Care unable to contact letter sent by Mail.
+LC-,Above letter sent by Certified Mail.
+LCC,Above letter sent by Certified Mail.
+LR-,"Low risk clinic/consult, may cancel after 1 missed appointment"
+LSV,Letters sent to Veteran: No show letter
+LSV,Letters sent to Veteran: Veteran Self Scheduling 14 Day letter
+LSV,Letters sent to Veteran: Veteran Self Scheduling 7 Day letter
+MA1,First missed CC Appointment: Patient No Show for appointment
+MA1,First missed CC Appointment: Appointment cancelled by patient
+MA1,First missed CC Appointment: Appointment cancelled by clinic
+MA2,Second missed CC Appointment: Patient No Show for appointment
+MA2,Second missed CC Appointment: Appointment cancelled by patient
+MA2,Second missed CC Appointment: Appointment cancelled by clinic
+MA3,Third or more missed CC Appointment: Patient No Show for appointment
+MA3,Third or more missed CC Appointment: Appointment cancelled by patient
+MA3,Third or more missed CC Appointment: Appointment cancelled by clinic
+ME-,May cancel if Veteran fails to respond to mandated scheduling effort
+MLD,Appt modality discussed with Veteran: In-person appointment
+MLD,Appt modality discussed with Veteran: Video to Clinic Telehealth (CVT)
+MLD,Appt modality discussed with Veteran: Video To Home Telehealth (VVC)
+MLD,Appt modality discussed with Veteran: Telephone appointment
+MLD,Appt modality discussed with Veteran: Store and Forward telehealth
+MLD,Appt modality discussed with Veteran: Other: {Other text}
+MLS,Willing to travel up to (miles): {distance}
+MOK,OK to leave appt. details on voice mail.
+NAA,Next available appointment: {mm/dd/yyyy}
+NAB,Next available bed:
+NR-,No records received after three attempts
+NRC,RFS decision sent to CC provider {mm/dd/yyyy}
+NRD,Requesting provider notified of RFS decision: {mm/dd/yyyy}
+NRL,RFS decision sent to Veteran and CC provider <dd/mm/yyyy>
+NRL,RFS decision sent to Veteran and CC provider: {mm/dd/yyyy}
+NRV,RFS decision sent to Veteran {mm/dd/yyyy
+OCC,OK to send to Community Care if no appt within wait time standard
+ODV,All available appointment options discussed and offered to Veteran
+ODV,All available appointment options discussed with Veteran
+OTP,Veteran OK to see other than Preferred Provider: Yes
+OTP,Veteran OK to see other than Preferred Provider: No
+PB-,Phone contact number bad/incorrect or disconnected.
+PFP,Veteran's Preferred Provider {multi-line text} PFP----------
+PID,Patient Indicated Date: {Patient Indicated Date}
+PMO,Preferred modality for this consult: Any modality/patient choice
+PMO,Preferred modality for this consult: In-person appointment
+PMO,Preferred modality for this consult: Telephone appointment
+PMO,Preferred modality for this consult: Video appointment
+PMV,Preferred modality for this consult: Any modality/patient choice
+PMV,Preferred modality for this consult: In-person appointment
+PMV,Preferred modality for this consult: Telephone appointment
+PMV,Preferred modality for this consult: Video to Home (VVC)
+PMV,Preferred modality for this consult: Clinic-to-clinic telehealth
+PMV,Preferred modality for this consult: Store and Forward telehealth
+PMV,Preferred modality for this consult: Video appointment
+PMV,Preferred modality for this consult: Clinical Resource Hub
+PMV,Preferred modality for this consult: Inter-facility consult
+PMV,Preferred modality for this consult: DOD
+PPP,Veteran expressed preference for specific community provider(s): Yes
+PPP,Veteran expressed preference for specific community provider(s): No
+PRF,Preferred notification method: Cell Phone
+PRF,Preferred notification method: Email
+PRF,Preferred notification method: Home Phone
+PRF,Preferred notification method: Mail
+PRF,Preferred notification method: MHV Secure Message
+PRF,Preferred notification method: Text
+PRQ,Provider requires records to review prior to scheduling.
+PSP,Veteran's Scheduled Provider {multi-line text} PSP----------
+PSS,Scheduling support: Veteran provided list of local network providers
+PSS,Scheduling support: Veteran referred to VA.gov
+PSS,"Scheduling support: Veteran declined support, provider identified"
+PWA,Prework acceptable for consult triage: No
+PWA,Prework acceptable for consult triage: Yes
+R1-,First attempt to get records from community care.
+R2-,Second attempt to get records from community care.
+R3-,Third attempt to get records from community care.
+RAC,Refer to Clinical Care Coordinator.
+RCR,Refer to clinical reviewer for disposition after unsuccessful scheduling effort
+RCT,Referral Coordination Team Member
+RCV,Returned from CC Vendor: Appointed with Incorrect Provider / Type of Care RCV---------
+RCV,Returned from CC Vendor: Unable to contact Veteran in required time of approved referral receipt RCV---------
+RCV,Returned from CC Vendor: Veteran Elect to Self-Schedule - Contractor returns for no activity RCV---------
+RCV,Returned from CC Vendor: Veteran No Show RCV---------
+RCV,Returned from CC Vendor: Already Appointed RCV---------
+RCV,Returned from CC Vendor: CCN Provider Not Accepting Patients RCV---------
+RCV,Returned from CC Vendor: Contractor Unable to Schedule Within Timeliness Standard RCV---------
+RCV,Returned from CC Vendor: No CCN Provider Available RCV---------
+RCV,Returned from CC Vendor: No Provider Availability within CCN Network due to COVID-19 RCV---------
+RCV,Returned from CC Vendor: Veteran Requested Non-CCN Provider RCV---------
+RCV,Returned from CC Vendor: Veteran Requested Specific Provider Outside of Network RCV---------
+RCV,Returned from CC Vendor: Duplicate RCV---------
+RCV,Returned from CC Vendor: Excluded CCN Healthcare Service RCV---------
+RCV,Returned from CC Vendor: Missing VA Data RCV---------
+RCV,Returned from CC Vendor: SEOC on Referral does not provide services needed RCV---------
+RCV,Returned from CC Vendor: VA Requested Return of VA approved Referral: Care Already Scheduled RCV---------
+RCV,Returned from CC Vendor: VA Requested Return of VA approved Referral: Care not sched w/Contract RCV---------
+RCV,Returned from CC Vendor: Veteran Deceased or Incapacitated RCV---------
+RCV,Returned from CC Vendor: Care Scheduled - Veteran Cancelled RCV---------
+RCV,Returned from CC Vendor: Veteran Declined-CCN Provider meets appointment timeliness standards RCV---------
+RCV,Returned from CC Vendor: Veteran Declined-CCN Provider meets geographic accessibility standards RCV---------
+RCV,Returned from CC Vendor: Veteran Declined-Geographic accessibility outside of standards RCV---------
+RCV,Returned from CC Vendor: Veteran Declined-Timeliness Outside Contract Appt Timeliness Standards RCV---------
+RCV,Returned from CC Vendor: Veteran Declined Care-Does not want to utilize Community Care RCV---------
+RCV,Returned from CC Vendor: Veteran Declined Care-Veteran Experiencing Transportation Challenges RCV---------
+RCV,Returned from CC Vendor: Veteran Declined Care-Veteran has COVID-19 concerns RCV---------
+RCV,Returned from CC Vendor: Veteran Declined Care-Veteran was Unaware of the Consult/Referral RCV---------
+RCV,Returned from CC Vendor: Veteran Declines Use of CCN RCV---------
+RDR,RFS Date Received: {mm/dd/yyyy}
+RDS,RFS sent for scanning: mm/dd/yyyy}
+RFA,CC Appt annotated on RFS: {mm/dd/yyyy}
+RFP,CC referral not processed: Already appointed
+RFP,CC referral not processed: DoD unable to schedule
+RFP,CC referral not processed: Duplicate referral
+RFP,CC referral not processed: Excluded CCN healthcare service
+RFP,CC referral not processed: Missing VA data
+RFP,CC referral not processed: No available appointments within 90 days
+RFP,CC referral not processed: No CCN provider available
+RFP,CC referral not processed: Unable to contact Veteran
+RFP,CC referral not processed: VA requested return
+RFP,CC referral not processed: Veteran canceled or did not attend appt.
+RFP,CC referral not processed: Veteran deceased or incapacitated
+RFP,CC referral not processed: Other {explanation Text}
+RFS,Request for Service {RFS_ID}
+RNO,Referral Number: <Referral_Number>
+RPN,Previous RFS Progress Notes Reviewed
+RPR,"Consult is related to previous referral, UCID: {ucid}"
+RR-,Records from community care received
+RRD,RFS details of what was requested: <RRD text entered> RRD----------
+RRH,Records Received via: Paper Fax
+RRH,Records Received via: eFax
+RRH,Records Received via: VHIE
+RRH,Records Received via: Secure Email
+RRH,Records Received via: US Mail
+RRH,Records Received via: EDI Claim Attachment
+RRH,Records Received via: HSRM
+RRH,Records Received via: Direct
+RRH,Records Received via: Other
+RRM,RFS Clinical Review Method: MCG Guidelines
+RRM,RFS Clinical Review Method: InterQual Criteria
+RRM,RFS Clinical Review Method: Chief of Staff approved Protocol
+RRM,RFS Clinical Review Method: RCT specialty triage guidelines
+RRM,RFS Clinical Review Method: Provider Review
+RRP,RRTP Priority status:
+RRP,RRTP Priority status:
+RSA,RFS Approved: New community care consult/order created
+RSA,RFS Approved: New in-house VA consult/order created
+RSA,RFS Approved: Request sent to primary care provider for action
+RSA,RFS Approved: Request sent to specialty care provider for action
+RSA,RFS Approved: Request sent to community care staff w/DOA for action
+RSA,RFS Approved: Request sent to provider for VA action
+RSC,RFS is already covered under existing referral
+RSC,RFS submission Complete: Yes
+RSC,RFS submission Complete: No
+RSD,RFS Disapproved: Not a covered benefit
+RSD,RFS Disapproved: Missing signature
+RSD,RFS Disapproved: Missing or insufficient documentation <multi-line text up to 600 characters> RSD----------
+RSD,RFS Disapproved: Request is not clinically appropriate
+RSD,RFS Disapproved: Other {multi-line text} RSD----------
+RSD,RFS Disapproved: Missing requesting CC provider signature
+RSD,RFS Disapproved: Request deemed not clinically appropriate by DOA <multi-line text up to 600 characters> RSD----------
+RSP,Records faxed/sent to Community Care Provider.
+RSS,RFS Date Submitted: <mm/dd/yyyy>
+SAL,Selected appointment location: Local VA Facility
+SAL,Selected appointment location: Alternate VA Facility
+SAL,Selected appointment location: DOD
+SAL,Selected appointment location: Other
+SAL,Selected appointment location: Community Care
+SAM,Selected appointment modality: In-person appointment
+SAM,Selected appointment modality: Video to Clinic Telehealth (CVT)
+SAM,Selected appointment modality: Video To Home Telehealth (VVC)
+SAM,Selected appointment modality: Telephone appointment
+SAM,Selected appointment modality: Store and Forward telehealth
+SAM,Selected appointment modality: Other
+SC1,Scheduling Priority 1: Proceed with scheduling
+SC2,Scheduling Priority 2: Schedule after clinical review
+SC3,Scheduling Priority 3: Schedule per local department policy
+SC4,Scheduling Priority 4: Schedule per local department policy
+SCS,Specific Clinical Service: {SCS text}
+SDR,RFS Sent for DOA Review: <mm/dd/yyyy>
+SEO,VHA Office of Community Care {multi-line text} SEO---------- /r/n
+SEV,CC Eligibility: Grandfathered
+SEV,CC Eligibility: Hardship
+SEV,CC Eligibility: No full-service VHA facility
+SEV,CC Eligibility: Drive time
+SEV,CC Eligibility: COMPACT
+SEV,CC Eligibility: HEC update pending
+SEV,CC Eligibility: Specific clinical service not available at VA
+SEV,CC Eligibility: Wait time
+SEV,CC Eligibility: 1703(e)
+SEV,CC Eligibility: BMI-Nature of the care or services required by the Veteran
+SEV,CC Eligibility: BMI-Frequency the Veteran requires
+SEV,CC Eligibility: BMI-Unusual or excessive burden UEXB-The need for an attendant
+SEV,CC Eligibility: BMI-Potential for improved continuity of care
+SEV,CC Eligibility: BMI-Unusual or excessive burden UEXB-Medical condition affects travel
+SEV,CC Eligibility: Drive time (specific clinical service)
+SEV,CC Eligibility: BMI-Distance between the Veteran and the facility
+SEV,CC Eligibility: BMI-Timeliness of available appointments
+SEV,CC Eligibility: BMI-Quality of the care provided
+SEV,CC Eligibility: BMI-Unusual or excessive burden UEXB-Geographical or environment factors
+SEV,CC Eligibility: BMI-Unusual or excessive burden UEXB-Care or service availability
+SEV,CC Eligibility: BMI-Unusual or excessive burden UEXB-Compelling reason to receive non VA care
+SEV,CC Eligibility: Eligibility previously established
+SFD,Significant Finding Diagnosis associated with significant finding: {diagnosis} Follow up Actions required by referring provider: {multi-line text} Is there an associated RFS? No Is there an associated RFS? Yes Warm handoff and discussed with: {staff} Records received via: Paper FAX Records received via: eFAX Records received via: VHIE Records received via: Secure email Records received via: US Mail Records received via: EDI Claim Attachment Records received via: HSRM Records received via: Direct - Directly from Veteran Records received via: Other-{explanation Text} Date of Appt/Visit: {mm/dd/yyyy} Provider: {provider} Site/Facility: {site/facility name} Diagnosis: <ECD> Specialty: <ECS> Service: <ESR> Surgery/procedure complete? N/A | No | Yes SFD----------
+SLD,Scheduling location discussed with Veteran: Local VA Facility
+SLD,Scheduling location discussed with Veteran: DOD
+SLD,Scheduling location discussed with Veteran: Other
+SLD,Scheduling location discussed with Veteran: Community Care
+SUR,SAR/RFS Urgency: Routine
+SUR,SAR/RFS Urgency: Within 48 hours
+SUR,SAR/RFS Urgency: Within 1 week
+SUR,SAR/RFS Urgency: Within 1 month
+SV-,Spoke with Veteran/caregiver
+SV-,Spoke with Veteran/caregiver: Veteran contacted community care staff
+SV-,Spoke with Veteran/caregiver: community care staff contacted Veteran
+SV1,Scheduling Priority 1: Proceed with scheduling
+SV2,Scheduling Priority 2: Schedule after clinical review
+SV3,Scheduling Priority 3: Schedule per local department policy
+SV4,Scheduling Priority 4: Schedule per local department policy
+TI1,Veteran First Time Preference: All Day
+TI1,Veteran First Time Preference: Morning
+TI1,Veteran First Time Preference: Afternoon
+TI1,Veteran First Time Preference: Evening
+TI2,Veteran Second Time Preference: {see options above}
+TI3,Veteran Third Time Preference: {see options above}
+US1,Unable to Schedule: Prefers VA/No capacity
+US2,Unable to Schedule: No comparable service in the community
+US3,Unable to Schedule: Receiving VA care/Awaiting specialized service
+US4,Unable to Schedule: Not receiving VA care/Awaiting specialized care
+USG,Unable to Schedule: Internal VA Barriers: Budget Resources
+USG,Unable to Schedule: Internal VA Barriers: Internal VA Barriers: Staffing
+USG,Unable to Schedule: Internal VA Barriers: Temporary lack of vendor capacity
+V1M,based on the medical condition of the Veteran
+V1N,based on the nature of the care or services
+V1T,based on the travel involved
+V2M,based on the medical condition of the Veteran
+V2N,based on the nature of the care or services
+V2T,based on the travel involved
+V3M,based on the medical condition of the Veteran
+V3N,based on the nature of the care or services
+V3T,based on the travel involved
+VAT,Veteran willing to accept telehealth/virtual care appt.
+VC-,"Veteran Contacted, wants to coordinate scheduling at a later date"
+VC1,Obtaining the required care/services in a VA facility is Impracticable/unavailable
+VC1,Obtaining the required care/services in a VA facility is Clinically Inadvisable
+VC2,Obtaining the required care/services through use of a third-party administrator (TPA) contract is Impracticable/unavailable Impracticable/unavailable
+VC2,Obtaining the required care/services through use of a third-party administrator (TPA) contract is Clinically Inadvisable
+VC3,Obtaining the required care/services through use of an existing or new Acquisition Regulation (FAR) -based acquisition is Impracticable/unavailable
+VC3,Obtaining the required care/services through use of an existing or new Acquisition Regulation (FAR) -based acquisition is Clinically Inadvisable
+VCA,Is a VCA being used for this referral? NO
+VCA,Is a VCA being used for this referral? YES
+VCC,Veteran CC Option: OPT-IN
+VCC,Veteran CC Option: OPT-OUT
+VCC,Veteran CC Option: TBD/DEFERRED
+VCG,Veteran caregiver: Individual caregiver
+VCG,Veteran caregiver: Caregiver agency
+VCG,Veteran caregiver: Both individual and agency caregivers
+VCG,Veteran caregiver: Veteran does not rely on a caregiver
+VCG,Veteran caregiver: Unknown
+VCG,Veteran caregiver contact information: {Caregiver information} VCD----------
+VCP,Community Provider: <Provider name>
+VDC,"Veteran contacted, declines CC consult"
+VDC,"Veteran contacted, declines CC consult"
+VDS,CC referral disposition: Cancel consult
+VDS,CC referral disposition: Forward to in-house service for appointing
+VDS,CC referral disposition: Refer to clinical reviewer for disposition
+VDS,CC referral disposition: Resubmit new referral authorization to vendor
+VDS,CC referral disposition: VA community care office to schedule
+VDS,"CC referral disposition: UNABLE TO SCHEDULE, waiting on care"
+VDS,CC referral disposition: Other {explanation Text}
+VDV,"Veteran contacted, declines VA consult"
+VDV,"Veteran contacted, declines VA consult"
+VNT,Veteran is not willing to accept telehealth care appt.
+VRD,Veteran reported deceased
+VSP,Veteran scheduling preference: VA schedules
+VSP,Veteran scheduling preference: Veteran self-schedules
+VSP,Veteran scheduling preference: Community provider schedules
+VSP,Veteran scheduling preference: No preference
+VT5,VEText message sent: First VA Contact Attempt
+VT5,VEText message sent: Second VA Contact Attempt
+VT5,VEText message sent: Third VA Contact Attempt
+VT5,VEText message sent: Fourth or more VA Contact Attempt

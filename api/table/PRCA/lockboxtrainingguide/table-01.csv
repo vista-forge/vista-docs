@@ -1,0 +1,13 @@
+AR Menu Option,Action
+Deposit Processing,Select to process deposits.
+Receipt Processing,Select to process receipts.
+Link Payment To Account,Select to link an unmatched payment to an account.
+Account Profile,Profile a patient's account.
+Bill Profile,Profile a bill.
+Bill Transactions,List all the transactions for a bill.
+Transaction Profile,Profile a transaction recorded against a bill.
+List Of Receipts Report,Print a list of receipts opened between selected date ranges.
+Extended Check/Credit Card Search,Search all payments for a check or credit card number.
+Patient Payment/Refund Transaction History Inquiry,Lists a history of payment/refund transactions for a patient for a specified date range.
+Release Holds on AR,"Select to release holds on Means Test bills. When a payment is received from an insurance company, any holds on bills to be sent to the patient need to be removed and the patient should be billed. This option allows the user to forward the bills from MCCR to AR to start the collection process."
+Third Party Joint Inquiry,Set of actions and screens for Third Party AR/IB Joint Inquiry. Provides detailed information on any third party claim.

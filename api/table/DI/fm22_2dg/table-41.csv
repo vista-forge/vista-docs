@@ -1,0 +1,15 @@
+Code,Description
+202,Incorrect parameter was passed.
+312,Required identifier is missing.
+409,File does not exist.
+501,Field does not exist.
+520,A word-processing field was specified.
+525,"Multiple specified, but no fields in subfile chosen."
+1810,Data could not be moved into M environment.
+1812,No data found in host file.
+1820,Format could not be found in the Foreign Format file.
+1821,Inconsistencies in the format chosen.
+1822,Incorrect data length for a fixed length format.
+1833,Inconsistency involving the “F” flag.
+1850,Error in device selection or queuing setup.
+1870,The **IMPORT** template does not exist for the file.

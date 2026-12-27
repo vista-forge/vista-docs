@@ -1,0 +1,47 @@
+Name,Description,Clinical Transaction Type,Include/ Exclude,MDRO-PT Program Response
+AMBULATORY CARE (OPT-AC),Admission to the VA facility from the Ambulatory Care (A/C) rolls.,Admission,Include,Admission
+DIRECT,Direct admission to the VA facility for treatment.,Admission,Include,Admission
+NON-SERVICE CONNECTED (OPT-NSC),Admission for inpatient treatment from the facility OPT-NSC program.,Admission,Include,Admission
+NON-VETERAN (OPT-NVE),Admission of a patient who is not a veteran applicant for inpatient treatment.,Admission,Include,Admission
+OPT-SC,Admission for inpatient treatment from the facility OPT-SC program.,Admission,Include,Admission
+PRE-BED CARE (OPT-PBC),Admission from the OPT-PBC program for inpatient treatment.,Admission,Include,Admission
+READMISSION TO IMLTC/NHCU/DOMICILIARY,Readmission to NHCU or Domiciliary within 30 days of last discharge from NHCU/Domiciliary.,Admission,Include,Admission
+TO ASIH,To the parent VA Hospital from the VANH or VAD in Absent Sick in Hospital (ASIH) status. Does not cause discharge from sending facility.,Admission,Include,Admission
+TRANSFER IN,Transfer in (admission) from another VA facility to this VA facility.,Admission,Include,Admission
+WAITING LIST,Admission type to be used when admitting a patient from a waiting list.,Admission,Include,Admission
+CHECK-IN LODGER,Check a lodger into the VA facility without impacting census data.,Check-in lodger,Exclude,Excluded
+CHECK-IN LODGER (OTHER FACILITY),Check a lodger into a non-VA facility such as a local hotel.,Check-in lodger,Exclude,Excluded
+CHECK-OUT LODGER,Check a lodger out of lodger status from either VA or non-VA facility.,Check-out lodger,Exclude,Excluded
+CONTINUED ASIH (OTHER FACILITY),Discharge from the parent facility to ASIH in another VA (or non-VA) facility. Patient must have been sent to parent facility in ASIH status originally.,Discharge,Exclude,Excluded
+DEATH,Expired while in receipt of inpatient care either in VA facility or in non-VA facility under VA auspices. Autopsy was NOT accomplished.,Discharge,Include,Discharge
+DEATH WITH AUTOPSY,Expired while in receipt of inpatient care either in VA facility or in non-VA facility under VA auspices. Autopsy was accomplished.,Discharge,Include,Discharge
+DISCHARGE FROM IMLTC/NHCU/DOM WHILE ASIH,This movement type is used when discharging a patient from the NHCU/DOM ward prior to his hospital discharge and prior to 30 days. Use this type when it is evident that the patient will not return to the NHCU/DOM ward.,Discharge,Exclude,Excluded
+DISCHARGE TO CNH,Discharge type for the AMIE package for use when discharging a patient to a community nursing home.,Discharge,Include,Discharge
+FROM ASIH,Discharge from VAH ASIH status with resumption of VANH/VAD episode of care.,Discharge,Include,Discharge
+IRREGULAR,Discharge from inpatient treatment against medical advice.,Discharge,Include,Discharge
+NON-BED CARE,Discharge from inpatient treatment to the NBC (Non-bed care) rolls.,Discharge,Exclude,Excluded
+NON-SERVICE CONNECTED (OPT-NSC),Discharge from inpatient treatment to the facility OPT-NSC rolls.,Discharge,Include,Discharge
+NON-VETERAN,Discharge of a patient from inpatient care who was treated in a status other than as a veteran.,Discharge,Include,Discharge
+OPT-SC,Discharge from inpatient treatment to the OPT-SC rolls.,Discharge,Include,Discharge
+REGULAR,Regular discharge from inpatient treatment.,Discharge,Include,Discharge
+TO DOM FROM HOSP,Discharge type created for the AMIE package to be used when discharging a hospital patient for admission to a domiciliary ward.,Discharge,Include,Discharge
+TO IMLTC/NHCU FROM DOM,Discharge type created for AMIE for use when discharging a patient from a ward for admission to a nursing home care unit.,Discharge,Exclude,Excluded
+TO IMLTC/NHCU FROM HOSP,Discharge type created for the AMIE package used when discharging a hospital patient to the nursing home care unit.,Discharge,Include,Discharge
+TRANSFER OUT,Transfer out (discharge) to another VA facility from this VA facility.,Discharge,Include,Discharge
+VA IMLTC/NHCU TO CNH,Discharge type added for the AMIE package to be used when discharging a patient from a VA nursing home care unit to a community nursing home.,Discharge,Include,Discharge
+WHILE ASIH,Discharge from VAD/VANH while in an ASIH status at other facility either by termination of inpatient care or exceeding the 30-day ASIH period.,Discharge,Exclude,Excluded
+PROVIDER/SPECIALTY CHANGE,"Change of provider and/or treating specialty without any other change in status, i.e., ward, room remain same as prior to change.",Specialty transfer,Exclude,Excluded
+AUTH ABSENCE 96 HOURS OR LESS,Transfer to an absence (pass) of 96 hours or less.,Transfer,Exclude,Excluded
+AUTHORIZED ABSENCE,To an authorized absence status of more than 96 hours but not greater than 7 days for hospital or 30 days for NHCU/Domiciliary.,Transfer,Include,Discharge
+CHANGE ASIH LOCATION (OTHER FACILITY),Continuation of ASIH status but to another VA or Non-VA facility at VA expense. [Previously called CONTINUED ASIH (OTHER FACILITY)],Transfer,Exclude,Excluded
+FROM ASIH (VAH),Return to NHCU or Domiciliary within the 30-day timeframe from Absence Sick in Hospital status.,Transfer,Include,Admission
+FROM AUTH. ABSENCE OF 96 HOURS OR LESS,Return from a pass status which didn't exceed 96 hours in duration.,Transfer,Exclude,Excluded
+FROM AUTHORIZED ABSENCE,Return from authorized absence which was scheduled for greater than 96 hours.,Transfer,Include,Admission
+FROM AUTHORIZED TO UNAUTHORIZED ABSENCE,Transfer from an authorized absence status to an unauthorized absence status.,Transfer,Exclude,Excluded
+FROM UNAUTHORIZED ABSENCE,Return from an unauthorized absence status within the 30-day limit (hospital) or 90-day limit (NHCU/Domiciliary).,Transfer,Include,Admission
+FROM UNAUTHORIZED TO AUTHORIZED ABSENCE,Transfer from unauthorized absence to authorized absence status.,Transfer,Exclude,Excluded
+INTERWARD TRANSFER,Transfer from one ward location in the VA facility to another.,Transfer,Include,Transfer
+RESUME ASIH IN PARENT FACILITY,Return to the parent VAH to continue ASIH status after being ASIH in another VA or non-VA facility. [Previously called CONTINUED ASIH],Transfer,Include,Admission
+TO ASIH (OTHER FACILITY),To Absent Sick in Hospital Status (ASIH) to somewhere other than the parent VA Hospital.,Transfer,Include,Discharge
+TO ASIH (VAH),Transfer from NHCU/Domiciliary to VA hospital for further care in Absent Sick in Hospital status. Can't exceed 30 days in duration.,Transfer,Include,Discharge
+UNAUTHORIZED ABSENCE,To an unauthorized absence status of not more than 30 days for hospital or 90 days for NHCU/Domiciliary.,Transfer,Include,Discharge

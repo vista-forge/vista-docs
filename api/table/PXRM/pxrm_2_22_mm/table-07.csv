@@ -1,0 +1,18 @@
+Finding Type,Source File Number,Abbreviation
+Drug,50,DR
+Education Topic,9999999.09,ED
+Exam,9999999.15,EX
+Health Factor,9999999.64,HF
+Immunization,9999999.14,IM
+Laboratory Test,60,LT
+MH Tests and Surveys,601.71,MH
+Orderable Item,101.43,OI
+Radiology Procedure,71,RP
+Reminder Computed Finding,811.4,CF
+Reminder Taxonomy,811.2,TX
+Reminder Term,811.5,RT
+Skin Test,9999999.28,ST
+VA Drug Class,50.605,DC
+VA Generic,50.6,DG
+Vital Measurement,120.51,VM
+Reminder Location List,810.9,RL

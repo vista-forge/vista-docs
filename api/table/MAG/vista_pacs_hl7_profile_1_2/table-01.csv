@@ -1,0 +1,17 @@
+[ { ROL } ],Role,RE,[0..2],12
+[ { DB1 } ],Disability Information,X,[0..0],3
+[ { OBX } ],Observation / Result,R,[2..2],7
+[ { AL1 } ],Allergy Information,RE,[0..99],3
+[ { DG1 } ],Diagnosis Information,RE,[0..1],6
+[ DRG ],Diagnosis Related Group,X,[0..0],6
+[ { PR1,Procedures,X,[0..0],6
+[ { ROL } ],Role,X,[0..0],12
+} ],,,,
+[ { GT1 } ],Guarantor,X,[0..0],6
+[ { IN1,Insurance,X,[0..0],6
+[ IN2 ],Insurance Additional Info.,X,[0..0],6
+[ { IN3 } ],Insurance Additional Info. – Cert.,X,[0..0],6
+} ],,,,
+[ ACC ],Accident Information,X,[0..0],6
+[ UB1 ],Universal Bill Information,X,[0..0],6
+[ UB2 ],Universal Bill 92 Information,X,[0..0],6

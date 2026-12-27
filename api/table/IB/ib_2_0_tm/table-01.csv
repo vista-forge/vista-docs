@@ -1,0 +1,19 @@
+Sub-Namespace,Description
+IBACC\*,ACC Automated Claims Processing
+IBCAP\*,Commercial auto processing
+IBCD\*,AUTOBILLER
+IBCE\*,Electronic Billing and related utilities
+IBCN\*,Insurance related routines
+IBCNE\*,eIV routines
+IBCNH\*,Health Plan Identifier (HPID) related routines
+IBCNICB\*,DSS owned for ICBWeb related code
+IBCNINS\*,Main night driver for eInsurance eBusiness and other insurance utilities
+IBCNIU\*,Interfacility Insurance Update (IIU) related routines
+IBCNOR\*,General insurance reports
+IBCU\*,Electronic Billing and related utilities
+IBMH\*,Mental Health (Cleland-Dole and other Mental Health utilities)
+IBNCP\*,Electronic Pharmacy
+IBRFI\*,277RFAI transaction
+IBTAS\*,Transaction Application Suite (TAS)
+IBTR\*,CLAIMS TRACKING
+IBUC\*,Urgent Care

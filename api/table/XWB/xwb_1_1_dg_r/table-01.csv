@@ -1,0 +1,39 @@
+Read-only,RunTime only,Property
+"<img src=""3a85727458d9b2ea4f9e104e32efaec89c9584b9968592c1aac596a2ae97c3e7.png"" alt=""Read-only Icon"" />","<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>BrokerVersion Property (read-only)</u>
+"<img src=""3a85727458d9b2ea4f9e104e32efaec89c9584b9968592c1aac596a2ae97c3e7.png"" alt=""Read-only Icon"" />","<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>CCOWLogonIDName Property (read-only)</u>
+"<img src=""3a85727458d9b2ea4f9e104e32efaec89c9584b9968592c1aac596a2ae97c3e7.png"" alt=""Read-only Icon"" />","<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>CCOWLogonIDValue Property (read-only)</u>
+"<img src=""3a85727458d9b2ea4f9e104e32efaec89c9584b9968592c1aac596a2ae97c3e7.png"" alt=""Read-only Icon"" />","<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>CCOWLogonName Property (read-only)</u>
+"<img src=""3a85727458d9b2ea4f9e104e32efaec89c9584b9968592c1aac596a2ae97c3e7.png"" alt=""Read-only Icon"" />","<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>CCOWLogonNameValue Property (read-only)</u>
+"<img src=""3a85727458d9b2ea4f9e104e32efaec89c9584b9968592c1aac596a2ae97c3e7.png"" alt=""Read-only Icon"" />","<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>CCOWLogonVpid Property (read-only)</u>
+"<img src=""3a85727458d9b2ea4f9e104e32efaec89c9584b9968592c1aac596a2ae97c3e7.png"" alt=""Read-only Icon"" />","<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>CCOWLogonVpidValue Property (read-only)</u>
+,,<u>ClearParameters Property</u>
+,,<u>ClearResults Property</u>
+,,<u>Connected Property</u>
+"<img src=""3a85727458d9b2ea4f9e104e32efaec89c9584b9968592c1aac596a2ae97c3e7.png"" alt=""Read-only Icon"" />",,<u>Contextor Property</u>
+"<img src=""3a85727458d9b2ea4f9e104e32efaec89c9584b9968592c1aac596a2ae97c3e7.png"" alt=""Read-only Icon"" />","<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>CurrentContext Property (read-only)</u>
+,,<u>DebugMode Property</u>
+,,<u>KernelLogIn Property</u>
+,,<u>ListenerPort Property</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>LogIn Property</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>OnRPCBFailure Property</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>Param Property</u>
+,,<u>RemoteProcedure Property</u>
+,,<u>Results Property</u>
+"<img src=""3a85727458d9b2ea4f9e104e32efaec89c9584b9968592c1aac596a2ae97c3e7.png"" alt=""Read-only Icon"" />","<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>RPCBError Property (read-only)</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>RPCTimeLimit Property</u>
+,,<u>RPCVersion Property</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>SecurityPhrase Property</u>
+,,<u>Server Property</u>
+,,<u>ShowCertDialog Property</u>
+,,<u>ShowErrorMsgs Property</u>
+"<img src=""3a85727458d9b2ea4f9e104e32efaec89c9584b9968592c1aac596a2ae97c3e7.png"" alt=""Read-only Icon"" />","<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>Socket Property (read-only)</u>
+,,<u>SSHHide Property</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>SSHport Property</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>SSHpw Property</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>SSHUser Property</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>SSOiToken Property (TRPCBroker Component)</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>SSOiSECID (TRPCBroker Component)</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>SSOiADUPN Property (TRPCBroker Component)</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>SSOiLogonName Property (TRPCBroker Component)</u>
+"<img src=""3a85727458d9b2ea4f9e104e32efaec89c9584b9968592c1aac596a2ae97c3e7.png"" alt=""Read-only Icon"" />","<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>User Property</u>
+,"<img src=""921e0d4be22b7c3cf975df6290bc1ab0c87594ad1018299866c1c7d00efaaceb.png"" alt=""Run-time Icon"" />",<u>UseSecureConnection Property</u>

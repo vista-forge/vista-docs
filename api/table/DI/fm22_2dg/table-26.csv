@@ -1,0 +1,13 @@
+Code,Description
+120,Error occurred during execution of a FileMan hook.
+299,Ambiguous value. (Variable Pointer data type only.)
+405,The file is uneditable.
+520,The field’s data type or INPUT transform is inappropriate.
+602,The entry cannot be edited.
+701,Value is invalid.
+710,The field is uneditable.
+712,An inappropriate deletion of a field’s value is being attempted.
+740,A duplicate key is produced by a field’s new value.
+742,A value for a field in a key is being deleted.
+744,Not all fields in a key have a value.
+1610,Help was improperly requested.

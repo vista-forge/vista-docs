@@ -1,0 +1,16 @@
+col_1,col_2
+Perform This Action:,To Make This Occur:
+Click,To perform an action by pressing and releasing the mouse button quickly.
+Double-click,To press and release the mouse button twice in quick succession.
+Right Click,To display the Right Click drop-down menu on the VDL.
+Ctrl+Click,"To individually select multiple medication orders on the VDL, so you can mark them with the same administration status, to select multiple patients when printing selected patients on a Ward, or to select multiple medications in the search results window of the Medication Therapy report."
+Shift+Click,"To select a range of medication orders, on the VDL, so you can mark them with the same administration status, or a range of patients when printing selected patients on a Ward, or a range of medications in the search results window of the Medication Therapy report."
+Ctrl+A,"To select all patients listed on a selected Ward, in reports where you can print selected patients on a Ward, or to select all medications in the search results window of the Medication Therapy report."
+Choose,"To pick an item (i.e., a command from a menu) to perform an action."
+Enter,To accept and save changes.
+OK,To accept and save changes.
+Press,To hold down a key on the keyboard to perform an action.
+Select,To choose (or highlight) an item by clicking on it.
+Tab,To move from one text box or field to another in a dialog box.
+Tap,To perform an action by pressing and releasing the stylus quickly.
+Type,To enter information in a text box or a field in a dialog box or the VDL.

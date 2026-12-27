@@ -1,0 +1,11 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7
+**File**,**Number**,**DD Access**,**RD Access**,**WR Access**,**DEL Access**,**LAYGO Access**
+PROS LAB HRS DATE,664.3,@,,,,
+PROS LAB/REST WS,664.4,@,@,@,@,@
+PROS PATIENT,665,@,,,@,
+PROS HOME/ LIAISON VISITS,665.1,@,,,,
+PROS LETTER,665.2,@,,,@,
+PROS LTR TRANS,665.4,@,,,,
+VEH OF RECORD,667,@,,,@,
+PROS AUTO AD EQUIP,667.1,@,,,@,
+AUTO AD MANUFAC,667.2,@,,,@,

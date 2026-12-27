@@ -1,0 +1,10 @@
+ID,File,Field,PFOP / M Diagnostic Business Rule,VPFS Business Rule (Minimum Requirements to Migrate),Comment
+33,470,"AMOUNT RESTRICTED PER MONTH / WEEK, #17, 18",Restricted Monthly Amount cannot be less than the Weekly Amount.,Restricted Monthly Amount cannot be less than the Weekly Amount.,
+,470,"MONTHLY RESTRICTION BALANCE 1, #21",NA,"Monthly Restricted Balance cannot be less than 0 or greater than 99,999.",Not checked in M Diagnostic.
+,470,"WEEKLY RESTRICTION BALANCE 1, #22",NA,"Weekly Restricted Balance cannot be less than 0 or greater than 99,999.",Not checked in M Diagnostic.
+34,470,MINIMUM BALANCE #1;#23,"Minimum Balance cannot be less than 0 or greater than 99,999.","Minimum Balance must be a number greater than or equal to 0, or blank. A warning will be displayed if value is greater than 99,999.",Blank value means no minimum balance.
+35,470,"MAXIMUM BALANCE #1, #24","Maximum Balance cannot be less than 0 or greater than 99,999","Maximum Balance must be a number greater than or equal to 0, or blank. A warning will be displayed if value is greater than 99,999.",Blank value means no maximum balance.
+36,470,Balance record,Missing balance record for account. Record must be present.,Balance record must exist for account.,
+37,470,"PAYEE, #1 of SubFile INCOME SOURCE #470.05",Income source Payee cannot be blank.,Income source Payee cannot be blank.,
+38,470,"AMOUNT, #2 of SubFIle INCOME SOURCE, #470.05",Income source Amount cannot be blank.,Income source Amount cannot be blank.,
+39,470,"AMOUNT, #2 of SubFIle INCOME SOURCE, #470.05","Income Amount cannot be less than 1 or greater than 99,999.00.",Income Amount must be a number greater than or equal to 0. A warning will be displayed if value,"PFOP does not allow values less than 1, but checks for values less than 1 are"

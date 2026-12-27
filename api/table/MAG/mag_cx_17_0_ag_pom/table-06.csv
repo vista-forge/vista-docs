@@ -1,0 +1,14 @@
+DICOM Modality Description,DICOM Identifier
+Audio,AU
+Document (Used for DICOM encapsulated secondary captures and scanned documents. Not equivalent to MS Word .doc files ),DOC
+Cardiac Electrophysiology (waveforms),EPS
+Fiducials,FID
+Hemodynamic Waveform,HD
+Key Object Selection,KO
+MR Spectroscopy,MS
+Presentation State (all types),PR
+Respiratory Waveform,RESP
+Radiotherapy Structure Set,RTSTRUCT
+RT Treatment Record,RTRECORD
+Radiotherapy Dose,RTDOSE
+Radiotherapy Plan,RTPLAN

@@ -1,0 +1,15 @@
+col_1,col_2,col_3,col_4
+**W00 Series**,,,
+*Warnings*,,,
+**W03**,Patient Date of Birth,Must not be all spaces.,Patient Date of Birth is all spaces. (Also see 205)
+**W04**,Patient Date of Birth,Year must not be all zeros,Patient Date of Birth Year is all zeros. (See also 205)
+**W05**,Patient Date of Birth,Must be a valid date.,Patient Date of Birth is not in a valid date format. (Also see 205)
+**W07**,Specimen Source Code,Blanks in code.,Specimen Source code is blank. (See also 310)
+**W09**,Observation Nat Lab Num,Blanks in code.,Observation Nat Lab Num is blank. (Also see 600)
+**W10**,Date of Prescription,Must not be all spaces.,Date of Prescription is all Spaces.
+**W11**,Date of Prescription,Year must not be all zeros.,Date of Prescription is all Zeros.
+**W12**,Date of Prescription,Must be a valid date.,Date of Prescription is not in a valid date format.
+**W14**,Resolve Term,Must be numeric.,Resolve Term must be numeric.
+**W15**,Days Supply,Must be numeric or blank.,Days Supply not numeric or blank.
+**W16**,Release Date,Must be numeric date. Must be a valid date. Must be less than processing date.,Release Date is invalid date or after the date of transmission.
+**W17**,Fill Date,Must be numeric date. Must be a valid date. Must be less than processing date.,Fill Date is invalid date or after the date of transmission.

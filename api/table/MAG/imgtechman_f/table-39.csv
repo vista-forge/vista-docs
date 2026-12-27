@@ -1,0 +1,10 @@
+**Message**,**Explanation**,**Action**
+Text File Corruption Error Type 1:,Text file is binary or unreadable,Restore file from jukebox/backup tapes
+Cannot determine Text file type:,Foreign text file was not likely generated on the image gateway,Restore file from jukebox/backup tapes
+Text File Corruption Error Type 2:,Text file is ASCII but has unprintable characters or truncated,Restore file from jukebox/backup tapes
+Text/Image DFN Mismatch:,Patient ID in text file does not match that in VistA,Future utility patch
+Text/Image SOP/UID Mismatch,The Series Instance UID in the text file does not match the one in VistA,Future utility patch
+Text/Image Study/UID Mismatch,The Study Instance UID in the text file does not match the one in VistA,Future utility patch
+Text/Image UID Mismatch,SOP and/or Study UID are/is blank in text file,Future utility patch
+Updated Text file,Text file has been edited,Validate file has been copied to the jukebox
+No SSN Found,Patient ID field missing in text file,Future utility patch

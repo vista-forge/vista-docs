@@ -1,0 +1,17 @@
+ERROR NUMBER,FIELD NAME,EDIT DESCRIPTION,ERROR MESSAGE
+224,Patient Zip Code,"Not required. Must be Blank or numeric. If numeric, first five digits must not be all zeros. If last four digits exist, then must be numeric.",Address Zip Code is missing or not numeric.
+235,Social Security Number,Required. Last byte must be 'P' or blank.,Pseudo SSN is not 'P' or blank.
+236,Social Security Number,Required. Must be numeric. Must be greater than zeros.,"Social Security Number is missing, or not numeric, or is equal to zeros."
+240,Period of Military Service,Must be a valid code. (Refer to table VA011),Period of Service was invalid. (Refer to table VA011).
+300 Series OBR Segment,,,
+300,Universal Service ID,Must be a valid code.,Invalid Universal Service ID
+305,Observation Date,Must be numeric date. Must be a valid date. Must be less than processing date.,Observation Date is invalid date or after the date of transmission
+307,Observation Time,"Not required Must be blank or numeric. If numeric, must be a valid time.",Observation Time is invalid.
+310,Specimen Source Code,"Not required. If not blank, must be a valid code.",Invalid Specimen Source Code (also see W07)
+315,Parent Observation ID,Not required. Must be blank or a valid code.,Invalid Parent Observation ID.
+400 Series PV1 Segment,,,
+400,Patient Class,"Required. Must be 'I', 'O', or 'U'.","Patient Class is not 'I', 'O', or 'U'."
+410,Discharge Date,Not required. Must be blank or a valid date. Must be less than or equal to processing date.,Discharge Date is invalid or after date of transmission.
+411,Discharge Time,Not required. Time must be blank or a valid time.,Discharge Time is invalid
+420,Admit Date/Time,Required. Must be numeric. Must be a valid date. Must be less than or equal to processing date.,Admit Date is invalid or after date of transmission.
+421,Admit Date/Time,Required. Time must be numeric. Must be a valid time.,Admit Time is invalid.

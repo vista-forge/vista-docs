@@ -1,0 +1,18 @@
+Central Fee Desc.,"VistA FB File,Field",Col.,Length,Data Type,Example Data
+FEE-STATION,n/a,1,6,AlphaNum,402
+FEE-PGM,n/a,7,1,AlphaNum,3=Outpt file 162 5=Invoice file 162.5 9=Rx file file 162.1 T=Travel file 162
+FEE-ACTY-CODE,n/a,8,1,AlphaNum,B=backout C=confirmed X=cancelled
+FEE-INTNL-CTL-NUM-30,n/a,9,n/a,Group,Represents the record to edit in the appropriate FB file
+FEE-INTNL-CTL-1-7,Various fields representing the record to edit,9,7,AlphaNum,0000000
+FEE-INTNL-CTL-NUM-23,Various fields representing the record to edit,16,23,AlphaNum,0000000000015609¬51¬2¬1
+FEE-CHK-NUM,"Check Number 162,35 162.5,48 162.1, 30 162,9",39,8,AlphaNum,17041297
+FEE-CHK-DATE,"Date Paid 162,12 162.5, 45 162.1,28 162,8",47,8,AlphaNum,20110314
+FEE-INT-AMT,"Interest Amount 162,41 162.5,53 162.1,35 162,14",55,8,Numeric1,00000000
+FEE-CNC-DTE,"Cancellation Date 162,36 162.5,49 162.1,31 162,10",63,8,AlphaNum,20110311 (if cancelled)
+FEE-RSN-CODE,"Reason Code 162,37 162.5,50 162.1,32 162,11",71,1,AlphaNum,U (if cancelled)
+FEE-CNC-CODE,"Cancellation Activity 162,38 162.5,51 162.1,33 162,12",72,1,AlphaNum,X (if cancelled)
+FEE-DBRS-AMT,"Dispersed Amount 162,40 162.5,52 162.1,34 162,13",73,9,Numeric1,000027741
+FEE-RTG-NUM2,"Routing Number 162,54 162.5,60",82,9,AlphaNum,256012974
+FEE-ACCT-NUM2,"Account Number 162,55 162.5,61",91,17,AlphaNum,12345678911111
+FEE-BANK2,"Financial Institution 162,56 162.5,62",108,30,AlphaNum,WELLS FARGO
+FEE-REC-END-IND,n/a,138,1,AlphaNum,$

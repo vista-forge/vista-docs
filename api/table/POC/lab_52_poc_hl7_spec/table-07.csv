@@ -1,0 +1,14 @@
+col_1,col_2
+Value,Description
+C,Record coming over is a correction and thus replaces a final result
+D,Deletes the OBX record
+F,Final results; can only be changed with a corrected result
+I,Specimen in lab; results pending
+N,Not asked
+O,Order detail description only (no result)
+P,Preliminary results
+R,Results entered – not verified
+S,Partial results
+X,Results cannot be obtained for this observation
+U,Results status change to final without retransmitting results already sent as ‘preliminary’.
+W,Post original as wrong

@@ -1,0 +1,28 @@
+Dispensing Record (DSP) 4.2A
+Data Element
+DSP – Dispensing Record Segment
+DSP01 - Reporting Status
+DSP02 - Prescription Number
+DSP03 - Date Written
+DSP04 - Refills Authorized
+DSP05 - Date Filled
+DSP06 - Refill Number
+DSP07 - Product ID Qualifier
+DSP08 - Product ID
+DSP09 - Quantity Dispensed
+DSP10 - Days Supply
+DSP11 - Drug Dosage Units Code
+DSP12 - Transmission Form of Rx Origin Code
+DSP13 - Partial Fill Indicator
+DSP14 - Pharmacist National Provider Identifier (NPI)
+DSP15 - Pharmacist State License Number
+DSP16 - Classification Code for Payment Type
+DSP17 - Date Sold
+DSP18 - RxNorm Product Qualifier
+DSP19 - RxNorm Code
+DSP20 - Electronic Prescription Reference Number
+DSP21 - Electronic Prescription Order Number
+DSP22 - Quantity Prescribed
+DSP23 - Rx SIG
+DSP24 - Treatment Type
+DSP25 - Diagnosis Code

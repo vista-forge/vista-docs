@@ -1,0 +1,10 @@
+Name:,Error: This Topic Does Not Exist
+Error,Windows Help
+message / display:,
+This topic does not exist. Contact your,
+,application vendor for
+,an updated Help file.
+,(129)
+Possible cause:,"You clicked on a help topic (button or link) which was inadvertently left out of the Help File, or for which the link was incorrectly coded in the Help File."
+Action to take:,"Click [ OK ] to return to the previous screen. Please make a note of the topic you clicked on, and then notify your supervisor of the problem. You can also try finding the topic, or related ones; see Using Help Topics (5.2.4 above). If you use these alternate methods and still cannot find the topic, please make a note of the topic you clicked on, and then notify your supervisor of the problem."
+Back to: Error Messages,

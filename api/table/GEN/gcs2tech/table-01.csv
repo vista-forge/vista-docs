@@ -1,0 +1,12 @@
+col_1,col_2,col_3
+Mark Batch for Retransmission,RETRAN^GECSE2,RETRAN^GECSCALL
+Mark Code Sheet for Rebatching,REBAT^GECSE2,REBAT^GECSCALL
+Purge Transmission Records/Code Sheets,^GECSPURG,PURGE^GECSCALL
+Review Code Sheet,REVIEW^GECSE1,REVCODE^GECSCALL
+Batches Waiting to be Transmitted,WAITBAT^GECSLIST,RBATWA^GECSCALL
+Code Sheets Ready for Batching,RBAT^GECSLIST,RCODEBA^GECSCALL
+Status of all Batches,BATCHES^GECSLIST,RSTATUS^GECSCALL
+Transmit Code Sheets,^GECSTRAN,TRANS^GECSCALL
+Retransmit Stack file Document (used for batch FINANCIAL MANAGEMENT only),(new V2.0 option),STACRETR^GECSCALL
+Stack Status Report (used for batch FINANCIAL MANAGEMENT only),(new V2.0 option),STACSTAT^GECSCALL
+User Comments (used for batch FINANCIAL MANAGEMENT only),(new V2.0 option),COMMENT^GECSCALL

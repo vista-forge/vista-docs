@@ -1,0 +1,16 @@
+Step,At this Prompt...,If User Answers with...,Then Step
+**1**,Select VAQ - PARAMETER Facility:,Name of your facility,**2**
+,,**\<Enter\>** or caret **\<^\>**,**9**
+**2**,Facility: {entry at Step 1}//,\<Enter\> to accept default,**3**
+,,Correct facility name,**3**
+,"If you are editing an existing entry, the following fields may appear with default values. You may enter a \<Enter\> to accept the default.",,
+**3**,Domain:,E-Mail address of the main facility,**4**
+,,**\<??\>** for list of domains,**3**
+**4**,Lifetime of Data:,Number of days PDX is valid (*recommend* **15** days),**5**
+**5**,Encrypt Fields:,**YES** to encrypt selected fields,**6**
+,,**NO**,**6**
+**6**,Encryption Method:,Method of encryption to use for PDX requests and unsolicited PDXs,**7**
+,,**\<??\>** For a list of encryption methods,**6**
+**7**,Default Time Limit:,"Number and letter that represent the default number of days/months/years you wish the remote system to search back through a patient’s data on applicable data segments (your system on unsolicited requests) (e.g., **30D** or **6M** or **1Y**)",**8**
+**8**,Default Occurrence Limit:,Default number of occurrences of a data segment you are asking the remote system to report (your system on unsolicited requests),**1**
+**9**,Return to the menu.,,

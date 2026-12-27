@@ -1,0 +1,13 @@
+Action,Request from OE/RR,Pharmacy accepts,Pharmacy rejects
+,,,
+Protocol,OR EVSEND PS,PS EVSEND OR,PS EVSEND OR
+Order Control,NW (new order) XO (changed order),OK (accepted) XR (new order),UA (unable to accept) UX (unable to change)
+HL7 Fields,"MSH: 1,2,3,4,5,6,7,9 PID: 3,5 PV1: 2,3 ORC: 1,2,7,9,10,12,15,16 RXO: 1,2 NTE: 1,2,3 RXC: 1,2,3,4,5 OBX: 1,2,3,5,14,16 ZRX: 1,2,3","MSH: 1,2,3,4,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3,5","MSH: 1,2,3,4,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3,12,15,16"
+,,,
+Protocol,OR EVSEND PS,,
+Order Control,ZV (verified),,
+HL7 Fields,"MSH: 1,2,3,4,5,6,7,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3,11,15",There is no return event.,
+,,,
+Protocol,OR EVSEND PS,PS EVSEND OR,PS EVSEND OR
+Order Control,CA (cancel) DC (discontinue) HD (hold) RL (release) SS (send status),CR (canceled) DR (discontinued) HR (held) OR (released) SC (status update),UC (unable to cancel) UD (unable to dc) UH (unable to hold) UR (unable to release) DE (data errors)
+HL7 Fields,"MSH: 1,2,3,4,5,6,7,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3,10,12,15,16","MSH: 1,2,3,4,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3,5","MSH: 1,2,3,4,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3,16"

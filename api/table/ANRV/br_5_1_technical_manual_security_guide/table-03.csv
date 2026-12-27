@@ -1,0 +1,19 @@
+***Library Name***,***Description***
+commons-beanutils.jar,Apache-Jakarta Commons
+commons-collections.jar,Apache-Jakarta Commons
+commons-digester.jar,Apache-Jakarta Commons
+commons-fileupload.jar,Apache-Jakarta Commons
+commons-httpclient-2.0.1.jar,Apache-Jakarta Commons
+commons-lang.jar,Apache-Jakarta Commons
+commons-logging.jar,Apache-Jakarta Commons
+commons-resources.jar,Apache-Jakarta Commons
+commons-validator.jar,Apache-Jakarta Commons
+hapi-0.4.3.jar,Open source HL7 API (Sourceforge)
+itext-1.02b.jar,Open source JAVA-PDF (Sourceforge)
+jakarta-oro.jar,Apache-Jakarta ORO
+jakarta-regexp-1.3.jar,Apache-Jakarta Regular Expressions
+junit.jar,Open source Test Class (Sourceforge)
+Jasper.jar,Jasper reports 619
+log4j-2.17.2.jar,Apache-Logging
+vha-stddata-basic-18.0.jar,VA Standard Data Service
+vha-stddata-client-18.0.jar,VA Standard Data Service

@@ -1,0 +1,25 @@
+**Field**,**HL7 Field#**,**Data Type**,**Max Length**
+Last Name,00108.1,ST,30
+SSN,00122,ST,9
+DOB,00110,TS,8
+CMOR,00756,ST,6
+ICN,00105,ST,19
+First Name,00108.2,ST,30
+Treating Facilities (multiple entries possible),00169,ST,999
+Date of Death,00740,TS,8
+Middle Name,00108.3,ST,16
+Sex,00111,ST,1
+POB- City,00126.1,ST,30
+POB – State,00126.2,ST,3
+Name Prefix,00108.5,ST,15
+Name Suffix,00108.4,ST,10
+Mother's Maiden Name,00109.1,ST,20
+Claim Number,ZEL6,ST,9
+MPI DUP CASE#,CASE#,ST,69
+POW Status,POW,ST,1
+Multiple Birth Indicator,00127,ST,1
+Alias Last Name,00112.1,ST,30
+Alias First Name,00112.2,ST,25
+Alias Middle Name,00112.3,ST,25
+Alias Prefix,00112.5,ST,10
+Alias Suffix,00112.4,ST,10

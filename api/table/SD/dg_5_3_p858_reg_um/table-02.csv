@@ -1,0 +1,19 @@
+**Action**,**Mnemonic**,**Description**
+Add/Edit Catastrophic Disability,AE,Lets users who hold the DGENCD ADD/EDIT security key add a CD evaluation or edit an existing one
+Delete Catastrophic Disability,DE,Lets users who hold the CD DELETE security key delete an existing CD evaluation
+**Actions common to all options**,,
+Next Screen,\+,Go to the next page of the list
+Previous Screen,–,Go to the previous page of the list
+Up a Line,UP,Move up one line in the list
+Down a Line,DN,Move down one line in the list
+Shift View to Right,\>,Move the display to see to the right
+Shift View to Left,\<,Move the display to see to the left
+First Screen,FS,Go to the first page of the list
+Last Screen,LS,Go to the last page of the list
+Go to Page,GO,Go to a particular page in the list
+Re Display Screen,RD,Clear and re-display the current screen
+Print Screen,PS,Print only the content of the current screen
+Print List,PL,Print the entire list
+Search List,SL,Search the entire list for …
+Auto Display (On/Off),ADPL,Turns on/off display of actions at bottom of screen
+Quit,Q,Quits the Application

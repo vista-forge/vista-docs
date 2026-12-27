@@ -1,0 +1,7 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8
+**Number**,**File Name**,**DD**,**WR**,**DEL**,**RD**,**LAYGO**,**AUDIT**
+15,DUPLICATE RECORD,@,@,@,\#,@,*\#*
+15.1,DUPLICATE RESOLUTION,@,@,@,\#,@,*\#*
+15.2,XDR MERGE PROCESS,@,,,,,\#
+15.3,XDR REPOINTED ENTRY,@,,,,,\#
+15.4,MERGE IMAGES,@,@,@,@,@,@

@@ -1,0 +1,10 @@
+Shortcut,Option Name
+PRE,Preoperative Information (Enter/Edit)
+LAB,Laboratory Test Results (Enter/Edit)
+O,Operation Information (Enter/Edit)
+D,Patient Demographics (Enter/Edit)
+IO,Intraoperative Occurrences (Enter/Edit)
+PO,Postoperative Occurrences (Enter/Edit)
+RET,Update Status of Returns Within 30 Days
+U,Update Assessment Status to 'COMPLETE'
+CODE,Alert Coder Regarding Coding Issues

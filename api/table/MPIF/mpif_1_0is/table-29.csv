@@ -1,0 +1,7 @@
+SEQ,LEN,DT,OPT,RP,TBL,Item,Element Name,MPI Description
+1,250,CE,R,,0471,01375,Message Query Name,Q22^Find Candidates^HL72.4
+2,32,ST,C,,,00696,Query Tag,Original Message ID
+3,256,varies,,,,01435,User Parameters (in successive fields),"DFN/Station Number or Last name, first name, date of birth and social security number, etc."
+4,256,varies,,,,01435,Matching Algorithm Name,VHA MPI or INITIATE
+5,256,varies,,,,01435,Matching Algorithm Version,1.0 or 7.5
+6,2,varies,,,,01435,User parameters,"TF = add the site sending the query to the Treating Facility List. AS = add the site sending the query to the site association for the Treating Facility for the site associated with the DFN. BT = add both the TF and the AS. NT = don't add a TF or an AS (If nothing is passed the default will be NT). **When user parameters are last name, first name, etc, only NT will be supported at this time."

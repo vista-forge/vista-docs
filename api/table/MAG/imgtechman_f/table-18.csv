@@ -1,0 +1,10 @@
+**File Name**,**Description**
+GEAR32PO.OCX,Used by mag_makeabs.exe to create derivative files.
+igmed32s.dll,Used by mag_makeabs.exe to create derivative files.
+IGMed32x.ocx,Used by mag_makeabs.exe to create derivative files.
+MagImportXControl1.ocx,Import API Active X control file used by the Background Processor.
+mag_makeabs.exe,Creates derivative files
+Magbtm.exe,Processes queues and configures imaging system files.
+MagHTMLARchive.exe,Creates HTML output log files
+MagVerifier.exe,Performs database integrity checks.
+MagPurge.exe,Removes old image files and recovers image files on VistA Imaging shares.

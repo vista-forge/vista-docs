@@ -1,0 +1,51 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,V*IST*A DESCRIPTION
+1,4,SI,,,,Set ID - Patient Visit,Sequential Number
+2,1,ID,R,,0004,Patient Class,This will always be O (outpatient)
+3,12,CM,,,,Assigned Patient Location,Not used
+4,4,ID,,,0007,Admission Type,*Refer to Table SD009 (Purpose of Visit)*
+5,20,ST,,,,Preadmit Number,Not used
+6,12,CM,,,,Prior Patient Location,Not used
+7,60,CN,,,0010,Attending Doctor,Not used
+8,60,CN,,,0010,Referring Doctor,Not used
+9,60,CN,,Y,0010,Consulting Doctor,Not used
+10,3,ID,,,0069,Hospital Service,Not used
+11,12,CM,,,,Temporary Location,Not used
+12,2,ID,,,0087,Preadmit Test Indicator,Not used
+13,2,ID,,,0092,Readmission Indicator,Not used
+14,3,ID,,,0023,Admit Source,*Refer to Table 0023 (Location of Visit)*
+15,2,ID,,Y,0009,Ambulatory Status,Not used
+16,2,ID,,,0099,VIP Indicator,Not used
+17,60,CN,,,0010,Admitting Doctor,Not used
+18,2,ID,,,0018,Patient Type,Not used
+19,15,NM,,,,Visit Number,Pointer to entry in OUTPATIENT ENCOUNTER file (#409.68)
+20,50,CM,,Y,0064,Financial Class,Not used
+21,2,ID,,,0032,Charge Price Indicator,Not used
+22,2,ID,,,0045,Courtesy Code,Not used
+23,2,ID,,,0046,Credit Rating,Not used
+24,2,ID,,Y,0044,Contract Code,Not used
+25,8,DT,,Y,,Contract Effective Date,Not used
+26,12,NM,,Y,,Contract Amount,Not used
+27,3,NM,,Y,,Contract Period,Not used
+28,2,ID,,,0073,Interest Code,Not used
+29,1,ID,,,0110,Transfer to Bad Debt Code,Not used
+30,8,DT,,,,Transfer to Bad Debt Date,Not used
+31,10,ID,,,0021,Bad Debt Agency Code,Not used
+32,12,NM,,,,Bad Debt Transfer Amount,Not used
+33,12,NM,,,,Bad Debt Recovery Amount,Not used
+34,1,ID,,,0111,Delete Account Indicator,Not used
+35,8,DT,,,,Delete Account Date,Not used
+36,3,ID,,,0112,Discharge Disposition,Not used
+37,25,CM,,,0113,Discharged to Location,Not used
+38,2,ID,,,0114,Diet Type,Not used
+39,7[^2],ID,,,0115,Servicing Facility,Facility number and suffix
+40,1,ID,,,0116,Bed Status,Not used
+41,2,ID,,,0117,Account Status,Not used
+42,12,CM,,,,Pending Location,Not used
+43,12,CM,,,,Prior Temporary Location,Not used
+44,26,TS,,,,Admit Date/Time,Date/time of encounter
+45,26,TS,,,,Discharge Date/Time,Not used
+46,12,NM,,,,Current Patient Balance,Not used
+47,12,NM,,,,Total Charges,Not used
+48,12,NM,,,,Total Adjustments,Not used
+49,12,NM,,,,Total Payments,Not used
+50,20,CM,,,,Alternate Visit ID,Unique Identifier (PCE)

@@ -1,0 +1,10 @@
+col_1,col_2,col_3
+**Field \#**,**Name**,**Description**
+"95.3,3.1",TIME MODIFIER,"The second and optional subpart of the time component allows an indication of some sub selection or integration of the measures taken over the defined period. The 8H^MAX heart rate would be the highest heart rate observed over 8H(shift), MIN, MAX, FIRST, LAST, and MEAN are the other possible values for this subpart. When nothing is stored in this subpart, we assume a mean value over the time in question."
+"95.3,4",SYSTEM,This field contains the specimen.
+"95.3,5",SCALE TYPE,"This field contains the data part of the test name, which specifies the scale of the measure, and is a required part. The abbreviation of the type of scale (previously called precision) should be used in the fully specified name."
+"95.3,6",METHOD TYPE,"The method by which the test was performed. Methods need only be expressed as part of the name when they provide distinctions between tests that measure the same component (analyte) but which have different clinical reference ranges. For instance, whole blood glucose tested with a chemstrip might be distinguished in the method field."
+"95.3,7",CLASS,"An arbitrary classification of the terms for grouping related observations together. Some examples are CHEM for Chemistry, MICRO for Microbiology and BLDBK for Blood Bank."
+"95.3,8",SOURCE,This is a field for internal use of the LOINC committee.
+"95.3,10",UNITS,This field contains the units of measure for the test of this specimen.
+"95.3,11",NORMAL RANGE,Normal range – Example answers from real tests may be given.

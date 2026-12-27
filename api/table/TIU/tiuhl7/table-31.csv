@@ -1,0 +1,20 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+Unique Document Number,12,EI,30,RE,False,0,1,,,,,9.6.1.12
+HL7 Definition:,,,,,,,,,,,,
+"Surgery Report: this field should contain the Surgery case number and Unique Document File Name should also contain the title of the operative report. If this field is blank, an attempt will be made to locate a surgery case with a date equal to the Activity date/time. If there is only one surgery for this date and the TIU stub note does not already contain text, TIU will store the text of this document into this surgery report.",,,,,,,,,,,,
+Consult Note: this field should identify the consult to which this note should be linked. This field will contain the DFN/IEN of the record in CONSULTATION file \#90.21.,,,,,,,,,,,,
+Note: HL7 Document Type is not used in this HL7 message. TIU identifies document type by the location of the document title in the TIU document hierarchy.,,,,,,,,,,,,
+entity identifier,1,ST,20,RE,,0,1,,,,109,
+HL7 Definition:,,,,,,,,,,,,
+SURGERY case number,,,,,,,,,,,,
+Consult number,,,,,,,,,,,,
+namespace ID,2,IS,10,NS,,0,0,0363,,,,
+universal ID,3,ST,3,NS,,0,0,,,,,
+universal ID type,4,ID,3,NS,,0,0,0301,,,,
+Parent Document Number,13,EI,30,NS,False,0,0,,,,,9.6.1.13
+Placer Order Number,14,EI,22,NS,False,0,0,,,,,9.6.1.14
+Filler Order Number,15,EI,22,NS,False,0,0,,,,,9.6.1.15
+Unique Document File Name,16,TX,60,R,False,1,1,,,,History & Physical,9.6.1.16
+HL7 Definition:,,,,,,,,,,,,
+"Document Title: This field contains a unique document title which must match an existing title in the TIU DOCUMENT DEFINITION file \#8925.1 at the receiving location. If this title does not exactly match the title in TIU, the HL7 record will be rejected. Note that the location of this title within the TIU document class hierarchy determines the type of document that will be created, not the content of the HL7 message.",,,,,,,,,,,,

@@ -1,0 +1,10 @@
+Type,Y Returned As
+Date,The date/time in VA FileMan internal format.
+End-of-page,Y=1 for continue (user pressed Enter). Y=0 for exit (the user entered a caret [^]). Y=“” for time out (the user timed out).
+FREE TEXT,"The data typed in by the user. In this case, it is the same as X."
+List or Range,"The list of numeric values delimited by commas and ending with a comma. If the C flag was not included in the first piece of DIR(0), an expanded list of numbers, including each individual number in a range, is returned. If the C flag was included, a compressed list that uses the hyphen syntax to indicate a range of numbers is returned. Any leading Zeroes or trailing Zeroes following the decimal point are removed (i.e., only canonic numbers are returned). If the list of returned numbers has more than 245 characters, integer-subscripted elements of Y [Y(1), Y(2), etc.] contain the additional numbers. Y(0) is always returned equal to Y."
+NUMERIC,"The canonic value of the number entered by the user (i.e., leading Zeroes are deleted and trailing Zeroes after the decimal are deleted)."
+POINTER,"The normal value of Y from a DIC lookup (i.e., Internal Entry Number^Entry Name). If the lookup was unsuccessful, Y=-1."
+SET OF CODES,The internal value of the response.
+Yes/No,Y=1 for yes. Y=0 for no.
+"DD (#,#)","The first ^-piece of Y contains the result of the variable X after it has been passed through the INPUT transform of the field specified. Depending on the data type involved, subsequent ^-pieces can contain additional information."

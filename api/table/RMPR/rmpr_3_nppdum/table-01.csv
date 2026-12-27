@@ -1,0 +1,11 @@
+col_1,col_2
+Step,Action
+1,"Type **ND** for the **NPPD Tools** menu from the **Prosthetic Official’s Menu**, and press \<**Enter\>**."
+2,"Type **AE** for the **Add/Edit HCPCS Synonyms** option, and press \<**Enter\>**."
+3,"At the **Select NATIONAL PROSTHETICS ITEM FILE HCPCS:** prompt, type two question marks to display a list of HCPCS, and press \<**Enter\>** or enter the HCPCS code and press **\<Enter\>** (as shown below and skip to step \#6)**.**"
+4,Type “^” to stop the list from displaying (if necessary).
+5,"You can now type the HCPCS at the prompt, and press \<**Enter\>**."
+6,"Type the synonym at the **Select SYNONYM** prompt, and press \<**Enter\>**."
+7,A message displays asking if you are adding the name as a new SYNONYM for the first time for the Prosthetic HCPCS code. (The default is No.)
+8,Press \<**Enter\>** for No or type a **“Y”** for Yes and press **\<Enter\>**.
+9,The **Select SYNONYM** prompt displays again for you to select another synonym for the <u>same</u> HCPCS. Press **\<Enter\>** to bypass.

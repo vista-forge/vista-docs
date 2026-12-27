@@ -1,0 +1,9 @@
+SEQ,LEN,DT,R/O/C,RP/#,TBL#,ITEM#,Element Name,VistA Description
+1,4,SI,R,,,00906,Set ID - AIP,Sequential Number
+2,3,ID,C,,,00763,Segment Action code,Not used
+3,80,XCN,C,Y,,00913,Personnel Resource ID,Component Provider IEN Family name Given name Middle name or initial Suffix
+4,200,CE,R,,,00907,Resource Role,Provider
+5,200,CE,O,,,00899,Resource Group,Not used
+6,26,TS,C,,,01202,Start Date/Time,Not used
+7,20,NM,C,,,00891,Start Date/Time Offset,Not used
+8,200,CE,C,,,00892,Start Date/Time Offset Units,Not used

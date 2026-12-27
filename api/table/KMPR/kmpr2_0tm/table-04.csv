@@ -1,0 +1,11 @@
+col_1,col_2
+BIO REFERENCE,Buffered I/O reference. A system workload data element that gives the number of times that a buffered access has been called because of M routine code execution. Terminals and printers are normally considered to be a buffered device within the M environment.
+CAPACITY PLANNING,The process of assessing a system's capacity and evaluating its efficiency relative to workload in an attempt to optimize system performance. (Formerly known as Capacity Management.)
+CPU TIME,A system workload data element that gives the amount of time that the processor has spent executing M routine code.
+DIO REFERENCE,**D**isk (**D**irect) **I**/**O** reference. A system workload data element that gives the number of times that a disk access has been requested because of M routine code execution.
+ELAPSED TIME,A system workload data element that gives the amount of actual time that has passed while executing M routine code.
+GLO REFERENCE,**Glo**bal reference. A system workload data element that gives the number of times that a global variable name has been called because of M routine code execution.
+NUMBER OF OCCURRENCES,A system workload data element that gives a total measure of the number of VistA option executions.
+PAGE FAULTS,"A system workload data element that gives the number of times that a job had to use non-physical (i.e., paged) memory."
+RUM,"**R**esource **U**sage **M**onitor. A fully automated support tool developed by the Capacity Planning (CP) Services, which entails the daily capture of system and VistA option workload information from participating sites."
+TURN-AROUND MESSAGE,The mail message that is returned to the KMP-CAPMAN mail group detailing the system workload change over the previous reported session.

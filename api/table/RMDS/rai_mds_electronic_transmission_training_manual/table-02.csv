@@ -1,0 +1,15 @@
+ERROR NUMBER,ERROR MESSAGE,ERROR DESCRIPTION
+-3,Software vendor submitted was not found in the State database.,The Software vendor in the header record of this submission file does not match with a vendor entered in the State database.
+-9,The trailer was not the correct length.,The trailer record in all MDS submission files should be 1814 bytes in length. Refer to the edit specifications for the correct record layout.
+-13,The facility name submitted does not match the State database.,The facility name in the header record of this submission file does not match the facility name entered for this facility ID number in the State database.
+-14,The Medicare number submitted does not match the State database.,The facility Medicare number in the header record of this submission file does not match the facility Medicare number for this facility ID number in the State database.
+-15,The Medicaid number submitted does not match the State database.,The facility Medicaid number in the header record of this submission file does not match the facility Medicaid number for this facility ID number in the State database.
+-16,The facility phone number submitted does not match the State database.,The facility phone number in the header record of this submission file does not match the facility phone number for this facility ID number in the State database.
+-17,There was not file creation date submitted.,The header record of this submission file does not contain the date this submission file was created. Refer to the edit specifications for the correct record layout.
+-18,The test indicator was invalid.,The test indicator in the header record of this submission file was not in the correct format of a 0 (zero) or a 1 for production.
+-20,The facility address was not submitted in the header.,The header of this submission file does not contain the facility address.
+-21,The facility city was not submitted in the header.,The header record of this submission file does not contain the facility's city.
+-22,The facility state was not submitted in the header.,The header record of this submission file does not contain the facility's state.
+-23,The facility zip code was not submitted in the header.,The header record of this submission file does not contain the facility's zip code.
+-24,The facility contact was not submitted in the header.,The header record of this submission file does not contain the name of the facility contact person.
+-29,Invalid data value.,The submitted data for this field(s) is not in the valid range of acceptable values. Refer to the edit specifications for this field to determine the acceptable values.

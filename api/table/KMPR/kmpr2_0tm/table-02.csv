@@ -1,0 +1,11 @@
+Option Name,Option Menu Text,Type
+KMPR RUM MANAGER MENU,RUM Manager Menu,Menu
+KMPR STATUS COLLECTION,Status of RUM Collection option,Run Routine: STAT^KMPRSS
+KMPR START COLLECTION,Start RUM Collection option,Run Routine: START^KMPRSS
+KMPR STOP COLLECTION,Stop RUM Collection option,Run Routine: STOP^KMPRSS
+KMPR REPORTS MENU,RUM Reports menu,Menu
+KMPR GRAPH ALL NODES,RUM Data for All Nodes (Graph) option,Run Routine: EN^KMPRPG01
+KMPR GRAPH HOURLY SINGLE NODE,RUM Data by Date for Single Node (Graph) option,Run Routine: EN^KMPRPG02
+KMPR PRINT OPTION DATA,RUM Data for an Option option,Run Routine: EN^KMPRP1
+KMPR PRINT HOURLY OCCURRENCE,Print Hourly Occurrence Distribution option,Run Routine: KMPRP2
+KMPR PRINT NODE PERCENT,Package Resource Usage option,Run Routine: EN^KMPRPN03

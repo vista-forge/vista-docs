@@ -1,0 +1,12 @@
+VistA Subscript,**HL7 Table 0074 – Diagnostic Serv Sect ID**
+CH,CH
+MI-Micro bacteriology,MB
+MI-Parasitology,PAR
+MI-Mycology,MYC
+MI-Mycobacteriology,MCB
+MI-Virology,VR
+CY,CY
+SP,SP
+EM,PAT
+AU,PAT
+BB,BLB

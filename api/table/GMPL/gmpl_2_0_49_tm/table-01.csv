@@ -1,0 +1,12 @@
+Menu or Option Name,Technical Name,Who
+Assign ICD Diagnoses to Problem List,GMPL CODE LIST,"PIMS Clerks, Clinical Coordinators"
+Create Problem Selection List,GMPL BUILD LIST MENU,"IRMS, Clinical Coordinators"
+Patient Problem List,GMPL CLINICAL USER,"Clinicians, Nurses, Clinical Coordinators"
+Problem List Data Entry,GMPL DATA ENTRY,"PIMS Clerks, Clinical Coordinators"
+Problem List Mgt Menu,GMPL MGT MENU,"IRMS, Clinical Coordinators"
+Problem List User Preferences Menu,GMPL USER PREFS MENU,"IRMS, Clinical Coordinators, Clinicians, Nurses"
+Problem List NTRT Follow-up Report,GMPL NTRT F/U RPT,"Clinical Coordinators, Clinicians, Nurses"
+Problem List Freetext Follow-up Report,GMPL FREETEXT F/U REPORT,"Clinical Coordinators, Clinicians, Nurses"
+SNOMED in Diagnosis Field Error Report,GMPL DIAG ERROR REPORT,Clinical Coordinators
+SNOMED in Diagnosis Field Cleanup Report,GMPL DIAG CLEANUP REPORT,Clinical Coordinators
+Generate SNOMED in Diagnosis Field Err/Cleanup Rpt,GMPL GENERATE DIAG RPTS,Clinical Coordinators

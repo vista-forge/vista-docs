@@ -1,0 +1,12 @@
+Entry Point,Reindexes Entries,Reindexes Cross-References,Executes Logic
+**^DIK**,**All**,**All**,**KILL**
+**EN^DIK**,1,Some or all for 1 field,**KILL** then **SET**
+**EN1^DIK**,1,Some or all for 1 field,**SET**
+**EN2^DIK**,1,Some or all for 1 field,**KILL**
+**ENALL^DIK**,All,Some or all for 1 field,**SET**
+**ENALL2^DIK**,All,Some or all for 1 field,**KILL**
+**IX^DIK**,1,All,**KILL** then **SET**
+**IX1^DIK**,1,All,**SET**
+**IX2^DIK**,1,All,**KILL**
+**IXALL^DIK**,All,All,**SET**
+**IXALL2^DIK**,All,All,**KILL**

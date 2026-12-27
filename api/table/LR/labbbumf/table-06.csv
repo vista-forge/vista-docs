@@ -1,0 +1,17 @@
+IU#,Functionality,Description of Intended Uses
+D33,Donor - Component Preparation,Tracking of all collection dispositions and tracks storage and disposition of all components prepared.
+D34,Donor - Component Preparation,"Tracking of the person performing various steps in the process, i.e. the person entering data into the computer."
+D35,Donor-Component Preparation,"Restricted access to the donor’s most recent donation, (i.e., user cannot specify a unit ID) which is from other than the most recent donation."
+D36,Donor - Component Preparation,Evaluation of the component preparation time to ensure that components are prepared within the maximum time allowable for that specific component.
+D37,Donor - Component Preparation,Evaluation of the number of components prepared versus type of collection bag.
+D38,Donor - Component Preparation,Exclusion of more than 1 RBC component for preparation from a donor unit.
+D39,Donor - Component Preparation,Exclusion of incompatible components based on the anticoagulant of the donor unit and that of components being prepared.
+D40,Donor - Component Preparation,Calculation of the date portion of the expiration date for each component based on the donation date and the specific component.
+D41,Donor-Component Preparation,Tracking of data on the date/time stored for each specific component of a specific unit ID.
+D42,Donor-Component Preparation,Evaluation of the elapsed time between the collection time and the date/time stored for the specific component to prevent entry of data for a component for which the maximum allowable component preparation time has been exceeded.
+D43,Donor-Processing/TTD Marker Testing,Expedited data entry for donor IDs by incrementing the unit IDs and displaying that number as the default IF the next logical unit ID exists.
+D44,Donor-Processing/TTD Marker Testing,Check of current ABO/Rh results for the specific donor unit against the donor’s historical record.
+D45,Donor-Processing/TTD Marker Testing,"Comparison of the recheck information to original processing result interpretations if ABO/Rh unit rechecks are performed prior to the release of the unit to inventory, rather than after the unit is released to inventory and data is entered. NOTE: the original ABO/Rh are NOT displayed at the time of data entry."
+D46,Donor-Processing/TTD Marker Testing,Comparison of the user identification and the entry in the tech field for the original results to prevent the same tech from entering both original and recheck results for ABO/Rh.
+D47,Donor-Processing/TTD Marker Testing,"Determination of whether ALT and HIV Ag testing is required, and specifically which of these fields should be accessible during data entry based on site specific parameters."
+D48,Donor-Processing/TTD Marker Testing,"Entry of test result interpretations for each unit ID, for subsequent evaluation during labeling/release, i.e., no batch entry."

@@ -1,0 +1,10 @@
+Additions/Change to the BLOOD PRODUCT File (#66) continued
+Field # and Name
+.06 MODIFICATION CRITERIA determines the edit template used when this product is selected during modification of another product
+.07 PATIENT/PRODUCT ABO determines whether units selected for a patient must be identical or must be red cell compatible
+.08 PATIENT/PRODUCT RH determines whether units selected for a patient must be identical or must be red cell compatible
+.09 PATIENT/PRODUCT REQUIREMENT determines whether units must be crossmatched or if the product contains large volumes of plasma which should be compatible with the patient’s red cells
+.1 VOLUME (ml) characteristic
+.11 DAYS LEFT calculates the new expiration date required if this product is prepared from another product present in inventory
+".12 ANTICOAGULANT/ ADDITIVE prevents mixing of components during modifications (e.g., a product which has CPDA-1 cannot be modified to a product which has CPD as the anticoagulant)"
+".13 COLLECTION/PREP HOURS in the donor module options only, i.e., indicates the maximum time allowable between the DATE/TIME COLLECTION STARTED (65.54,4.2) and the DATE/TIME STORED (65.66,.03)"

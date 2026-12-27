@@ -1,0 +1,17 @@
+col_1,col_2,col_3
+Definition:,This field is the section of the diagnostic service where the observation was performed.,
+Value:,Allergy:,**TX**
+,Autopsy:,**SP**
+,Cytopathology:,**CP**
+,Immunization:,**OTH**
+,Inpatient:,**PHY**
+,IV:,**IMM**
+,Laboratory Data:,**LAB**
+,Med. Proc. (EKG):,**EC**
+,Microbiology:,**MB**
+,Outpatient:,**PHY**
+,Problem list:,**TX**
+,Radiology:,**RAD**
+,Skin Test:,**OTH**
+,Surgical Pathology:,**SP**
+,Vitals:,**EC**

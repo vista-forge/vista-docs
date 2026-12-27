@@ -1,0 +1,11 @@
+TERMS,DESCRIPTIONS
+TOOLBAR,A series of shortcut buttons providing quick access to commands. Usually located directly below the menu bar. Not all windows have a toolbar.
+TRANSPORT LAYER,"The fourth layer of the OSI model. It ensures that messages are delivered error-free, in sequence, and with no losses or duplications. This layer repackages messages for their efficient transmission over the network. At the receiving end, the Transport layer unpacks the message, reassembles the original messages, and sends an acknowledgement of receipt."
+UID,Unique Identifier
+VA,Veterans Administration
+VHA,Veterans Health Administration
+VAMC,Department of Veterans Affairs Medical Center
+VERA,Veterans Equitable Resource Allocation
+VISN,Veterans Integrated Service Network
+VistA,Veterans Health Information Systems and Technology Architecture
+WORKSTATION,"In general, a powerful computer having considerable calculating and graphics capability. For Windows NT, computers running the windows NT operating systems are called workstations, as distinguished from computers running Windows NT Server, which are called servers."

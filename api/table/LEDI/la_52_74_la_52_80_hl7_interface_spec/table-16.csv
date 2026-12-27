@@ -1,0 +1,12 @@
+Seq,Len,DT,R/O/C,VA R/O/C,RP#,TBL#,Element Name
+1,2,ID,R,R,,0119,Order Control
+2,22,EI,C,R,,,Placer Order Number
+3,22,EI,C,R,,,Filler Order Number
+4,75,EI,O,RE,,,Placer Group Number
+5,2,ID,O,RE,,0038,Order Status
+7,200,TQ,O,RE,,,Quantity/Timing
+12,250,XCN,O,RE,,,Ordering Provider
+13,80,PL,O,RE,,,Enterer’s Location
+17,60,CE,O,RE,,,Entering Organization
+21,250,XON,O,RE,N,,Ordering Facility Name
+22,250,XAD,O,RE,N,,Ordering Facility Address

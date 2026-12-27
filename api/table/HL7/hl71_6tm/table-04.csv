@@ -1,0 +1,11 @@
+col_1,col_2,col_3
+**Variable Name**,**Description**,**When Created**
+"HL(""DUZ"")","If a valid DHCP access code is contained in the first component of the Security field (#8) of the MSH segment, HLDUZ will equal the DUZ associated with this access code from the New Person file (#200) on DHCP. (Optional)",Received
+"HL(""ECH"")","The HL7 encoding characters (1 to 4 characters) to be used in extracting data from HL7 segments and fields. Each character must be unique and cannot match the HL7 field separator character. (See the variable HLFS for a definition of the field separator character.) The four encoding characters are the component separator, repetition separator, escape character, and sub-component separator, in that order. The default characters used by the DHCP HL7 package (when an application package does not define its own encoding characters) are ~|\\.",Sent and Received
+"HL(""EID"")",The IEN of the event driver protocol from the Protocol file (#101) that generated the message.,Received
+"HL(""EIDS"")",The IEN of the subscriber protocol from the Protocol file (#101) that is receiving the message.,Received
+"HL(""ESIG"")","This variable might not always exist. If a valid DHCP electronic signature code is contained in the third component of the Security field (#8) of the MSH segment, HLESIG will equal the signature block printed name associated with this electronic signature code from the New Person file (#200) on DHCP.",Received
+"HL(""ETN"")","The 3 character event type name from the Protocol file (#101) (e.g., A01 \[Admit a Patient\], O01 \[Order Message\], etc.).",Sent and Received
+"HL(""FS"")","The HL7 field separator character to be used in extracting fields of data from HL7 messages received, or building HL7 segments in messages sent. The field separator is only one character (e.g., ^).",Sent and Received
+"HL(""MID"")",The HL7 message control ID for the message received. A number that uniquely identifies the message.,Received
+"HL(""MTN"")","The three character message type name from the Protocol file (#101) (e.g., ADT, QRY \[Query\], ORU \[Observation Result Unsolicited\], etc.).",Sent and Received

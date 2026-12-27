@@ -1,0 +1,11 @@
+col_1,col_2
+**Value**,**Description**
+AR,Action Required
+NAT,No Action Taken
+F,Future
+NC,Non-Count
+NCF,Non Count future
+ABK,Auto Re-Book
+O,Outpatient
+I,Inpatient
+RS,Re-Schedule

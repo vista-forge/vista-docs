@@ -1,0 +1,10 @@
+col_1,col_2
+Value,Description
+DA,Drug Allergy
+FA,Food Allergy
+MA,Miscellaneous Allergy
+MC,Miscellaneous Contraindication
+DF,Drug/Food Allergy
+DO,Drug/Other Allergy
+FO,Food/Other Allergy
+AT,All Types

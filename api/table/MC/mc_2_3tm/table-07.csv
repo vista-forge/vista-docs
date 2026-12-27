@@ -1,0 +1,11 @@
+696.7,Mitral Regurg on LV Gram,This file holds the types of mitral regurgitation used by the Cardiac Catheterization procedure.
+696.9,Complication,This file holds the complications associated with medical procedures.
+697,Anatomy,This file holds anatomical entries used in the Medicine package.
+697.1,Referring Physician/Agency,This file holds the various referring physicians and agencies that have made referrals for cardiac catheterizations.
+697.2,Procedure/Subspecialty,"This file stores various File Manager and Screen Handler parameters associated with medical procedures, including global locations, names of File Manager full and brief input templates, and names of Screen Handler enter/edit screens."
+697.3,Medicine Screen (User),This file contains the screen characteristics of the medicine screen to be displayed.
+697.5,Medical Diagnosis/ICD Codes,This file contains various Medical diagnoses with a screen to differentiate the area of Medicine associated with it. It also stores the various ICD codes associated with each diagnosis.
+698,Generator Implant,This file is used to hold the Generator Implant/Explant data for the Pacemaker portion of the Medicine package.
+698.1,V Lead Implant,This file holds the V Lead Implant/Explant information for Pacemaker.
+698.2,A Lead Implant,This file holds the A Lead Implant/Explant information for Pacemaker.
+698.3,Pacemaker Surveillance,This file holds the telephone/clinic follow- up data for Pacemaker.

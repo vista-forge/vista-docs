@@ -1,0 +1,18 @@
+Name,Type,Ability to Reopen
+Appointment No Longer Required,Clinic,No
+Block and Move,Clinic,Yes
+Clinic Cancelled,Clinic,Yes
+Clinic Staffing,Clinic,Yes
+Death in Family,Patient,Yes
+Inpatient Status,Clinic,Yes
+Other,Clinic and Patient,Yes
+Pandemic,Clinic and Patient,Yes
+Patient Death,Clinic,No
+Patient Not Eligible,Clinic,No
+Scheduling Conflict/Error,Clinic,Yes
+Transfer Opt Care to Other VA,Clinic and Patient,No
+Travel Difficulty,Patient,Yes
+Unable to Keep Appointment,Patient,Yes
+Walk-In Entered in Error,Clinic,No
+Walk-In No Longer Necessary,Patient,No
+Weather,Clinic and Patient,Yes

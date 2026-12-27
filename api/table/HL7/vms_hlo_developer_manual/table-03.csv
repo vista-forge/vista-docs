@@ -1,0 +1,28 @@
+col_1,New Style Message Building Group 1
+,Building a Segment Group 1.1
+,Inserting Data into a Segment Group 1.1.1 Not all data types in the HL7 standard are supported by a specific API. These APIs automatically replaces message delimiters with escape sequences.
+SET^HLOAPI,Sets a single atomic value of unspecified data type into the segment.
+SETAD^HLOAI4,Sets an address into a segment
+SETCE^HLOAPI4,Sets a coded element into a segment.
+SETCNE^HLOPAI4,Sets a coded value with no exceptions into a segment.
+SETCWE^HLOAPI4,Sets a coded value with exceptions into a segment.
+SETDT^HLOAPI4,Sets a date into the segment.
+SETHD^HLOAPI4,Sets a hierarchic designator into a segment.
+SETTS^HLOAPI4,Sets a timestamp into the segment.
+,SETXPN^HLOAPI4
+Inserting the Completed Segment Into the Message Group 1.1.2,
+,ADDSEG^HLOAPI
+,Building an Individual Message Group 1.2
+,NEWMSG^HLOAPI
+Building a Batch Message Group 1.3,
+,NEWBATCH^HLOAPI
+ADDMSG^HLOAPI,Adds another message into the batch.
+,
+,SENDONE^HLOAPI1
+,SENDMANY^HLOAPI1
+,SENDSUB^HLOAPI1
+Traditional Style Message Building Group 2,
+,
+Hybrid Style Message Building Group 3,
+,
+,

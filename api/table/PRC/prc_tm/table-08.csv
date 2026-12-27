@@ -1,0 +1,43 @@
+Routine,Description
+PRCFCST,Change PO Status
+PRCFCV,Convert Data In File 411 To Free Text Pointer
+PRCFD8,Build FMS PV Segments
+PRCFD8H,FMS Pv2 Thru Pv5 Segments
+PRCFD8L,"FMS LIN,PVA,PVB,PVZ Segments"
+PRCFDA,Process Payment In Accounting
+PRCFDA1,Process Payment To FMS
+PRCFDA1X,Process Payment To Capps
+PRCFDA2,Process Payment To FMS
+PRCFDA3,Reprocess Invoices Which Errored In FMS/CAPPS
+PRCFDA4,Process Invoice For Payment
+PRCFDADD,Compress Address Into Printable Format
+PRCFDBL,Bulletin Generator For CIs Due
+PRCFDBL2,Bulletin Generator For Next Day Due Date
+PRCFDCI,Check In Documents From Service
+PRCFDCI1,Approve Checked In Invoice
+PRCFDCIP,Various Print Routines For CI
+PRCFDE,Enter/Edit Certified Invoice
+PRCFDE1,Continuation Of PRCFDE
+PRCFDE2,Enter/Edit Certified Invoice
+PRCFDE3,Recharge An Invoice
+PRCFDES1,ESIG Maintenance Routine
+PRCFDES2,ESIG Maintenance Routine
+PRCFDES3,ESIG Maintenance Routine
+PRCFDIC,Look Up Invoices By PO Or Vendor
+PRCFDLN,Create Next Document Locator Number
+PRCFDO,IFCAP/OLCS Interface
+PRCFDO1,IFCAP/OLCS Interface – Data Extract
+PRCFDPV,Payment Error Processing
+PRCFDPV1,Payment Error Processing Continued
+PRCFDPV2,Payment Error Processing Rebuild/Retransmit Continued
+PRCFDPVI,Payment Error Processing Inquiry
+PRCFDPVM,Payment Error Processing Messages
+PRCFDPVT,Payment Error Processing Rebuild/Retransmit
+PRCFDPVU,Payment Error Processing Continued
+PRCFDRET,Return Invoice From Accounting To Voucher Audit
+PRCFDS,Handle FMS Accounting Lines
+PRCFDSC1,Print CI Registration Screen
+PRCFDSOD,Invoice Tracking Clerk Separation of Duties
+PRCFDSUS,Suspension Letter
+PRCFDT,Provide ‘Net’ Percent Transforms
+PRCFES1,ESIG Maintenance Routine

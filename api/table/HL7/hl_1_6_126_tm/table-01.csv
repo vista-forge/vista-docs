@@ -1,0 +1,70 @@
+**<u>HLO API</u>**,**<u>Brief Description</u>**
+,
+<u>Building Messages</u>,
+\$\$NEWMSG^HLOAPI,Begins a new message.
+\$\$NEWBATCH^HLOAPI,Begins a new batch of messages.
+\$\$ADDMSG^HLOAPI,Begins a new message within a batch.
+SET^HLOAPI,Builds a message segment.
+\$\$ADDSEG^HLOAPI,Adds a segment to a message.
+\$\$MOVEMSG^HLOAPI,Moves a message built by a traditional pre-HLO message builder to HLO.
+<u>Inserting Data Types</u>,
+SETTS^HLOAPI4,Sets a timestamp into a segment.
+SETDT^HLOAPI4,Sets a date into a segment.
+SETCE^HLOAPI4,Sets a coded element into a segment.
+SETHD^HLOAPI4,Sets an HL7 hierarchic designator into a segment.
+SETCNE^HLOAPI4,Sets a coded value with no exceptions into a segment.
+SETCWE^HLOAPI4,Sets a coded value with exceptions into a segment.
+SETAD^HLOAPI4,Sets an address into a segment.
+,
+,
+<u>Sending Messages</u>,
+\$\$SENDONE^HLOAPI1,Sends messages to a receiving application.
+\$\$SENDMANY^HLOAPI1,Sends messages to multiple receiving applications.
+\$\$SENDSUB^HLOAPI1,Sends messages to subscribers.
+,
+<u>Receiving Messages</u>,
+\$\$STARTMSG^HLOPRS,"Initiates message parsing, returns header values."
+\$\$NEXTSEG^HLOPRS,Advances to and parses next segment.
+\$\$NEXTMSG^HLOPRS,"Advances to next message, returns header."
+\$\$PARSE^HLOPRS1,"Called by NEXTSEG, returns parsed values."
+\$\$GET^HLOPRS,Returns specific segment components.
+,
+<u>Parsing Data Types</u>,
+GETTS^HLOPRS2,Gets a timestamp from a segment.
+GETDT^HLOPRS2,Gets a date from a segment.
+GETCE^HLOPRS2,Gets a coded element from a segment.
+GETHD^HLOPRS2,Gets an HL7 hierarchic designator from a segment.
+GETCNE^HLOPRS2,Gets a coded value with no exceptions from a segment.
+GETCWE^HLOPRS2,Gets a coded value with exceptions from a segment.
+GETAD^HLOPRS2,Gets an address from a segment.
+,
+,
+<u>Application Acknowledgements</u>,
+\$\$ACK^HLOAPI2,Initiates an application acknowledgement.
+\$\$SENDACK^HLOAPI2,Sends an application acknowledgement.
+\$\$BATCHACK^HLOAPI3,Begins creation of batch acknowledgement.
+\$\$ADDACK^HLOAPI3,Adds an application acknowledgement to a batch.
+,
+<u>Subscription Registries</u>,
+\$\$CREATE^HLOASUB,Creates a subscription registry entry.
+\$\$ADD^HLOASUB,Adds a new recipient to a subscription registry.
+\$\$END^HLOASUB,Terminates a recipient from a subscription registry.
+\$\$ONLIST^HLOASUB,Determines if a recipient is on a subscription list.
+\$\$NEXT^HLOASUB,Goes to next recipient on subscription list.
+\$\$INDEX^HLOASUB1,Builds an index of subscription list recipients.
+\$\$FIND^HLOASUB1,Finds a specific subscription list.
+,
+<u>HL 1.6 to HLO Message Conversion</u>,
+\$\$EN^HLOCNRT,Converts HL 1.6 message to HLO and send.
+APAR^HLOCVU,Converts HL 1.6 parameters to HLO.
+\$\$HLNEXT^HLOMSG,Returns segment as a set of lines stored in SEG.
+,
+<u>Queue Management</u>,
+STARTQUE^HLOQUE,Set a “Stop” flag on a specific HLO queue.
+STOPQUE^HLOQUE,Remove a “Stop” flag on a specific HLO queue.
+\$\$STOPPED^HLOQUE,Check the status of a queue (started or stopped).
+,
+<u>Miscellaneous</u>,
+\$\$RESEND^HLOAPI3,Retransmits an outgoing message
+\$\$REPROC^HLOAPI3,Reprocesses an incoming message
+\$\$SETPURGE^HLOAPI3,Resets purge date of a currently stored message

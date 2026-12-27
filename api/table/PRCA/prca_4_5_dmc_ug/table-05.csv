@@ -1,0 +1,21 @@
+DMC Name,VistA File Name/Number,VistA Field Name/Number,Description/Example,Values
+Social Security #,PATIENT (#2),SOCIAL SECURITY NUMBER (#.09),99999999 Excludes “test” patients (SSN begins with 00000),9 character numeric
+Stub Name,PATIENT (#2),NAME (#.01),"First Initial Middle Initial First 5 characters of last name (i.e., TEST B PATIENT = ABPATIE)",7 characters
+Station Number,AR SITE PARAMETER (#342),SITE (#.01),VA Facility Station number,3 character numeric
+Date of Birth,PATIENT (#2),DATE OF BIRTH (#.03),MMDDYYYY,8 character numeric
+Phone Number,AR DEBTOR (#340),PHONE (#1.07),"Area code is not mandatory – if not present, first three spaces are blank",Numeric and blank data only
+PATIENT (#2),PHONE NUMBER [RESIDENCE] (#.131),,,
+Full Name,PATIENT (#2),NAME (#.01),"First name, Middle name, Last name, and “extra” name (e.g. Jr or Sr)",40 characters
+Address,AR DEBTOR (#340),STREET ADDRESS #1 (#1.01) STREET ADDRESS #2 (#1.02) STREET ADDRESS #3 (#1.03) CITY (#1.04 STATE (#1.05),"System checks AR DEBTOR file for address information first. If there is data, it uses this address. If not, it uses the address stored in the PATIENT file.",40 characters
+Address,PATIENT (#2),STREET ADDRESS [LINE 1] (#.111) STREET ADDRESS [LINE 2] (#.112) STREET ADDRESS [LINE 3] (#.113) CITY (#.114) STATE (#.115),"5 lines- 3 for street, 1 for city, 1 for state",
+Zip Code,AR DEBTOR (#340),ZIP CODE (#1.06),Zip + 4,9 character numeric
+PATIENT (#2),ZIP+4 (#.1112),,,
+Discovery Date,ACCOUNTS RECEIVABLE (#430),DATE ACCOUNT ACTIVATED (#60),"System uses the DATE ACCOUNT ACTIVATED from the oldest debt (bill) submitted to DMC. If a date cannot be determined, the default will be 91 days prior to the current date",8 character numeric
+Principle,ACCOUNTS RECEIVABLE (#430),PRINCIPAL BALANCE (#71),Total principle for all bills that meet criteria. Two decimal places (None in the code sheet itself). Right justified and ZERO filled.,9 character numeric
+Interest,ACCOUNTS RECEIVABLE (#430),INTEREST BALANCE (#73).,Total interest amount for all bills that meet criteria. Two decimal places (None in the code sheet itself). Right justified and ZERO filled.,9 character numeric
+Admin,ACCOUNTS RECEIVABLE (#430),ADMINISTRATIVE COST BALANCE (#73) + MARSHAL FEE (#74) + COURT COST (#75),Total administrative charges for all bills that meet criteria. Two decimal places (None in the code sheet itself). Right justified and ZERO filled.,9 character numeric
+Transmission Date,,,Date Master created/transmitted MMDDYYYY,8 character numeric
+Type of Debt,ACCOUNTS RECEIVABLE (#430),CATEGORY (#2),All of the different category codes from the bills eligible to be referred Pharmacy = 1 Means Test =2 Ineligible = 3 Emergency Humanitarian=4 CHAMPVA=5 CHAMPUS=6 Or any legitimate combination of the above…,Set of Codes (up to 6 characters - Left justified and blank filled)
+Offset Amount,AR DEBTOR (#340),LESSER WITHHOLDING AMOUNT (#3.09),Amount VHA wants to offset from Benefits,9 character numeric
+Total Amount of Debt,,,"Calculated dollar amount includes Principal, Interest, and all Administrative charges. Total of all MCCF bills",9 character numeric
+Hospital ID #,AR DEBTOR (#340),DEBTOR (#.01),Internal entry number of AR Debtor.,10 character numeric

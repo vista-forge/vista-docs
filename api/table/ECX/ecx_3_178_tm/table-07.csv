@@ -1,0 +1,14 @@
+Step,Action/Menu Option
+1,VA FileMan
+2,Print File Entries
+3,Output from what File: Audit// **SECURITY KEY**
+4,Sort by: NAME// \<**Enter**\>
+5,Start with NAME: FIRST// **ECX**
+6,Go to NAME: last// **ECXZ**
+7,"Within NAME, Sort by: \<**Enter**\>"
+8,First Print FIELD: **NAME**
+9,Then Print FIELD: **DESCRIPTION** (word-processing)
+10,Then Print FIELD: \<**Enter**\>
+11,Heading (S/C): SECURITY KEY List// \<**Enter**\>
+12,START at PAGE: 1// \<**Enter**\>
+13,DEVICE: HOME (CRT) Right Margin: 80// \<**Enter**\>

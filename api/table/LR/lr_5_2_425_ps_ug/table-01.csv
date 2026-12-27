@@ -1,0 +1,37 @@
+Term,Definition
+ADPAC,Automated Data Processing Application Coordinator
+ADT,Admission/Discharge/Transfer
+AP,Anatomic Pathology
+API,Application Program Interface
+CAC,Clinical Application Coordinator
+COTS,Commercial-Off-The-Shelf (applications)
+CPRS,Computerized Patient Record System
+FTP,File Transfer Protocol
+GMTS,"Health Summary—Identified with the namespace moniker, ""GMTS""."
+GUI,Graphical User Interface
+HLCMS,Hospital Location Change Monitoring System (Tool)
+IA,Integration Agreement
+ICR,Integration Control Registration
+iEHR,integrated Electronic Healthcare Record
+IEN,Internal Entry Number
+IRM,Information Resource Management
+KIDS,Kernel Installation & Distribution System
+LDSI,Laboratory Data Sharing and Interoperability
+LEDI,Laboratory Electronic Data Interchange
+LIM,Laboratory Information Manager
+LOINC,"Logical Observation Identifiers, Names, and Codes"
+LR,"Laboratory—Identified with the namespace moniker, ""LR""."
+LSRP,Laboratory System Re-Engineering Project
+MT,Medical Technologists
+MUMPS (M),Massachusetts General Hospital Utility Multi-Programming System. It is the original medical system and computer language upon which VistA was based and enhanced.
+OERR,Order Entry Results Reporting
+OIFO,Office of Information Field Office
+OR,"Order Entry/Results Reporting—Identified with the namespace moniker, ""OR""."
+RSD,Requirements Specification Document
+SDD,System Design Document
+SNOMED,Systematized Nomenclature of Medicine
+STS,Standards and Terminology Services
+TRM,Technical Reference Model
+VAMC,VA Medical Center
+VHA,Veterans Health Administration
+VISTA,Veterans Health Information Systems and Technology Architecture

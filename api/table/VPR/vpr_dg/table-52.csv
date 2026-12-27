@@ -1,0 +1,40 @@
+Elements,Attributes
+categoryCode,
+categoryName,
+checkOut,
+current,
+dateTime,
+documents **\***,localTitle
+,nationalTitle
+,uid
+facilityCode,
+facilityName,
+localId,
+locationName,
+locationUid,
+movements **\***,dateTime
+,localId
+,locationName
+,locationUid
+,movementType
+,providerName
+,providerUid
+,specialty
+patientClassCode,
+patientClassName,
+providers **\***,primary
+,providerName
+,providerUid
+,role
+reasonName,
+reasonUid,
+roomBed,
+service,
+specialty,
+stay,arrivalDateTime
+,dischargeDateTime
+stopCodeName,
+stopCodeUid,
+summary,
+typeName,
+uid,

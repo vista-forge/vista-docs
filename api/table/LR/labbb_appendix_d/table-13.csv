@@ -1,0 +1,13 @@
+FUNC AREA,MENU ABBREV,OPTION NAME,MENU NAME,OPTION DESCRIPTION,Limited Access?,ACCEPTABILITY of TEST CASES
+Norma l,Excep t,Boun d,Invalid,,,
+Inquiries,Q-DI,[LRBLSQDD],Single donor demographic information,Data inquiry only,,
+Inquiries,Q-OR,[LROS],Order/test status,Data inquiry only,,
+Inquiries,Q-PA,[LRUPT],Show list of accessions for a patient,Data inquiry only,,
+Inquiries,Q-PH,[LRBLPH],Patient medication list,Data inquiry only,,
+Inquiries,Q-PR,[LRBLQDR],Patient blood bank record,Data inquiry only,,
+Inquiries,Q-SD,[LRBLQSD],Single donor information,Data inquiry only,,
+Inquiries,Q-ST,[LRBLQST],Single unit status,Data inquiry only,,
+Inquiries,Q-SU,[LRBLIPSD],Single unit information - display,Data inquiry only,,
+Inquiries,Q-UA,[LRBLQPR],Units assigned/components requested,Data inquiry only,,
+Inquiries,Q-VD,[LRBLVALI],Validation Documentation,Data inquiry only,,
+Inquiries,Q-VT,[LREV],Test description information,Data inquiry only,,

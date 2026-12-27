@@ -1,0 +1,10 @@
+User Action,VBECS
+Select Patients from the main menu. Select Patient Testing.,Displays options for processing patient-related functions. Displays the Pending Task List (PTL) in the Diagnostic Tests tab. NOTES A user may search for specific tasks using search criteria detailed in Pending Task List.
+Click one to four check boxes in the Pending Task List to select tasks for testing. Click OK.,Displays patient names and associated task information.
+Click a check box to select a reagent rack. Click OK to continue with testing.,NOTES No serologic testing is recorded for ABID.
+Select antibodies. Enter associated testing details. Respond to comments and continue. Verify Patient information. Click OK.,BR_57.02 Displays the list of antibodies and allows the user to select from the identified specificities and to add antibodies or to indicate that no antibody was identified. NOTES BR_57.03 Multiple workload codes may apply when work is performed on-site.
+Review the selections displayed. Return to Step 1 to change selections when necessary. Accept the reviewed entries.,Displays applicable data fields for the ordered ABID. Allows the user to indicate the testing site and associated billing from outside sources.
+"Enter the location where testing was performed and cost, when off-site.","Requires the user to indicate whether the ABID was performed at the division and/or off-site and saves that information with the ABID. BR_57.04 Allows the user to enter a charge, but not the workload, when the ABID work was performed off-site. Allows the user to indicate multiples of any processes when a test was performed on-site. Allows the user to enter comments. Do not exceed 50 characters when entering the name of the off-site testing location. Defect 209558"
+"Review the antibody tests entered and comments selected and, when necessary, change them before accepting (Figure 101).","Displays the requirements for antigen negative blood components, if any, based on the antibody entered."
+Click OK to save the information to the database.,Saves the data.
+Click OK to exit.,

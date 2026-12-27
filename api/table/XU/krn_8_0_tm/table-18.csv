@@ -1,0 +1,21 @@
+Global Name,DSM for OpenVMS Protection,Translate?,Journal? / Comments
+^DIC,System: RWP W/G/U: RW,Yes,See VA FileMan Technical Manual
+^HOLIDAY,System: RWP W/G/U: RW,Yes,
+^TMP,System: RWP W/G/U: RW,Separate Copy per CPU,
+^USC,N/A,Yes,The PERSON CLASS file is in the ^USC global. Please be sure to place this global and add it to your translation tables. This is a static file.
+^UTILITY,System: RWP W/G/U: RW,Separate Copy per CPU,
+^VA,System: RWP W/G/U: RW,Yes,Yes
+^XMB,System: RWP W/G/U: RW,Yes,See MailMan Technical Manual
+^XMBS,System: RWP W/G/U: RW,Yes,See MailMan Technical Manual
+^XPD,System: RWP W/G/U: RW,Yes,
+^XTV,System: RWP W/G/U: RW,Yes,Yes
+^XTMP,System: RWP W/G/U: RW,Yes,
+^XUSEC,System: RWP W/G/U: RW,Yes,
+^XUTL,System: RWP W/G/U: RW,^XUTL = Separate Copy per CPU. ^XUTL(“XGATR”) = Translated. ^XUTL(“XQKB”) = Translated. ^XUTL(“XQO”) = Translated. ^XUTL(“XQORM”) = Translated.,
+^%ZIS,System: RWP World: RW Group: RW UCI: RWP,Yes,
+^%ZISL,System: RWP World: RW Group: RW UCI: RWP,Yes,
+^%ZOSF,System: RWP World: R Group: R UCI: RWP,Separate Copy per CPU,
+^%ZTER,System: RWP World: RW Group: RW UCI: RWP,Yes,
+^%ZTSCH,System: RWP World: RW Group: RW UCI: RWP,Yes*,
+^%ZTSK,System: RWP World: RW Group: RW UCI: RWP,Yes*,
+^%ZUA,System: RWP World: R Group: RW UCI: RW,Yes,Yes

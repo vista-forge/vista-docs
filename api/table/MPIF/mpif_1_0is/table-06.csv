@@ -1,0 +1,3 @@
+**SEQ**,**LEN**,**DT**,**OPT**,**RP**,**TBL**,**Item**,**Element Name**
+1,180,ST,O,,,00014,Continuation Pointer
+2,1,ID,O,,,01354,Continuation Style

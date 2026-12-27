@@ -1,0 +1,10 @@
+Action,Activity Code,Description
+EE - ACC Expand Encounter,,"Allows the user to select a single encounter or claim from the worklist, view details, and take any action available on the original ACC Claims worklist landing page for the user role. Users can see all encounters or ACC Bill information."
+TE - Transfer Encounter,,"Allows the user to reassign the Encounter or Bill to another group (Bill, FR, RUR) for additional work so that the encounter can be completed"
+TE - Transfer Encounter,500 IV – No Active/Billable coverage,No Active coverage confirmed. Encounter is marked not billable.
+TE - Transfer Encounter,501 IV – Active/Billable Coverage on File,Active coverage confirmed. System logic process for Encounter with no K#. ACC claim with a K# will go to Billing.
+TE - Transfer Encounter,502 IV – Issue Other,Reassign to appropriate User Group. User selects the group.
+PI - Patient Insurance,,Takes the user to the Menu Option Patient Insurance Info View/Edit Menu
+RS - Review Status,,Displays the current Encounter or Bill's status: Open / In-progress / Closed / Non-Billable
+AA - ACC Activity,,Gives user a view only screen that displays the Encounter or Bill's previous activities from all groups
+RA - Resubmit for Auto generation,,Allows the user to resubmit encounter for Auto generation when no K# exists.

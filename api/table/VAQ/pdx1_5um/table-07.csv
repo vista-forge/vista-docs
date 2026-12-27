@@ -1,0 +1,21 @@
+Step,At this Prompt...,If User Answers with...,Then Step
+**1**,Select VAQ - OUTGOING GROUP,,
+,Group Name:,New group name,**2**
+,,Existing group name,**3**
+,,**\<Enter\>** or caret **\<^\>**,**8**
+**2**,ARE YOU ADDING ‘{step 1 entry}’ AS A NEW VAQ - OUTGOING GROUP(THE nTH)?,**YES**,**3**
+,,**NO**,**1**
+**3**,Group Name: {name}//,**\<Enter\>** to accept default,**4**
+,,Correct name,**4**
+,,At-sign (**@**) to delete group,**1**
+**4**,Select Remote Facility:,New facility for this group,**5**
+,,Existing facility contained in this group,**6**
+,,**\<Enter\>** (default),**6**
+,,**\<Enter\>** (no default),**1**
+**5**,ARE YOU ADDING ‘{step 4 entry}’ AS A NEW Remote Facility (THE nTH FOR THIS VAQ - OUTGOING GROUP)?,**YES**,**4**
+,,**NO**,**4**
+**6**,Remote Facility: {name}//,**\<Enter\>** to accept default,**7**
+,,At-sign (**@**) to delete facility from outgoing group,**4**
+**7**,Remote Domain:,Electronic mail address of selected remote facility,**4**
+,,**\<??\>** for list of addresses,**7**
+**8**,Return to the menu,,

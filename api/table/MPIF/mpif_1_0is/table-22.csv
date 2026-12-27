@@ -1,0 +1,12 @@
+Identifier,Assigning Authority,Identifier type,Assigning Location unique station# id,Expiration date,Effective date
+National ICN **,USVHA,NI,200M,"If populated, the ICN ID State is considered Deactivated If both Expiration Date and Effective date are not populated the ICN ID State is Temporary","If populated, the ID State of the ICN is Permanent (see note above) If both Expiration Date and Effective date are not populated the ICN ID State is Temporary"
+Local ICN,USVHA,NI,unique station# id,,
+SSN,USSSA,SS,unique station# id,,
+Alias SSN,USSSA,SS,Unique station # id,Date/Time of segment being built,
+VistA id (DFN),USVHA,PI,unique station# id,,
+CLAIM#,USVBA,PN,unique station# id,,
+Deprecated National ICN (resolved duplicate pair),USVHA,NI,200M,"Replacement date/time Also, indicates that the ID State is Deactivated",
+Deprecated local ICN,USVHA,NI,unique station# id,Replacement date/time,
+DOD EDIPN,USDOD,NI,200DOD,,
+TIN,USDOD,TIN,unique station# id,,
+FIN,USDOD,FIN,unique station# id,,

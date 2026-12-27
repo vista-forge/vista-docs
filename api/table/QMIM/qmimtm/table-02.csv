@@ -1,0 +1,24 @@
+col_1,col_2
+ADPAC,Automated Data Processing Application Coordinator
+,
+Count,"As opposed to Total, provides a sequential series of numbers (1, 2, 3...) in the sort field."
+,
+Delete,"As used in the Ad Hoc Report Generator, the \[D (delete) macro removes the macro from the inquire list."
+,
+Generator,Produces or creates a product. The Ad Hoc mechanism creates reports.
+,
+Inquire,"As used in the Ad Hoc Report Generator, the \[I function allows the user to see the contents of the macros that have already been created."
+,
+Load,"As used in the Ad Hoc Report Generator, the \[L function tells the computer to follow the directions for the macro loaded in order for a report to be generated."
+,
+Macro,A simple command that calls to action a series of commands or often used set of tasks.
+,
+Modifier,"Something that changes or alters the sorting/printing field or value. In the Ad Hoc Report Generator, the modifier alters the way the values in fields are sorted and printed."
+,
+Output Macro,"A used in the Ad Hoc Report Generator, the \[O function provides an output for the user that shows the user the exact sort and/or print fields entered."
+,
+QM Integration Module,"A set of routines often called QAQ routines that are used by, and support, the QM software."
+,
+Save,"As used in the Ad Hoc Report Generator, the \[S function sets a name to a series of sort or print commands so that the name can be used to bring up the same series of commands whenever it is needed."
+,
+Sort field,The values within the field will be searched through and put in a regular order.

@@ -1,0 +1,23 @@
+Tab Element,Dialog Element,Field,Parameter,Note
+Patient Selection Defaults,Patient Selection Defaults,List Source,ORLP DEFAULT LIST SOURCE,
+Patient Selection Defaults,Patient Selection Defaults,Sort Order,ORLP DEFAULT LIST ORDER,
+Patient Selection Defaults,Patient Selection Defaults,Start,ORLP DEFAULT CLINIC START DATE,
+Patient Selection Defaults,Patient Selection Defaults,Stop,ORLP DEFAULT CLINIC STOP DATE,
+Patient Selection Defaults,Patient Selection Defaults,Primary Provider,ORLP DEFAULT PROVIDER,
+Patient Selection Defaults,Patient Selection Defaults,Treating Specialty,ORLP DEFAULT SPECIALTY,
+Patient Selection Defaults,Patient Selection Defaults,Team/List,ORLP DEFAULT TEAM,
+Patient Selection Defaults,Patient Selection Defaults,Ward,ORLP DEFAULT WARD,
+Patient Selection Defaults,Patient Selection Defaults,Monday,ORLP DEFAULT CLINIC MONDAY,
+Patient Selection Defaults,Patient Selection Defaults,Tuesday,ORLP DEFAULT CLINIC TUESDAY,
+Patient Selection Defaults,Patient Selection Defaults,Wednesday,ORLP DEFAULT CLINIC WEDNESDAY,
+Patient Selection Defaults,Patient Selection Defaults,Thursday,ORLP DEFAULT CLINIC THURSDAY,
+Patient Selection Defaults,Patient Selection Defaults,Friday,ORLP DEFAULT CLINIC FRIDAY,
+Patient Selection Defaults,Patient Selection Defaults,Saturday,ORLP DEFAULT CLINIC SATURDAY,
+Patient Selection Defaults,Patient Selection Defaults,Sunday,ORLP DEFAULT CLINIC SUNDAY,
+Patient Selection Defaults,Source Combinations,Combinations,,User’s definition of a combination list is stored in OE/RR PT SEL COMBO file (#100.24)
+Personal Lists and Teams,Personal Lists,Clinic Date Range,,This is only used to display patients for selection that have clinic appointments during this date range.
+Personal Lists and Teams,Personal Lists,New List (Name of personal list),,Adds entry to OE/RR LIST file (#100.21).
+Personal Lists and Teams,Personal Lists,Delete List,,Removes entry to OE/RR LIST file (#100.21).
+Personal Lists and Teams,Personal Lists,Save Changes,,Saves changes to OE/RR LIST file (#100.21).
+Personal Lists and Teams,Teams Information,Remove yourself from this team,,Removes user from multiple in OE/RR LIST file (#100.21)
+Personal Lists and Teams,Teams Information,Subscribe to a team,,Adds user to multiple in OE/RR LIST file (#100.21)

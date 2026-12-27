@@ -1,0 +1,14 @@
+Acronym /Term,Definition
+Enhanced Image Viewer,Enhanced Image Viewer
+CPRS,Computerized Patient Record System
+DICOM,Digital Imaging and Communications in Medicine
+eHMP,Enterprise Health Management Platform
+EKG,Electrocardiogram
+FAQ,Frequently Asked Questions
+FDA,Food and Drug Administration
+ID,Identifier or Identification
+JLV,Joint Legacy Viewer
+Multi-frame,"A DICOM image that contains multiple two-dimensional pixel planes in a single file. When the file is displayed, each plane (frame) is presented as a separate image. This separation is automatically handled in the Radiology Viewer."
+MUSE,"A third-party cardiology information system used to store and manage EKG (electrocardiogram) images. If a VA facility stores their images in MUSE, they will not be accessible to the Enhanced Image Viewer."
+VA,Veteran Affairs
+VistA,Veterans Health Information System and Technology Architecture

@@ -1,0 +1,16 @@
+Routine Name,^SDMHAD
+Enhancement Category,New
+SRS Traceability,
+Related Options,High Risk MH No-Show Adhoc Report [SD MH NO SHOW AD HOC REPORT] option
+Related Routines,Routines “Called By”
+^SDMHNS,NOW^%DTC $$GETINF^DGPFAPIH CLOSE^DGUTQ WAIT^DICD LOCLIST^PXRMLOCF $$RANGE^SDAMQ ASK2^SDDIV ^SDMHAD1 ^SDMHNS1 ^VADATE PID^VADPT6 FIRST^VAUTOMA PATIENT^VAUTOMA
+Data Dictionary References,^DG(40.8 DIVISION ^DIC(40.7 CLIONIC STOP ^DPT( PATIENT ^PXRMD(810.9 REMINDEDR LOCATION ^SC( HOSPITAL LICATION ^TMP( ^TMP($J
+Related Protocols,N/A
+Related Integration Agreements,TBD
+Data Passing,Input
+Input Attribute Name and Definition,Name: Definition:
+Output Attribute Name and Definition,Name: Definition:
+Current Logic,
+,
+Modified Logic (Changes are in bold),
+"User is asked to choose the date range. User is asked to choose the Divisions in the facility ( one, many, `all) User is asked to choose the sort criteria, by clinic, by Mental Health Clinic Quick List, by stop code ( one, many, all) If the sort is by the by Mental Health Clinic Quick List (by one, or many) Check API (LOCKLIST^PXRMLOCF) to find the clinics that are associated with the reminder list(s) that were chosen. Check to see if the division/clinic/stop have been selected and if the clinic and stop code are a valid mental health pair. -Set ^TMP(“SDNSHOW”,$J with the valid choices Find the patients in the date range that had a no show, no show auto rebook or no action taken appointment for a mental health clinic -Loop through the ^TMP(“SDNSHOW”,$J global Within that loop, check the Hospital Location “S” X-ref to see if the patient has an appointment In the date range.. ^SC(clinic,”S”,date - If there is a match, set up the global ^TMP(“SDNS”, SORT ( clinic, reminder location or stop code) Call ^SDMHAD1 routine to print the report.",

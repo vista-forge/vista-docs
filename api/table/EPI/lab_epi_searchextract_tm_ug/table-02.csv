@@ -1,0 +1,14 @@
+Laboratory Search/Extract Parameters Input Screen Prompts,Laboratory Search/Extract Parameters Input Screen Prompt Definitions
+Laboratory Test (s),"Consider these synonymous with, chemistry, serology, hematology, and “blood/serum” tests. Results anticipated to be found here would have had a test done under the chemistry/hematology accession areas, even if physically performed in microbiology and other areas. Select tests from the LABORATORY TEST file (#60)."
+Indicator,Select the code that will determine how to match lab results. ‘1’ FOR Use Reference Ranges ‘2’ FOR Contains ‘3’ FOR Greater Than ‘4’ FOR Less Than ‘5’ FOR Equal To
+Value,"Positive, etc. Answer must be 1-15 characters in length. This is a Free Text field."
+ICD-9,ICD-9 standardized code used nationwide in federal and non-federal/private health care facilities. Select from the ICD-9 DIAGNOSIS file (#80).
+ICD-10,ICD-10 standardized code used nationwide in federal and non-federal/private health care facilities. Select from the ICD DIAGNOSIS file (#80).
+ICD Description,Title of ICDM diagnosis
+Selected Etiology,"Consider synonymous with organism, final microbial diagnosis/isolate. Select from the ETIOLOGY FIELD file (#61.2)."
+Selected SNOMED codes,"Answer with SNOMED CODES You may enter a new SNOMED CODE, if you wish. Answer must be 1-15 characters in length."
+Antimicrobial Susceptibility,"Enter the Antimicrobial that will be used in screening out sensitive Etiologies (e.g., “Vancomycin” for Vancomycin Resistant Enterococcus). Select from the ANTIMICROBIAL SUSCEPTIBILITY file (#62.6)."
+NLT Code,Displays the associated NLT code if linked. If no NLT Code is displayed use the Antimicrobial Link Update option.
+NLT Description,Displays the Description of the linked NLT code.
+Topography Selection,"Enter a date to screen out patients born before the date entered. Examples of Valid Dates: JAN 20 1957 or 20 JAN 57 or 1/20/57 or 012057 T (for TODAY), T+1 (for TOMORROW), T+2, T+7, etc. T-1 (for YESTERDAY), T-3W (for 3 WEEKS AGO), etc."
+Include,Selection of Topography screens all others out except the ones selected. For “ALL” leave blank. Not to be used in conjunction with the exclude Topography selection. Select from the TOPOGRAPHY file (#61).

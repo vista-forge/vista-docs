@@ -1,0 +1,11 @@
+Field Name,Field Number,Format,Description
+TERM_ID,"704.107,.01",POINTER TO TERM FILE (#704.101),"This field identifies the term to which a term range check is applicable. A sample TERM ID could identify the term ""TEMPERATURE""."
+UNIT_ID,"704.107,.02",POINTER TO TERM FILE (#704.101),"This identifies the unit of measurement related to the TERM_ID (field #.01). A sample UNIT ID could identify ""DEGREES F""."
+SEX,"704.107,.03",SET M' FOR Male; F' FOR Female; N' FOR Non- Specific;,"This field indicates the gender to which a term range check is applicable. A sample SEX could be ""Male""."
+AGE_MINIMUM,"704.107,.04",NUMBER (Between 0 and 150),"This is the minimum age which the term range check is applicable. A sample AGE MINIMUM could be ""55""."
+AGE_MAXIMUM,"704.107,.05",NUMBER (Between 0 and 150),"This is the maximum age which the term range check is applicable. A sample AGE MAXIMUM could be ""150""."
+PATIENT_ID,"704.107,.08",POINTER TO PATIENT FILE (#2),"This field identifies a patient for which the term range check is applicable. A sample PATIENT ID could identify ""CP FLOWSHEETS,PATIENT1""."
+DESCRIPTION,"704.107,.09",FREE TEXT (1- 250 char),"This field is a DESCRIPTION of the term range check entry. A sample DESCRIPTION could be ""Senior male temperature""."
+CRITICAL_LOW,"704.107,.11","NUMBER (Between -9999999 and 9999999, 7 decimal digits)","This value will cause a ""CRITICAL LOW"" result when the term range check is applied. A sample CRITICAL LOW could be ""80""."
+ABNORMAL_LO W,"704.107,.12","NUMBER (Between -9999999 and 9999999, 7 decimal digits)","This value will cause an ""ABNORMAL LOW"" result when the term range check is applied. A sample ABNORMAL LOW could be ""85""."
+NORMAL_LOW,"704.107,.13","NUMBER (Between -9999999 and 9999999, 7 decimal digits)","This value will cause a ""NORMAL LOW"" result when the term range check is applied. A sample NORMAL LOW could be ""90""."

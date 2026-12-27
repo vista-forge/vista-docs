@@ -1,0 +1,131 @@
+Acronym or Term,Definition / Explanation
+Administrative Code Sets,Code sets that characterize a general business situation rather than a medical condition or service.
+ADPAC,Automated Data Processing Application Coordinator
+AHA,American Hospital Association
+AITC,"Austin Information Technology Center, formerly known as the Austin Automation Center (AAC)."
+AMA,American Medical Association – A professional association that represents the voice of the American medical profession and constitutes the partnership of physicians and physician’s professional associations dedicated to promoting the art and science of medicine and the betterment of public health.
+ANS,American National Standards – Standards developed and approved by organizations accredited by ANSI.
+ANSI,"American National Standards Institute – An organization that accredits various standards-setting committees, and monitors compliance with the open rule-making process that must be followed to qualify for ANSI accreditation."
+API,Application Programmer Interface
+A/S,"Administrative Simplification – Title II, Subtitle F, of HIPAA, which gives the Department Of Health And Human Services (DHHS) the authority to mandate the use of standards for the electronic exchange of health care data; to specify what medical and administrative code sets should be used within those standards; to require the use of national identification systems for health care patients, providers, payers (or plans), and employers (or sponsors); and to specify the types of measures required to protect the security and privacy of personally identifiable health care information."
+ASC,Accredited Standards Committee – An organization that has been accredited by American National Standards Institute (ANSI) for the development of American National Standards.
+ASTM,"American Society for Testing and Materials – A standards group that has published general guidelines for the development of standards, including those for health care identifiers."
+Back Door,"System access via the roll and scroll, character, and Mumps based VistA application."
+BCBSA,Blue Cross and Blue Shield Association – An association that represents the common interest of Blue Cross and Blue Shield health plans. The BCBSA maintains the Claim Adjustment Reason Codes code set.
+Business Model,A model of a business organization or process.
+CBO,Central Business Office
+CDC,Centers for Disease Control
+CHAMPVA Patient,"A CHAMPVA patient is a patient that has CHAMPVA coverage only. The CHAMPVA insurance will be billed for the prescription. Generally, if the CHAMPVA insurance rejects the claim, then the medication will NOT be released to the patient."
+Clean Claim,"An insurance claim that has no defect, impropriety (including any lack of any substantial documentation) or circumstance requiring special treatment that prevents timely payment from being made."
+Clearinghouse (or Health Care Clearinghouse),"For health care, an organization that translates health care data to or from a standard format."
+CMOP,Consolidated Mail Outpatient Pharmacy
+CMS,Centers for Medicare & Medicaid Services – formerly Health Care Financing Administration (HCFA). The administration within HHS that is responsible for the national administration of the Medicaid and Medicare programs.
+CMS-1450,"CMS’s name for the institutional uniform claim form, or UB-04."
+CMS-1500,CMS’s name for the professional uniform claim form.
+COB,"Coordination of Benefits – A provision that is intended to avoid claims payment delays and duplication of benefits when a person is covered by two or more plans providing benefits or services for medical, dental, or other care or treatment."
+Code Set,"Under HIPAA ""codes used to encode data elements, tables of terms, medical concepts, diagnostic codes, or medical procedures. A code set includes the codes and descriptors of the codes."" [45 CFR 162.103]."
+Covered Entity,"Under HIPAA, a health plan, healthcare clearinghouse or health care provider who transmits information in electronic form in connection with a transaction covered by this subchapter 160.103 of 45 CFR."
+Current Procedural Terminology,A procedure code set maintained and copyrighted by the AMA and that has been selected for use under HIPAA for non-institutional and non-dental professional transactions.
+Data Element,"Under HIPAA, this is ""…the smallest named unit of information in a transaction."" [45 CFR 162.103]."
+Data Mapping,The process of matching one set of data elements or individual code values to the closest equivalents in another set of them.
+Data Model,A conceptual model of the information needed to support a business function or process.
+Data Set,"Under HIPAA, this is ""…a semantically meaningful unit of information exchanged between two parties to a transaction."" [45 CFR 162.103]."
+DAW,Dispense As Written
+DD,Data Dictionary – A document or system that characterizes the data content of a system.
+DEA,Drug Enforcement Administration
+Designated Code Set,"A medical or administrative code set, which DHHS has designated for use in one or more of the HIPAA standards."
+Designated Data Content Committee or Designated DCC,"An organization, which DHHS has designated for oversight of the business data content of one or more of the HIPAA-mandated transaction standards."
+Designated Standard,A standard that DHHS has designated for use under the authority provided by HIPAA.
+DHCP,Decentralized Hospital Computer Program
+DHHS or HHS,Department of Health and Human Services
+Dismissed,The ECME function of removing (not physically deleting) patient entries and / or prescriptions from viewing on the Claims Data Entry Screen.
+DUR,Drug Utilization Response
+ECME,Electronic Claims Management Engine
+EComm,Electronic Commerce – The exchange of business information by electronic means.
+EDI,"Electronic Data Interchange – The transfer of data between different companies using networks, such as the Internet. As more and more companies are connected to the Internet, EDI is becoming increasingly important as an industry standard for companies to buy, sell, and trade information. ANSI has approved a set of EDI standards known as the X12 standards."
+EKG,Electrocardiogram
+Finish,Term used for completing orders from Order Entry / Results Reporting V. 3.0.
+‘Finish’ a Prescription,"This process within VistA Outpatient Pharmacy V. 7.0 where a pharmacy prescription order has been reviewed by either a pharmacy technician or pharmacist and is the first step in processing a prescription in Pharmacy. If performed by a pharmacist with the appropriate security key, the prescription can be ‘Verified’ as well. See ‘Verify a Prescription’ for more information."
+Flat File,This term usually refers to a file that consists of a series of plain text records.
+Front Door,"System access via the Delphi, Graphical User Interface (GUI) based VistA application."
+FSC,Financial Services Center
+GUI,Graphical User Interface – A graphical method of controlling how a user interacts with a computer to perform various tasks.
+HCPCS,"HCFA Common Procedural Coding System – A medical code set that identifies health care procedures, equipment, and supplies for claim submission purposes. It is maintained by Health Care Financing Administration (HCFA), and has been selected for use in the HIPAA transactions. HCPCS Level I contain numeric CPT-4 codes, which are maintained by the AMA. HCPCS Level II contains alphanumeric codes used to identify various items and services that are not included in the CPT-4 code set. These are maintained by HCFA, BCBSA, and Health Insurance Association of America (HIAA). HCPCS Level III contains alphanumeric codes that are assigned by Medicaid State agencies to identify additional items and services not included in levels I and II. These are usually called ""local codes”, and must have ""W"", ""X"", ""Y"", or ""Z"" in the first position. These codes are not named as HIPAA standard codes. HCPCS Procedure Modifier Codes can be used with all three levels, with the WA-ZY range used for locally assigned procedure modifiers."
+Health Care Clearinghouse,"Under HIPAA, this is ""… a public or private entity that does either of the following processes or facilitates the processing of information received from another entity in a nonstandard format or containing nonstandard data content into standard data elements or a standard transaction. Or receives a standard transaction from another entity and processes or facilitates the processing of [that] information into nonstandard format or nonstandard data content for a receiving entity."" [45 CFR 160.103]."
+Health Care Provider,"Under HIPAA, this is ""…a provider of services as defined in the section 1861(u) of the [Social Security] Act, 42 USC 1395x(u), a provider of medical or other health services as defined in section 1861(s) of the Act, 42 USC 1395(s), and any other person or organization who furnishes, bills, or is paid for health care in the normal course of business."" [45 CFR 160.103]"
+Health Information,"Under HIPAA this is ""… any information, whether oral or recorded in any form or medium that (a)is created or received by a health care provider, health plan, public health authority, employer, life insurer, school or university, or health care clearinghouse, and (b) related to the past, present or future physical or mental health or condition of an individual, the provision of health care to an individual, or the past, present or future payment for the provision of health care to an individual."" [45 CFR 160.103]."
+Health Plan,"Under HIPAA this is ""…an individual or group plan that provides, or pay the cost of, medical care”. [45 CFR 160.103]."
+HFMA,Healthcare Financial Management Association – An organization for the improvement of the financial management of healthcare-related organizations. The HFMA sponsors some HIPAA educational seminars.
+HIAA,"Health Insurance Association of America – An industry association that represents the interests of commercial health care insurers. The HIAA participates in the maintenance of some code sets, including HCPCS Level II codes."
+HIPAA,"Health Insurance Portability and Accountability Act of 1996 – A Federal law that makes several changes that have the goal of allowing persons to qualify immediately for comparable health insurance coverage when changing employment relationships. Title II, Subtitle F, of HIPAA gives HHS the authority to mandate the use of standards for the electronic exchange of health care data; to specify what medical and administrative code sets should be used within those standards; to require the use of national identification systems for health care patients, providers, payers (or plans), and employers (or sponsors); and to specify the types of measures required to protect the security and privacy of personally identifiable health care information. Also known as the Kennedy-Kassebaum Bill, the Kassebaum-Kennedy Bill, K2, or Public Law 104-191."
+HIPAA Data Dictionary or HIPAA DD,A data dictionary that defines and cross-references the contents of all X12 transactions included in the HIPAA mandate. It is maintained by X12N/TG3.
+HL7,Health Level Seven – An ANSI-accredited group that defines standards for the cross-platform exchange of information within a health care organization. HL7 is responsible for specifying the Level Seven Open System Interconnection (OSI) standards for the health industry. Some HL7 standards will be encapsulated in the X12 standards used for transmitting claim attachments.
+HMO,Health Maintenance Organization
+HSD&D,Health Systems Design & Development
+IB,Integrated Billing
+ICD,"International Classification of Diseases – A medical code set maintained by the World Health Organization (WHO). The primary purpose of this code set is to classify causes of death. A United States (US) extension of this coding system, maintained by the National Center for Health Statistics (NCHS) within the Centers for Disease Control (CDC), is used to identify morbidity factors, or diagnoses. The ICD-9-CM (Revision 9 Clinical Modification) codes have been selected for use in the HIPAA transactions."
+IG,Implementation Guide – A document explaining the proper use of a standard for a specific business purpose. The X12N HIPAA IGs are the primary reference documents used by those implementing the associated transactions and are incorporated into the HIPAA regulations by reference.
+IHS,Indian Health Service
+Implementation Specification,"Under HIPAA, this is ""… the specific instructions for implementing a standard”. [45 CFR 160.103]."
+Information Model,A conceptual model of the information needed to support a business function or process.
+IRMS,Information Resources Management Service
+ISO,International Standards Organization or International Organization for Standardization - An organization that coordinates the development and adoption of numerous international standards.
+J-Codes,"Previously HCPCS Level II has contained a set of codes with a high-order value of ""J"" to identify some drugs and some other items. The final HIPAA transactions and code set rule states that any J-codes identifying drugs will be dropped from the HCPCS and NDC codes will be used to identify all drug products."
+JCAHO,"Joint Commission on Accreditation of Healthcare Organizations - In the future, the JCAHO may play a role in certifying these organizations compliance with the HIPAA A/S requirements."
+Maintain or Maintenance,"Under HIPAA, this is ""…activities necessary to support the use of a standard adopted by the Secretary, including technical corrections to an implementation specification, and enhancements or expansion of a code set. This term excludes the activities related to the adoption of a new standard or implementation specification, or modification to an adopted standard or implementation specification."" [45 CFR 162.103]."
+Maximum Defined Data Set,"Under HIPAA, this is ""… all of the required data elements for a particular standard based on a specific implementation specification."" [45 CFR 162.103]. A framework under HIPAA whereby an entity creating a transaction is free to include whatever data any receiver might want or need. The recipient of a maximum data set is free to ignore any portion of the data not needed to conduct the part of the associated business transaction, unless the nonessential data is needed for coordination of benefits."
+Medical Code Sets,Codes that characterize a medical condition or treatment. The code sets are usually maintained by professional societies and public health organizations.
+Modify or Modification,"Under HIPAA, refers to ""a change adopted by the Secretary, through regulation, to a standard or an implementation specification."" [45 CFR 160.102]"
+MOU,Memorandum of Understanding – A document providing a general description of the kinds of responsibilities that are to be assumed by two or more parties in pursuit of some goal(s). Information that is more specific may be provided in an associated Statement Of Work (SOW).
+NABP #,National Association of Boards of Pharmacy number. This term is obsolete; it has been superseded by the NCPDP number.
+National Employer ID,A system for uniquely identifying all sponsors of health care benefits.
+National Patient ID,A system for uniquely identifying all recipients of health care services.
+National Payer ID,A system for uniquely identifying all organizations that pays for health care services. Also known as Health Plan ID or Plan ID.
+National Provider Registry,The organization envisioned for assigning the National Provider IDs.
+NCHS,National Center for Health Statistics – An administration of HHS and CDC that oversees ICD coding.
+NCPDP,"National Council for Prescription Drug Programs – An ANSI-accredited group that maintains several standard formats for use by the retail pharmacy industry, some of which are included in the HIPAA mandates."
+NCPDP Batch Standard,"An NCPDP standard designed for use by low-volume dispensers of pharmaceuticals, such as nursing homes. Version 1.0 of this standard has been mandated under HIPAA."
+NCPDP Telecommunication Standards,"An NCPDP standard designed for use by high-volume dispensers of pharmaceuticals, such as retail pharmacies. Version D.0 is one of the transaction standards under HIPAA"
+NDC,National Drug Code – A medical code set that has been selected for use in the HIPAA transactions.
+NDF,National Drug File
+NOI,Notice of Intent – A document that describes a subject area for which the Federal Government is considering developing regulations. It may describe what the government considers to be the relevant considerations and invite comments from interested parties. These comments can then be used in developing a Notice of Proposed Rulemaking (NPRM) or a final regulation.
+Non-Formulary Drugs,"The medications, which are defined as commercially available drug products not included in the VA National Formulary."
+NPF,National Provider File – The database envisioned for use in maintaining a national provider registry.
+NPI,"National Provider Identifier – A system for uniquely identifying all providers of health care services, supplies, and equipment."
+NPRM,"Notice of Proposed Rulemaking – A document that describes and explains regulations that the Federal Government proposes to adopt at some future date, and invites interested parties to submit comments related to them. These comments can then be used in developing the final rules."
+NPS,National Provider System – The administrative system envisioned for supporting a national provider registry.
+NSF,"National Standard Format – Generically, this applies to any national standard format, but it is often used in a more limited way to designate the Professional EMC NSF, a 320-byte flat file record format used to submit professional claims."
+NUBC,National Uniform Billing Committee – The committee established by the American Hospital Association (AHA) to develop a single billing form and standard data set that could be used nationwide by institutional providers and payers for handling health care claims.
+OIT,Office of Information and Technology
+OMB,Office of Management & Budget – A Federal Government agency that has a major role in reviewing proposed Federal regulations.
+Orderable Item,"An Orderable Item name and dosage form that has no strength attached to it (e.g., Acetaminophen). The name with a strength attached is the Dispense Drug name (e.g., Acetaminophen 325mg)."
+OSI,"Open System Interconnection – A multi-layer ISO data communications standard. Level Seven of this standard is industry-specific, and HL7 is responsible for specifying the level seven OSI standards for the health industry."
+Payer,"In health care, an entity that assumes the risk of paying for medical treatments. This can be an uninsured patient, a self-insured employer, or a health care plan or Health Maintenance Organization (HMO)."
+PAYERID,HCFA’s term for the National Payer ID initiative.
+Payer Sheet,"Entries in BPS NCPDP FORMATS (#9002313.92) are commonly referred to as ""payer sheets."""
+PDM,Pharmacy Data Management
+Placeholders,Physical and / or logical data elements that are referenced and placed within a data structure that have a data definition but may or may not currently exist within the system. The value of these data elements is not currently maintained by the software but are established for future iterations of system development related to Billing Aware.
+POS,Point of Sale
+Potentially Billable Event,"A service, which has all required data elements associated with it. These data elements are collected in the VistA Clinical Application."
+Professional Component,Charges for physician services. Examples include physician who reads the Electrocardiogram (EKG) and an Emergency Room physician who provides treatment.
+Provider Taxonomy Codes,A code set for identifying the provider type and area of specialization for all health care providers. A given provider can have several Provider Taxonomy Codes. The BCBSA maintains this code set.
+RPCH,Regional Primary Care Hospital
+Secretary,"Under HIPAA, this refers to the Secretary of the US Department of Health and Human Services or his/her designated representatives. [45 CFR 160.103]."
+Segment,"Under HIPAA, this is ""…a group of related data elements in a transaction”. [45 CFR 162.103]."
+Service,"Medical care and items such as medical diagnosis and treatment, drugs and biologicals, supplies, appliances, and equipment, medical social services, and use of hospital Regional Primary Care Hospital (RPCH) or Skilled Nursing Facility (SNF) facilities."
+SNF,Skilled Nursing Facility
+SOW,Statement of Work – A document describing the specific tasks and methodologies that will be followed to satisfy the requirements of an associated contract or MOU.
+SSO,"Standard Setting Organization – Under HIPAA, this is ""…an organization accredited by ANSI that develops and maintains standards for information transactions or data elements, or any other standard that is necessary for, or will facilitate the implementation of this part."" [45 CFR 160.103]."
+Standard,"Under HIPAA, this is ""… a prescribed set of rules, conditions, or requirements describing the following information for products, systems, services, or practices (1) Classification of components, (2) Specification of Materials, performance, or operations, (3) Delineation of procedures. [45 CFR 160.103]"
+Standard Transaction,"Under HIPAA, this is ""… a transaction that complies with the applicable standard adopted under this part."" [45 CFR 162.103]."
+Third (3rd) Party Claims,Health care insurance claims submitted to an entity for reimbursement of health care bills.
+TPA,Third Party Administrator – An entity that processes health care claims and performs related business functions for a health plan.
+Transaction,"Under HIPAA, this is ""…the exchange of information between two parties to carry out financial or administrative activities related to health care."" [45 CFR 160.103]."
+TRICARE Patient,"A TRICARE patient is a patient that has TRICARE coverage. The TRICARE insurance will be billed for the prescription. Generally, if the TRICARE insurance rejects the claim, then the medication will NOT be released to the patient."
+UB-04,A uniform institutional claim form developed by the National Uniform Billing Committee (NUBC) that has been in use since 1993.
+Unstructured Data,"This term usually refers to data that is represented as free-form text, as an image, etc., where it is not practical to predict exactly what data will appear where."
+‘Verify’ a Prescription,"After a prescription order has been ‘Finished’ the prescription must be ‘Verified’ by an authorized VistA user, through the administration of the system security key SOP. This is a critical step in the process of generating an electronic claim."
+VHA,Veterans Health Administration
+VistA,"Veterans Health Information Systems and Technology Architecture Acronym for Veterans Health Information Systems and Technology Architecture, the new name for Decentralized Hospital Computer Program (DHCP)."
+WEDI,"Workgroup for Electronic Data Interchange - A health care industry group that lobbied for HIPAA A/S, and that has a formal consultative role under the HIPAA legislation."
+WHO,World Health Organization

@@ -1,0 +1,28 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,Element Name,VistA Description
+1,4,SI,,,,Set ID - Patient ID,Sequential Number
+2,17,CK,,,,Patient ID (External ID),Primary Long ID
+3,21,CM,R,,,Patient ID (Internal ID),Component 1. ICN 2. NULL 3. NULL 4. USVHA&&L 5. NI Repetition DFN Null Null USVHA&&L PI
+4,12,ST,,,,Alternate Patient ID,Not used
+5,48,PN,R,,,Patient Name,Component Family name Given name Middle initial Suffix
+6,30,ST,,,,Mother's Maiden Name,Not used
+7,26,TS,,,,Date of Birth,Date of birth
+8,1,ID,,,,Sex,Not used
+9,48,PN,,,,Patient Alias,Not used
+10,1,ID,,,,Race,Not used
+11,106,AD,,,,Patient Address,Zip code
+12,4,ID,,,,County Code,Not used
+13,40,TN,,,,Phone Number - Home,Not used
+14,40,TN,,,,Phone Number - Business,Not used
+15,25,ST,,,,Language - Patient,Not used
+16,1,ID,,,,Marital Status,Not used
+17,3,ID,,,,Religion,Not used
+18,20,CK,,,,Patient Account Number,Not used
+19,16,ST,,,,SSN Number - Patient,Social security number and pseudo indicator
+20,25,CM,,,,Driver's License Number - Patient,Not used
+21,20,CK,,,,Mother's Identifier,Not used
+22,1,ID,,,,Ethnic Group,Not used
+23,25,ST,,,,Birth Place,Not used
+24,2,ID,,,,Multiple Birth Indicator,Not used
+25,2,NM,,,,Birth Order,Not used
+26,3,ID,,,,Citizenship,Not used
+27,60,CE,,,,Veterans Military Status,Not used

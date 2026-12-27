@@ -1,0 +1,204 @@
+Menu Text,Option Name
+Combined A&MM Menus …,PRCHUSER MASTER
+Accountable Officer Menu …,PRCHUSER PPM
+Process a Request in PPM,PRCHPM REQST
+Split a Request in PPM,PRCHPM REQST SPLIT
+Edit a Request Signed in PPM,PRCHPM REQN EDIT
+Requisition Clerk Menu …,PRCHPM REQUISITION CLK MENU
+Requisition Processing …,PRCHPM RQ MENU
+New Requisition,PRCHPM RQ NEW
+Edit an Incomplete Requisition,PRCHPM RQ EDIT
+Amendment to Requisition,PRCHPM REQN AMEND
+Adjustment Voucher to Requisition,PRCHPM REQN ADJ VOUCHER
+Cancel an Unobligated Requisition,PRCHPM REQN CANCEL
+Remove 2237 from Requisition,PRCHPM REQN REMOVE 2237
+Display Purchase Order/Requisition,PRCH DSPL PO
+Change Delivery Date on Requisition,PRCHPM REQN DELV DATE EDIT
+Enter DEPOT/GSA PUSH Order to PO Register,PRCHPM DEPOT/GSA PUSH ADD
+Change DEPOT/GSA PUSH Order on PO Register,PRCHPM DEPOT/GSA PUSH EDIT
+Item File Edit,PRCHPC ITEM EDIT
+Requisition Register,PRCHOUT REQ REG
+LOG/GSA/DLA Code Sheets Menu …,PRCHPM CS MAIN MENU
+Acquisitions Code Sheets Generation (LOG/GSA/DLA),PRCHPM CS CREATE (ACQUISITION)
+Receiving Code Sheets Generation,PRCHPM CS CREATE (RECEIVING)
+Issues Code Sheet Generation (LOG),PRCHPM CS CREATE (ISSUES)
+Create or Edit Code Sheets Manually (LOG/GSA/DLA) ...,PRCHPM CS CREATE/EDIT MENU
+Create Code Sheet (LOG/GSA/DLA),PRCHPM CS ADD
+Edit Code Sheet (LOG/GSA/DLA),PRCHPM CS EDIT
+Delete Existing Code Sheet (LOG/GSA/DLA),PRCHPM CS DELETE
+Keypunch (direct entry) Menu (LOG/GSA/DLA) ...,PRCHPM CS KEYPUNCH MENU
+Keypunch a Code Sheet (LOG/GSA/DLA),PRCHPM CS KEYPUNCH
+Edit Keypunched Code Sheet (LOG/GSA/DLA),PRCHPM CS EDIT KEYPUNCHED CS
+Batch Management Menu (LOG/GSA/DLA) ...,PRCHPM CS BATCH MANAGEMENT
+Batch and Print Code Sheet (LOG/GSA/DLA),PRCHPM CS BATCH & PRINT
+Modify Batch Priority (LOG/GSA/DLA),PRCHPM CS MODIFY BATCH PRI.
+Reprint a Batch (LOG/GSA/DLA),PRCHPM CS REPRINT BATCH
+Purge Code Sheets (LOG/GSA/DLA),PRCHPM CS PURGE
+Purge All Code Sheets,PRCHPM CS PURGE ALL
+Code Sheet Transmission Menu (LOG/GSA/DLA) ...,PRCHPM CS TRANSMISSION MENU
+Add Code Sheet to Printed Batch (LOG/GSA/DLA),PRCHPM CS ADD TO BATCH
+Delete Code Sheet from Printed Batch (LOG/GSA/DLA,PRCHPM CS DELETE FROM BATCH
+Transmit Code Sheets to Austin (LOG/GSA/DLA),PRCHPM CS TRANSMIT
+Re-transmit Batch to Austin (LOG/GSA/DLA),PRCHPM CS RE-TRANSMIT BATCH
+Inquiry to Batch/Transmission,PRCHPM CS INQUIRY TRANS/BATCH
+Display/Print Menu (PPM) ...,PRCHPM DISPLAY MENU
+Purchase Order Display,PRCH DISPLAY PO
+2237 Request Display,PRCH REQ DSP
+Item Display,PRCH DISPLAY ITEM
+History of Item Display /Print,PRCH ITEM HIST
+Vendor Display,PRCH DISPLAY VENDOR
+Mandatory Sources 850 Undelivered Orders,PRCFUOMS
+Display/Print Menu (PPM) ...,PRCHPM DISPLAY MENU
+Purchase Order Display,PRCH DISPLAY PO
+2237 Request Display,PRCH REQ DSP
+Item Display,PRCH DISPLAY ITEM
+History of Item Display /Print,PRCH ITEM HIST
+Vendor Display,PRCH DISPLAY VENDOR
+Mandatory Sources 850 Undelivered Orders,PRCFUOMS
+PPM Utility Menu …,PRCHPM UTILITIES
+Delete 2237 Request from Supply Worksheet File,PRCHPM 2237 DEL
+Build List of 2237's Printed in PPM by Date,PRCHPM REQN BLD LST
+Reprint 2237s in PPM from List,PRCHPM REQN PRNT FROM LST
+Federal Vendor Edit,PRCHPM VEN EDIT
+Assign LOG Department Number to Fund Control Point,PRCHPM LOG DEPT.NO.EDIT
+Posted Stock Management ...,PRCP PPM MENU
+Inventory Point Management,PRCP PPM INVPT PARAM E/E
+Warehouse--General Inventory/Distribution Menu … (See listing for PRCPW MAIN MENU below),PRCPW MAIN MENU
+Control Point Official's Menu … (See listing for PRCSCP OFFICIAL below),PRCSCP OFFICIAL
+Warehouse ...,PRCHUSER WHSE
+Receipt of Purchase Order,PRCHPM PO REC
+Print Receiving Report,PRCHPM REC PRNT
+Purchase Order Display,PRCH DISPLAY PO
+Delete a Receiving Report,PRCHPM PO DEL REC
+Warehouse Receiving Statistics,PRCHOUT WHSE STATS
+Imprest Funds Purchase Orders Receiving,PRCHPC IMPREST FUND RECEIPT
+RA (Requirements Analyst) Menu …,PRCHPM RA MENU
+Control Point Official's Menu … (See listing for PRCSCP OFFICIAL below),PRCSCP OFFICIAL
+LOG/GSA/DLA Code Sheets Menu …,PRCHPM CS MAIN MENU
+Acquisitions Code Sheets Generation (LOG/GSA/DLA),PRCHPM CS CREATE (ACQUISITION)
+Receiving Code Sheets Generation (LOG/GSA/DLA),PRCHPM CS CREATE (RECEIVING)
+Issues Code Sheet Generation (LOG),PRCHPM CS CREATE (ISSUES)
+Create or Edit Code Sheets Manually (LOG/GSA/DLA) ...,PRCHPM CS CREATE/EDIT MENU
+Batch Management Menu (LOG/GSA/DLA) ...,PRCHPM CS BATCH MANAGEMENT
+Batch and Print Code Sheet (LOG/GSA/DLA),PRCHPM CS BATCH & PRINT
+Modify Batch Priority (LOG/GSA/DLA),PRCHPM CS MODIFY BATCH PRI.
+Reprint a Batch (LOG/GSA/DLA),PRCHPM CS REPRINT BATCH
+Purge Code Sheets (LOG/GSA/DLA),PRCHPM CS PURGE
+Purge All Code Sheets,PRCHPM CS PURGE ALL
+Code Sheet Transmission Menu (LOG/GSA/DLA) ...,PRCHPM CS TRANSMISSION MENU
+Add Code Sheet to Printed Batch (LOG/GSA/DLA),PRCHPM CS ADD TO BATCH
+Delete Code Sheet from Printed Batch (LOG/GSA/DLA),PRCHPM CS DELETE FROM BATCH
+Transmit Code Sheets to Austin (LOG/GSA/DLA),PRCHPM CS TRANSMIT
+Re-transmit Batch to Austin (LOG/GSA/DLA),PRCHPM CS RE-TRANSMIT BATCH
+Inquiry to Batch/Transmission,PRCHPM CS INQUIRY TRANS/BATCH
+Requisition Processing ...,PRCHPM RQ MENU
+New Requisition,PRCHPM RQ NEW
+Edit an Incomplete Requisition,PRCHPM RQ EDIT
+Amendment to Requisition,PRCHPM REQN AMEND
+Adjustment Voucher to Requisition,PRCHPM REQN ADJ VOUCHER
+Cancel an Unobligated Requisition,PRCHPM REQN CANCEL
+Remove 2237 from Requisition,PRCHPM REQN REMOVE 2237
+Display Purchase Order/Requisition,PRCH DSPL PO
+Change Delivery Date on Requisition,PRCHPM REQN DELV DATE EDIT
+Enter DEPOT/GSA PUSH Order to PO Register,PRCHPM DEPOT/GSA PUSH ADD
+Change DEPOT/GSA PUSH Order on PO Register,PRCHPM DEPOT/GSA PUSH EDIT
+Item File Edit,PRCHPC ITEM EDIT
+Requisition Register,PRCHOUT REQ REG
+Posted Stock Management ...,PRCP PPM MENU
+Inventory Point Management,PRCP PPM INVPT PARAM E/E
+Warehouse--General Inventory/Distribution Menu …,PRCPW MAIN MENU
+(See listing for PRCPW MAIN MENU below),
+Display/Print Menu (PPM) ...,PRCHPM DISPLAY MENU
+Purchase Order Display,PRCH DISPLAY PO
+2237 Request Display,PRCH REQ DSP
+Item Display,PRCH DISPLAY ITEM
+History of Item Display /Print,PRCH ITEM HIST
+Vendor Display,PRCH DISPLAY VENDOR
+Mandatory Sources 850 Undelivered Orders,PRCFUOMS
+Requisition Clerk Menu …,PRCHPM REQUISITION CLK MENU
+Purchasing Agent ...,[PRCHUSER PA]
+Purchase Orders Menu …,[PRCHPC PO]
+New Purchase Order,[PRCHPC PO ADD]
+Edit an Incomplete Purchase Order,PRCHPC PO EDIT
+Amendment to Purchase Order,PRCHPC AMEND
+Adjustment Voucher to Receiving Report,PRCH ADJUSTMENT VOUCHER
+Cancel an Unobligated Purchase Order,PRCHPC PO CANCEL
+Remove 2237 from P.O.,PRCHPC PO REMOVE 2237
+Purchase Order Display,PRCH DISPLAY PO
+Item Display,PRCH DISPLAY ITEM
+Vendor Display,PRCH DISPLAY VENDOR
+Reserve a Purchase Order Number,PRCHPC PO GRAB
+FPDS Data Edit,PRCHOUT FPDS DATA EDIT
+Imprest Funds Processing Menu …,PRCHPC IMPREST FUND MENU
+New Imprest Funds Purchase Order,PRCHPC IMPREST FUND ADD
+Edit Imprest Funds Purchase Order,PRCHPC IMPREST FUND EDIT
+Cancel Imprest Funds P.O.,PRCHPC IMPREST FUND CANCEL
+Remove 2237 from Imprest Funds P.O.,PRCHPC IMPREST FUND DEL.2237
+Purchase Order Display,PRCH DISPLAY PO
+Item Display,PRCH DISPLAY ITEM
+Vendor Display,PRCH DISPLAY VENDOR
+EDI Retransmit,PRCO EDI RETRAN
+Edit Direct Delivery Order for Purchase Card,PRCH PC DIRECT DELIVERY2
+New Direct Delivery Order for Purchase Card,PRCH PC DIRECT DELIVERY1
+Display/Print Menu …,PRCH DISPLAY
+2237 Request Display,PRCH REQ DSP
+Quotation for Bid Print,PRCHOUT SF18
+History of Item Display /Print,PRCH ITEM HIST
+Catalog of Item File Print,PRCH ITEM CAT
+Fund Control Point Balance Display,PRCH FCP BALANCE
+P&C Utilities Menu …,PRCHPC UTL
+Item File Edit,PRCHPC ITEM EDIT
+Vendor File Edit,PRCHPC VEN EDIT
+Change Delivery Date on P.O.,PRCHPC DEL EDIT
+Direct Delivery Patient Edit,PRCHPC PAT EDIT
+Administrative Certification Add/Edit,PRCHPC ADMINCERT EDIT
+Inactivate Item,PRCHPC ITEM INACTIVATE
+Reactivate Item,PRCHPC ITEM REACTIVATE
+Inactivate Vendor,PRCHPC VEN INACTIVATE
+Reactivate Vendor,PRCHPC VEN REACTIVATE
+Load Items From Host File,PRCHITEM_BULK_LOAD_VIA_HFS
+Manufacturer Bulk Load,PRCHITEM MANUFACTURER LOAD
+Manufacturer Display,PRCHITEM MANUFACTURER PRINT
+Manufacturer File Edit,PRCHITEM MANUFACTURER E/E
+Setup AR selected vendors,PRCO AR SUPPLY VENDOR EDIT
+Management Reports Menu …,PRCHOUT REPORTS
+Request Further Clarification or Return to Service,PRCHPC RETURN REQUEST
+Assign a Request to Purchasing Agent,PRCHPC ASSIGN REQUEST
+EDI/RFQ Reports,PRCO EDI REPORTS
+Reconciliation Report - Purchase Card,PRCH RECON REPORT
+Request for Quotation Main Menu …,PRCHQM
+Process Menu …,PRCHQ16
+New RFQ,PRCHQ1
+Edit Incomplete RFQ,PRCHQ14
+Manual Print of RFQ,PRCHQ MANUAL
+View RFQ,PRCHQ15
+Add Text Message,PRCHQ3
+Cancel RFQ,PRCHQ5
+Retransmit RFQ,PRCHQ4
+Close RFQ to Further Quotes,PRCHQ6
+Reopen Closed RFQ,PRCHQ13
+View 864 Text Messages for RFQ,PRCHQ8
+RFQs Due Report,PRCHQRP2
+Unawarded RFQs by Status Report,PRCHQRP6
+Transmit Unsent / Retransmit 864 Message,PRCHQ10
+Edit Mode Preference,PRCHQ19
+Evaluation and Award Menu …,PRCHQ REPORTS
+Manual Entry of Vendor's Quote,PRCHQ2
+Line Item Abstract,PRCHQRP3
+Aggregate Abstract,PRCHQRP4
+View Single Vendor Quote,PRCHQ9
+Quote Vendor Inquiry,PRCHQ7
+View 864 Text Messages for RFQ,PRCHQ15
+View 864 Text Messages for RFQ,PRCHQ8
+Complete Quote Evaluation & Award,PRCHQ11
+ward an Evaluation Complete RFQ,PRCHQ17
+Vendor File Edit,PRCHPC VEN EDIT
+Item File Edit,PRCHPC ITEM EDIT
+Edit an Incomplete Purchase Order,PRCHPC PO EDIT
+Warehouse ...,PRCHUSER WHSE
+Receipt of Purchase Order,PRCHPM PO REC
+Print Receiving Report,PRCHPM REC PRNT
+Purchase Order Display,PRCH DISPLAY PO
+Delete a Receiving Report,PRCHPM PO DEL REC
+Warehouse Receiving Statistics,PRCHOUT WHSE STATS
+Imprest Funds Purchase Orders Receiving,PRCHPC IMPREST FUND RECEIPT

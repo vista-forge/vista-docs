@@ -1,0 +1,27 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+22,26,TS,X,[0..0],,00255,Results Rpt/Status Chng - Date/Time
+23,40,CM,X,[0..0],,00256,Charge to Practice
+24,10,ID,RE,[0..1],0074,00257,Diagnostic Serv Sect ID
+25,1,ID,X,[0..0],0123,00258,Result Status
+26,400,CM,X,[0..0],,00259,Parent Result
+27,200,TQ,R,[1..1],,00221,Quantity/Timing
+28,250,XCN,X,[0..0],,00260,Result Copies To
+29,200,CM,RE,[0..1],,00222,Parent
+30,20,ID,RE,[0..1],0124,00262,Transportation Mode
+31,250,CE,RE,[0..1],,00263,Reason for Study
+32,200,CM,X,[0..0],,00264,Principal Result Interpreter
+33,200,CM,X,[0..0],,00265,Assistant Result Interpreter
+34,200,CM,X,[0..0],,00266,Technician
+35,200,CM,X,[0..0],,00267,Transcriptionist
+36,26,TS,X,[0..0],,00268,Scheduled Date/Time
+37,4,NM,X,[0..0],,01028,Number of Sample Containers
+38,250,CE,X,[0..0],,01029,Transport Logistics of Collected Sample
+39,250,CE,X,[0..0],,01030,Collector’s Comment
+40,250,CE,X,[0..0],,01031,Transport Arrangement Responsibility
+41,30,ID,X,[0..0],0224,01032,Transport Arranged
+42,1,ID,X,[0..0],0225,01033,Escort Required
+43,250,CE,X,[0..0],,01034,Planned Patient Transport Comment
+44,250,CE,X,[0..0],0088,00393,Procedure Code
+45,250,CE,X,[0..0],0340,01316,Procedure Code Modifier
+46,250,CE,X,[0..0],0411,01474,Placer Supplemental Service Information
+47,250,CE,X,[0..0],0411,01475,Filler Supplemental Service Information

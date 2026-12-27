@@ -1,0 +1,15 @@
+"PARMS(""ACK CODE"")",Optional,Pass-by-Reference,"MSA-1 contains AA, AE, or AR."
+"PARMS(""ERROR MESSAGE"")",Optional,Pass-by-Reference,"MSA-3, should be used only if AE or AR."
+"PARMS(""ACCEPT ACK RESPONSE"")",Optional,Pass-by-Reference,The \<tag^routine\> to call in response to a commit ack
+"PARMS(""ACCEPT ACK TYPE"")",Optional,Pass-by-Reference,"{AL,NE} which defaults to AL."
+"PARMS(""CONTINUATION POINTER"")",Optional,Pass-by-Reference,Indicates a fragmented message.
+"PARMS(""COUNTRY"")",Optional,Pass-by-Reference,The three-character country code
+"PARMS(""EVENT"")",Optional,Pass-by-Reference,The three-character event type which defaults to the event code of the original message.
+"PARMS(""ENCODING CHARACTERS"")",Optional,Pass-by-Reference,"The four HL7 encoding characters which defaults to ""^~\\""."
+"PARMS(""FAILURE RESPONSE"")",Optional,Pass-by-Reference,"The \<tag\>^\<routine\> that the sending application routine should execute if the transmission of the message fails, i.e., the message can not be sent or a requested commit ack is not received."
+"PARMS(""FIELD SEPARATOR"")",Optional,Pass-by-Reference,"Field separator which defaults to ""|""."
+"PARMS(""MESSAGE TYPE"")",Optional,Pass-by-Reference,"If not defined, ACK is used."
+"PARMS(""MESSAGE STRUCTURE CODE"")",Optional,Pass-by-Reference,
+"PARMS(""QUEUE"")",Optional,Pass-by-Reference,"An application can name its own private queue (a string under 20 characters, it should be namespaced). The default is the name of the queue of the original message"
+"PARMS(“SECURITY"")",Optional,Pass-by-Reference,"Security information to include in the header segment, SEQ-8."
+"PARMS(""VERSION"")",Optional,Pass-by-Reference,The HL7 Version ID which defaults to 2.4.

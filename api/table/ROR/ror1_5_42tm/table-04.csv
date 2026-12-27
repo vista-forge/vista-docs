@@ -1,0 +1,12 @@
+Patch Number,\#,Description,Type
+"<span id=""P08"" class=""anchor""></span>ROR\*1.5\*8",1,Fixes the “access violation” seen when selecting Diagnoses Report (Remedy Tickets HD0000000262208 and HD0000000262209).,F
+,2,"Inserts a Comment Field in the Pending Patient File necessary for tracking special conditions for a patient (see *CCR User Manual*, Pending Comment).",E
+,3,Adds the Comments panel to the Patient Data Editor screen (see 2 above).,E
+,4,Adds the Comment field to Processing Pending Patient screen (see 2 above).,E
+,5,Refreshes the Processing Pending Patient screen when comment is added or deleted (see 2 above).,E
+,6,"Adds radio buttons “Include,” “Exclude,” or “Ignore” to provide a filter limiting reports to patients who have diagnoses based on International Classification of Diseases, 9th edition (ICD-9) codes in Common Templates or Your Templates. This filter applies to all reports except the Diagnoses Report.",E
+,7,Modifies the Combined Meds and Labs report to require the user to assign a group name.,E
+,8,Modifies the Combined Meds and Labs report to provide the option to limit lab results to most recent.,F
+,9,"Modifies the Combined Meds and Labs report to ""Include All"" or ""Selected Only"" for lab results (Remedy Ticket HD0000000232223).",E
+,10,"Modifies the Combined Meds and Labs report, Pharmacy Prescription Utilization report, and the Patient Medication History report to include a new method of handling Investigational Drugs and Registry Medications on the **Medications panel** drop-down list.",E
+,,,

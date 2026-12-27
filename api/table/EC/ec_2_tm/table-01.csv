@@ -1,0 +1,11 @@
+Product Name,Minimum Version
+CPT/Healthcare Common Procedure Coding System (HCPCS) Codes,6.0
+Diagnosis Related Group (DRG) Grouper,18
+Kernel,8.0
+MailMan,8.0
+Patient Care Encounter (PCE),1.0
+Patient Information Management Service (PIMS),5.3
+Registration,5.2
+Remote Procedure Call (RPC) Broker,XWB\*1.1\*71
+ToolKit,7.3
+VA FileMan,22.2

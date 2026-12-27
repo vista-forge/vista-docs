@@ -1,0 +1,13 @@
+Func- tional Area,Menu Option Name,Menu Option Abbrev,Type of Control,Control Function Brief Description (see User Manual for details),Warn- ing Mess?,Over- ride Capab?,Valid- ation
+Patient,[LRBLPX],P-RS-XM,Process control,Prevents status change based on 'IG' unless appropriate access,No,Limited,
+Patient,[LRBLPX],P-RS-XM,Decision support,Evaluates whether AbScreen results are entered on current specimen,Yes,Yes,
+Patient,[LRBLPX],P-RS-XM,Decision support,"Evaluates unit phenotyping against clin. significant pt. antibody, regardless of division",Yes,Limited if+,
+Patient,[LRBLP- LOGIN],P-SL,Process control,"Limits component selection to those which ""can be re- quested"" and which assigned to the appropriate division",No,Limited,
+Patient,[LRBLP- LOGIN],P-SL,Decision support,"Checks for previous specimen within 72 hours, regardless of division",Yes,NA,
+Patient,[LRBLP- LOGIN],P-SL,Decision support,"Displays previous antibody history, regardless of division",Yes,NA,
+Patient,[LRBLP- LOGIN],P-SL,Decision support,"Displays previous transfusion reactions, regardless of division",Yes,NA,
+Patient,[LRBLP- LOGIN],P-SL,Decision support,"Displays recent lab values for auditing request, regardless of division",Yes,Yes,
+Patient,[LRBLP- LOGIN],P-SL,Decision support,"Displays autologous units in inventory, regardless of division",Yes,Yes,
+Patient,[LRBLP- LOGIN],P-SL,Decision support,Evaluates age of patient specimen (for the acc. area for the appropriate division),Yes,NA,
+Patient,[LRBLP- LOGIN],P-SL,Decision support,"Evaluates request against audit criteria & current lab results, regardless of division",Yes,Yes,
+Patient,[LRBLP- LOGIN],P-SL,Decision support,"Evaluates request against MSBOS audit criteria, regardless of division",Yes,Yes,

@@ -1,0 +1,14 @@
+Field Number,Field Name,Pointers,Cross Reference,Description
+.01,DATE/TIME,,234^B 234^AL 234^AV,Date/time (required): This is the date/time of the clinical event.
+1,TITLE,,,"Free-text field: This is the title of the event, which will be displayed on data graphs"
+2,PATIENT,PATIENT file,234^C,Pointer to PATIENT
+,,(#2),,file:
+,,,,This is the patient for
+,,,,this event.
+3,USER,NEW PERSON file (#200),,Pointer to the NEW PERSON file:
+,,,This is the user responsible for creating this event.,
+4,TREATMENT,ORDERABLE ITEMS file (#101.43),,Pointer to the ORDERABLE ITEMS file:
+,,,This is the medication or treatment the patient was receiving at the time of this event.,
+5,LAB TEST,Pointer to the LABORATORY TEST file (#60),,Pointer to the LABORATORY TEST file:
+,,,"This is the lab test used to monitor the efficacy of this treatment, and whose result triggered this event.",
+6,VITAL SIGN,,,Set of codes: ‘BP’ – Blood Pressure *Note* - this DD field appears to be incomplete.. Only BP is listed in the set of codes***

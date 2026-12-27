@@ -1,0 +1,12 @@
+Flag,Format,Description
+**1**,"MMM DD, YYYY@HH:MM:SS",Space before year.
+**2**,MM/DD/YY@HH:MM:SS,"No leading **Zeroes** on month, day."
+**3**,DD/MM/YY@HH:MM:SS,"No leading **Zeroes** on month, day."
+**4**,YY/MM/DD@HH:MM:SS,--
+**5**,"MMM DD,YYYY@HH:MM:SS",No space before year.
+**6**,MM-DD-YYYY @ HH:MM:SS,Special spacing for time.
+**7**,MM-DD-YYYY@HH:MM:SS,--
+**S**,--,Always return seconds.
+**U**,--,Return uppercase month (use only with **1** or **5**).
+**P**,--,"Return time with am, pm."
+**D**,--,Return only date without time.

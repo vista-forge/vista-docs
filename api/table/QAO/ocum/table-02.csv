@@ -1,0 +1,96 @@
+col_1,col_2
+AC,Acute Care Unit
+,
+Action,Corrective or referral response taken as a result of an adverse finding on a review of an occurrence.
+,
+Adverse findings,Any findings above Level 1 care or any system and/or equipment problem.
+,
+AMA,Against Medical Advice
+,
+ASIH,Absent Sick In Hospital (nursing home patient).
+,
+Attending physician,The staff physician responsible for the care of the patient involved in the occurrence.
+,
+Attribution,"Individuals, medical teams, or hospital locations involved in an occurrence. This is used for documentation and trend analysis, and is not necessarily used to assign blame."
+,
+Auto enrollment,"The computer process that automatically extracts Occurrence Screens from daily admissions, transfers, and discharges."
+,
+Auto-print,The computer process that produces printed documentation or reports without a specific request from the user. This is a part of auto enrollment.
+,
+Closed occurrence,An occurrence for which final disposition was made.
+,
+Committee,"Any committee, such as Safety, that may be asked to review an occurrence involving a system and/or equipment problem."
+,
+Database,(See File)
+,
+Data dictionary,A description of the file containing the categories of data that the user requires to produce the desired reports and printed documentation.
+,
+Deleted occurrence,"An occurrence record that is considered not to be a valid item, such as an error in data entry, and is eliminated from the statistics. It is not actually deleted from the file, but marked to be ignored (this is a security precaution) in the gathering of data."
+,
+DNR,Do Not Resuscitate
+,
+Equipment problem,"Having to do with the quality of the performance or design of equipment used, such as a respirator malfunction or broken wheelchair."
+,
+Exception,"A valid reason to eliminate an occurrence from being considered for further review, such as planned readmission within 10 days of discharge."
+,
+Field,One typed entry of data contained within a computer file. (Several fields make up a file.) Often called a prompt.
+,
+File,The computer's method of storing data required by the user. (See Field.) Sometimes also called a database.
+,
+Final disposition,"The review of an occurrence was completed, corrective action (if any) was taken, and it is considered closed."
+,
+Findings,"The categorized results of a review, such as optimal or Peer review needed."
+,
+Level 1 care,"A finding that ""Most practitioners would handle case similarly."""
+,
+Level 2 care,"A finding that ""Most practitioners might handle case differently."""
+,
+Level 3 care,"A finding that ""Most practitioners would handle case differently."""
+,
+Manager reviewer,"A Manager, such as a Service Chief or Chief of Staff, who is asked to review an occurrence for the purpose of taking action."
+,
+Medical team,A group of practitioners responsible for the care of the patient as a team.
+,
+Menu,"A computer display from which the User selects a process for the computer to perform, such as print a report, enter or change data, etc."
+,
+NHCU,Nursing Home Care Unit
+,
+Occurrence Screen,A process whereby cases are identified which meet specified criteria.
+,
+Open occurrence,A record of an occurrence still undergoing the review process.
+,
+Option,A menu or one of the items in a menu.
+,
+OR,Operating Room
+,
+Parameter,A computer term referring to information supplied to the computer by the user in order to set up the programs to perform particular functions required.
+,
+Peer reviewer,A Peer or committee of Peers that is asked by the Clinical reviewer to review an occurrence for a practitioner related issue.
+,
+Practitioner,"A licensed performer of medical services, such as a doctor."
+,
+Primary Reason for Clinical Referral,"The main purpose that a record is sent for further review, such as Peer, Manager or Committee."
+,
+Provider,Any practitioner who is responsible for some portion of the care of the patient.
+,
+QM,Quality Management
+,
+Queue,The process by which computer programs are scheduled to run at specific times.
+,
+Reopen,"In the event that an occurrence is closed or deleted prematurely or in error, this function will reopen it for review."
+,
+Resident/provider,"Any practitioner considered in ""resident"" status by the facility and is responsible for the care of the patient involved in an occurrence."
+,
+Review level,"A level in the review process. The levels used in Occurrence Screening are Clinical, Peer, Manager and Committee."
+,
+RM,Risk Management
+,
+Run dates,The dates on which Auto Enrollment ran.
+,
+Second level review,"As used in this documentation, second level review refers to any Peer review for a practitioner related issue or any committee review for an equipment or system issue."
+,
+Severity of outcome,"The actual or anticipated injury to the patient, ranging from no injury or disability to death."
+,
+Treating specialty,The area of hospital treatment under which the occurrence happened.
+,
+Worksheet,"A computer-produced sheet containing an organized listing of data that a reviewer needs to enter into the computer. The reviewer can check off findings, actions, etc. It is intended both as a labor-saving device and a method of organizing data in the sequence in which the computer will request input."

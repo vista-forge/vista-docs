@@ -1,0 +1,27 @@
+col_1,col_2
+,
+DNR,Do Not Resuscitate
+,
+Equipment problem,"Having to do with the quality of the performance or design of equipment used, such as a respirator malfunction or broken wheelchair."
+,
+Exception,"A valid reason to eliminate an occurrence from being considered for further review, such as planned readmission within 10 days of discharge."
+,
+Field,One typed entry of data contained within a computer file. (Several fields make up a file.) Often called a prompt.
+,
+File,The computer's method of storing data required by the user. (See Field.) Sometimes also called a database.
+,
+Final disposition,"The review of an occurrence was completed, corrective action (if any) was taken, and it is considered closed."
+,
+Findings,"The categorized results of a review, such as optimal or Peer review needed."
+,
+Level 1 care,"A finding that ""Most practitioners would handle case similarly."""
+,
+Level 2 care,"A finding that ""Most practitioners might handle case differently."""
+,
+Level 3 care,"A finding that ""Most practitioners would handle case differently."""
+,
+Manager reviewer,"A Manager, such as a Service Chief or Chief of Staff, who is asked to review an occurrence for the purpose of taking action."
+,
+Medical team,A group of practitioners responsible for the care of the patient as a team.
+,
+Menu,"A computer display from which the User selects a process for the computer to perform, such as print a report, enter or change data, etc."

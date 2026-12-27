@@ -1,0 +1,36 @@
+Elements,Attributes,Content
+collected,value,VA FileMan **date.time**
+comment,value,string
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+groupName,value,accession number string
+high,value,string
+id,value,LAB DATA (#63) ien string
+interpretation,value,"**L**, **L\***, **H**, **H\***, or **NULL**"
+labOrderID,value,number
+localName,value,LAB TEST (#60) Print Name
+loinc,value,LOINC code
+low,value,string
+performingLab,value,string
+provider,code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200) Service/Section
+orderID,value,ORDER (#100) ien
+result,value,string
+resulted,value,VA FileMan **date.time**
+sample,value,COLLECTION SAMPLE (#62) Name
+specimen,code,TOPOGRAPHY (#61) SNOMED Code
+,name,TOPOGRAPHY (#61) Name
+status,value,**completed** or **incomplete**
+test,value,LAB TEST (#60) Name
+type,value,**CH** or **MI**
+units,value,string
+vuid,value,VUID number

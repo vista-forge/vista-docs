@@ -1,0 +1,10 @@
+MSH,Message Header
+{PID,Patient Identification
+{ORC,Order Common
+OBR,Observations Report ID
+{[NTE]},Laboratory Note or Comment
+{OBX,Observation Segment
+{[NTE]},Laboratory Note or Comment
+},
+},
+},

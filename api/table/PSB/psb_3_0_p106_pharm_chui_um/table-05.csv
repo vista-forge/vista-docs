@@ -1,0 +1,11 @@
+Schedule,"The frequency at which a medication is administered to a patient. For example, QID, QD, QAM, Q4H."
+Schedule Type,"Identifies the type of schedule (i.e., Continuous, PRN, On-Call, and One-Time) for the medication being administered to a patient."
+Security Keys,Used to access specific options within BCMA that are otherwise “locked” without the security key. Only users designated as “Holders” may access these options.
+Start Date/Time,The date and time that a medication is scheduled for administration to a patient.
+STAT Order,"A medication order given immediately to a patient, entered as a One-Time order by providers and pharmacists. This order type displays for a fixed length of time on the VDL, as defined by the order Start and Stop Date/Time."
+Status,"A code used to inform a clinician about the condition or progress of a medication order. For Unit Dose and IVP/IVPB orders, status codes include G=Given, H=Held, R=Refused, M=Missing, and RM=Removed (patch removal only). For IV orders, status codes include I=Infusing, H=Held, R=Refused, S=Stopped, C=Completed, and M=Missing."
+Stop Date/Time,"The date and time that a medication order will expire, and should no longer be administered to a patient."
+Unit Dose,"A medication given to a patient, such as tablets or capsules."
+VDL,"An on-line “list” used by clinicians when administering active medication orders (i.e., Unit Dose, IV Push, IV Piggyback, and large-volume IVs) to a patient. This is the Main Screen in BCMA."
+Verify,"When a nurse or a pharmacist confirms that a medication order is accurate and complete, according to the information supplied by the provider."
+Virtual Due List,"Also called “VDL,” an on-line list used by clinicians when administering active medication orders to a patient. This is the Main Screen in BCMA."

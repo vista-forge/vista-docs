@@ -1,0 +1,16 @@
+Shortcut,Option Name
+MM,Morbidity & Mortality Reports
+MV,M&M Verification Report
+CD,Comparison of Preop and Postop Diagnosis
+D,Delay and Cancellation Reports ...
+V,List of Unverified Surgery Cases
+RET,Report of Returns to Surgery
+A,Report of Daily Operating Room Activity
+NS,Report of Cases Without Specimens
+ICU,Report of Unscheduled Admissions to ICU
+OR,Operating Room Utilization Report
+WC,Wound Classification Report
+BA,Print Blood Product Verification Audit Log
+KEY,Key Missing Surgical Package Data
+OC,Admitted w/in 14 days of Out Surgery If Postop Occ
+DS,Death Within 30 Days of Surgery

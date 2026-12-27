@@ -1,0 +1,10 @@
+PV1 Segment $$PV1^MAGDHLS,PV1 Field Name,VistA File,VistA Field(s)
+PV1-2,PATIENT CLASS,,"“I” if patient is an Inpatient, “O” if patient is an Outpatient"
+PV1-3,ASSIGNED PATIENT LOCATION,WARD LOCATION (#42),NAME (#.01)
+PV1-7,ATTENDING DOCTOR,NEW PERSON (#200),NAME (#.01)
+PV1-8,REFERRING DOCTOR,NEW PERSON (#200),NAME (#.01)
+PV1-10,HOSPITAL SERVICE,HOSPITAL LOCATION (#44),NAME (#.01)
+PV1-11,TEMPORARY LOCATION,HOSPITAL LOCATION (#44) INSTITUTION (#4),NAME (#.01) INSTITUTION (#3) NAME (#.01)
+PV1-15,AMBULATORY STATUS,RAD/NUC MED PATIENT (#70) or if that is null RAD/NUC MED ORDERS (#75.1),"PREGNANCY SCREEN (#70.03, #32) or PREGNANT (#75.1, #13) AND MODE OF TRANSPORT (#75.1, #19)"
+PV1-16,VIP INDICATOR,,"“E” if patient is a VA Employee, “S” if the patient record is sensitive, “ES” if patient is a VA Employee and patient record is sensitive."
+PV1-19,VISIT,PATIENT MOVEMENT (#405),"“I” concatenated with a Pointer Value to the Patient Movement File (#405) if patient is an Inpatient, “O” concatenated with today’s date if patient is an Outpatient."

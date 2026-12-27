@@ -1,0 +1,10 @@
+**Field Type**,**Description**
+**Computed**,Value is computed on-the-fly (no permanent storage)
+**Date**,"Time can be mandatory, optional, or not allowed"
+**Free Text**,"Free Text, up to 250 characters in length"
+**MUMPS**,Contains MUMPS code
+**Numeric**,Can be integer or decimal-valued
+**Pointer**,Points to .01 field of an entry in another file (value is IEN of pointed-to entry)
+**Set of codes**,Restricts a user to just a few possible values. Codes have an internal and external format.
+**Variable Pointer**,"Like a pointer field, except that the pointer may be to an entry in one of several files."
+**Word-processing**,"This is a memo-type field, with no size limit, implemented in a subfile-like structure. It stores multiple lines of text, and has no size limit."

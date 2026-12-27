@@ -1,0 +1,12 @@
+col_1,col_2
+**Action**,**Description**
+**Next Screen**,"If multiple screens of information are available, this will page to the next screen."
+**Previous Screen**,"If multiple screens of information are available, and you are not on the first screen, this will allow paging back to the previous screens, one at a time."
+**First Screen**,"If multiple screens are available, this will page to the first screen."
+**Last Screen**,"If multiple screens of information are available, this will page to the last screen."
+**Search List**,"Lets you search a list of User Classes for a text string (word or partial word) from current position to the end of the list. Upon reaching the end of the last page of the list, you are asked whether to continue the search from the beginning of the list through the origin of the search."
+**Create A Class**,Lets authorized users create classes online.
+**Edit User Class**,Lets authorized users edit selected classes online.
+**Expand/Collapse Tree**,"Lets you see subclasses of a class, or go back to the class level if you’re in a subclass."
+**Change View**,"Lets you modify the list of reports by signature status, review screen and dictation date range without exiting the review screen."
+**Quit**,Lets you quit the current menu level.

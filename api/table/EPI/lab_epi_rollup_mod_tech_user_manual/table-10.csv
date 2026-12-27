@@ -1,0 +1,16 @@
+col_1,col_2,col_3,col_4
+**400 Series**,,,
+*PV1 Segment*,,,
+**400**,Patient Class,"Required. Must be 'I', 'O', or 'U'.","Patient Class is not 'I', 'O', or 'U'."
+**410**,Discharge Date,Not required. Must be blank or a valid date. Must be less than or equal to processing date.,Discharge Date is invalid or after date of transmission.
+**411**,Discharge Time,Not required. Time must be blank or a valid time.,Discharge Time is invalid
+**420**,Admit Date/Time,Required. Must be numeric. Must be a valid date. Must be less than or equal to processing date.,Admit Date is invalid or after date of transmission.
+**421**,Admit Date/Time,Required. Time must be numeric. Must be a valid time.,Admit Time is invalid.
+,,,
+**500 Series**,,,
+*DG1 Segment*,,,
+**500**,Diagnosis Code,Required. Must be a valid code. (Refer to table AA010),Invalid Diagnosis Code (Refer to table 0051)
+,,,
+**600 Series**,,,
+*OBX Segment*,,,
+**605**,Final Result Date,Must be blank or a valid date. Must be numeric. Must be a less than or equal to the processing date.,Final Result Date is invalid or after the date of transmission.

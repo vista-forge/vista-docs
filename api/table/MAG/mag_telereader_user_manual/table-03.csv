@@ -1,0 +1,12 @@
+Title,Description
+Status,Sort the selected list by the status.
+Urgency,Sort the selected list by the urgency.
+Reader,Sort the selected list by the reader.
+Acq Site,Sort the selected list by the acquisition site.
+Reading Site,Sort the selected list by the reading site.
+Acq Con#,Sort the selected list by the acquisition consult number.
+IFC \#,Sort the selected list by the inter-facility consult number.
+Patient,Sort the selected list by the patient.
+Last Image,Sort the selected list by the last image acquired date.
+\# Images,Sort the selected list by the number of images.
+Complete Date,Sort the selected list by the completed date (only available on the Read List).

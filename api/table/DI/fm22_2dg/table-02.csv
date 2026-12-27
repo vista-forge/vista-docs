@@ -1,0 +1,12 @@
+Entry Point,Description / Title
+**EN1^DIP**,Print Data
+**D^DIQ**,Converts Internal Date to External Form
+**DT^DIQ**,Converts Internal Date to External Form and Writes Date
+**EN^DIQ**,Displays Captioned Range of Data
+**Y^DIQ**,Converts Internal Data to External Form
+**EN^DIS**,Searches File Entries
+**^DIWF**,Form Document Print
+**EN1^DIWF**,Form Document Print with Known Document
+**EN2^DIWF**,Form Document Print with Known Document and Entry
+**DIWP**,Formats and Outputs Text Lines
+**DIWW**,"Output Remaining Text in **^UTILITY(\$J,“W”)** by **^DIWP**"

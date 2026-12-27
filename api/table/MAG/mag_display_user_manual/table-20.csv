@@ -1,0 +1,10 @@
+**Field or Button**,**Description**
+Cine,Plays the study from the current page and speed setting.
+Stop,Stops the playing of the study.
+Reset,Returns the study to the first page.
+Play Mode (Play once),Plays the study once.
+Play Mode (Repeat),Repeats the playing of the study as if in a play loop.
+Page slider,Moving the slider left to right and back will move through the pages of the study.
+Cine Speed slider,"Controls the playing speed, the slider is moved to left to right to adjust the speed."
+Previous Page,Selecting this button moved the slider and displays the previous page of the study.
+Next Page,Selecting this button moved the slider and displays the next page of the study.

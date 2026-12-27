@@ -1,0 +1,22 @@
+**Term**,**Description**
+**Background Processing**,"Simultaneous running of a ""job"" on a computer while working on another job. Examples would be printing of a document while working on another, or the software might do automatic saves while you are working on something else."
+**Background Task**,A job running on a computer while simultaneously working on a second job.
+**Backup Procedures**,The provisions made for the recovery of data files and program libraries and for restart or replacement of ADP equipment after the occurrence of a system failure.
+**Boilerplate Text**,"A pre-defined TIU template that can be filled in for Titles, Speeding up the entry process. TIU exports several Titles with boilerplate text which can be modified to meet specific needs; sites can also create their own."
+**BP**,Blood Pressure.
+**Broker**,"Software which mediates between two objects, such as a client and a server or a repository and a requestor."
+**Browse**,"Lookup the file folder for a file that you would like to select and attach to the study. (e.g., clicking the ―...‖ button to start a lookup)."
+**Bulletin**,A canned message that is automatically sent by MailMan to a user when something happens to the database.
+**Business Rule**,"Part of ASU, Business Rules authorize specific users or groups of users to perform specified actions on documents in particular statuses (e.g., an unsigned CP note may be edited by a provider who is also the expected signer of the note)."
+**CAC**,Clinical Application Coordinator.
+**Care Action**,Care action is an intervention scheduled on a patient that may or may not be ordered.
+**CCB**,Change Control Board.
+**CCDSS**,Clinical Care Delivery Support System.
+**CCOW**,"Clinical Context Object Workgroup. An HL7 standard protocol through which applications can synchronize in real-time, enabling Single Sign On and Context Management."
+**CDR**,Clinical Data Repository.
+**CIS**,"Clinical Information System. An ICU Clinical Information System is any hardware/software system that works in concert to collect, store, display, and/or enable manipulation of potential, clinically relevant information. A CIS also acts as an HL7 Gateway. Vendors of monitors and other instruments used in an ICU provide the CIS. The primary distinguishing feature of this CIS is its ability to manually select a subset of all available data and send it to the EMR."
+**Class**,"Part of Document Definitions, Classes group documents. For example, ―CLINICAL PROCEDURES‖ is a class with many kinds of Clinical Procedures notes under it. Classes may be subdivided into other Classes or Document Classes. Besides grouping documents, Classes also store behavior which is then inherited by lower level entries."
+**Clinical Flowsheets**,"A module of the Clinical Procedures package that allows the collection of discrete data from medical devices or a Clinical Information System. It is a complete HL7 standardized instrument interface developed and owned by the Department of Veterans Affairs. This module is comprised of three components: the CP Flowsheets application, the CP Console application, and the CliO Generic Interface."
+**Clinical Reminders**,A system which allows caregivers to track and improve preventive healthcare and disease treatment for patients and to ensure timely clinical interventions.
+**CliO**,Clinical Observations database.
+**CM**,Configuration Management.

@@ -1,0 +1,11 @@
+col_1,Option Name,Descriptions
+RMIM EDIT SITE PARAMETER,FIM Site Parameter Edit,Option to edit the RMIM FIM SITE PARAMETER file (#783.9).
+RMIM MAIL SERVER,RMIM Mail Server,"Server option used to populate information in file \#783 (RMIM FIM FSOD RECORD), fields AUSTIN STATUS (ACK or ERR) and ERROR DESCRIPTION (if one exists). This server option processes the AAC mail message back to site."
+RMIM MAIL SERVER REPORT,Austin Error Report for FSOD Transmission,Report for coordinators to observe if Austin had an error processing an entry.
+RMIM NIGHTLY TRANSMISSION,FIM to FSOD Transmission Task,This task should be scheduled nightly to send all edited cases to FSOD Austin.
+RMIM REPORTS,FIM Repots,Menu to hold FIM coordinator reports.
+RMIMCOORD MENU,FIM Coordinators Menu,Menu consisting of an option to edit the FIM Site parameter and Reports.
+RMIMFIM,RMIM FIM Context version 1.0,CONTEXT needed to run the FIM template (Delphi form).
+RMIMIT,FIM Retransmit all records to Austin,An option not on any menu. This option is for Information Management staff to use if all cases need to be re-transmitted to Austin FSOD.
+RMIMXMIT,FIM to FSOD by Patient,Report sorted by patient to view all cases sent to FSOD and the status of that transmission.
+RMIMXMIT DATE,FIM to FSOD by Transmission Date,Report sorted by transmission date for all cases transmitted to Austin.

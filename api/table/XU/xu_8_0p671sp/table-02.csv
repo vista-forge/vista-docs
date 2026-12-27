@@ -1,0 +1,7 @@
+IEN,Status,VA Code,NUCC X12 Code,Provider Type,Classification,Specialty,CMS Specialty Code
+1153,Active,V081902,174H00000X,Other Service,Health Educator,,
+1154,Active,V180506,2080C0008X,Allopathic & Osteopathic Physicians,Pediatrics,Child Abuse Pediatrics,37
+1155,Active,V170603,374J00000X,Nursing Service Related,Doula,,
+1156,Active,V170101,374K00000X,Nursing Service Related,Religious Nonmedical Practitioner,,
+1157,Active,V182415,202K00000X,Allopathic & Osteopathic Physicians,Phlebology,,22
+1158,Active,V182416,207ZC0006X,Allopathic & Osteopathic Physicians,Pathology,Clinical Pathology,22

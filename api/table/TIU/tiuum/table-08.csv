@@ -1,0 +1,16 @@
+Type of Document,Caption,Use
+CLINICAL PROCEDURES,SSN,Required by filing routine
+,TITLE,Required by filing routine. This is the name of the procedure. The patient record indicated by the SSN is checked for a matching procedure.
+,VISIT/EVENT DATE,Required by filing routine. The patient record indicated by the SSN is checked for a matching visit or event.
+,CONSULT REQUEST NUMBER,"Required by filing routine. The patient record indicated by the SSN is checked for a matching consult, that the consult is a clinical procedure, and that results are available for interpretation."
+,TIU DOCUMENT NUMBER,"Only required by filing routine when an incomplete CP document has been attached by the CPUser program. In this case, the consult request is checked for a matching TIU Document Number."
+,DATE/TIME OF DICTATION,Required by filing routine
+,LOCATION,Required by filing routine
+,AUTHOR,Generates missing field error
+CONSULTS,SSN,Required by filing routine
+,TITLE,Required by filing routine
+,CONSULT REQUEST NUMBER,Required by filing routine. The patient record indicated by the SSN is checked for a matching consult.
+,VISIT/EVENT DATE,Required by filing routine. The patient record indicated by the SSN is checked for a matching visit.
+,AUTHOR,Generates missing field error
+,LOCATION,Required by filing routine
+,DATE/TIME OF DICTATION,Generates missing field error

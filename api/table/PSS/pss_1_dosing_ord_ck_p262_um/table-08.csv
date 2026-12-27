@@ -1,0 +1,21 @@
+**FDB v4.5 – Backdoor Pharmacy Order Level Errors**,col_2,col_3
+Order Level,Dosing Checks could not be performed for Drug \<DRUG NAME\>,"\<DRUG NAME\> has a management or monitoring precaution for this patient. The use of antineoplastic drugs in neonates, infants, and pediatric patients (age \<18 years) is protocol specific; please check the protocol for appropriate dosing of this agent."
+Order Level,Dosing Checks could not be performed for Drug \<DRUG NAME\>,"Reason(s) for \<ROUTE\> route: Screening supports the ordered drug. However, the combination of patient and order information does not result in a match."
+Order Level,Max Daily Dose Check could not be performed for Drug: \<DRUG NAME\>,Dose threshold screening was not performed. This chemo drug screening record is coded as a single dose per cycle.
+Order Level,Max Daily Dose Check could not be performed for Drug: \<DRUG NAME\>,Dose threshold screening was not performed.
+Order Level,Maximum Single Dose Check could not be performed for Drug:\<DRUG NAME\>,Weight is required
+Order Level,Max Daily Dose Check could not be performed for Drug:\<DRUG NAME\>,Weight is required
+Order Level,Dosing Checks could not be performed for Drug: \<DRUG NAME\>,Weight is required
+Order Level,Maximum Single Dose Check could not be performed for Drug:\<DRUG NAME\>,Body surface area is required
+Order Level,Max Daily Dose Check could not be performed for Drug:\<DRUG NAME\>,Body surface area is required
+Order Level,Dosing Checks could not be performed for Drug: \<DRUG NAME\>,Body surface area is required
+**MOCHA v2.1 CPRS Order Level Error**,,
+Order Level,"Maximum Single Dose Check could not be done for Drug: \<Drug Name\>, please complete a manual check for appropriate Dosing",N/A
+Order Level,"Max Daily Dose Check could not be done for Drug:\<Drug Name\>, please complete a manual check for appropriate Dosing",N/A
+Order Level,"Dosing Checks could not be done for Drug:\<Drug:\<Drug Name\>, please complete a manual check for appropriate Dosing",N/A
+Order Level,Maximum Single Dose Check could not be done for Drug:\<DRUG NAME\>,No weight documented for patient.
+Order Level,Max Daily Dose Check could not be done for Drug:\<DRUG NAME\>,No weight documented for patient.
+Order Level,Dosing Checks could not be done for Drug:\<DRUG NAME\>,No weight documented for patient.
+Order Level,Maximum Single Dose Check could not be done for Drug:\<DRUG NAME\>,No weight and/or height documented for patient.
+Order Level,Max Daily Dose Check could not be done for Drug:\<DRUG NAME\>,No weight and/or height documented for patient.
+Order Level,Dosing Checks could not be done for Drug:\<DRUG NAME\>,No weight and/or height documented for patient.

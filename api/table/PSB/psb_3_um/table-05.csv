@@ -1,0 +1,20 @@
+col_1,col_2
+Use This Shortcut:,To Make This Occur:
+F2,Switch to Inpatient Order Mode
+F3,Switch to Clinic Order Mode
+F9,Display Cover Sheet tab
+Alt-V,Activate Cover Sheet View drop-down list box
+,
+Shift-Tab/Tab,Shift focus from group to group (previous/next group) and through active fields on screen.
+Up/Down Arrow,Shift focus from one row to the next (previous/next row)
+Left/Right Arrow,"Expand or collapse a row, if applicable."
+Alt-Up/Down Arrow,Scroll entire Cover Sheet up and down
+,
+Shift-F9,Expand/Collapse the first group in a view
+Shift-F10,Expand/Collapse the second group in a view
+Shift-F11,Expand/Collapse the third group in a view
+,
+Ctrl-Alt-V,Show Available Bags for highlighted item
+Ctrl-Alt-O,Display Order for highlighted item
+Ctrl-Alt-E,Display Med History for highlighted item
+Ctrl-Alt-S,Display Special Instructions / Other Print Info

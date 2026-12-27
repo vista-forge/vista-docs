@@ -1,0 +1,25 @@
+ROOT,NAME SPACE,SUB SCRIPT,Severity,DRUG NAME,PHARMACY ORDER NUMBER,CNT,SUB SCRIPT_1,CNT_1,col_10,VALUE
+"^TMP ($JOB, BASE",“OUT”,“DRUGDRUG”,“C”,"“ASPIRIN""",“I;A1234;PROFILE;COUNTER)”,1),,,=,2nd Drug PhyOrderNumber ^ 2nd Drug IEN ^1st Drug IEN^2nd Drug Name^CPRS OrderNbr ^Package
+,,,,,,,“SEV”),,=,SEVERITY
+,,,,,,,“SHORT”),,=,SHORT TEXT
+,,,,,,,“INT”),,=,INTERACTION
+,,,,,,,“PMON”),,=,No. of sections in professional monograph.
+,,,,,,,,"1,0)",=,DISCLAIMER
+,,,,,,,,"3,0)",=,MONOGRAPH TITLE (Note: for formatting purposes a singled empty line will be added after each piece of the monograph)
+,,,,,,,,"5,0)",=,SEVERITY LEVEL
+,,,,,,,,"7,0)",=,MECHANISM OF ACTION
+,,,,,,,,"9,0)",=,CLINICAL EFFECTS
+,,,,,,,,"11,0)",=,PREDISPOSING FACTORS
+,,,,,,,,"13,0)",=,PATIENT MANAGEMENT
+,,,,,,,,"15,0)",=,DISCUSSION
+,,,,,,,,"17:17+n,0)",=,REFERENCES
+,,,,,,,,17+n+1.0),=,COPYRIGHT
+,,,,,,,“CLIN”),,=,CLINICAL EFFECTS
+,,,,,,,,"1,0)",=,DISCLAIMER
+,,,,,,,,"3,0)",=,MONOGRAPH TITLE
+,,,,,,,,"5,0)",=,MEDICAL WARNING
+,,,,,,,,"7,0)",=,HOW OCCURS
+,,,,,,,,"9,0)",=,WHAT MIGHT HAPPEN
+,,,,,,,,"11,0)",=,COPYRIGHT
+,,,,,,,,"11,0)",=,WHAT TO DO
+,,,,,,,,"13,0)",=,COPYRIGHT

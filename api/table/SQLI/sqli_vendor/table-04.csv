@@ -1,0 +1,10 @@
+Field Name,Type,Node; Piece,Description
+T_NAME*,Free Text,0;1,Table name (valid SQL identifier).
+T_SCHEMA*,Pointer to SQLI_SCHEMA,0;2,Pointer to table's schema.
+T_COMMENT,Free Text,0;3,Brief description.
+T_MASTER_TABLE,Pointer to SQLI_TABLE,0;4,Only populated if this table is projected for an index (it points to the indexed table.)
+T_VERSION_FM,Numeric,0;5,Reserved for future use.
+T_ROW_COUNT,Numeric,0;6,"Estimated number of rows in the table. This field is not populated by the SQLI projection, but instead by the ALLS^DMSQS and STATS^DMSQS entry points."
+T_FILE,Numeric,0;7,"VA FileMan data dictionary number of file, subfile, or word-processing field the table is derived from. It is null for tables that project indexes."
+T_UPDATE,Date,0;8,Date table projection last updated.
+T_GLOBAL,Free Text,"extract storage node 1, 1-245",Global location of file entries. For documentation purposes only; use the C_GLOBAL values in the SQLI_COLUMN file (#1.5217) to determine the global location of file entries in code. Placeholders:{K}s in T_GLOBAL field values signify each part of the primary key.

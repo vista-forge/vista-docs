@@ -1,0 +1,10 @@
+Globals,Type of Data,Size
+DDs,,340 blocks
+NURSA,AMIS data classification,3-4 blocks/nursing location
+NURC,Care plan data,2-12 blocks/patient
+NURQ,QI Summary,1-18 blocks/patient
+NURSF,Staff data,.86 blocks/staff
+NURSF(213.1,Nursing pointer files,block size is dependent upon class of hospital: Class I - 296 Class II - 256 Class III - 111 Class V - 98
+GMR,"Patient data for the Vitals/Measurements, and Intake and Output Modules",50-75 blocks/ patient
+GMRD,"Static data for the Vitals/Measurements, and Intake and Output Modules",1200-1400 blocks depending on the global efficiency
+Routines,,approx. 800k

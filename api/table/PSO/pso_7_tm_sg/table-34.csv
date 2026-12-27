@@ -1,0 +1,14 @@
+Additional Information Reporting (AIR) 4.2B
+Data Element
+AIR – Additional Information Reporting Segment
+AIR01 - State Issuing Rx Serial Number
+AIR02 - State Issued Rx Serial Number
+AIR03 - ID Issuing Jurisdiction
+AIR04 - ID Qualifier of Person Dropping Off or Picking Up Rx
+AIR05 - ID of Person Dropping Off or Picking Up Rx
+AIR06 - Relationship of Person Dropping Off or Picking Up Rx
+AIR07 - Last Name of Person Dropping Off or Picking Up Rx
+AIR08 - First Name of Person Dropping Off or Picking Up Rx
+AIR09 - Last Name or Initials of Pharmacist
+AIR10 - First Name of Pharmacist
+AIR11 - Dropping Off/Picking Up Identifier Qualifier

@@ -1,0 +1,13 @@
+"63Select CLINICIAN: NFSclinician,five// <RET>",col_2,col_3
+"NFSpatient,Ten (0000P) Female Age 00",0AS 000-0,
+"1. INDIVIDUALIZED Date: MAY 4,2006@15:22:16 Select an entry to clear (1,2,3... or 'A' or Return): Return// 1 Current Diet: REG Feeding Menu: INDIVIDUALIZED Reviewed: 20-Apr-00 3:22pm 10AM 2PM 8PM",,
+1 PIE,0ASM,
+Is Order OK? Y// <RET>... done,,
+"NFSpatient,Eleven (0000) Male Age 00",,
+"1. No Order > 3 days Date: MAY 6,2006@14:39:17",,
+"Select an entry to clear (1,2,3... or 'A' or Return): Return// 1,3",,
+"Enter an entry, or group of entries separated by a comma, or 'A' for all entries, or Return to bypass!",,
+"Select an entry to clear (1,2,3... or 'A' or Return): Return// 1-2",,
+"Enter an entry, or group of entries separated by a comma, or 'A' for all entries, or Return to bypass!",,
+"Select an entry to clear (1,2,3... or 'A' or Return): Return// A",,
+Current Diet: NO ORDER,,

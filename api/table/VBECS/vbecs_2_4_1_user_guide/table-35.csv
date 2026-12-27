@@ -1,0 +1,75 @@
+Antibody Name,Clinically Significant?§UserDoc Task 1096,Does Antibody Set an Antigen Negative Requirement?,Associated Antigen,Antigen Negative Compatibility Percentage,VBECS Antigen Typing Orderable Test
+VBECS*,VistA†,VBECS,VistA†,,
+Anti-D,Anti-D,Yes,Yes,D,D
+N/A,N/A,N/A,N/A,N/A,N/A
+Anti-C,Anti-C,Yes,Yes,C,C
+Anti-E,Anti-E,Yes,Yes,E,E
+Anti-c,Anti-c,Yes,Yes,c,c
+Anti-e,Anti-e,Yes,Yes,e,e
+Anti-f,Anti-f,Yes,Yes,"c and e (only one needs to be negative, neither can be positive)",f
+Anti-G,Anti-G,Yes,Yes,C and D,G
+Anti-K,Anti-K,Yes,Yes,K,K
+Anti-k,Anti-k,Yes,Yes,k,k
+Anti-Kp(a),Anti-Kp(a),Yes,Optional,Kp(a),Kp(a)
+Anti-Kp(b),Anti-Kp(b),Yes,Optional,Kp(b),Kp(b)
+Anti-Jk(a),Anti-Jk(a),Yes,Yes,Jk(a),Jk(a)
+Anti-Jk(b),Anti-Jk(b),Yes,Yes,Jk(b),Jk(b)
+Anti-Jk3,Anti-Jk(a)Jk(b),Yes,Yes,Jk(a) and Jk(b),None
+Anti-Fy(a),Anti-Fy(a),Yes,Yes,Fy(a),Fy(a)
+Anti-Fy(b),Anti-Fy(b),Yes,Yes,Fy(b),Fy(b)
+Anti-M,Anti-M,No,Optional,M,M
+Anti-N,Anti-N,No,Optional,N,N
+Anti-S,Anti-S,Yes,Yes,S,S
+Anti-s,Anti-s,Yes,Yes,s,s
+Anti-U,Anti-U,Yes,Optional,U,U
+Anti-P1,Anti-P1,No,Optional,P1,P1
+Anti-Le(a),Anti-Le(a),No,Optional,Le(a),Le(a)
+Anti-Le(b),Anti-Le(b),No,Optional,Le(b),Le(b)
+Anti-Js(a),Anti-Js(a),Yes,Optional,Js(a),Js(a)
+Anti-Js(b),Anti-Js(b),Yes,Optional,Js(b),Js(b)
+Anti-Lu(a),Anti-Lu(a),No,Optional,Lu(a),Lu(a)
+Anti-Lu(b),Anti-Lu(b),No,Optional,Lu(b),Lu(b)
+Anti-Lu3,Anti-Lu(a)Lu(b),No,Optional,Lu (a) and Lu(b),None
+Anti-C(w),Anti-Cw,Yes,Optional,C(w),Cw
+Anti-Ce,Anti-Ce,Yes,Yes,C and e,Ce
+Anti-C(x),Anti-Cx,Yes,Optional,C(x),Cx
+Anti-E(w),Anti-E(w),Yes,Optional,E(w),E(w)
+Anti-V,Anti-V,Yes,Optional,V,V
+Anti-Xg(a),Anti-Xg(a),No,Optional,Xg(a),Xg(a)
+Anti-M(g),Anti-M(g),No,Optional,M(g),M(g)
+Anti-Mi(a),Anti-Mi(a),No,Optional,Mi(a),Mi(a)
+Anti-P,Anti-P,No,Optional,P,P (not otherwise specified)
+Anti-A1,Anti-A-1,No,Optional,A1,A-1
+Anti-H,Anti-H,No,Optional,H,H
+Anti-I,Anti-I,No,No,None,None
+Anti-i,Anti-i,No,No,None,None
+Warm autoantibody,Warm autoantibody,Unknown§,No,None,None
+Cold autoantibody,Cold autoantibody,No,No,None,None
+Anti-Le(ab),Anti-Le(x),No,Optional,Le(a) and Le(b),None
+Anti-Di(a),Anti-Di(a),No,Optional,Di(a),Di(a)
+Anti-Di(b),Anti-Di(b),No,Optional,Di(b),Di(b)
+Anti-Do(a),Anti-Do(a),No,Optional,Do(a),Do(a)
+Anti-Do(b),None,No,Optional,Do(b),None
+Anti-Co(a),None,No,Optional,Co(a),None
+Anti-Co(b),None,No,Optional,Co(b),None
+Anti-LW(a),None,No,Optional,LW(a),None
+Anti-LW(b),None,No,Optional,LW(b),None
+Anti-Sc1,None,No,Optional,Sc1,None
+Anti-Sc2,None,No,Optional,Sc2,None
+Anti-Sd(a),None,No,Optional,Sd(a),None
+Anti-Au(a),Anti-Au(a),No,Optional,Au(a),Au(a)
+Anti-Au(b),None,No,Optional,Au(b),None
+Anti-Ch,None,No,Optional,Ch,None
+Anti-Rg,None,No,Optional,Rg,None
+Anti-Cs(a),None,No,Optional,Cs(a),None
+Anti-Yk(a),None,No,Optional,Yk(a),None
+Anti-Kn(a),None,No,Optional,Kn(a),None
+Anti-McC(a),None,No,Optional,McC(a),None
+Anti-JMH,None,No,Optional,JMH,None
+Anti-Yt(a),None,No,Optional,Yt(a),None
+Anti-Yt(b),None,No,Optional,Yt(b),None
+HTLA (probable),None,No,No,None,None
+"Antibody, No Specificity Identified",Antibody (not otherwise specified),Unknown§,No,None,None
+Antibody to Low-Incidence Antigen,"Antibody, private (not otherwise specified)",Unknown§,No,None,None
+Antibody to High-Incidence Antigen,"Antibody, public (not otherwise specified)",Unknown§,No,None,None
+Serologic Crossmatch Test Required DR 3145,N/A,No,No,None,None

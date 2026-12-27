@@ -1,0 +1,26 @@
+Option Name,Menu Text
+SRA DOWNLOAD,Print Risk Assessment Download Schedule
+SRA DOWNLOAD EDIT,Risk Assessment Download Schedule (Enter/Edit)
+SRA MAINTENANCE,Risk Assessment Database Maintenance Menu
+SRA OIT UTILITIES,OI&T Staff Utilities for Risk Assessment Menu
+SRA RESOURCE MONITOR,SRA Resource Device Monitor
+SRA SITE EDIT,Risk Assessment Site (Enter/Edit)
+SRA TRANSMISSION LAYOUTS,Edit Transmission Layouts File (#139.4)
+SRA VISN DISPLAY,Display VISN/Medical Center Alignment
+SRA VISN NURSE,VISN Workload Report Recipients (Enter/Edit)
+SRA VISN RN LIST,List of VISNS and Surgical Nurse Contacts
+SRA VISN UPDATE,VISN Identified for Medical Center (Enter/Edit)
+SRAFERR,Check for Risk Assessment Transmission Errors
+SRAMLR,Print SRA Transmission Message Format
+SRAMSGP,Parse Risk Assessment Message
+SRAPARSE,Decipher SRA Transmission Message
+SRATDL,\*Create Surgery Risk Assessment Download Files
+SRATDLEDIT,Risk Assessment Download Schedule (Enter/Edit)
+SRATDLPRT,Print Risk Assessment Download Schedule
+SRATDLTASK,Task Risk Assessment Download Auto Process
+SRATMENU,Surgery Risk Assessment Manager Menu
+SRATSRV,Surgery Risk Assessment National Database Server
+SRAWRPT,Surgical Case Workload Report (VISNs)
+SRAWSERV,Surgery Server for NSQIP Workload Data
+SRAWTASK,Task Monthly Surgical Case Workload Report
+SRAWTXT,\*Download Monthly Workload Reports

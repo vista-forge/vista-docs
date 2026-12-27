@@ -1,0 +1,18 @@
+Sequence,Subscript,Description/Comment
+0,“SEGMENT TYPE”,“MSH”
+1,“FIELD SEPARATOR”,The field separator
+2,“COMPONENT SEPARATOR” “SUBCOMPONENT SEPARATOR” “REPETITION SEPARATOR” “ESCAPE CHARACTER”,The message delimiters
+3,“SENDING APPLICATION”,The name of the sending application
+4,"“SENDING FACILITY”,1 “SENDING FACILITY”,2 “SENDING FACILITY”,3",First Component Second Component Third Component
+5,“RECEIVING APPLICATION”,The name of the receiving application
+6,"“RECEIVING FACILITY”,1 “RECEIVING FACILITY”,2 “RECEIVING FACILITY”,3",First Component Second Component Third Component
+7,“DT/TM OF MESSAGE”,Converted to FileMan format
+8,“SECURITY”,"The security field, which is specific to the application."
+9,“MESSAGE TYPE” “EVENT” “MESSAGE STRUCTURE”,First Component Second Component Third Component
+10,“MESSAGE CONTROL ID”,A unique ID for the message
+11,“PROCESSING ID” “PROCESSING MODE”,First Component Second Component
+12,“VERSION”,The version of the HL7 standard on which the message was based
+14,“CONTINUATION POINTER”,MESSAGE CONTROL ID of the message that this one continues.
+15,“ACCEPT ACK TYPE”,"ACCEPT ACKNOWLEDGMENT TYPE, <AL or NE>"
+16,“APP ACK TYPE”,APPLICATION ACKNOWLEDGMENT TYPE = <AL or NE>
+17,“COUNTRY”,COUNTRY CODE

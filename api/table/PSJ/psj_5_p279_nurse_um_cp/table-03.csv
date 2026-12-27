@@ -1,0 +1,15 @@
+"NON-VERIFIED UNIT DOSE Sep 13, 20",00 15:26:46 Page: 1 of 2
+"PSJPATIENT1,ONE Ward: PID: 000-00-0001 Room-Bed: DOB: 08/18/20 (80)",1 EAST B-12
+*(1)Orderable Item: AMPICILLIN CAP,
+Instructions:,
+*(2)Dosage Ordered: 500MG,
+Duration:,*(3)Start: 09/13/00 20:
+*(4),Med Route: ORAL
+,*(5) Stop: 09/27/00 24:00
+(6) Schedule Type: CONTINUOUS,
+*(8),Schedule: QID
+(9),Admin Times: 01-09-15-20
+*(10),"Provider: PSJPROVIDER,ONE"
+(11) Special Instructions:,
+(12) Dispense Drug,U/D Inactive Date
+AMPICILLIN 500MG CAP,1

@@ -1,0 +1,26 @@
+Name,Description
+Purged Files – DATE MODIFIED Other possible values: DATE ACCESSED DATE CREATED,List of files on the current Tier 1 share (highlighted in the Share Processing window) that are deleted because they met the Purge criteria.
+Activities,
+Start Date,Start date of purge.
+Start Time,Start time of purge.
+Run Time (hrs: mins: secs:),Time to complete the purge.
+Total Files,Number of files checked.
+Purge Count,Number of files purged.
+JB Queues,"Number of files that were purge candidates, but not found on Tier 2. A JUKEBOX queue entry was created to copy the file to the archive. The file is not deleted."
+Purge Criteria: DATE MODIFIED Other possible values: DATE ACCESSED DATE CREATED,Date criterion used to determine which files to delete.
+IEN Count,"Number of unpurged IENs traversed since the last IEN purged on the current share. When the Purge operation is traversing through an IEN range that is rich with purge candidates, this number will be rapidly reset to zero. A continually growing IEN Count indicates that the Purge utility is in a range low in purge candidates. During a manual purge, the user may opt to stop the purge at that point. The IEN Count is used in conjunction with the Express Purge Rate when Express Purge is active."
+Purge Parameters,
+"Site File Prefix: DM, IE, QRT",Namespace and multi-namespace names for the site.
+Abstract keep days,Purge parameter indicating the time frame for keeping abstract files on Tier 1.
+Full keep days,Purge parameter indicating the time frame for keeping Full files on Tier 1.
+Big keep days,Purge parameter indicating the time frame for keeping BIG files on Tier 1.
+Photo ID / Advance Directives keep days,Purge parameter indicating the time frame for keeping Photo ID / Advance Directives files on Tier 1.
+Purge Criteria,"Date criterion used to determine which files to purge. Options are Date Modified, Date Created or Date Accessed."
+Express Purge,Indicates if the Express Purge feature was used in this purge.
+Express Purge Rate,The Express Purge will stop on a share when the IEN Count value reaches this threshold value.
+Share Processing,
+Tier 1 share paths,Location of shares being processed.
+Original File Counts,
+"Abstract, Full Image, Big, Text, Photo ID, Advance Directives, Foreign",Breakdown by file type of original files processed Note: Legend on the right displays the count by file type. Text refers to File Types (extensions).
+Purged Files,
+"Abstract, Full Image, Big, Text, Photo ID, Advance Directives, Foreign",Breakdown by file type of files purged. Note: Legend on the right displays the count by file type. Text refers to File Types (extensions).

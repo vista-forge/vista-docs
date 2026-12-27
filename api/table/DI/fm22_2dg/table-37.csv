@@ -1,0 +1,10 @@
+Code,Description
+200,Invalid field.
+202,Invalid parameter.
+309,Multiple field. Invalid file and IENS.
+401,Data Dictionary reference for file and field not valid.
+501,Extended reference invalid.
+510,Invalid type in data dictionary.
+601,Record entry does not exist.
+602,Record unavailable.
+842,Device/Terminal type setup issues.

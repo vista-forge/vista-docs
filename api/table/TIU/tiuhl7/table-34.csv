@@ -1,0 +1,17 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13,col_14,col_15
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,,**Fixed Val**,,**Ex Val**,**Reference**
+¦nbsp; Date/Time,1,NM,14,RE,,0,1,,,,,,200501281230,"TIU DOCUMENT file \#8925, field 1501"
+Implementation Note:,,,,,,,,,,,,,,
+YYYYMMDD\[HHHMM\[SS\[.SSSS\]\]\]\[+-ZZZZ\],,,,,,,,,,,,,,
+¦nbsp; degree of precision,2,ST,0,NS,,0,0,,,,,,,
+Name Representation code,16,ID,3,NS,,0,0,0465,,,,,,
+name context,17,CE,3,NS,,0,0,0448,,,,,,
+name validity range,18,DR,3,NS,,0,0,,,,,,,
+name assembly order,19,ID,3,NS,,0,0,0444,,,,,,
+"Authentication Person, Time Stamp_rep",22,PPN,250,C,False,0,1,,,Optional when the status of TXA-17 Document Completion Status is LA - Legally Authenticated.,,,,9.6.1.22.2
+HL7 Definition:,,,,,,,,,,,,,,
+"Cosigned date/time. Used in conjunction with Cosigner information in TXA.10 Assigned Document Authenticator. Contains date and time document was signed by EXPECTED COSIGNER in the vendor package. If TXA.17 Document Completion Status is LA - legally authenticated, TIU will look for TXA.22(1).15.1 Date/Time Action Performed and will apply electronic signature to the TIU field EXPECTED COSIGNER.",,,,,,,,,,,,,,
+ID number (ST),1,ST,10,NS,,0,0,,,,,,,
+family name,2,FN,3,NS,,0,0,,,,,,,
+given name,3,ST,3,NS,,0,0,,,,,,,
+second and further given names or initials thereof,4,ST,3,NS,,0,0,,,,,,,

@@ -1,0 +1,21 @@
+Field,Description,Valid Values
+Speech Comfort Levels,,
+MCL (Most Comfortable Level),Manual entry,50 to 105dB
+UCL (Uncomfortable Level),Manual entry,50 to 105dB
+Initial SRT (Speech Reception Threshold),First data value obtained during testing for Speech Reception Threshold (SRT),"-10 to 100dB CNT, DNT, blank"
+Masking Level,Masking level for the Initial SRT.,"0 to 105dB CNM, blank"
+Final SRT,Last data value obtained during testing for Speech Reception Threshold (SRT),-10 to 100dB
+Masking Level,Masking level for the Final SRT.,"0 to 105dB CNM, blank"
+Pure Tone Averages,,
+"Two, Three, Four",Automatically calculated,Read-only fields
+Rollover,,
+PB Max (Phonetically-balanced Maximum),Automatically populated Refer to Appendix D: Calculation of PB Max and RI (or PI/PB) on page 127 for PB Max information.,Read-only fields
+RI (Rollover Index),Automatically calculated Refer to Appendix D: Calculation of PB Max and RI (or PI/PB) on page 127 for the RI formula.,Read-only fields
+Applied Max1,Select a test series to use for the Applied Max.,"Default, Test 1, Test 2, Test 3, Test 4, Test 5"
+Word Recognition,"1, 2, 3, 4, 5",
+Material,"Most commonly used lists, both 25- and 50-word, which apply to all the word tests. Select a material for both ears from the Material drop-down list box.",NU6-25/NU6-50 W22-25/W22-50 CNC-25/CNC-50 Other
+Presentation,"Delivery method of the material, which apply to all word tests. Select a delivery method for both ears from the Presentation drop-down list box.",Recorded (CDs and tapes) and MLV (Monitored Live Voice)
+% (Percent Correct),Percent of words correctly recognized.,"0 to 100 %, CNT, DNT, blank"
+HL (Hearing Level),,"0 to 100, blank"
+EM (Effective Masking),,"0 to 105 dB CNM, blank"
+List,Manual Entry,"Maryland CNC: 1, 3, 4, 6, 7, 9, 10; 1-1, 1-3, 1-4, 1-6, 1-7, 1-9, 1-10; blank CID W-22: 1A to 4A, 1B to 4B, 1C to 4C, 1D to 4D, 1E to 4E, 1F to 4F, blank NU-6: 1A to 4A, 1B to 4B, 1C to 4C, 1D to 4D, blank"

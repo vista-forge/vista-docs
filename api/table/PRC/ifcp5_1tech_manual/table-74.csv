@@ -1,0 +1,84 @@
+NAME,col_2,col_3,Menu Text,col_5,col_6,col_7,Type
+,,Entry Action / Exit Action / Lock / Routine,,,,,
+DESCR:,,Description,,,,,
+PRCHQ MANUAL,,,,Manual Print of RFQ,,,R
+ROUTINE:,START^PRCHQM1,,,,,,
+DESCR:,Used to print a manual RFQ.,,,,,,
+PRCHQ REPORTS,,,,Evaluation and Award Menu,,,M
+DESCR:,Contains the reports and Quote evaluation options for the RFQ module.,,,,,,
+PRCHQ1,,,,New RFQ,,,R
+ROUTINE:,EN2^PRCHQ2,,,,,,
+ENTRY:,S:’\$\$ESIG^PRCHQ1(DUZ) XQUIT=””,,,,EXIT:,N/A,
+DESCR:,Imports information from a 2237 and supporting documents into a Request for Quotation entry and enables the Purchasing Agent to edit the information.,,,,,,
+PRCHQ10,,,,Transmit Unsent / Retransmit 864 Message,,,R
+ROUTINE:,RSND864^PRCHQ8,,,,,,
+DESCR:,"Enables user to transmit an previously entered (but not sent) 864 Text Message, or to retransmit an already sent 864 Text Message.",,,,,,
+PRCHQ11,,,,Complete Quote Evaluation & Award,,,R
+ROUTINE:,EN^PRCHQ13,,,,,,
+ENTRY:,S:’\$\$ESIG^PRCHQ1(DUZ) XQUIT=””,,,,EXIT:,N/A,
+DESCR:,Enables user to assign vendors to items on the RFQ in preparation for the award.,,,,,,
+PRCHQ12,,,,Background RFQ Close,,,R
+ROUTINE:,BKGND^PRCHQ10,,,,,,
+DESCR:,Schedule this option if the site wishes to Close RFQs automatically after the Quote Due Date has been reached.,,,,,,
+PRCHQ13,,,,Reopen Closed RFQ,,,R
+ROUTINE:,ENT^PRCHQ14,,,,,,
+ENTRY:,S:’\$\$ESIG^PRCHQ1(DUZ) XQUIT=””,,,,EXIT:,N/A,
+DESCR:,Enables the Contracting Officer/Purchasing Agent to reopen a closed Request for Quotation.,,,,,,
+PRCHQ14,,,,Edit Incomplete RFQ,,,R
+ROUTINE:,EN^PRCHQ2,,,,,,
+ENTRY:,S:’\$\$ESIG^PRCHQ1(DUZ) XQUIT=””,,,,EXIT:,N/A,
+DESCR:,"Enables user to edit an existing, but still incomplete, RFQ.",,,,,,
+PRCHQ15,,,,View RFQ,,,R
+ROUTINE:,PRTRFQ^PRCHQ11,,,,,,
+DESCR:,Enables user to view the request portion of a Request for Quotation (RFQ) entry.,,,,,,
+PRCHQ16,,,,Process Menu,,,M
+DESCR:,This menu is the submenu for entering an RFQ and processing during the announcement phase.,,,,,,
+PRCHQ17,,,,Award an Evaluation Complete RFQ,,,R
+ROUTINE:,EN^PRCHQ13A,,,,,,
+ENTRY:,S:’\$\$ESIG^PRCHQ1(DUZ) XQUIT=””,,,,EXIT:,N/A,
+DESCR:,Enables user to award an RFQ which has previously been set to Evaluation Complete.,,,,,,
+PRCHQ19,,,,Edit Mode Preference,,,R
+ROUTINE:,PREF^PRCHQ1C,,,,,,
+DESCR:,Enables user to specify whether editing should be done via FileMan Input Templates or ScreenMan Forms. The user can alternately select to be prompted for edit mode within the editing options.,,,,,,
+PRCHQ2,,,,Manual Entry of Vendor’s Quote,,,R
+ROUTINE:,PRCHQ3,,,,,,
+ENTRY:,S:’\$\$ESIG^PRCHQ1(DUZ) XQUIT=””,,,,EXIT:,N/A,
+DESCR:,Enables the Purchasing Agent to enter a manually-submitted vendor’s quote.,,,,,,
+PRCHQ3,,,,Add Text Message,,,R
+ROUTINE:,PRCHQ5,,,,,,
+ENTRY:,S:’\$\$ESIG^PRCHQ1(DUZ) XQUIT=””,,,,EXIT:,N/A,
+DESCR:,"Enables user to enter a 864 transaction Text Message, specify recipients, and transmit the message electronically to the recipients.",,,,,,
+PRCHQ4,,,,Retransmit RFQ,,,R
+ROUTINE:,RETRANS^PRCHQ8,,,,,,
+DESCR:,Enables user to retransmit an RFQ in “PENDING QUOTES” status in the event of a transmission error during an earlier attempt.,,,,,,
+PRCHQ5,,,,Cancel RFQ,,,R
+ROUTINE:,PRCHQ5,,,,,,
+ENTRY:,S:’\$\$ESIG^PRCHQ1(DUZ) XQUIT=””,,,,EXIT:,N/A,
+DESCR:,"Sets the RFQ status to “CANCELLED” and the Request Worksheet file’s entry back to “SENT TO PURCHASING & CONTRACTING.” If the RFQ has been transmitted electronically, it also sends an RFQ Cancellation 840 Transaction.",,,,,,
+PRCHQ6,,,,Close RFQ to Further Quotes,,,R
+ROUTINE:,EN^PRCHQ10,,,,,,
+ENTRY:,S:’\$\$ESIG^PRCHQ1(DUZ) XQUIT=””,,,,EXIT:,N/A,
+DESCR:,"Enables the Purchasing Agent to set the status of the RFQ to “CLOSED.” If the RFQ has been transmitted electronically, this option also sends an 864 Message Text transaction informing vendors that the RFQ is now closed.",,,,,,
+PRCHQ7,,,,Quote Vendor Inquiry,,,R
+ROUTINE:,EN^PRCHQ11,,,,,,
+DESCR:,"Enables user to view information about vendors on a selected RFQ. The information includes what is on file for Ordering Address, Payment Address, and socioeconomic factors.",,,,,,
+PRCHQ8,,,,View 864 Text Messages for RFQ,,,R
+ROUTINE:,PRTMSG^PRCHQ11,,,,,,
+DESCR:,Enables user to view a range of text messages for a RFQ.,,,,,,
+PRCHQ9,,,,View Single Vendor Quote,,,R
+ROUTINE:,QUOTEVU^PRCHQ12,,,,,,
+DESCR:,Enables the Purchasing Agent to view the details of a quote.,,,,,,
+PRCHQM,,,,Request for Quotation Main Menu,,,M
+DESCR:,This is the main menu for the Request for Quotation (RFQ) module.,,,,,,
+PRCHQRP2,,,,RFQs Due Report,,,R
+ROUTINE:,NOTIFY^PRCHQRP5,,,,,,
+DESCR:,Used to create a report of RFQs which are due on or before the current date.,,,,,,
+PRCHQRP3,,,,Line Item Abstract,,,R
+ROUTINE:,START^PRCHQRP3,,,,,,
+DESCR:,Used to create a report of quotes sorted by RFQ line item.,,,,,,
+PRCHQRP4,,,,Aggregate Abstract,,,R
+ROUTINE:,START^PRCHQRP4,,,,,,
+DESCR:,Used to create a report of an aggregate (single vendor award) RFQ.,,,,,,
+PRCHQRP6,,,,Unawarded RFQs by Status Report,,,R
+ROUTINE:,START^PRCHQRP6,,,,,,
+DESCR:,"Used to create a report of RFQs sorted by status, either among all RFQs or among RFQs associated with a specific purchasing agent.",,,,,,

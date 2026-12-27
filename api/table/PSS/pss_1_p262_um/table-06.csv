@@ -1,0 +1,217 @@
+Dosage Form,Verb,Verb In Spanish,Preposition,Preposition in Spanish,Noun,Noun in Spanish
+Adapter,Use,Utilizar,,,As Directed,Segun Indicado
+Aerosol,Use,Hacer,For,Por,Spray(S),Atomizacion(Es)
+"Aerosol,Oral",Inhale,Hacer,By,Por,Puff(S),Inhalacion(Es)
+"Aerosol,Rtl",Insert,Insertar,Into,En El,Applicator(S),Aplicador(Es)
+"Aerosol,Top",Apply,Aplicar,To,Para,Spray(S),Atomizacion(Es)
+"Aerosol,Vag",Apply,Aplicar,To,En La,Spray(S),Atomizacion(Es)
+Applicator,Use,Utilizar,,,As Directed,Segun Indicado
+Bag,Use,Utilizar,,,As Directed,Segun Indicado
+Bandage,Use,Utilizar,,,As Directed,Segun Indicado
+"Bar,Chewable",Chew,Masticar,By,Por,Bar,Barra
+"Bar,Top",Use,Utilizar,,,As Directed,Segun Indicado
+"Beads,Top",Use,Usar,,,As Directed,Segun Indicado
+Belt,Use,Utilizar,,,As Directed,Segun Indicado
+Block,Use,Utilizar,,,As Directed,Segun Indicado
+"Cap,Ec",Take,Tomar,By,Por,Capsule(S),Capsula(S)
+"Cap,Inhl",Use,Usar,By,Para,Capsule(S),Capsula(S)
+"Cap,Oral",Take,Tomar,By,Por,Capsule(S),Capsula(S)
+"Cap,Sa",Take,Tomar,By,Por,Capsule(S),Capsula(S)
+"Cap,Sprinkle",Take,Tomar,By,Por,Capsule(S),Capsula(S)
+"Cap,Sprinkle,Sa",Take,Tomar,By,Por,Capsule(S),Capsula(S)
+Convex Insert,Use,Utilizar,,,As Directed,Segun Indicado
+Cream,Apply,Aplicar,To,En,Thin Film,Una Capa Fina
+"Cream,Oral",Apply,Aplicar,To,En La,Thin Film,Una Capa Fina
+"Cream,Otic",Apply,Aplicar,To,En,Thin Film,Una Capa Fina
+"Cream,Rtl",Insert,Insertar,Into,Por El,Applicatorful,Aplicador Lleno
+"Cream,Top",Apply,Aplicar,To,En,A Thin Film,Una Capa Fina
+"Cream,Vag",Insert,Insertar,Into,En La,One Aplicatorful,Un Aplicador Lleno
+Crystal,Use,Utilizar,,,As Directed,Segun Indicado
+Dental Cone,Use,Utilizar,,,,
+Device,Use,Usar,,,As Indicated,Segun Indicado
+Diaphragm,Use,Utilizar,,,As Directed,Segun Indicado
+Disk,Use,Usar,,,As Directed,Segun Indicado
+Douche,Use,Usar,Into,En La,As Directed,Segun Indicado
+Drain,Use,Utilizar,,,As Directed,Segun Indicado
+Dressing,Apply,Aplicar,To,En,As Directed,Segun Indicado
+"Dressing,Top",Apply,Aplicar,To,En,As Directed,Segun Indicado
+"Drops,Oral",Take,Tomar,By,Por,Drop(S),Gota(S)
+Elixir,Take,Tomar,By,Por,Teaspoonful(S),Cucharadita(S)
+Emulsion,Take,Tomar,By,Por,Teaspoonful(S),Cucharadita(S)
+"Emulsion,Top",Apply,Aplicar,To,En,As Directed,Segun Indicado
+Enema,Insert,Insertar,Into,En El,As Directed,Segun Indicado
+"Enema,Rtl",Insert,Insertar,Into,En El,As Directed,Segun Indicado
+Extract,Administer,Administrar,,,Ml(S),Mililitro
+Faceplate,Use,Utilizar,,,As Directed,Segun Indicado
+Film,Apply,Aplicar,Over,Sobre,As Directed,Segun Indicado
+"Film,Cont Rel",Apply,Aplicar,Over,Sobre,Patch,Parcho
+Flange Cap,Use,Utilizar,,,As Directed,Segun Indicado
+Fluff,Use,Utilizar,,,As Directed,Segun Indicado
+Fluid Extract,Take,Tomar,By,Por,Ml(S),Mililitro(S)
+"Foam,Top",Use,Utilizar,,,As Directed,
+Gas,Inhale,Inhalar,,,Segun Indicado,Segun Indicado
+Gauze,Use,Usar,,,,
+Gel,Use,Usar,To,En La,Thin Film,Capa Fina
+"Gel,Dent",Apply,Aplicar,For,Para,As Directed,Segun Indicado
+"Gel,Nasal",Apply,Aplicar,To,En,As Directed,Segun Indicado
+"Gel,Oph",Apply,Aplicar,To,En,Inch,Pulgada(S)
+"Gel,Top",Apply,Aplicar,To,En,Thin Film,Capa Fina
+Glove,Use,Usar,,,As Directed,Segun Indicado
+"Graft,Top",Use,Utilizar,,,As Directed,Segun Indicado
+Granules,Use,Usar,By,Por,Teaspoonful(S),Cucharadita(S)
+"Grnl,Effervsc",Take,Tomar,,,Teaspoonful(S),Cucharadita(S)
+"Grnl,Rcnst-Oral",Take,Tomar,By,Por,Teaspoonful(S),Cucharadita(S)
+"Gum,Chewable",Chew,Masticar,In,En La,Piece(S),Pieza(S)
+Implant,Inject,Inyectar,,,As Directed,Segun Indicado
+Inhalant,Use,Usar,By,Por,Puff(S),Inhalacion(Es)
+Inhalations,Use,Usar,By,Por,Puff(S),Inhalacion(Es)
+Inhaler,Use,Usar,By,Por,Puff(S),Inhalacion(S)
+"Inhl,Nasal",Use,Usar,,,Spray(S),Atomizacion(Es)
+"Inhl,Oral",Use,Usar,By,Por,Puff(S),Inhalacion(Es)
+Inj,Administer,Injectar,,Administrar,,
+Inj (In Oil),Inject,Injectar,,Por,,
+"Inj,Conc",Inject,Injectar,,Por,,
+"Inj,Conc, W/Buf",Inject,Injectar,,Por,,
+"Inj,Conc-Soln",Inject,Injectar,,Por,,
+"Inj,Frozen",Inject,Injectar,,Por,,
+"Inj,Lyphl",Inject,Injectar,,Por,,
+"Inj,Pwdr",Inject,Injectar,,Por,,
+"Inj,Repository",Inject,Injectar,,Por,,
+"Inj,Soln",Inject,Injectar,,,,
+"Inj,Soln (In Oil)",Inject,Injectar,,Por,,
+"Inj,Soln,La",Inject,Injectar,,Por,,
+"Inj,Soln,Sa",Inject,Injectar,,Por,,
+"Inj,Susp",Inject,Injectar,,Por,,
+"Inj,Susp (In Oil)",Inject,Injectar,,Por,,
+"Inj,Susp,Sa",Inject,Injectar,,Por,,
+"Inj,Susp-Dry,Sa",Inject,Injectar,,Por,,
+Inj/Implant,Place,Poner,,Por,Implant(S),Implante(S)
+"Insert,Cont Rel",Insert,Insertar,In,En,As Directed,Segun Indicado
+"Insert,Cont Rel,Oph",Insert,Insertar,In,En,As Directed,Segun Indicado
+"Insert,Vag",Insert,Insertar,To,En La,As Directed,Segun Indicado
+Irrigation Set,Use,Utilizar,,,As Directed,Segun Indicado
+Irrigation Sleeve,Use,Utilizar,,,As Directed,Segun Indicado
+Irrigator,Use,Utilizar,,,As Directed,Segun Indicado
+Iud,Insert,Insertar,By,Por Via,As Directed,Segun Indicado
+Jelly,Apply,Aplicar,To,En,Thin Film,Una Capa Fina
+"Jelly,Nasal",Apply,Aplicar,In,En,Thin Film,Una Capa Fina
+"Jelly,Top",Apply,Aplicar,To,En,Thin Film,Una Capa Fina
+"Jelly,Vag",Insert,Insertar,Into,Dentro De La,Applicatorful(S),Aplicador Lleno
+Kit,Use,Usar,,,As Directed,Segun Indicado
+Lancet,Use,Usar,,,As Directed,Segun Indicado
+"Lens,Hard",Place,Poner,Into,En,As Directed,Segun Indicado
+"Lens,Soft",Place,Poner,Into,En,As Directed,Segun Indicado
+Liniment,Apply,Aplicar,To,En,As Directed,Segun Indicado
+Liquid,Take,Tomar,By,Por La,Teaspoonful(S),Cucharadita(S)
+Liquid(Sf),Take,Tomar,By,Por,Teaspoonful(S),Cucharadita(S)
+"Liquid,Aerosol",Apply,Aplicar,For,Para,Spray(S),Atomizacion(Es)
+"Liquid,Dent",Apply,Aplicar,To,Para,As Directed,Segun Indicado
+"Liquid,Inhl",Use,Utilizar,,,Inhalation(S),Inhalaciones
+"Liquid,Oph",Instil,Echar,For,Para,Drop(S),Gota(S)
+"Liquid,Oral",Take,Tomar,By,Por,Teaspoonful(S),Cucharadita(S)
+"Liquid,Otic",Instill,Echar,In,En,Drop(S),Gota(S)
+"Liquid,Rtl",Apply,Aplicar,In,En,,
+"Liquid,Top",Apply,Aplicar,To,Para,As Directed,
+Lotion,Apply,Aplicar,To,En,As Directed,Segun Indicado
+"Lotion,Top",Apply,Aplicar,To,En,As Directed,Segun Indicado
+Lozenge,Dissolve,Disolver,In,En La,Lozenge,Tableta
+Mask,Use,Utilizar,,,As Indicated,Segun Indicado
+Miscellaneous,Use,Usar,,,As Directed,Segun Indicado
+Mouthwash,Use,Utilizar,For,Para,Teaspoonful(S),Cucharadita(S)
+Needle,Use,Utilizar,,,As Directed,Segun Indicado
+Oil,Take,Tomar,By,Por,Teaspoonful(S),Cucharadita(S)
+"Oil,Top",Apply,Aplicar,For,Para,As Directed,Segun Indicado
+"Oint,Dent",Apply,Aplicar,For,Para Uso,Thin Film,Una Capa Fina
+"Oint,Oph",Apply,Aplicar,To,A,Thin Film,Una Capa Fina
+"Oint,Rtl",Insert,Insertar,To,Al,One Aplicatorful,Un Aplicador Lleno
+"Oint,Top",Apply,Aplicar,To,Para,A Thin Film,Una Capa Fina
+Ointment,Insert,Insertar,For,Para Uso,Thin Layer,Una Capa Fina
+Oph,Use,Utilizar,,,Drop(S),Gota(S)
+Oph Irr,Use,Use,To,En,Irrigation(S),Irrigacion(Es)
+"Ophthalmic,Crc",Place,Poner,Into,En,Thin Film,Capa Fina
+Pad,Use,Utilizar,,,As Directed,Segun Indicado
+"Pad,Top",Use,Utilizar,,,As Directed,Segun Indicado
+Paste,Apply,Aplicar,For,Para,Thin Film,Una Capa Fina
+Patch,Apply,Aplicar,To,En,Patch,Parcho
+Pellet,Insert,Insertar,By,Por,Pellet(S),Bolita(S)
+Pill,Take,Tomar,By,Por,Pill(S),Pildora(S)
+Pouch,Use,Utilizar,,,As Directed,Segun Indicado
+Powder,Use,Usar,By,Por,Teaspoonful(S),Cucharadita(S)
+"Powder,Aerosol",Use,Utilizar,For,Para,Spray(S),Atomizacion(Es)
+"Powder,Oral",Take,Tomar,By,Por,Teaspoonful(S),Cucharadita(S)
+"Powder,Rtl",Disolve And Insert,Disolver E Insertar,By,Por,Enema(S),Enema(S)
+"Powder,Spray",Apply,Aplicar,For,Para,Spray(S),Atomizacion(Es)
+"Powder,Top",Apply,Aplicar,To,Para,Package(S),Sobre(S)
+Pudding,Take,Tomar,By,Por,The Content Of A Can,El Contenido De Una Lata
+"Pwdr,Effervsc",Disolve And Take,Disolver Y Tomar,By,Por,Tablespoonful(S),Cucharada(S)
+"Pwdr,Renst-Oral",Take,Tomar,By,Por,Teaspoonful(S),Cucharadita(S)
+"Ring,Vag",Use,Utilizar,By,Por La,As Directed,Segun Indicado
+"Rinse,Oral",Use,Utilizar,For,Para,Teaspoonful(S),Cucharadita(S)
+Set,Use,Utilizar,,,As Directed,Segun Indicado
+"Set,Infusion",Use,Utilizar,,,As Directed,Segun Indicado
+Shampoo,Shampoo,Lavar El Cabello,,,As Directed,Segun Indicado
+Soap/Detergent,Wash Area,Lavar Area,,,As Directed,Segun Indicado
+Soln,Use,Usar,By,Por,,
+"Soln,Conc",Take,Tomar,By,Por,,
+"Soln,Inhl",Use,Utilizar,In Nebulizer For,En Nebulizador Por,Milliliter(S),Mililitro(S)
+"Soln,Irrg",Use,Utilizar,For,Para,,
+"Soln,Nasal",Use,Echar,,En,Drop(S),Gota(S)
+"Soln,Oph",Instill,Echar,,,Drop(S),Gota(S)
+"Soln,Oph Irrg",Use,Utilizar,For,Para,,
+"Soln,Oral",Take,Tomar,By,Por,Teaspoonful(S),Cucharadita(S)
+"Soln,Otic",Instill,Echar,In,Para,Drop(S),Gota(S)
+"Soln,Rtl",Instill,Insertar,By,Por El,Content(S),Contenido
+"Soln,Spray,Nasal",Use,Utilizar,In,En,Spray(S),Atomizacion(Es)
+"Soln,Top",Apply,Aplicar,To,Para,,
+Spirit,Use,Utilizar,,,,
+Sponge,Use,Utilizar,,,As Directed,Segun Indicado
+"Spray,Top",Spray,Rociar,For,Para,As Directed,Segun Indicado
+Stoma Cap,Use,Utilizar,,,As Directed,Segun Indicado
+Strip,Use,Utilizar,,,Strip As Directed,Tirilla Segun Indicado
+"Strip,Oph",Use,Utilizar,In,En,Strip As Directed,Tirilla Segun Indicado
+"Supp,Rtl",Insert,Insertar,By,Por El,Suppository,Supositorio
+"Supp,Vag",Insert,Insertar,In,En La,Suppository,Supositorio
+Suppository,Insert,Insertar,Into,En,Suppository,Supositorio
+Susp,Take,Tomar,By,Por,Teaspoonful(S),Cucharadita(S)
+Susp(Sf),Take,Tomar,By,Por,Tablespoonful(S),Cucharada(S)
+"Susp,Intrathecal",Inject,Injectar,By,Por Via,,
+"Susp,Oph",Instill,Echar,In,En,Drop(S),Gota(S)
+"Susp,Oral",Take,Tomar,By,Por,Teaspoonful(S),Cucharadita(S)
+"Susp,Otic",Instill,Echar,In,En,Drop(S),Gota(S)
+"Susp,Rtl",Insert,Insertar,In,En El,Content(S),Contenido
+"Susp,Sa",Take,Tomar,By,Por,Tablespoonful(S),Cucharada(S)
+"Swab,Top",Apply,Aplicar,By,En,As Directed,Segun Indicado
+Syringe,Use,Utilizar,,,As Directed,Segun Indicado
+Syringe/Ndl,Use,Utilizar,,,As Directed,Segun Indicado
+Syrup,Take,Tomar,By,Por,Teaspoonful(S),Cucharadita(S)
+"Syrup,Oral",Take,Tomar,By,Por,Tablespoonful(S),Cucharada(S)
+"Syrup,Sr",Take,Tomar,By,Por,Tablespoonful(S),Cucharada(S)
+Tab,Take,Tomar,By,Por,Tablet(S),Tableta(S)
+"Tab,Bucc,Sa",Place,Poner,Between,Entre,Tablet(S),Tableta(S)
+"Tab,Buccal",Place,Poner,Between,Entre,Tablet(S),Tableta(S)
+"Tab,Chewable",Chew And Swallow,Masticar Y Tragar,,,Tablet(S),Tableta(S)
+"Tab,Chewg Gum",Chew,Masticar,,,Piece(S),Pieza(S)
+"Tab,Cr",Take,Tomar,By,Por,Tablet(S),Tableta(S)
+"Tab,Ec",Take,Tomar,By,Por,Tablet(S),Tableta(S)
+"Tab,Ec (Del Release)",Take,Tomar,,,Tablet,Tableta
+"Tab,Ec,Sa",Take,Tomar,By,Por,Tablet(S),Tableta(S)
+"Tab,Effervsc",Dissolve,Disolver,In Water And Take By,En Agua Y Tomar Por,Tablet(S),Tableta(S)
+"Tab,Effervsc,Top",Dissolve In Water,Disolver En Agua,And Apply To,Y Aplicar En,Tablet(S),Tableta(S)
+"Tab,La",Take,Tomar,By,Por,Tablet(S),Tableta(S)
+"Tab,Oral",Take,Tomar,By,Por,Tablet(S),Tableta(S)
+"Tab,Oral Disintegrating",Place,Poner,By,Por,Tablet(S),Tableta(S)
+"Tab,Oral/Vag",,,,,,
+"Tab,Rapid Disintegrate",Place,Poner,By,Por,Tablet(S),Tableta(S)
+"Tab,Sa",Take,Tomar,By,Por,Tablet(S),Tableta(S)
+"Tab,Soluble",Dissolve And Apply,Disolver Y Aplicar,In,En,Tablet(S),Tableta(S)
+"Tab,Sublingual",Dissolve,Disolver,,,Tablet(S),Tableta(S)
+"Tab,Test",Use,Usar,For Testing,Para Prueba,Tablet(S),Tableta(S)
+"Tab,Vag",Insert,Insertar,In,Por,Tablet(S),Tableta(S)
+Tampon,Insert,Insertar,In,Por,As Directed,Segun Indicado
+Tape,Use,Usar,,,As Directed,Segun Indicado
+Test Strip,Use,Usar,For Testing,Para Prueba,Strip As Directed,Tirilla Segun Indicado
+Tincture,Take,Tomar,By,Por,,
+"Tincture,Top",Apply,Aplicar,To,Para,As Directed,Segun Indicado
+Troche,Dissolve,Disolver,By,Por,Troche(S),Trocisco(S)
+Wafer,Use,Usar,,,As Directed,Segun Indicado
+"Wafer,Top",Use,Usar,,,As Directed,Segun Indicado

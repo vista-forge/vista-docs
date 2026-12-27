@@ -1,0 +1,15 @@
+col_1,col_2,col_3,col_4,col_5,col_6
+**Type**,,,,,
+SL,Service branch,Service number,Discharge Type,Entered,Separated
+SNL,Service branch,Service number,Discharge Type,Entered,Separated
+SNNL,Service branch,Service number,Discharge Type,Entered,Separated
+POW,"Indicated - ‘Y’, ‘N’ or ‘U’",Confinement Location,Not Used,From Date,To Date
+COMB,"Indicated - ‘Y’, ‘N’ or ‘U’",Service Location,Not Used,From Date,To Date
+VIET,"Indicated - ‘Y’, ‘N’ or ‘U’",Not used,Not Used,From Date,To Date
+LEBA,"Indicated - ‘Y’, ‘N’ or ‘U’",Not used,Not Used,From Date,To Date
+GREN,"Indicated - ‘Y’, ‘N’ or ‘U’",Not used,Not Used,From Date,To Date
+PANA,"Indicated - ‘Y’, ‘N’ or ‘U’",Not used,Not Used,From Date,To Date
+GULF,"Indicated - ‘Y’, ‘N’ or ‘U’",Not used,Not Used,From Date,To Date
+SOMA,"Indicated - ‘Y’, ‘N’ or ‘U’",Not used,Not Used,From Date,To Date
+YUGO,"Indicated - ‘Y’, ‘N’ or ‘U’",Not used,Not Used,From Date,To Date
+PH,PH Indicator,PH Status,Rejected Remarks,Not Used,Not Used

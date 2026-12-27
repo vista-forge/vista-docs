@@ -1,0 +1,12 @@
+Field Number,Field Name,Pointers,Cross References,Description
+2,SECTIONS,Multiple #232.62,,This multiple holds ‘instances’ of the sections
+,,,from the EDP WORKSHEET SECTION file. Each,
+,,,instance is tied to the worksheet so that its,
+,,,behavior can change on a case by case basis.,
+5.2.1.19.,Subfile: Sections (#232.62),,,
+Field Number,Field Name,Pointers,Cross References,Description
+.01,SECTION SEQUENCE,,,Number
+.02,SECTION,Pointer to EDP Worksheet Section file (#232.71),,
+.03,INITIALLY OPEN,,,Set of codes: ‘0’ – False ‘1’ - True
+1,CONFIGURATION,,,Word Processing (NOWRAP)
+2,COMPONENTS,Multiple to #232.622,,"The component multiple points to the EDP WORKSHEET COMPONENTS file as an 'instance' of the component. This holds specific behavioral flags for this component, as it exists within this worksheet/section."

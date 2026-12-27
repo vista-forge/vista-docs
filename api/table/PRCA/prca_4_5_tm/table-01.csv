@@ -1,0 +1,13 @@
+Mail Group,Description
+PRCA Adjustment Trans,"Enter appropriate users to this mail group who will receive electronic mail messages regarding Automatic Decrease Adjustment to Bills, balance discrepancies, and patient deaths."
+IRS,Enter appropriate users to this mail group necessary to monitor IRS transactions.
+MDA,This is the Medicare Deductible Alert (MDA) queue that will receive all the MDA transmissions from Austin.
+PRCA ERROR,This group is for the background job when it finds any corruption in the table files.
+FMS,Information from FMS in reference to FMS documents is sent to this fiscal mail group.
+CARC_RARC_DATA,This mail group receives and processes Claim Adjustment Reason Codes (CARC) and Remittance Advice Remark Codes (RARC) table updates.
+RCDPE PAYMENTS,This group receives bulletins and reports from AR Nightly Process and all EDI Lockbox jobs apart from exception processing.
+RCDPE PAYMENTS EXCEPTIONS,This group receives bulletins generated when errors are detected in incoming payment messages.
+RCDPE PAYMENTS MGMT,This group receives bulletins that are sent when a transferred message is accepted by another site.
+RCDPE AUDIT,This group receives bulletins from audited options within the EDI Lockbox menu and workload notifications for outstanding unprocessed EDI transaction from the AR Nightly Process.
+RCDPE MOVE COPY,This group receives bulletins from the AR Nightly Process of any inactive claim explanation of benefits (EOB) moved or copied in the prior 24 hours.
+TCSP,"This mail group will receive confirmation and reject messages from AITC for Cross-Servicing transmissions. Three new domains have been added to support Cross-Servicing messaging. The Q‑TPC.REDACTED domain will be used to transmit Cross-Servicing debt / bill referral transmissions from VistA to the AITC. The Q-TPL.REDACTED domain will be used to transmit Due Process Notification (DPN) transmissions from VistA to the AITC. The Q-TPU.REDACTED domain will be used for un-processable file transmissions. The TCSP mail group will also receive notifications when the batch run is completed and when a corrupted debtor record is found during the batch run. This functionality was created with Accounts Receivable patch, PRCA*4.5*327. See Figures 1 – 3 below."

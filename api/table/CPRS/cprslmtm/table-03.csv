@@ -1,0 +1,27 @@
+Abbreviation,Menu Text,Option Name (in Option file \#19)
+AL,Allocate OE/RR Security Keys,ORCL KEY ALLOCATION
+KK,Check for Multiple Keys,ORE KEY CHECK
+DC,Edit DC Reasons,ORCL ORDER REASON
+GP,GUI Parameters ...,ORW PARAM GUI
+GA,"GUI Access - Tabs, RPL",ORCL CPRS ACCESS
+MI,Miscellaneous Parameter,OR PARAM ORDER MISC
+NO,Notification Mgmt Menu ...,ORB NOT COORD MENU
+OC,Order Checking Mgmt Menu,ORK ORDER CHK MGMT MENU
+MM,Order Menu Management,ORCM MGMT
+LI,Patient List Mgmt Menu ...,ORLP PATIENT LIST MGMT
+FP,Print Formats,ORCL PRINT FORMAT
+PR,Print/Report Parameters ...,OR PARAM PRINTS
+RE,Release/Cancel Delayed Orders,ORC DELAYED ORDERS
+US,Unsigned orders search,OR UNSIGNED ORDERS
+EX,Set Unsigned Orders View on Exit,OR PARAM UNSIGNED ORDERS VIEW
+NA,Search orders by Nature or Status,OR NATURE/STATUS ORDER SEARCH
+"<span id=""CPRS_Config_Menu_CSOA"" class=""anchor""></span>CS",Controlled Substance Order Anomalies,OR CS ORDER ANOMALIES
+"<span id=""CPRS_Config_Menu_ISTDEP"" class=""anchor""></span>IS",Immunization/Skin Test Data Entry parameters ...,OR VIMM MENU
+"<span id=""ovr"" class=""anchor""></span>OVR",Edit Override Reasons,ORCL
+"<span id=""CPRS_Config_Menu_WAM"" class=""anchor""></span>WA",CPRS Write Access Menu ...,OR CPRS WRITE ACCESS MENU
+"<span id=""CPRS_Config_Menu_CCIDD"" class=""anchor""></span>CI",Consults Clinically Indicated Date Default,ORW CLIN IND DATE DFLT
+"<span id=""CPRS_Config_Menu_DLA"" class=""anchor""></span>DL",Default Locations Administration,OR PCE DEFAULT LOC ADMIN
+DO,Event Delayed Orders Menu,OR DELAYED ORDERS
+"<span id=""CPRS_Config_Menu_LOS"" class=""anchor""></span>LO",Lapsed Orders search,OR LAPSED ORDERS
+NP,Evaluate a NEW PERSON for CPRS Selection,NEWPERS DEBUGGER
+PM,Performance Monitor Report,OR PERFORMANCE MONITOR

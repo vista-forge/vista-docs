@@ -1,0 +1,14 @@
+Function,Description
+<u>MySsoToken Function</u>,Get a Secure Token Service (STS) token from Identity and Access Management (IAM) using 2-factor authentication (2FA).
+<u>RPCBCall Function</u>,Execute an RPC.
+<u>RPCBCreate Function</u>,Create a <u>TRPCBroker Component</u>.
+<u>RPCBCreateContext Function</u>,Create context.
+<u>RPCBFree Function</u>,Destroy a <u>TRPCBroker Component</u>.
+<u>RPCBMultItemGet Function</u>,Get value of a Mult item in a Param.
+<u>RPCBMultPropGet Function</u>,Get value of a <u>Mult Property</u> in a Param.
+<u>RPCBMultSet Function</u>,Set a Mult item in a Param to a value.
+<u>RPCBMultSortedSet Function</u>,Sorts a Mult <u>Param Property</u>.
+<u>RPCBParamGet Function</u>,Get the value of a Param.
+<u>RPCBParamSet Function</u>,Set the value of a Param.
+<u>RPCBPropGet Function</u>,Get the value of a <u>TRPCBroker Component</u> property.
+<u>RPCBPropSet Function</u>,Set the value of a <u>TRPCBroker Component</u> property.

@@ -1,0 +1,21 @@
+Short Name,Full Name,Description
+EP,Enroll Patient,"Lets you enroll patients that are eligible for care but not previously enrolled. The Enrollment Application Date must be a precise date, cannot be a date prior to the Date of Birth, cannot be a date after the Date of Death, cannot be a date prior to 10/1/1996 and cannot be a date in the future."
+PF,Preferred Facility,"Lets you edit the treatment facility preferred by the patient when the SOURCE DESIGNATION is null, VistA, or PCP Inactive. Note: The Preferred Facility is locked when the SOURCE DESIGNATION is ESR or PCP Active. The preferred facility must be an active facility and preferred facility type must be one of the following: CBOC"
+HCS,(Health Care System),
+HEALTHCARE,(VA Boston Health Care System,
+M&ROC,(Medical and Regional Office Center),
+MOC,(Mobile Outpatient Clinic),
+MORC,(Mobile Outreach Clinic),
+NETWORK,(VA Healthcare Network Upstate NY),
+NHC,(Nursing Home Care),
+OC,(Outpatient Clinic - Independent),
+OCMC,(Outpatient Clinic - Subordinate),
+OCS,(Outpatient Clinic Substation),
+OPC,(Out Patient Clinic),
+ORC,(Outreach Clinic),
+RO-OC,(Regional Office - Outpatient Clinic),
+SATELLITE,(Satellite Outpatient Clinic),
+SOC,(Satellite Outpatient Clinic),
+VAMC,(VA Medical Center),
+VANPH,(Neural Psychiatric Hospital),
+VA ROSEBERG,(VA Roseburg Health Care System),

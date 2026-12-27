@@ -1,0 +1,11 @@
+Error Number,Description,Notification Group
+101,Unknown Consult or Procedure request number,GMRC CRNR IFC ERRORS
+301,Sending facility not registered at consulting facility for the requested Service,"GMRC CRNR IFC ERRORS, GMRC CRNR IFC CLIN ERRORS GMRC TIER II CRNR IFC ERRORS,"
+401,Sending facility not registered at consulting facility for the requested Procedure,"GMRC CRNR IFC ERRORS, GMRC CRNR IFC CLIN ERRORS, GMRC TIER II CRNR IFC ERRORS"
+501,Error in the Procedure name (Procedure name not found at consulting facility),"GMRC CRNR IFC ERRORS, GMRC CRNR IFC CLIN ERRORS, GMRC TIER II CRNR IFC ERRORS"
+601,Multiple services attached to a Procedure,"GMRC CRNR IFC ERRORS, GMRC CRNR IFC CLIN ERRORS, GMRC TIER II CRNR IFC ERRORS"
+701,Error in service name (Service name not found at consulting facility),"GMRC CRNR IFC ERRORS, GMRC CRNR IFC CLIN ERRORS, GMRC TIER II CRNR IFC ERRORS"
+702,Service is disabled at Consulting Site,"GMRC CRNR IFC ERRORS, GMRC CRNR IFC CLIN ERRORS, GMRC TIER II CRNR IFC ERRORS"
+703,Procedure is Inactivated at Consulting Site,"GMRC CRNR IFC ERRORS, GMRC CRNR IFC CLIN ERRORS, GMRC TIER II CRNR IFC ERRORS"
+801,Consult records at the two facilities may be out of synch with regards to status,"GMRC CRNR IFC ERRORS, GMRC CRNR IFC TECH ERRORS, GMRC TIER II CRNR IFC ERRORS,"
+802,The activity or the consult request in question has been transmitted to the remote site multiple times and is already on file.,"GMRC CRNR IFC ERRORS, GMRC TIER II CRNR IFC ERRORS"

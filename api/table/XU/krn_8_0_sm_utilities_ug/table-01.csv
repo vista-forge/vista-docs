@@ -1,0 +1,12 @@
+Process Code,Description
+**A**,Process all alerts in the order shown.
+**D**,"Delete specific alerts (some alerts *cannot* be deleted). Only listed if one or more **INFORMATION-ONLY** alerts have been listed. If unable to delete an alert, users see: “Unable to delete alerts which require action: **n,n,n, …**”"
+**F**,"Forward one or more specific alerts. Forwarding may be sent as an alert to specific users or mail groups, a mail message, or sent to a specific printer."
+**I**,Process all **INFORMATION-ONLY** alerts. Only listed if one or more **INFORMATION-ONLY** alerts have been listed.
+**M**,List pending alerts in a mail message and deliver the message to your VistA MailMan **IN** basket.
+**n**,Single number to process a single alert.
+"**n,n,n-n**","Range of numbers to process a range of alerts (such as **1,3,5-8**)."
+**P**,Print a copy of the pending alerts to a printer.
+**R**,Redisplay available alerts.
+**S**,Add or remove a surrogate to receive alerts for you. An optional start and end date can also be entered.
+**^**,Exit the alert processing screen by entering a caret (**^**).

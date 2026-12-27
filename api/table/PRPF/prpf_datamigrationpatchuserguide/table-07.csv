@@ -1,0 +1,45 @@
+#13,ICN,ICN Duplicate,2
+#14,ICN,ICN unassigned or invalid,1
+#15,PROVIDER AUTHR,Provider Name contains invalid data,0
+*#16,PROVID AUTH DT,Date of current restriction invalid date,0
+*#17,NO DEMO RECORD,No demographic record for account,0
+*#18,ACCOUNT STATUS,"Account status not (A),I,Blank=1",0
+*#19,PATIENT TYPE,"Patient type not L,R,(U),X,Blank=3",1
+*#20,PAT TYPE/PHY,Patient type L or R without Phy name,9
+*#21,PATIENT STATUS,"Patient Status not A,R,C,N,(X),Blank=3",0
+*#22,INDIGENT,"Indigent status not (N),Y,Blank=4",1
+*#23,APPORTIONEE $,"Apportionee amount invalid or < $0 or > $99,999",0
+*#24,GUARDIAN $,"Guardian amount invalid or < $0 or > $99,999",0
+*#25,INSTITUT AWARD,"Institut award invalid or < $0 or > $99,999",0
+*#26,OTHER ASSETS,"Other assets invalid or < $0 or > $99,999",0
+*#27,STORED BALANCE,"Stored balance invalid or < $0 or > $99,999",6
+*#28,STORED PRIVATE,"Stored private invalid or < $0 or > $99,999",0
+*#29,STORED GRATUIT,"Stored gratuitous invalid or < $0 or > $99,999",4
+*#30,RESTRCT MONTH,"Restricted Monthly invalid or < $0 or > $99,999",0
+*#31,RESTRCT WEEKLY,"Restricted Weekly invalid or < $0 or > $99,999",0
+*#32,RESTRCT AMT ER,Restrict Mnthly amount < (5X) weekly amt,4
+*#33,RESTRCT AMT ER,Restrict Mnthly amount < weekly amt,1
+*#34,MINIMUM BAL,"Minimum balance #1 invalid or < $0 or > $99,999",0
+*#35,MAXIMUM BAL,"Maximum balance #1 invalid or < $0 or > $99,999",0
+*#36,NO BALANCE REC,Balance record missing for account,2
+*#37,INCOME PAYEE,"Income payee blank, Income source present",2
+*#38,INCOME AMOUNT,"Income amount error, Income source present",4
+*#39,INCOME AMOUNT,"Income amount < $1 or > $99,999",1
+*#40,INCOME FREQCY,"Income frequency not D,W,M,Y,X,V,O,Blank=4",0
+*#41,STATION ID,Station ID blank or unassigned,9
+#42,STATION ID,Station ID invalid,1
+*#43,SUSPENSE DATE,Suspense date has invalid date,3
+*#44,SUSPENSE ID,Suspense ID has Invalid data,4
+*#45,SUSPENSE TEXT,Suspense text is < 1 or > 255 characters,6
+*#46,DEFERRED TRANS,There are 6 deferred transactions,6
+*#47,TRANSACTION REC,"Transaction record missing, blank or ID invalid",1
+*#48,PATIENT NAME,Patient name does not match deferred trans,0
+*#49,PATIENT TRANS #,Patient transaction # invalid,0
+*#50,DEFR AMOUNT,Deferred amount invalid,2
+*#51,TRANSACTN DATE,Transaction date Invalid,1
+*#52,DT TRAN ENTD,Date transaction entered Invalid,0
+*#53,REFERENCE,Reference Invalid < 1 or > 10 in length,0
+*#54,DEPOSIT/WTHDRWL,Deposit/Withdrawal status Invalid,0
+*#55,CASH/CHECK/OTR,Cash/Check/Other status Invalid,1
+*#56,SOURCE,Transaction source invalid,1
+*#57,FORM,Form does not match,2

@@ -1,0 +1,11 @@
+Re Display Screen [RD],Redisplay the current screen.
+,
+Print Screen [PS],Print the header and the portion of the list currently displayed.
+,
+Print List [PL],Print the list of entries currently displayed.
+,
+Search List [SL],Find selected text in list of entries.
+,
+Auto Display(On/Off) [ADPL],Toggle the menu of actions to be displayed/not displayed automatically.
+,
+Quit [QU],Exit the screen.

@@ -1,0 +1,13 @@
+#,Description,Type
+1,Fixed the “access violation” seen when selecting Diagnoses Report (Remedy Tickets HD0000000262208 and HD0000000262209).,F
+2,Inserted a Comment Field in the Pending Patient File necessary for tracking special conditions for a patient.,E
+3,Added the Comments panel to the Patient Data Editor screen (see 2 above).,E
+4,Added the Comment field to Processing Pending Patient screen (see 2 above).,E
+5,Added a refresh to the Processing Pending Patient screen when comment is added or deleted (see 2 above).,E
+6,"Added radio buttons “Include,” “Exclude,” or “Ignore” to provide a filter limiting reports to patients who have diagnoses based on International Classification of Diseases, 9th edition (ICD-9) codes in Common Templates or Your Templates. This filter applies to all reports except the Diagnoses Report.",E
+7,Modified the Combined Meds and Labs report to require the user to assign a group name.,E
+8,Modified the Combined Meds and Labs report to provide the option to limit lab results to most recent.,F
+9,"Modified the Combined Meds and Labs report to ""Include All"" or ""Selected Only"" for lab results (Remedy Ticket HD0000000232223).",E
+10,"Modified the Combined Meds and Labs report, Pharmacy Prescription Utilization report, and the Patient Medication History report to include a new method of handling Investigational Drugs and Registry Medications on the Medications panel drop-down list.",E
+,,
+11,"Technical Writer review included these updates: Changes the sort order of entries in this table to show most recent changes at top. To comply with National Documentation Standards, pagination of introductory material has been revised and minor format changes have been made to headings, table headings and footers. Provides numbered section/paragraph headings. Moves “what’s new” information for all patches to new section: CCR Patches ROR*1.5*X. Adopts use of green dotted-underline text for hyperlinks internal to this document. Adds information about the Remote Procedure Call Broker. Expands information on typographical conventions and notes/warnings icons. Substitutes new pointer diagram for “fuzzy” image previously used. Removes references to “other registries;” the HIV and HEPC registries are the only ones within the current scope of CCR. Adopts use of the term “command icon” to denote dedicated areas on menu bars which can be clicked to perform functions similar to those performed by command buttons. Changes the date associated with the FDA-approved list of generic medicines which are contained in the Generic Registry Medications list from November 2005 to June, 2008. Substituted VistA logo for internal CCR logo on cover to meet OED Documentation Standards requirement.",

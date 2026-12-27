@@ -1,0 +1,13 @@
+RXR Field Name,Seq,DT,Len,Opt,Rep,Fixed Value,Code Tbl,Example Value,Implementation Notes
+Route,1,CE,478,R,False,,,,
+Identifier,1,ST,20,R,,True,0162,PO,This is always “PO” for oral.
+Text,2,ST,199,R,,True,,ORAL,This is always “ORAL”
+Name of Coding System,3,ID,20,R,,True,0396,HL70162,This is always “HL70162”
+Alternate Identifier,4,ST,0,NS,,,,,
+Alternate Text,5,ST,0,NS,,,,,
+Alternate Coding System Name,6,ID,0,NS,,,,,
+Administration Site,2,CWE,705,NS,,,,,
+Administration Device,3,CE,483,NS,,,,,
+Administration Method,4,CWE,705,NS,,,,,
+Routing Instruction,5,CE,483,NS,,,,,
+Administration Site Modifier,6,CWE,705,NS,,,,,

@@ -1,0 +1,16 @@
+Routine Name,^SDMHNS1
+Enhancement Category,New
+SRS Traceability,
+Related Options,N/A
+Related Routines,Routines “Called By”
+^SDMHNS,C^%DTC $$GET1^DIQ $$HLPHONE^HLFNC $$SDAPI^SDAMA301 HEAD^SDMHNS $$SETSTR^SDUL1 ^VADATE KVAR^VADPT OAD^VADPT PID^VADPT6
+Data Dictionary References,"^DIC(40.7 CLINIC STOP ^DPT( PATIENT ^SC( HOSPITAL LOCATION ^TMP( ^TMP(""SDNS"" ^TMP($J ^VA(200 NEW PERSON"
+Related Protocols,N/A
+Related Integration Agreements,N/A
+Data Passing,Input
+Input Attribute Name and Definition,Name: Definition:
+Output Attribute Name and Definition,Name: Definition:
+Current Logic,
+,
+Modified Logic (Changes are in bold),
+"The code will loop through the ^TMP(“SDNS”, Clinic, global - A header will be set into the ^TMP(“SDNS”,$J,LINE #,0) global for each division (alphabetical) which will include the following information: **The second line will designate how the report will be sorted and printed. The background job will only print the report by Clinic. MENTAL HEALTH NO SHOW REPORT NOV 10,2010@09:34 PAGE 1 BY CLINIC PATIENT PT ID EVENT D/T CLINIC STOP CODE ***************************************************************************** DIVISION: ALBANY For each patient listed, the following information if available will be set into the ^TMP(“SDNS”,$J,LINE #,0) global: Patient phone numbers for home, office, cell Next of Kin information, contact, relationship to patient and address and phone numbers Emergency contact information, contact, relationship to patient, address and phone numbers Default provider for the clinic they no showed for Mental Health Treatment Coordinator MHTC and care team (in parenthesis) Future scheduled appointments, clinic, date and location of the clinic The results of efforts to contact the patient. (information from clinical reminder API) If there are no patients the heading will print with no records available. MENTAL HEALTH NO SHOW REPORT NOV 10,2010@09:54 PAGE 1 BY CLINIC PATIENT PT ID EVENT D/T CLINIC STOP CODE ****************************************************************************** >>>>>> NO RECORDS FOUND <<<<<<",

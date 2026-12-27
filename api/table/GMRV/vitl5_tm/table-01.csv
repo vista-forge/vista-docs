@@ -1,0 +1,42 @@
+Parameter Name,Example,Explanation
+ABNORMALBGCOLOR,15,A number that represents the data grid background color for abnormal values. There are 16 colors to choose from. 0 - Black 1 - Maroon 2 - Green 3 - Olive 4 - Navy 5 - Purple 6 - Teal 7 - Gray 8 - Silver 9 - Red 10 - Lime 11 - Yellow 12 - Blue 13 - Fuchsia 14 - Aqua 15 – White
+ABNORMALBOLD,ON or OFF,ON means the abnormal values appear in bold font. OFF means the abnormal values appear in regular font.
+ABNORMALQUALIFIERS,ON or OFF,ON means the qualifiers are shown on the data grid for abnormal values. OFF means they are not shown for abnormal values.
+ABNORMALTEXTCOLOR,0 through 15,The number that represents the text color for abnormal values shown in the data grid. (See the list above.)
+CLINIC_INDEX,1,An RPC returns an array with the list of clinics to select from. This number indicates the array node of the clinic selected. It is “-1” if no clinic was ever selected.
+CPRSMetricStyle,CPRSMetricStyle or VitalsMetricStyle,When the “Units as Drop Down List” checkbox in the “Enter Vitals” window is checked this value is “CPRSMetricStyle”. If it is not checked the value is “VitalsMetricStyle”.
+CanvasAbnormal,15;9;0;1;15,"User preferences for abnormal values. Set from File | User Options | Values Display tab. 1st value (e.g., 15) - Color of the background. Same as ABNORMALBGCOLOR. 2nd value (e.g., 9) - Color of the text. Same as ABNORMALTEXTCOLOR. 3rd value (e.g., 0) - Show text in bold font. Same as ABNORMALBOLD. 4th value (e.g., 1) - Show qualifiers. Same as ABNORMAL QUALIFIERS. 5th value (e.g. 15) - Background color for today’s values. Not currently used. User cannot set this value."
+CanvasNormal,15;0;0;1;15;15388544;15388544;ORWPT PTINQ,"User preferences for normal values. Set from File | User Options | Values Display tab. 1st value (e.g., 15) - Color of the background. Same as NORMALBGCOLOR. 2nd value (e.g., 0) - Color of the text. Same as NORMALTEXTCOLOR. 3rd value (e.g., 0) - Show text in bold font. Same as NORMALBOLD. 4th value (e.g., 1) - Show qualifiers. Same as NORMALQUALIFIERS. 5th value (e.g., 15) - Background color for today’s values. Not currently used. User cannot set this value. The following values are set by the software. The user cannot change them. These values control the File | Patient Inquiry display. 6th value (e.g., 15388544) – Background color 7th value (e.g., 15388544) – Text color 8th value (e.g., ORWPT PTINQ) – RPC Name"
+DefaultTemplate,"547;VA(200,|full list","The input template selected by the user. In this example, the template belongs to user 547 in the NEW PERSON file (#200). The template name is “full list”."
+GRAPH OPTIONS VISIBLE,0 or 1,"1 means the “Values”, “Time Scale”, “3D” and “Allow Zoom” checkboxes are visible. 0 means they are hidden. This parameter is set from the Vitals Lite GUI."
+GRAPHCOLOR,16777215,The code for the background color for the data graph. There are too many colors to list.
+GRAPHOPTIONS,ON or OFF,"The “Show/Hide Graph Option” controls a panel that contains the “Values”, “3D”, “Allow Zoom” and “Time Scale” checkboxes. ON means the panel will be displayed to the user. OFF means it will be hidden from view. Same as the GRAPH OPTIONS VISIBLE parameter but is set from the Vitals Standalone GUI."
+GRAPHOPTIONS-1,ON or OFF,ON means the “Values” checkbox has a checkmark. OFF means it is blank.
+GRAPHOPTIONS-2,ON or OFF,ON means the “3D” checkbox has a checkmark. OFF means it is blank.
+GRAPHOPTIONS-3,ON or OFF,ON means the “Allow Zoom” checkbox has a checkmark. OFF means it is blank.
+GRAPHOPTIONS-4,ON or OFF,ON means the “Time Scale” checkbox has a checkmark. OFF means it is blank.
+GRAPH_INDEX,0,A number to indicate the vital type(s) that appear on the data graph. 0 – Temperature 1 – Pulse 2 – Respiration 3 – B/P 4 – Pulse Ox 5 – Height 6 – Weight 7 – BMI 8 - Pain 9 – Height/Weight 10 - TPR 11 – B/P - Weight 12 – C/G 13 – CVP 14 – Intake 15 – Output
+GRIDSIZE,212,Width in pixels of the data grid.
+GridDateRange,12,Date Range selection. Default value is 12 (Two Years). 0 – Today 1 – T-1 2 – T-2 3 – T-3 4 – T-4 5 – T-5 6 – T-6 7 – T-7 8 – T-8 9 – T-9 10 – Six Months 11 – One Year 12 – Two Years 13 – All Results 14 – Date Range
+LastVitalsListHeight,130,Height in pixels of the “Latest vitals on file for this patient” portion of the “Enter Vitals’ window.
+NORMALBGCOLOR,0 through 15,The background color for the normal values in the data grid. (See the list above.)
+NORMALBOLD,ON or OFF,ON means the normal values appear in the bold font. OFF means the normal values appear in regular font.
+NORMALQUALIFIERS,ON or OFF,ON means the qualifiers are shown on the data grid for normal values. OFF means they are not shown for normal values.
+NORMALTEXTCOLOR,0 through 15,The number that represents the text color for normal values shown in the data grid. (See the list above.)
+OneUnavailalbeBox,,Not currently used. May be used in the future.
+ParamTreeWidth,211,Width in pixels of the “Templates” portion of the “Enter Vitals” window.
+RefuseStatus,ON or OFF,ON means the “Enable R” checkbox in “Enter Vitals” window is checked. OFF means it is not checked.
+SELECTOR_TAB,4,A number that indicates which patient selector tab is selected. 0 – Unit 1 – Ward 2 – Team 3 – Clinic 4 – All
+SearchDelay,1.0,Indicates the number of seconds the software will wait before trying to automatically look up a patient name using the characters entered by the user. Set by the user in: File | User Options | Search Delay tab.
+ShowLastVitals,ShowLastVitals or NoLatest Vitals,Show or hide the values for the “Latest vitals on file for this patient” portion of the “Enter Vitals” window.
+ShowTemplates,ShowTemplates or NoTemplates,“ShowTemplates” means that the “Template” list in the “Enter Vitals” window is shown. “NoTemplates” means it is hidden.
+TEAM_INDEX,-1,An RPC returns an array with the list of teams to select from. This number indicates the array node of the team selected. It is “-1” if no team was ever selected.
+TfrmGMV_InputLite,800;600;-4;-4;808;574;0,"Parameters of the Vitals Standalone (EXE) window. 1st value (e.g., 800) – User’s Windows screen resolution (width) 2nd value (e.g., 600) – User’s Windows screen resolution (height) 3rd value (e.g., -4) – Position of the left side of the window 4th value (e.g., -4) – Position of the top side of the window 5th value (e.g., 808) – Width in pixels of the window 6th value (e.g., 574) – Height in pixels of the window 7th value (e.g., 0) – Not currently used. Cannot be set by the user."
+UNIT_INDEX,7,An RPC returns an array with the list of (nursing) units to select from. This number indicates the array node of the unit selected. It is “-1” if no unit was ever selected.
+UnavailableStatus,ON or OFF,ON means the “Enable U” checkbox in “Enter Vitals” window is checked. OFF means it is not checked.
+VIEW-HEIGHT,566,The height in pixels for the Vitals Lite (DLL) View window.
+VIEW-LEFT,59,The pixel location for the left side of the Vitals Lite (DLL).View window.
+VIEW-TOP,0,The pixel location for the top of the Vitals Lite (DLL) View window.
+VIEW-WIDTH,741,The width in pixels for the Viitals Lite (DLL) View window.
+VitalsLite,800;600;0;0;800;566;0,"Parameters of the Vitals Lite (DLL) window. 1st value (e.g., 800) – User’s Windows screen resolution (width) 2nd value (e.g., 600) – User’s Windows screen resolution (height) 3rd value (e.g., 0) – Position of the left side of the window 4th value (e.g., 0) – Position of the top side of the window 5th value (e.g., 800) – Width in pixels of the window 6th value (e.g., 566) – Height in pixels of the window 7th value (e.g., 0) – Not currently used. Cannot be set by the user."
+WARD_INDEX,6,An RPC returns an array with the list of wards to select from. This number indicates the array node of the ward selected. It is “-1” if no ward was ever selected.

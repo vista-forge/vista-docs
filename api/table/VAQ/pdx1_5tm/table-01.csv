@@ -1,0 +1,105 @@
+**Routine**,**Description**
+"VAQADM2, VAQADM21",PDX server main entry point
+vaqadm22,Automatic processing of results
+vaqadm23,Check segments against maximum limits for automatic processing.
+vaqadm5,Generate PDX transmissions
+"vaqadm50, vaqadm51",Main entry point for generating PDX transmissions
+VAQADS01,Logs work being done by PDX
+VAQAUT,User authentication routine
+"VAQBUL, VAQBUL01, VAQBUL02, VAQBUL03, VAQBUL04, VAQBUL05, VAQBUL06, VAQBUL07",Builds and sends bulletins
+"VAQCON, VAQCON0",Build message for transaction
+VAQCON1,Create stub MailMan message
+VAQCON2,Determines MailMan sender
+VAQCON3,Construct user block
+VAQCON4,Construct domain block
+VAQCON5,Construct segment block
+VAQCON6,Construct patient block
+VAQCON7,Construct data block
+VAQCON8,Construct display block
+"VAQCON93, VAQCON94",Builds and sends PDX V. 1.0 message
+VAQCON95,Builds a pharmacy PDX V. 1.0 message
+VAQCON96,Builds a PIMS PDX V. 1.0 message
+"VAQCON97, VAQCON98",Builds a data block for PDX V. 1.0 message
+VAQCON99,Builds a header block for PDX V. 1.0 message
+VAQDBI,Extract data segments contained in a PDX transaction
+VAQDBIH1,Determines if PDX segment is Health Summary component
+VAQDBIH2,Validates time limits of Health Summary component
+VAQDBIH3,Determines if PDX segment is Health Summary component (without FM calls)
+VAQDBII1,Holds references to PDX extracted data
+"VAQDBIM, VAQDBIM0",Extract Means Test data
+VAQDBIM1,"Extract Means Test data, screen 1"
+VAQDBIM2,"Extract Means Test data, screen 2"
+VAQDBIM3,"Extract Means Test data, screen 3"
+VAQDBIM4,"Extract Means Test data, screen 4"
+VAQDBIP,Extracts PDX information
+"VAQDBIP1, VAQDBIP2, VAQDBIP5, VAQDBIP8",Extracts PDX pharmacy information
+VAQDBIP3,Extracts PIMS minimum patient dataset information
+"VAQDBIP4, VAQDBIP6, VAQDBIP7",Extracts PIMS registration information
+VAQDIS01,Display minimal data
+VAQDIS10,Display PDX by patient
+VAQDIS11,Selection screen for display by patient
+VAQDIS12,Selection screen for display by requestor
+VAQDIS15,Display segments for display
+VAQDIS16,General display for all segments
+VAQDIS17,Device selector for display
+VAQDIS20,Sets up state and county variables
+VAQDIS21,Builds display array for minimal data
+"VAQDIS22, VAQDIS23, VAQDIS24, VAQDIS25, VAQDIS26, VAQDIS27, VAQDIS28, VAQDIS29, VAQDIS30, VAQDIS31, VAQDIS32, VAQDIS33",Builds display array for PIMS data
+"VAQDIS40, VAQDIS41, VAQDIS42, VAQDIS43",Builds display array for pharmacy data
+"VAQEXT01, VAQEXT06",Builds array for manual processing
+"VAQEXT02, VAQEXT04",Displays array for manual processing
+VAQEXT03,Process manual PDX transactions
+VAQEXT05,Checks time and occurrence limits for manual processing
+"VAQFIL10, VAQFIL11",Files header block
+VAQFIL12,Files domain block
+VAQFIL13,Files user block
+VAQFIL14,Files comment block
+VAQFIL15,Files patient block
+VAQFIL16,Files segment block
+VAQFIL17,Files display block
+VAQFIL18,Files all data block
+VAQFILE,Creates a stub entry in the VAQ - TRANSACTION file
+VAQFILE1,Performs add/edit/delete functions on VAQ - DATA file
+VAQHSH,Encrypt a display array
+VAQHSH1,Encrypt/decrypt routines
+VAQINITY,Send install message
+VAQLED01,Load/edit status screen
+VAQLED02,Sets up differences between PDX and local data base
+VAQLED03,Display possible matches screen
+VAQLED04,Creates compare arrays for load/edit
+VAQLED05,Load/edit differences screen
+VAQLED07,"Display minimal data, add new patient"
+VAQLED09,Load/edit help messages
+VAQLED10,Prompts for patient in load/edit
+"VAQNTEG, VAQNTEG0",Integrity routines
+"VAQPAR1, VAQPAR10",Preparse PDX V. 1.0 transmission
+VAQPAR11,Parses data block for PDX V. 1.0 message
+"VAQPAR6, VAQPAR60",Parses PDX V. 1.0 transmission
+VAQPAR61,Parses PDX V. 1.5 message block
+VAQPSE01,PDX Health Summary driver
+"VAQPSE02, VAQPSE03",Extract Means Test billing data for PDX
+VAQPSE04,Build display set for extracted PDX billing data
+"VAQPSL, VAQPSL1, VAQPLS2, VAQPSL3",List Manager routines created from list templates
+"VAQPUR, VAQPUR10, VAQPUR11",Purging routines
+VAQREQ01,Request patient data status screen
+VAQREQ02,Request patient data request screen
+VAQREQ03,"Request patient data, ask domain/segment"
+VAQREQ04,"Request patient data, ask segment"
+VAQREQ05,"Request PDX record, copy domain"
+VAQREQ06,Transmit data to VAQ - TRANSACTION file
+VAQREQ07,"Create notify list, request screen"
+VAQREQ08,Comment for unsolicited request
+VAQREQ09,Request patient data help messages
+VAQREQ10,Prompts for patient for request and unsolicited request
+VAQREQ11,Prompts and checks for time and occurrence limits for request and unsolicited request
+VAQUIN01,Programmer entry point for sending PDX requests (API)
+VAQUPD1,Recreates all extraction arrays for a transaction
+VAQUPD2,Builds display for all segments and transactions
+VAQUPD25,Pulls extraction array out of VAQ - DATA file
+"VAQUTL1, VAQUTL2, VAQUTL3, VAQUTL4, VAQUTL50, VAQUTL92, VAQUTL93, VAQUTL94",Utility routines
+VAQUTL95,Sets commonly used variables
+VAQUTL96,PDX transaction lookup
+VAQUTL97,PDX patient lookup
+VAQUTL98,Builds various tables
+VAQUTL99,Various function calls
+"VAQXRF1, VAQXRF2, VAQXRF3",Builds MUMPS cross-references for PDX files

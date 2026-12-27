@@ -1,0 +1,12 @@
+Entity Prefix,Message,Points to File
+**PKG**,Package,PACKAGE (#9.4)
+**SYS**,System,DOMAIN (#4.2)
+**DIV**,Division,INSTITUTION (#4)
+**SRV**,Service,SERVICE/SECTION (#49)
+**LOC**,Location,HOSPITAL LOCATION (#44)
+**TEA**,Team,TEAM (#404.51)
+**CLS**,Class,USR CLASS (#8930)
+**USR**,User,NEW PERSON (#200)
+**BED**,Room-Bed,ROOM-BED (#405.4)
+**OTL**,Team (OE/RR),OE/RR LIST (#100.21)
+**DEV**,Device,DEVICE (#3.5)

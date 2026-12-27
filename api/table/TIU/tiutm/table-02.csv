@@ -1,0 +1,13 @@
+Option,Option Name,Description,Assign to:
+Text Integration Utilities (Transcriptionist),TIU MAIN MENU TRANSCRIPTION,Main Text Integration Utilities menu for transcriptionists.,Transcrip-tionists
+Text Integration Utilities (MRT),TIU MAIN MENU MRT,Main Text Integration Utilities menu for Medical Records Technicians.,Medical Records Technicians.
+Text Integration Utilities (MIS Manager),TIU MAIN MENU MGR,Main Text Integration Utilities menu for MIS Managers.,MIS Managers.
+Progress Notes/ Discharge Summary [TIU],TIU MAIN MENU CLINICIAN,Main Text Integration Utilities menu for Clinicians.,Clinicians
+Progress Notes User Menu,TIU MAIN MENU PN CLINICIAN,"Main Progress Notes menu, for staff who primarily use Progress Notes and don’t use Discharge Summary or other clinical documents that might be accessed through TIU.","Clinicians, nurses, psychologists, social workers, etc."
+Text Integration Utilities (Remote User),TIU MAIN MENU REMOTE,"This option allows remote users (e.g., VBA RO personnel) to access only those documents which have been completed ), to facilitate processing of claims on a need-to-know basis.","VBA RO personnel, etc."
+Progress Notes Print Options,TIU PRINT PN USER MENU,Menu for printing Progress Notes.,"ADPACs, Managers, clinicians"
+MAS Progress Notes Print Options,TIU PRINT PN MAS MENU,Menu for printing Progress Notes by individual or by batch for specified locations.,MAS personnel
+Document Definition (Clinician),TIU DOCUMENT DEFINITION CLIN,"Document Definition menu for Clinicians. Lets you view any entry, and edit an entry if you own it. In particular, lets you enter/edit boilerplate text for an entry you own.","Clinical Coordinators, Selected Clinicians"
+TIU Maintenance Menu,TIU MAINTENANCE MENU,"Options on this menu allow IRM Staff to set/modify the various parameters controlling the behavior of the Text Integration Utilities Package, as well as the definition of TIU documents.",IRM; some of the options to some Clinical Coordinators
+TIU Conversions Menu,TIU CONVERSIONS MENU,A menu of options for running Progress Notes and Discharge Summary conversions to TIU,IRM
+TIU MIS Managers Menu,TIU CWAD/POSTINGS AUTO-DEMOTION SETUP,This option on the menu allows Clinical Application Coordinators and/or site designated personnel to configure CWAD notes for auto demotion using the CWAD/Postings Auto-Demotion Setup.,Clinical Application Coordinators and/or site designated personnel

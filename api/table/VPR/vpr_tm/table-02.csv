@@ -1,0 +1,15 @@
+Option Name,Option Text,Description
+VPR APPLICATION PROXY,VPR Application Proxy,This option allows the VPR connector proxy access to run the VPR remote procedure calls (RPCs) on this VistA system.
+VPR HS ENABLE,Enable Data Monitoring,"This option enables or disables the tracking of patient data changes in the ^VPR(""AVPR"") index, for retrieval by the Regional Health Connect server. This option is locked with the VPR HS ENABLE security key. CAUTION: Only use this option at the direction of Health Product Support (HPS) or development staff!"
+VPR HS LOG,Data Upload List Log,"This option enables VPR to save a copy of the HealthShare upload list in ^XTMP for testing or debugging purposes, for up to 3 days. Sites can turn logging on or off here, as well as view the contents of the log."
+VPR HS MENU,VPR HealthShare Utilities,This menu contains utilities for managing the interface between the VPR and the Regional Health Connect (HC) servers.
+VPR HS MGR,HealthShare Interface Manager,This is the primary menu for managing the VPR interface to HealthShare.
+VPR HS PATIENTS,Inquire to Patient Subscriptions,"This option performs a lookup on the PATIENT (#2) file, then displays information about the selected patient's subscription status for HealthShare."
+VPR HS PUSH,Add Records to Upload List,"This option allows a site to add a patient record id(s) to the upload list, if it is suspected that the data cache has gotten out of synch."
+VPR HS SDA MONITOR,SDA Upload List Monitor,"This option is a simple monitor of the ^VPR(""AVPR"") global, which Health Connect polls every few seconds for data extracts; optionally filtered by patient and container."
+VPR HS TASK MONITOR,Encounter Transmission Task Monitor,"This option checks the status of the task that collects encounters and related records from Patient Care Encounter (PCE) and Text Integration Utilities (TIU) and moves them to the AVPR upload list for HealthShare. The task can be restarted here, if needed."
+VPR HS TEST,Test SDA Extracts,This option allows a site to run the data extracts for the Regional Health Connect server to view the SDA objects. No actual data is sent to HealthShare from this option; the results are only displayed on screen for testing or debugging purposes.
+VPR HS TESTER,Test/Audit VPR Functions,This menu contains options to facilitate the audit and testing of the VPR interface with HealthShare.
+VPR PCMM PTPEVT TASK,Nightly task to find team position changes,This option looks for team position assignment changes and updates the patients in HealthShare linked to those positions. It can be scheduled to run overnight.
+VPR TEST JSON,View JSON results,"This option allows testers to run the data extracts for the legacy RPC and view JSON-formatted results. REF: For a more detailed description and example on the use of this option, see the VPR Developer’s Guide."
+VPR TEST XML,View XML results,"This option allows testers to run the data extracts for the legacy RPC and view XML-formatted results. REF: For a more detailed description and example on the use of this option, see the VPR Developer’s Guide."

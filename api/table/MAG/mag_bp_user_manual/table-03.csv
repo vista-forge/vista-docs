@@ -1,0 +1,22 @@
+Field,Description
+NETWORK LOCATION,Name of a share on the remote Radiologist’s server Note: Use a name that reflects the location where these images will be sent. This name is used in the ROUTE. DIC file on the Routing Gateway.
+IEN,The record number in VistA for this Network Location.
+PHYSICAL REFERENCE,The UNC (Universal Naming Convention) containing the server and share name for the remote storage location.
+OPERATIONAL STATUS,"Logical state of the share (“ONLINE"" or “OFFLINE”)."
+STORAGE TYPE,“ROUTER”
+HASH SUBDIRECTORY,"A flat or hierarchal folder structure will be created/used (default is hashed, display only)."
+ABSTRACT,Abstract files can be copied.
+FULL,Full files can be copied.
+BIG,BIG files can be copied.
+DICOM,DCM files can be copied.
+COMPRESSION,"Data compression/decompression is used on the files being sent to the remote server. (Either none or JPEG-2000, found on the table, not on the properties page, can be edited by VA Fileman)"
+USERNAME,Windows login Username for the remote server where the images will be sent. This account must have READ/WRITE access to the remote share.
+PASSWORD,Windows login Password for the remote server where the images will be sent.
+MAX # RETRY ON CONNECT,Number of times that will be attempted to get a connection to the remote server using the AutoRouter software before a failure message is generated.
+MAX # RETRY ON TRANSMIT,Number of times that a copy will be attempted to the remote server using the AutoRouter software before a failure message is generated.
+SYNTAX,"“UNC”. The connection to the share will be in the format \\server\share_name.(Found on the table, not on the properties page, can be edited by VA Fileman)"
+SUBDIRECTORY,Name of a subdirectory where files are to be stored. The value of this field is concatenated to the name of the network location (the 'physical name') to create the complete path-name.
+RETENTION PERIOD,Time in days that image files are kept on the remote server before they are purged.
+LAST PURGE DATE,Date/time of last purge on the remote server.
+SITE,Name of the remote location. Note: Use a name different from the NETWORK LOCATION name. This string is displayed in VistARad in the “RC” column.
+TIME OFFLINE,"Date and time that this server was inaccessible. Set by the routing application, found on the table, not on the properties page."

@@ -1,0 +1,11 @@
+Code,Description
+201,The specified input variable is missing or invalid.
+202,One of the input variables is not properly specified.
+405,Entries in the file cannot be edited.
+810,At least one of the required **^%ZOSF** nodes is missing.
+840,The Terminal Type file does not have an entry that matches **IOST(0)**.
+842,At least one required piece of data in the Terminal Type file is null for the terminal type identified by **IOST(0)**.
+845,A call to **HOME^%ZIS** returns **\$G(POP)\>0**.
+3021,"The specified form does not exist in the Form file, or **DDSFILE** is not the Primary File of the form."
+3022,The specified form contains no pages.
+3023,The form does not contain the specified page.

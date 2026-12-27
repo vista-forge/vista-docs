@@ -1,0 +1,12 @@
+Reminder,Change
+VA-ALCOHOL AUDIT-C POSITIVE F/U EVAL,Fixed logic
+VA-ALCOHOL USE SCREEN (AUDIT-C),Changes to dialog. Removed date from term and moved to the health factor for “No alcohol in the past 1 year”
+VA-BL OEF/OIF FEVER,Fixed logic
+VA-BL OEF/OIF GI SX,Fixed logic
+VA-BL OEF/OIF SKIN SX,Fixed logic
+VA-DEPRESSION SCREENING,Changes to terms and dialog; verify/report any changes
+VA-IRAQ & AFGHANISTAN POST DEPLOYMENT SCREEN,Multiple changes: Added Combat Vet to logic Excluded those who did not serve from denominator Added cognitive impairment to exclusions Added done elsewhere to resolutions Updated dates of health factors for depression/PTSD to 10/1/08
+VA-MHV COLORECTAL CANCER SCREEN,VA-MHV BARIUM ENEMA added
+VA-MHV HYPERTENSION,Uses reminder terms
+VA-MHV DIABETES RETINAL EXAM,Frequency depends on no retinopathy only
+VA-PTSD SCREENING,Added veteran status Added Acute Illness to the dialog

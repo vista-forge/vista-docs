@@ -1,0 +1,13 @@
+Package,Namespace,Minimum Version
+Clinical Reminders,PXRM,2.0*5
+CPRS,OR OR,1.0.27.90 3.0*243
+Kernel,XU,8.0
+MailMan,XM,8.0
+Text Integration Utilities,TIU,1.0
+VA FileMan,DI,22.0
+Vitals/Measurements,GMRV,5.0*22
+Adverse Reaction Tracking,GMRA,4.0*42
+Consult Request Tracking,GMRC,3.0*1
+Remote Procedure Call,XWB,1.1*47
+MHA DLL (Mental Health Assistant DLL) Mental Health Assistant,YS*5.01*98 All YS* patches,
+Patient Care Encounter,PX,1

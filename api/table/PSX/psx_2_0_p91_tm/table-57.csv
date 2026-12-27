@@ -1,0 +1,3 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+File Batch Count,1,10,NM,R,N,,,This is the number of batches in the file. A file can contain from one-to-many batches.
+File Trailer Comments,2,80,ST,O,N,,,This field will contain the free text reason the file was rejected by the receiving station. The sending station will not use this field.

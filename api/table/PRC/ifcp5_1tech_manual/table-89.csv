@@ -1,0 +1,27 @@
+NAME,Menu Text,Type
+,Entry Action / Exit Action / Lock / Routine,
+DESCR:,Description,
+PRCT UPLOAD BARCODE DATA,Upload Barcode Data,R
+ROUTINE:,PRCTREAD,
+DESCR:,Allows the upload of data from a barcode reader to the barcode data subfield of the barcode program file.,
+PRCU <25K W/O FPDS,Less Than 25K Without FPDS,A
+ENTRY:,"S DIC=""^PRC(442,"",DHD=""Less Than 25K W/O FPDS Data"",L=0,FLDS=""[PRCU W/O FPDS]"",BY=""[PRCU W/O FPDS]"",FR=""?,""_PRC(""SITE"")_""-,9,0,1"",TO=""?,""_PRC(""SITE"")_""z,,25000,1"" D EN1^DIP,K^PRCHFPD",EXIT:
+DESCR:,"Allows user to print a list of all Purchase Orders with a total dollar amount less than $25,000, which have had either no FPDS data, or incomplete FPDS data entered (includes those with FY88 data entered on FY89 PO's). The user is asked to enter a beginning and ending PO date range.",
+PRCU >25K,Greater than 25K,A
+ENTRY:,"S DIC=""^PRC(442,"",DHD=""Greater Than 25K Without FPDS Data"",L=0,FLDS=""[PRCU W/O FPDS]"",BY=""[PRCU W/O FPDS]"",FR=""?,""_PRC(""SITE"")_""-,9,25000.01,1"",TO=""?,""_PRC(""SITE"")_""z,,,1"" D EN1^DIP,K^PRCHFPD",EXIT:
+DESCR:,"Allows user to print a detailed FPDS report of total PO amounts greater than $25,000.",
+PRCU FPDS <25K,Less than 25K FPDS,R
+ROUTINE:,FPD^PRCHFPD,
+DESCR:,"Allows user to print a report of subtotals by FPDS code for all purchase orders less than $25,000. The user is asked to specify a beginning and ending PO Date range for the report.",
+PRCU FPDS CONTRACT,Contracts FPDS Report,A
+ENTRY:,"S DIC=""^PRC(442,"",L=0,FLDS=""[PRCU FPDS CONTRACT # PRINT]"",BY=""[PRCU FPDS CONTRACT #]"",FR=""?,,,""_PRC(""SITE"")_""-"",TO=""?,,,""_PRC(""SITE"")_""z"" D EN1^DIP,K^PRCHFPD",EXIT:
+DESCR:,Allows user to print an FPDS report of total PO amounts by Contract Numbers.,
+PRCU FPDS DATA EDIT,FPDS Data Edit,R
+ROUTINE:,EN1^PRCHFPDE,
+DESCR:,"Allows user to edit FPDS data on a purchase order at any time after the PO has been signed by a purchasing agent. Before it is signed, the FPDS data can be edited using the normal Edit an Incomplete Purchase Order option.",
+PRCU FPDS LI,Line Item Count FPDS,A
+ENTRY:,"S DIC=""^PRC(442,"",L=0,FLDS=""[PRCU FPDS LI PRINT]"",BY=""[PRCU FPDS LI]"",FR=""?,""_PRC(""SITE"")_"",9,"",TO=""?,""_PRC(""SITE"")_""z,,"" D EN1^DIP,K^PRCHFPD",EXIT:
+DESCR:,Allows user to print an FPDS report by PO number with line item counts and total PO amounts.,
+PRCU FPDS RPT,FPDS Reports - FY89,M
+ENTRY:,"• S %F=""SP"" D ^PRCFSITE S:'$D(PRC(""SITE"")) XQUIT=""""",EXIT:
+DESCR:,Offers access to the FPDS reports available for printing. These reports are for FY 1989 or later.,

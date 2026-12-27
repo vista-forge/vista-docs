@@ -1,0 +1,10 @@
+Step,Action/Menu Option
+1,Programmer Options
+2,Routine Tools
+3,First Line Routine Print
+4,All Routines? No =\> \<**Enter**\>
+5,Routine: **ECX**\*
+6,Routine: \<**Enter**\>
+7,"(A)lpha, (D)ate, (P)atched, OR (S)ize ORDER: A// \<**Enter**\>"
+8,"Include line (2), Include lines 2&(3), (N)one: None/ \<**Enter**\>"
+9,DEVICE: HOME// \<**Enter**\> HOME (CRT) Right Margin: 80// \<**Enter**\>

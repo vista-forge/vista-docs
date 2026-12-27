@@ -1,0 +1,70 @@
+Notification,Value
+"ABNL IMAGING RESLT, NEEDS ATTN",Mandatory
+ABNORMAL LAB RESULT (INFO),Disabled
+ABNORMAL LAB RESULTS (ACTION),Disabled
+ADMISSION,\[No exported value - enabled in OE 2.5\]
+ANATOMIC PATHOLOGY RESULTS,Disabled
+CONSULT/PROC INTERPRETATION,Disabled
+CONSULT/REQUEST CANCEL/HOLD,\[No exported value - enabled in OE 2.5\]
+CONSULT/REQUEST RESOLUTION,\[No exported value - enabled in OE 2.5\]
+CONSULT/REQUEST UPDATED,Disabled
+CRITICAL LAB RESULT (INFO),Mandatory
+CRITICAL LAB RESULTS (ACTION),Disabled
+DEA AUTO DC CS MED ORDER,Disabled
+DEA CERTIFICATE EXPIRED,Disabled
+DEA CERTIFICATE REVOKED,Disabled
+DC ORDER,Disabled
+DECEASED PATIENT,\[No exported value - enabled in OE 2.5\]
+DISCHARGE,Disabled
+DNR EXPIRING,Disabled
+ERROR MESSAGE,Disabled
+FLAG ORDER COMMENTS,Enabled
+FLAG ORDER FOR CLARIFICATION,\[No exported value - enabled in OE 2.5\]
+FLAGGED OI EXPIRING – INPT,Disabled
+FLAGGED OI EXPIRING – OUTPT,Disabled
+FLAGGED OI ORDER – INPT,Disabled
+FLAGGED OI ORDER – OUTPT,Disabled
+FLAGGED OI RESULTS – INPT,Disabled
+FLAGGED OI RESULTS – OUTPT,Disabled
+FOOD/DRUG INTERACTION,Disabled
+FREE TEXT,Disabled
+IMAGING PATIENT EXAMINED,\[No exported value - enabled in OE 2.5\]
+IMAGING REQUEST CANCEL/HELD,\[No exported value - enabled in OE 2.5\]
+IMAGING REQUEST CHANGED,Disabled
+"IMAGING RESULTS, NON CRITICAL",\[No exported value - enabled in OE 2.5\]
+IMAGING RESULTS AMENDED,Disabled
+LAB ORDER CANCELED,Disabled
+LAB RESULTS,Disabled
+LAB THRESHOLD EXCEEDED,Disabled
+"<span id=""lact_status_orb_proc_flag"" class=""anchor""></span>LACTATION STATUS REVIEW",Enabled
+"LAPSED <span id=""Notif_Lapsed_Unsigned_Orders_exprt_dsabl"" class=""anchor""></span>UNSIGNED ORDER",Disabled
+MAMMOGRAM RESULTS,Disabled
+MEDICATIONS EXPIRING - INPT,Disabled
+"MEDICATIONS EXPIRING - <span id=""alert_med_exp_outpt_ORB_PROC_FLAG"" class=""anchor""></span>OUTPT",Disabled
+NEW ALLERGY ENTERED/ACTIVE MED,Enabled
+NEW ORDER,Disabled
+NEW SERVICE CONSULT/REQUEST,\[No exported value - enabled in OE 2.5\]
+NPO DIET MORE THAN 72 HRS,Disabled
+"OP <span id=""OP_RX_RENEW_to_NON_RENEW_proc_flag"" class=""anchor""></span>NON-RENEWABLE RX RENEWAL",Disabled
+ORDER CHECK,Disabled
+ORDER REQUIRES CHART SIGNATURE,Mandatory
+ORDER REQUIRES CO-SIGNATURE,Disabled
+ORDER REQUIRES ELEC SIGNATURE,Mandatory
+ORDERER-FLAGGED RESULTS,Disabled
+PAP SMEAR RESULTS,Disabled
+PREG/LACT UNSAFE ORDERS,Enabled
+PREGNANCY STATUS REVIEW,Enabled
+"<span id=""Pros_Orb_Processing_Flag"" class=""anchor""></span>PROSTHETICS CONSULT UPDATED",Disabled
+SCHEDULED ALERT,Disabled
+SERVICE ORDER REQ CHART SIGN,Mandatory
+SMART ABNORMAL IMAGING RESULTS,Disabled
+SMART NON-CRITICAL IMAGING RES,Disabled
+STAT IMAGING REQUEST,Disabled
+STAT ORDER,Disabled
+STAT RESULTS,Disabled
+SUICIDE ATTEMPTED/COMPLETED,Disabled
+TRANSFER FROM PSYCHIATRY,Disabled
+UNSCHEDULED VISIT,\[No exported value - enabled in OE 2.5\]
+UNVERIFIED MEDICATION ORDER,Disabled
+UNVERIFIED ORDER,Disabled
+URGENT IMAGING REQUEST,Disabled

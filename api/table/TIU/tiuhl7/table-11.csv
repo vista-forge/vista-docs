@@ -1,0 +1,16 @@
+Name,Seq,DT,Len,Opt,Rep,Min,Max,Tbl,Predicate,Fixed Val,Ex Val,Reference
+Set ID - PID,1,SI,4,NS,False,0,0,,,,,3.4.2.1
+Patient ID,2,CX,20,NS,False,0,0,,,,,3.4.2.2
+Patient Identifier List,3,CX,100,RE,True,0,*,,,,,3.4.2.3
+Implementation Note:,,,,,,,,,,,,
+"One identifier is the Integration Control Number (ICN). Other possible identifiers present include Vista DFN (IEN), Social Security Number (SSN). VA Claim Number and ICN Alias are not supported.",,,,,,,,,,,,
+HL7 Definition:,,,,,,,,,,,,
+ICN - Integration Control Number (ICN) will always be the first number in the list.,,,,,,,,,,,,
+ID,1,ST,25,RE,,0,1,,,,5520020866 V352123,"PATIENT file #2, field MPI;1 991.01 INTEGRATION CONTROL NUMBER"
+Implementation Note:,,,,,,,,,,,,
+Cannot be a locally defined MPI number,,,,,,,,,,,,
+HL7 Definition:,,,,,,,,,,,,
+Master Patient Index INTEGRATION CONTROL (ICN) NUMBER stored in Patient file #2. COTS package should provide the ICN if they have it available.,,,,,,,,,,,,
+check digit,2,ST,0,NS,,0,0,,,,,
+code identifying the check digit scheme employed,3,ID,3,NS,,0,0,0061,,,,
+assigning authority,4,HD,30,RE,,0,1,0363,,,,

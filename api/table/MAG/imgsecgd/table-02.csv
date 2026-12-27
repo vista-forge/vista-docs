@@ -1,0 +1,10 @@
+Display-related Security Keys,col_2
+MAG RAD SETTINGS,User can edit the CT Presets in the Clinical Imaging Display Radiology Viewer window.
+MAG ROI,User can print (single or multiple) images or copy images without having to enter an electronic signature. This key should only be assigned to the HIMS Release of Information Officer.
+MAGDISP ADMIN,User can display administrative images/documents.
+MAGDISP CLIN,User can display clinical images/documents.
+MAG EDIT,"The MAG EDIT key is used to correct an image field when an index field is incorrect or incomplete, such as correction of a wrongly selected specialty. Only users assigned the MAG EDIT key can edit an image. The MAG EDIT key is also required to access the QA Review Utility when performing quality assurance reviews of the scanned images. Only the Chief, HIM or authorized designated personnel (e.g., VistA Imaging Coordinator, Scanning Supervisor) should be assigned this key."
+MAG PAT PHOTO ONLY,User can view only the patient photo.
+MAG QA REVIEW,User can access QA Review and QA Review Report from Clinical Display Utilities Menu.
+MAG REVIEW NCAT,User can view NCAT reports.
+MAG VIEW DOD IMAGES,"In Patch 72 and 93 versions of Clinical Display, users must have this key to display DoD images. In newer versions of Clinical Display, this key is not checked."

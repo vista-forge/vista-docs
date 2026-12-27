@@ -1,0 +1,18 @@
+CALL,VARIABLE,ALPHA TRANSLATION
+,"VASV(6,#)","VASV(""S1"",#)"
+,VASV(7),"VASV(""S2"")"
+,"VASV(7,#)","VASV(""S2"",#)"
+,VASV(8),"VASV(""S3"")"
+,"VASV(8,#)","VASV(""S3"",#)"
+,VASV(9),VASV(“PH”)
+,"VASV(9,#)","VASV(“PH”,#)"
+,VASV(10),VASV(“CV”)
+,"VASV(10,#)","VASV(“CV”,#)"
+,VASV(11),VASV(“OIF”)
+,"VASV(11,#)","VASV(“OIF”,#)"
+,VASV(12),VASV(“OEF”)
+,"VASV(12,#)","VASV(“OEF”,#)"
+,VASV(13),VASV(“UNK”)
+,"VASV(13,#)","VASV(“UNK”,#)"
+,VASV(14),VASV(“SHD”)
+,"VASV(14,#)","VASV(“SHD”,#)"

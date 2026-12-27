@@ -1,0 +1,25 @@
+Name,Seq,DT,Len,Opt,Rep,Min,Max,Tbl,Predicate,Fixed Val,Ex Val,Reference
+Date/Time Of Message,7,TS,26,R,False,1,1,,,,,2.16.9.7
+HL7 Definition: Date/time that the COTS package created the message.,,,,,,,,,,,,
+Date/Time,1,NM,14,R,,1,1,,,,20050629163312,2.16.9.7
+degree of precision,2,ST,1,NS,,0,0,,,,,
+Security,8,ST,40,NS,False,0,0,,,,,2.16.9.8
+Message Type,9,CM_MSG,15,R,False,1,1,0076,,,,2.16.9.9
+HL7 Definition:,,,,,,,,,,,,
+Unsolicited document creation. The COTS package could have two methods for triggering this message.,,,,,,,,,,,,
+1. Internal processing triggers the event,,,,,,,,,,,,
+2. Event manually triggered by user; could be used to resubmit an HL7 message or to submit an HL7 message for an event that took place prior to installation of this software.,,,,,,,,,,,,
+"Examples: document completed and locked; document signed and locked; order submitted, order updated, order completed; weekly report completed; incident report completed;",,,,,,,,,,,,
+message type,1,ID,3,R,,1,1,0076,,,MDM,
+trigger event,2,ID,3,R,,1,1,0003,,,T02,
+message structure,3,ID,3,NS,,0,0,0354,,,,
+Message Control ID,10,ST,30,R,False,1,1,,,,20050621153255 MDMT02,2.16.9.10
+HL7 Definition:,,,,,,,,,,,,
+Contains a number or other identifier created by the COTS package to uniquely identify the message. It is echoed back to the COTS package in the Message Acknowledgement Segment (MSA),,,,,,,,,,,,
+Processing ID,11,PT,3,R,False,1,1,,,,,2.16.9.11
+Implementation Note:,,,,,,,,,,,,
+"This field must be set to ""P"" for production when the software runs",,,,,,,,,,,,
+against production VistA.,,,,,,,,,,,,
+HL7 Definition:,,,,,,,,,,,,
+This field is used to decide whether to process the message as defined in HL7,,,,,,,,,,,,
+Application. This allows different priorities to be given to different processing modes.,,,,,,,,,,,,

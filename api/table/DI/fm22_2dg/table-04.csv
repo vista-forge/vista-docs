@@ -1,0 +1,13 @@
+Entry Point,Description / Title
+**X ^DD(“DD”)**,Converts Internal to External Date Format
+**DT^DIO2**,Writes External Date from Internal
+**^%DT**,Validates Date/Time Input and Converts to Internal Format
+**DD^%DT**,Converts Internal to External Date Format
+**^%DTC**,Returns Number of Days between Two Dates
+**C^%DTC**,Adds/Subtracts Days and Returns VA FileMan Date and **\$H** Format
+**DW^%DTC**,Converts VA FileMan Date to **\$H** Format and Outputs Name of the Day
+**H^%DTC**,Converts VA FileMan Date to **\$H** Format
+**NOW^%DTC**,Returns Current Date/Time in VA FileMan and **\$H** Formats
+**S^%DTC**,"Converts Seconds to Hours, Minutes, and Seconds into Decimal Part of VA FileMan Date"
+**YMD^%DTC**,Converts **\$H** to VA FileMan Format
+**YX^%DTC**,Returns Printable and VA FileMan Formats from **\$H**

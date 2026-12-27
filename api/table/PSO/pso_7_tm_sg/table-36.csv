@@ -1,0 +1,18 @@
+Pharmacy Header (PHA) 5.0
+Data Element
+PHA – Pharmacy Header Segment
+PHA01 - National Provider Identifier (NPI)
+PHA02 - NCPDP Provider ID
+PHA03 - DEA Number
+PHA04 - Pharmacy or Dispensing Prescriber Name
+PHA05 - Address Information – 1
+PHA06 - Address Information - 2
+PHA07 - City Address
+PHA08 - State Address
+PHA09 - ZIP Code Address
+PHA10 - Phone Number
+PHA11 - Contact Name
+PHA12 - Chain Site ID
+PHA13 - Pharmacy's Permit Number/License Number
+PHA14 - Pharmacy/Dispenser Type
+PHA15 - Mail Order Pharmacy

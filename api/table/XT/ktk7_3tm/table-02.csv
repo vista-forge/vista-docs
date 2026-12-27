@@ -1,0 +1,100 @@
+col_1,col_2
+XUCMDSL,For use by ISCs wishing to file VMS performance data from their sites.
+XUCMFGI,Driver for installation of Filegrams and servers.
+XUCMFIL,File data collected from VMS Monitor.
+XUCMGRAF,"Used by graph options for scaling, generating footers."
+XUCMNIT,"Processes raw data, generating morning report and mail server message."
+XUCMNIT1,XUCMNIT continued.
+XUCMNIT2,XUCMNIT continued.
+XUCMNI2A,XUCMNIT continued.
+XUCMNIT3,XUCMNIT continued.
+XUCMNT3A,XUCMNIT continued.
+XUCMNIT4,XUCMNIT continued.
+XUCMNIT5,XUCMNIT continued.
+XUCMPA,Performance assurance; compute reference ranges.
+XUCMPA1,XUCMPA continued.
+XUCMPA2,Performance assessments
+XUCMPA2A,XUCMPA2 continued.
+XUCMPA2B,XUCMPA2 continued.
+XUCMPOST,"Post-init allows the site to review settings, configure the VAX/Alpha Performance Monitor (VPM)"
+XUCMPRE,Pre-init used to move old VPM data to global nodes that match current file numbers.
+XUCMTM,Assist with configuring TaskMan to run from DCL.
+XUCMTM1,XUCMTM continued.
+XUCMVPG,Disk Drive graphs.
+XUCMVPG1,Performance Metric graphs.
+XUCMVPI,Installs VPM directory and COM files.
+XUCMVPM,Driver for raw data collection.
+XUCMVPM1,XUCMVPM continued; files VMS Monitor data on VMS systems.
+XUCMVPS,More disk drive reports.
+XUCMVPU,Miscellaneous VPM functions and procedures.
+XUCPCLCT,This routine allows the user to schedule the starting and stopping times for data collection.
+XUCPFRMT,This routine is used to output the sorted data in Table or Graph format.
+XUCPRAW,"This routine is invoked to sort, print, or kill raw data."
+XUCS1E,Called by XUCSTME to update the Routine/Global Accesses multiple (8987.32).
+XUCS1R,"Contains the front end driver for the Routine/Global access report; sorted by Volume Group, within Volume Group by Date. It also contains the sort logic."
+XUCS1RA,Prints the data sorted by XUCS1R.
+XUCS1RB,"Contains the front end driver for the Routine/Global access report; sorted by Date, within Date by Volume Group. It also contains the sort logic."
+XUCS1RBA,Prints the date sorted by XUCS1RB.
+XUCS2E,Called by XUCSTME to update the Global References multiple (8987.33).
+XUCS2R,"Contains the front end driver for the Global References report; sorted by Volume Group, within Volume Group by Date. It also contains the sort logic."
+XUCS2RA,Prints the data sorted by XUCS2R.
+XUCS2RB,"Contains the front end driver for the Global References report; sorted by Date, within Date by Volume Group. It also contains the sort logic."
+XUCS2RBA,Prints the data sorted by XUCS2RB.
+XUCS4E,Called by XUCSTME to update the Raw Statistics multiple (8987.34).
+XUCS4R,"Contains the front end driver for the Raw Statistics report; sorted by Volume Group, within Volume Group by Date. It also contains the sort and print logic."
+XUCS4RB,"Contains the front end driver for the Raw Statistics report; sorted by Date, within Date by Volume Group. It also contains the sort and print logic."
+XUCS5E,Not used in the current version. For the future.
+XUCS5EA,Not used in the current version. For the future.
+XUCS6E,"Called by XUCSTME to update the System Configuration Parameters (field \#2, System Config Parms)."
+XUCS6R,Prints the System Configuration Parameters.
+XUCS8E,Called by XUCSTME to update the Response Time multiple (8987.36).
+XUCS8R,"Contains the front end driver for the Response Time report; sorted by Volume Group, within Volume Group by Date. It also contains the sort and print logic."
+XUCS8RB,"Contains the front end driver for the Response Time report; sorted by Date, within Date by Volume Group. It also contains the sort and print logic."
+XUCS8RG,"Contains the front end driver for the Response Time graph report; sorted by Volume Group, within Volume Group by Date. It also contains the sort logic."
+XUCS8RGA,Prints a graph of the data sorted by XUCS8RG.
+XUCSCDE,Called by XUCSTME to update the CPU/Disk Utilization multiple (8987.37).
+XUCSCDG,"Contains the front end driver for the CPU/Disk Utilization graph report; sorted by Volume Group, within Volume Group by Date. It also contains the sort logic."
+XUCSCDGA,Prints a graph of the data sorted by XUCSCDG.
+XUCSCDR,"Contains the front end driver for the CPU/Disk Utilization report; sorted by Volume Group, within Volume Group by Date. It also contains the sort and print logic."
+XUCSCDRB,"Contains the front end driver for the CPU/Disk Utilization report; sorted by Date, within Date by Volume Group. It also contains the sort and print logic."
+XUCSLOAD,FOR ISC USE. This is the server routine used to file incoming performance data from 486 sites if requested by the ISC.
+XUCSPRG,"Purges, based upon a site parameter, any data in file 8987.2. It has both a manual entry point and queueable entry point."
+XUCSRV,This routine loads performance data from 486 sites into a mail message and ships it to the Capacity Management Directorate.
+XUCSTM,Has two queueable entry points for the AM MSM-RTHIST and the PM MSM-RTHIST. It then in turn spawns MSM-RTHIST to nodes defined in File \#8987.1 via Task Manager.
+XUCSTME,"This routine is used to transfer data from each nodes where MSM-RTHIST was run to the %ZRTL(""XUCS"",... When all of the data has been transferred it then updates File 8987.2."
+XUCSUTL,Common sub-routine that is used throughout the XUCS\* package.
+XUCSUTL2,Common sub-routine that is used throughout the XUCS\* package.
+XUCSUTL3,Common sub-routine that is used throughout the XUCS\* package.
+XURTL,Prints system response time hourly averages from raw data.
+XURTL1,Prints system response time bar graph of hourly averages over a selected range of dates.
+XURTL2,Prints system response time hourly averages for several days.
+XURTL3,"Prints VAX DSM system response time bar graph of hourly averages over a selected range of dates, including CPU and DID usage."
+XURTLC,Copies raw Response Time (RT) data into a FileMan (FM) file. It uses a significant amount of space in the MGR account.
+XURTLK,Kills raw RT data; saves means in FM file.
+ZINDEX,The ZIND\* series of routines is the VA Cross-referencer. These routines are saved in the Manager's account as %IND\* routines.
+ZINDX1,%INDEX continued.
+ZINDX2,%INDEX continued.
+ZINDX3,%INDEX continued.
+ZINDX4,%INDEX continued.
+ZINDX5,%INDEX continued.
+ZINDX6,%INDEX continued.
+ZINDX8,%INDEX continued.
+ZINDX9,%INDEX continued.
+ZINDX10,%INDEX continued.
+ZINDX11,%INDEX continued.
+ZINDX51,%INDEX continued.
+ZINDX52,%INDEX continued.
+ZINDX53,%INDEX continued.
+ZINDXH,%INDEX continued.
+ZOSV2MSM,"This routine is saved in the MGR account of each node defined in File 8987.1 as %ZOSV2. It has two main parts: the first is the necessary logic to start MSM's RTHIST silently, the second part is the transfer logic used to get the RTHIST data from the ^RTHIST global for each node to the %ZRTL(""XUCS"",... nodes."
+ZTEDIT,This series of routines creates the generic VA routine editor as ^%Z.
+ZTEDIT1,%Z editor - edit single lines.
+ZTEDIT2,%Z editor continued.
+ZTEDIT3,%Z editor - transfer lines from one place to another.
+ZTEDIT4,%Z editor - help messages.
+ZTGS,Global search.
+ZTMGRSET,Set up the Manager account for the System.
+ZTP1,"This routine is called with D ^%ZTP1 to output the first and optionally second lines of routines from the current account to an output device in alphabetical, size, or date order."
+ZTPP,This routine is called with D ^%ZTPP to produce a compressed routine print to an output device.
+ZTRDEL,This routine may be called with D ^%ZTRDEL to specify a range of routines to delete from the current directory.
+ZTRTHV,This routine produces response time summary output. (VAX DSM).

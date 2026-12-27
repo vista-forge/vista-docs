@@ -1,0 +1,10 @@
+SEQ,LEN,DT,R/O,TBL#,Element Name,VistA Description
+1,250,CE,R,0286,Provider Role,RP for Referring Provider
+2,250,XPN,O,,Provider Name,"Provider Last Name^Provider First Name^Provider Middle Initial^^^^^^Provider DUZ Provider from File 123, field 10"
+3,250,XAD,O,,Provider Address,"Street Address 1^Street Address 2^City^State^Zip from File 200, fields .111, .112, .114, .115, .116"
+4,60,PL,NS,,Provider Location,Not used
+5,250,XTN,O,,Provider Communication Information,"^^^Email Address^^Office Phone Area Code^Office Phone Number from File 200, fields .151, .132"
+6,250,CE,NS,,Preferred Method of Contact,Not used
+7,100,PLN,NS,,Provider Identifiers,Not used
+8,26,TS,NS,,Effective Start Date of Provider Role,Not used
+9,26,TS,NS,,Effective End Date of Provider Role,Not used

@@ -1,0 +1,12 @@
+DLL Function,TRPCBroker C++ Class Method
+<u>MySsoToken Function</u>,char \* MySSOToken();
+<u>RPCBCall Function</u>,char \* RPCBCall( char \* s);
+<u>RPCBCreateContext Function</u>,bool RPCBCreateContext ( char \* s);
+<u>RPCBMultItemGet Function</u>,"void RPCBMultItemGet ( int i, char \* s, char \* t);"
+<u>RPCBMultPropGet Function</u>,"void RPCBMultPropGet (void \* ptr, int i , char \* s, char \* t);"
+<u>RPCBMultSet Function</u>,"void RPCBMultSet ( int i, char \* s, char \* t);"
+<u>RPCBMultSortedSet Function</u>,"void RPCBMultSortedSet (void \* ptr, int i, bool v);"
+<u>RPCBParamGet Function</u>,"void RPCBParamGet ( int i, int j, char \* s);"
+<u>RPCBParamSet Function</u>,"void RPCBParamSet ( int i, int j, char \* s);"
+<u>RPCBPropGet Function</u>,"void RPCBPropGet ( char \* s, char \* t);"
+<u>RPCBPropSet Function</u>,"void RPCBPropSet ( char \* s, char \* t);"

@@ -1,0 +1,26 @@
+Segment,Seq \#,Usage,Field Element Name and Values
+ORC,1,R,Order Control
+,2,R,Placer Order Number
+,3,R,Filler Order Number
+,4,RE,Placer Group Number
+,5,R,Order Status
+,6,X,Response Flag
+,7,R,Quantity/Timing
+,8,RE,Parent
+,9,R,Date/Time of Transaction
+,10,R,Entered By
+,11,X,Verified By
+,12,RE,Ordering Provider
+,13,RE,Enterer’s Location
+,14,RE,Call Back Phone Number
+,15,X,Order Effective Date/Time
+,16,X,Order Control Code Reason
+,17,RE,Entering Organization
+,18,X,Entering Device
+,19,X,Action By
+,20,X,Advanced Beneficiary Notice Code
+,21,X,Ordering Facility Name
+,22,X,Ordering Facility Address
+,23,X,Ordering Facility Phone Number
+,24,X,Ordering Provider Address
+,25,X,Order Status Modifier

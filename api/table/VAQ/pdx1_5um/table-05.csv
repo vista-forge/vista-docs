@@ -1,0 +1,21 @@
+Step,At this Prompt...,If User Answers with...,Then Step
+**1**,Identify PDX:,Patient name,**3**
+,,Transaction number,**3**
+,,**\<??\>**,**2**
+,,**\<Enter\>** or caret **\<^\>**,**6**
+,"Once you choose a display option at this prompt, applicable patients will be listed for selection.",,
+**2**,\(1\) - All PDX transaction patients,,
+,\(2\) - All PDX transaction patients (results),,
+,\(3\) - All PDX transaction patients (unsolicited),,
+,Select Display Option:,**1** to list ALL patients with PDX transactions,**1**
+,,**2** to list those patients for whom request results have been received,**1**
+,,**3** to list those patients for whom you have unsolicited PDX transactions,**1**
+,The PDX Display by Patient screen is displayed.,,
+**3**,Select Action: Quit//,**SE** to select an entry,**4**
+,,**\<Enter\>** to accept default,**1**
+,"The PDX Segments screen is displayed. If you enter DS, you will be prompted for the segment(s) you wish to display.",,
+**4**,Select Action: Quit//,**DS** to display a selected entry,**5**
+,,**DA** to display all entries,**5**
+,,**\<Enter\>** to accept default,**3**
+**5**,"You will be prompted for a device. If you choose to print to the screen, the PDX Data Display screen is displayed showing all selected data segments. The default at the “Select Action:” prompt will be “Next Screen” if there are additional screens to view, or “Quit” if you are at the last data screen. Entering Quit will return you to Step 3.",,
+**6**,Return to the menu,,

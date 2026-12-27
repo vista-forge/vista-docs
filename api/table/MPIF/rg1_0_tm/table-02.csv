@@ -1,0 +1,11 @@
+Application,Version # and Patches
+CIRN,Version 0.5 fully patched
+Health Level 7 (HL7) VistA,Version 1.6 fully patched NOTE: Place HL*1.6*39 in Production account only.
+Kernel,Version 8 fully patched
+Kernel Toolkit,Version 7.3 fully patched
+MailMan,Version 8.0 fully patched
+Master Patient Index/Patient Demographics (MPI/PD),RG Version 1.0 fully patched MPIF Version 1.0 fully patched
+Pharmacy,"If running Computerized Patient Record System (CPRS), fully patched version of Outpatient Pharmacy V. 7.0, and Inpatient V. 5.0."
+PIMS,Version 5.3 fully patched
+Registration,Version 5.3 fully patched
+VA FileMan,Version 22 fully patched

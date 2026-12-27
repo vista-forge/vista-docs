@@ -1,0 +1,13 @@
+Screen,Option / Button Text,Access Key,Shortcut Key #1,Shortcut Key #2
+,Edit,D,,
+,Print,I,,
+,,,,
+HL7 Monitor,,,Ctrl + H,
+,All other menus are the same as on the Flowsheet screen.,,,
+,HL7 Monitor menu,L,,
+,Refresh,R,,
+,Get Patient,G,,
+,Get Instrument,E,,
+,View HL7,V,,
+,Resubmit,S,,
+,Discard,D,,

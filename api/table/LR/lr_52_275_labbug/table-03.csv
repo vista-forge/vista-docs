@@ -1,0 +1,10 @@
+STEP,ACTION,EXPECTED RESULT,OUTCOME,COMMENTS
+4,Select US [Select units for patients],"Selection of units for a patient REGION 7 ISC,TX (DEMO) Accession Area: BLOOD BANK To use BAR CODE READER Pass reader wand over a GROUP-TYPE (ABO/Rh) label => Note: division is site specific.",,
+5,Enter <CR> at the prompt,Select only unassigned/uncrossmatched units ? YES//,,
+6,Enter <CR> at the prompt,Select Patient Name:,,
+7,"Enter “DOE,JOHN” at the prompt","Select Patient Name: DOE,JOHN ABO group: A Rh type: NEG AGE: XX DATE OF BIRTH: DATE PATIENT LOCATION: XX// Note: Additional patient information may be displayed. This is only a partial representation of the screen capture. Note: XX, and DATE represent patient information that is site specific.",,
+8,Select <CR> at the prompt,OK TO CONTINUE ? YES//,,
+9,Select <CR> at the prompt,Blood component for unit selection:,,
+10,Enter “04210” at the prompt,mm/dd/yyyy hh:mm Acc # BB mmdd 5 mm/dd/yyyy hh:mm Acc # BB mmdd 4 mm/dd/yyyy hh:mm Acc # BB mmdd 3 mm/dd/yyyy hh:mm Acc # BB mmdd 2 mm/dd/yyyy hh:mm Acc # BB mmdd 1 Select patient blood sample (1-5): Note: mm/dd/yyyy represents the date of specimen receipt. Hh:mm represents the time of specimen receipt. mmdd represents the date associated with the BB accession number. Note: the displayed data is site specific and will differ if additional specimens are available for the patient.,,
+11,Enter “^” at the prompt,Blood component for unit selection:,,
+12,Enter <CR> at the prompt,Select Patient Name:,,

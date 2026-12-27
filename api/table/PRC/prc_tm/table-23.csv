@@ -1,0 +1,98 @@
+Routine,Description
+PRCS,Control Point Act. Menu Variable Init/Kill
+PRCS0A,Utility For PRCS-Routine
+PRCS0B,Utility For PRCS-Routine
+PRCS58,1358 Utility Calls
+PRCS58CC,Utility Calls
+PRCS58OB,Obligation Processing
+PRCS826,826 Ceiling Rpt
+PRCSAPP,New 2237 Approval
+PRCSAPP1,Check 2237 Before Approval
+PRCSAPP2,Continuation Of PRCSAPP
+PRCSC1,ESIG Maintenance Routine
+PRCSC2,ESIG Maintenance Routine
+PRCSC3,ESIG Maintenance Routine
+PRCSC4,ESIG Maintenance Routine
+PRCSCK,CP Input Template Check Routine
+PRCSCK1,Continuation Of PRCSCK
+PRCSCPY,Copy Old Temp. Request To New
+PRCSD11,Control Point Activity 1358 Display
+PRCSD111,Control Point Activity 1358 Display Continued
+PRCSD12,"Control Point Act. 2237 Terminal Display. This existing routine was modified in PRC\*5.1\*167 to call function \$\$ECMS2237^PRCHJUTL() to determine if the 2237 is being processed in eCMS. If so then ""Sent to eCMS"" is displayed towards the top of the first screen displaying the 2237."
+PRCSD121,Control Point Activity 2237 Display Continued. This existing routine was modified in PRC\*5.1\*167 to display the eCMS item line identifier if the ECMS ITEMUID field (#100) is populated for that line item.
+PRCSD122,Control Point Act. 2237 Term. Display Continued
+PRCSD123,2237 Continued– Distribution List
+PRCSDIC,Intercept For DIC Lookup Into File 410
+PRCSEA,Control Point Activity Edits
+PRCSEA1,Requestor Enter 1358
+PRCSEB,CPA Edits Continued
+PRCSEB0,CPA Edits Continued
+PRCSEB1,Control Point Activity Edits Continued
+PRCSEB2,Control Point Activity Edits Continued
+PRCSEB3,Daily Record’s Adding Machine
+PRCSEC2,Continuation of PRCSEC
+PRCSECP,Copy a Transaction
+PRCSECP1,Copy a Transaction Continued
+PRCSED,Control Point Activity Edits Continued
+PRCSED1,Control Point Activity Edits Continued
+PRCSEM,"Delivery Receiving, Obligation Data"
+PRCSEM1,Re-index File 420.5
+PRCSEM2,Reset Appropriation Entries
+PRCSES,Sub-Modules Called By Fields In Control Point Act. File
+PRCSES1,Sub-Modules Called By Fields In CPA File Continued
+PRCSES2,X-Ref Set Statement For Item Qty
+PRCSES3,Header For PRCS Co ItemHist
+PRCSEZ,Computations For 2237s
+PRCSEZZ,New PRCSES – Update SCP Balances
+PRCSFMS,FMS Transactions For Cp Running Balance
+PRCSFMS1,FMS Transactions For Cp Quarterly Report
+PRCSOUT,Outstanding Approved Requests Report
+PRCSP1,CP Activity Prints
+PRCSP11,Control Point Activity 1358 Printout
+PRCSP111,Control Point Activity 1358 Printout Continued
+PRCSP12,"Control Point Activity 2237 Printout (Free Form). This existing routine was modified in PRC\*5.1\*167 to call function \$\$ECMS2237^PRCHJUTL() to determine if the 2237 is being processed in eCMS. If so then ""Sent to eCMS"" is written towards the top of the first page of the 2237 printout."
+PRCSP121,Control Point Activity 2237 Printout Continued. This existing routine was modified in PRC\*5.1\*167 to print the eCMS item line identifier if the ECMS ITEMUID field (#100) is populated for that line item.
+PRCSP122,Control Point Activity 2237 Printout Continued
+PRCSP123,Control Point Activity 2237 Printout Continued
+PRCSP124,2237 Continued– Distribution List
+PRCSP13,CPA Prints Continued-Transaction Status Report
+PRCSP131,CPA Prints Continued-Transaction Status Report
+PRCSP132,CPA Prints Continued-Transaction Status Report
+PRCSP133,2237 Continued – Distribution List
+PRCSP1A,Control Point Activity Print Options Continued
+PRCSP1A1,Control Point Activity Print Options Continued
+PRCSP1A2,PPM Status Of Transactions
+PRCSP1B,Control Point Activity
+PRCSP1C,Control Point Activity Print Options Continued
+PRCSP1C1,Control Point Activity Print Options Continued
+PRCSP1D,CPA Reports Continued & Recalculate Cp Balances In File 420
+PRCSP1E,Control Point Activity Prints Continued
+PRCSP1F,Print Completed PO List For SCP \$ Reconciliation
+PRCSP2,Control Point Activity 2237 Printout (Pre-Printed 8x10 ½)
+PRCSP21,Control Point Activity 2237 Printout (Pre-Printed 8x10 ½) Continued
+PRCSP21N,Control Point Activity 2237 Printout (Pre-Printed 8-1/2x11) Continued
+PRCSP2N,Control Point Activity 2237 Printout (Pre-Printed 8-1/2x11)
+PRCSPC,Purchase Card Update CP Files
+PRCSQR,Quarterly Report
+PRCSRCD,Allow Entry Of Date Received
+PRCSRDIS,Code For Cross Ref Creation
+PRCSREC,FMS 820 Reconciliation Intercept
+PRCSREC1,Send FMS 820 Report
+PRCSREC2,"Update 420 Balances For Issue Book, Conversion"
+PRCSREC3,820 Reconciliation For Entire Site
+PRCSREC4,Repost File 417.1 Entries
+PRCSRIE,Build And Maintain Repetitive Item List File
+PRCSRIE1,Delete/Replace Repetitive Item List
+PRCSRIG,Generate Requests From Repetitive Item List File
+PRCSRIG1,Generate Requests From Repetitive Item List File (Continued)
+PRCSRIG2,Generate Requests From Repetitive Item List File (Continued)
+PRCSRIP,Print/Display Items By Vendor From Repetitive Item List File
+PRCSSTAT,Collect FMS Quarterly Data For Reconciliation
+PRCSUT,Control Point Activity Utility Program
+PRCSUT1,Control Point Utility Routine
+PRCSUT2,Transaction Utility
+PRCSUT3,Transaction Utility Program
+PRCSUT31,Transaction Utility Program
+PRCSUT4,Utility To Stuff Distribution List In 442
+PRCSUT41,Utility To Create New Distribution Schedule
+PRCSUTCP,Control Point Selector

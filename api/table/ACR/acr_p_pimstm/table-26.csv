@@ -1,0 +1,18 @@
+**MINIMUM VERSION BASELINE**,col_2
+AMIE,None
+CPRS (OR V. 3.0\*280),V. 1.0
+Dental,V. 1.2
+Dietetics,V. 4.33
+Inpatient Meds,None
+IVM,V. 2.0
+Laboratory,V. 5.2
+Mental Health,V. 5.0
+Nursing,V. 2.2
+Occurrence Screening,V. 2.0
+Outpatient Pharmacy,V. 7.0
+Patient Funds,V. 3.0
+Radiology/Nuclear Medicine,V. 4.5
+Record Tracking,V. 2.0
+Social Work,V. 3.0
+Utilization Review,V. 1.06
+"**NOTE:** If you are not running one of the above packages, you do NOT need to install it.",

@@ -1,0 +1,15 @@
+.01,NAME,col_3,0;1,Write w/Fileman
+,,,,Nursing has permission to LAYGO
+,,,,entries to the Hospital
+,,,,Location file using ^DIC.
+,,,,These entries will have a
+,,,,Type=OTHER and Type
+,,,,Extension=NURSING.
+,,,,Nursing has permission to
+,,,,delete entries in this file
+,,,,using ^DIK. The only entries
+,,,,that can be deleted are those
+,,,,"with Type=OTHER, and Type"
+,,,,Extension=NURSING.
+2,TYPE,,0;3,Write w/Fileman
+2.1,TYPE,EXTENSION,0;22,Write w/Fileman

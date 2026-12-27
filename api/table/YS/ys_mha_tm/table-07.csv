@@ -1,0 +1,44 @@
+MSH Field Name,Seq,DT,Len,Opt,Rep,Fixed Value,Code Tbl,Example Value,Implementation Notes
+Field Separator,1,ST,1,R,False,True,,|,
+Encoding Characters,2,ST,4,R,False,True,,^~\&,
+Sending Application,3,HD,227,R,False,,0361,,
+Namespace ID,1,IS,20,R,,True,0300,YSCL CLOZ REGISTRY,This is always “YSCL CLOZ REGISTRY”
+Universal ID,2,ST,0,NS,,,,,
+Universal ID Type,3,ID,0,NS,,,,,
+Sending Facility,4,HD,227,R,False,,0362,,
+Namespace ID,1,IS,20,R,,,0300,501 or 501GF,"This is the site number of the sending site, e.g., 501 (parent facility) or 501GF (satellite facility)"
+Universal ID,2,ST,50,R,,,,HL7.SMA.FO-ALBANY.MED.VA.GOV:5001,URL and port number of the sending facility HL7 server
+Universal ID Type,3,ID,20,R,,,0301,DNS,
+Receiving Application,5,HD,227,R,False,,0361,,
+Namespace ID,1,IS,20,R,,True,0300,NCR CLOZ REGISTRY,This is always “NCR CLOZ REGISTRY”
+Universal ID,2,ST,0,NS,,,,,
+Universal ID Type,3,ID,0,NS,,,,,
+Receiving Facility,6,HD,227,R,False,,0362,,
+Namespace ID,1,IS,20,R,,True,0300,3000,Receiving facility identifier (TBD for HealthShare server - alphanumeric)
+Universal ID,2,ST,50,R,,,,devazrclzpv01.dev.dss.local:5001,URL and port number of the receiving facility HL7 server
+Universal ID Type,3,ID,20,R,,,0301,DNS,
+Date/Time of Message,7,TS,26,R,False,,,,
+Time,1,DTM,24,R,,,,20170328134602-0500,Date/time the message was created in format YYYYMMDD[HHMM[SS]][+-ZZZZ]00
+Degree of Precision,2,ID,0,NS,,,,,
+Security,8,ST,40,NS,,,,,
+Message Type,9,MSG,15,R,False,,,,
+Message Code,1,ID,3,R,,True,0076,ADT,This is always “ADT”
+Trigger Event,2,ID,3,R,,True,0003,A28,This is always “A28”
+Message Structure,3,ID,7,R,,True,0354,ADT_A05,This is always “ADT_A05”
+Message Control ID,10,ST,20,R,False,,,12345,Assigned by the HL7 package on VistA by the
+Processing ID,11,PT,3,R,False,,,,
+Processing ID,1,ID,1,R,,,0103,P,“P” -Production “T” - Test
+Processing Mode,2,ID,0,NS,,,,,
+Version ID,12,VID,973,R,False,,,,
+Version ID,1,ID,5,R,,True,0104,2.5.1,This is always “2.5.1”
+Internationalization Code,2,CE,0,NS,,,,,
+International Version ID,3,CE,0,NS,,,,,
+Sequence Number,13,NM,15,NS,,,,,
+Continuation Pointer,14,ST,180,NS,,,,,
+Accept Acknowledgment Type,15,ID,2,R,False,True,0155,AL,This is always “AL”
+Application Acknowledgment Type,16,ID,2,R,False,True,0155,AL,This is always “AL”
+Country Code,17,ID,3,NS,,,,,
+Character Set,18,ID,16,NS,,,,,
+Principal Language of Message,19,CE,483,NS,,,,,
+Alternate Character Set Handling Scheme,20,ID,20,NS,,,,,
+Message Profile Identifier,21,EI,427,NS,,,,,

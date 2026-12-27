@@ -1,0 +1,10 @@
+Routine,Line Tag,Description
+**KMPSTMRT**,,**Collect storage metrics for the VistA Storage Monitor.**
+,RUN,"Entry point. Calls the STORAGE, ZERONODE, *and* GLOBALS line tags."
+,STORAGE,Collects storage metrics and sends to the national database via an HTTP request.
+,ZERONODE,Collects **zero** node metrics and sends to the national database via an HTTP request.
+,GLOBALS,Collects global size metrics and sends to the national database via an HTTP request.
+,CALC,Converts storage metrics to MB or GB.
+,GETDB,Configuration specific information based on operating system.
+,SETRETRY,"Attempts to save data for retry the next morning. Captures errors, such as **String Too Long**, and sends alerts."
+,RETRY,Transmit data that was *not* successfully sent on previous attempts.

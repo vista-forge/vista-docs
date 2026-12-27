@@ -1,0 +1,11 @@
+Option Name,Menu Text,Description,Assign to:
+TIU MAIN MENU TRANSCRIP-TION,Text Integration Utilities (Transcriptionist),Main Text Integration Utilities menu for transcriptionists.,Transcrip-tionists
+TIU MAIN MENU MRT,Text Integration Utilities (MRT),Main Text Integration Utilities menu for Medical Records Technicians.,Medical Records Technicians
+TIU MAIN MENU MGR,Text Integration Utilities (MIS Manager),Main Text Integration Utilities menu for MIS Managers.,MIS Managers.
+TIU MAIN MENU CLINICIAN,Progress Notes(s)/ Discharge Summary [TIU],Main Text Integration Utilities menu for Clinicians.,Clinicians
+TIU MAIN MENU REMOTE USER,Text Integration Utilities (Remote User),"This option allows remote users (e.g., VBA RO personnel) to access only those documents that have been completed, to facilitate processing of claims on a need-to-know basis.","VBA RO personnel, etc."
+TIU PRINT PN USER MENU,Progress Notes Print Options,Menu for printing Progress Notes.,"ADPACs, managers"
+TIU MAS PRINT PN MENU,MAS Options to Print Progress Notes,"Menu of options for printing Progress Notes for specific locations, individually or by batch",MAS ADPACs & supervisors
+TIUF DOCUMENT DEFINITION,Document Definitions,Document Definition (Clinician) Document Definition (Manager),"Clinicians Clinical Coordinator, IRM staff"
+TIU IRM MAINTENANCE MENU,IRM Maintenance Menu,"This option allows IRM staff to set/modify the various parameters controlling the behavior of TIU, as well as the definition of TIU documents.","IRM, maybe Clinical Coordinators (or some of the options on the menu)"
+GMRP TIU,TIU Conversion Clean-up Menu,A menu of options for getting the Progress Notes package ready for conversion to TIU,"ADPACs, IRM, or Clinical Coordinators. Limit to few."

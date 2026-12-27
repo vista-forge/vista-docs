@@ -1,0 +1,11 @@
+To,Press
+Repaint the Screen,<PF1>P
+Print the Document,"<PF1><PF1>P This feature allows you to print the document currently being displayed in the Browser. You can choose to print a header on each page, which includes: Document title Current date and time Page number You can also choose whether to print the document in word wrap mode and whether to have word-processing windows (|) interpreted. NOTE: This feature was released with Patch DI*22.0*169."
+Change the Document Title in the Browser Header Line,"<PF1><PF1><Arrow Down> or <PF1><PF1><Arrow Up> This feature lets you change the text in the Browser’s header to some line in your report. Each time you press <PF1><PF1><Arrow Down> you set the Browser header line to the text of the next line down in your document (and vice-versa for <PF1><PF1><Arrow Up>). Typically, you might want to set the Browser’s header line to the text in your report’s header that contains field names for your report’s data. You might need to press <PF1><PF1><Arrow Down> four or five times to get to your report’s field header line. Then, as you scroll through your report, the Browser header line contains the field names that match and help identify the data through which you are scrolling."
+Switch to another Document,"<PF1>S Adds another document to the active list of documents and switches to it. Choose another VA FileMan file, field, and entry for the document to switch to."
+Return to Previous Document (after having switched at least once),"Press R Pressed repeatedly, R returns you all the way back to your first document."
+Split Screen (while in Full Screen Mode),<PF2>S Screen splits into two separate scroll regions.
+Move Cursor to Lower Screen (in Split Screen Mode),<PF2> <Arrow Down>
+Move Cursor to Upper Screen (in Split Screen Mode),<PF2><Arrow Up>
+Resize screens (in Split Screen Mode),<PF2><PF2><Arrow Up> and <PF2><PF2><Arrow Down>
+Return to Full Screen from Split Screen Mode,<PF2>F

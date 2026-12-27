@@ -1,0 +1,19 @@
+Action,Activity Code,Description
+RS - Review Status,,Displays and allows editing the current Encounter or Bill's status: Open / In-progress / Closed.
+AA - ACC Activity,,Gives user a view only screen that displays the Encounter or Bill's previous activities from all groups.
+VS - View SC/SA Status,,"Gives user a view only screen that displays the Patient's Service Connection and Special Authority status. The VS action will display a screen showing the MST, SHAD, HN CA, Rated Disabilities, and Combat Veteran information."
+EE - ACC Expand Encounter,,"Allows the user to select a single encounter or claim from the worklist, view details and take any action available on the original ACC Claims worklist landing page for the user role. Users can see all encounters or ACC Bill information."
+VE - View ACC Encounter,,"Gives user a view only screen that displays the encounter imported data. If multiple CPT and ICD10 codes and descriptions are on the encounter, they are displayed. The VE screen includes all the Action and Activity codes that are available on the RUR worklist to allow the user to take actions on encounters/bills directly from this screen."
+TE - Transfer Encounter,,"Allows the user to reassign the Encounter or Bill to another group (Bill, IV, RUR) for additional work so that the encounter can be completed."
+TE - Transfer Encounter,28 - RUR REVIEWED - NEED ADDITIONAL INFORMATION,Reassign to FRT.
+RU - RUR Action,,"Allows the user to reassign the Encounter to another group (Bill, IV, FR) for additional work so that the Encounter can be completed."
+RU - RUR Action,22 - RUR REVIEWED - SC/SA,N/A PROCESS COMPLETE. Encounter is marked not-billable.
+RU - RUR Action,23 - RUR Reviewed – Non-SC/SA,Automatically sends the claim for auto generation. Encounter is marked billable.
+RU - RUR Action,25 - RUR Reviewed – (OHI) NRL SC/SA,N/A PROCESS COMPLETE. Encounter is marked not-billable (not related to Legal case).
+RU - RUR Action,26 - RUR Reviewed – (OHI) NRL Non-SC/CA,Automatically sends the claim for auto generation. Encounter is marked billable (not related to Legal case.
+RU - RUR Action,27 - RUR Reviewed – Related to Legal,Automatically sends the claim for auto generation. Encounter is marked not-billable (related to Legal case).
+RU - RUR Action,40 – RUR Reviewed – Mixed SC,Automatically transfers to BILL. Encounter is marked billable and requires a comment by RUR to state which codes are NOT billable.
+RU - RUR Action,506 – RUR Inpt Review – Non-SC/SA,DO NOT USE
+RU - RUR Action,508 - RUR Reviewed – (OHI) Billable,DO NOT USE
+PI,Patient Insurance,Navigates the user to the Menu Option Patient Insurance Info View/Edit Menu
+RR,RUR Review,Gives user a view only screen that displays the patient’s SC / SA / CV / AO status and diagnosis code(s) on the encounter. The RR screen displays all the Actions that are available on the RUR worklist to allow the user to take actions on encounters/bills directly from this screen.

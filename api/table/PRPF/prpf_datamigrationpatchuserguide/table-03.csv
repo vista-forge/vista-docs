@@ -1,0 +1,11 @@
+ID,File,Field,PFOP / M Diagnostic Business Rule,VPFS Business Rule (Minimum Requirements to Migrate),Comment
+5,470,"SSN, #50",SSN cannot be a duplicate.,SSN cannot be a duplicate at any station.,"Computed from File 2, #.09"
+6,470,"SSN, #50",SSN contains pseudo SSN value.,Not an error; pseudo-SSN values are allowed.,"Computed from File 2, #.09"
+7,470,"DOB, #51",DOB cannot be blank.,DOB cannot be blank.,"Computed from File 2, #.03"
+8,470,"DOB, #51",DOB must be a valid VistA date.,"DOB must be 7 digits, in VistA date format. Imprecise dates will be defaulted to the first of the month or year during migration.","Imprecise dates having a ‘00’ for the month and/or day will be defaulted to ‘01’. Computed from File 2, #.03"
+9,470,"WARD, #52",Ward must be 2-30 characters.,Ward must be 2-30 characters.,"Computed from File 2, #.1"
+10,470,"CLAIM NUMBER, #53",Claim Number must be ‘SS’ or 7-9 digits.,Claim Number must be 'SS' or 7-9 digits.,"Computed from File 2, #.313"
+11,470,"ZIP CODE, #59",ZIP Code must be 5 digits.,Not migrated.,"Computed from File 2, #.116"
+12,470,"REGIONAL OFFICE, #8",NA,Not migrated.,
+13,2,"INTEGRATION CONTROL NUMBER (ICN), #991.01",ICN cannot be a duplicate.,ICN cannot be duplicate at any station.,
+14,2,"ICN, #991.01",ICN must be at least 1 character.,"ICN must be 1-10 digits, optionally followed by a ‘V’ and a 6 digit checksum. An additional 6 digit prefix and 6 digit suffix are allowed for future use.","Allows current ICN format (10V6), with or without the checksum, and future ICN format (16V12). Note: This will not effect migration and does not need to be corrected."

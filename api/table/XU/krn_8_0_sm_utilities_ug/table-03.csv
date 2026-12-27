@@ -1,0 +1,11 @@
+Field,Description
+"<span id=""NAME_Field"" class=""anchor""></span>**NAME**",Edit the Service or Section name.<sup>\*</sup>
+**ABBREVIATION**,Enter an accepted abbreviation for the Service or Section.
+**MAIL SYMBOL**,Enter an accepted mail routing symbol for the Service or Section.
+**TYPE OF SERVICE**,Enter the type of Service or Section. Services or sub-services can be marked as **Administrative** or for **Patient Care**.
+**CHIEF (or SUPERVISOR)**,Enter the name of the chief of this Service or Section.
+**PARENT SERVICE**,Enter the name of the Service or Section that is “parent” to this Section.
+**NATIONAL SERVICE**,Enter the NATIONAL SERVICE (#730) file used to link the locally built SERVICE/SECTION (#49) file to the standardized list of nationally recognized services.
+"<span id=""CLOSE_SERVICE_SECTION_Field"" class=""anchor""></span>**CLOSE SERVICE SECTION**",Enter the **DATE/TIME** when this Service or Section is closed for hospital use.**<sup>\*\*</sup>**
+"<span id=""RE_OPEN_SERVICE_SECTION_Field"" class=""anchor""></span>**RE-OPEN SERVICE SECTION**",Enter the **DATE/TIME** when this closed Service or Section was reopened for hospital use.**<sup>\*\*</sup>**
+"<span id=""DESCRIPTION_Field"" class=""anchor""></span>**DESCRIPTION**","Enter the changes that you are making to this Service or Section (e.g., Date, your name, and your changes)."

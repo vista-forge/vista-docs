@@ -1,0 +1,10 @@
+Option Text,Section Described
+Change my Division [XUSER DIV CHG],Signon/Security: User Interface
+Display User Characteristics [XUUSERDISP],Signon/Security: User Interface
+Edit User Characteristics [XUSEREDITSELF],Signon/Security: User Interface
+Electronic Signature code Edit [XUSESIG],Electronic Signatures
+Menu Templates [XU-SPL-MENU],“Menu Manager: User Interface” section in the Kernel 8.0 Systems Management: Menu Manager User Guide
+Spooler Menu [XU-SPL-MENU] (locked with XUMGR security key),“Spooling” section in the Kernel 8.0 Systems Management: Device Handler User Guide
+Switch UCI [XU SWITCH UCI],Signon/Security: User Interface
+TaskMan User [XUTM USER],“TaskMan: User Interface” section in the Kernel 8.0 Systems Management: TaskMan User Guide
+User Help [XUUSERHELP],(accesses online help)

@@ -1,0 +1,19 @@
+**Tab**,**Task Category**,**Activity**,**Tab**_1,**Task Category**_1,**Report**
+My Tasks,Referrals,New,Reporting,Initial Screening Reports,National Summary
+,,In Process,,,VISN Summary
+,,Completed,,,Station Summary
+,,,,,Positive Screen Detail
+,Polytrauma,View/Edit,,,Missed Screen Detail
+,,,,,Veteran Search/Questions
+,,Add New,,,
+,,,,Comprehensive Evaluation Reports,VHA Summary
+Patients,TBI Patients,Lookup Patient,,,VISN Summary
+,,,,,VISN Comparison
+,Polytrauma Patients,Lookup Patient,,,VISN Facility Comparison
+,,,,,Facility Detail
+Administration,Users,Search,,Appointment Tracking Reports,Status Counts
+,,Edit,,,TBI Diagnosis Counts
+,,Edit Roles,,,TBI Evaluation Team Counts
+,,Remove,,,Time to Complete \>=30 Counts
+,,,,,Average Time to Complete Eval.
+,Role Matrix,Search,,,Attempts Counts

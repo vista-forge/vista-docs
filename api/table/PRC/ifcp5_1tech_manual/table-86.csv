@@ -1,0 +1,60 @@
+NAME,col_2,col_3,Menu Text,col_5,col_6,col_7,col_8,col_9,Type
+,,Entry Action / Exit Action / Lock / Routine,,,,,,,
+DESCR:,,Description,,,,,,,
+PRCSCPB,,,,Running Balances,,,,,R
+ROUTINE:,CPB^PRCSP1A,,,,,,,,
+DESCR:,"Produces the Running Balances report, which reflects the running balance with detail for a quarter of the Fiscal year. The report also displays summary totals for all four quarters and lists the transactions received from FMS. The user provides the Control Point and may select the device where the results will be printed.",,,,,,,,
+PRCSCPO REQUEST LIST,,,,Requests Ready for Approval List,,,,,R
+ROUTINE:,PRT^PRCSUT1,,,,,,,,
+DESCR:,"Produces the Requests Ready for Approval List, which shows the requests that are ready for the Control Point Official's signature.",,,,,,,,
+PRCSCPOQR,,,,Quarterly Report,,,,,R
+ROUTINE:,START^PRCSQR,,,,,,,,
+DESCR:,"Produces the Quarterly Report, which shows all transactions for a quarter's activity for a Control Point. Data presented includes transaction number and type, vendor, committed, obligated and actual costs and balances. Totals are presented at the bottom of the report.",,,,,,,,
+PRCSCPT,,,,Status of All Obligation Transactions,,,,,R
+ROUTINE:,CPT^PRCSP1A1,,,,,,,,
+DESCR:,"Produces the Status of All Obligation Transactions report, which shows the status of the obligated transactions for a Control Point. Status is shown for a single quarter in a Fiscal year.",,,,,,,,
+PRCSCPU,,,,Enter/Edit Control Point Users,,,,,R
+ROUTINE:,CPU^PRCSEB1,,,,,,LOCK:,PRCSCPO,
+DESCR:,"Used by the Control Point official to add or delete persons who will be allowed to Request, Initiate and/or Approve orders for that Control Point.",,,,,,,,
+PRCSCPY,,,,Copy a Transaction (Section),,,,,R
+ROUTINE:,PRCSCPY,,,,,,,,
+DESCR:,"Used to copy a temporary request into a new temporary request, which may then be edited.",,,,,,,,
+PRCSCSCP,,,,Reconciliation of PO/Sub-CP Dollar Amounts,,,,,R
+ROUTINE:,PRCSP1F,,,,,,,,
+DESCR:,"Produces the Reconciliation of PO/Sub-CP Dollar Amounts report, which lists transactions that have the status OBLIGATED – 1358; ORDERED AND OBLIGATED; or ORDERED AND OBLIGATED (AMENDED). Detailed on the report is the initial Sub-Control Point dollar distribution with the committed, obligated and adjusted dollar amounts for adjusting the final dollar distribution for your Sub-Control Points.",,,,,,,,
+PRCSCT,,,,Cancel Transaction with Permanent Number,,,,,R
+ROUTINE:,CT^PRCSEA,,,,,,,,
+DESCR:,Allows the user to cancel a transaction within his Control Point.,,,,,,,,
+PRCSCTR,,,,Ceiling Report,,,,,R
+ROUTINE:,CTR^PRCSP1A,,,,,,,,
+DESCR:,Produces the Ceiling Report. The report shows all the ceiling transactions for a Control Point for a quarter of the Fiscal Year.,,,,,,,,
+PRCSD,,,,Display Control Point Activity Menu,,,,,M
+ENTRY:,D INIT2^PRCS,,,,EXIT:,N/A,,,
+DESCR:,This menu provides Control Point Activity displays which contains requests/transactions information.,,,,,,,,
+PRCSDT,,,,Delete a Request (Section),,,,,R
+ROUTINE:,DT^PRCSEA,,,,,,,,
+DESCR:,Allows user to delete a Transaction from his Control Point. Transactions which have already been transferred to A&MM/Fiscal cannot be deleted.,,,,,,,,
+PRCSECP,,,,Copy a Transaction,,,,,R
+ROUTINE:,PRCSECP,,,,,,,,
+DESCR:,Allows a Control Point to copy a pre-existing transaction. The information which is required for a new request has been deleted and the user is prompted to edit and complete this new request.,,,,,,,,
+PRCSEDRS,,,,Edit a Request (Section),,,,,R
+ROUTINE:,EDRS^PRCSEA,,,,,,,,
+DESCR:,Used by a Requestor to edit an order prior to review by the Initiator.,,,,,,,,
+PRCSEDTD,,,,Edit a 2237 (Service),,,,,R
+ROUTINE:,EDTD^PRCSEB0,,,,,,,,
+DESCR:,Used to edit a request submitted to an Initiator or Approver prior to final approval and transfer to A&MM.,,,,,,,,
+PRCSENA,,,,Enter FCP Adjustment Data,,,,,R
+ROUTINE:,ENA^PRCSEB1,,,,,,LOCK:,PRCSCPO,
+DESCR:,"Used to enter an Adjustment Transaction. The user specifies the Fiscal Year, Quarter and Control Point. Data is then entered for the date and dollar amount for a Purchase Order/Obligation number.",,,,,,,,
+PRCSENA FISCAL,,,,Enter FCP Adjustment Data (FISCAL),,,,,R
+ROUTINE:,ENFIS^PRCSEB1,,,,,,,,
+DESCR:,Used by Fiscal to enter FCP adjustment data. User can post to committed and/or obligated columns.,,,,,,,,
+PRCSENMDR,,,,Record Receipt of Multiple Delivery Schedule Items,,,,,R
+ROUTINE:,PRCSEM,,,,,,,,
+DESCR:,"Allows user to record Multiple Delivery Schedule Items distribution of a repetitive, non-repetitive or repetitive/non- repetitive transaction.",,,,,,,,
+PRCSENRB,,,,New 2237 (Service) Request,,,,,R
+ROUTINE:,ENRB^PRCSEB,,,,,,,,
+DESCR:,"Allows user to screen requests for approval by the Control Point official. User may review requests entered by Requestors, edit those requests, or enter new requests.",,,,,,,,
+PRCSENRS,,,,Enter a Request (Section),,,,,R
+ROUTINE:,ENRS^PRCSEA,,,,,,,,
+DESCR:,"Allows user with Requestor privileges to enter the information necessary for a 2237, 1358 and other requests. The request is then available for review by the designated clerk. If the clerk decides to change it to a 2237 it may then be passed to the Control Point official for final approval.",,,,,,,,

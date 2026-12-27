@@ -1,0 +1,30 @@
+col_1,col_2,col_3
+Error Number,Field Number,Edit Description
+***000 Series***,,
+*Miscellaneous*,,
+,,
+0000,,
+001M,Segment Name,EVN Segment missing
+002M,Segment Name,PID Segment missing
+003M,Segment Name,ZPC Segment missing
+005M,Segment Name,Invalid Segment name
+,,
+***100 Series***,,
+EVN Segment,,
+104M,Event Date,Required. Must be a valid date. Must be less than or equal to processing date.
+106M,Event Time,If present time must be numeric. Must be a valid time.
+110M,MSH Message Control ID,Required
+113M,Event Type Segment,Required. Must be 'A08'.
+**200 Series**,,
+PID Segment,,
+200M,Patient Name,Required. Must be alphanumeric. Must not be all numeric. Must not be all blanks.
+210M,Patient ID (Internal),Required. Must be numeric.
+220M,Date of Birth,Required
+221M,Date of Birth,Required. Century/Year must be numeric and less than the processing Century/Year.
+223M,Date of Birth,Required. Must be a valid date.
+224M,Date of Birth,Required. Must be less than the processing date.
+230M,Sex,Must be blank or match table. (Refer to table T0001).
+240M,Race,Must be a valid code. (Refer to table VA07) or null.
+250M,Marital Status,Must be a valid code. (Refer to table T0002).
+260M,State,Must be a valid state code. (Refer to table AA015).
+261M,County,Must be blank or when combined with numeric state code must be a valid code. (Refer to table AA015).

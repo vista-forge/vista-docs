@@ -1,0 +1,12 @@
+col_1,col_2,col_3
+**File IEN**,**Status**,**Description**
+**8**,**Amended**,The document has been completed and a privacy act issue has required its amendment.
+**7**,**Completed**,The document has acquired all necessary signatures and is legally authenticated.
+**14**,**Deleted**,The document has been deleted but the audit trail is retained.
+**15**,**Retracted**,"Used instead of Deleted after the document has been signed. If an error is discovered after signature, then the document is made invisible for most users, but retained as part of the audit trail."
+**6**,**Uncosigned**,"The document is complete, with the exception of cosignature by the attending physician."
+**1**,**Undicatated**,The document is required and a record has been created in anticipation of dictation and transcription.
+**3**,**Unreleased**,"The document is in the process of being entered into the system, but hasn’t been released by the originator (i.e., the person who entered the text online)."
+**5**,**Unsigned**,"The document is online in a draft state, but the author's signature hasn’t yet been obtained."
+**2**,**Untranscribed**,This status is used for business rules permitting entry of not-yet-existing documents into the file.
+**4**,**Unverified**,"The document has been released or uploaded, but an intervening verification step must be completed before the document is available for signature."

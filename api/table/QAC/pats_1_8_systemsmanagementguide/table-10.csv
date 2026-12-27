@@ -1,0 +1,67 @@
+**File Name**,**Description/Source Project**
+Aspectjrt-1.2.1.jar,Aspectj
+Boconfig.jar,BOEXI
+cactus-1.7.jar,Apache Jakarta Cactus
+cactus-ant-1.7.jar,Apache Jakarta Cactus
+cdzlet.jar,BOEXI
+cecore.jar,BOEXI
+celib.jar,BOEXI
+ceplugins.jar,BOEXI
+cereports.jar,BOEXI
+cesession.jar,BOEXI
+ceutils.jar,BOEXI
+cexsd.jar,BOEXI
+classes12dms.jar,Oracle
+commons-beanutils.jar,Apache Jakarta Commons
+**File Name**,**Description/Source Project**
+commons-collections-3.0.jar,Apache Jakarta Commons
+commons-collections.jar,Apache Jakarta Commons
+commons-digester.jar,Apache Jakarta Commons
+commons-discovery.jar,Apache Jakarta Commons
+commons-httpclient-2.0.1.jar,Apache Jakarta Commons
+commons-httpclient-2.0.2.jar,Apache Jakarta Commons
+commons-logging-1.0.4.jar,Apache Jakarta Commons
+commons-logging.jar,Apache Jakarta Commons
+commons-resources.jar,Apache Jakarta Commons
+commons-validator.jar,Apache Jakarta Commons
+CorbaIDL.jar,BOEXI
+ebus405.jar,BOEXI
+Httpunit-1.6.jar,BOEXI
+j2ee-1.3.jar,Sun
+jasper-compiler-4.1.30.jar,Apache Jakarta
+jasper-runtime-4.1.30.jar,Apache Jakarta
+jrcerom.jar,BOEXI
+junit-3.8.1.jar,Junit
+kaajee_1.0.1.003.jar,KAAJEE
+keycodeDecoder.jar,BOEXI
+log4j-1.2.8.jar,Apache Logging
+MetafileRenderer.jar,BOEXI
+nekohtml-0.9.1.jar,Apache
+nls_charset12.jar,Oracle
+org.mortbay.jetty-4.2.17.jar,Mortbay
+rasapp.jar,BOEXI
+rascore.jar,BOEXI
+ReportPrinter.jar,BOEXI
+ReportTemplate.jar,BOEXI
+rpoifs.jar,BOEXI
+Serialization.jar,BOEXI
+servletapi-2.3.jar,Sun
+u211java.jar,BOEXI
+vljConnector-1.5.1.002.jar,VLJ
+vljFoundationsLib-1.5.1.002.jar,VLJ
+**File Name**,**Description/Source Project**
+webi.jar,BOEXI
+webreporting-advanced.jar,BOEXI
+webreporting-core.jar,BOEXI
+webreporting-jsf.jar,BOEXI
+webreporting.jar,BOEXI
+WebReportWizard.jar,BOEXI
+wilog.jar,BOEXI
+xdoclet-1.2.jar,Xdoclet
+xdoclet-bea-module-1.2.jar,Xdoclet
+xdoclet-ejb-module-1.2.jar,Xdoclet
+xdoclet-Java-module-1.2.jar,Xdoclet
+xdoclet-web-module-1.2.jar,Xdoclet
+xdoclet-xdoclet-module-1.2.jar,Xdoclet
+xercesImpl-2.7.1.jar,Apache
+xml-apis-2.7.1.jar,Apache

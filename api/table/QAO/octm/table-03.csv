@@ -1,0 +1,36 @@
+col_1,col_2,col_3
+**FILE \#**,**FILE NAME**,**USAGE**
+,,
+2,Patient,"Used to extract patient data, such as name, SSN, admission date."
+,,
+4.2,Domain,Used by the Early Warning System options.
+,,
+40.7,Clinic Stop,Used by the auto enroll routines.
+,,
+41.1,Scheduled Admission,Used by the auto enroll routines.
+,,
+42,Ward Location,Used in the auto enroll routines and various reports.
+,,
+44,Hospital Location,Used to extract attribution location for inclusion in File 741.
+,,
+45.7,Facility Treating Specialty,Used to extract Treating Specialties to populate File 741.
+,,
+49,Service/Section,Used to extract Service for inclusion in File 741.
+,,
+130,Surgery,Used by the auto enroll routines.
+,,
+200,New Person,Used to extract user for inclusion in File 741.
+,,
+405,Patient Movement,"Used by the auto enroll routines, the reviewer worksheets, and the 101 to 101.1 conversion."
+,,
+405.2,MAS Movement Type,Used by the auto enroll routines.
+,,
+409.5,Scheduling Visits,Used by the auto enroll routines.
+,,
+740,Quality Assurance Site Parameters,Used to store site parameters.
+,,
+740.1,Ad Hoc Macro,Used by the Ad Hoc Reports option.
+,,
+740.5,QA Audit,"Used to store name of user, date of action and type of action for each and every entry made by users via VA FileMan."
+,,
+743,QA Monitor,Used to perform the Occurrence Screen auto enroll.

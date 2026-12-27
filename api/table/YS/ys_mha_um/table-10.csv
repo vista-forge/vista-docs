@@ -1,0 +1,22 @@
+TERMS,DESCRIPTIONS
+API,Application Programmer Interface
+ASI,Addiction Severity Index
+CLIENT,A computer that accesses shared network resources provided by another computer (called a server).
+CLOSE,"Closes the window. If there are any changes that have not been saved, you will get a confirmation message asking you if you want to continue without saving; save before exiting; or cancel the close action and return to the window."
+CPRS,Computer Patient Record System
+DBIA,Database Integration Agreement
+desktop,"The background on your monitor, on which windows, icon, and dialog boxes appear."
+EDIT BOX,This is a box where the user can type in free text using the keyboard.
+Element Name,Globally unique descriptive name for the field.
+Enhancement,An ‘enhancement’ to an already existing Class I software package is the introduction of new or improved functionality.
+FTP,File Transfer Protocol
+Group,"In User Manager, an account containing other accounts that are called members. The permissions and rights granted to a group are also provided to its members, which makes groups a convenient way to grant common capabilities to collections of user accounts. For Windows NT, groups are managed with User Manager. For Windows NT Server, groups are managed with User Manager of Domains."
+GUI,Graphical User Interface.
+HL7,Health Level 7
+IRM,Information Resources Management
+Length (LEN),The maximum number of characters that one occurrence of the data field may occupy.
+LIST BOX,"Box that shows a list of items. If more items exist than can be seen in the box, a scroll bar appears on the side of the box. Selecting an entry from a list box requires either double clicking the entry or single clicking the entry and pressing the spacebar."
+MHP,Mental Health Package
+OK COMMAND BUTTON,Adds the new entry after the data has been entered.
+OPTION BUTTON,"A small round button that appears in a dialog box. Within a group of related option buttons, you can select only one button at time."
+PACKAGE,"An icon that represents an embedded or linked object. When you choose the package, the application that was used to create the object either plays the object (such as sound file) or opens and displays the object."

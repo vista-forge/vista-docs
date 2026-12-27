@@ -1,0 +1,11 @@
+**Routine**,**Release**,**Brief Description**
+MMRSCDI,MMRS\*1.0\*4,This routine was created for the CDI report to capture positive C. diff. cases as well as to track the patients’ movement.
+MMRSCDI1,MMRS\*1.0\*4,This routine is a continuation of MMRSCDI.
+MMRSCRE,MMRS\*1.0\*4,This routine was created for the CRE report for admitted patients to capture the number of cases.
+MMRSCRE2,MMRS\*1.0\*4,This routine is a continuation of MMRSCRE.
+MMRSCRE3,MMRS\*1.0\*4,This routine is a continuation of MMRSCRE2.
+MMRSCRE4,MMRS\*1.0\*4,This routine is a continuation of MMRSCRE3.
+MMRSCRE5,MMRS\*1.0\*4,This routine was created for the CRE report (tasked) and for Taskman to schedule the report.
+MMRSIPCP,MMRS\*1.0\*4,This routine was created for the CRE report for multiple specimens.
+MMRSP4,MMRS\*1.0\*4,This routine was created for the Setup MDRO Tools Software Parameters.
+LR463ETI,LR\*5.2\*463,This routine is for the post install to change the package name.

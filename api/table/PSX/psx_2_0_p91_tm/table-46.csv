@@ -1,0 +1,5 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+Patient ID,3,20,C,R,N,,,Patient SSN^Check Digit^Check Digit Scheme. Check digit scheme will be M11. HL7 P 2-15.
+Patient Name,5,48,PN,R,N,,,The name of the patient. Format will be ^LAST NAME^FIRST NAME^MIDDLE INTITIAL^SUFFIX.
+Patient Address,11,106,AD,R,Y,3,,"The patient's mailing address. See HL7 specification, 3.3.2.11 for format."
+Patient Phone Number,13,40,TN,O,N,,,The patient's phone number.

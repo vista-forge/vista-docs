@@ -1,0 +1,5 @@
+Func- tional Area,Menu Option Name,Menu Option Abbrev,Type of Control,Control Function Brief Description (see User Manual for details),Warn- ing Mess?,Over- ride Capab?,Valid- ation
+Super- visor,[LRBLSEL],S-EI-LI,Process control,Limits access to those units assigned to the same division as the user,No,No,
+Super- visor,[LRBLSEC],S-EI-PI,Process control,Limits access to those units assigned to the same division as the user,No,No,
+Super- visor,[LRBLSED],S-EI-DI,Process control,Limits access to those units assigned to the same division as the user,No,No,
+Super- visor,[LRBLAR],S-SR-RA,Process control,Limits removal of data for the same division as the user,No,No,

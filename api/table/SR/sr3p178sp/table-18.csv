@@ -1,0 +1,17 @@
+col_1,col_2,col_3
+**Data**,**Segment/Sequence \#**,**V*IST*A Mapping**
+**Observation Results:**,,
+Time Anesthesia Care Begins,OBX-5,Surgery field: ANES CARE START TIME (#.21)
+Time Anesthesia Care Ends,OBX-5,Surgery field: ANES CARE END TIME (#.24)
+Surgeon,OBX-5,Surgery field: SURGEON (#.14)
+Number of Post Graduate Years completed by the Primary Surgeon,OBX-5,Surgery field: PGY OF PRIMARY SURGEON (#214)
+Time Authorized Surgeon Available to Begin Operation,OBX-5,Surgery field: SURG PRESENT TIME (#.206)
+Code Corresponding to Highest Level of Supervision Provided by Attending Staff Surgeon,OBX-5,Surgery field: ATTENDING CODE (#.166)
+Non-OR location for Non-OR Procedure,OBX-5,Surgery field: NON-OR LOCATION (#119)
+Date/Time the Non-OR Procedure Began,OBR-7,Surgery field: TIME PROCEDURE BEGAN (#121)
+Date/Time the Non-OR Procedure Ended,OBR-8,Surgery field: TIME PROCEDURE ENDED (#122)
+Provider for Non-OR Procedure,OBX-5,Surgery field: PROVIDER (#123)
+Attending Provider for Non-OR Procedure,OBX-5,Surgery field: ATTEND PROVIDER (#124)
+Time Patient is Taken from Operating Room,OBX-5,Surgery field: TIME PAT OUT OR (#.232)
+Case Schedule Type,OBX-5,Surgery field: CASE SCHEDULE TYPE (#.035)
+ASA Classification,OBX-5,Surgery field: ASA CLASS (#1.13)

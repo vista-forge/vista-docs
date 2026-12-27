@@ -1,0 +1,104 @@
+Name,Description,Availability
+TIU ANCILLARY PACKAGE MESSAGE,This remote procedure returns messages generated from other packages that contain data associated with a document.,SUBSCRIPTION
+TIU AUTHORIZATION,This RPC allows the calling application to evaluate privilege to perform any ASU-mediated action on a TIU document.,SUBSCRIPTION
+TIU CAN CHANGE COSIGNER?,"BOOLEAN RPC to evaluate user's privilege to modify the expected cosigner, given the current status of the document, and the user's role with respect to it.",SUBSCRIPTION
+TIU CREATE ADDENDUM RECORD,This Remote Procedure allows the creation of addenda to TIU Documents.,SUBSCRIPTION
+TIU CREATE RECORD,This remote procedure allows the creation of TIU DOCUMENT records.,SUBSCRIPTION
+TIU DELETE RECORD,Deletes TIU Document records...Evaluates authorization.,SUBSCRIPTION
+TIU DETAILED DISPLAY,Gets details for display of a given record.,SUBSCRIPTION
+TIU DIV AND CLASS INFO,Returns a list of Divisions and User Classes for a specific User.,SUBSCRIPTION
+TIU DOCUMENTS BY CONTEXT,Returns lists of TIU Documents that satisfy the following search criteria: 1 - signed documents (all) 2 - unsigned documents 3 - uncosigned documents 4 - signed documents/author 5 - signed documents/date range,SUBSCRIPTION
+TIU FIELD CAN EDIT,Returns TRUE if the current user is allowed to edit template fields.,RESTRICTED
+TIU FIELD CHECK,"Resolves template field names in template import file, and indicates if the imported fields are new or existing fields.",RESTRICTED
+TIU FIELD DELETE,Deletes an entry in the Template Field (8927.1) file.,RESTRICTED
+TIU FIELD DOLMTEXT,Reads through an array of text and converts all entries of template fields to their associated List Manager text values.,RESTRICTED
+TIU FIELD EXPORT,Exports Template Fields in XML format.,RESTRICTED
+TIU FIELD IMPORT,Imports Template Fields from XML format.,RESTRICTED
+TIU FIELD LIST,Returns long list array of template fields.,RESTRICTED
+TIU FIELD LIST ADD,"Adds fields in XML formatted lines to the global ^TMP(""TIUFLDXML"",$J). Deletes previous lines if they existed for the current job.",RESTRICTED
+TIU FIELD LIST IMPORT,Calls the IMPORT2^TIUSRVF routine to import the template fields in the ^TMP global entered via the TIU FIELD LIST ADD RPC.,RESTRICTED
+TIU FIELD LOAD,Returns a single Template Field object.,RESTRICTED
+TIU FIELD LOAD BY IEN,Returns a single Template Field object.,RESTRICTED
+TIU FIELD LOCK,Locks a template field record for editing.,RESTRICTED
+TIU FIELD NAME IS UNIQUE,Returns TRUE if the template field name is unique.,RESTRICTED
+TIU FIELD SAVE,Saves a single Template Field.,RESTRICTED
+TIU FIELD UNLOCK,Unlock Template Field.,RESTRICTED
+TIU GET ADDITIONAL SIGNERS,Returns the list of additional signers currently identified for a given TIU document.,SUBSCRIPTION
+TIU GET ALERT INFO,"Given a TIU XQAID, return the patient and document type for the item being alerted.",SUBSCRIPTION
+TIU GET ASSOCIATED IMAGES,"Given a Document, get the list of associated images.",SUBSCRIPTION
+TIU GET BOILERPLATE,Returns a title’s boilerplate text without resolving any objects embedded in the text.,AGREEMENT
+TIU GET DEFAULT PROVIDER,"This RPC returns the default provider as specified by the TIU Site Parameter DEFAULT PRIMARY PROVIDER, which has the following allowable values: 0 - NONE, DON'T PROMT In which case the call will return 0^ 1 - DEFAULT, BY LOCATION In this case, the call will return the default provider for a given Hospital Location, as specified in the set-up for the Clinic in MAS. If a default provider is specified for the location in question, that person will be returned. If the Clinic set-up specifies use of the Primary Provider (defined) for the patient, then that person will be returned. The return format will be DUZ^LASTNAME,FIRSTNAME. 2 - AUTHOR (IF PROVIDER) In this case, the call will return the current user (if they are a Provider). If they're not a known Provider, then the call will return 0^.",SUBSCRIPTION
+TIU GET DOC COUNT BY VISIT,This remote procedure returns the number of documents that are linked to a particular visit.,SUBSCRIPTION
+TIU GET DOCUMENT PARAMETERS,This Remote Procedure returns the parameters by which a given document or document type is to be processed.,SUBSCRIPTION
+TIU GET DOCUMENT TITLE,This remote procedure returns the pointer to the TIU DOCUMENT DEFINITION FILE that corresponds to the TITLE of the document identified in the TIUDA parameter.,SUBSCRIPTION
+TIU GET DOCUMENTS FOR IMAGE,"Given an image, get the list of associated documents.",SUBSCRIPTION
+TIU GET DOCUMENTS FOR REQUEST,"Returns the list of documents associated with a given request (e. g., Consult Request, Surgical Case).",SUBSCRIPTION
+TIU GET DS TITLES,Returns a set of discharge summary titles for use in a long list box.,SUBSCRIPTION
+TIU GET DS URGENCIES,Returns a set of discharge summary urgencies for use in a long list box.,SUBSCRIPTION
+TIU GET LIST OF OBJECTS,This RPC returns the list of TIU OBJECTS that the current user may select from.,SUBSCRIPTION
+TIU GET PERSONAL PREFERENCES,Returns Users personal preferences for TIU in the following format: TIUY = USER [1P] ^ DEFAULT LOCATION [2P] ^ REVIEW SCREEN SORT FIELD [3S] ^ REVIEW SCREEN SORT ORDER [4S] ^ DISPLAY MENUS [5S] ^ PATIENT SELECTION PREFERENCE [6S] ^ ASK 'Save changes?' AFTER EDIT [7S] ^ASK SUBJECT FOR PROGRESS NOTES [8S] ^,SUBSCRIPTION
+TIU GET PN TITLES,"This API returns a list of Progress Notes Titles, including a SHORT LIST of preferred titles as defined by the user, and a LONG LIST of all titles defined at the site.",SUBSCRIPTION
+TIU GET PRINT NAME,This Remote Procedure receives a pointer to the TIU DOCUMENT DEFINITION FILE (#8925.1) and returns a string containing the Print Name of the corresponding Document Definition.,SUBSCRIPTION
+TIU GET PRF ACTIONS,Returns PRF and TIU data for each PRF Flag Assignment/Action.,RESTRICTED
+TIU GET RECORD TEXT,This RPC will get the textual portion of a TIU Document Record.,SUBSCRIPTION
+TIU GET REQUEST,"This Remote Procedure returns the variable pointer to the REQUESTING PACKAGE REFERENCE (File #8925, Field #1405). This would be the record in the Requesting Package (e.g., Consult/Request Tracking or Surgery) for which the resulting document has been entered in TIU.",SUBSCRIPTION
+TIU GET SITE PARAMETERS,This RPC returns the TIU Parameters for the Division the user is logged in to.,SUBSCRIPTION
+TIU ID ATTACH ENTRY,This RPC will attach a document as an Interdisciplinary (ID) entry to an ID Parent document.,SUBSCRIPTION
+TIU ID CAN ATTACH,"This BOOLEAN RPC evaluates the question of whether a particular document may be attached as an entry to an Interdisciplinary Note (i.e., can this document be an ID Child?).",SUBSCRIPTION
+TIU ID CAN RECEIVE,"This BOOLEAN RPC evaluates the question of whether a particular document may receive an entry as an Interdisciplinary Parent Note (i.e., can this document be an ID Parent?).",SUBSCRIPTION
+TIU ID DETACH ENTRY,This call will remove an ID Entry from an Interdisciplinary Note.,SUBSCRIPTION
+TIU IDENTIFY CONSULTS CLASS,This RPC returns the record number of the class CONSULTS in the TIU DOCUMENT DEFINITION file (#8925.1).,SUBSCRIPTION
+TIU IDENTIFY SURGERY CLASS,returns the record number of the new SURGICAL REPORTS Class in the TIU DOCUMENT DEFINITION file (#8925.1),SUBSCRIPTION
+TIU IS THIS A CONSULT?,BOOLEAN RPC which evaluates whether the title indicated is that of a consult.,SUBSCRIPTION
+TIU IS THIS A SURGERY?,BOOLEAN RPC which evaluates whether the title indicated is that of a SURGICAL REPORT.,SUBSCRIPTION
+TIU IS USER A PROVIDER?,This Boolean RPC returns TRUE if the user was a known provider on the date specified.,SUBSCRIPTION
+TIU JUSTIFY DELETE?,"BOOLEAN RPC that evaluates whether a justification is required for deletion (e.g., deletion is authorized, but the document has been signed, etc.).",SUBSCRIPTION
+TIU LINK DOCUMENT TO IMAGE,This RPC links a document with an image. It will support a many-to-many association between documents and images.,SUBSCRIPTION
+TIU LOAD BOILERPLATE TEXT,"This RPC will load the boilerplate text associated with the selected title, and execute the methods for any objects embedded in the boilerplate text.",SUBSCRIPTION
+TIU LOAD RECORD FOR EDIT,"This RPC loads the return array with data in a format consistent with that required by the TIU UPDATE RECORD API. It should be invoked when the user invokes the Edit action, to load the dialog for editing the document.",SUBSCRIPTION
+TIU LOCK RECORD,"This RPC will issue an incremental LOCK on the record identified by the TIUDA parameter, returning an integer truth value indicating success or failure in obtaining the LOCK.",SUBSCRIPTION
+TIU LONG LIST BOILERPLATED,Used by the GUI to supply a long list of boiler plated titles.,RESTRICTED
+TIU LONG LIST CONSULT TITLES,This RPC serves data to a long list of selectable TITLES for CONSULTS.,SUBSCRIPTION
+TIU LONG LIST SURGERY TITLES,This RPC serves lists of selectable titles within the SURGICAL REPORTS class.,SUBSCRIPTION
+TIU LONG LIST OF TITLES,"This RPC serves data to a long list of selectable TITLES by CLASS. e.g., passing the class PROGRESS NOTES will return active Progress Notes titles which the current user is authorized to enter notes under.",SUBSCRIPTION
+TIU NEED TO SIGN,"When a user processes a notification, CPRS checks to see if the user’s signature is currently required for the document. If it is not required at that time, the notification will be deleted by CPRS.",SUBSCRIPTION
+TIU NOTES,"This API gets lists of progress notes for a patient, with optional parameters for STATUS, EARLY DATE/TIME, and LATE DATE/TIME.",SUBSCRIPTION
+TIU NOTES 16 BIT,"This API gets lists of progress notes for a patient, with optional parameters for STATUS, EARLY DATE/TIME, and LATE DATE/TIME.",SUBSCRIPTION
+TIU NOTES BY VISIT,This API gets lists of Progress Notes by visit from TIU.,SUBSCRIPTION
+TIU ONE VISIT NOTE,Gets parameters for DOCUMENT type. Can more than one document type per visit exist? The ALLOW > 1 RECORD PER DOCUMENT is ignored for any title in the DISCHARGE SUMMARY class and document class.,SUBSCRIPTION
+TIU PERSONAL TITLE LIST,"This Remote Procedure returns the user's list of preferred titles for a given class of documents, along with the default title, if specified.",SUBSCRIPTION
+TIU PRINT RECORD,Allows Printing of TIU Documents on demand.,SUBSCRIPTION
+TIU REM DLG OK AS TEMPLATE,Returns TRUE is the passed in reminder dialog is allowed to be used in a TIU Template.,RESTRICTED
+TIU REMINDER DIALOGS,Returns a list of reminder dialogs allowed for use as Templates.,RESTRICTED
+TIU REMOVE LINK TO IMAGE,This RPC will remove a link between a document and an image. Only valid links may be removed.,SUBSCRIPTION
+TIU REQUIRES COSIGNATURE,"This Boolean RPC simply evaluates whether the current user requires cosignature for TIU DOCUMENTS, and returns a 1 if true, or a 0 if false.",SUBSCRIPTION
+TIU SET ADMINISTRATIVE CLOSURE,"Sets the file attributes necessary to close a document by administrative action (either manual or by scanning a paper document that doesn't require the signature of an author, as a typical TIU Document would).",SUBSCRIPTION
+TIU SET DOCUMENT TEXT,"Buffers the transmittal of text (i.e., the body of TIU Documents) from the Client to the Server. It allows documents of indefinite size to be filed, without risk of an allocate error on the M Server.",SUBSCRIPTION
+TIU SIGN RECORD,"This API Supports the application of the user's electronic signature to a TIU document while evaluating authorization, and validating the user's electronic signature.",SUBSCRIPTION
+TIU SUMMARIES,"This API gets lists of Discharge Summaries for a patient, with optional parameters for STATUS, EARLY DATE/TIME, and LATE DATE/TIME.",SUBSCRIPTION
+TIU SUMMARIES BY VISIT,This API returns lists of Discharge Summaries by visit.,SUBSCRIPTION
+TIU TEMPLATE ACCESS LEVEL,Used to determine what access a user has to templates.,RESTRICTED
+TIU TEMPLATE CHECK BOILERPLATE,"This RPC will evaluate boilerplate passed in the input array, checking to see whether any of the embedded objects are inactive, faulty, or ambiguous.",SUBSCRIPTION
+TIU TEMPLATE CREATE/MODIFY,This remote procedure allows creation and update of Templates.,SUBSCRIPTION
+TIU TEMPLATE DELETE,"This RPC will delete orphan entries in the Template file (i.e., only those entries that have been removed from any Groups, Classes, Personal or Shared Root entries).",SUBSCRIPTION
+TIU TEMPLATE GET DEFAULTS,Returns Default Template Settings.,RESTRICTED
+TIU TEMPLATE GET DESCRIPTION,Returns a Template's Description,RESTRICTED
+TIU TEMPLATE GETBOIL,Returns the boilerplate of a given template. TIU objects within the boilerplate are not expanded.,RESTRICTED
+TIU TEMPLATE GETITEMS,"Returns the children of a given template folder, group template or template dialog.",RESTRICTED
+TIU TEMPLATE GETPROOT,Gets information about the user’s My Template folder.,RESTRICTED
+TIU TEMPLATE GETROOTS,"Gets information about the user’s My Template folder, as well as the Shared Templates folder.",RESTRICTED
+TIU TEMPLATE GET TEMPLATE,Used in DENT*1.2*59. It returns basic information about a given template in the TIU TEMPLATE FILE [#8927],RESTRICTED
+TIU TEMPLATE GETTEXT,"Receives boilerplate text, expands any TIU objects contained within it, and returns the expanded text.",RESTRICTED
+TIU TEMPLATE ISEDITOR,Returns TRUE if the user is allowed to edit shared templates.,RESTRICTED
+TIU TEMPLATE LISTOWNR,Uses in long lists to return a subset of users who have personal templates.,RESTRICTED
+TIU TEMPLATE LOCK,Locks Template.,RESTRICTED
+TIU TEMPLATE PERSONAL OBJECTS,Returns a list or Patient Data Objects allowed in Personal Templates.,RESTRICTED
+TIU TEMPLATE SET DEFAULTS,Saves Template Default Settings.,RESTRICTED
+TIU TEMPLATE SET ITEMS,"This RPC will create or update the items for a Group, Class, Root, or Dialog.",SUBSCRIPTION
+TIU TEMPLATE UNLOCK,Unlocks a template.,RESTRICTED
+TIU UNLOCK RECORD,"This RPC will decrement the lock on a given TIU Document Record, identified by the TIUDA input parameter. The return value will always be 0.",SUBSCRIPTION
+TIU UPDATE ADDITIONAL SIGNERS,"This RPC accepts a list of persons, and adds them as additional signers for the document identified by the first parameter.",SUBSCRIPTION
+TIU UPDATE RECORD,"This API updates the record named in the TIUDA parameter, with the information contained in the TIUX(Field #) array. The body of the modified TIU document should be passed in the TIUX(""TEXT"",i,0) subscript, where i is the line number (i.e., the ""TEXT"" node should be ready to MERGE with a word processing field). Any filing errors which may occur will be returned in the single valued ERR parameter (which is passed by reference).",SUBSCRIPTION
+TIU USER CLASS LONG LIST,Long List of active User Classes.,RESTRICTED
+TIU WAS THIS SAVED?,"This Boolean Remote Procedure will evaluate whether a given document was committed to the database, or whether the user who last edited it was disconnected.",SUBSCRIPTION
+TIU WHICH SIGNATURE ACTION,"This RPC infers whether the user is trying to sign or cosign the documents in question, and indicates which ASU ACTION the GUI should pass to the TIU AUTHORIZATION RPC.",SUBSCRIPTION

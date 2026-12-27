@@ -1,0 +1,23 @@
+Software Product Name,Acronym,Minimum Version Required
+Admission Discharge Transfer,ADT,5.3
+Bar Code Medication Administration,BCMA,3.0
+DSS Extracts,DSS,3.0
+Event Capture,\-,2.0
+FileMan,\-,22.2
+Health Level 7,HL7,1.6
+Kernel,\-,8.0
+Laboratory,\-,5.2
+Lab: Blood Bank,\-,5.2
+MailMan,\-,8.0
+Mental Health,\-,5.01
+Order Entry/Results Reporting,OE/RR,3.0
+Patient Care Encounter,PCE,1.0
+Pharmacy: Data Management,PDM,1.0
+Pharmacy: Inpatient Medications,\-,5.0
+Pharmacy: National Drug File,NDF,4.0
+Pharmacy: Outpatient Pharmacy,\-,7.0
+Prosthetics,\-,3.0
+Radiology,\-,5.0
+Registration,\-,5.3
+Scheduling,\-,5.3
+Surgery,\-,3.0

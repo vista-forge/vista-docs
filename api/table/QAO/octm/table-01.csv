@@ -1,0 +1,19 @@
+"File, Field #",Field Name,X-Ref,Description
+,,,
+"741,.01",QA PATIENT,B AA1 AOCID,"Required. Screen, Date of Occurrence, Patient, and D0. Trigger the OCCURRENCE IDENTIFIER field."
+,,,
+"741,1",DATE,C AA2 AOCID2 ATED AED,"Regular x-ref used for look-up. Screen, Date of Occurrence, Patient, and D0. Trigger the OCCURRENCE IDENTIFIER field. Trigger the TOTAL ELAPSED DAYS field. Trigger the reviewer ELAPSED DAYS field."
+,,,
+"741,2",OCCURRENCE IDENTIFIER,E,Regular x-ref used for look-up.
+,,,
+"741,3",SCREEN,D AA3,"Regular x-ref used for look-up. Screen, Date of Occurrence, Patient, and D0."
+,,,
+"741.01,.01",REVIEW LEVEL,B,Required.
+,,,
+"741.01,1",DATE REVIEW COMPLETED,ALAPSE ADUES,Trigger the reviewer ELAPSED DAYS field. Trigger the PEER & MANAGEMENT DUE DATE fields.
+,,,
+"741.12,.01",REASON FOR EXCEPTION,B,Required.
+,,,
+"741.15,.01",ACTION,B,Required
+,,,
+"741.01,9",FINAL PEER REVIEW PER SERVICE,AONLY1,Regular x-ref. Used to track only one YES per Peer per service.

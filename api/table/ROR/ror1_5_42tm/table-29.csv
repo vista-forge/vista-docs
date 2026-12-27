@@ -1,0 +1,44 @@
+Value,Description
+AU,Audiology
+BG,Blood gases
+BLB,Blood bank
+CUS,Cardiac Ultrasound
+CTH,Cardiac catheterization
+CT,CAT scan
+CH,Chemistry
+CP,Cytopathology
+EC,"Electrocardiac (e.g., EKG, EEC, Holter)"
+EN,"Electroneuro (EEG, EMG,EP,PSG)"
+HM,Hematology
+ICU,Bedside ICU Monitoring
+IMG,Diagnostic Imaging
+IMM,Immunology
+LAB,Laboratory
+MB,Microbiology
+MCB,Mycobacteriology
+MYC,Mycology
+NMS,Nuclear medicine scan
+NMR,Nuclear magnetic resonance
+NRS,Nursing service measures
+OUS,OB Ultrasound
+OT,Occupational Therapy
+OTH,Other
+OSL,Outside Lab
+PAR,Parasitology
+PAT,"Pathology (gross and histopathology, not surgical)"
+PHR,Pharmacy
+PT,Physical Therapy
+PHY,"Physician (Hx. Dx, admission note, etc.)"
+PF,Pulmonary function
+RAD,Radiology
+RX,Radiograph
+RUS,Radiology ultrasound
+RC,Respiratory Care (therapy)
+RT,Radiation therapy
+SR,Serology
+SP,Surgical Pathology
+TX,Toxicology
+URN,Urinalysis
+VUS,Vascular Ultrasound
+VR,Virology
+XRC,Cineradiograph

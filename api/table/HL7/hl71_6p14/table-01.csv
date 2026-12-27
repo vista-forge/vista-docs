@@ -1,0 +1,11 @@
+col_1,col_2
+**Field Name**,**Description**
+Destination,"Full network path to the receiving application, in a format similar to a mail address: RECEIVING APP@DOMAIN or RECEIVING APP@LOGICAL LINK. The contents of this field are automatically created by the UPD^HLSUB call. Note that both Domain and Receiving Application are, at this time, reserved for future use."
+Receiving Application,Reserved for future use.
+Domain,Reserved for future use.
+Logical Link,The HL7 1.6 address of the receiving system (pointer to the HL LOGICAL LINK file).
+Type,Subscription type (arbitrary; mainly for use by CIRN). Current types supported are: 0=patient descriptive only; 1=patient clinical and descriptive; 2=other (locally defined). Non-CIRN applications should probably use type 2.
+Creation Date/Time,Date the destination subrecord was created.
+Activation Date/Time,Date the subrecord should be considered active. GET^HLSUB only returns records considered active.
+Termination Date/Time,Date the subrecord should be considered inactive. GET^HLSUB only returns records considered active.
+Modification Date/Time,A multiple containing the history of modifications to this subscription registry record.

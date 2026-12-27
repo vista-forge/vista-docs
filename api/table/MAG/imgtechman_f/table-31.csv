@@ -1,0 +1,14 @@
+Message,Explanation,Action
+Aggregate JB Copy Error:,Could not copy from alternate Tier 2 to the current Tier 2 Write location.,Check permissions
+Abs to JB:,Abstract has been created and copied to the jukebox,None
+Aggregate Function - Enabled,"Software is enabled to copy files from secondary jukebox, if necessary",None
+BIG Aggregate Failed,Could not copy BIG file from secondary jukebox,Check file existence/permissions
+Create Process failed,Could not create process on VistA for Verifier,Check Error Trap
+Empty FBIG node,"""FBIG"" node has no pointers set in IMAGE file (#2005) record.","Check shares for existence of BIG file. If not found, restore BIG file from backup tapes."
+File of size zero created then deleted,Abstract file created of size zero. Then it is deleted. (Likely corruption of BIG and/or TGA file),None
+FULL Aggregate Failed,Could not copy FULL file from secondary Tier 2.,Check file existence/permissions
+FULL Aggregate Failed,Could not copy FULL file from secondary Tier 2.,Check file existence/permissions
+Images JB share is OFF-LINE:,Tier 2 is offline,Set Tier 2 back ONLINE
+Make AbstractError,Abstract file could not be created from TGA/BIG (BIG/TGA not found or image file corruption).,"Check shares for existence of BIG/TGA file. If not found, restore BIG/TGA file from backup tapes."
+New Abs to CWL,An abstract file has been created and copied to the current write image share,None
+No ABS file VC Ptr Cleared,Abstract file not found on the Image share,None

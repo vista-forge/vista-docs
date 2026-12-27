@@ -1,0 +1,24 @@
+Seq,Len,DT,R/O/C,VA R/O/C,RP#,TBL \#,Element Name
+1,4,SI,C,R,,,Set ID - Observation Request
+2,22,EI,C,C,,,Placer Order Number
+3,22,EI,C,R,,,Filler Order Number
+4,250,CE,R,R,,,Universal Service ID
+7,26,TS,C,R,,,Observation Date/Time
+11,1,ID,O,C,,,Specimen Action Code
+12,60,CE,O,C,,,Danger Code
+14,26,TS,C,R,,,Specimen Received Date/Time
+15,300,CM,O,R,,0070,Specimen Source
+16,60,XCN,O,R,Y,,Ordering Provider
+19,60,ST,O,R,,,Placer Field \#2
+20,60,ST,O,R,,,Filler Field \#1
+21,60,ST,O,R,,,Filler Field \#2
+22,26,TS,O,R,,,Results Rpt/Status Chng - D/T
+24,10,ID,O,R,,0074,Diagnostic Serv Sect ID
+25,1,ID,C,RE,,0123,Result Status
+26,200,CM,O,RE,,,Parent Result
+29,200,CM,O,RE,,,Parent
+32,200,CM,0,C,,,Principle Result Interpreter
+33,200,CM,O,C,Y,,Assistant Result Interpreter
+34,200,CM,O,C,Y,,Technician
+35,200,CM,O,C,Y,,Transcriptionist
+44,250,CE,O,RE,,0088,Procedure Code

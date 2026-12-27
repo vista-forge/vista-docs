@@ -1,0 +1,7 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION
+1,2,ID,R,,0008,Acknowledgment Code,*Refer to Table 0008*
+2,20,ST,R,,,Message Control ID,Message Control ID of message being acknowledged
+3,80,ST,,,,Text Message,Error text denoting why the message was rejected
+4,15,NM,,,,Expected Sequence Number,Not used
+5,1,ID,,,0102,Delayed Acknowledgment Type,Not used
+6,100,CE,,,,Error Condition,Not used

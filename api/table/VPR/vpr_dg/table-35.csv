@@ -1,0 +1,33 @@
+Elements,Attributes
+adminTimes,
+clinicians **\***,name
+,role
+,signedDateTime
+,uid
+content,
+displayGroup,
+entered,
+facilityCode,
+facilityName,
+instructions,
+localId,
+locationName,
+locationUid,
+name,
+oiCode,
+oiName,
+oiPackageRef,
+orderUid,
+predecessor,
+providerName,
+providerUid,
+results **\***,uid
+scheduleName,
+service,
+start,
+statusCode,
+statusName,
+statusVuid,
+stop,
+successor,
+uid,

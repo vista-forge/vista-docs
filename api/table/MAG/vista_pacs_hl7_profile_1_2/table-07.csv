@@ -1,0 +1,14 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,4,SI,X,[0..0],,00131,Set ID - PV1
+2,1,IS,R,[1..1],0004,00132,Patient Class
+3,80,PL,C,[0..1],,00133,Assigned Patient Location
+4,2,IS,X,[0..0],0007,00134,Admission Type
+5,250,CX,X,[0..0],,00135,Preadmit Number
+6,80,PL,X,[0..0],,00136,Prior Patient Location
+7,250,XCN,CE,[0..1],0010,00137,Attending Doctor
+8,250,XCN,RE,[0..1],0010,00138,Referring Doctor
+9,250,XCN,X,[0..0],0010,00139,Consulting Doctor
+10,30,IS,C,[0..1],0069,00140,Hospital Service
+11,80,PL,X,[0..0],,00141,Temporary Location
+12,2,IS,X,[0..0],0087,00142,Preadmit Test Indicator
+13,2,IS,X,[0..0],0092,00143,Re-admission Indicator

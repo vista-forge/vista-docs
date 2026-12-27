@@ -1,0 +1,11 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+4,"The following is displayed: Select Patient Name: BBPATIENT,ONE BBPATIENT , ONE 2-2-34 000000001 NO NSC VETERAN BBPATIENT , ONE ID: 000-00-0001 Physician: BBPROVIDER , ONE","Enter “BBPATIENT,ONE” at the prompt, followed by two <CR>.",,
+,"ABO group: A Rh type: NEG AGE: 66 DATE OF BIRTH: FEB 2,1934 PATIENT LOCATION: 1E// <CR> 1 EAST",,,
+,"Unit assigned/xmatched: Exp date Location 1) W123400053813 RED BLOOD CELLS, LE A NEG 05/08/2001@23:59 Blood Bank",,,
+5,"The following is displayed: DATE/TIME UNIT RELOCATION: NOW// <CR> (JAN 19, 2001@13:35)",Select <CR> at the prompt.,,
+6,The following is displayed: INSPECTION: S SATISFACTORY,Enter “S” at the prompt.,,
+7,The following is displayed: LOCATION: 1 EAST Note: location is site specific.,Enter “1 E” at the prompt. Note: location is site specific.,,
+8,The following is displayed: ISSUED TO/REC'D FROM: PMD W123400053813 relocated,Enter “PMD” at the prompt.,,
+9,"The following is displayed: Select Patient Name: BBPATIENT,THREE BBPATIENT , THREE 8-7-55 000000003 SC VETERAN BBPATIENT , THREE ID: 000-00-0003 Physician: BBPROVIDER , ONE","Enter “BBPATIENT,THREE” at the prompt, followed by two <CR>.",,
+,"ABO group: B Rh type: NEG AGE: 45 DATE OF BIRTH: AUG 7,1955 PATIENT LOCATION: 1E// <CR> 1 EAST",,,
+,Unit assigned/xmatched: Exp date Location 1) W12340005318 AS-3 APHERESIS RED B NEG 02/17/2001 Blood Bank,,,

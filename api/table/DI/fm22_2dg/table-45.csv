@@ -1,0 +1,11 @@
+Variable,Description
+**DFN**,PATIENT (#2) file IEN.
+"<span id=""DIEN_Variable"" class=""anchor""></span>**DIEN**",ID (IEN or ID string) of source data record being accessed.
+**FIELD**,Field number of source data in **FILE** number for current Item.
+"<span id=""FILE_Variable"" class=""anchor""></span>**FILE**",File number of source data for current Item (can be different than the Default File Number for the Entity).
+"<span id=""IEN_Variable"" class=""anchor""></span>**IEN**","Same as **DIEN**, but can be changed for current Item if **FILE** is *not* the Default File Number."
+**ITM**,**DA** of current Item in ITEM (#1.51) subfile.
+**ITM0**,**Zero** node of current Item.
+**TAG**,Name of current Item; used for XML or JSON tags.
+**TYPE**,Item Type name.
+**VALUE**,Value or result of data element.

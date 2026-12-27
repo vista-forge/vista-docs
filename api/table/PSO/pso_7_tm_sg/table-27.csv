@@ -1,0 +1,12 @@
+Prescriber Information (PRE) 4.2A
+Data Element
+PRE – Prescriber Information Segment
+PRE01 - National Provider Identifier (NPI)
+PRE02 - DEA Number
+PRE03 - DEA Number Suffix
+PRE04 - Prescriber State License Number
+PRE05 - Last Name
+PRE06 - First Name
+PRE07 - Middle Name
+PRE08 - Phone Number
+PRE09 - XDEA Number

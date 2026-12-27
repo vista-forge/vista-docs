@@ -1,0 +1,38 @@
+Option Name,Menu Text
+BPS MANAGER MENU,Pharmacy ECME Manager Menu
+BPS STATS SCREEN,Statistics Screen
+BPS MENU MAINTENANCE,ECME transaction maintenance options
+BPS MENU RPT CLAIM STATUS,Claim Results and Status
+BPS MENU RPT MAIN,Pharmacy Electronic Claims Reports
+BPS MENU RPT OTHER,Other Reports
+BPS COB MENU,ECME Pharmacy COB
+BPS COB PROCESS SECOND TRICARE,Process Secondary / TRICARE Rx to ECME
+BPS COB RPT SECONDARY CLAIMS,Potential Secondary Rx Claims Report
+BPS POTENTIAL CLAIMS RPT DUAL,Potential Claims Report for Dual Eligible
+BPS NIGHTLY BACKGROUND JOB,BPS Nightly Background Job
+BPS RPT RECENT TRANSACTIONS,Recent Transactions
+BPS RPT CLOSED CLAIMS,Closed Claims Report
+BPS RPT CMOP/ECME ACTIVITY,CMOP / ECME Activity Report
+BPS RPT ERRONEOUS REV,List Possible Erroneous Reversals
+BPS RPT NOT RELEASED,"Claims Submitted, Not Yet Released"
+BPS RPT PAYABLE,Payable Claims Report
+BPS RPT PAYER SHEET DETAIL,Payer Sheet Detail Report
+BPS RPT REJECTION,Rejected Claims Report
+BPS RPT REVERSAL,Reversal Claims Report
+BPS RPT TOTALS BY DAY,Totals by Date
+BPS SETUP MENU,Pharmacy ECME Setup Menu
+BPS SETUP BASIC PARAMS,Edit Basic Pharmacy ECME Parameters
+BPS RPT SETUP PHARMACIES,ECME Setup – Pharmacies Report
+BPS SETUP PHARMACY,Edit Pharmacy ECME Pharmacy Data
+BPS SETUP REGISTER PHARMACY,Register Pharmacy with Austin Automation Center
+BPS RPT TURNAROUND STATS,Turn-around time statistics
+BPS UNSTRAND SCREEN,View / Unstrand Submissions Not Completed
+BPS USER SCREEN,Claims Data Entry Screen
+BPSMENU,ECME
+BPS RPT CLAIMS RESPONSE,ECME Claims-Response Inquiry
+BPS RPT NON-BILLABLE REPORT,Non-Billable Status Report
+BPS RPT SPENDING ACCOUNT,Spending Account Report
+BPS RPT VIEW ECME RX,View ePharmacy Rx
+BPS OPECC PRODUCTIVITY REPORT,OPECC Productivity Report
+BPS RPT DUPLICATE CLAIMS,Duplicate Claims Report
+BPS RPT ERRORS,ePharmacy Bills Created with Errors

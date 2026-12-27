@@ -1,0 +1,19 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION
+1,10,SI,,,,Set ID – OBX,Sequential number
+2,2,ID,,,0125,Value Type,"Always ‘ST’ for Status ID. Always ‘TX’ for Narrative, Comment, and DBRS ID’s"
+3,590,CE,R,,,Observation Identifier,"“S~Status~L” or “N~Narrative~L” or “C~Comment~L” or ""D~DBRS-Update~L"" or ""D~DBRS-Delete~L"""
+4,20,ST,,,,Observation Sub-ID,Sequential number when OBX.3 is “S” or “C”. Used to separate multiple assignment history entries.
+5,10,*,,Y,,Observation Value,"ACTION field .03/file 26.14 or Assignment Narrative field 1/file 26.13 or History Comments field 1/file 26.14 or, in case of OBX.3 containing either ""D~DBRS-Update~L"" or ""D~DBRS-Delete~L” first repetition contains value from last history entry in file 26.14, sub-file 26.142, field .01 (DBRS #) and second repetition contains value from last history entry in file 26.14, sub-file 26.142, field .02 (DBRS OTHER)."
+6,60,CE,,,,Units,Not used
+7,10,ST,,,,References Range,Not used
+8,5,ID,,Y,0078,Abnormal Flags,Not used
+9,5,NM,,,,Probability,Not used
+10,2,ID,,Y,0080,Nature of Abnormal Test,Not used
+11,1,ID,R,,0085,Observ Result Status,Always ‘F’inal
+12,26,TS,,,,Date Last Obs Normal Values,Not used
+13,20,ST,,,,User Defined Access Checks,Not used
+14,26,TS,,,,Date/Time of the Observation,"Date/Time field .02/file 26.14 or from field .03, sub-file 26.142, file 26.14 in case of OBX.3.2 = ""DBRS-Update"" / ""DBRS-Delete"""
+15,60,CE,,,,Producer's ID,Not used
+16,80,XCN,,,,Responsible Observer,Not used
+17,60,CE,,Y,,Observation Method,Not used
+23,683,XON,O,N,,Performing Organization Name,"If OBX.3 = ""C~Comment~L"", component 3 of this field (OBX.23.3) contains station number from file 26.14, field .09"

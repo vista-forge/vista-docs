@@ -1,0 +1,5 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+Principal Language Of Message,19,CE,250,NS,False,0,0,,,,,2.16.9.19
+Alternate Character Set Handling Scheme,20,ID,20,NS,False,0,0,0356,,,,2.16.9.20
+Conformance Statement ID,21,ID,10,NS,False,0,0,0449,,,,2.16.9.21

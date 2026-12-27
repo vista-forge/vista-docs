@@ -1,0 +1,10 @@
+Field Name,Field Number,Format,Description
+ID,"704.1122,.01",FREE TEXT (38 char),"This is the Global Unique IDentifier (GUID) for this entry. This value is maintained nationally, so this value identifies this supplemental page throughout the enterprise."
+VIEW_ID,"704.1122,.02",POINTER TO OBS_VIEW FILE (#704.111),This identifies the view for this supplemental page (#.01); correlates this entry with an entry in the OBS_VIEW File (#704.111).
+PATIENT_ID,"704.1122,.03",POINTER TO PATIENT FILE (#2),This identifies the patient assigned to this supplemental page (#.01); correlates this entry with a PATIENT File (#2) entry.
+DEFAULT_METH OD_ID,"704.1122,.04",POINTER TO TERM FILE (#704.101),"This identifies the default method to use with this supplemental page (#.01). This method is a TERM File (#704.101) entry. A sample DEFAULT METHOD ID could be an identifier for the term ""ARTERIAL LINE""."
+DEFAULT_POSITI ON_ID,"704.1122,.05",POINTER TO TERM FILE (#704.101),"This identifies the default position to use with this supplemental page (#.01). This position is a TERM File (#704.101) entry. A sample DEFAULT POSITION ID could be an identifier for the term ""LYING""."
+DEFAULT_LOCA TION_ID,"704.1122,.06",POINTER TO TERM FILE (#704.101),"This identifies the default location to use with this supplemental page (#.01). This location is a TERM File (#704.101) entry. A sample DEFAULT LOCATION ID could be an identifier for the term ""ANKLE""."
+DEFAULT_PROD UCT_ID,"704.1122,.07",POINTER TO TERM FILE (#704.101),"This identifies the default product to use with this supplemental page (#.01). This product is a TERM File (#704.101) entry. A sample DEFAULT PRODUCT ID could be an identifier for the term ""5% PRODUCT X""."
+DISPLAY_NAME,"704.1122,.08",FREE TEXT (1- 100 char),"This is the DISPLAY NAME to override the view display name (file #704.111, field #.05) when activated. A sample DISPLAY NAME could be ""IV Input Blood Products""."
+STATUS,"704.1122,.09",SET '0' FOR INACTIVE; '1' FOR ACTIVE;,This indicates whether this supplemental page (#.01) is active or inactive for this patient's (#.03) treatment.

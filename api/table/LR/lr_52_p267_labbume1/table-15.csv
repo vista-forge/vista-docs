@@ -1,0 +1,13 @@
+Functional Area,Menu Option Name,Menu Option Abbrev,Type of Process Control,Brief Description of Control Function,Warning Message,Override Capability,Validation
+Inventory,[LRBLIDR],I-DR,Process Control,Prevents issue if no entry for required recheck results,Yes,Limited,
+Inventory,[LRBLIDR],I-DR,Process Control,Evaluates unit phenotyping against clinically significant patient antibodies,Yes,Limited,
+Inventory,[LRBLIDR],I-DR,Process Control,Prevents issue if inspection is unsatisfactory,Yes,Limited,
+Inventory,[LRBLIDR],I-DR,Process Control,Prevents issue if inspection from previous relocation was unsatisfactory,Yes,Limited,
+Inventory,[LRBLIDR],I-DR,Process Control,Prevents issue if unit is one which must be modified before being released,Yes,No,
+Inventory,[LRBLIDR],I-DR,Process Control,Restricts relocation of units to locations within the same division as the user,Yes,Limited,
+Inventory,[LRBLIDR],I-DR,Process Control,Prevents relocations with a date/time prior to the date/time the unit was assigned to the patient,Yes,Limited,
+Inventory,[LRBLIDR],I-DR,Decision Support,Evaluates expiration date of unit,Yes,Yes,
+Inventory,[LRBLILR],I-LR,Process Control,Prevents duplicate entry of a unit id of the same component,Yes,Limited,
+Inventory,[LRBLILR],I-LR,Process Control,Checks validity of expiration date based on maximum days,Yes,Limited,
+Inventory,[LRBLILR],I-LR,Process Control,"Restricts entry of components to those in File 66 with suppliers, etc.",No,No,
+Inventory,[LRBLILR],I-LR,Process Control,Limits re-entry of units to those with disposition of “S” or “R”,Yes,No,

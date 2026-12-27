@@ -1,0 +1,10 @@
+FILE # ---------------,NAME ---------------------,DESCRIPTION ------------------------------------,DATA COMES WITH FILE ---------------,MERGE OR OVER WRITE ------------
+450,PAID EMPLOYEE,Contains master record data on all the station's employees.,NO,n/a
+,,,,
+450.11,PAID DOWNLOAD MESSAGE ERROR,Contains all master record download errors that occurred during the processing of a download. Purged after each download.,NO,n/a
+,,,,
+450.12,PAID DOWNLOAD MESSAGE,Contains a listing of all master record download messages that were received from the AAC for a download. Purged after each download.,NO,n/a
+,,,,
+452,PRSE STUDENT EDUCATION TRACKING,Contains information on employee and non-employee attendance at continuing education and inservice programs.,NO,n/a
+,,,,
+452.1,PRSE PROGRAM/ CLASS,Contains the names of continuing education and inservice programs used in the Education Tracking software.,NO,n/a

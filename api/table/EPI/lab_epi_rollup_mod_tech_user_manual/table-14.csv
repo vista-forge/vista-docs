@@ -1,0 +1,28 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7
+,FIELD,,Data,,,
+SEGMENT,SEQUENCE,,Type/Length,,FIELD ELEMENT NAME,USER/HL7
+,NUMBER,,HL/7,,,DEFINED
+NTE,,1,,4/SI,Set ID (seq. \#),HL7
+,,3,,64K/FT,"Comment (five formats exist for this segment, see Note \#2)",HL7
+OBX,,1,,4/SI,Set Id-Observational Simple (seq. \#),HL7
+,,2,,2/ID,Value Type,HL7
+,,,,,,
+New LOINC,,3,,80/CE,Observation Identifier (identifier ~ text ~ name of coding system ~ alt id ~ alt text ^ alt coding system),HL7
+,,,,,,
+,,,,,,
+,,4,,20/ST,Sub Id,HL7
+New MIC value,,5,,,Observation Value (Result),HL7
+,,6,,60/CE,Units (Units),HL7
+,,8,,10/ID,Abnormal Flags,HL7 (Table 0078)
+,,14,,60/CE,Date/Time of the Observation (Verified Date/Time),HL7
+PID,,1,,4/SI,Set ID – Patient ID,Hl7
+,,2,,16/CK,Patient ID (External ID),HL7
+New MPI,,3,,20/CM,Patient ID (Internal ID),HL7
+,,5,,48/PN,Patient Name,HL7
+,,7,,19/TS,Date of Birth,HL7
+,,8,,1/ID,Sex,HL7 (Table 0001)
+New Race,,10,,1/ID,Race,HL7 (Table VA07)
+,,11,,106/AD,Address (Homeless{where applicable}~Zip Code),HL7
+New County Code,,12,,4/IS,County Code,HL7
+,,19,,16/ST,SSN,HL7
+,,,,,,

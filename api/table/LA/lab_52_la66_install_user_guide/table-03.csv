@@ -1,0 +1,27 @@
+**Glossary of Terms**,**Definitions**
+,
+**LIM:**,Laboratory Information Manager
+,
+**MSA:**,Message acknowledgment
+,
+**MSH:**,Message header
+,
+**OBR:**,Observational Request segment
+,
+**OBX:**,Result segment
+,
+**ORC:**,Common order segment
+,
+**ORM:**,Order message type
+,
+**ORR:**,Order response message
+,
+**ORU:**,Observational results unsolicited message type
+,
+**PID:**,Patient identification segment
+,
+**PV1:**,Patient Visit Segment
+,
+**TCP/IP:**,A network protocol for communicating to multiple systems via a single physical line.
+,
+**UI:**,Universal Interface

@@ -1,0 +1,77 @@
+SEG,SEQ,FIELD NAME,EXAMPLE,HL7 TYPE
+MSH,1,Field Separator,|,string
+,2,Encoding Characters*,^~\&,string
+,3,Sending Application,ORDER ENTRY,string
+,4,Sending Facility,660,string
+,5,Receiving Application,PHARMACY,string
+,6,Receiving Facility,660,string
+,7,D/T of Message,199409151010,timestamp
+,9,Message Type,ORM,ID
+,,,,
+PID,3,Patient ID,5340747,composite ID
+,5,Patient Name,"PSJPATIENT1,ONE",patient name
+,,,,
+PV1,2,Patient Class,I,table 4
+,3,Patient Location*,32^234-4,user table
+,45,Appointment Date/Time,200308040800-0600,timestamp
+,,,,
+{ ORC,1,Order Control,NW,table 119
+,2,Placer Order Number*,234123;1^OR,number^application
+,3,Filler Order Number*,870745^PS,number^application
+,5,Order Status,CM,table 38
+,7,Quantity/Timing*,325&MG&1&TABLET&325MG&638^Q1D^D14^199409151010^^R^^325MG^,dose^schedule^duration^start^^priority^^text^ conjunction
+,9,D/T of Transaction,199409151010,timestamp
+,10,Entered by,10,composite ID
+,11,Verified by,23,composite ID
+,12,Ordering Provider,97378,composite ID
+,15,Order Effective D/T,199409151010,timestamp
+,16,Order Control Reason*,E^ELECTRONICALLY ENTERED^99ORN^12^ Requesting Physician Cancelled^99ORR,coded element: NoO Code^NoO Name^99ORN ^#^Reason for Action^ 99ORR
+,,,,
+RXO,1,Requested Give Code*,^^^8^DIGOXIN TAB^99PSP,coded element
+,2,Requested Give Amt,125,numeric
+,10,Requested Dispense Code*,576.4^DIGOXIN 0.5MG TAB^99NDF^4213^DIGOXIN 0.5MG TAB^99PSD,coded element
+,11,Requested Disp Amt,30,numeric
+,13,Number of Refills,5,numeric
+,17,Requested Give Per,D30,string
+,,,,
+RXE,1,Quantity/Timing*,325&MG&1&TABLET^QD^^ 199409150600^19940925 0600^^^325MG^,dose^schedule^duration^ start^stop^priority^^ text^conjunction
+,2,Give Code*,576.4^^99NDF^21^^99PSD,coded element
+,10,Dispense Amount,100,numeric
+,12,Number of Refills,11,numeric
+,22,Give Per Time,D30,string
+,23,Give Rate Amount,125,string
+,24,Give Rate Units*,^^^^ml/hr99PSU,coded element
+,25,Give Strength,325,numeric
+,26,Give Strength Units*,^^^20^MG^99PSU,coded element
+,,,,
+{ NTE },1,Set ID,7,set ID
+,2,Source of Comment,P,table 105
+,3,Comment,take with food,formatted text
+,,,,
+{ RXR },1,Route*,^^^23^ORAL^99PSR,coded element
+,,,,
+{ RXC },1,RX Component Type,B,table 166
+,2,Component Code*,^^^4132^D5 W NS^99PSD,coded element
+,3,Component Amount,1,numeric
+,4,Component Units*,^^^PSIV-1^ML^99OTH,coded element
+,5,Additive Frequency**,,
+{ OBX },1,Set ID,1,set ID
+,2,Value Type,TX,table 125
+,3,Observation ID,^^^38^Critical Drug-Drug interaction^99OCX,coded element
+,5,Observation Value,Critical drug-drug interaction Aspirin-Warfarin,string
+,14,Date/time of Observation,199606130813,timestamp
+,16,Observer,10,composite ID
+,,,,
+NTE,1,Set ID,1,set ID
+,2,Source of Comment,P,table 105
+,3,Comment,Worth the risk,formatted text
+,,,,
+ZRX,1,Previous Order #,2355,numeric
+,2,Nature of Order,W,set of codes
+,3,Reason Order Created,N,set of codes
+,4,Routing,W,set of codes
+,5,Current User*,DUZ^NAME^99NP,composite ID
+,6,IV Identifier,IV,string
+,,,,
+ZSC,1,Service Connected,SC,coded element
+},,,,

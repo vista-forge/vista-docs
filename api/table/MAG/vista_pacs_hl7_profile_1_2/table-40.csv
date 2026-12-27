@@ -1,0 +1,7 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,2,ID,R,[1..1],0003,00018,Acknowledgment Code
+2,20,ST,R,[1..1],,00010,Message Control ID
+3,80,ST,B,[0..1],,00020,Text Message
+4,15,NM,X,[0..0],,00021,Expected Sequence Number
+5,1,ID,X,[0..0],0102,00022,Delayed Acknowledgment Type
+6,250,CE,B,[0..1],,00023,Error Condition

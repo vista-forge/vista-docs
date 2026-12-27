@@ -1,0 +1,10 @@
+Menu Option,Description
+,‘Window –‘ - Decreases the contrast of an image ‘Level +’ - Increases the brightness of an image ‘Level –‘ - Decreases the brightness of an image
+Invert (Reverse),Inverts the colors of the image
+Color Channel,Enables users to select the color channel of a 24-bit image displayed in the viewer by selecting one of the following sub- menu options: Full Color (RGB) – Displays all channels. Red Channel – Displays the red channel. Blue Channel – Displays the blue channel. Green Channel – Displays the green channel.
+Reset Image,"Resets the currently selected image to its original display settings including zoom, window/level, and orientation."
+Reset All,"Resets all of the images to their original display settings including zoom, window/level and orientation."
+Scroll,Scroll has the following options: Top Left - scroll to the top left corner of the image Top Right - scroll to the top right corner of the image Bottom Left - scroll to the bottom left corner of the image Bottom Right - scroll to the bottom right corner of the image Left - scroll to the left Right - scroll to the right Up - scroll up Down - scroll down
+Maximize Image,"Maximizes the current image (or if the current view is stack view, this changes the view to layout view). This option is not available if the current image is in the second stack."
+Stack Cine,Contains options for using the stack cine. This option is available only if the current view is a stack view. Stack Cine has the following options: Start - Start the stack cine loop. Stop - Stop the stack cine loop. Speed Up - Speed up the stack cine loop. Slow Down - Slow down the stack cine loop Range Start - Set the start position for the stack cine loop. Range End - Set the end position for the stack cine loop. Range Clear - Clear the image for the stack cine loop.
+First Image,Moves to the first image in the study.

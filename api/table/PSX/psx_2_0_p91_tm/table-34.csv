@@ -1,0 +1,8 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,TBL,Description
+Order Control,1,2,ID,R,N,0119,This will always be a new order. NW
+Placer Order Number,2,75,CM,R,N,,This is the Rx Index. See Key Terms for the definition of the Rx Index.
+Placer Group Number,4,22,EI,R,N,,"This field is two parts. The first part is the number of Rx’s in the patient order, the second number is the Sequence number of this Rx in the patient order. Example: this patient order has five Rx's in it, this Rx is the second Rx in the order so this field will be 5^2."
+Quantity Timing,7,200,TQ,R,N,,This field contains duration of the fill. Start date of the fill End date of the fill = Start date + days supply.
+Entered By,10,80,CN,R,N,,The entering clerk’s id number.
+Ordering Provider,12,80,CN,R,N,,The name of the ordering provider.
+Order Effective Date,15,26,TS,R,N,,The effective date of the order.

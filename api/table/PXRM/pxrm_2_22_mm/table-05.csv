@@ -1,0 +1,10 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7
+Syn.,,Name,,Option Name,,Description
+RA,Activate/Inactivate Reminders,,PXRM (IN)/ACTIVATE REMINDERS,,This option is used to make reminders active or inactive.,
+RE,Add/Edit Reminder Definition,,PXRM DEFINITION EDIT,,"This option is used to create or edit Clinical Reminder Definitions. Nationally distributed reminder definitions items all have a ""VA-""prefix. VA- for Ambulatory Care EP reminders and VA-\* for National Center for Health Promotion reminders.",
+RC,Copy Reminder Definition,,PXRM DEFINITION COPY,,"This option allows you to copy an existing reminder definition into a new reminder definition in the Clinical Reminder Definition file (#811.9). Once a new name is defined for the new reminder definition, the new reminder definition can be edited to reflect the local reminder definition.",
+RI,Inquire about Reminder Definition,,PXRM DEFINITION INQUIRY,,This option allows you to display a clinical reminder definition in an easy to read format.,
+RL,List Reminder Definitions,,PXRM DEFINITION LIST,,This option provides a brief summary of selected Clinical Reminder definitions.,
+RH,Reminder Edit History,,PXRM REMINDER EDIT HISTORY,,"This option allows you to display a reminder definition's edit history. Edit history was formerly displayed as part of the Definition Inquiry, but was removed and made available within this option.",
+ICS,Integrity Check Selected,,PXRM DEF INTEGRITY CHECK ONE,,This option lets the user select a reminder definition for integrity checking.,
+ICA,Integrity Check All,,PXRM DEF INTEGRITY CHECK ALL,,This option runs the integrity check for all reminder definitions on the system.,

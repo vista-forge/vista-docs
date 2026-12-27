@@ -1,0 +1,16 @@
+SEGMENT,NUMBER,FIELD ELEMENT NAME,FIELD DESCRIPTION
+,,,c. NTE||Totals indicator (T if NTE describes totals for run)~National Lab Test Code~Test Name from files 60 (Lab Test) or file 61.2 (Etiology Field)~Total number of tests performed. d. NTE||Totals indicator (T if NTE describes totals for run)~National Lab Test Code~”PATIENTS WITH “_Test Name from files 60 (Lab Test) or file 61.2 (Etiology Field)~Number of unique patients receiving this test e. NTE||Totals indicator (T if NTE describes totals for run)~Hepatitis Assessment~Total number of Hepatitis C Assessments
+OBR,1,Set ID-Observation Request (Seq #),"OBR Sequence Number The Set ID field is used to identify the number of repetitions of the OBR segment by HL7. The first OBR segment would have a Set ID value of 1, the next would have a value of 2, etc."
+,2,Test Name,The name of the lab test performed.
+,3,Accession Date,Accession Date
+,4,Specimen,Specimen
+,5,Accession Number,Accession Number
+OBX,1,Set Id-Observational,"OBX Sequence Number The Set ID field is used to identify the number of repetitions of the OBX segment by HL7. The first OBX segment would have a Set ID value of 1, the next would have a value of 2, etc."
+,2,Value Type,CE or ST
+,3,Test Name,The name of the lab test performed.
+,4,LOINC Code,LOINC Code
+,5,LOINC Name,LOINC Name
+,6,Test Result,Result of the test performed or the MIC value.
+,7,Units,Units
+,8,Abnormal Flags,Abnormal Flags
+,9,Verified Date/Time,The date/time that the test was verified.

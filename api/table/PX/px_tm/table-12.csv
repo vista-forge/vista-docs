@@ -1,0 +1,97 @@
+ELEMENTS,ATTRIBUTES,CONTENT
+TOTAL ITEMS,,Number of immunization records being returned.
+FACILITY ID,,Institution #4 Station Number (The system’s default Institution.)
+BOOKMARK,,String. (To return next n number of records after bookmark.)
+PATIENT,,
+FACILITY[n],NAME,Institution #4 Name (All known VA facilities where a patient visited in the last 12 months; pulled from the Treating Facility File (#391.91)).
+,STATION NUMBER,Institution #4 Station Number
+"NAME (Last, First M)",,Patient #2 Name
+ADDRESS,STREET 1,Patient #2 Street Address 1
+,STREET 2,Patient #2 Street Address 2
+,STREET 3,Patient #2 Street Address 3
+,CITY,Patient #2 City
+,STATE,Patient #2 State
+,ZIP,Patient #2 Zip
+PHONE,,Patient #2 Phone Residence
+ICN,,Patient #2 Integration Control Number (with checksum)
+DFN,,Patient #2 IEN
+DOB,,Patient #2 Date of Birth
+SEX,,Patient #2 Sex
+RACE[n],NAME,Patient #2 Race Information
+,HL7 CODE,Race #10 HL7 Value
+ETHNICITY[n],NAME,Patient #2 Ethnicity Information
+,HL7 CODE,Ethnicity #10.2 HL7 Value
+PLACE OF BIRTH,CITY,Patient #2 Place of Birth[City]
+,STATE,Patient #2 Place of Birth[State]
+MOTHER MAIDEN NAME,,Patient #2 Mother's Maiden Name
+DATE OF DEATH,,Patient #2 Date of Death
+SUPPORT[n],TYPE,NOK = Next of Kin ECON = Emergency Contact
+,NAME,string
+,RELATIONSHIP,string
+,PHONE,string
+,STREET 1,string
+,STREET 2,string
+,STREET 3,string
+,CITY,string
+,STATE,State #5 Name
+,ZIP,string
+IMMUNIZATION,,
+ID,,V Immunization #9000010.11 IEN
+IMMUNIZATION,IEN,Immunization #9999999.14 IEN
+,NAME,Immunization #9999999.14 Name
+CVX,,Immunization File #9999999.14 CVX Code
+FACILITY,NAME,Institution #4 Name (Administering facility)
+,STATION NUMBER,Institution #4 Station Number
+INFO SOURCE,IEN,Immunization Info Source #920 IEN
+,NAME,Immunization Info Source #920 Name
+,HL7 CODE,Immunization Info Source #920 HL7 Code
+COMPLETION STATUS,,"""COMPLETE"" (Currently stuffing all records with ""COMPLETE"".)"
+MANUFACTURER,IEN,Imm Manufacturer #9999999.04 IEN
+,NAME,Imm Manufacturer #9999999.04 Name
+,MVX CODE,Imm Manufacturer #9999999.04 MVX Code
+ADMINISTERED DATE TIME,,V Immunization #9000010.11 Event Date and Time If Event Date and Time is null then default to Visit Date/Time.
+LOT NUMBER,IEN,Immunization Lot #9999999.41 IEN
+,NAME,Immunization Lot #9999999.41 Lot Number
+SERIES,,"PARTIALLY COMPLETE, COMPLETE, BOOSTER, SERIES 1-8"
+DOSE,,V Immunization #9000010.11 Dose
+DOSE UNITS,,V Immunization #9000010.11 Dose Units
+EXPIRATION DATE,,Immunization Lot #9999999.41 Expiration Date
+ADMIN ROUTE,IEN,Imm Administration Route #920.2 IEN
+,NAME,Imm Administration Route #920.2 Route
+,HL7 CODE,Imm Administration Route #920.2 HL7 Code
+ADMIN SITE,IEN,Imm Administration Site (Body) # 920.3 IEN
+,NAME,Imm Administration Site (Body) # 920.3 Site
+,HL7 CODE,Imm Administration Site (Body) # 920.3 HL7 Code
+ENCOUNTER PROVIDER,IEN,New Person #200 IEN
+,NAME,New Person #200 Name
+,NPI,New Person #200 NPI
+,VPID,New Person #200 VPID
+DOCUMENTER,IEN,New Person #200 IEN
+,NAME,New Person #200 Name
+,NPI,New Person #200 NPI
+,VPID,New Person #200 VPID
+DATE RECORDED,,"V Immunization #9000010.11, Date and Time Recorded"
+DATA SOURCE,IEN,PCE Data Source #839.7 IEN
+,NAME,PCE Data Source #839.7 Source Name
+VACCINE GROUPS[n],,Immunization #9999999.14 Vaccine Group Name
+WARNING ACK,,V Immunization #9000010.11 Warning Acknowledged
+OVERRIDE REASON,,V Immunization #9000010.11 Warning Override Reason
+CODING SYSTEM[n],Name of coding system (e.g. CPT),Immunization #9999999.14 Coding System
+COMMENTS,,V Immunization #9000010.11 Comments
+CONTRAINDICATED,,V Immunization #9000010.11 Contraindicated
+LOCATION,IEN,Hospital Location #44 IEN
+,NAME,Hospital Location #44 Name
+REACTION,,V Immunization #9000010.11 Reaction
+ORDERING PROVIDER,IEN,New Person #200 IEN
+,NAME,New Person #200 Name
+,NPI,New Person #200 NPI
+,VPID,New Person #200 VPID
+VIS OFFERED[n],DATE OFFERED,"V Immunization File #9000010.11, Sub-file 9000010.112 Date VIS Offered/Given"
+,IEN,Vaccine Information Statement #920 IEN
+,NAME,Vaccine Information Statement #920 Name
+,EDITION DATE,Vaccine Information Statement #920 Edition Date
+,LANGUAGE,Language #.85 Name
+VISIT,,Visit #9000010 IEN
+VISIT DATE TIME,,Visit #9000010 IEN Visit/Admit Date &Time
+PATIENT,DFN,Patient #2 IEN
+,NAME,Patient #2 Name

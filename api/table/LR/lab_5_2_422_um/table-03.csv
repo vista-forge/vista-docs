@@ -1,0 +1,11 @@
+**Glossary of Terms**,**Description**
+**Sections:**,"Anatomic Pathology (AP) work is divided into four areas or sections: Surgical Pathology, Cytology (Cytopathology), Electron Microscopy, and Autopsy Pathology."
+**Security Key:**,"Level of security that can be applied to menu options. Options can be locked with a security key. Only users given the appropriate key can use a locked option. If the user does not have the key, then even if the locked option is on the user's menu, the user cannot to use it. Options that provide specialized or supervisory access are usually locked with a security key."
+**SF 515:**,"Standard Form 515. Anatomic Pathology report format design for the Cytology, Electron Microscopy, and Surgical Pathology sections."
+**SNOMED:**,Systematized Nomenclature of Medicine
+**SNOMED CT:**,Systemized Nomenclature of Medicine Clinical Terms
+**Supplementary Report:**,An electronically signed report that adds additional data to the original report. The additions do not change any data that had been previously verified. This supplement becomes part of the whole report.
+**TIU:**,Text Integration Utility
+**VA:**,Department of Veterans Affairs
+,
+**VA FileMan:**,"A set of programs used to enter, maintain, access, and manipulate a (also called database management system consisting of files. A package of on-line VA FileMan) computer routines written in the MUMPS language which can be used as a stand-alone database system or as a set of application utilities. In either form, such routines can be used to define, enter, edit, and retrieve information from a set of computer-stored files."

@@ -1,0 +1,10 @@
+col_1,col_2,col_3,col_4,col_5
+E1a,E1a<4,"You are reporting that the patient has had less than 4 years of education, this is rare. Please review this; did you include home schooling, grade school, etc.? Do you want to change E1?",Yes/No,"Pop-up after E1b is entered. If ""Yes"", the cursor moves to E1a. If ""No"", cursor moves to E2."
+,,,,
+E4 and E5,E4=0 and E5=1,"If the client does not have a driver's license, E5 is always coded as ""No"". This is because E5 asks about the car as a way of evaluating ability to travel to and from a job. If the client does not have a license, they cannot ""get credit"" for having a car! The computer has made this change for you.",OK,Pop-up after E5 is entered. This is a forced change – there is not an option to leave E5=1 if E4=0.
+,,,,
+E8 and E9,E8=0 and E9=1,"In the last question (E8), you said no one contributes to the client's support, and in this question, you are saying the client gets most of his or her support from someone. Do you want to change your answer in E8?",Yes/No,"Pop-up after E9 is entered. If ""Yes"", the cursor moves to E8. If ""No"", cursor moves to E10."
+,,,,
+E11 and E12,E11=0 or 00 and E12>0,"In the last question (E11), you recorded that the patient was not paid for working at all in the past month. If this is the case, E12 is generally $ 0. Do you want to change E11?",Yes/No,"Pop-up after E12 is entered. If ""Yes"", the cursor moves to E11. If ""No"", cursor moves to E13."
+,,,,
+,"E11>0 and E12=0, 00, 000, or 0000","In the last question (E11), you recorded that the patient was paid for working this month. If this is the case, E12 is generally not $ 0, unless the patient has collected no money for their work. Do you want to change E12?",Yes/No,"Pop-up after E12 is entered. If ""Yes"", the cursor doesn’t move. If ""No"", cursor moves to E13."

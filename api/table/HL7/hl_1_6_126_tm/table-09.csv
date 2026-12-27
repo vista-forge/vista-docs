@@ -1,0 +1,30 @@
+**<u>Error Message</u>**,**<u>Error Description</u>**
+\$\$SAVE^HLOF777 FAILED!,All attempts to create a message header in HLO MESSAGE BODY File (#777) failed.
+\$\$SAVE^HLOF778 FAILED!,All attempts to create a message body in HLO MESSAGES File (#778) failed.
+BATCH ACKNOWLEDGEMENTS MUST USE \$\$BATCHACK^HLOAPI3,"For a batch message, a single message ack entry point was used instead of batch message ack entry point."
+DOMAIN NOT FOUND,Domain could not be found in DOMAIN File (#4.2).
+EVENT TYPE INVALID,"The Event Type is not three characters in length, as required by HL7."
+INVALID ACCEPT ACKNOWLEDGEMENT TYPE,Accept Ack Type of “NE” (never) or “AL” (always) is not used.
+INVALID ACK CODE,"Ack Code of “AA,” “AE,” or “AR” was not used."
+INVALID APPLICATION ACKNOWLEDGEMENT TYPE,Application Ack Type of “NE” (never) or “AL” (always) was not used.
+INVALID COUNTRY CODE,Country Code used is not three characters in length.
+INVALID ENCODING CHARACTERS,"Encoding Characters used are not four characters long, as required."
+INVALID EVENT CODE,"Event Code is not three characters long, as required."
+INVALID FIELD SEPARATOR,"Field Separator is not one character long, as required."
+INVALID MESSAGE TYPE,"Message Type Code is not three characters in length, as required."
+INVALID PROCESSING MODE,Processing Mode value of ‘P’ (Production) or ‘T’ (Test) is not used.
+INVALID SEGMENT TYPE,"Segment name is not three characters long, as required."
+MESSAGE CONTROL ID MUST EXIST TO RETURN AN APPLICATION ACK,Message Control ID was not found in message parameters. Ack was not sent.
+MESSAGE CONTROL ID MUST EXIST TO RETURN AN APPLICATION ACK,Message Control ID was not found in header. Ack was not sent.
+MESSAGE NOT YET CREATED,SEND API call was invoked before message was created.
+MESSAGE TYPE INVALID,"Message Type code is not three characters in length, as required."
+"NO MESSAGES IN BATCH, SEGMENTS NOT ALLOWED",Attempt was made to add a segment to a batch message before creating the message.
+ORIGINAL MESSAGE TO ACKNOWLEDGE IS NOT IDENTIFIED,Unable to send Ack. IEN of original message is unknown.
+QUEUE PARAMETER IS MAX 20 LENGTH,Queue names cannot be longer than 20 characters.
+RECEIVING APPLICATION NOT DEFINED,Receiving application not defined in the HLO APPLICATION REGISTRY File (#779.2).
+SENDING APPLICATION IS REQUIRED,Sending Application parameter was not supplied.
+SENDING APPLICATION NOT FOUND IN THE APPLICATION REGISTRY,Sending Application was not found in the HLO APPLICATION REGISTRY File (#779.2).
+SUBSCRITPION REGISTRY IEN NOT PROVIDED,Subscription IEN was not supplied to SENDSUB API call.
+TRANSMISSION LINK FOR APPLICATION ACK CANNOT BE DETERMINED,All methods used for determining application Ack link were not successful.
+TRANSMISSION LINK FOR APPLICATION ACK CANNOT BE DETERMINED,All methods used for determining application Ack link were not successful.
+VERSION \> 20 CHARACTERS,Supplied version is over 20 characters long.

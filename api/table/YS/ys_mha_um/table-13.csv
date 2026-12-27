@@ -1,0 +1,32 @@
+Main Menu,col_2
+Alt-F,File Menu
+S,Select Patient
+U,Upload Results
+X,"Exit, close application"
+Alt-T,Tools Menu
+M,Metric Instrument Reviews
+O,Options
+Alt-H,Help Menu
+O,Online Support
+A,About
+Alt-I or I,Instrument Administrator
+Alt-R or R,Instrument Results Review
+Alt-A or A,Addiction Severity Index Manager
+Alt-F4,"Exit, close application"
+Instrument Administrator,
+Alt-F,File Menu
+S,Select Patient
+P,Print a blank instrument
+X,Exit
+Alt-T,Tools Menu
+M,METRIC Instrument Reviews
+B,Battery Wizard
+O,Options
+Alt-H,Help Menu
+I,Instrument Description
+O,Online Support
+A,About
+Alt-B,Instruments Ordered By
+Alt-I,Interviewer
+Alt-D,Date of Administration
+Alt-L,Visit Location

@@ -1,0 +1,17 @@
+Pending Order – National Override in effect,"When there is a National Override in effect for No ANC results in the last seven days, the pharmacist receives a pending order a written order to dispense at the patient’s normal frequency."
+,
+Pharmacist not authorized,"If the pharmacist is not authorized with the PSOLOCKCLOZ key, this message is displayed: You Are Not Authorized to Override! See Clozapine Manager with PSOLOCKCLOZ key. A Pending Order is returned to pending status, while a written order issues a hard stop and the order is deleted and not processed."
+,
+Prompt to override for No ANC results,"After the labs are displayed, the pharmacist is prompted to override the No ANC condition with this message: Now doing clozapine Order checks. Please wait… Permission to dispense clozapine has been authorized by NCCC Override reason: NCCC AUTHORIZED Do you want to override and issue this order? Y/N."
+,
+Pharmacist elects not to override,"If the pharmacist selects ‘No’ and does not want to override, a hard stop is issued and the Pending Order is returned to pending status."
+,
+Pharmacist prompted to enter Approving Member,The pharmacist is prompted to enter the name of an Approving Member of the Clozapine team. The list of authorized users with the PSOLOCKCLOZ key is retrieved by entering a partial name or entering ‘??’ Approving member
+,
+Pharmacist enters Remarks/Special Instructions,The pharmacist is required to enter free text in the Remarks field with a limit of 200 characters. Remarks/Special Instructions
+,
+Dispense Clozapine at patient’s normal frequency,The pharmacist is prompted to verify the order and dispense the patient’s normal frequency of Clozapine.
+,
+Auto-notification to Provider and Approving Member,The system sends an auto notification to the provider and Approving Member via VistA Alerts that the order has been dispensed. See Auto-Notify Provider and Approving Member.
+,
+Store and transmit patient data,"Patient data is stored in the long-term temporary global and transmitted to the National Clozapine data files nightly, including the override reason code: (7) NCCC APPROVED See VistA Daily Clozapine Transmission."

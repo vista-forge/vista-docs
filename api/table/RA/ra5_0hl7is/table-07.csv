@@ -1,0 +1,48 @@
+Seq,Len,DT,Usage,Cardinality,TBL#,Item #,Element Name
+1,4,SI,R,[1..1],,00237,Set ID ‑ OBR
+2,22,EI,R,[1..1],,00216,Placer Order Number
+3,22,EI,R,[1..1],,00217,Filler Order Number
+4,250,CE,R,[1..1],,00238,Universal Service Identifier
+5,2,ID,R,[1..1],,00239,Priority - OBR
+6,26,TS,X,[0..0],,00240,Requested Date/Time
+7,26,TS,X,[0..0],,00241,Observation Date/Time
+8,26,TS,X,[0..0],,00242,Observation End Date/Time
+9,20,CQ,X,[0..0],,00243,Collection Volume
+10,250,XCN,X,[0..0],,00244,Collector Identifier
+11,1,ID,X,[0..0],0065,00245,Specimen Action Code
+12,250,CE,X,[0..0],,00246,Danger Code
+13,300,ST,X,[0..0],,00247,Relevant Clinical Information
+14,26,TS,X,[0..0],,00248,Specimen Received Date/Time
+15,300,CM,RE,[0..1],0070 0163 0369,00249,Specimen Source
+16,250,XCN,R,[1..1],,00226,Ordering Provider
+17,250,XTN,RE,[0..8],,00250,Order Callback Phone Number
+18,60,ST,R,[1..1],,00251,Placer Field 1
+19,60,ST,R,[1..1],,00252,Placer Field 2
+20,60,ST,R,[1..1],,00253,Filler Field 1
+21,60,ST,R,[1..1],,00254,Filler Field 2
+22,26,TS,X,[0..0],,00255,Results Rpt/Status Chng - Date/Time
+23,40,CM,X,[0..0],,00256,Charge to Practice
+24,10,ID,RE,[0..1],0074,00257,Diagnostic Serv Sect ID
+25,1,ID,X,[0..0],0123,00258,Result Status
+26,400,CM,X,[0..0],,00259,Parent Result
+27,200,TQ,R,[1..1],,00221,Quantity/Timing
+28,250,XCN,X,[0..0],,00260,Result Copies To
+29,200,CM,RE,[0..1],,00222,Parent
+30,20,ID,RE,[0..1],0124,00262,Transportation Mode
+31,250,CE,R,[1..1],,00263,Reason for Study
+32,200,CM,X,[0..0],,00264,Principal Result Interpreter
+33,200,CM,X,[0..0],,00265,Assistant Result Interpreter
+34,200,CM,X,[0..0],,00266,Technician
+35,200,CM,X,[0..0],,00267,Transcriptionist
+36,26,TS,X,[0..0],,00268,Scheduled Date/Time
+37,4,NM,X,[0..0],,01028,Number of Sample Containers
+38,250,CE,X,[0..0],,01029,Transport Logistics of Collected Sample
+39,250,CE,X,[0..0],,01030,Collector’s Comment
+40,250,CE,X,[0..0],,01031,Transport Arrangement Responsibility
+41,30,ID,X,[0..0],0224,01032,Transport Arranged
+42,1,ID,X,[0..0],0225,01033,Escort Required
+43,250,CE,X,[0..0],,01034,Planned Patient Transport Comment
+44,250,CE,X,[0..0],0088,00393,Procedure Code
+45,250,CE,X,[0..0],0340,01316,Procedure Code Modifier
+46,250,CE,X,[0..0],0411,01474,Placer Supplemental Service Information
+47,250,CE,X,[0..0],0411,01475,Filler Supplemental Service Information

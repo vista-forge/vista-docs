@@ -1,0 +1,11 @@
+SUBSCRIPT,DESCRIPTION,REQ/OPT,DATA FORMAT
+"“EXAM”,i,”EXAM”)",Exam,R,Pointer to Exam file (9999999.15)
+"“EXAM”,i,”RESULT”)",Result,O,Set of Codes A=ABNORMAL N=NORMAL
+"“EXAM”,i,”EVENT D/T”)",Date/Time exam was performed,O,FileManager Internal Format for date/time
+"“EXAM”,i,”COMMENT”)",Comment,O,Free Text (1-245 characters)
+"""EXAM"",i,""ORD PROVIDER"")",The provider who ordered the exam,O,Pointer to New Person file (#200)
+"""EXAM"",i,""ENC PROVIDER"")",The provider who performed the exam,O,Pointer to New Person file (#200)
+"“EXAM”,i,”MAGNITUDE”)",The size of the measurement associated with the exam,O,"Numeric (in the range defined by Minimum Value, Maximum Value, and Maximum Decimals)"
+"“EXAM”,i,”PKG”)",Package,O,"A pointer to the Package file #(9.4), or the name of the package, or the Prefix. This only needs to be included if it is different than the Package stored with the Visit. Note that this field is uneditable, once it has been set it, cannot be changed"
+"“EXAM”,i,”SOURCE”)",Source,O,"A pointer to the PCE Data Source file (#839.7) or a string of text (3-64 characters) identifying the source of the data. The text is the SOURCE NAME field (.01) of the PCE Data Source file (#839.7). If the SOURCE currently does not exist in the file, it will be added. This only needs to be included if it is different than the Data Source stored with the Visit. Note that this field is uneditable, once it has been set it, cannot be changed"
+"“EXAM”,i,”DELETE”)",This is a flag that denotes deletion of the V Exam entry,O,[ 1 | null ]

@@ -1,0 +1,10 @@
+col_1,col_2,col_3
+Error Number,Field Number,Edit Description
+ZPC *Segment Deletes*,,
+300M,Provider Assignment ID,Required. Must be a valid station number followed by a dash then all numerics.
+,Provider ID,Will be null
+3,Date Provider Assigned,Will be null
+3,Date Provider Unassigned,Will be null
+3,Provider Type Code,Will be null
+3,Provider Person Class (seq 6 comp1),Will be null
+360M,Provider Person Class (seq 6 comp 2),Will be null

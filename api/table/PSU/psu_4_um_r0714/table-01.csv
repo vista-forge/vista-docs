@@ -1,0 +1,37 @@
+IV STATISTICS DATA FIELD SPECIFICATIONS
+DATA ELEMENT
+Sender
+Start Date of Order
+IV Order #
+Order Indicator
+IV Type
+Outpatient IV
+Patient SSN
+Dosing Instructions (schedule or infusion rate)
+Provider ID (SSN)
+Net Dispensing Occurrences
+VA Product Name
+VA Drug Class
+NDC
+Formulary/Non-Formulary Indicator
+National Formulary Indicator
+National Formulary Restriction
+IV Additive or Solution Print Name
+IV Additive or Solution Indicator
+Generic Drug Name
+Drug Unit
+Drug Cost Per Unit
+Total Net Units Dispensed
+VISN Formulary Indicator
+DEA Special Handling
+Patient ICN
+Provider Local IEN
+Stop Date/Time of Order
+# of IV Bag/Syringes Dispensed
+# of IV Bag/Syringes Recycled
+# of IV Bag/Syringes Destroyed
+# of IV Bag/Syringes Cancelled
+Total Units Dispensed
+Total Units Recycled
+Total Units Destroyed
+Total Units Cancelled

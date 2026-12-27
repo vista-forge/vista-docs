@@ -1,0 +1,2 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VISTA DESCRIPTION
+1,80,CM,R,Y,,Error Code and Location,Segment ID (ST) Sequence (NM) 4 numbers long. Strip off leading zeros on VISTA side. Field position (NM) Code identifying error (CE) (See PCMM Error Code Table (section 1.4.2))

@@ -1,0 +1,14 @@
+col_1,col_2
+data field,"A block component that is the means by which data from V*IST*A is printed to the form, such as the patient's name. The data is obtained at the time the form is printed (i.e., it is not stored with the form) and can be particular to the patient. A data field can have subfields, which are conceptually a collection of related data fields. Attributes include label, label type (underline, bold, invisible), position, data area, data length and position (area on the form allocated to the data), item number, and package interface (the routine used to get the data)."
+,
+data qualifiers,"A selection list component. Example: with data qualifiers, a diagnosis can be designated as either primary or secondary."
+,
+dynamic selection lists,"Lists used to print the patient's active problems, insurance policies, providers assigned to the clinic, etc. Dynamic lists provide the capability of scanning data such as patient's active problems. They also provide an easier method of printing lists of data such as SC disabilities, as compared to using data fields."
+,
+encounter form,A paper form used to display data pertaining to an outpatient visit and to collect additional data pertaining to that visit.
+,
+entry action,An attribute of a package interface. It is MUMPS code that is executed before the interface's entry point is executed.
+,
+exit action,An attribute of a package interface. It is MUMPS code that is executed after the interface's entry point is executed.
+,
+form line,"A block component. A straight line that will be printed to the form. Attributes include orientation (horizontal, vertical), position, and length."

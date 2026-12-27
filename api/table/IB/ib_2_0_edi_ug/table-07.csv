@@ -1,0 +1,8 @@
+When ACC receives an NPI value labeled:,Look up …,"If found, then …","If found, but missing taxonomy then …","If not found at all, then …","If found in second file, then …","If found in second file, but missing taxonomy or person class then …","If still not found in VistA, then what?"
+REFERRING PROVIDER,the VA Provider in New person file,Add to claim,Use the non-VA provider file,Use the non-VA provider file,Add to claim,Condition code 27,Condition code 4
+OPERATING PROVIDER,In the Non-VA Provider file,Add to claim,Condition code 27,Condition code 4,n/a,n/a,n/a
+RENDERING PROVIDER,In the Non-VA Provider file,Add to claim,Condition code 27,Condition code 4,n/a,n/a,n/a
+ATTENDING PROVIDER,the VA Provider in New person file,Add to claim,Use the non-VA provider file,Use the non-VA provider file,Add to claim,Condition code 27,Condition code 4
+SUPERVISING PROVIDER,In the Non-VA Provider file,Add to claim,Condition code 27,Condition code 4,n/a,n/a,n/a
+OTHER OPERATING PROVIDER,In the Non-VA Provider file,Add to claim,Condition code 27,Condition code 4,n/a,n/a,n/a
+ASSISTANT SURGEON PROVIDER,In the Non-VA Provider file,Add to claim,Condition code 27,Condition code 4,n/a,n/a,n/a

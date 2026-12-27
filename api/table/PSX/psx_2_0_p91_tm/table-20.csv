@@ -1,0 +1,9 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+Placer Appointment ID,1,75,EI,R,,,,This is the Station ID.
+Request Event Reason,6,200,CE,O,,,,This is the code for the type of scheduling event. See table below.
+Requested Start Date/Time Range,11,53,DR,O,Y,,,This is the Date/Time the transmission schedule will begin.
+Repeating Interval,13,100,RI,O,,,,"Repeating Interval. See Chapter 4, Section 4.4.2."
+Placer Contact Person,15,48,XCN,R,Y,,,Name of the Point of Contact from the Medical Center. Format ^LAST NAME^FIRST NAME^MI^SUFFIX.
+Placer Contact Phone Number,16,40,XTN,O,Y,,,Phone Number of the point of contact in sequence 15.
+Entered By Person,19,48,XCN,R,Y,,,The person who initiated the request. Format ^LAST NAME^FIRST NAME^MI^SUFFIX.
+Entered By Phone Number,20,40,XTN,O,Y,,,The phone number of the person initiating the request.

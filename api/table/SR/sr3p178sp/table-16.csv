@@ -1,0 +1,12 @@
+col_1,col_2,col_3
+**Data**,**Segment/Sequence \#**,**V*IST*A Mapping**
+**Scheduling Information:**,,
+Surgeon,ZIP-1 and 2,"Surgery field: SURGEON (#.14), FIRST ASST (#.15), SECOND ASST (#.16), ATTEND SURG (#.164)"
+Medical Specialty,OBX-5,Surgery field: MEDICAL SPECIALTY (#125)
+Surgical Specialty,OBX-5,Surgery field: SURGERY SPECIALTY (#.04)
+Number of Post Graduate Years for the Primary Surgeon,OBX-5,Surgery field: PGY OF PRIMARY SURGEON (#214)
+Anesthesiologist Supervise code,OBX-5,Surgery field: ANES SUPERVISE CODE (#.345)
+Patient Class,OBX-5,Surgery field: IN/OUT-PATIENT STATUS (#.011)
+Cancel Reason,OBX-5,Surgery field: CANCEL REASON (#18)
+Cancel Date,OBX-16,Surgery field: CANCEL DATE (#17)
+Anesthesia Personnel,ZIP-1 and 2,Surgery field: PRINC ANESTHETIST (#.31) and ANESTHESIOLOGIST SUPVR (#.34)

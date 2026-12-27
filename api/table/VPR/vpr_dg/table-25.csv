@@ -1,0 +1,29 @@
+Elements,Attributes,Content
+category,value,**CP**
+clinician \[m\],code,NEW PERSON (#200) ien
+,name,NEW PERSON (#200) Name
+,role,"**A**, **S**, or **C**"
+,officePhone,NEW PERSON (#200) Office Phone
+,analogPager,NEW PERSON (#200) Voice Pager
+,fax,NEW PERSON (#200) Fax Number
+,email,NEW PERSON (#200) Email Address
+,taxonomyCode,PERSON CLASS (#8932.1) X12 Code
+,providerType,PERSON CLASS (#8932.1) Provider Type
+,classification,PERSON CLASS (#8932.1) Classification
+,specialization,PERSON CLASS (#8932.1) Area of Specialization
+,service,NEW PERSON (#200) Service/Section
+content,,word-processing text
+documentClass,value,**CLINICAL PROCEDURES**
+facility,code,INSTITUTION (#4) Station Number
+,name,INSTITUTION (#4) Name
+id,value,Medicine package (#69\*.\*) variable pointer
+localTitle,value,PROCEDURE/SUBSPECIALTY (#697.2) Name
+loinc,value,LOINC code
+nationalTitle,code,**4696566**
+,name,**PROCEDURE REPORT**
+nationalTitleService,code,**4696471**
+,name,**PROCEDURE**
+nationalTitleType,code,**4696123**
+,name,**REPORT**
+referenceDateTime,value,VA FileMan **date.time**
+status,value,string

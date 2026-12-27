@@ -1,0 +1,16 @@
+SEQ,DT,TBL#,Component Name,CCR
+1,ST,0005,Identifier,
+2,ST,,Text,
+3,ST,,Name of Coding System,N/A
+4,ST,,Alternate Identifier,N/A
+5,ST,,Alternate Text,N/A
+6,ST,,Name of Alternate Coding System,N/A
+Definition:,This field is populated in the following cases only:,,,
+Inpatient:,"Bed Section, if OBX-3 contains “INOTR^Other Diagnosis” or “INBED^Bedsection Diagnosis”",,,
+Laboratory Data:,Unit of the observation value,,,
+Microbiology:,"Quantity (free text), if OBX-3 contains any of these values: “FUNG^Fungus-Yeast” “MYCO^Mycobacterium” “PARQ^Stage”",,,
+Vitals:,Value in metric system,,,
+Examples:,Inpatient:,94^INTERMEDIATE MEDICINE – LTC,,
+Laboratory Data:,GM/DL,,,
+Microbiology:,,,,
+Vitals:,182.88,,,

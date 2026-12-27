@@ -1,0 +1,11 @@
+col_1,col_2
+**V. 1.5 Interface Method**,**V. 1.6 Interface Method**
+One sender and one receiver per message.,"One sender, one or more receivers."
+Sender and receiver must be on different systems.,Sender and receiver can be on the same or different systems.
+Messages must go through a communications protocol.,Messages sent to applications on the same system do not have to go through a communications protocol.
+No support for event types.,Event types are supported.
+"Applications for ""other"" systems are stored in File \#770 (Non-DHCP Application Parameter).","Applications for ""other"" systems are stored in File \#771 (HL7 Application Parameter)."
+Communications parameters are stored along with the application in File \#770.,"Communications parameters are stored in links, in File \#870. They can be shared by multiple applications."
+Supported LLPs: HLLP and MailMan.,"Supported LLPs: HLLP, MailMan, X3.28, and MLLP over TCP/IP ."
+MailMan Server option: HL SERVER.,MailMan Server option: HL V16 SERVER.
+Interface Editing: through VA FileMan.,Interfaces are edited through a set of ListMan options (1.6 upon release) or through a streamlined set of ScreenMan options (after HL\*1.6\*57).

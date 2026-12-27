@@ -1,0 +1,722 @@
+IEN,Status,VA Code,NUCC X12 Code,Provider Type,Classification,Specialty,CMS Specialty Code
+144,Active,V115500,390200000X,Allopathic and Osteopathic Physicians,"Resident, Allopathic (includes Interns, Residents, Fellows)",,01
+145,Active,V115600,390200000X,Allopathic and Osteopathic Physicians,"Resident, Osteopathic (includes Interns, Residents, Fellows)",,01
+180,Active,V120100,211D00000X,Podiatric Medicine & Surgery Service Providers,"Assistant, Podiatric",,
+181,Active,V120200,213E00000X,Podiatric Medicine & Surgery Service Providers,Podiatrist,,48
+185,Active,V120204,213ES0103X,Podiatric Medicine & Surgery Service Providers,Podiatrist,Foot & Ankle Surgery,48
+186,Active,V120205,213ES0131X,Podiatric Medicine & Surgery Service Providers,Podiatrist,Foot Surgery,48
+190,Active,V120209,213EP1101X,Podiatric Medicine & Surgery Service Providers,Podiatrist,Primary Podiatric Medicine,48
+191,Active,V120210,213EP0504X,Podiatric Medicine & Surgery Service Providers,Podiatrist,Public Medicine,48
+192,Active,V120211,213ER0200X,Podiatric Medicine & Surgery Service Providers,Podiatrist,Radiology,48
+193,Active,V120212,213ES0000X,Podiatric Medicine & Surgery Service Providers,Podiatrist,Sports Medicine,48
+194,Active,V020000,111N00000X,Chiropractic Providers,Chiropractor,,35
+195,Active,V020100,111NI0900X,Chiropractic Providers,Chiropractor,Internist,35
+196,Active,V020200,111NN0400X,Chiropractic Providers,Chiropractor,Neurology,35
+197,Active,V020300,111NN1001X,Chiropractic Providers,Chiropractor,Nutrition,35
+198,Active,V020400,111NX0100X,Chiropractic Providers,Chiropractor,Occupational Health,35
+199,Active,V020500,111NX0800X,Chiropractic Providers,Chiropractor,Orthopedic,35
+200,Active,V020600,111NR0200X,Chiropractic Providers,Chiropractor,Radiology,35
+201,Active,V020700,111NS0005X,Chiropractic Providers,Chiropractor,Sports Physician,35
+202,Active,V020800,111NT0100X,Chiropractic Providers,Chiropractor,Thermography,35
+203,Active,V100000,363A00000X,Physician Assistants & Advanced Practice Nursing Providers,Physician Assistant,,97
+204,Active,V100200,363AS0400X,Physician Assistants & Advanced Practice Nursing Providers,Physician Assistant,Surgical Technologist,97
+205,Active,V100100,363AM0700X,Physician Assistants & Advanced Practice Nursing Providers,Physician Assistant,Medical,97
+207,Active,V030100,126800000X,Dental Providers,Dental Assistant,,
+208,Active,V030200,124Q00000X,Dental Providers,Dental Hygienist,,
+209,Active,V030300,390200000X,Dental Providers,Dental Resident,,
+210,Active,V030400,126900000X,Dental Providers,Dental Laboratory Technician,,
+211,Active,V030500,122300000X,Dental Providers,Dentist,,C5
+212,Active,V030501,1223E0200X,Dental Providers,Dentist,Endodontics,C5
+213,Active,V030502,1223G0001X,Dental Providers,Dentist,General Practice,C5
+214,Active,V030504,1223S0112X,Dental Providers,Dentist,Oral and Maxillofacial Surgery,19
+215,Active,V030503,1223P0106X,Dental Providers,Dentist,Oral and Maxillofacial Pathology,C5
+216,Active,V030505,1223X0400X,Dental Providers,Dentist,Orthodontics and Dentofacial Orthopedics,C5
+217,Active,V030506,1223P0221X,Dental Providers,Dentist,Pediatric Dentistry,C5
+218,Active,V030507,1223P0300X,Dental Providers,Dentist,Periodontics,C5
+219,Active,V030508,1223P0700X,Dental Providers,Dentist,Prosthodontics,C5
+220,Active,V030509,1223D0001X,Dental Providers,Dentist,Dental Public Health,C5
+221,Active,V030600,122400000X,Dental Providers,Denturist,,19
+223,Active,V060100,156FC0801X,Eye and Vision Services Providers,Technician/Technologist,Contact Lens Fitter,
+224,Active,V060200,156FC0800X,Eye and Vision Services Providers,Technician/Technologist,Contact Lens,
+225,Active,V060300,156FX1700X,Eye and Vision Services Providers,Technician/Technologist,Ocularist,
+226,Active,V060400,156FX1101X,Eye and Vision Services Providers,Technician/Technologist,Ophthalmic Assistant,
+227,Active,V060500,156FX1100X,Eye and Vision Services Providers,Technician/Technologist,Ophthalmic,
+228,Active,V060600,156FX1800X,Eye and Vision Services Providers,Technician/Technologist,Optician,96
+230,Active,V060800,152W00000X,Eye and Vision Services Providers,Optometrist,,41
+231,Active,V060802,152WL0500X,Eye and Vision Services Providers,Optometrist,Low Vision Rehabilitation,41
+232,Active,V060805,152WS0006X,Eye and Vision Services Providers,Optometrist,Sports Vision,41
+234,Active,V060804,152WP0200X,Eye and Vision Services Providers,Optometrist,Pediatrics,41
+235,Active,V060803,152WX0102X,Eye and Vision Services Providers,Optometrist,Occupational Vision,41
+236,Active,V060806,152WV0400X,Eye and Vision Services Providers,Optometrist,Vision Therapy,41
+237,Active,V060900,156FX1900X,Eye and Vision Services Providers,Technician/Technologist,Orthoptist,
+239,Active,V140100,231H00000X,"Speech, Language and Hearing Service Providers",Audiologist,,64
+240,Active,V140200,237600000X,"Speech, Language and Hearing Service Providers",Audiologist-Hearing Aid Fitter,,
+241,Active,V140300,237700000X,"Speech, Language and Hearing Service Providers",Hearing Instrument Specialist,,
+243,Active,V140500,235Z00000X,"Speech, Language and Hearing Service Providers",Speech-Language Pathologist,,15
+244,Active,V140600,2355S0801X,"Speech, Language and Hearing Service Providers",Specialist/Technologist,Speech-Language Assistant,
+246,Active,V090100,183500000X,Pharmacy Service Providers,Pharmacist,,87
+248,Active,V090102,1835N0905X,Pharmacy Service Providers,Pharmacist,Nuclear,87
+249,Active,V090103,1835N1003X,Pharmacy Service Providers,Pharmacist,Nutrition Support,87
+250,Active,V090104,1835P1200X,Pharmacy Service Providers,Pharmacist,Pharmacotherapy,87
+251,Active,V090105,1835P1300X,Pharmacy Service Providers,Pharmacist,Psychiatric,87
+259,Active,V070101,163WP0809X,Nursing Service Providers,Registered Nurse,"Psych/Mental Health, Adult",
+260,Active,V070600,163WA2000X,Nursing Service Providers,Registered Nurse,Administrator,
+264,Active,V070300,163WM1400X,Nursing Service Providers,Registered Nurse,Nurse Massage Therapist (NMT),
+274,Active,V070900,163W00000X,Nursing Service Providers,Registered Nurse,,
+275,Active,V070901,163WA0400X,Nursing Service Providers,Registered Nurse,Addiction (Substance Use Disorder),
+276,Active,V070902,163WP2201X,Nursing Service Providers,Registered Nurse,Ambulatory Care,
+277,Active,V070903,163WW0101X,Nursing Service Providers,Registered Nurse,"Women's Health Care, Ambulatory",
+278,Active,V070904,163WC3500X,Nursing Service Providers,Registered Nurse,Cardiac Rehabilitation,
+279,Active,V070905,163WC0400X,Nursing Service Providers,Registered Nurse,Case Management,
+280,Active,V070906,163WC1400X,Nursing Service Providers,Registered Nurse,College Health,
+281,Active,V070907,163WC1500X,Nursing Service Providers,Registered Nurse,Community Health,
+282,Active,V070908,163WC2100X,Nursing Service Providers,Registered Nurse,Continence Care,
+283,Active,V070909,163WC0200X,Nursing Service Providers,Registered Nurse,Critical Care Medicine,
+284,Active,V070910,163WD0400X,Nursing Service Providers,Registered Nurse,Diabetes Educator,
+285,Active,V070911,163WE0003X,Nursing Service Providers,Registered Nurse,Emergency,
+286,Active,V070912,163WE0900X,Nursing Service Providers,Registered Nurse,Enterostomal Therapy,
+287,Active,V070913,163WF0300X,Nursing Service Providers,Registered Nurse,Flight,
+288,Active,V070914,163WG0100X,Nursing Service Providers,Registered Nurse,Gastroenterology,
+289,Active,V070915,163WG0000X,Nursing Service Providers,Registered Nurse,General Practice,
+290,Active,V070916,163WG0600X,Nursing Service Providers,Registered Nurse,Gerontology,
+291,Active,V070917,163WH0500X,Nursing Service Providers,Registered Nurse,Hemodialysis,
+292,Active,V070918,163WX0002X,Nursing Service Providers,Registered Nurse,"Obstetric, High-Risk",
+293,Active,V070919,163WH0200X,Nursing Service Providers,Registered Nurse,Home Health,A4
+294,Active,V070920,163WH1000X,Nursing Service Providers,Registered Nurse,Hospice,A4
+295,Active,V070921,163WI0600X,Nursing Service Providers,Registered Nurse,Infection Control,
+296,Active,V070922,163WX0003X,Nursing Service Providers,Registered Nurse,"Obstetric, Inpatient",
+297,Active,V070923,163WI0500X,Nursing Service Providers,Registered Nurse,Infusion Therapy,
+298,Active,V070924,163WL0100X,Nursing Service Providers,Registered Nurse,Lactation Consultant,
+299,Active,V070925,163WN0003X,Nursing Service Providers,Registered Nurse,"Neonatal, Low-Risk",
+300,Active,V070926,163WM0102X,Nursing Service Providers,Registered Nurse,Maternal Newborn,
+301,Active,V070927,163WM0705X,Nursing Service Providers,Registered Nurse,Medical-Surgical,
+302,Active,V070928,163WN0002X,Nursing Service Providers,Registered Nurse,Neonatal Intensive Care,
+303,Active,V070929,163WN0300X,Nursing Service Providers,Registered Nurse,Nephrology,
+304,Active,V070930,163WN0800X,Nursing Service Providers,Registered Nurse,Neuroscience,
+305,Active,V070931,163WC1600X,Nursing Service Providers,Registered Nurse,Continuing Education/Staff Development,
+306,Active,V070932,163WN1003X,Nursing Service Providers,Registered Nurse,Nutrition Support,
+307,Active,V070933,163WX0106X,Nursing Service Providers,Registered Nurse,Occupational Health,
+308,Active,V070934,163WX0200X,Nursing Service Providers,Registered Nurse,Oncology,
+310,Active,V070936,163WX1100X,Nursing Service Providers,Registered Nurse,Ophthalmic,
+311,Active,V070937,163WX0800X,Nursing Service Providers,Registered Nurse,Orthopedic,
+312,Active,V070938,163WX1500X,Nursing Service Providers,Registered Nurse,Ostomy Care,
+313,Active,V070939,163WX0601X,Nursing Service Providers,Registered Nurse,Otorhinolaryngology & Head-Neck,
+314,Active,V070940,163WP0000X,Nursing Service Providers,Registered Nurse,Pain Management,
+315,Active,V070941,163WP0200X,Nursing Service Providers,Registered Nurse,Pediatrics,
+316,Active,V070942,163WP0218X,Nursing Service Providers,Registered Nurse,Pediatric Oncology,
+317,Active,V070943,163WP1700X,Nursing Service Providers,Registered Nurse,Perinatal,
+318,Active,V070944,163WD1100X,Nursing Service Providers,Registered Nurse,"Dialysis, Peritoneal",
+319,Active,V070945,163WS0121X,Nursing Service Providers,Registered Nurse,Plastic Surgery,
+321,Active,V070947,163WP0808X,Nursing Service Providers,Registered Nurse,Psych/Mental Health,
+322,Active,V070948,163WR0400X,Nursing Service Providers,Registered Nurse,Rehabilitation,
+323,Active,V070949,163WR1000X,Nursing Service Providers,Registered Nurse,Reproductive Endocrinology/Infertility,
+324,Active,V070950,163WS0200X,Nursing Service Providers,Registered Nurse,School,
+325,Active,V070951,163WU0100X,Nursing Service Providers,Registered Nurse,Urology,
+326,Active,V070952,163WW0000X,Nursing Service Providers,Registered Nurse,Wound Care,
+330,Active,V070804,164W00000X,Nursing Service Providers,Licensed Practical Nurse,,
+332,Active,V070805,164X00000X,Nursing Service Providers,Licensed Vocational Nurse,,
+333,Active,V070802,390200000X,Nursing Service Providers,Other Nursing Services (Non-R.N.s),Graduate Nurse,
+337,Active,V040300,133N00000X,Dietary & Nutritional Service Providers,Nutritionist,,71
+338,Active,V040301,133NN1002X,Dietary & Nutritional Service Providers,Nutritionist,"Nutrition, Education",71
+339,Active,V040200,136A00000X,Dietary & Nutritional Service Providers,"Dietetic Technician, Registered",,
+340,Active,V040400,133V00000X,Dietary & Nutritional Service Providers,"Dietitian, Registered",,71
+341,Active,V040401,133VN1006X,Dietary & Nutritional Service Providers,"Dietitian, Registered","Nutrition, Metabolic",71
+342,Active,V040402,133VN1004X,Dietary & Nutritional Service Providers,"Dietitian, Registered","Nutrition, Pediatric",71
+343,Active,V040403,133VN1005X,Dietary & Nutritional Service Providers,"Dietitian, Registered","Nutrition, Renal",71
+345,Active,V050100,146N00000X,Emergency Medical Service Providers,"Emergency Medical Technician, Basic",,
+346,Active,V050200,146M00000X,Emergency Medical Service Providers,"Emergency Medical Technician, Intermediate",,
+347,Active,V050300,146L00000X,Emergency Medical Service Providers,"Emergency Medical Technician, Paramedic",,
+350,Active,V010400,103T00000X,Behavioral Health & Social Service Providers,Psychologist,,62
+351,Active,V010401,103TB0200X,Behavioral Health & Social Service Providers,Psychologist,Cognitive & Behavioral,62
+352,Active,V010403,103TC0700X,Behavioral Health & Social Service Providers,Psychologist,Clinical,68
+354,Active,V010404,103TC1900X,Behavioral Health & Social Service Providers,Psychologist,Counseling,62
+355,Active,V010405,103TF0000X,Behavioral Health & Social Service Providers,Psychologist,Family,62
+356,Active,V010406,103TF0200X,Behavioral Health & Social Service Providers,Psychologist,Forensic,62
+357,Active,V010407,103TH0100X,Behavioral Health & Social Service Providers,Psychologist,Health Service,62
+358,Active,V010408,103TS0200X,Behavioral Health & Social Service Providers,Psychologist,School,62
+362,Active,V010200,101Y00000X,Behavioral Health & Social Service Providers,Counselor,,
+363,Active,V010201,101YA0400X,Behavioral Health & Social Service Providers,Counselor,Addiction (Substance Use Disorder),
+364,Active,V010202,106H00000X,Behavioral Health & Social Service Providers,Marriage & Family Therapist,,
+365,Active,V010203,101YM0800X,Behavioral Health & Social Service Providers,Counselor,Mental Health,
+366,Active,V010204,101YP1600X,Behavioral Health & Social Service Providers,Counselor,Pastoral,
+367,Active,V010205,101YP2500X,Behavioral Health & Social Service Providers,Counselor,Professional,
+368,Active,V010206,101YS0200X,Behavioral Health & Social Service Providers,Counselor,School,
+369,Active,V010600,104100000X,Behavioral Health & Social Service Providers,Social Worker,,80
+370,Active,V010100,1041C0700X,Behavioral Health & Social Service Providers,Social Worker,Clinical,80
+371,Active,V010500,1041S0200X,Behavioral Health & Social Service Providers,Social Worker,School,80
+375,Active,V130506,225B00000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Pulmonary Function Technologist,,
+383,Active,V130300,225100000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapist,,65
+384,Active,V130301,2251C2600X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapist,Cardiopulmonary,65
+385,Active,V130302,2251E1300X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapist,"Electrophysiology, Clinical",65
+386,Active,V130303,2251G0304X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapist,Geriatrics,65
+387,Active,V130305,2251N0400X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapist,Neurology,65
+388,Active,V130306,2251X0800X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapist,Orthopedic,65
+389,Active,V130307,2251P0200X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapist,Pediatrics,65
+390,Active,V130309,2251S0007X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapist,Sports,65
+391,Active,V130304,2251H1200X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapist,Hand,65
+392,Active,V130308,225200000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapy Assistant,,
+393,Active,V130400,225400000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Rehabilitation Practitioner,,
+396,Active,V130405,390200000X,"Respiratory, Rehabilitative and Restorative Service Providers",Rehabilitation Practitioner,Rehabilitation Intern,
+398,Active,V130404,225C00000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Rehabilitation Counselor,,
+399,Active,V130100,225X00000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,,67
+400,Active,V130101,224Z00000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapy Assistant,,
+402,Active,V130102,225XH1200X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,Hand,67
+404,Active,V130201,221700000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Art Therapist,,
+405,Active,V130202,2255A2300X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Specialist/Technologist,Athletic Trainer,
+406,Active,V130203,225600000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Dance Therapist,,
+407,Active,V130204,225700000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Massage Therapist,,
+408,Active,V130205,225A00000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Music Therapist,,
+409,Active,V130206,2255R0406X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Specialist/Technologist,"Rehabilitation, Blind",
+410,Active,V130207,225000000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Orthotic Fitter,,57
+412,Active,V130209,225800000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Recreation Therapist,,
+421,Active,V150104,246QL0901X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Pathology","Laboratory Management, Diplomate",
+422,Active,V150105,246QH0401X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Pathology",Hemapheresis Practitioner,
+423,Active,V150106,246RH0600X,"Technologists, Technicians & Other Technical Service Providers","Technician, Pathology",Histology,
+424,Active,V150107,246QH0600X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Pathology",Histology,
+425,Active,V150108,246RM2200X,"Technologists, Technicians & Other Technical Service Providers","Technician, Pathology",Medical Laboratory,
+426,Active,V150109,246QM0706X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Pathology",Medical Technologist,
+427,Active,V150110,246RP1900X,"Technologists, Technicians & Other Technical Service Providers","Technician, Pathology",Phlebotomy,
+428,Active,V150111,246QB0000X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Pathology",Blood Banking,
+429,Active,V150112,246QC1000X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Pathology",Chemistry,
+430,Active,V150113,246QC2700X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Pathology",Cytotechnology,
+431,Active,V150114,246QH0000X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Pathology",Hematology,
+432,Active,V150115,246QM0900X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Pathology",Microbiology,
+436,Active,V150119,246QI0000X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Pathology",Immunology,
+439,Active,V150201,246ZB0301X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other",Biomedical Engineering,
+440,Active,V150202,2472B0301X,"Technologists, Technicians & Other Technical Service Providers","Technician, Other",Biomedical Engineering,
+447,Active,V150209,2472E0500X,"Technologists, Technicians & Other Technical Service Providers","Technician, Other",EEG,
+448,Active,V150210,246ZE0500X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other",EEG,
+449,Active,V150211,246ZE0600X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other",Electroneurodiagnostic,
+450,Active,V150212,246ZG0701X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other",Graphics Methods,
+452,Active,V150214,246ZG1000X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other","Geneticist, Medical (PhD)",
+454,Active,V150216,2472R0900X,"Technologists, Technicians & Other Technical Service Providers","Technician, Other",Renal Dialysis,
+459,Active,V150301,2471C1101X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Cardiovascular-Interventional Technology,
+461,Active,V150303,2472D0500X,"Technologists, Technicians & Other Technical Service Providers","Technician, Other",Darkroom,
+464,Active,V150306,2471S1302X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Sonography,
+466,Active,V150308,2471M2300X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Mammography,
+468,Active,V150310,2471N0900X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Nuclear Medicine Technology,
+470,Active,V150312,2471R0002X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Radiation Therapy,
+479,Active,V150403,246ZB0302X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other",Biomedical Photographer,
+480,Active,V150404,246ZB0600X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other",Biostatistician,
+482,Active,V150406,246ZA2600X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other","Art, Medical",
+483,Active,V150407,246ZI1000X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other","Illustration, Medical",
+490,Active,V150414,2472V0600X,"Technologists, Technicians & Other Technical Service Providers","Technician, Other",Veterinary,
+492,Active,V080100,171100000X,Other Service Providers,Acupuncturist,,
+493,Active,V080200,172A00000X,Other Service Providers,Driver,,
+499,Active,V080500,171WH0202X,Other Service Providers,Contractor,Home Modifications,
+501,Active,V080700,175L00000X,Other Service Providers,Homeopath,,
+504,Active,V081000,175M00000X,Other Service Providers,"Midwife, Lay",,
+505,Active,V081100,175F00000X,Other Service Providers,Naturopath,,
+512,Active,V010409,103TA0400X,Behavioral Health & Social Service Providers,Psychologist,Addiction (Substance Use Disorder),62
+513,Active,V010410,103TA0700X,Behavioral Health & Social Service Providers,Psychologist,Adult Development & Aging,62
+514,Active,V010411,103TC2200X,Behavioral Health & Social Service Providers,Psychologist,Clinical Child & Adolescent,62
+516,Active,V010413,103TE1100X,Behavioral Health & Social Service Providers,Psychologist,Exercise & Sports,62
+518,Active,V010415,103TM1800X,Behavioral Health & Social Service Providers,Psychologist,Mental Retardation & Developmental Disabilities,62
+520,Active,V010417,103TP2701X,Behavioral Health & Social Service Providers,Psychologist,Group Psychotherapy,62
+521,Active,V010418,103TR0400X,Behavioral Health & Social Service Providers,Psychologist,Rehabilitation,62
+523,Active,V060701,156FX1201X,Eye and Vision Services Providers,Technician/Technologist,Optometric Assistant,
+524,Active,V060702,156FX1202X,Eye and Vision Services Providers,Technician/Technologist,Optometric Technician,
+525,Active,V100301,364SA2100X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Acute Care,89
+526,Active,V100302,364SA2200X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Adult Health,89
+527,Active,V100305,364SC0200X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Critical Care Medicine,89
+528,Active,V100303,364SC2300X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Chronic Care,89
+529,Active,V100306,364SE0003X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Emergency,89
+530,Active,V100307,364SE1400X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Ethics,89
+531,Active,V100308,364SF0001X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Family Health,89
+532,Active,V100311,364SH0200X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Home Health,89
+533,Active,V100310,364SH1100X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Holistic,89
+534,Active,V100312,364SI0800X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Informatics,89
+535,Active,V100313,364SL0600X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Long-Term Care,89
+536,Active,V100315,364SN0000X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Neonatal,89
+538,Active,V100317,364SN0800X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Neuroscience,89
+539,Active,V100321,364SP0200X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Pediatrics,89
+540,Active,V100324,364SP0808X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Psych/Mental Health,89
+541,Active,V100325,364SP0809X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,"Psych/Mental Health, Adult",89
+542,Active,V100327,364SP0810X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,"Psych/Mental Health, Child & Family",89
+543,Active,V100328,364SP0811X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,"Psych/Mental Health, Chronically Ill",89
+544,Active,V100329,364SP0812X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,"Psych/Mental Health, Community",89
+545,Active,V100330,364SP0813X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,"Psych/Mental Health, Geropsychiatric",89
+546,Active,V100322,364SP1700X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Perinatal,89
+547,Active,V100323,364SP2800X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Perioperative,89
+548,Active,V100331,364SR0400X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Rehabilitation,89
+550,Active,V100333,364SS0200X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,School,89
+551,Active,V100334,364ST0500X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Transplantation,89
+552,Active,V100335,364SW0102X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Women's Health,89
+553,Active,V100318,364SX0106X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Occupational Health,89
+554,Active,V100319,364SX0200X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Oncology,89
+555,Active,V100320,364SX0204X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,"Oncology, Pediatrics",89
+556,Active,V100601,363LA2100X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Acute Care,50
+557,Active,V100604,363LC0200X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Critical Care Medicine,50
+558,Active,V100603,363LC1500X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Community Health,50
+559,Active,V100608,363LN0005X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,"Neonatal, Critical Care",50
+560,Active,V100613,363LP0222X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,"Pediatrics, Critical Care",50
+562,Active,V100616,363LP0808X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Psych/Mental Health,50
+563,Active,V100614,363LP1700X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Perinatal,50
+564,Active,V100615,363LP2300X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Primary Care,50
+565,Active,V100618,363LW0102X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Women's Health,50
+566,Active,V100610,363LX0106X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Occupational Health,50
+567,Active,V070953,163WP0807X,Nursing Service Providers,Registered Nurse,"Psych/Mental Health, Child & Adolescent",
+568,Active,V081700,176P00000X,Other Service Providers,Funeral Director,,59
+609,Active,V130213,222Z00000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Orthotist,,55
+610,Active,V130214,224P00000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Prosthetist,,56
+612,Active,V130311,2251E1200X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapist,Ergonomics,65
+613,Active,V130312,2251H1300X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Physical Therapist,Human Factors,65
+615,Active,V130406,225CA2400X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Rehabilitation Counselor,Assistive Technology Practitioner,
+616,Active,V130407,225CA2500X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Rehabilitation Counselor,Assistive Technology Supplier,
+618,Active,V130105,225XE1200X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,Ergonomics,67
+619,Active,V130106,225XH1300X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,Human Factors,67
+620,Active,V130107,225XN1300X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,Neurorehabilitation,67
+621,Active,V130108,225XP0200X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,Pediatrics,67
+622,Active,V130109,225XR0403X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,Driving and Community Mobility,67
+623,Active,V130600,226300000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Kinesiotherapist,,
+624,Active,V140101,231HA2400X,"Speech, Language and Hearing Service Providers",Audiologist,Assistive Technology Practitioner,64
+625,Active,V140102,231HA2500X,"Speech, Language and Hearing Service Providers",Audiologist,Assistive Technology Supplier,
+626,Active,V140701,2355A2700X,"Speech, Language and Hearing Service Providers",Specialist/Technologist,Audiology Assistant,
+627,Active,V081905,1744P3200X,Other Service Providers,Specialist,Prosthetics Case Management,
+628,Active,V150601,246QL0900X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Pathology",Laboratory Management,
+633,Active,V150901,246YC3301X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Health Info","Coding Specialist, Hospital Based",
+634,Active,V150902,246YC3302X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Health Info","Coding Specialist, Physician Office Based",
+635,Active,V151001,246ZB0500X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other",Biochemist,
+637,Active,V151003,246ZN0300X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other",Nephrology,
+639,Active,V150318,2471C3401X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Computed Tomography,
+640,Active,V150319,2471C3402X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Radiography,
+642,Active,V150321,2471M1202X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Magnetic Resonance Imaging,
+643,Active,V150322,2471Q0001X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Quality Management,
+647,Active,V081800,173000000X,Other Service Providers,Legal Medicine,,
+648,Active,V081901,1744G0900X,Other Service Providers,Specialist,Graphics Designer,
+649,Active,V081903,1744R1103X,Other Service Providers,Specialist,Research Data Abstracter/Coder,
+650,Active,V081904,1744R1102X,Other Service Providers,Specialist,Research Study,
+651,Active,V082001,174MM1900X,Other Service Providers,Veterinarian,Medical Research,
+652,Active,V150903,246YR1600X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Health Info",Registered Record Administrator,
+653,Active,V151101,2470A2800X,"Technologists, Technicians & Other Technical Service Providers","Technician, Health Information",Assistant Record Technician,
+654,Active,V100300,364S00000X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,,89
+655,Active,V100304,364SC1501X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Community Health/Public Health,89
+656,Active,V100309,364SG0600X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Gerontology,89
+657,Active,V100314,364SM0705X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,Medical-Surgical,89
+658,Active,V100326,364SP0807X,Physician Assistants & Advanced Practice Nursing Providers,Clinical Nurse Specialist,"Psych/Mental Health, Child & Adolescent",89
+660,Active,V100500,367500000X,Physician Assistants & Advanced Practice Nursing Providers,"Nurse Anesthetist, Certified Registered",,43
+661,Active,V100600,363L00000X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,,50
+662,Active,V100602,363LA2200X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Adult Health,50
+663,Active,V100605,363LF0000X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Family,50
+664,Active,V100606,363LG0600X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Gerontology,50
+665,Active,V100607,363LN0000X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Neonatal,50
+666,Active,V100609,363LX0001X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Obstetrics & Gynecology,50
+667,Active,V100611,363LP0200X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,Pediatrics,50
+668,Active,V100617,363LS0200X,Physician Assistants & Advanced Practice Nursing Providers,Nurse Practitioner,School,50
+669,Active,V170100,374T00000X,Nursing Service Related Providers,Religious Nonmedical Nursing Personnel,,
+670,Active,V170200,374U00000X,Nursing Service Related Providers,Home Health Aide,,A4
+671,Active,V170300,376J00000X,Nursing Service Related Providers,Homemaker,,A4
+672,Active,V170400,376K00000X,Nursing Service Related Providers,Nurse's Aide,,A4
+673,Active,V170600,3747P1801X,Nursing Service Related Providers,Technician,Personal Care Attendant,
+674,Active,V170500,376G00000X,Nursing Service Related Providers,Nursing Home Administrator,,A1
+675,Active,V010420,103G00000X,Behavioral Health & Social Service Providers,Clinical Neuropsychologist,,68
+676,Active,V040102,132700000X,Dietary & Nutritional Service Providers,Dietary Manager,,71
+677,Active,V060201,156F00000X,Eye and Vision Services Providers,Technician/Technologist,,
+678,Active,V082100,170100000X,Other Service Providers,"Medical Genetics, Ph.D. Medical Genetics",,
+679,Active,V080501,171W00000X,Other Service Providers,Contractor,,
+681,Active,V081900,174400000X,Other Service Providers,Specialist,,
+682,Active,V082000,174M00000X,Other Service Providers,Veterinarian,,
+683,Active,V081001,176B00000X,Other Service Providers,Midwife,,42
+719,Active,V130215,225500000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Specialist/Technologist,,
+720,Active,V130512,227800000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",,
+721,Active,V130513,227900000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",,
+722,Active,V140601,235500000X,"Speech, Language and Hearing Service Providers",Specialist/Technologist,,
+723,Active,V150121,246Q00000X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Pathology",,
+724,Active,V150122,246R00000X,"Technologists, Technicians & Other Technical Service Providers","Technician, Pathology",,
+726,Active,V150220,246W00000X,"Technologists, Technicians & Other Technical Service Providers","Technician, Cardiology",,
+727,Active,V150900,246Y00000X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Health Info",,
+728,Active,V151000,246Z00000X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other",,
+729,Active,V151100,247000000X,"Technologists, Technicians & Other Technical Service Providers","Technician, Health Information",,
+730,Active,V150324,247100000X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,,
+731,Active,V150221,247200000X,"Technologists, Technicians & Other Technical Service Providers","Technician, Other",,75
+733,Active,V100401,367A00000X,Physician Assistants & Advanced Practice Nursing Providers,Advanced Practice Midwife,,42
+734,Active,V170601,374700000X,Nursing Service Related Providers,Technician,,
+735,Active,V010421,103TP0814X,Behavioral Health & Social Service Providers,Psychologist,Psychoanalysis,62
+736,Active,V030510,1223X0008X,Dental Providers,Dentist,Oral and Maxillofacial Radiology,C5
+737,Active,V050500,146D00000X,Emergency Medical Service Providers,Personal Emergency Response Attendant,,
+738,Active,V060807,152WC0802X,Eye and Vision Services Providers,Optometrist,Corneal and Contact Management,41
+739,Active,V070807,167G00000X,Nursing Service Providers,Licensed Psychiatric Technician,,
+740,Active,V080502,171WV0202X,Other Service Providers,Contractor,Vehicle Modifications,
+742,Active,V090300,183700000X,Pharmacy Service Providers,Pharmacy Technician,,
+743,Active,V181600,204C00000X,Allopathic & Osteopathic Physicians,"Neuromusculoskeletal Medicine, Sports Medicine",,12
+744,Active,V181500,204D00000X,Allopathic & Osteopathic Physicians,Neuromusculoskeletal Medicine & OMM,,12
+745,Active,V182000,204E00000X,Allopathic & Osteopathic Physicians,Oral & Maxillofacial Surgery,,85
+746,Active,V183300,204F00000X,Allopathic & Osteopathic Physicians,Transplant Surgery,,02
+747,Active,V180100,207K00000X,Allopathic & Osteopathic Physicians,Allergy & Immunology,,03
+748,Active,V180101,207KA0200X,Allopathic & Osteopathic Physicians,Allergy & Immunology,Allergy,03
+749,Active,V180102,207KI0005X,Allopathic & Osteopathic Physicians,Allergy & Immunology,Clinical & Laboratory Immunology,03
+750,Active,V180200,207L00000X,Allopathic & Osteopathic Physicians,Anesthesiology,,05
+751,Active,V180201,207LA0401X,Allopathic & Osteopathic Physicians,Anesthesiology,Addiction Medicine,05
+752,Active,V180202,207LC0200X,Allopathic & Osteopathic Physicians,Anesthesiology,Critical Care Medicine,05
+753,Active,V180203,207LP2900X,Allopathic & Osteopathic Physicians,Anesthesiology,Pain Medicine,05
+754,Active,V180500,207N00000X,Allopathic & Osteopathic Physicians,Dermatology,,07
+755,Active,V180504,207ND0101X,Allopathic & Osteopathic Physicians,Dermatology,MOHS-Micrographic Surgery,07
+756,Active,V180503,207ND0900X,Allopathic & Osteopathic Physicians,Dermatology,Dermatopathology,07
+757,Active,V180501,207NI0002X,Allopathic & Osteopathic Physicians,Dermatology,Clinical & Laboratory Dermatological Immunology,07
+758,Active,V180505,207NP0225X,Allopathic & Osteopathic Physicians,Dermatology,Pediatric Dermatology,07
+759,Active,V180502,207NS0135X,Allopathic & Osteopathic Physicians,Dermatology,Procedural Dermatology,07
+760,Active,V180600,207P00000X,Allopathic & Osteopathic Physicians,Emergency Medicine,,93
+761,Active,V180601,207PE0004X,Allopathic & Osteopathic Physicians,Emergency Medicine,Emergency Medical Services,93
+762,Active,V180605,207PE0005X,Allopathic & Osteopathic Physicians,Emergency Medicine,Undersea and Hyperbaric Medicine,93
+763,Active,V180603,207PP0204X,Allopathic & Osteopathic Physicians,Emergency Medicine,Pediatric Emergency Medicine,93
+764,Active,V180604,207PS0010X,Allopathic & Osteopathic Physicians,Emergency Medicine,Sports Medicine,93
+765,Active,V180602,207PT0002X,Allopathic & Osteopathic Physicians,Emergency Medicine,Medical Toxicology,93
+766,Active,V180700,207Q00000X,Allopathic & Osteopathic Physicians,Family Medicine,,08
+767,Active,V180702,207QA0000X,Allopathic & Osteopathic Physicians,Family Medicine,Adolescent Medicine,08
+768,Active,V180701,207QA0401X,Allopathic & Osteopathic Physicians,Family Medicine,Addiction Medicine,08
+769,Active,V180703,207QA0505X,Allopathic & Osteopathic Physicians,Family Medicine,Adult Medicine,08
+770,Active,V180704,207QG0300X,Allopathic & Osteopathic Physicians,Family Medicine,Geriatric Medicine,08
+771,Active,V180705,207QS0010X,Allopathic & Osteopathic Physicians,Family Medicine,Sports Medicine,08
+772,Active,V181000,207R00000X,Allopathic & Osteopathic Physicians,Internal Medicine,,11
+773,Active,V181002,207RA0000X,Allopathic & Osteopathic Physicians,Internal Medicine,Adolescent Medicine,11
+774,Active,V181003,207RA0201X,Allopathic & Osteopathic Physicians,Internal Medicine,Allergy & Immunology,11
+775,Active,V181001,207RA0401X,Allopathic & Osteopathic Physicians,Internal Medicine,Addiction Medicine,11
+776,Active,V181004,207RC0000X,Allopathic & Osteopathic Physicians,Internal Medicine,Cardiovascular Disease,06
+777,Active,V181006,207RC0001X,Allopathic & Osteopathic Physicians,Internal Medicine,Clinical Cardiac Electrophysiology,21
+778,Active,V181007,207RC0200X,Allopathic & Osteopathic Physicians,Internal Medicine,Critical Care Medicine,81
+779,Active,V181008,207RE0101X,Allopathic & Osteopathic Physicians,Internal Medicine,"Endocrinology, Diabetes & Metabolism",46
+780,Active,V181009,207RG0100X,Allopathic & Osteopathic Physicians,Internal Medicine,Gastroenterology,10
+781,Active,V181010,207RG0300X,Allopathic & Osteopathic Physicians,Internal Medicine,Geriatric Medicine,38
+782,Active,V181011,207RH0000X,Allopathic & Osteopathic Physicians,Internal Medicine,Hematology,82
+783,Active,V181012,207RH0003X,Allopathic & Osteopathic Physicians,Internal Medicine,Hematology & Oncology,83
+784,Active,V181005,207RI0001X,Allopathic & Osteopathic Physicians,Internal Medicine,Clinical & Laboratory Immunology,11
+785,Active,V181013,207RI0008X,Allopathic & Osteopathic Physicians,Internal Medicine,Hepatology,11
+786,Active,V181015,207RI0011X,Allopathic & Osteopathic Physicians,Internal Medicine,Interventional Cardiology,C3
+787,Active,V181014,207RI0200X,Allopathic & Osteopathic Physicians,Internal Medicine,Infectious Disease,44
+788,Active,V181016,207RM1200X,Allopathic & Osteopathic Physicians,Internal Medicine,Magnetic Resonance Imaging (MRI),11
+789,Active,V181018,207RN0300X,Allopathic & Osteopathic Physicians,Internal Medicine,Nephrology,39
+790,Active,V181019,207RP1001X,Allopathic & Osteopathic Physicians,Internal Medicine,Pulmonary Disease,29
+791,Active,V181020,207RR0500X,Allopathic & Osteopathic Physicians,Internal Medicine,Rheumatology,66
+792,Active,V181021,207RS0010X,Allopathic & Osteopathic Physicians,Internal Medicine,Sports Medicine,11
+793,Active,V181017,207RX0202X,Allopathic & Osteopathic Physicians,Internal Medicine,Medical Oncology,90
+794,Active,V181301,207SC0300X,Allopathic & Osteopathic Physicians,Medical Genetics,Clinical Cytogenetic,
+795,Active,V181302,207SG0201X,Allopathic & Osteopathic Physicians,Medical Genetics,Clinical Genetics (M.D.),
+796,Active,V181200,207SG0202X,Allopathic & Osteopathic Physicians,Medical Genetics,Clinical Biochemical Genetics,
+797,Active,V181303,207SG0203X,Allopathic & Osteopathic Physicians,Medical Genetics,Clinical Molecular Genetics,
+798,Active,V181305,207SG0205X,Allopathic & Osteopathic Physicians,Medical Genetics,Ph.D. Medical Genetics,
+799,Active,V181304,207SM0001X,Allopathic & Osteopathic Physicians,Medical Genetics,Molecular Genetic Pathology,
+800,Active,V181400,207T00000X,Allopathic & Osteopathic Physicians,Neurological Surgery,,14
+801,Active,V181700,207U00000X,Allopathic & Osteopathic Physicians,Nuclear Medicine,,36
+802,Active,V181702,207UN0901X,Allopathic & Osteopathic Physicians,Nuclear Medicine,Nuclear Cardiology,36
+803,Active,V181703,207UN0902X,Allopathic & Osteopathic Physicians,Nuclear Medicine,Nuclear Imaging & Therapy,36
+804,Active,V181701,207UN0903X,Allopathic & Osteopathic Physicians,Nuclear Medicine,In Vivo & In Vitro Nuclear Medicine,36
+805,Active,V181800,207V00000X,Allopathic & Osteopathic Physicians,Obstetrics & Gynecology,,16
+806,Active,V181801,207VC0200X,Allopathic & Osteopathic Physicians,Obstetrics & Gynecology,Critical Care Medicine,16
+807,Active,V181806,207VE0102X,Allopathic & Osteopathic Physicians,Obstetrics & Gynecology,Reproductive Endocrinology,16
+808,Active,V181803,207VG0400X,Allopathic & Osteopathic Physicians,Obstetrics & Gynecology,Gynecology,16
+809,Active,V181804,207VM0101X,Allopathic & Osteopathic Physicians,Obstetrics & Gynecology,Maternal & Fetal Medicine,16
+810,Active,V181805,207VX0000X,Allopathic & Osteopathic Physicians,Obstetrics & Gynecology,Obstetrics,16
+811,Active,V181802,207VX0201X,Allopathic & Osteopathic Physicians,Obstetrics & Gynecology,Gynecologic Oncology,16
+812,Active,V181900,207W00000X,Allopathic & Osteopathic Physicians,Ophthalmology,,18
+813,Active,V182100,207X00000X,Allopathic & Osteopathic Physicians,Orthopaedic Surgery,,20
+814,Active,V182103,207XS0106X,Allopathic & Osteopathic Physicians,Orthopaedic Surgery,Hand Surgery,40
+815,Active,V182101,207XS0114X,Allopathic & Osteopathic Physicians,Orthopaedic Surgery,Adult Reconstructive Orthopaedic Surgery,20
+816,Active,V182104,207XS0117X,Allopathic & Osteopathic Physicians,Orthopaedic Surgery,Orthopaedic Surgery of the Spine,20
+817,Active,V182102,207XX0004X,Allopathic & Osteopathic Physicians,Orthopaedic Surgery,Foot and Ankle Surgery,20
+818,Active,V182106,207XX0005X,Allopathic & Osteopathic Physicians,Orthopaedic Surgery,Sports Medicine,20
+819,Active,V182105,207XX0801X,Allopathic & Osteopathic Physicians,Orthopaedic Surgery,Orthopaedic Trauma,20
+820,Active,V182200,207Y00000X,Allopathic & Osteopathic Physicians,Otolaryngology,,04
+821,Active,V182205,207YP0228X,Allopathic & Osteopathic Physicians,Otolaryngology,Pediatric Otolaryngology,04
+822,Active,V182201,207YS0123X,Allopathic & Osteopathic Physicians,Otolaryngology,Facial Plastic Surgery,04
+823,Active,V182206,207YX0007X,Allopathic & Osteopathic Physicians,Otolaryngology,Plastic Surgery within the Head & Neck,04
+824,Active,V182202,207YX0602X,Allopathic & Osteopathic Physicians,Otolaryngology,Otolaryngic Allergy,04
+825,Active,V182204,207YX0901X,Allopathic & Osteopathic Physicians,Otolaryngology,Otology & Neurotology,04
+826,Active,V182203,207YX0905X,Allopathic & Osteopathic Physicians,Otolaryngology,Otolaryngology/Facial Plastic Surgery,04
+827,Active,V182403,207ZB0001X,Allopathic & Osteopathic Physicians,Pathology,Blood Banking & Transfusion Medicine,22
+828,Active,V182406,207ZC0500X,Allopathic & Osteopathic Physicians,Pathology,Cytopathology,22
+829,Active,V182407,207ZD0900X,Allopathic & Osteopathic Physicians,Pathology,Dermatopathology,22
+830,Active,V182408,207ZF0201X,Allopathic & Osteopathic Physicians,Pathology,Forensic Pathology,22
+831,Active,V182409,207ZH0000X,Allopathic & Osteopathic Physicians,Pathology,Hematology,22
+832,Active,V182410,207ZI0100X,Allopathic & Osteopathic Physicians,Pathology,Immunopathology,22
+833,Active,V182411,207ZM0300X,Allopathic & Osteopathic Physicians,Pathology,Medical Microbiology,22
+834,Active,V182413,207ZN0500X,Allopathic & Osteopathic Physicians,Pathology,Neuropathology,22
+835,Active,V182412,207ZP0007X,Allopathic & Osteopathic Physicians,Pathology,Molecular Genetic Pathology,22
+836,Active,V182401,207ZP0101X,Allopathic & Osteopathic Physicians,Pathology,Anatomic Pathology,22
+837,Active,V182402,207ZP0102X,Allopathic & Osteopathic Physicians,Pathology,Anatomic Pathology & Clinical Pathology,22
+838,Active,V182404,207ZP0104X,Allopathic & Osteopathic Physicians,Pathology,Chemical Pathology,22
+839,Active,V182405,207ZP0105X,Allopathic & Osteopathic Physicians,Pathology,Clinical Pathology/Laboratory Medicine,22
+840,Active,V182414,207ZP0213X,Allopathic & Osteopathic Physicians,Pathology,Pediatric Pathology,22
+841,Active,V182500,208000000X,Allopathic & Osteopathic Physicians,Pediatrics,,37
+842,Active,V182501,2080A0000X,Allopathic & Osteopathic Physicians,Pediatrics,Adolescent Medicine,37
+843,Active,V182502,2080I0007X,Allopathic & Osteopathic Physicians,Pediatrics,Clinical & Laboratory Immunology,37
+844,Active,V182505,2080N0001X,Allopathic & Osteopathic Physicians,Pediatrics,Neonatal-Perinatal Medicine,37
+845,Active,V182503,2080P0006X,Allopathic & Osteopathic Physicians,Pediatrics,Developmental - Behavioral Pediatrics,37
+846,Active,V182506,2080P0008X,Allopathic & Osteopathic Physicians,Pediatrics,Neurodevelopmental Disabilities,37
+847,Active,V182507,2080P0201X,Allopathic & Osteopathic Physicians,Pediatrics,Pediatric Allergy/Immunology,37
+848,Active,V182508,2080P0202X,Allopathic & Osteopathic Physicians,Pediatrics,Pediatric Cardiology,37
+849,Active,V182509,2080P0203X,Allopathic & Osteopathic Physicians,Pediatrics,Pediatric Critical Care Medicine,37
+850,Active,V182510,2080P0204X,Allopathic & Osteopathic Physicians,Pediatrics,Pediatric Emergency Medicine,37
+851,Active,V182511,2080P0205X,Allopathic & Osteopathic Physicians,Pediatrics,Pediatric Endocrinology,37
+852,Active,V182512,2080P0206X,Allopathic & Osteopathic Physicians,Pediatrics,Pediatric Gastroenterology,37
+853,Active,V182513,2080P0207X,Allopathic & Osteopathic Physicians,Pediatrics,Pediatric Hematology-Oncology,37
+854,Active,V182514,2080P0208X,Allopathic & Osteopathic Physicians,Pediatrics,Pediatric Infectious Diseases,37
+855,Active,V182515,2080P0210X,Allopathic & Osteopathic Physicians,Pediatrics,Pediatric Nephrology,37
+856,Active,V182516,2080P0214X,Allopathic & Osteopathic Physicians,Pediatrics,Pediatric Pulmonology,37
+857,Active,V182517,2080P0216X,Allopathic & Osteopathic Physicians,Pediatrics,Pediatric Rheumatology,37
+858,Active,V182522,2080S0010X,Allopathic & Osteopathic Physicians,Pediatrics,Sports Medicine,37
+859,Active,V182504,2080T0002X,Allopathic & Osteopathic Physicians,Pediatrics,Medical Toxicology,37
+860,Active,V182600,208100000X,Allopathic & Osteopathic Physicians,Physical Medicine & Rehabilitation,,25
+861,Active,V182603,2081P0004X,Allopathic & Osteopathic Physicians,Physical Medicine & Rehabilitation,Spinal Cord Injury Medicine,25
+862,Active,V182602,2081P0010X,Allopathic & Osteopathic Physicians,Physical Medicine & Rehabilitation,Pediatric Rehabilitation Medicine,25
+863,Active,V182601,2081P2900X,Allopathic & Osteopathic Physicians,Physical Medicine & Rehabilitation,Pain Medicine,25
+864,Active,V182604,2081S0010X,Allopathic & Osteopathic Physicians,Physical Medicine & Rehabilitation,Sports Medicine,25
+865,Active,V182700,208200000X,Allopathic & Osteopathic Physicians,Plastic Surgery,,24
+866,Active,V182701,2082S0099X,Allopathic & Osteopathic Physicians,Plastic Surgery,Plastic Surgery Within the Head and Neck,24
+867,Active,V182702,2082S0105X,Allopathic & Osteopathic Physicians,Plastic Surgery,Surgery of the Hand,40
+868,Active,V182801,2083A0100X,Allopathic & Osteopathic Physicians,Preventive Medicine,Aerospace Medicine,84
+869,Active,V182807,2083P0011X,Allopathic & Osteopathic Physicians,Preventive Medicine,Undersea and Hyperbaric Medicine,84
+870,Active,V182804,2083P0500X,Allopathic & Osteopathic Physicians,Preventive Medicine,Preventive Medicine/Occupational Environmental Medicine,84
+871,Active,V182805,2083P0901X,Allopathic & Osteopathic Physicians,Preventive Medicine,Public Health & General Preventive Medicine,84
+872,Active,V182806,2083S0010X,Allopathic & Osteopathic Physicians,Preventive Medicine,Sports Medicine,84
+873,Active,V182802,2083T0002X,Allopathic & Osteopathic Physicians,Preventive Medicine,Medical Toxicology,84
+874,Active,V182803,2083X0100X,Allopathic & Osteopathic Physicians,Preventive Medicine,Occupational Medicine,84
+875,Active,V182901,2084A0401X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Addiction Medicine,86
+876,Active,V182905,2084F0202X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Forensic Psychiatry,86
+877,Active,V182908,2084N0400X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Neurology,13
+878,Active,V182909,2084N0402X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Neurology with Special Qualifications in Child Neurology,86
+879,Active,V182904,2084N0600X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Clinical Neurophysiology,86
+880,Active,V182907,2084P0005X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Neurodevelopmental Disabilities,86
+881,Active,V182911,2084P0800X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Psychiatry,26
+882,Active,V182902,2084P0802X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Addiction Psychiatry,86
+883,Active,V182903,2084P0804X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Child & Adolescent Psychiatry,86
+884,Active,V182906,2084P0805X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Geriatric Psychiatry,86
+885,Active,V182910,2084P2900X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Pain Medicine,86
+886,Active,V182912,2084S0010X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Sports Medicine,86
+887,Active,V182913,2084V0102X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Vascular Neurology,86
+888,Active,V183001,2085B0100X,Allopathic & Osteopathic Physicians,Radiology,Body Imaging,30
+889,Active,V183004,2085N0700X,Allopathic & Osteopathic Physicians,Radiology,Neuroradiology,30
+890,Active,V183005,2085N0904X,Allopathic & Osteopathic Physicians,Radiology,Nuclear Radiology,30
+891,Active,V183006,2085P0229X,Allopathic & Osteopathic Physicians,Radiology,Pediatric Radiology,30
+892,Active,V183007,2085R0001X,Allopathic & Osteopathic Physicians,Radiology,Radiation Oncology,92
+893,Active,V183002,2085R0202X,Allopathic & Osteopathic Physicians,Radiology,Diagnostic Radiology,30
+894,Active,V183009,2085R0203X,Allopathic & Osteopathic Physicians,Radiology,Therapeutic Radiology,30
+895,Active,V183010,2085R0204X,Allopathic & Osteopathic Physicians,Radiology,Vascular & Interventional Radiology,94
+896,Active,V183008,2085R0205X,Allopathic & Osteopathic Physicians,Radiology,Radiological Physics,30
+897,Active,V183003,2085U0001X,Allopathic & Osteopathic Physicians,Radiology,Diagnostic Ultrasound,30
+898,Active,V183100,208600000X,Allopathic & Osteopathic Physicians,Surgery,,02
+899,Active,V183104,2086S0102X,Allopathic & Osteopathic Physicians,Surgery,Surgical Critical Care,02
+900,Active,V183103,2086S0105X,Allopathic & Osteopathic Physicians,Surgery,Surgery of the Hand,40
+901,Active,V183101,2086S0120X,Allopathic & Osteopathic Physicians,Surgery,Pediatric Surgery,02
+902,Active,V183102,2086S0122X,Allopathic & Osteopathic Physicians,Surgery,Plastic and Reconstructive Surgery,02
+903,Active,V183106,2086S0127X,Allopathic & Osteopathic Physicians,Surgery,Trauma Surgery,02
+904,Active,V183107,2086S0129X,Allopathic & Osteopathic Physicians,Surgery,Vascular Surgery,77
+905,Active,V183105,2086X0206X,Allopathic & Osteopathic Physicians,Surgery,Surgical Oncology,91
+906,Active,V183400,208800000X,Allopathic & Osteopathic Physicians,Urology,,34
+907,Active,V180400,208C00000X,Allopathic & Osteopathic Physicians,Colon & Rectal Surgery,,28
+908,Active,V180800,208D00000X,Allopathic & Osteopathic Physicians,General Practice,,01
+909,Active,V183200,208G00000X,Allopathic & Osteopathic Physicians,Thoracic Surgery (Cardiothoracic Vascular Surgery),,33
+910,Active,V180900,208M00000X,Allopathic & Osteopathic Physicians,Hospitalist,,01
+911,Active,V180300,208U00000X,Allopathic & Osteopathic Physicians,Clinical Pharmacology,,01
+912,Active,V182302,208VP0000X,Allopathic & Osteopathic Physicians,Pain Medicine,Pain Medicine,72
+913,Active,V182301,208VP0014X,Allopathic & Osteopathic Physicians,Pain Medicine,Interventional Pain Medicine,09
+914,Active,V181100,209800000X,Allopathic & Osteopathic Physicians,Legal Medicine,,11
+915,Active,V130701,2278C0205X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",Critical Care,
+916,Active,V130703,2278E0002X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",Emergency Care,
+917,Active,V130702,2278E1000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",Educational,
+918,Active,V130705,2278G0305X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",Geriatric Care,
+919,Active,V130704,2278G1100X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",General Care,
+920,Active,V130706,2278H0200X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",Home Health,
+921,Active,V130710,2278P1004X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",Pulmonary Diagnostics,
+922,Active,V130712,2278P1005X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",Pulmonary Rehabilitation,
+923,Active,V130711,2278P1006X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",Pulmonary Function Technologist,
+924,Active,V130708,2278P3800X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",Palliative/Hospice,
+925,Active,V130707,2278P3900X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",Neonatal/Pediatrics,
+926,Active,V130709,2278P4000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",Patient Transport,
+927,Active,V130713,2278S1500X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Certified",SNF/Subacute Care,
+928,Active,V130801,2279C0205X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",Critical Care,
+929,Active,V130803,2279E0002X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",Emergency Care,
+930,Active,V130802,2279E1000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",Educational,
+931,Active,V130805,2279G0305X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",Geriatric Care,
+932,Active,V130804,2279G1100X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",General Care,
+933,Active,V130806,2279H0200X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",Home Health,
+934,Active,V130810,2279P1004X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",Pulmonary Diagnostics,
+935,Active,V130812,2279P1005X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",Pulmonary Rehabilitation,
+936,Active,V130811,2279P1006X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",Pulmonary Function Technologist,
+937,Active,V130808,2279P3800X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",Palliative/Hospice,
+938,Active,V130807,2279P3900X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",Neonatal/Pediatrics,
+939,Active,V130809,2279P4000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",Patient Transport,
+940,Active,V130813,2279S1500X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers","Respiratory Therapist, Registered",SNF/Subacute Care,
+941,Active,V151200,246X00000X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Cardiovascular",,
+942,Active,V151201,246XC2901X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Cardiovascular",Cardiovascular Invasive Specialist,
+943,Active,V151203,246XC2903X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Cardiovascular",Vascular Specialist,
+944,Active,V151202,246XS1301X,"Technologists, Technicians & Other Technical Service Providers","Spec/Tech, Cardiovascular",Sonography,
+945,Active,V130901,2471B0102X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Bone Densitometry,
+946,Active,V130902,2471C1106X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Cardiac-Interventional Technology,
+947,Active,V130903,2471V0105X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Vascular Sonography,
+948,Active,V130904,2471V0106X,"Technologists, Technicians & Other Technical Service Providers",Radiologic Technologist,Vascular-Interventional Technology,
+949,Active,V100700,367H00000X,Physician Assistants & Advanced Practice Nursing Providers,Anesthesiologist Assistant,,32
+950,Active,V170800,372500000X,Nursing Service Related Providers,Chore Provider,,
+951,Active,V170700,372600000X,Nursing Service Related Providers,Adult Companion,,
+952,Active,V170900,373H00000X,Nursing Service Related Providers,Day Training/Habilitation Specialist,,
+953,Active,V170602,3747A0650X,Nursing Service Related Providers,Technician,Attendant Care Provider,
+954,Active,,282N00000X,Hospitals,General Acute Care Hospital,,
+962,Active,,251E00000X,Agencies,Home Health,,
+964,Active,,251G00000X,Agencies,"Hospice Care, Community Based",,B4
+967,Active,,251K00000X,Agencies,Public Health or Welfare,,60
+969,Active,,251V00000X,Agencies,Voluntary or Charitable,,61
+970,Active,,261Q00000X,Ambulatory Health Care Facilities,Clinic/Center,,70
+976,Active,,261QA1903X,Ambulatory Health Care Facilities,Clinic/Center,Ambulatory Surgical,49
+987,Active,,261QE0700X,Ambulatory Health Care Facilities,Clinic/Center,End-Stage Renal Disease (ESRD) Treatment,B4
+989,Active,,261QF0400X,Ambulatory Health Care Facilities,Clinic/Center,Federally Qualified Health Center (FQHC),B4
+998,Active,,261QM0801X,Ambulatory Health Care Facilities,Clinic/Center,Mental Health (Including Community Mental Health Center),B4
+1005,Active,,261QM1300X,Ambulatory Health Care Facilities,Clinic/Center,Multi-Specialty,70
+1012,Active,,261QP2000X,Ambulatory Health Care Facilities,Clinic/Center,Physical Therapy,70
+1018,Active,,261QR0200X,Ambulatory Health Care Facilities,Clinic/Center,Radiology,74
+1020,Active,,261QR0208X,Ambulatory Health Care Facilities,Clinic/Center,"Radiology, Mobile",45
+1021,Active,,261QR0207X,Ambulatory Health Care Facilities,Clinic/Center,"Radiology, Mobile Mammography",45
+1023,Active,,261QR0400X,Ambulatory Health Care Facilities,Clinic/Center,Rehabilitation,
+1025,Active,,261QR0401X,Ambulatory Health Care Facilities,Clinic/Center,"Rehabilitation, Comprehensive Outpatient Rehabilitation Facility (CORF)",B4
+1028,Active,,261QR1300X,Ambulatory Health Care Facilities,Clinic/Center,Rural Health,B4
+1033,Active,,275N00000X,Hospital Units,Medicare Defined Swing Bed Unit,,A0
+1034,Active,,273R00000X,Hospital Units,Psychiatric Unit,,A0
+1035,Active,,273Y00000X,Hospital Units,Rehabilitation Unit,,A0
+1040,Active,,282NC2000X,Hospitals,General Acute Care Hospital,Children,A0
+1041,Active,,282NC0060X,Hospitals,General Acute Care Hospital,Critical Access,A0
+1044,Active,,282E00000X,Hospitals,Long Term Care Hospital,,A0
+1049,Active,,283Q00000X,Hospitals,Psychiatric Hospital,,A0
+1050,Active,,283X00000X,Hospitals,Rehabilitation Hospital,,A0
+1052,Active,,282J00000X,Hospitals,Religious Nonmedical Health Care Institution,,B4
+1053,Active,,284300000X,Hospitals,Special Hospital,,A0
+1054,Active,,291U00000X,Laboratories,Clinical Medical Laboratory,,
+1056,Active,,291900000X,Laboratories,Military Clinical Medical Laboratory,,B4
+1057,Active,,293D00000X,Laboratories,Physiological Laboratory,,47
+1072,Active,,313M00000X,Nursing & Custodial Care Facilities,Nursing Facility/Intermediate Care Facility,,A3
+1073,Active,,314000000X,Nursing & Custodial Care Facilities,Skilled Nursing Facility,,A1
+1089,Active,,332B00000X,Suppliers,Durable Medical Equipment & Medical Supplies,,
+1093,Active,,332BX2000X,Suppliers,Durable Medical Equipment & Medical Supplies,Oxygen Equipment & Supplies,B1
+1103,Active,,335U00000X,Suppliers,Organ Procurement Organization,,B4
+1104,Active,,333600000X,Suppliers,Pharmacy,,
+1105,Active,,3336C0002X,Suppliers,Pharmacy,Clinic Pharmacy,
+1106,Active,,3336C0003X,Suppliers,Pharmacy,Community/Retail Pharmacy,
+1107,Active,,3336C0004X,Suppliers,Pharmacy,Compounding Pharmacy,
+1108,Active,,3336H0001X,Suppliers,Pharmacy,Home Infusion Therapy Pharmacy,
+1109,Active,,3336I0012X,Suppliers,Pharmacy,Institutional Pharmacy,
+1110,Active,,3336L0003X,Suppliers,Pharmacy,Long Term Care Pharmacy,
+1111,Active,,3336M0002X,Suppliers,Pharmacy,Mail Order Pharmacy,
+1112,Active,,3336M0003X,Suppliers,Pharmacy,Managed Care Organization Pharmacy,
+1113,Active,,3336N0007X,Suppliers,Pharmacy,Nuclear Pharmacy,
+1114,Active,,3336S0011X,Suppliers,Pharmacy,Specialty Pharmacy,
+1115,Active,,335V00000X,Suppliers,Portable X-ray and/or Other Portable Diagnostic Imaging Supplier,,63
+1116,Active,,335E00000X,Suppliers,Prosthetic/Orthotic Supplier,,
+1117,Active,,341600000X,Transportation Services,Ambulance,,59
+1118,Active,,3416A0800X,Transportation Services,Ambulance,Air Transport,59
+1119,Active,,3416L0300X,Transportation Services,Ambulance,Land Transport,59
+1120,Active,,3416S0300X,Transportation Services,Ambulance,Water Transport,59
+1132,Active,V020900,111NP0017X,Chiropractic Providers,Chiropractor,Pediatric Chiropractor,35
+1133,Active,V082400,173C00000X,Other Service Providers,Reflexologist,,
+1134,Active,V082500,173F00000X,Other Service Providers,"Sleep Specialist, PhD",,
+1135,Active,V090106,1835P0018X,Pharmacy Service Providers,Pharmacist,Pharmacist Clinician (PhC)/ Clinical Pharmacy Specialist,
+1137,Active,V180707,207QS1201X,Allopathic & Osteopathic Physicians,Family Medicine,Sleep Medicine,08
+1138,Active,V010700,103K00000X,Behavioral Health & Social Service Providers,Behavioral Analyst,,
+1139,Active,V130110,225XG0600X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,Gerontology,67
+1140,Active,V130111,225XM0800X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,Mental Health,67
+1141,Active,V130112,225XP0019X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,Physical Rehabilitation,67
+1142,Active,V130113,225XE0001X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,Environmental Modification,67
+1143,Active,V130114,225XF0002X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,"Feeding, Eating & Swallowing",67
+1144,Active,V130115,225XL0004X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapist,Low Vision,67
+1145,Active,V130116,224ZF0002X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapy Assistant,"Feeding, Eating & Swallowing",67
+1146,Active,V130117,224ZL0004X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapy Assistant,Low Vision,67
+1147,Active,V130118,224ZR0403X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapy Assistant,Driving and Community Mobility,67
+1148,Active,V130119,224ZE0001X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Occupational Therapy Assistant,Environmental Modification,67
+1149,Active,V153000,243U00000X,"Technologists, Technicians & Other Technical Service Providers",Radiology Practitioner Assistant,,
+1151,Active,V010422,103TH0004X,Behavioral Health & Social Service Providers,Psychologist,Health,62
+1152,Active,V182605,2081H0002X,Allopathic & Osteopathic Physicians,Physical Medicine & Rehabilitation,Hospice and Palliative Medicine,25
+1153,Active,V081902,174H00000X,Other Service Providers,Health Educator,,
+1154,Active,V180506,2080C0008X,Allopathic & Osteopathic Physicians,Pediatrics,Child Abuse Pediatrics,37
+1155,Active,V170603,374J00000X,Nursing Service Related Providers,Doula,,
+1156,Active,V170101,374K00000X,Nursing Service Related Providers,Religious Nonmedical Practitioner,,
+1157,Active,V182415,202K00000X,Allopathic & Osteopathic Physicians,Phlebology,,22
+1158,Active,V182416,207ZC0006X,Allopathic & Osteopathic Physicians,Pathology,Clinical Pathology,22
+1159,Active,V090108,1835X0200X,Pharmacy Service Providers,Pharmacist,Oncology,87
+1160,Active,V090107,1835G0303X,Pharmacy Service Providers,Pharmacist,Geriatric,87
+1162,Active,V151002,242T00000X,"Technologists, Technicians & Other Technical Service Providers",Perfusionist,,
+1163,Active,V130216,224900000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Mastectomy Fitter,,
+1164,Active,V130313,224L00000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Pedorthist,,
+1166,Active,V182107,207XP3100X,Allopathic & Osteopathic Physicians,Orthopaedic Surgery,Pediatric Orthopaedic Surgery,
+1167,Active,V070850,174N00000X,Other Service Providers,"Lactation Consultant, Non-RN",,
+1168,Active,V081810,174V00000X,Other Service Providers,Clinical Ethicist,,
+1169,Active,V181550,204R00000X,Allopathic & Osteopathic Physicians,Electrodiagnostic Medicine,,13
+1170,Active,V082201,170300000X,Other Service Providers,"Genetic Counselor, MS",,
+1172,Active,V130601,224Y00000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Clinical Exercise Physiologist,,25
+1174,Active,V060808,390200000X,Optometry,Optometry Resident,,41
+1175,Active,V120213,390200000X,Podiatry,Podiatry Resident,,48
+1176,Active,V181807,207VF0040X,Allopathic & Osteopathic Physicians,Obstetrics & Gynecology,Female Pelvic Medicine and Reconstructive Surgery,16
+1177,Active,V182914,2084B0040X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Behavioral Neurology & Neuropsychiatry,26
+1178,Active,V183401,2088F0040X,Allopathic & Osteopathic Physicians,Urology,Female Pelvic Medicine and Reconstructive Surgery,34
+1180,Active,V010423,102L00000X,Behavioral Health & Social Service Providers,Psychoanalyst,,26
+1181,Active,V010701,102X00000X,Behavioral Health & Social Service Providers,Poetry Therapist,,26
+1182,Active,V020601,111NR0400X,Chiropractic Providers,Chiropractor,Rehabilitation,35
+1183,Active,V180204,207LH0002X,Allopathic & Osteopathic Physicians,Anesthesiology,Hospice and Palliative Medicine,05
+1184,Active,V180205,207LP3000X,Allopathic & Osteopathic Physicians,Anesthesiology,Pediatric Anesthesiology,05
+1185,Active,V180606,207PH0002X,Allopathic & Osteopathic Physicians,Emergency Medicine,Hospice and Palliative Medicine,93
+1186,Active,V180708,207QB0002X,Allopathic & Osteopathic Physicians,Family Medicine,Obesity Medicine,08
+1187,Active,V180709,207QH0002X,Allopathic & Osteopathic Physicians,Family Medicine,Hospice and Palliative Medicine,08
+1188,Active,V181022,207RB0002X,Allopathic & Osteopathic Physicians,Internal Medicine,Obesity Medicine,11
+1189,Active,V181023,207RH0002X,Allopathic & Osteopathic Physicians,Internal Medicine,Hospice and Palliative Medicine,11
+1190,Active,V181024,207RS0012X,Allopathic & Osteopathic Physicians,Internal Medicine,Sleep Medicine,11
+1191,Active,V181025,207RT0003X,Allopathic & Osteopathic Physicians,Internal Medicine,Transplant Hepatology,11
+1192,Active,V181808,207VB0002X,Allopathic & Osteopathic Physicians,Obstetrics & Gynecology,Obesity Medicine,16
+1193,Active,V181809,207VH0002X,Allopathic & Osteopathic Physicians,Obstetrics & Gynecology,Hospice and Palliative Medicine,16
+1194,Active,V182207,207YS0012X,Allopathic & Osteopathic Physicians,Otolaryngology,Sleep Medicine,04
+1195,Active,V182518,2080H0002X,Allopathic & Osteopathic Physicians,Pediatrics,Hospice and Palliative Medicine,37
+1196,Active,V182519,2080S0012X,Allopathic & Osteopathic Physicians,Pediatrics,Sleep Medicine,37
+1197,Active,V182520,2080T0004X,Allopathic & Osteopathic Physicians,Pediatrics,Pediatric Transplant Hepatology,37
+1199,Active,V182915,2084B0002X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Obesity Medicine,86
+1201,Active,V182917,2084D0003X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Diagnostic Neuroimaging,86
+1202,Active,V182918,2084H0002X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Hospice and Palliative Medicine,86
+1203,Active,V182919,2084N0008X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Neuromuscular Medicine,86
+1204,Active,V182920,2084P0015X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Psychosomatic Medicine,86
+1205,Active,V182921,2084S0012X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Sleep Medicine,86
+1206,Active,V183011,2085D0003X,Allopathic & Osteopathic Physicians,Radiology,Diagnostic Neuroimaging,94
+1207,Active,V183012,2085H0002X,Allopathic & Osteopathic Physicians,Radiology,Hospice and Palliative Medicine,94
+1208,Active,V183108,2086H0002X,Allopathic & Osteopathic Physicians,Surgery,Hospice and Palliative Medicine,02
+1209,Active,V183402,2088P0231X,Allopathic & Osteopathic Physicians,Urology,Pediatric Urology,34
+1210,Active,V030101,125J00000X,Dental Providers,Dental Therapist,,
+1211,Active,V030102,125K00000X,Dental Providers,Advanced Practice Dental Therapist,,
+1212,Active,V080101,171M00000X,Other Service Providers,Case Manager/Care Coordinator,,
+1213,Active,V080400,172V00000X,Other Service Providers,Community Health Worker,,
+1214,Active,V080300,171R00000X,Other Service Providers,Interpreter,,
+1215,Active,V080600,172M00000X,Other Service Providers,Mechanotherapist,,
+1216,Active,V030490,1223D0004X,Dental Providers,Dentist,Dentist Anesthesiologist,C5
+1301,Active,V180905,202C00000X,Allopathic & Osteopathic Physicians,Independent Medical Examiner,,
+1303,Active,V181027,207RA0001X,Allopathic & Osteopathic Physicians,Internal Medicine,Advanced Heart Failure and Transplant Cardiology,11
+1306,Active,V181026,207RH0005X,Allopathic & Osteopathic Physicians,Internal Medicine,Hypertension Specialist,11
+1307,Active,V183414,207ZC0008X,Allopathic & Osteopathic Physicians,Pathology,Clinical Informatics,
+1308,Active,V113002,207WX0009X,Allopathic & Osteopathic Physicians,Ophthalmology,Glaucoma Specialist,18
+1309,Active,V113003,207WX0107X,Allopathic & Osteopathic Physicians,Ophthalmology,Retina Specialist,18
+1310,Active,V113004,207WX0108X,Allopathic & Osteopathic Physicians,Ophthalmology,Uveitis and Ocular Inflammatory Disease,18
+1311,Active,V181901,207WX0200X,Allopathic & Osteopathic Physicians,Ophthalmology,Ophthalmic Plastic and Reconstructive Surgery,18
+1312,Active,V182523,2080B0002X,Allopathic & Osteopathic Physicians,Pediatrics,Obesity Medicine,37
+1314,Active,V182609,2081N0008X,Allopathic & Osteopathic Physicians,Physical Medicine & Rehabilitation,Neuromuscular Medicine,25
+1315,Active,V182606,2081P0301X,Allopathic & Osteopathic Physicians,Physical Medicine & Rehabilitation,Brain Injury Medicine,23
+1316,Active,V182808,2083B0002X,Allopathic & Osteopathic Physicians,Preventive Medicine,Obesity Medicine,84
+1317,Active,V183415,2083C0008X,Allopathic & Osteopathic Physicians,Preventive Medicine,Clinical Informatics,
+1318,Active,V114811,2084A2900X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Neurocritical Care,13
+1319,Active,V182922,2084P0301X,Allopathic & Osteopathic Physicians,Psychiatry & Neurology,Brain Injury Medicine,26
+1324,Active,V010702,106E00000X,Behavioral Health & Social Service Providers,Assistant Behavior Analyst,,62
+1325,Active,V010703,106S00000X,Behavioral Health & Social Service Providers,Behavior Technician,,62
+1326,Active,V183403,103TP0016X,Behavioral Health & Social Service Providers,Psychologist,Prescribing (Medical),62
+1330,Active,V183404,111NI0013X,Chiropractic Providers,Chiropractor,Independent Medical Examiner,35
+1331,Active,V183405,125Q00000X,Dental Providers,Oral Medicinist,,
+1334,Active,V183411,193200000X,Group,Multi-Specialty,,70
+1335,Active,V183412,193400000X,Group,Single Specialty,,70
+1341,Active,V183406,163WR0006X,Nursing Service Providers,Registered Nurse,Registered Nurse First Assistant,
+1343,Active,V183407,171000000X,Other Service Providers,Military Health Care Provider,,
+1344,Active,V183408,1710I1002X,Other Service Providers,Military Health Care Provider,Independent Duty Corpsman,
+1345,Active,V183409,1710I1003X,Other Service Providers,Military Health Care Provider,Independent Duty Medical Technicians,
+1347,Active,V183410,172P00000X,Other Service Providers,Naprapath,,
+1348,Active,V081501,175T00000X,Other Service Providers,Peer Specialist,,
+1350,Active,V081906,405300000X,Other Service Providers,Prevention Professional,,
+1354,Active,V090110,1835C0205X,Pharmacy Service Providers,Pharmacist,Critical Care,A5
+1355,Active,V090111,1835P0200X,Pharmacy Service Providers,Pharmacist,Pediatrics,A5
+1356,Active,V090109,1835P2201X,Pharmacy Service Providers,Pharmacist,Ambulatory Care,
+1599,Active,V183416,222Q00000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Developmental Therapist,,
+1600,Active,V183418,229N00000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Anaplastologist,,
+1604,Active,V183417,225CX0006X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Rehabilitation Counselor,Orientation and Mobility Training Provider,
+1606,Active,V130814,226000000X,"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",Recreational Therapist Assistant,,
+1613,Active,V150223,246ZC0007X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other",Surgical Assistant,
+1614,Active,V150224,246ZS0410X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other",Surgical Technologist,
+1615,Active,V150222,246ZX2200X,"Technologists, Technicians & Other Technical Service Providers","Specialist/Technologist, Other",Orthopedic Assistant,
+1618,Active,V183413,247ZC0005X,"Technologists, Technicians & Other Technical Service Providers",Pathology,"Clinical Laboratory Director, Non-physician",
+1637,Active,V181903,207WX0109X,Allopathic & Osteopathic Physicians,Ophthalmology,Neuro-ophthalmology,
+1638,Active,V181902,207WX0110X,Allopathic & Osteopathic Physicians,Ophthalmology,Pediatric Ophthalmology and Strabismus Specialist,

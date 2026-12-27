@@ -1,0 +1,18 @@
+IU#,Functionality,Description of Intended Use
+P18,Patient - General,Elimination of the need for duplicate data entry by also updating the unit record immediately upon data entry.
+P19,Patient - General,"Display of patient demographics, including first and last names, social security number, date of birth, ABO/Rh of record (if one exists), and admitting diagnosis."
+P20,Patient - General,"Display of an alert message for any patients with a previous antibody history, regardless of division, based on entries in the Antibodies Identified field (#.075)."
+P21,Patient - General,"Display of previous transfusion reactions, regardless of division, for both unit specific and non-unit specific reactions."
+P22,Patient - General,"Display of an alert message for any patients who have autologous and/or directed units in inventory, regardless of the division, based on a match in the Restricted For field (#8) of the unit."
+P23,Patient - General,Limited component selection to those components for which the Can Be Requested field (#.15) in the BLOOD PRODUCT file (#66) =YES and which are assigned to the appropriate division.
+P24,Patient - General,"Provision of a variety of reports that can be used for supervisory review. Including one which details the patient’s ABO/Rh, AB Screen results, DAT results and serum/eluate antibodies, for the current specimen and a specified number of previous specimens, as well as entries in the Antibodies Identified field (#.075) and the Blood Bank Comments field (#.01)."
+P25,Patient - General,Entry of special instructions in the Blood Bank Comments field (#.01) regarding specific component requirements.
+P26,Patient - Old Records,"Entry of previous transfusion history, ABO/Rh, clinically significant antibodies, red cell phenotyping and transfusion reactions."
+P27,Patient - Old Records,"Provision of access to fields for entry of comments/special instructions, which might be relevant for future reference."
+P28,Patient - Old Records,"No entry of historical unit information, if unit is in the current BLOOD INVENTORY file #65."
+P29,Patient - Old Records,"Ability to edit information entered from old records prior to computerization, (i.e., cannot access units in the BLOOD INVENTORY file (#65)). (Requires a higher level of security access)."
+P30,Patient - Specimen Receipt & Order Entry,"Ability for the site to define Blood Bank tests in the LABORATORY TEST file (#60) which can be ordered by both Blood Bank personnel and other hospital personnel, e.g., transfusion request, type and screen, etc."
+P31,Patient - Specimen Receipt & Order Entry [LREV],Display of test description information based on entries for the specific test in the LABORATORY TEST file (#60).
+P32,Patient - Specimen Receipt & Order Entry [LREV],Ability to accept orders for Blood Bank tests which are entered through other software packages and to update the status of the order as appropriate.
+P33,Patient - Specimen Receipt & Order Entry,"Displays a listing of accessions for the patient for a specified accession area, including previous transfusion reaction information and data from the Antibodies Identified field (#.075) and the Blood Bank Comments field (#.01) if data exists."
+P34,Patient - Specimen Receipt & Order Entry,"Ability for the Blood Bank personnel to enter component requests, for those which can be requested, for a specific patient."

@@ -1,0 +1,26 @@
+ERROR NUMBER,FIELD NAME,EDIT DESCRIPTION,ERROR MESSAGE
+,,,
+400 Series,,,
+PV1 Segment,,,
+400,Patient Class,"Required. Must be 'I', 'O', or 'U'.","Patient Class is not 'I', 'O', or 'U'."
+410,Discharge Date,Not required. Must be blank or a valid date. Must be less than or equal to processing date.,Discharge Date is invalid or after date of transmission.
+411,Discharge Time,Not required. Time must be blank or a valid time.,Discharge Time is invalid.
+420,Admit Date/Time,Required. Must be numeric. Must be a valid date. Must be less than or equal to processing date.,Admit Date is invalid or after date of transmission.
+421,Admit Date/Time,Required. Time must be numeric. Must be a valid time.,Admit Time is invalid.
+,,,
+500 Series,,,
+DG1 Segment,,,
+500,Diagnosis Code,Required. Must be a valid code. (Refer to table AA010),Invalid Diagnosis Code (Refer to table 0051).
+600 Series,,,
+OBX Segment,,,
+,,,
+600,Observation Nat Lab Num,"If not blank, must be a valid code. (Refer to table NLT)",Invalid Observation Nat Lab Num (Refer to table NLT). (see also W09)
+605,Final Result Date,Must be blank or a valid date. Must be numeric. Must be a less that or equal to processing date.,Final Result Date is invalid or after the date of transmission.
+W00 Series,,,
+Warnings,,,
+,,,
+W03,Patient Date of Birth,Must not be all spaces.,Patient Date of Birth is all spaces. (see also 205)
+W04,Patient Date of Birth,Year must not be all zeros.,Patient Date of Birth Year is all zeros. (see also 205)
+W05,Patient Date of Birth,Must be a valid date.,Patient Date of Birth is not in a valid date format. (see also 205)
+W07,Speciman Source Code,Blanks in code.,Speciman Source code is blank. (see also 310)
+W09,Observation Nat Lab Num,Blanks in code.,Observation Nat Lab Num is blank. (see also 600)

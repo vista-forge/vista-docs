@@ -1,0 +1,15 @@
+Metric - Storage,Metric – Zero Node
+Database,Maximum size allowed for database growth
+Disk,Current size of database in MBs
+Directory,Available disk space for database in MBs
+Max Size MB,File Number
+Current Size MB,File Name
+Block Size,Global Root
+Blocks per Map,Version
+Free Space MB,Entries
+Free Blocks,Last ID
+Is System Directory,**Metrics - Globals**
+Expansion Size MB,Directory
+Disk Free Space MB,Name
+,Allocated MB
+,Used MB

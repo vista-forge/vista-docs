@@ -1,0 +1,23 @@
+Option Name,Menu Text
+PSO DRUG,Drug Enter / Edit
+PSO DRUGMENU,Drug / Drug Interaction Functions
+PSO HOLDRX,Hold Rx
+PSO INTERACTION,Drug Interactions Menu
+PSO INTERACTION LOCAL ADD,Enter / Edit Local Drug Interaction
+PSO INTERACTION SEVERITY,Edit Drug Interaction Severity
+PSO LAB MONITOR,Mark / Unmark Lab Monitor Drugs
+PSO NEW,New Prescription Entry
+PSO REF,Refill Prescriptions
+PSO RXEDIT,Edit Prescriptions
+PSO RXHOLD,Hold Features
+PSO RXPAR,Partial Prescription
+PSO SIGED,Medication Instruction File Add / Edit
+PSO UNHOLDRX,Unhold Rx
+PSO FACILITY SETUP,Enter Facility Data for Clozapine
+PSO MARK DRUG,Mark Clozapine Drug
+PSOL UNMARK DRUG,Unmark Clozapine Drug
+PSOARCCO,Find
+PSOARCHLIST,List One Patient’s Archived Rxs
+PSOARCIN,Tape Retrieval
+PSOARCPURGE,Purge
+PSOARCSV,Save

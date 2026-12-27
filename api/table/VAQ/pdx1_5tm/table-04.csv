@@ -1,0 +1,13 @@
+**File#**,**Template**,**Description**
+394.61,VAQ REQUIRES PROCESSING,Sorts transactions by transaction number of those transactions that requires processing
+,VAQ TRANSACTIONS BY AUTHORIZER,Sorts transactions by authorizer
+,VAQ TRANSACTIONS BY DATE SENT,Sorts transactions by date and time of request
+,VAQ TRANSACTIONS BY FACILITY,Sorts transactions by authorizing site
+,VAQ TRANSACTIONS BY PATIENT,Sorts transactions by patient
+,VAQ TRANSACTIONS BY RECEIPT,Sorts transactions by date and time of reply
+,VAQ TRANSACTIONS BY REQUESTOR,Sorts transactions by requestor
+,VAQ TRANSACTIONS BY STATUS,Sorts transactions by current status
+394.87,VAQ WORK-LOAD BY DATE,Sorts type of work by date
+,VAQ WORK-LOAD BY FACILITY,Sorts type of work by remote facility
+,VAQ WORK-LOAD BY PATIENT,Sorts type of work by patient
+,VAQ WORK-LOAD BY WORK,Sorts type of work by type of work

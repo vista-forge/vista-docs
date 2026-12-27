@@ -1,0 +1,161 @@
+Routine,Callable Entry Point,Description
+%DT,,See DIDT for callable entry points and description.
+%DTC,,See DIDTC for callable entry points and description.
+%RCR,,See DIRCR for callable entry points and description.
+DDBR,EN^DDBR WP^DDBR BROWSE^DDBR DOCLIST^DDBR,"Routines that are responsible for displaying ASCII text on a terminal screen, for viewing only."
+DDBR0 DDBR1 DDBR2 DDBR3 DDBR4 DDBRAHT DDBRAHTE DDBRAHTJ DDBRAHTR DDBRAP DDBRGE DDBRP DDBRS,,
+DDBRT,$$TEST^DDBRT,
+DDBRU DDBRU2 DDBRWB,,
+DDBRZIS,CLOSE^DDBRZIS OPEN^DDBRZIS POST^DDBRZIS,
+DDD,^DDD FILELIST^DDD PARTIAL1^DDD PARTIAL2^DDD,Routine that creates a full META DATA DICTIONARY (#.9) file. Other entry points to be used to update partial portions of the META DATA DICTIONARY (#.9) file.
+DDE*,$$GET1^DDE GET^DDE,"Entity main driver. Routines used to enter/edit entries in the ENTITY (#1.5) file, VA FileMan Data Mapping [DDE ENTITY MAPPING] menu options, and other DD utilities."
+DDE1A,,Enter/Edit an Entity via VA FileMan.
+DDEG,,Entity GET Extract.
+DDEGET,,Entity GET Handler.
+DDEMAP,,Auto-Generate Data Mapping.
+DDEOPT,,DDE Options.
+DDEPRT,,Entity Print Utilities.
+DDERR,,Entity Error Handler.
+DDEX,,Entity Data Dictionary Utilities.
+DDFIX,,Routine that checks nodes in the data dictionary and the FILE (#1) file.
+DDGF DDGF0 DDGF1 DDGF2 DDGF3 DDGF4 DDGFADL DDGFAPC DDGFASUB DDGFBK DDGFBSEL DDGFEL DDGFFLD DDGFFLDA DDGFFM DDGFH DDGFHBK DDGFLOAD DDGFORD DDGFPG DDGFSV DDGFU DDGFUPDB DDGFUPDP,,Routines used to create and edit ScreenMan forms.
+DDGLBXA DDGLBXA1 DDGLCBOX DDGLIB0 DDGLIBH DDGLIBW DDGLIBW1,,Routines that manage the screen for VA FileMan’s screen-oriented utilities.
+DDIOL,EN^DDIOL,"Routine that any of the following: Writes text to the screen. Writes text in ScreenMan’s Command Area. Loads text into an array, depending on the environment in which it is called."
+DDMAP DDMAP1 DDMAP2,,Routines that generate a graphic display of the POINTER relationships among a specified group of package files to an output device.
+DDMOD,DELIX^DDMOD DELIXN^DDMOD CREIXN^DDMOD FILESEC^DDMOD,Routine supporting calls for modifying DD attributes.
+DDMP DDMP1 DDMP2 DDMPSM DDMPSM1 DDMPU,FILE^DDMP,Routines used by the Import Tool.
+DDPA2,,Routine finds any SORT templates that have a sort field with a range that is FROM or TO a non-canonic number.
+DDR DDR0 DDR1 DDR2 DDR3 DDR4,,Routines that contain the RPCs for the VA FileMan Delphi components.
+DDS DDS0 DDS01 DDS02 DDS1 DDS10 DDS11 DDS2 DDS3 DDS4 DDS41 DDS5 DDS6 DDS7 DDSBOX DDSCAP DDSCLONE DDSCLONF DDSCOM DDSCOMP DDSDBLK DDSDEL DDSDFRM DDSFO DDSIT DDSLIB DDSM DDSM1 DDSMSG DDSOPT DDSPRNT DDSPRNT1 DDSPRNT2 DDSPTR DDSR DDSR1 DDSRP DDSRSEL DDSRUN DDSSTK DDSU,DDS,Routines used to compile and run forms for data viewing and editing—ScreenMan.
+DDSUTL,MSG^DDSUTL REFRESH^DDSUTL REQ^DDSUTL UNED^DDSUTL,
+DDSVAL,$$GET^DDSVAL PUT^DDSVAL,
+DDSVALF,$$GET^DDSVALF PUT^DDSVALF,
+DDSVALM DDSWP DDSZ DDSZ1 DDSZ2 DDSZ3,,
+DDU DDUCHK DDUCHK1 DDUCHK2 DDUCHK3 DDUCHK4 DDUCHK5,,Routines that are responsible for running the data dictionary checking utility.
+DDW DDW1 DDW2 DDW3 DDW4 DDW5 DDW6 DDW7 DDW8 DDW9 DDWC DDWC1 DDWF DDWG DDWH DDWK DDWT1,,Routines responsible for full screen text editing.
+DDXP DDXP1 DDXP2 DDXP3 DDXP31 DDXP32 DDXP33 DDXP4 DDXP41 DDXP5 DDXPLIB,,Routines that are responsible for the data export to a Foreign Format tool.
+DI,,Routine for direct entry into VA FileMan.
+DI222ENV DI222POS DI222PRE,,These routines are removed after the install.
+DIA DIA1 DIA2 DIA3,,Routines that are responsible for gathering fields to be edited.
+DIAC,DIAC,Routine that determines file access.
+DIAC1,$$CANDO^DIAC1,Data Access Control (DAC): Policy Evaluation API.
+DIAC1T,,Data Access Control (DAC): Test utility for Policies.
+DIACLM,,Data Access Control (DAC): Policy Editor driver.
+DIACLM1,,Data Access Control (DAC): Policy Editor actions.
+DIACOPT,,Data Access Control (DAC): Data Access Control Options.
+DIACP,,Data Access Control (DAC): Print Policy Reports.
+DIACX,,Data Access Control (DAC): Policy utilities.
+DIALOG,BLD^DIALOG $$EZBLD^DIALOG,Routines to build VA FileMan dialogs and their functions.
+DIALOGU,,
+DIALOGZ,LANG^DIALOGZ,Routine that creates and uses foreign-language additions to the data dictionary.
+DIAR DIARA DIARB DIARCALC DIARR DIARR1 DIARR2 DIARR3 DIARR4 DIARR5 DIARR6 DIARU DIARX,,Routines that are responsible for VA FileMan archiving.
+DIAU DIAUTL,,Routines used for auditing.
+DIAX DIAXD DIAXERR DIAXF DIAXM DIAXM1 DIAXM2 DIAXM3 DIAXMS DIAXP DIAXT DIAXU,EN^DIAXU,Routines that are responsible for extracting data to a VA FileMan file.
+DIB,EN^DIB,Routine that creates a new file.
+DIBT DIBT1 DIBTEDT,,Routine that stores a SORT template.
+DIC,DIC FIND^DIC $$FIND1^DIC IX^DIC LIST^DIC,Routines that perform VA FileMan lookups or return an ordered list of records.
+DIC0,,
+DIC1,MIX^DIC1 DO^DIC1,
+DIC11 DIC2 DIC3 DIC4 DIC5,,
+DICA DICA1 DICA2 DICA3,,Routines that are responsible for DBS Updater functions.
+DICATT DICATT0 DICATT1 DICATT2 DICATT22 DICATT3 DICATT4 DICATT5 DICATT6,,Routines that are responsible for the Modify File Attributes [DIMODIFY] option.
+DICATTA,,Routine that are responsible for data dictionary audits.
+DICATTD DICATTD0 DICATTD1 DICATTD2 DICATTD3 DICATTD4 DICATTD5 DICATTD6 DICATTD7 DICATTD8 DICATTD9 DICATTDD DICATTDE DICATTDK DICATTDM DICATTUD,,Routines that are responsible for Modify File Attributes [DIMODIFY] option in Screen oriented format.
+DICD,WAIT^DICD,"Routine for selecting, displaying, editing, or deleting a cross-reference."
+DICE DICE0 DICE1 DICE2 DICE3 DICE4 DICE7,,Routines that are responsible for creating cross-references.
+DICF DICF0 DICF1 DICF2 DICF3 DICF4 DICF5 DICFIX DICFIX1,,Routines that are responsible for DBS Finder functions.
+DICL DICL1 DICL10 DICL2 DICL3 DICLGFT DICLIB DICLIX DICLIX0 DICLIX1,,Routines that are responsible for DBS Lister functions.
+DICM DICM0 DICM1 DICM2 DICM3,,"Routines that are responsible for performing transforms on the lookup value to attempt to find a match on the lookup indexes. For example, transforms date to internal format."
+DICN,FILE^DICN YN^DICN,Routines that allow adding a new entry to a file.
+DICN0 DICN1,,
+DICOMP DICOMP0 DICOMP1 DICOMPU DICOMPV DICOMPW DICOMPX DICOMPY DICOMPZ,,Routines that evaluate computed field expressions.
+DICQ DICQ1,DQ^DICQ,Routines that are responsible for help on lookups.
+DICR,,Routine that are responsible for recursive calls for cross-references on triggered fields.
+DICRW DICRW1,DT^DICRW,Routines that select a file.
+DICU DICU1 DICU11 DICU2 DICUF DICUIX DICUIX1 DICUIX2,,Routines containing utilities used during lookups.
+DID,EN^DID FIELD^DID FIELDLST^DID FILE^DID FILELST^DID $$GET1^DID,Routines for data dictionary listings.
+DID1,,Standard data dictionary listing.
+DID2,,Modified data dictionary listing.
+DIDC,,Condensed data dictionary listing.
+DIDG,,Global Map data dictionary listing.
+DIDGFTPT,,Find POINTERs into a file utility.
+DIDH,,Headers for the data dictionary listings.
+DIDH1,,
+DIDT,%DT DD^%DT,Routine that is responsible for the Date/Time validation. Must be stored in the Manager account as %DT.
+DIDTC,%DTC C^%DTC NOW^%DTC H^%DTC DW^%DTC YMD^%DTC COMMA^%DTC S^%DTC YX^%DTC HELP^%DTC,Routine that is responsible for the Date/Time operations. Must be stored in the Manager account as %DTC.
+DIDU DIDU1 DIDU2,,Routines that are responsible for DATA DICTIONARY functions.
+DIDX,,Brief data dictionary listing.
+DIE,DIE CHK^DIE FILE^DIE HELP^DIE $$KEYVAL^DIE UPDATE^DIE VAL^DIE VALS^DIE WP^DIE,Routines that are responsible for the Enter or Edit File Entries [DIEDIT] option and for DBS filing and help retrieval functions.
+DIE0 DIE1 DIE17 DIE2 DIE3 DIE9 DIED DIEF DIEF1 DIEFU DIEFW DIEH DIEH1 DIEKMSG DIEQ DIEQ1,,
+DIENV DIENVSTP DIENVWRN,,Environment check routines.
+DIET DIETED,,Routine that displays an INPUT template and performs VA FileMan auditing function.
+DIETLIB,,Library of APIs for user-defined data types.
+DIETLIBF,,Library for field attributes.
+DIEV DIEV1 DIEVK DIEVK1 DIEVS,,Routines that are responsible for data validation functions.
+DIEZ DIEZ0 DIEZ1 DIEZ2 DIEZ3 DIEZ4,DIEZ EN^DIEZ,Routines that compile INPUT templates.
+DIFG DIFG0 DIFG0A DIFG0B DIFG1 DIFG2 DIFG3 DIFG3A DIFG4 DIFG4A DIFG5 DIFG6 DIFG7 DIFGA DIFGA1 DIFGB,DIFG,Routines that are responsible for Filegrams.
+DIFGG,EN^DIFGG,
+DIFGG2,,
+DIFGG4 DIFGGI DIFGGSB DIFGGSB1 DIFGGSB2 DIFGGU DIFGO DIFGSRV,,
+DIFMEDT1,ENP81^DIFMEDT1 ENP86^DIFMEDT1 ENP87^DIFMEDT1,Routine to enter/edit entries in the following files: DATA TYPE (#.81) DATA TYPE PROPERTY (#.86) DATA TYPE METHOD (#.87)
+DIFROM DIFROM0 DIFROM1 DIFROM11 DIFROM12 DIFROM2 DIFROM3 DIFROM4 DIFROM41 DIFROM42 DIFROM5 DIFROM6 DIFROM7 DIFROMH DIFROMH1 DIFROMS DIFROMS1 DIFROMS2 DIFROMS3 DIFROMS4 DIFROMS5 DIFROMSB DIFROMSC DIFROMSD DIFROMSE DIFROMSI DIFROMSK DIFROMSL DIFROMSO DIFROMSP DIFROMSR DIFROMSS DIFROMSU DIFROMSV DIFROMSX DIFROMSY,DIFROM,Routines that are responsible for generating init packages for export and supporting Kernel’s KIDS functions.
+DIFSBLD,JSON1^DIFSBLD,"Routine to accept a JSON formatted file, process the data in it, and insert the data into a FileMan file, logging the results into a new Data Synchronization History file (#1.75)."
+DIG,,Routine that are responsible for the Scattergram option on the Statistics submenu.
+DIH,,Routine that are responsible for the Histogram option on the Statistics submenu.
+DII DII1,,Routines that are responsible for the main menu in standalone VA FileMan and for the Inquire to File Entries [DIINQUIRE] option.
+DIIS DIISC DIISS,,"Routines that are responsible for device selection for standalone VA FileMan. Stored in the Manager account as %ZIS, %ZISC, and %ZISS."
+DIK,DIK IXALL^DIK IX^DIK IX1^DIK ENALL^DIK EN^DIK EN1^DIK,Routines that perform file re-indexing and entry deletion.
+DIK1,,
+DIKC DIKC1 DIKC2 DIKCBLD DIKCDD DIKCFORM DIKCP DIKCP1 DIKCP2 DIKCP3 DIKCR DIKCU DIKCU1 DIKCU2 DIKCUTL DIKCUTL1 DIKCUTL2 DIKCUTL3 DIKD DIKD1 DIKD2,DIKCBLD,"Routines that are responsible for defining, deleting, printing, and executing the logic for New-Style indices."
+DIKK DIKK1 DIKK2 DIKKDD DIKKFORM DIKKP DIKKUTL DIKKUTL1 DIKKUTL2 DIKKUTL3 DIKKUTL4,,"Routines that are responsible for defining, printing, and verifying the integrity of Keys."
+DIKZ DIKZ0 DIKZ1 DIKZ11 DIKZ2,DIKZ EN^DIKZ,Routines that are responsible for VA FileMan’s cross-reference compiler.
+DIL DIL0 DIL1 DIL11 DIL2 DILL,,Routines that are responsible for processing PRINT templates or fields.
+DILF,CLEAN^DILF $$CREF^DILF DA^DILF DT^DILF FDA^DILF $$IENS^DILF $$OREF^DILF $$VALUE1^DILF VALUES^DILF,Routine that contains VA FileMan’s library of functions.
+DILFD,$$EXTERNAL^DILFD $$FLDNUM^DILFD PRD^DILFD RECALL^DILFD $$ROOT^DILFD $$VFIELD^DILFD $$VFILE^DILFD,
+DILIBF,,
+DIM DIM1 DIM2 DIM3 DIM4,DIM,Routines that are responsible for the M syntax checker.
+DINIT,,Routines that initialize VA FileMan.
+DINIT*,,Numerous routines starting with “DINIT” are used in the initialization process.
+DINVGTM DINVGUX DINVONT DINZONT,,Routines containing operating system specific code.
+DIO DIO0 DIO1,,"Routines that are responsible for building sort logic, executing the sort, and performing output functions."
+DIO2,DT^DIO2,
+DIO3 DIO4 DIOS DIOS1,,
+DIOC,,Routine that are responsible for checking code to check query conditions.
+DIOQ,,Routine that are responsible for determining sort (query) optimization numbers.
+DIOU,,Routines that are responsible for generic VA FileMan code generation utilities.
+DIOZ,^DIOZ,Routines that are responsible for compiling SORT templates.
+DIP DIP0 DIP1 DIP10 DIP100 DIP11 DIP12 DIP2 DIP21 DIP22 DIP23 DIP3 DIP31 DIP4 DIP5,EN1^DIP,"Routines that: process sorting specifications, edit SORT templates, process the FROM and TO sort range, edit PRINT templates, process PRINT templates, and initialize the printing process."
+DIPT,DIPT DIBT^DIPT,Routine that displays PRINT and SORT templates.
+DIPTED,,Routine used for the ScreenMan-based PRINT template editor.
+DIPZ,DIPZ EN^DIPZ,Routines that compile PRINT templates.
+DIPZ0 DIPZ1 DIPZ2,,
+DIQ,EN^DIQ Y^DIQ D^DIQ DT^DIQ $$GET1^DIQ GETS^DIQ,Routines that retrieve data and support DBS Retriever and DD Retriever functions.
+DIQ1,EN^DIQ1,
+DIQG DIQGDD DIQGDD0 DIQGDDF DIQGDDT DIQGDDU DIQGQ DIQGU DIQGU0,,
+DIQQ DIQQ1 DIQQQ,,Routines that provide help on various subjects.
+DIR DIR0 DIR01 DIR02 DIR03 DIR0H DIR0K DIR0W DIR1 DIR2 DIR3 DIRQ,DIR,Routines that are responsible for the standard reader used in VA FileMan.
+DIRCR,XY^%RCR,Routine that moves arrays. Must be stored in the Manager account as %RCR.
+DIS,EN^DIS,Routines that are responsible for the Search File Entries [DISEARCH] option.
+DIS0 DIS1 DIS2 DIS3,,
+DISZ*,,Temporary routines compiled for SORT templates and deleted after use (not exported with VA FileMan routines).
+DIT DIT0 DIT1 DIT2 DIT3 DITP DITR DITR1,,Routines that are responsible for the Transfer Entries [DITRANSFER] option. Also used by the Compare/Merge File Entries option and by DIFROM.
+DITC DITC0 DITC1 DITC2 DITC3,,Routines that are responsible for allowing a user to select data values during the compare/merge process.
+DITCP DITCP0 DITCPL,,Routines that enable comparison of data and data dictionaries across environments.
+DITIME,,Input Transform for “TIME” Data Type.
+DITM DITM1 DITM2 DITMGM1 DITMGM2 DITMGM2A DITMGM2B DITMGM2C DITMGMRG DITMGMRI DITMU1 DITMU2 DITMU3 DITMU4,,Routines used to compare/merge two records located within a single file.
+DITP,,Routine that are responsible for transferring POINTERs.
+DIU DIU0 DIU1,,Routines that are responsible for the Utility Functions [DIUTILITY] menu options.
+DIU2,EN^DIU2,
+DIU20 DIU21 DIU3 DIU31 DIU4 DIU5,,
+DIUCANON,,Routine containing utilities for Canonic templates.
+DIUTC,$$UTC^DIUTC,Routine to convert a VA FileMan date/time into Coordinated Universal Time (UTC).
+DIUTL,,General utility routines that are used internally by VA FileMan.
+DIV DIVC DIVR DIVR1 DIVU,,Routines that verify field data.
+DIVRE DIVRE1,,Routine that checks for required field data.
+DIVRPTR,DIVRPTR,Routine called from Programmer mode to check POINTERs.
+DIWE,EN^DIWE,Routines that are responsible for VA FileMan’s Line Editor and display of word-processing output. They also provide for use of Alternate Editors.
+DIWE1 DIWE11 DIWE12 DIWE2 DIWE3 DIWE4 DIWE5,,
+DIWF,DIWF EN1^DIWF EN2^DIWF,Routine used for printing forms.
+DIWP DIWW,DIWP DIWW,Routines that are responsible for display of word processing output.
+DIX DIXC,,Routines used for the Statistics option. Routine used for the Descriptive Statistics option.
+DMSQ DMSQD DMSQE DMSQF DMSQF1 DMSQF2 DMSQP DMSQP1 DMSQP2 DMSQP3 DMSQP4 DMSQP5 DMSQP6 DMSQS DMSQT DMSQT1 DMSQU,,Routines used to build and maintain an SQL mapping to VA FileMan data. Allows access to VA FileMan data using an SQL interface.

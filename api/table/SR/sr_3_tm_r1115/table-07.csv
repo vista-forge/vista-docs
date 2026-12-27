@@ -1,0 +1,14 @@
+**Package**,**Minimum Version Needed**
+Kernel,8.0
+VA FileMan,22.0
+MailMan,8.0
+PIMS,5.3
+Laboratory,5.2
+Inpatient Medications,4.5
+Pharmacy Data Management,1.0
+Patient Care Encounter,1.0
+Health Level Seven,1.5
+Order Entry/Results Reporting,3.0
+Text Integration Utilities,1.0
+Authorization/Subscription Utility,1.0
+Vitals,5.0

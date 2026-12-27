@@ -1,0 +1,47 @@
+PRESCRIPTION STATISTICS DATA FIELD SPECIFICATIONS
+DATA ELEMENT
+Sender
+Fill date Refill date Partial date
+Release date
+Prescription #
+Prescription Patient status
+Patient SSN
+VA Product Name
+VA Drug Class
+Generic Drug Name
+NDC
+Formulary/Non-Formulary Indicator
+National Formulary Indicator
+National Formulary Restriction
+DEA Special Handling Field
+New/Refill/Partial Indicator
+CMOP Indicator
+Mail/Window Indicator
+Provider ID (SSN)
+Provider Type
+N/A
+Medication Counseling
+Dispense Unit
+Price Per Dispense Unit
+Days Supply
+Total Qty Dispensed
+VISN Formulary Indicator
+Patient ICN
+Provider Local IEN
+Cancel Date
+Clinic
+CMOP ID
+Finishing RPh
+Login Date
+Copay Status
+Expanded Patient Instructions
+Multidose Flag
+Dosage Ordered
+Dispense Units Per Dose
+Units
+Noun
+Duration
+Conjunction
+Route
+Schedule
+Verb

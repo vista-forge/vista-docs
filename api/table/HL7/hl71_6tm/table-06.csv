@@ -1,0 +1,16 @@
+col_1,col_2,col_3
+**Variable Name**,**Description**,**When Created**
+HLEID,"The IEN of the event driver protocol in the Protocol file (#101). It is passed to the processing routine in the variable HL(""EID"").",Sent and Received
+HLEIDS,"The IEN of the subscriber protocol in the Protocol file (#101). It is passed to the processing routine in the variable HL(""EIDS"").",Received
+HLFORMAT,"This parameter specifies whether the HLA array is pre-formatted in HL7 format. At this time, it should always equal 1.",Sent and Received
+HLMID,The parameter in which the message ID will be returned. *This parameter must be passed by reference.*,Sent and Received
+HLMTIEN,The parameter in which the IEN of the entry in the Message Text file (#772) created by the call to the entry point CREATE^HLTF.,Sent
+HLMTIENA,The IEN of the entry in the Message Text file (#772) created by the call to the entry point CREATE^HLTF and returned in the MTIEN parameter.,Received
+HLMTIENS,The IEN of the entry in the Message Text file (#772) for the subscriber application.,Received
+HLNEXT,M code that is executed by the application to \$O through the nodes of the Message Text global.,Received
+HLNODE,A node from the Message Text global.,Received
+"HLP(""CONTPTR"")",The value that should go in the continuation pointer field of the Message Header segment for the message being sent.,Sent
+"HLP(""ERRTEXT"")","If an error occurred during the processing of the incoming message, an error message (1 to 80 characters) should be passed in this parameter. (Optional)",Received
+"HLP(""PRIORITY"")",The default priority is delayed. Set this parameter equal to I for Immediate if this message should be delivered in the foreground (immediate).,Sent and Received
+"HLP(""SECURITY"")",Security information (1 - 40 characters) that the DHCP application wants included in the Security field (#8) of the HL7 MSH or BHS segment when sending a message. (Optional),Sent and Received
+HLQUIT,"A variable that indicates when there are no more nodes to process. If HLQUIT is not greater than zero, all message text has been processed.",Received

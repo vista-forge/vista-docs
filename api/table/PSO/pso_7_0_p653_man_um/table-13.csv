@@ -1,0 +1,13 @@
+Site Parameter,Description
+SCRIPTALK DEVICE,This field contains a pointer to the ScripTalk printer device in the device file.
+SCRIPTALK AUTO-PRINT SETTINGS,Set this to 'A' to have a ScripTalk label automatically print for ScripTalk-enrolled patients whenever their regular medication label prints. Set to 'M' if ScripTalk labels will be printed manually.
+DEFAULT OUTPATIENT SITE,The outpatient site (and parameters) which will be used for ward order entry. An entry in this field will bypass the site selection prompt when entering outpatient from OE/RR.
+ADMISSION CANCEL OF RXS,This field is used to determine if outpatient medication will be cancelled after 72 hours of an admission to the medical center.
+EXEMPT WARD FROM AUTOCANCEL,"For all the WARD LOCATIONS entered, prescriptions for patients on these wards will not be canceled by the Autocancel RX's on Admission Outpatient Pharmacy system job."
+DAYS PRINTED RX STAYS IN 52.5: 7,This field contains the number of days printed prescriptions are to remain in the RX SUSPENSE file when running the Delete From Suspense File option. The number of days to remain may be from 7 to 90.
+POLYPHARMACY W/ACTION PROFILE,This field is used to determine if a polypharmacy report prints with action profile across all divisions.
+INTERDIVISIONAL PROCESSING,This field is used to indicate if interdivisional processing is to occur.
+DIVISION PROMPT ASKED,This field is used to indicate if the 'Division' prompt is to be asked.
+REFILL/RENEW DIVISION,This field is used to indicate the refill/renew division for multi divisional sites.
+PROCESS AUTO REFILLS FOR INPAT,"This flag should be set to Yes, only if the site wants the scheduled AUTO REFILL \[PSO AUTO REFILL\] option to process refills for patients who are currently an inpatient. The AUTO REFILL job defaults to NO unless the site has this flagged as YES."
+PROCESS AUTO REFILLS FOR CNH,"This flag should be set to Yes, only if the site wants the scheduled AUTO REFILL \[PSO AUTO REFILL\] option to process refills for CNH patients. The AUTO REFILL job defaults to NO unless the site has this flagged as YES."

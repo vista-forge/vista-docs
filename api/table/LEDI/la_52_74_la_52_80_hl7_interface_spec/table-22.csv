@@ -1,0 +1,32 @@
+Test,Order NLT,Result NLT,LOINC Code
+Bacteriology report (#11),87993.0000,93928.0000,
+Urine Screen (#11.57),87993.0000,93948.0000,630-4
+Sputum screen (#11.58),87993.0000,93949.0000,6460-0
+Gram stain (#11.6),87993.0000,87754.0000,664-3
+Bacteriology organism (#12),87993.0000,87570.0000,11475-1
+"Bacteria colony count (#12,1)",,87719.0000,564-5
+Bacteriology smear/prep (#11.7),87993.0000,93967.0000,
+Bacteriology test (#1.5),87993.0000,93969.0000,
+Bacteriology Susceptibility,87565.0000,,
+Parasite report (#14),87925.0000,93929.0000,
+Parasite organism (#16),87925.0000,87576.0000,20932-0
+"Parasite Stages (#16,1,.01)",87925.0000,92930.0000,
+"Parasite organism stage quantity (#16,1,1)",87925.0000,93997.0000,
+Parasitology smear/prep (#15.51),87925.0000,93971.0000,
+Parasitology test (#16.4),87925.0000,93972.0000,
+Mycology report (#18),87994.0000,93930.0000,
+Mycology smear/prep (#19.6),87994.0000,93984.0000,
+Mycology test (#20.4),87994.0000,93974.0000,
+Fungal organism (#20),87994.0000,87578.0000,580-1
+"Fungal colony count (#20,1)",87994.0000,87723.0000,19101-5
+Mycobacterium report (#22),87995.0000,93931.0000,
+Acid Fast stain (#24),87995.0000,87756.0000,11545-1
+Acid Fast stain quantity (#25),87995.0000,87583.0000,
+Mycobacterium organism (#26),87995.0000,87589.0000,543-9
+Mycobacterium Susceptibility,87568.0000,,
+Mycobacterium colony count,87995.0000,87719.0000,564-5
+TB test (#26.4),87995.0000,93977.0000,
+Virology report (#33),87996.0000,93932.0000,
+Viral agent (#36),87996.0000,87590.0000,6584-7
+Virology test (#36.4),87996.0000,93981.0000,
+Sterility results (#11.52),93982.0000,93982.0000,

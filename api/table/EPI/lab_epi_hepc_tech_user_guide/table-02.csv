@@ -1,0 +1,33 @@
+col_1,FIELD,Data,col_4,col_5,Used
+SEGMENT,SEQUENCE,Type/ Length,FIELD ELEMENT NAME,USER/HL7,By
+,NUMBER,HL/7,,DEFINED,See Note #1
+,4,20/ST,Sub Id,HL7,EPI/NCH
+,5,,Observation Value (Result),HL7,EPI/NCH
+,6,60/CE,Units (Units),HL7,EPI/NCH
+,8,10/ID,Abnormal Flags,HL7 (Table 0078),EPI/NCH
+,14,60/CE,Date/Time of the Observation (Verified Date/Time),HL7,EPI/NCH
+PID,1,4/SI,Set ID – Patient ID,Hl7,EPI/NCH
+,2,16/CK,Patient ID (External ID),HL7,EPI/NCH
+,3,20/CM,Patient ID (Internal ID),HL7,EPI/NCH
+,5,48/PN,Patient Name,HL7,EPI/NCH
+,7,19/TS,Date of Birth,HL7,EPI/NCH
+,8,1/ID,Sex,HL7 (Table 0001),EPI/NCH
+,10,1/ID,Race,HL7 (Table VA07),EPI/NCH
+,11,106/AD,Address (Homeless{where applicable}~Zip Code),HL7,EPI/NCH
+,19,16/ST,SSN,HL7,EPI/NCH
+,27,60/CE,Veteran’s Military Status,HL7 (Table Va011),EPI/NCH
+PV1,1,4/SI,Set ID - Patient Visit,HL7,EPI/NCH
+,2,1/ID,"Patient Class (I=Inpatient,O=Outpatient)",HL7,EPI/NCH
+,36,3/ID,Discharge Disposition (Type of Disposition {Code}~Type of Disposition {Text}~Source ID {VA45=VA File 45}),HL7,EPI/NCH
+,44,19/TS,Admit Date/Time (Event Date/Time),HL7,EPI/NCH
+,45,19/TS,Discharge Date/Time,HL7,EPI/NCH
+DSP,1,2/ID,Set ID,HL7,EPI
+,3,80/FT,Date~Text Term~Resolved Term~Result~Sourceid,USER,EPI
+,5,2/ID,Result ID (linking DSP and ZXE),HL7,EPI
+ZXE,1,20/FT,NDC,USER,EPI
+,2,75/FT,Drug Name~Coding System,USER,EPI
+,3,4/NM,Days Supply,USER,EPI
+,4,19/TS,Release Date/Time,USER,EPI
+,5,19/TS,Fill Date/Time,USER,EPI
+,6,19/TS,Stop Date/Time,USER,EPI
+,7,2/ID,Result ID (linking DSP and ZXE),USER,EPI

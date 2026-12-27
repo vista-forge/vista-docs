@@ -1,0 +1,53 @@
+Segment,Piece,Description / Field Name,Data Type
+MSH,1,Field Separator,ST
+,2,Encoding Characters,ST
+,3,Sending Application,HD
+,4,Sending Facility,HD
+,5,Receiving Application,HD
+,6,Receiving Facility,HD
+,7,Date/Time of Message,TS
+,8,Security,ST
+,9,Message Type,CM
+,10,Message Control ID,ST
+,11,Processing ID,PT
+,12,Version ID,ID
+,13,Sequence Number,NM
+,14,Continuation Pointer,ST
+,15,Accept Acknowledgement,ID
+,16,Application Acknowledgement,ID
+,17,Country Code,ID
+,18,Character Set,ID
+,19,Principal Language of Messages,CE
+QDP,1,Message Type,ST
+,2,Message Query Name,CE
+,3,Query Tag,ST
+,4,User Parameters,Optional
+PID,1,Set ID – Patient ID,SI
+,2,Patient ID (External ID),CK
+,3,Patient ID (Internal ID),CK
+,4,Alternate Patient ID,CK
+,5,Patient Name,PN
+,6,Mother’s Maiden Name,ST
+,7,Date of Birth,TS
+,8,Sex,ID
+,9,Patient Alias,PN
+,10,Race,ID
+,11,Patient Address,AD
+,12,County Code,ID
+,13,Phone Number – Home,TN
+,14,Phone Number – Business,TN
+,15,Language – Patient,ST
+,16,Marital Status,ID
+,17,Religion,ID
+,18,Patient Account Number,CK
+,19,SSN Number – Patient,ST
+,20,Driver’s Lic Num – Patient,CM
+,21,Mother’s Identifier,CK
+,22,Ethnic Group,ID
+,23,Birth Place,ST
+,24,Multiple Birth Indicator,ID
+,25,Birth Order,NM
+,26,Citizenship,ID
+,27,Veterans Military Status,CE
+RCP,1,Query Priority,ST
+,N,Ignored,

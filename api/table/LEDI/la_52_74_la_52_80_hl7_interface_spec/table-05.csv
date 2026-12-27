@@ -1,0 +1,31 @@
+Value,Description,Comment
+PI,Patient Instructions,
+AI,Ancillary Instructions,
+GI,General Instructions,
+1R,Primary Reason,
+2R,Secondary Reason,
+GR,General Reason,
+RE,Remark,
+DR,Duplicate/Interaction Reason,
+VA-LR001,Order Comment,Laboratory order comment
+VA-LR002,Result Comment,Laboratory result comment
+VA-LR003,Result Interpretation,Laboratory test result interpretation
+VA-LRMI001,Comment on Specimen (#. 99),Lab microbiology comment
+VA-LRMI010,Bact Rpt Remark (#13),Lab microbiology comment
+VA-LRMI011,Preliminary Bact Comment (#1),Lab microbiology comment
+VA-LRMI012,Bacteriology Test(s) (#1.5),Lab microbiology comment
+VA-LRMI013,Bacteriology Smear/Prep (#11.7),Lab microbiology comment
+VA-LRMI020,Parasite Rpt Remark (#17),Lab microbiology comment
+VA-LRMI021,Preliminary Parasite Comment (#16.5),Lab microbiology comment
+VA-LRMI022,Parasite Test(s) (#16.4),Lab microbiology comment
+VA-LRMI023,Parasitology Smear/Prep (#15.51),Lab microbiology comment
+VA-LRMI030,Mycology RPT Remark (#21),Lab microbiology comment
+VA-LRMI031,Preliminary Mycology Comment (#20.5),Lab microbiology comment
+VA-LRMI032,Mycology Test(s) (#20.4),Lab microbiology comment
+VA-LRMI033,Mycology Smear/Prep (#19.6),Lab microbiology comment
+VA-LRMI040,TB Rpt Remark (#27),Lab microbiology comment
+VA-LRMI041,Preliminary TB Comment (#26.5),Lab microbiology comment
+VA-LRMI042,TB Test(s) (#26.4),Lab microbiology comment
+VA-LRMI050,Virology Rpt Remark (#37),Lab microbiology comment
+VA-LRMI051,Preliminary Virology Comment (#36.5),Lab microbiology comment
+VA-LRMI052,Virology Test (#36.4),Lab microbiology comment

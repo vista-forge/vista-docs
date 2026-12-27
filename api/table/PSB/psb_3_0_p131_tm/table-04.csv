@@ -1,0 +1,13 @@
+Acronym/Term,Definition
+Archive,To transfer files from a computer onto long-term storage.
+BCMA Clinical Reminders,"A marquee located in the lower, right-hand corner of the BCMA VDL that identifies PRN medication orders needing effectiveness documentation. The setting is based on the “PRN Documentation” site parameter, and applies to current admissions or the site parameter timeframe (whichever is greater). A mouse-over list displays when the pointer is placed over the PRN Effectiveness Activity, or a full list is available by double clicking on the Activity."
+CHUI,**Ch**aracter-based **U**ser **I**nterface.
+Client,"An architecture in which one computer can get information from another. The Client is the computer that asks for access to data, software, or services."
+CPRS,"**C**omputerized **P**atient **R**ecord **S**ystem. A VistA software application that allows users to enter patient orders into different packages from a single application. All pending orders that appear in the Unit Dose and IV packages are initially entered through the CPRS package. Clinicians, Managers, Quality Assurance Staff, and Researchers use this integrated record system."
+Data Dictionary,"Also called “DD,” the dictionary that contains file attributes."
+DBIA,"**D**ata**b**ase **I**ntegration **A**greement. A formal understanding between two or more application packages which describes how data is shared or how packages interact. This Agreement maintains information between package Developers, allowing the use of internal entry points or other package-specific features."
+FileMan,The VistA database management system.
+GUI,**G**raphical **U**ser **I**nterface. The type of interface chosen for BCMA V. 3.0.
+IV,"A medication given intravenously (within a vein) to a patient from an IV bag. IV types include Admixture, Chemotherapy, Hyperal, Piggyback, and Syringe."
+Journaling,"A record of changes made in files and messages transmitted. It is quite useful when recovering previous versions of a file before updates were made, or to reconstruct updates if an updated file gets damaged."
+LIMITED ACCESS BCMA,"A mode in which BCMA can be accessed that provides medication administering users the ability to access patient records for non-medication administration documentation, review and reporting purposes without being at the patient’s bedside."

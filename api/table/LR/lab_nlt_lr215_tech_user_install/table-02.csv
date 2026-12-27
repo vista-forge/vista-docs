@@ -1,0 +1,11 @@
+col_1,col_2,col_3
+**Field \#**,**Name**,**Description**
+"95.33,31",ASTM CODE,"The American Society for Testing and Materials (ASTM) codes apply to only a few of the tests, e.g., cell counts, antibiotic sensitivities. These are the codes included in the appendices of HL7 and ASTM E1238-94."
+"95.3,32",IUPAC CODE,"The IUPAC code identifies the component, kind of property, and system."
+"95.3,33",SNOMED CODE,Systemized Nomenclature of Medicine (SNOMED) Code (for use in future versions). Not currently used.
+"95.3,34",VA CODE,VA Code (for use in future versions). Not currently used.
+"95.3,35",METPATH CODE,METPATH Code (for use in future versions). Not currently used.
+"95.3,36",HCFA CODE,Health Care Financing Administration (HCFA) Code (for use in future versions). Not currently used.
+"95.3,37",CDC,"Code from the Center for Disease Control (CDC) complexity file that maps laboratory tests to the instruments used to perform the tests. These codes are at the analyte level, not the test instrument level."
+"95.3,38",GPI CODE,"GPI Code: For drugs, this field contains a map to the MEDISPAN GPI codes. A hierarchical system of classifying pharmaceutical products"
+"95.3,40",IUPAC ANALYTE CODE,IUPAC analyte code: This field contains the Chemical Abstract service number or the Enzyme Nomenclature numbers for the chemical components for chemicals and/or enzymes. These numbers were also contributed by IUPAC.

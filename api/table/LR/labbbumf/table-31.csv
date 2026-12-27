@@ -1,0 +1,13 @@
+IU#,Functionality,Description of Intended Use
+P69,Patient- Unit Selection & Pretransfusion Testing,Display of a warning message if no results are entered for the antibody screening on the current specimen.
+P70,Patient Unit Selection & Pretransfusion Testing,Generation of a label containing patient identification and unit information to be attached to the tie tag for the unit in order to minimize opportunities for transcription errors.
+P71,Patient- Unit Selection & Pretransfusion Testing,"Algorithm to evaluate unit phenotyping of allogeneic (homologous and directed) units, against clinically significant patient antibody in order to prevent selection of the unit for the patient if the corresponding antigen is present in the unit."
+P72,Patient- Unit Selection & Pretransfusion Testing,Evaluation of unit phenotyping of allogeneic (homologous) units against clinically significant patient antibody and display of a warning message if the corresponding Ag is not entered in the RBC Antigen Absent field (#.05).
+P73,Patient- Unit Selection & Pretransfusion Testing,Determination as to whether crossmatch result is required for the specific component.
+P74,Patient- Unit Selection & Pretransfusion Testing,Status change to ‘assigned’ for subsequent issue is prevented if the crossmatch result is anything other than’ C’ or ‘IG’.
+P75,Patient- Unit Selection & Pretransfusion Testing,Status change to allow issue of the unit is prevented unless the initials entered match those of the user and the user also holds the appropriate security key.
+P76,Patient- Unit Selection & Pretransfusion Testing,Release of units back to available inventory if the result entered for the crossmatch is not ‘C’ or ‘IG’
+P77,Patient- Unit Selection & Pretransfusion Testing,No ability to select units not associated with the appropriate division (even autologous)
+P78,Patient- Unit Selection & Pretransfusion Testing,Selection of autologous unit for a different patient than the patient designated is prevented.
+P79,Patient- Unit Selection & Pretransfusion Testing [LRBLQPR],Automatic display of the current information on component requests and units assigned/available for issue.
+P80,Patient - Transfusion Data Entry,Calculation of the number of units in a pool and entry of the data in the Pooled/Divided Units field for the pooled product which was created if a pooled product is transfused.

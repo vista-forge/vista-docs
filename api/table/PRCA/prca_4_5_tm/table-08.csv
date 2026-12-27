@@ -1,0 +1,19 @@
+Debtor,AR Category File (430.2),Record \#:GLOBAL (File#:
+Patient,Ineligible,“4;DPT(“
+,Emergency/Humanitarian,“4;DPT(“
+,C(Means Test),“4;DPT(“
+Insurance Company,No-Fault Auto Acc.,"“4;DIC(36,”"
+,Crime of Personal Violence,"“4;DIC(36,”"
+,Reimbursable Health Insurance,"“4;DIC(36,”"
+,Fee Reimbursable Insurance,"“4;DIC(36,”"
+,Federal Agencies – Reimbursable,"“4;DIC(36,”"
+,Tort Feasor,"“4;DIC(36,”"
+,Workman’s Compensation,"“4;DIC(36,”"
+Vendor,Military,"“4;PRC(440,”"
+,Vendor,"“4;PRC(440,”"
+,Federal Agencies – Refundable,"“4;PRC(440,”"
+New Person,Current Employee,"“4;VA(200,”"
+,Ex-Employee,"“4;VA(200,”"
+Institution,Interagency,"“4;DIC(4,”"
+,Medicare,"“4;DIC(4,”"
+,Sharing Agreements,"“4;DIC(4,”"

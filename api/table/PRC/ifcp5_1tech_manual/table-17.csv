@@ -1,0 +1,78 @@
+Routine,Description
+PRCHG,Process 2237
+PRCHG1,Process All Issue Book Orders Pending PPM Accountable Officers Proc/Sig—Called From PRCHG
+PRCHHI,IFCAP EDI Entry Routine
+PRCHHI0,IFCAP Control String Segment
+PRCHHI1,IFCAP Segment HE
+PRCHHI10,IFCAP Segment DL — (‘Rc1’ Partial’s)
+PRCHHI2,IFCAP Segment BI
+PRCHHI3,IFCAP Segment CU
+PRCHHI4,IFCAP Segment ST
+PRCHHI5,IFCAP Segment AC
+PRCHHI6,IFCAP Segment IT
+PRCHHI7,IFCAP Segment DL —(It)
+PRCHHI8,IFCAP Segment DH
+PRCHHI9,IFCAP Segments DE (Co)
+PRCHHS,Hashing Routine
+PRCHID,Vendor Identifier Data
+PRCHINQ,Add/Edit Surrogate Users And Inquire Card Info
+PRCHITM,Routine parsing and filing item data from X.12 888 Item Maintenance transaction
+PRCHITM3,Routine reading X.12 832 transaction from host file and parsing data
+PRCHITM4,Routine reading X.12 832 transaction from MailMan message and parsing data
+PRCHITM5,Routine filing data from X.12 832 Price/Sales Catalog transaction
+PRCHITM6,"Routine reading manufacturer data from host file, parsing and filing the data"
+PRCHJMSG,"This routine builds a MailMan message upon receipt of 2237 Returns or Cancel and sends it to any combination of Accountable Officer, Control Point Official or requestor."
+PRCHJR01,This new routine does most of the processing of the incoming OMN^O07 message for 2237 Return/Cancel and filing the requested changes to the IFCAP database.
+PRCHJR02 PRCHJRP5 PRCHJRP6,"This routine is responsible for receiving and processing application acknowledgment (ORN^O08) messages returned from eCMS. The application acknowledgment is being returned in response to a (OMN^O07) message that was sent from IFCAP to eCMS containing a 2237 transaction. EN^PRCHJRP5 is the entry point for options PRCHJ TRANS REPORT, PRCHJ TRANS REPORT2 and PRCHJ TRANS REPORT3, which are the Transaction Report - eCMS/IFCAP for the Accountable Officer, Control Point and Fiscal/Budget users respectively. It prompts the user for report parameters. It later invokes GATHER^PRCHJRP6 during execution of the report logic. This routine contains logic for compiling and displaying the Transaction Report - eCMS/IFCAP. GATHER^PRCHJRP6 is invoked by routine PRCHJRP5."
+PRCHJR03,This new routine is invoked by routine PRCHJR01 and contains additional logic for processing the incoming 2237 Return/Cancel message.
+PRCHJS01,"This routine is the main driver to retrieve 2237 data elements, pre-validate 2237 data elements, and send a 2237 (OMN^O07) from IFCAP to eCMS via HL7 messaging."
+PRCHJS02,The routine is responsible for retrieving 2237 data elements from a record in the CONTROL POINT ACTIVITY (#410) file.
+PRCHJS03,"This routine responsible for retrieving 2237 data elements from records in the VENDOR (#440) file, REQUEST WORKSHEET (#443) file, and GENERIC INVENTORY (#445) file."
+PRCHJS04,This routine is responsible for building a single HL7 (OMN^O07) message containing a 2237 transaction and queues it for transmission to eCMS using HLO APIs.
+PRCHJS05,The routine contains functions that are responsible for building the HL7 segments for the 2237 Send (OMN^O07) message.
+PRCHJS06,The routine contains functions that are responsible for building the HL7 segments for the 2237 Send (OMN^O07) message.
+PRCHJS07,This routine contains the entry action and run routine for the [PRCHJ RETRANS 2237] option. The option allows an IFCAP user having the Accountable Officer or Manager role to retransmit a 2237 to the Electronic Contract Management System (eCMS) via HL7 messaging.
+PRCHJTA,"This routine contains three internal to IFCAP utility APIs. LOG^PRCHJTA stores data from transaction event activities into the IFCAP/ECMS TRANSACTION (#414.06) file. DATA^PRCHJTA retrieves a single record of data from the IFCAP/ECMS TRANSACTION FILE (#414.06) for reporting purposes. CONTACT^PRCHJTA contains code that transforms data for the ""ACONTACT"" cross-reference on the ECMS EMAIL data field of the EVENT multiple (#414.061,6)."
+PRCHJUTL,"This routine contains utility functions for the eCMS/IFCAP HL7 interface. These include extrinsic function $$ECMS2237^PRCHJUTL(DA) which returns '1' if the 2237 contains an eCMS ActionUID value. It also contains extrinsic functions $$UPD443^PRCHJUTL() and $$UPD410^PRCHJUTL() which roll back the 2237 from 'Send to eCMS (P&C)' to 'Pending Accountable Officer Sig.', if eCMS sends an Application Reject (AR) in response to the OMN^O07 message for Send 2237."
+PRCHLCS,Log Code Sheet Utility Routines
+PRCHLO,CLRS PO Activity Extract Routine
+PRCHLO1,CLRS PO Master Table Builder
+PRCHLO1A,CLRS PO Activity Multiple Table Builder 1
+PRCHLO2,CLRS PO Item Table Builder
+PRCHLO2A,CLRS PO Activity Table Builder
+PRCHLO3,CLRS Output File Builder 1
+PRCHLO4,CLRS VMS Output File Builder1
+PRCHLO4A,CLRS Windows Output File Builder1
+PRCHLO5,CLRS Procurement Option Routine
+PRCHLO6,"CLRS Extract Files 410, 424, & 424.1"
+PRCHLO7,CLRS Extract Invoice Tracking File 421.5
+PRCHMA0,Amendments To Purchase Orders And Requisitions
+PRCHMA1,Amendments To Purchase Orders And Requisitions
+PRCHMA2,Amendments To Purchase Orders And Requisitions
+PRCHMA3,Amends To PO And Req
+PRCHMESE,Transmit OPE Transactions To Mailman
+PRCHMESH,"Transmit OHC, OHG & OHS Trans To Mailman"
+PRCHMESP,Transmit PKE & PFA Transactions To Mailman
+PRCHMHL1,Transmit HLS Trans To Mailman (Continued)
+PRCHMHL2,Transmit HLS Trans To Mailman (Continued)
+PRCHMHLS,Transmit HLS Trans To Mailman
+PRCHMOL1,Transmit OLS Trans To Mailman (Continued)
+PRCHMOLS,Transmit OLS Trans To Mailman
+PRCHMOP,Order Number Ack (ONA) Transmitter
+PRCHMSE,IFCAP Server Routine
+PRCHMSHA,Transmit SHA Trans To Mailman
+PRCHMSPD,Transmit DO1 Trans To Mailman
+PRCHNPO,Enter New Purchase Order/Requisition
+PRCHNPO1,Continuation Of New PO
+PRCHNPO2,Continuation Of New PO
+PRCHNPO3,Continuation Of New PO
+PRCHNPO4,Continuation Of New PO—Complete Processing In Supply
+PRCHNPO5,"Input Transform For File 440,441,442"
+PRCHNPO6,Miscellaneous Routines From PO Add/Edit 442
+PRCHNPO7,Miscellaneous Routines From PO Add/Edit 442
+PRCHNPO8,Miscellaneous Routines From PO Add/Edit 443.6
+PRCHNPO9,"Split PRCHNPO Routine, Enter New PO/Req"
+PRCHNPOA,Change Trans. Number For PCO Initiated 2237
+PRCHNPT,Input Transform
+PRCHNRQ,Enter/Edit Requisitions
+PRCHOV,Overage Report

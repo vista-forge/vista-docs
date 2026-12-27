@@ -1,0 +1,11 @@
+Eligible Code,Code Definition,To Track
+P,Employee regularly teleworks three or more days per pay period.,Yes
+R,Employee regularly teleworks one or two days per pay period.,Yes
+S,Employee regularly teleworks one day per month.,Yes
+A,"Ad Hoc Telework. Employee teleworks only on an as-needed basis. This includes Continuity of Operations (COOP), National/Regional emergencies, situational basis (temporary), and Office of Workers Compensation-related telework.",Yes
+X,"Position is suitable for telework and employee is eligible, but no telework agreement is in place.",No
+Y,"Position is suitable for telework, but employee is not eligible to telework.",No
+Z,Position is not suitable for telework. This code is used only when the employee's position makes teleworking impossible.,No
+V,Employee who is virtual.,No
+E,Employee regularly teleworks three or more days per work week.,Yes
+Blank,Default. No telework code has been entered.,No

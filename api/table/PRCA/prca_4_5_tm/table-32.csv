@@ -1,0 +1,36 @@
+#,Field Name,Value,Value Status,Description
+1,Segment ID,DOC,HC,Segment identifier
+2,Segment ID,BD1,HC,Segment identifier
+3,Trans code,BD,HC,BD indicates a Billing document
+4,Trans Number,11A,VAR,Station(3) + Fiscal Year(1) + K + Sequential(5) + 0 Accounts Receivable billing number
+5,Header XDivision,4A,HC,"VHA = 10, VBA = 20"
+6,Segment ID,BD2,HC,Segment identifier
+7,Record Month,2N,VAR,Transaction month
+8,Record Day,2N,VAR,Transaction day
+9,Record Year,2N,VAR,Transaction year
+10,Fisc Month,null,HC,
+11,Fisc Year,null,HC,
+12,Acctg Trans Type,null,HC,
+13,Beg Budget FY,null,HC,
+14,End Budget FY,null,HC,
+15,Document Action,E,HC,"E: original entry document, M: modification document."
+16,Vendor ID,null,HC,"Vendor code: vendors, MISCE: employees, persons MISCN: insurance company, institutions, (non fed.) MISCG: (federal) MISCVET: patients"
+17,Vendor Address Code,2A,VAR,FMS vendor code (suffix)
+28,Document Total,15N,VAR,Total unsigned line amounts. Decimal point- two places
+29,Fund,null,HC,
+30,Document Type,null,HC,
+31,Document Description,null,HC,
+32,Vendor Name,30A,VAR,Station name
+33,Vend Address Line1,30A,VAR,Station address 1
+34,Vend Address Line2,30A,VAR,Station address 2
+35,Vend City,19A,VAR,Station city
+36,Vend State Code,2A,VAR,Station state
+37,Vend Zip 1,5A,VAR,Station zip 1
+38,Vend Zip 2,4A,VAR,Station zip 2
+39,Bill Print Flag,N,HC,Never printed from FMS
+40,Collected Due YY,null,HC,
+41,Collected Due MM,null,HC,
+42,Collected Due DD,null,HC,
+43,Interest Rate,null,HC,
+44,Text Type,null,HC,
+45,Waiver Flag,A,HC,All charges waived

@@ -1,0 +1,10 @@
+Convention,Description
+Regular Type,"System-generated menu, dialog, output, etc. (in VistA screenprints)"
+Bold Type,User Keyboard Entry (in VistA screenprints)
+[XTSUMBLD- CHECK,"Routines, VistA Menu options"
+<Enter>,
+<Shift>,
+"<A>, <2>, <F2>","Alpha, numeric or function key"
+<Esc>,
+<Num Lock>,
+"If <Num Lock> is on, the keypad key will produce the number shown on its surface. If <Num Lock> is off, the keypad key moves the cursor as indicated by the label or symbol on the key; for example, the keypad <6> key will move the cursor to the right.",

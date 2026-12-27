@@ -1,0 +1,24 @@
+Routine,Description,col_3
+PRCHP18,,Print Request For Quotations—Standard Form 18
+PRCHP181,,Print For Sf18 Request For Quotations
+PRCHP182,,Print Routines For Form 18 Request For Quotations
+PRCHP183,,Print Bottom And Delivery Schedule (If Any) Of Sf-18
+PRCHPAM,,Print Amendment
+PRCHPAM1,,Print Amendment
+PRCHPAM2,,Print Amendment
+PRCHPAM3,,"Print Amendment, Routine \#2"
+PRCHPAM4,,"Print Amendment, Routine \#3"
+PRCHPAM5,,"Print Amendment, Routine \#4"
+PRCHPAM6,,"Print Amendment, Routine \#5"
+PRCHPAM7,,"Print Amendment, Routine \#6"
+PRCHPAM8,,Print Amendment
+PRCHPAM9,,Print Amendment
+PRCHPAT,,Create Entry In File 442
+PRCHPCAR,,Front End Questions For Purchase Card Processes
+PRCHPNT,,Print Pre-Printed 2138
+PRCHPNT1,,Cont. Of Print
+PRCHPNT2,,Cont. Of Print
+PRCHPOFX,,Routine To Fix Dan’s PO Conversion
+PRCHPOO,,Generate Proof Of Order For Guaranteed Delivery POS
+PRCHPRC1,,"File 442 Conversion Routine, Continued"
+PRCHPRCV,,File 442 Conversion Routine

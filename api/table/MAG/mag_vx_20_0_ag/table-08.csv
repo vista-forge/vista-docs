@@ -1,0 +1,14 @@
+RPC Name,Description
+DDR FILER Routine: FILEC^DDR3,Generic call to file edits into a FileMan file.
+DG SENSITIVE RECORD ACCESS Routine: PTSEC^DGSEC4,"Verifies that a user is not accessing his/her own Patient file record if the RESTRICT PATIENT RECORD ACCESS field (#1201) in the MAS PARAMETERS file (#43) is set to yes and the user does not hold the DG RECORD ACCESS security key. If the parameter is set to yes and the user is not a key holder, a social security number must be defined in the NEW PERSON file (#200) for the user to access any Patient file (#2) record."
+DG SENSITIVE RECORD BULLETIN Routine: NOTICE^DGSEC4,Adds an entry to the DG Security Log file (#38.1) and generates the sensitive record access bulletin depending on the value in the ACTION input parameter.
+PSB GETPROVIDER Routine: PROVLST^PSBRPCMO,Used to get a list of active providers.
+VAFCTFU CONVERT ICN TO DFN Routine: GETDFN^VAFCTFU1,"Given a patient ICN, this returns the patient's Internal Entry Number (IEN) from the PATIENT file (#2)."
+VAFCTFU GET TREATING LIST Routine: TFL^VAFCTFU1,"Given a patient Data File Number (DFN), this returns a list of treating facilities."
+XUS AV CODE Routine: VALIDAV^XUSRB,Checks to see whether an ACCESS/VERIFY code pair is valid.
+XUS DIVISION GET Routine: DIVGET^XUSRB2,Returns a list of divisions of a user.
+XUS DIVISION SET Routine: DIVSET^XUSRB2,Sets the user's selected division in Designated User (DUZ)(2) during sign-on.
+XUS ESSO VALIDATE Routine: ESSO^XUESSO4,Verifies that a provided Identity and Access Management (IAM) Secure Token Service (STS) authentication token is valid.
+XUS SIGNON SETUP Routine: SETUP^XUSRB,Establishes the environment necessary for DHCP sign-on.
+XWB CREATE CONTEXT Routine: CRCONTXT^XWBSEC,Establishes context on the server that the Broker checks before executing any other remote procedure.
+XWB GET VARIABLE VALUE Routine: VARVAL^XWBLIB,Accepts the name of a variable to return its value to the caller.

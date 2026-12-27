@@ -1,0 +1,12 @@
+690,Medical Patient,This file stores Medicine patients' DINUM to the Patient file and also keeps a cross reference of procedures done on a patient.
+690.1,Medicine Package Parameters,"This file contains information on the existence of related DHCP packages (OE/RR, PCC, Imaging) at this site."
+690.2,Medicine View,This file allows Order Entry and Health Summary to pick-up the fields within the Medicine Data base.
+690.5,ASTM,This file contains ASTM codes for the HL7 messaging builder for Medicine.
+690.97,MCQ POLLING,This file supports the loading of Patient Care Component (PCC) visit related procedure information for sites running QueryMan.
+690.99,*New Person Conversion,This file contains the list of entries that were converted.
+691,ECHO,This file stores data on Echo procedures done on a patient.
+691.1,Cardiac Catheterization,This file stores the data on Catheterizations done on patients.
+691.5,Electrocardiogram (EKG),This file stores data on EKGs done on a patient.
+691.6,Holter,This file stores data for Holter tests done on a patient.
+691.7,Exercise Tolerance Test,This file stores data on Exercise Tolerance Tests done on a patient.
+691.8,Electrophysiology (EP),This file stores (along with Atrial Study and Ventricular Study files) data on Electrophysiologies done on a patient.

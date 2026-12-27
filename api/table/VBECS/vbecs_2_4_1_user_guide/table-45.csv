@@ -1,0 +1,16 @@
+**Throughout VBECS**
+"After entering a canned or free-text comment in the testing comment field of the testing grid, the user must press **Enter** to store the comment."
+"Although the copy-and-paste function is enabled, do not use it to enter patient identification information. It is highly recommended that the user scan this information when possible; otherwise, enter it (DR 2,519)."
+""
+"The report data that is output from VBECS is not controlled by the medical device and must be strictly regulated by local facility personnel. Many of the reports contain patient sensitive information and must be treated as such. Use of the exported reports, including alteration of data, is the responsibility of the user."
+Patient names in VistA that exceed the database standard for File \#2 (30 characters) or do not have a last name do not convert to VBECS.
+"Information may not be transferred from one window to another without refreshing the screen. When a window is partially displayed or freezes; or when you move from one window to another, enter information, return to the original window, and the entered information is not available, minimize then maximize the window to refresh it. UserDoc Task 1086"
+A maximized window cannot be resized or moved.
+Keyboard navigation of VBECS does not accommodate the presentation of error providers or tool tips. A mouse is required to reveal this information as needed. DR 3590
+Initial blood orders must be placed in CPRS. Tests and products may be added to existing orders in VBECS.
+Set the local machine’s desktop resolution to 1024 by 768 pixels or higher for optimal display. Failure to maintain these settings may result in partial display of safety-critical information. DR 3738
+The date and time displayed in VBECS depend on the date and time set on the server. Sites are not notified when an administrator changes the date or time on the server. Users must contact their System Administrator when the date or time is incorrect.
+"VBECS depends on a connection to VistA and CPRS to retrieve patient information and orders, respectively."
+"When a message window requires a user response and VBECS displays it behind the active window, the user must minimize the active window or click and drag dialog boxes to expose the message window."
+"When the default screen resolution is changed, division or VistALink information may not be entirely visible."
+"When the user does not enter a full or partial unit ID and clicks the **find** button in the Unit Search Screen, response time will vary based on the size of the database."

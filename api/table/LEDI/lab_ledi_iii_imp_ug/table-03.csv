@@ -1,0 +1,24 @@
+Glossary of Terms,Descriptions
+AA,
+AAC,Austin Automation Center
+ADPAC,Automated Data Processing Application Coordinator
+API,Application Program Interface
+,
+CAP,College of American Pathologists
+COLLECTION Facility,"The laboratory that collects the patient’s specimen. After the specimen is collected, the COLLECTION facility should: *Create an electronic Shipping Manifest (specifying the lab tests to be performed by the HOST facility laboratory). *Transmit the Shipping Manifest List to HOST facility laboratory. *Transport the specimen by carrier to HOST facility laboratory."
+CHCS,Composite Health Care System
+CMOP,Consolidated Mail Outpatient Pharmacy
+,
+Data Fields,The information base associated with a segment.
+Data Type (DT),Restrictions on the contents of the data field as defined by the HL7 Standard.
+DISA,Defense Information Systems Administration
+DoD,Department of Defense
+DVAMC,Department of Veterans Affairs Medical Center
+,
+Electronic Catalog,The Electronic Catalog contains laboratory tests available for the COLLECTION facility to order.
+Element Name,Globally unique descriptive name for the field.
+,
+FTP,File Transfer Protocol
+,
+HL7,Health Level Seven (standard for electronic data exchange/messaging protocol
+HOST Facility,The laboratory that receives the patient’s specimen and performs the requested specimen testing and analysis.

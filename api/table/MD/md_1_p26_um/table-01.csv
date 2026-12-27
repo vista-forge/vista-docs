@@ -1,0 +1,22 @@
+Screen,Option / Button Text,Access Key,Shortcut Key #1,Shortcut Key #2
+Flowsheet,,,Ctrl + F,Alt + F
+,File menu,F,,
+,Open Patient,O,Ctrl + O,
+,User Settings,U,Ctrl + U,
+,Break Link,B,,
+,Rejoin Context,R,,
+,Show CCOW Status,S,,
+,Exit,X,Ctrl + Q,Ctrl + X
+,,,,
+,View menu,V,,
+,Flowsheet,F,Ctrl + F,
+,Alarms,A,Ctrl + A,
+,Reports,R,Ctrl + R,Alt + E
+,Log Files,L,Ctrl + L,
+,HL7 Monitor,H,Ctrl + H,
+,,,,
+,Observation Period menu,O,,
+,Extend Date Back 1 Day,E,,
+,Pan Date Back 1 Day,P,,
+,Set Date Range,S,,
+,Pan Date forward 1 Day,A,,

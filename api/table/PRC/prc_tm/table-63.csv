@@ -1,0 +1,45 @@
+NAME,col_2,col_3,Menu Text,col_5,col_6,col_7,Type
+,,Entry Action / Exit Action / Lock / Routine,,,,,
+DESCR:,,Description,,,,,
+PRCH REC PURCHASE CARD ORDER,,,,Receive Purchase Card Order,,,R
+ROUTINE:,PRCHREC,,,,,,
+ENTRY:,"S (PRCHAUTH,PRCHAUT1)=1",,,,EXIT:,"K PRCHAUTH,PRCHAUT1",
+DESCR:,Used to receive a purchase card order.,,,,,,
+PRCH RECALL AN AMENDMENT R,,,,Recall an amendment back from fiscal,,,R
+ROUTINE:,PRCHRET,,,,,,
+DESCR:,Allows Purchasing Agent to recall an amendment back from Fiscal.,,,,,,
+PRCH RECEIVE DELIVERY ORDER,,,,Receive Delivery Order,,,R
+ROUTINE:,PRCHREC,,,,,,
+ENTRY:,S PRCHAUTH=1,,,,EXIT:,K PRCHAUTH,
+DESCR:,Used to receive a delivery order.,,,,,,
+PRCH RECON REPORT,,,,Reconciliation Report – Purchase Card,,,R
+ROUTINE:,PRCHCARD,,,,,,
+DESCR:,"Displays, for a user-entered date range, all Purchase Card orders entered in IFCAP. The report sorts the transactions by Fund Control Point, Purchasing Agent, and date. The report also shows the status of the order, and is intended to be used by Purchasing Agents in reconciling credit card charges with Purchase Card orders entered in IFCAP.",,,,,,
+PRCH RECONCILE MENU,,,,Reconciliation Menu,,,M
+DESCR:,"Contains the purchase card options to reconcile an order, remove a reconciliation, and to display the ET-FMS document.",,,,,,
+PRCH RECONCILE PRINT,,,,Monitor Reconciled Orders by Card Holder,,,P
+DESCR:,"Used to print vendor, accounting element, cost, and status information for reconciled orders.",,,,,,
+PRCH REPRINT PC ORDER,,,,Reprint Purchase Card Order,,,R
+ROUTINE:,EN^PRCHRPT,,,,,,
+ENTRY:,S PRCHPC=1,,,,EXIT:,K PRCHPC,
+DESCR:,Used to reprint purchase card orders,,,,,,
+PRCH REQ DSP,,,,2237 Request Display,,,R
+ROUTINE:,EN7^PRCHRPT,,,,,,
+DESCR:,Displays status of 2237 request and then prints the request.,,,,,,
+PRCH RETRIEVE UNREG CC CHARGES,,,,Retrieve Unregistered Credit Card Charge,,,R
+ROUTINE:,EN^PRCH1E,,,,,,
+DESCR:,"Used to fill in the card holder information for all unregistered credit card charges, making these charges ready for reconciliation.",,,,,,
+PRCH SITE EDIT,,,,Site Parameters,,,R
+ROUTINE:,EN2^PRCHE,,,,,,
+DESCR:,"Used by A&MM Service to enter site specific parameters for the system. Included are Medical Center address, Mail invoice address, receiving location and the printers to be used for various reports (e.g., 2138, Receiving).",,,,,,
+PRCH UNAPPROVED REC,,,,Unapproved Reconciliations,,,R
+ROUTINE:,START^PRCHURP,,,,,,
+DESCR:,"Generates a report of unapproved, reconciled purchase card data, sorted by approving official, control point, and cardholder.",,,,,,
+PRCH UNPOSTED DIETETIC REPORT,,,,Unposted Dietetic Cost Report,,,R
+ROUTINE:,PRCHUPT,,,,,,
+DESCR:,"Prints unposted items (*i.e.,* items without the “Issue Voucher no.”). The report is sorted by Purchase Order Number, Food Group and Date Received.",,,,,,
+PRCH WRKLD,,,,Purchase Card Timely Commitment Report,,,P
+DESCR:,Used to track the days between initial entry and commitment for purchase card orders.,,,,,,
+PRCH ZERO MONTHLY PURCHASE,,,,Zero Out Monthly Purchase Balances,,,R
+ROUTINE:,ZERO^PRCHCD0,,,,,,
+DESCR:,This option is to be run first day every month to zero out the monthly purchase balance.,,,,,,

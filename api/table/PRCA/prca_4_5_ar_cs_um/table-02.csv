@@ -1,0 +1,56 @@
+**Field Number**,**Field Name**,**Description**
+151,DATE BILL REFERRED TO TCSP,Date the bill was first referred to Cross-Servicing.
+152,TCSP RECALL FLAG,Set whenever a ‘Recall CS Referral” is entered by the user through the Recall menu options.
+153,TCSP RECALL EFF. DATE,"Contains a date, for which bills generated after, are eligible for Cross-Servicing referral."
+154,TCSP RECALL REASON,Contains a code detailing the reason the referral to Cross-Servicing was recalled.
+155,RECALL AMOUNT,The dollar amount of the debt recalled from Cross-Servicing.
+156,ORIGINAL DATE REFERRED TO TCSP,The original date that the debt was referred to Cross-Servicing. This field is set only once. It is not deleted or reset with subsequent actions on the debt. This field should not be used for aging or other computations.
+157,STOP TCSP REFERRAL FLAG,Set whenever a 'Stop CS Referral' is entered by the user through the menu option.
+158,STOP TCSP REFERRAL EFF. DATE,"Contains a date, for which bills generated after, are eligible for Cross-Servicing referral."
+159,STOP TCSP REFERRAL REASON,Contains a code detailing the reason the referral to Cross-Servicing was stopped.
+159.1,STOP TCSP REFERRAL COMMENT,Comment field used to support the reason that a stop flag has been set for a debt. A comment is required in the case of 'Other' as a reason code.
+159.2,TCSP CASE RECALL FLAG,Flag that marks this case for recall record creation from Cross-Servicing when the AR nightly background job is run.
+159.3,TCSP CASE RECALL EFF DATE,Date that the recall flag is set for a case.
+159.4,TCSP CASE RECALL REASON,Reason that the case is being recalled from Cross-Servicing.
+159.5,TCSP GENDER,Gender of debtor referred to Cross-Servicing
+159.9,TCSP RE-REFERRAL,Re-Referral requests and performs
+161,ORIGINAL TCSP TIN,SSN sent to Cross-Servicing on the original referral document.
+162,ORIGINAL TCSP DEBTOR NAME,Name as sent on the original Cross-Servicing referral document.
+163,TCSP DELINQUENCY DATE,Date that the bill became active. The debt is referred to Cross-Servicing when the debt is 150 days old counted from the delinquency date.
+164,"TCSP DEBTOR ADDRESS, LINE 1",First line of the current debtor address transmitted to Cross-Servicing.
+165,"TCSP DEBTOR ADDRESS, LINE 2",Second line of the current debtor address transmitted to Cross-Servicing.
+166,"TCSP DEBTOR ADDRESS, CITY",City included in the debtor address transmitted to Cross-Servicing.
+167,"TCSP DEBTOR ADDRESS, STATE",State included in the debtor address transmitted to Cross-Servicing.
+168,TCSP DEBTOR ZIP CODE,Zip code included in the debtor address transmitted to Cross-Servicing.
+169,ORIGINAL TCSP AMOUNT,Original amount referred to Cross-Servicing.
+169.1,CURRENT TCSP AMOUNT,Current debt amount at Cross-Servicing.
+169.2,TCSP DEBTOR PHONE,Residence phone number from the Patient file (#2).
+169.3,TCSP COUNTRY CODE,The country code from the Patient file (#2).
+169.4,TCSP DOB,The patient date of birth.
+171,CS ADJ TRANS NUMBER (multiple 430.0171),Transaction number in the AR Transaction file (#433) for transactions to be included in a 5B record to be sent to Cross-Servicing.
+"430.0171, .01",CS ADJ TRANS NUMBER,Transaction number in the AR Transaction file (#433) for transactions to be included in a 5B record to be sent to Cross-Servicing.
+"430.0171, 1",SEND TCSP RECORD 5B,Flag that marks this transaction to be sent to Cross-Servicing in a 5B record when the AR nightly background job is run.
+173,DUE PROCESS NOTIFICATION FLAG,Date that a bill is flagged for Due Process Notification (DPN)
+174,DUE PROCESS REQUEST DATE,Date that the due process request is set
+175,DUE PROCESS LETTER PRINT DATE,Print date of the due process letter.
+176,DUE PROCESS REFERRAL DATE,Date that the bill is referred for due processing.
+177,DUE PROCESS ERROR DATE,Date that the bill is rejected for due process.
+178,DUE PROCESS ERROR CODES,Error codes related to the bill being rejected for due process.
+191,SEND TCSP RECORD 1,Flag set by the unprocessable file to request that a record 1 be sent for this debt.
+192,SEND TCSP RECORD 2,Flag set by the unprocessable file to request that a record 2 be sent for this debt.
+193,SEND TCSP RECORD 2A,Flag set by the unprocessable file to request that a record 2A be sent for this debt.
+194,SEND TCSP RECORD 2C,Flag set by the unprocessable file to request that a record 2C be sent for this debt.
+199.2,STOP INTEREST ADMIN CALC,Flag to stop interest and admin calculation for debts referred to Cross-Servicing.
+301,RETURNED DATE,Returned date field on the reconciliation file for records returned by Treasury from Cross-Servicing.
+302,RETURN REASON CODE,Returned reason code field on the reconciliation file for records returned by Treasury from Cross-Servicing.
+303,COMPROMISED INDICATOR,Compromise indicator field on the reconciliation file for records returned by Treasury from Cross-Servicing.
+304,COMPROMISE AMOUNT,Compromise amount field on the reconciliation file for records returned by Treasury from Cross-Servicing.
+305,CLOSED DATE,Closed date field on the reconciliation file for records returned by Treasury from Cross-Servicing.
+306,BANKRUPTCY DATE,Bankruptcy date field on the reconciliation file for records returned by Treasury from Cross-Servicing.
+307,DATE OF DEATH,Date of death field on the reconciliation file for records returned by Treasury from Cross-Servicing.
+308,DATE OF DISSOLUTION,Date of dissolution field on the reconciliation file for records returned by Treasury from Cross-Servicing.
+309,REMOVED FROM RECONCILIATION?,This field determines whether or not the bill will display on the Cross-Servicing Reconciliation Worklist. Users have the ability to manually remove debtors/bills from the worklist and this field is used in that action.
+310,REC ORIGINAL TCSP AMOUNT,This is the original amount referred to Cross-Servicing. It is saved and stored separately from field 169 (see above) for reporting purposes.
+311,REC CURRENT TCSP AMOUNT,This is the current debt amount at Cross-Servicing. It is saved and stored separately from field 169.1 (see above) for reporting purposes.
+312,REC TCSP RECALL EFF. DATE,This is the date that the recall flag is set for the debt. It is saved and stored separately from field 153 (see above) for reporting purposes.
+313,TCSP AGENCY DEBT ID LAST 2,This is last 2 characters to be used in formatting Agency Debt ID field in IAI file for re-referrals

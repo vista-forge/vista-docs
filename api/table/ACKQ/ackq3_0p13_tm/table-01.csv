@@ -1,0 +1,31 @@
+**File**,**Description**
+ACKQROES3E.dpr,Project file
+uEnterEdit.pas,Main driver program module
+**uDevice.pas**,Select and configure audiometric device to use
+**uAgmLKUP.pas**,Look up prior audiograms
+uEditUtils.pas,Utilities for uEnterEdit
+uEditUtil2.pas,Additional utilities for uEnterEdit
+**uEditUtil3.pas**,
+uInactivate.pas,NotEdit utility to disable all controls
+uHelp1.pas,Help for Audiogram Entry page
+uHelp2.pas,Help for Pure Tones page
+uHelp3.pas,Help for Speech Audiometry page
+uHelp4.pas,Help for Acoustic Immittance page
+**uHelp5.pas**,Help for Graph Display page
+**uTable.pas**,Display VA form 10-2364
+**uGraphUtil.pas**,Utility for graphic display page
+**uGraphUtil2.pas**,Utility for graphic display page
+**uMask.pas**,Utility for graphic display page
+**uInitRead.pas**,
+**frmVistAAbout.pas**,VistA About form code
+**Splvista.pas**,VistA splash screen code
+uEnterEdit.dfm,Main form
+**uAgmLKUP.dfm**,Form to list available audiograms - Find
+**uDevice.dfm**,Form to list available audiometric devices
+uHelp1.dfm,Help Form for the entry page
+uHelp2.dfm,Help Form for Pure Tones page
+uHelp3.dfm,Help Form for Speech Audiometry page
+uHelp4.dfm,Help Form for Acoustic Immittance page
+uHelp5.dfm,Help Form for graphic display page
+**frmVistAAbout.dfm**,VistA About form
+**Splvista.dfm**,VistA splash screen

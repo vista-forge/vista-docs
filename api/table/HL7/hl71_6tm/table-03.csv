@@ -1,0 +1,16 @@
+File #,File Name,Description
+771.1*,HL7 FIELD,"This file contains the definition of each standard field used by the system. The definitions in this file can be compiled into routines which can perform the basic checks of data received from, or sent to, another system."
+771.2*,HL7 MESSAGE TYPE,This file contains a list of HL7 messages supported by the DHCP site.
+771.3*,HL7 SEGMENT TYPE (Former name: HL7 SEGMENT NAME in V. 1.5),This file contains a list of HL7 segments supported by the DHCP site.
+771.4*,HL7 DATA TYPE,This file contains a list of HL7 data types and their corresponding processing rules.
+771.5*,HL7 VERSION (Former name: HL7 VERSION SUPPORTED in V. 1.5),This file contains a list of HL7 versions supported by the DHCP site.
+771.6*,HL7 MESSAGE STATUS,This file is a table of statuses that are assigned to entries in the Message Text file (#772) by the Messaging System.
+771.7*,HL7 ERROR MESSAGE,This file is a table of error codes and messages that can be assigned to entries in the Message Text file (#772) by the Messaging System.
+771.8*,HL7 STANDARD,This file is a table of standard protocols supported by the Messaging System. This file should not be modified locally.
+772,HL7 MESSAGE TEXT (Former name: HL7 TRANSMISSION in V. 1.5),This file contains information related to the processing of all incoming and outgoing HL7 messages.
+773,HL7 MESSAGE ADMINISTRATION,This file is used to create and maintain unique message IDs. It also contains a date/time when each ID was created.
+779.001*,HL7 EVENT TYPE CODE,This file is a table of event codes that are used by the Messaging System. This file should not be modified locally.
+779.002*,HL7 ACKNOWLEDGE- MENT CODE,This file is a table of codes used by the Messaging System when processing acknowledgment messages. This file should not be modified locally.
+779.003*,HL7 ACCEPT/APPLICATION ACK CONDITION,This file is a table of codes used by the Messaging System when processing acknowledgment messages. This file should not be modified locally.
+779.004*,COUNTRY CODE,This file is a table of country codes that are used by the Messaging System when building message header segments. This file should not be modified locally.
+869.1,HL LOWER LEVEL PROTOCOL TYPE,This file contains the valid lower layer protocols for use with the HL7 package.

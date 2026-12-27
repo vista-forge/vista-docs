@@ -1,0 +1,10 @@
+col_1,col_2,col_3,col_4
+452.3,MANDATORY CLASSES,C,Indexes mandatory training group entries by group/class name.
+452.3,SERVICE,D,By service; contains a pointer value for File 454.1.
+452.4,PAID CODE,CODE,Index of Program Category File entries by PAID code.
+452.4,SERVICE,SER,Pointer to Service File (49).
+452.51,PAID CODE,CODE,Indexes file entries by PAID code.
+452.8,CLASS NAME,AA01,Indexes file entries by service/class.
+452.8,SPONSORING SERVICE/ SECTION,AA27,Indexes file entries by service/class.
+452.889,START DATE/ TIME OF CLASS,C,MUMPS inverted time/date X-Ref placing latest date first.
+455.5,OT/CT APPROVER,AA,By user of all T&L Units for which the user is an Overtime/Comp Time approver.

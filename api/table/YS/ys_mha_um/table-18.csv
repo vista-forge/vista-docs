@@ -1,0 +1,41 @@
+ASI Main Menu,col_2
+Alt-F,File Menu
+N,New ASI sub-menu
+,F Full
+,L Lite
+,U Follow-up
+S,Select Patient
+A,Save As sub-menu
+,R Report/Table
+,G Graph
+P,Print sub-menu
+,R Report/Table
+,G Graph
+X,Exit
+Alt-E,Edit Menu
+C,Copy sub-menu
+,R Report/Table
+,G Graph
+,A ASI
+Alt-V,View Menu
+N,Narrative Report
+I,Item Report
+R,Item Trends
+D,Domain Scores
+Alt-T,Tools Menu
+O,Options
+Alt-H,Help Menu
+O,Online Support
+A,About
+ESC,Exit (returns to Main Menu)
+ASI Data Entry,
+Alt-F,File Menu
+E,Exit
+Alt-T,Tools Menu
+O,Options sub-menu
+,H Highlight Color
+,T Speed Tab
+,S Show hints
+D,Default Window Size/Position
+Alt-F4,Exit
+ESC,Exit

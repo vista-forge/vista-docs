@@ -1,0 +1,40 @@
+F1,Help for the highlighted item
+Alt-H,Help Menu
+C,Contents
+I,Index
+O,Online Support
+A,About
+Alt-A,Family History Section
+Alt-D,Drug/Alcohol Use Section
+Alt-E,Employment/Support Section
+Alt-G,General Information Section
+Alt-I,Spiritual Comments Section
+Alt-L,Legal Status Section
+Alt-M,Medical Status Section
+Alt-P,Psychiatric Status Section
+Alt-R,Leisure Comments Section
+Alt-S,Family/Social Relationships Section
+ASI Options,
+Alt-C,Cancel
+Alt-D,Done
+ESC,Exit
+ASI Signatures,
+Alt-C,Cancel
+Alt-O,OK
+ESC,Exit
+ASI Termination,
+Alt-R,Return to ASI
+Alt-E,Exit
+Alt-F,Finish later
+Alt-S,Save and Sign
+Alt E,Edit Menu
+C,Copy sub-menu
+G,Graph
+T,Table
+Alt-V,View Menu
+S,Show values on graph
+Alt-A,Action Menu
+S,Save New Rating
+R,Mark Rating “Entered in Error”
+Alt-T,Tools Menu
+O,Options

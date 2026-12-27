@@ -1,0 +1,19 @@
+col_1,Problem,Solution
+,Accession labels do not print,No orders for patient
+,,Multiple orders
+,,No printer assigned at sign on
+,,Printer not connected to network
+,,Card scanner not connected
+,,Incompatible printer in use
+,,
+,Order labels do not print,Entry in Howdy Site File is not defined
+,,Wrong printer routine defined in Howdy Site File
+,,Check solutions described in problem 1
+,,Check order label field in Howdy Site File
+,,
+,Label type printing incorrectly,"Entries in the Howdy Site File (#69.86), Printers (#10) field should also exist in the LABORATORY SITE file (#69.9), Label Device field (#360). This field is a pointer to the DEVICE file (#3.5). Specific information and support pertaining to Lab Label printer configurations are detailed in the Lab patch descriptions: LR*5.2*161 and LR*5.2*218."
+,,
+,Specimen labels do not print,No orders for patient
+,,Check that the date range agrees with the order date
+,,Check for exclusions in the Howdy Site File Test exclusion Status exclusion Location exclusion
+,,Check that the printer name is correct in the device file

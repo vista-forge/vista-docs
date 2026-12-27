@@ -1,0 +1,10 @@
+col_1,col_2,col_3
+**Reference Type**,Supported,
+**Category**,SQLI,
+**IA \#**,,
+**Description**,"One of SQLI's internal naming functions. Returns a column name unique for a given SQLI table, making sure the name is *not* in the SQLI_KEY_WORD file (#1.52101).",
+**Format**,"\$\$CN^DMSQU(table,column,name)",
+**Input Parameters**,table:,(required) Internal record number of table in SQLI_TABLE file (#1.5215).
+,column:,"(required) Internal record number of column in question, in SQLI_TABLE_ELEMENT file (#1.5216)."
+,name:,(required) Proposed name to use for column (literal string).
+**Output**,returns:,Returns the unique column name.

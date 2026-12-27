@@ -1,0 +1,12 @@
+Field Name,Field Number,Format,Description
+ID,"704.113,.01",FREE TEXT (38 char),"This field is a unique IDentifier for this TOTAL. This ID is maintained nationally so it identifies this TOTAL throughout the enterprise. A sample ID could be ""{217D131C-13C3-4B9E-A401- D1345766182B}""."
+NAME,"704.113,.02",FREE TEXT (1-50 char),"This is a descriptive NAME for this total (#.01). A sample name could be ""OUTTAKE TOTALS""."
+DISPLAY_NAME,"704.113,.03",FREE TEXT (1-50 char),"This is a user friendly name. This is used when displaying this total via the Clinical Flowsheets application. A sample DISPLAY NAME could be ""New Flowsheet Outtake Total""."
+DEFAULT_UNIT,"704.113,.04",POINTER TO TERM FILE (#704.101),"This identifies the measurement-unit to be used with the observation total (#.01). The DEFAULT UNIT is an entry in the TERM (#704.101) file. A sample DEFAULT UNIT could identify the term ""lbs"" or ""pounds""."
+DECIMAL_PRECI SION,"704.113,.05",NUMBER (1-8 Number Precision),This is the decimal precision to round the total values to.
+ACTIVE,"704.113,.09",SET '0' FOR NO; '1' FOR YES;,This indicates whether this total (#.01) can be used by the Clinical Flowsheets application.
+COMMENT,"704.113,.1",FREE TEXT (1- 250 char),"This is a descriptive COMMENT about this total (#.01) entry. A sample COMMENT could be ""New totaling apparatus for OUTTAKE totals - default lbs ""."
+DISPLAY_TOTAL,"704.113,.201",SET '0' FOR NO; '1' FOR YES;,This field indicates whether this total (#.01) will display a total of all observations.
+DISPLAY_COUNT,"704.113,.202",SET '0' FOR NO; '1' FOR YES;,This field indicates whether this total (#.01) will display a count of observations.
+DISPLAY_AVERA GE,"704.113,.203",SET '0' FOR NO; '1' FOR YES;,This field indicates whether this total (#.01) will display the average of all observations.
+DISPLAY_DIFFER ENCE,"704.113,.204",SET '0' FOR NO; '1' FOR YES;,(Future Use.)

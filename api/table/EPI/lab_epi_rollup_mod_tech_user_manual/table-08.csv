@@ -1,0 +1,13 @@
+Tables of Rejects and Errors and/or Warning Codes,col_2,col_3,col_4
+ERROR NUMBER,FIELD NAME,EDIT DESCRIPTION,ERROR MESSAGE
+**000 Series**,,,
+*Miscellaneous*,,,
+**001**,Message Control ID,Must not be blank,Message control ID was blank
+**002**,Batch Sending Facility,Sending Station not valid. (Refer to table AA001),Invalid Batch Sending Facility.
+**003**,Segment Name,PID Segment missing. Do not edit for the existence of PID when NTE segments are present.,PID Segment missing.
+**004**,Segment Name,PV1 Segment missing. Do not edit for the existence of PV1 when NTE segments are present.,PV1 Segment missing.
+**005**,Segment Name,Invalid Segment Name.,Invalid HL7 Segment Name.
+**006**,Message Creation Date,Must a valid date.,Message Creation Date is Invalid.
+**007**,Message Creation Time,Must a valid time.,Message Creation Time is invalid.
+**008**,Processing Period,Must a valid date.,Processing period in the NTE segment is invalid.
+**009**,Processing Period,Historical processing for V2 of EPI (commonly known as HEP C) must be received in Austin sequentially from 1998 forward.,For V2 only - Processing into AITC must be sequential from 10/98 forward.

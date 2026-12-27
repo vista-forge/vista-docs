@@ -1,0 +1,18 @@
+SEQ,LEN,DT,R/O,TBL#,Element Name,VistA Description
+1,4,SI,R,,Set ID – PV1,1
+2,1,IS,R,0004,Patient Class,I: inpatient O: outpatient
+3,80,PL,O,,Assigned Patient Location,Location of last inpatient movement event from VAIP(5)
+4,2,IS,NS,,Admission Type,Not used
+5,250,CX,NS,,Preadmit Number,Not used
+6,80,PL,NS,,Prior Patient Location,Not used
+7,250,XCN,O,0010,Attending Doctor,Attending Provider from VAIP(18 )
+8,250,XCN,NS,,Referring Doctor,Not used (Referring provider sent in PRD segment)
+9,250,XCN,NS,,Consulting Doctor,Not used
+10,3,IS,NS,,Hospital Service,Not used
+11,80,PL,NS,,Temporary Location,Not used
+12,2,IS,NS,,Preadmit Test Indicator,Not used
+13,2,IS,NS,,Re-admission Indicator,Not used
+14,6,IS,NS,,Admit Source,Not used
+15,2,IS,NS,,Ambulatory Status,Not used
+16,2,IS,O,0099,VIP Indicator,R if patient restricted/sensitive
+17,250,XCN,O,0010,Admitting Doctor,"Primary Physician for admission from VAIP(13,5)"

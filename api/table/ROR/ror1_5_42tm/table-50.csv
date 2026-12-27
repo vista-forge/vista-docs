@@ -1,0 +1,10 @@
+col_1,col_2,col_3,col_4,col_5,col_6
+Definition:,This field is the section of the diagnostic service where the observation was performed.,,,,
+Value:,Allergy:,,Observed/Historical,,
+,Med. Proc. (EKG):,,Confirmation Status,,
+,Microbiology:,,Sterility Control,,
+,Problem list:,,Status of the Problem,,
+Tables:,Value,Allergy,Med Proc (EKG),Microbiology,Problem Status
+,F,Observed,Confirmed,Positive,Active
+,R,Historical,Unconfirmed,Negative,Inactive
+Example:,**F**,,,,

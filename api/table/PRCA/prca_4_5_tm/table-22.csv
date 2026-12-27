@@ -1,0 +1,15 @@
+\#,Field Name,Value,Value Status,Description
+1,Segment ID,CTL,HC,Segment Identifier
+2,Source System,ARS,HC,Source system identification
+3,Destination System,FMS,HC,Destination system identification
+4,Submitting Stations,3A,VAR,IFCAP Station
+5,Transaction Class,DOC,HC,Document transaction
+6,Transaction Code,OP,HC,Transaction Code
+7,SEC1 Code,10,HC,Security 1 Code
+8,Batch Number,null,HC,
+9,Transaction Number,11A,VAR,Station(3) + Fiscal Year(1) + K + Sequential(5) + 0
+10,Transaction Date,8N,VAR,Calendar date document created (YYYYMMDD)
+11,Transaction Time,6N,VAR,Time document created (HHMMSS)
+12,Sequence Number,3N,VAR,Transaction part Sequence Number of Sequence Total
+13,Sequence Total,3N,VAR,Total number of transaction parts
+14,Version,3N,VAR,IFCAP-FMS Interface Version

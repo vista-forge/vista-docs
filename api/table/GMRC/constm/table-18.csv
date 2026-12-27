@@ -1,0 +1,12 @@
+SEQ,LEN,DT,R/O,TBL#,Element Name,VistA Description
+1,250,CE,O,0283,Referral Status,SC^RECEIVED SC^SCHEDULED IP^RESUBMITTED IP^ADD COMMENT XX^FORWARDED CM^COMPLETE CM^ADDENDED
+2,250,CE,O,0280,Referral Priority,"From File 123, Field 5 (Urgency). Values are: 1 WEEK, NEXT AVAILABLE, ROUTINE, STAT, TODAY, TOMORROW AM, WITHIN 1 MONTH, WITHIN 1 WEEK, WITHIN 24 HOURS, WITHIN 72 HOURS"
+3,250,CE,O,,Referral Type,"Service IEN^Service Name^^Template IEN ^Template Name Service IEN is pointer to File 123.5, Template IEN is pointer to File 8927."
+4,250,CE,NS,,Referral Disposition,Not used
+5,250,CE,O,0284,Referral Category,"I for Inpatient, O for Outpatient based on File 123, field 14 (Service Rendered as In or Out). This could be different than the PV1.1 current patient status."
+6,30,EI,R,,Originating Referral Identifier,IEN to File 123
+7,26,TS,O,,Effective Date,"Referral Date of Request from File 123, field .01"
+8,26,TS,NS,,Expiration Date,Not used
+9,26,TS,NS,,Process Date,Not used
+10,250,CE,NS,,Referral Reason,Not used
+11,30,EI,NS,,External Referral Identifier,Not used

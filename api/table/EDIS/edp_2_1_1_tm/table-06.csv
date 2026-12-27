@@ -1,0 +1,11 @@
+Field Number,Field Name,Pointers,Cross References and Record Indices,Description
+1.2,CODED DIAGNOSIS,,,A setting: 0 (no—free-text)
+,,1 (yes—ICD-9-CM),,
+,,"A setting of 1 indicates that users must enter diagnoses using ICD-9-CM codes before removing patients from the board; otherwise, users may enter free-text diagnoses",,
+1.3,DISPOSITION REQUIRED,,,A setting: 0 (no)
+,,1 (yes),,
+,,A setting of 1 indicates that users must enter patients’ dispositions before removing them from the display board,,
+1.4,DELAY REQUIRED,,,A setting: 0 (no)
+,,1 (yes),,
+,,"For patients whose emergency-department stays have exceeded the number of minutes identified in the DELAY MINUTES field (#1.5), unless patients are admitted to an observation ward, a setting of 1 indicates that users must select a reason for delay before removing the patients from the display board",,
+1.5,DELAY MINUTES,,,Number field: Contains the number of minutes after which EDIS requires a reason for delay as a precondition for removing patients from the display board; accepts whole numbers between 1 and 1440

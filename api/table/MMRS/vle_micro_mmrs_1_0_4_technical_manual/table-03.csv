@@ -1,0 +1,14 @@
+Functional Roles,Requirements,Design,Development,Test,Documentation,Training,Deployment
+Program Manager,"I, C","I, C","I, C","I, C","I, C","I, C","I, C"
+Project Manager,R,R,R,"R, I, C",R,R,R
+Project Planner,I,I,I,I,I,I,I
+Technical Architect,"I, C","A, R","A, R","R, C","I, C","I, C","R, I, C"
+Functional Analyst,"R, I, C","R, C","R, C","R, C","R, I, C","R, I, C","I, C"
+Requirements Manager,"A, R","R, I, C","I, C","I, C","R, I, C","R, I, C","I, C"
+Configuration Manager,I,I,"I, C","I, C","I, C",I,"A, R"
+Test Manager,I,I,"I, C","A, R","R, I, C",I,"I, C"
+Test Analyst,I,I,I,"R, C","I, C",I,I
+Lead Developer,"I, C","I, C","R, C","R, C","R, I, C","I, C","R, I, C"
+Developer,"I, C","I, C","R, C","I, C","I, C","I, C","I, C"
+Training Manager,I,"I, C","I, C","I, C","R, I, C","A, R",I
+Technical Writer,I,I,I,I,"A, R",I,I

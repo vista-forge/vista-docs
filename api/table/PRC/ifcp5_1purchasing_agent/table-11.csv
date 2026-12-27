@@ -1,0 +1,16 @@
+"Status of Request, Transaction, or Purchase Order",The request is pending action at node number
+Ordered (No Fiscal Action Required),"30. This status means that funds are not obligated for this type of Purchase Order, so it skipped node 23."
+Ordered and Obligated,28 or 30. Talk to the vendor.
+Ordered and Obligated (Amended),"Same as above, just that the Purchasing Agent amended the Purchase Order."
+Partial Issue Delivered,Either 29 or END.
+Partial Order Received,"Either 35, 36, 37, 38, 40, 41 or END. Talk to the Accounting Technician if you want to know if they’ve sent the payment order."
+Partial Order Received (Amended),"Same as above, just that the Purchasing Agent amended the Purchase Order."
+Partial Received (No Fiscal Action Req),"Same as Partial Order Received, except that this status means that this Purchase Order will skip either 37 or 38, because no fiscal action is required."
+Partial Received But Not Obligated,"Same as Partial Order Received, except that this status means that funds are not obligated for this type of Purchase Order, so it skipped node 23."
+Pending Accountable Officer Signature,"14, 15 or 18."
+Pending CP Official’s Signature,"7, 9 or 11."
+Pending Completion by CP Clerk,"4, 6 or 8."
+Pending Completion by Requestor,5
+Pending Contracting Officers Signature,19
+Pending Fiscal Action,"12, 23 or 24."
+Pending PPM Clerk Signature,17 or 18.

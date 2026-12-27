@@ -1,0 +1,13 @@
+**Glossary of Terms**,**Definitions**
+,
+**ADPAC:**,Automated Data Processing Coordinator
+,
+**Automatic Download:**,Patient demographics and tests ordered are automatically formatted and transmitted either directly to a lab instrument or to a location where the instrument can query directly for the information. The automatic transmission usually occurs as soon as the accession number is created.
+,
+**Checksum:**,"A specific calculation is performed on the contents of a message or packet of data. This checksum is sent with the data. The same calculation is performed by the receiver of the data. If they do not match, the data is rejected and the sender is requested to re-send."
+,
+**Communication Protocol:**,"Computer program which defines the rules for data transfer between two devices or computers. The same protocol must be defined at both ends of the transmission. Some common examples of protocols are XON/XOFF, ACK/NAK, Kermit, TCP/IP. Some protocols are designed for modems and some for networks and others intended for devices connected to a single computer. They may have different purposes and varying degrees of complexity."
+,
+**Driver:**,Computer program which transports electronic information such as data or commands going between two computers or devices.
+,
+**Generic Instrument Manager** (**GIM):**,Vendor system communicating with VistA is called a Generic Interface Manager (GIM).

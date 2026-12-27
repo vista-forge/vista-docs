@@ -1,0 +1,14 @@
+Type of Document,Caption,Use
+PROCEDURE REPORT,PATIENT SSN,Required by filing routine
+,DOCUMENT NUMBER,"Required by filing routine. If missing, the upload routine infers it from the SSN and Operation Date (an optional field)."
+,SURGICAL CASE,"Required by filing routine. If missing, the upload routine infers it from the SSN and Operation Date. Then, if there is more than one matching surgical case, it generates a missing field error."
+,DICTATION DATE,Generates missing field error
+,ATTENDING SURGEON,Generates missing field error
+,DICTATED BY,Generates missing field error
+OPERATION REPORT,PATIENT SSN,Required by filing routine
+,DOCUMENT NUMBER,"Required by filing routine. If missing, the upload routine infers it from the SSN and Operation Date (an optional field)."
+,SURGICAL CASE,"Required by filing routine. If missing, the upload routine infers it from the SSN and Operation Date. Then, if there is more than one matching surgical case, it generates a missing field error."
+,DICTATION DATE,Generates missing field error
+,DICTATING SURGEON,Generates missing field error
+,ATTENDING SURGEON,Generates missing field error
+,STAT or ROUTINE,Generates missing field error

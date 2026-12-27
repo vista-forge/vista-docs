@@ -1,0 +1,34 @@
+col_1,Implementation and Maintenance
+ENZWONEWCLOSE,Close out of work orders at the time the work order is entered.
+ENZWOWARD,Edit of electronic work order s by the initiator.
+ENZWOWARDXFER,Transfer of electronic work orders from a receiving area to a
+,working shop.
+ENZWOXFER,Transfer of work orders from one working shop to another.
+PRINT TEMPLATES,
+ENZCMR,CMR Report (Consolidated Memorandum of Receipt).
+ENZEQ EQUIP. LIST,"Inventory lists by EQUIPMENT CATEGORY, LOCATION,"
+,"OWNING SERVICE, RESPONSIBLE SHOP, or USE STATUS."
+,Engineering Software Option INVENTORY TEMPLATE must be
+,"set to ""L"" before this template will take effect."
+ENZEQ REPLACEMENT,Equipment replacement report. Engineering Software Option
+,"EQUIPMENT REPLACEMENT TEMPLATE must be set to ""L"""
+,before this template will take effect.
+ENZEQ WARRANTY,Warranty expiration report. Engineering Software Option
+,"WARRANTY EXPIRATION TEMPLATE must be set to ""L"""
+,before this template will take effect.
+ENZFSA1,Accident reports. Engineering Software Option SAFETY
+,"PRINTOUT must be set to ""L"" before this template will take"
+,effect.
+ENZSPRM,Space survey reports. Engineering Software Option SPACE
+,"SURVEY PRINTOUT must be set to ""L"" before this template will"
+,take effect.
+ENZWOD1,Work Orders. Locally developed preamble and postamble
+,routines which should consist of one or more WRITE commands.
+,Output from this routine will appear at the top of the formatted
+,work orders.
+ENZWOD2,Work Orders. ENZWO2 should also consist of one or more
+,WRITE commands. Output from this routine will appear at the
+,bottom of the formatted work orders.
+SORT TEMPLATES,
+ENZCMR,CMR Report (Consolidated Memorandum of Receipt).
+ENZLEASE,Space survey of leased buildings.

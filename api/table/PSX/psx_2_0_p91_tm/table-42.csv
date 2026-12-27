@@ -1,0 +1,61 @@
+REASON CODE,REASON TEXT,SEGMENT SEQUENCE
+1,File Field Separator,FHS-1
+2,File Encoding Characters,FHS-2
+3,File Sending Application,FHS-3
+4,File Sending Facility,FHS-4
+5,File Receiving Facility,FHS-6
+6,File Creation Date/Time,FHS-7
+7,File Control ID,FHS-11
+8,Batch Field Separator,BHS-1
+9,Batch Encoding Characters,BHS-2
+10,Batch Sending Application,BHS-3
+11,Batch Receiving Application,BHS-5
+12,Batch Creation Date/Time,BHS-7
+13,Batch Name/ID/Type,BHS-9
+14,Batch Control ID,BHS-11
+15,Order Control,ORC-2
+16,Order Facility Name,ORC-21
+17,Ordering Facility Address,ORC-22
+18,Ordering Facility Phone Number,ORC-23
+19,REFILL INSTRUCTIONS,NTE|2
+20,NON REFILL INSTRUCTIONS,NTE|3
+21,COPAY INSTRUCTIONS,NTE|4
+22,Message Control ID MSH for each order,MSH-10
+23,Patient ID,PID-3
+24,Patient Name,PID-5
+25,Patient Address,PID-11
+26,Patient Phone Number,PID-13
+27,Order Control,ORC-1
+28,Placer Order Number,ORC-2
+29,Placer Group Number,ORC-4
+30,Quantity Timing,ORC-7
+31,Entered By,ORC-10
+32,Ordering Provider,ORC-12
+33,Order Effective Date,ORC-15
+34,Quantity/Timing,RXE-1
+35,Give Code,RXE-2
+36,Give Amount – Minimum,RXE-3
+37,Give Units,RXE-5
+38,Provider's Administration Instructions,RXE-7
+39,Number of Refills,RXE-12
+40,Pharmacist Verifier ID,RXE-14
+41,Prescription Number,RXE-15
+42,Number of Refills Remaining,RXE-16
+43,D/T of Most Recent Refill,RXE-18
+44,Rx Number,ZR1-1
+45,Rx Patient Status,ZR1-2
+46,Renewable,ZR1-3
+47,Copayment,ZR1-4
+48,Safety Cap,ZR1-5
+49,Refill Text,ZR1-6
+50,Clinic,ZR1-7
+51,Days Supply,ZR1-8
+52,Rx Barcode Value,ZR1-9
+53,Drug Warning,ZR1-10
+54,Mail Flag,ZR1-11
+55,Rx Expiration Date,ZR1-12
+56,Batch Message Count,BTS-1
+57,Batch Comment,BTS-2
+58,Batch Totals,BTS-3
+59,File Batch Count,FTS-1
+60,File Trailer Comments,FTS-2

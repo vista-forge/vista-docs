@@ -1,0 +1,10 @@
+**Configuration Task**,**Performed By**,**See Page…**
+Set up Imaging destinations,All sites involved,<u>24</u>
+Set up DICOM Storage SCP destinations,All sites involved,<u>35</u>
+Review/edit route priors logic,Sending site,<u>37</u>
+Image Gateway configuration,Sending site,<u>40</u>
+Routing Gateway configuration,Sending site,<u>41</u>
+Import routing rules,Sending site,<u>41</u>
+VistARad site parameter setup,Sending site,<u>44</u>
+VistARad workstation setup,Receiving site,<u>45</u>
+Alter configuration in response to changes in routing system,All sites involved,<u>46</u>

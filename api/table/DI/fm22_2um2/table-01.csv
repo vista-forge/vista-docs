@@ -1,0 +1,20 @@
+Text Formatting Expression,Description
+|RIGHT-JUSTIFY|,"Causes the text that follows it to be padded with spaces between words, so the right margin is even."
+|DOUBLE-SPACE|,Causes the text that follows it to be printed with blank lines inserted every other line.
+|SINGLE-SPACE|,Turns off double-spacing for the text that follows it.
+|TOP|,Causes a page break to occur at this point.
+|NOBLANKLINE|,"If nothing is printed on the line, this causes the line to be suppressed so that a blank line is not output. It is useful if the line contains only a computed expression that might evaluate to NULL."
+|PAGEFEED|(arg)|,"Causes page breaks to occur in the text that follows it, whenever fewer than arg number lines remain on the current page."
+|PAGESTART|(arg)|,Causes the text on the following pages to begin at line # arg of the page.
+|SETPAGE|(arg)|,"Resets page numbering, so that the page number that follows it is arg+1."
+|BLANK|(arg)|,Causes arg number of blank lines to be inserted at this point in the text.
+|INDENT|(arg)|,Causes the text that follows it to be indented arg number of spaces from the left margin.
+"|SETTAB|(arg1,arg2,arg3..)|","Sets tab positions for the text that follows it. In subsequent lines, the first |TAB| encountered causes indentation to column position arg1 characters from the left margin. The second |TAB| encountered causes indentation to column position arg2, and so on. If any SETTAB arg is negative, the text following the corresponding |TAB| is right justified so that the rightmost column of that text falls in the column number that is the absolute value of the SETTAB arg. If a SETTAB arg is the literal C (i.e., |SETTAB(“C”)|), the text following the corresponding tab setting is centered."
+|CENTER|(arg)|,Causes the arg to be centered.
+|TAB|,"Causes the text to start printing at predetermined indents. The default column settings are 5,10,15,20, ..., which can be reset with SETTAB. |TAB| at the end of a line causes that line to be printed as is (no word wrapping)."
+|TAB n|,"Overrides any SETTAB specification for the text that follows it and causes tabbing to the nth column over from the left margin. Output is right justified on the nth column, if “n” is negative. For example, the text following |TAB 12| begins at column 12; the text following |TAB “C”| is centered."
+|WIDTH|(arg)|,"Specifies that the text that follows it is always printed in a column arg characters wide. (Arg, in other words, is the difference between the left margin position and the right margin position, plus one.) NOTE: In the absence of a WIDTH specification, the output column width is determined by the user (or defaulted by the system) at print time."
+|NOWRAP|,Causes the text that follows it to be printed line-for-line (without wraparound). This eliminates the need to end each line with a tab or start the line with a space to force the line to be printed as it stands.
+|WRAP|,Causes the text that follows it to be printed in wraparound mode. This is the default setting.
+|UNDERLINE|(arg)|,Causes the arg to be underlined.
+|_|,Starts underlining. Underlining continues until a second |_| is encountered. This only works on printers that underline.

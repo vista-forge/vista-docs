@@ -1,0 +1,18 @@
+Security Keys,col_2
+IB AUTHORIZE,Holding this key allows the user to authorize
+,charges prior to sending to Accounts Receivable.
+IB CLAIMS SUPERVISOR,This key should only be given to those individuals
+,who may perform supervisory Claims Tracking
+,"functions, such as deleting reviews and Claims"
+,Tracking entries.
+IB EDIT,Holding this key allows a user to create and edit
+,claims for reimbursement.
+IB INSURANCE,This key should only be given to those individuals
+SUPERVISOR,"who may perform supervisory insurance functions,"
+,"such as deleting insurance companies, deleting"
+,"policies, and inactivating and merging insurance"
+,information.
+IB SUPERVISOR,Holding this key allows a user to access manage­
+,ment reports and options that control billing.
+IBDF IRM,This key is used to prevent access to Encounter
+,Form Utility options that are for IRM staff only.

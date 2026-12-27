@@ -1,0 +1,11 @@
+**VISTA USER**,**OPTION USED**,**RESULTING BATCH STATUS**
+Inpatient Clerk,Open a Batch,Open
+Inpatient Clerk,Enter Invoice/Payment,Open
+Inpatient Clerk,Close-out Batch,Clerk Closed
+Inpatient Clerk,Pricer Batch Release,Supervisor Closed
+Inpatient Supervisor,Queue Data for Transmission,Forwarded to Pricer
+Inpatient Clerk,Complete a Payment,Assigned Price
+Inpatient Supervisor,Release a Batch,Reviewed after Pricer
+Inpatient Supervisor,Queue Data for Transmission,Transmitted
+Central Fee (Austin),Payment Batch Results Message,Central Fee Accepted
+Fiscal Voucher Clerk,Finalize a Batch,Vouchered

@@ -1,0 +1,12 @@
+Shortcut,Option Name
+A,Display Availability
+SR,Schedule Requested Operations
+SU,Schedule Unrequested Operations
+CON,Schedule Unrequested Concurrent Cases
+R,Reschedule or Update Scheduled Operations
+C,Cancel Scheduled Operation
+UC,Update Cancellation Reason
+AN,Schedule Anesthesia Personnel
+B,Create Service Blockout
+DB,Delete Service Blockout
+S,Schedule of Operations

@@ -1,0 +1,15 @@
+Action,Description
+Change,"Inpatient Medications allows editing of orders while they are still pending. Other service/sections require the old order to be “DC’d” (cancelled) and a new order to be added, if the original was incorrect. Changed orders appear on the Review Screen as DC’d orders, along with the new order."
+Renew,"If allowed by the service (usually only Pharmacy), you can renew/reinstate order(s) that have been discontinued."
+Discontinue,"Lets you discontinue orders that haven’t been released to the service yet or that hasn’t expired yet. After you request that an order be discontinued, you must electronically sign it or indicate that it’s been signed on the chart. It will then show up on the “New/Unsigned Orders” screen as a discontinued order. If an order is discontinued by the service, a notification will be triggered that the order (for discontinuation) requires a chart signature."
+Sign,"This lets you sign an order electronically by entering your electronic signature code, or indicate that the order was signed on-chart."
+Hold,"You can place an Order on hold, preventing further processing until ""unhold"" action or expiration of order. Not all packages may allow their orders to be placed on hold; Pharmacy orders may be placed on hold, but Lab orders can’t."
+Release Hold,This action allows an order to continue its processing.
+Flag,This action lets you place a notice that the order needs clarification or further instructions.
+Unflag,Takes the flag off after clarification or instructions are received.
+Ward Comments,You can add ward comments about an order; these will be displayed on the Details screen.
+Details,More information about the selected order is displayed.
+Results,Allows you to (enter or view) results for an order.
+Alert Results,Allows you to (enter or view) alert results for an order.
+Copy,"This is a shortcut that allows you to copy an order, rather than having to completely write a new order. This action is useful for when hospital policy requires that new orders be written periodically, or when orders are discontinued for ward transfers."
+Print Labels Work Copies Service Copies Requisitions Chart Copies,"When you select the Print action, it presents the types of printing allowed. You can print Labels or Requisitions. You can print a copy of all current orders, by service or Ward, using a pre-defined format. Each hospital can only have one format for Service Copies or Work Copies. These copies will normally be printed on a service printer. You can print a copy of all current orders that would appear on a patient’s chart, using a pre-defined format. Each hospital can only have one format for Chart Copies."

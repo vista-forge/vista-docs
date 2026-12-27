@@ -1,0 +1,14 @@
+col_1,col_2
+MARKBAT^GECSMUT1,This entry point is used to mark a code sheet for batching.
+KILLCS^GECSPUR1,This entry point is used to delete a code sheet from the GENERIC CODE SHEET file (#2100).
+STATUS^GECSSGET,This entry point will return the status of a Financial Management System code sheet in the GENERIC CODE SHEET STACK file (#2100.1).
+^GECSSITE,This routine controls the selection and set up of the programming variables for the GENERIC CODE SHEET SITE file (#2101.7).
+ERROR^GECSSTTR,This entry point will record any errors which occur with the Financial Management System code sheets in the GENERIC CODE SHEET STACK file (#2100.1).
+MAILMSG^GECSSTTR,This entry point will create and transmit the code sheets from the GENERIC CODE SHEET STACK file (#2100.1).
+LOCKSYS^GECSULOC,This entry point controls the locking of the Generic Code Sheet package. This entry point does not control the actual incremental locking of the GECS globals. It is used to update the GENERIC CODE SHEET LOCK file (#2101.6) and to display the reason an incremental lock fails (another user batching or transmitting code sheets).
+UNLOCK^GECSULOC,This entry clears out the GENERIC CODE SHEET LOCK file (#2101.6) after the batching or transmitting process finishes.
+COUNTER^GECSUNUM,"This entry point will return the next counter number for code sheets, batches, or Financial Management System modifications."
+BATCHSEL^GECSUNUM,This entry point will ask the user to select a batch number from the GENERIC CODE SHEET TRANSMISSION RECORD file (#2101.3).
+CODESHET^GECSUSEL,This entry point will ask the user to select a code sheet from the GENERIC CODE SHEET file (#2100).
+BATNOFMS^GECSUSEL,"This entry point controls the selection and program variable definition for the batch type in the GENERIC CODE SHEET BATCH TYPE file (#2101.1). Since Financial Management System code sheets are not batched, the entry point will prevent the selection of the Financial Management System batch type. Also, if the variable GECSSYS is defined, the batch type will be automatically selected and the user not asked."
+BATTYPE^GECSUSEL,This entry point asks the user to select a batch type from the GENERIC CODE SHEET BATCH TYPE file (#2101.1).

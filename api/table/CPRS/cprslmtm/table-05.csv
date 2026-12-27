@@ -1,0 +1,10 @@
+Field #,Field Name,Description
+"100.02,.03",NON-INTERACTIVE,This field identifies this entry for interactive or non-interactive use.
+"100.02,.04",INACTIVE,This field is used to inactivate a nature of order.
+"100.02,.05",FRONT/BACKDOOR,"This field is used to identify entries that are used during an OE/RR dialog (frontdoor), and entries that are used by ancillary services (backdoor)."
+"100.02,.06",DC ONLY,Enter YES if this entry is only used for DC actions.
+"100.02,.11",CREATE ACTION,"Enter YES if an order action should be created and signed, or NO to simply update the status of this order"
+"100.02,.12",PRINT CHART COPY,This field determines if this entry/action should generate a Chart copy.
+"100.02,.13",PRINT DAILY SUMMARY,This field determines if this entry/action should appear on the Daily Order Summary.
+"100.02,.14",DEFAULT SIGNATURE STATUS,"'0' FOR ON CHART w/written orders; '1' FOR ELECTRONIC; '2' FOR NOT SIGNED; '3' FOR NOT REQUIRED; '4' FOR ON CHART w/printed orders; '5' FOR NOT REQUIRED due to cancel; '6' FOR SERVICE CORRECTION to signed order; This is the signature status that will be assigned to an order having this nature; if a signature is not applicable, this field should be null."
+"100.02,.15",PRINT WORK COPY,This field determines if this entry/action should generate a Work Copy.

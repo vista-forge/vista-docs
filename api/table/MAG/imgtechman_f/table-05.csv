@@ -1,0 +1,12 @@
+Package Name and Version,Required For
+Kernel V. 8.0,"Kernel is a vendor-independent applications development environment, as well as a run-time environment providing standard vendor-independent services to applications software. It is not an operating system, but a set of utilities and associated files that are executed in an M environment."
+FileMan V. 22,"VA FileMan creates and maintains a database management system that includes features such as: A report writer A data dictionary manager Scrolling and screen-oriented data entry Text editors Programming utilities Tools for sending data to other systems File archiving VA FileMan can be used as a standalone database, as a set of interactive or ""silent"" routines, or as a set of application utilities; in all modes, it is used to define, enter, and retrieve information from a set of computer-stored files, each of which is described by a data dictionary."
+RPC Broker 1.1,Interfacing with the hospital database
+Consult/Request Tracking V. 3.0,Capturing images to the Consult/Request Tracking package
+Medicine V. 2.3,Capturing images to the Medicine package
+Laboratory V. 5.2,Capturing images to the Laboratory package
+Radiology V. 5.0,Capturing images to the Radiology package
+Surgery V. 3.0,Capturing images to the Surgery package
+TIU V. 1.0,Capturing images to the Text Integration Utility package
+PIMS V 5.3,Displaying Patient Profile report and patient security lookup
+Health Summary 2.7,Displaying Health Summary report

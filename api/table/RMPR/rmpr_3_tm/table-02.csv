@@ -1,0 +1,10 @@
+col_1,col_2
+Name,Description
+RMPR (“ADD”),Street Address of VA Medical Center
+RMPR (“CITY”),City in Which VA Medical Center Resides
+RMPR (“L),Line of Dashes the Length of IOM
+RMPR (“NAME”),Name of VA Medical Center
+RMPR (“PHONE”),Internal Telephone Number
+RMPR (“SBT”),Signature Block
+RMPR (SIG”),"Signature Block of Chief, Prosthetics Service"
+RMPR (“STA”),VA Medical Center Station Number

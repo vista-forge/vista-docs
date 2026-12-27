@@ -1,0 +1,12 @@
+Acronym,Meaning
+Activity Log,"A log, by date, of changes made to or actions taken on a prescription. An entry is made in this log each time the prescription is edited, cancelled, reinstated after being cancelled, or renewed. An entry will be made into this log when the Rx is suspended for CMOP and when the Rx is transmitted to CMOP."
+CMOP,Acronym for Consolidated Mail Outpatient Pharmacy.
+CMOP Indicator,The CMOP indicator is the status of the CMOP Rx in suspense.
+Expiration,The date on which a prescription is no longer active.
+Host,A host is a CMOP facility that receives prescription data and fills and mails the prescriptions to the veteran.
+Issue Date,"The date on which the prescription was written. This date is usually, but not always, the same as the first fill date. This date cannot be later than the first fill date."
+Prescription Index Field,"The PRESCRIPTION INDEX field of the RX1 segment is the unique key used to identify an individual prescription. It contains the Facility ID, Rx Number, and the Fill Number of a previously received prescription."
+Remote Medical Center,A remote medical center is a VAMC outpatient pharmacy that transmits prescription data to the host CMOP for filling and mailing.
+Sig,The instructions printed on the label.
+Suspense,"A prescription may not be able to be filled on the day it was requested. When the prescription is entered, a label is not printed. Rather, the prescription is put in the RX SUSPENSE file (#52.5) to be printed at a later date."
+VistA,Acronym for Veterans Health Information Systems and Technology Architecture.

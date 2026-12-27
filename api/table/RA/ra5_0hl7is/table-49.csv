@@ -1,0 +1,46 @@
+OBR Segment,OBR Field Name,VistA File,VistA Field(s)
+OBR-1,SET ID,,
+OBR-2,PLACER ORDER NUMBER (station #-day-case #) Note: The first three characters of the possible seven-character station number are used as the site identifier. Integration Agreements 2171 ($$NS^XUAF4) & 2541 ($$KSP^XUPARAM) are used to create the site identifier.,REGISTERED EXAMS subfile (#70.02),EXAM DATE (#.01)
+EXAMINATIONS EXAMS subfile (#70.03),CASE NUMBER (#.01),,
+KERNEL SYSTEM PARAMETERS (#8989.3),DEFAULT INSTITUTION (#217),,
+INSTITUTION (#4),STATION NUMBER (#99),,
+OBR-3,FILLER ORDER NUMBER (station #-day-case #),See OBR-2,"See OBR-2 Note: ORC-2, ORC-3, OBR-2, OBR-3, OBR-18, & OBR-20 share the same values."
+OBR-4,UNIVERSAL SERVICE ID,,
+OBR-4.1,IDENTIFIER,CPT (#81),CPT CODE (#.01)
+OBR-4.2,TEXT,CPT (#81),SHORT NAME (#2)
+OBR-4.3,NAME OF CODING SYSTEM Field is populated with a value of C4,Field not mapped to a VistA File,
+OBR-4.4,ALTERNATE IDENTIFIER,RAD/NUC MED PROCEDURES (#71),IEN
+OBR-4.5,ALTERNATE TEXT,RAD/NUC MED PROCEDURES (#71),NAME (#.01)
+OBR-4.6,NAME OF ALTERNATE CODING SYSTEM Field is populated with a value of 99RAP,Field not mapped to a VistA File,
+OBR-5,PRIORITY,RAD/NUC MED ORDERS (#75.1),REQUEST URGENCY (#6)
+OBR-7 Note: in ORU message only,OBSERVATION DATE/TIME,RAD/NUC MED REPORTS (#74),DATE REPORT ENTERED (#6)
+OBR-15,SPECIMEN SOURCE,,
+OBR-15.5,SITE MODIFIER Note: Only ‘Left’ and ‘Right’ procedure modifiers are captured.,PROCEDURE MODIFIERS (#75.1125),PROCEDURE MODIFIERS (#.01)
+OBR-16,ORDERING PROVIDER,RAD/NUC MED PATIENT (#70). EXAMINATIONS (#70.03) sub-file; field (#14),REQUESTING PHYSICIAN (#14) Note: Integration Agreement 3065 breaks the REQUESTING PHYSICIAN name into the four HL7 name components below.
+OBR-16.1,ID NUMBER,NEW PERSON (#200),IEN from File #200
+OBR-16.2,FAMILY NAME,See OBR-16,See OBR-16
+OBR-16.3,GIVEN NAME,See OBR-16,See OBR-16
+OBR-16.4,MIDDLE INITIAL OR NAME,See OBR-16,See OBR-16
+OBR-17,ORDER CALLBACK PHONE NUMBER,,
+OBR-17.1,[NNN] [(999)]999-9999 [X99999] [B99999] [C ANY TEXT],,
+OBR-17.2,TELECOMMUNICATION USE CODE Field is populated with one of the values below: PRN-Primary Residence Number WPN-Work Number BPN-Beeper,Field not mapped to a VistA File,
+OBR-17.3,TELECOMMUNICATION EQUIPMENT TYPE Field is populated with one of the values below: PH-Telephone FX-Fax BP-Beeper,Field not mapped to a VistA File,
+OBR-18,PLACER FIELD 1,See OBR-2,"See OBR-2 Note: ORC-2, ORC-3, OBR-2 & OBR-3, OBR-18, OBR-20 share the same values."
+OBR-19,PLACER FIELD 2,CASE NUMBER (#.01) field of the EXAMINATIONS subfile (#70.03),The case number of the exam
+OBR-20,FILLER FIELD 1,See OBR-18,See OBR-18
+OBR-21,FILLER FIELD 2,IMAGING TYPE (#79.2) IMAGING LOCATION (#79.1) HOSPITAL LOCATION file (#44) RAD/NUC MED DIVISION (#79) INSTITUTION (#4),Imaging type (#79.2) abbreviation concatenated to (by an underscore as a separator) imaging type name concatenated (by the tick “`” mark) to imaging location (#79.1) record IEN concatenated (underscore) to the name of the imaging location from the HOSPITAL LOCATION file (#44) concatenated (tick) to the RAD/NUC MED DIVISION (#79) file IEN concatenated (underscore) to the name of the hospital division from the INSTITUTION (#4) file
+OBR-22 Note: in ORU message only,RESULTS REPORT STATUS CHANGE - DATE/TIME,RAD/NUC MED REPORTS (#74),If verified: VERIFIED DATE (#7) Else: DATE REPORT ENTERED (#6)
+OBR-24 Note: in ORM message only,DIAGNOSTIC SERVICE SECTION ID Note: this field is populated only if one modality is associated with the CPT.,RAD MODALITY DEFINED TERMS (#73.1),MODALITY ABBREVIATION (#.01)
+OBR-25,STATUS Field is populated with one of the values below: C-Correction to results R-Results stored F-Final results,Field not mapped to a VistA File,
+OBR-27 Note: in ORM message only,QUANTITY/TIMING,,
+OBR-27.4,START DATE/TIME,RAD/NUC MED ORDERS (#75.1),SCHEDULED DATE (TIME optional) (#23)
+OBR-27.6,PRIORITY,RAD/NUC MED ORDERS (#75.1),REQUEST URGENCY (#6)
+OBR-29,PARENT,EXAMINATIONS SUBFILE (#70.03),MEMBER OF SET (#25) Note: ORC-8 & OBR-29 share the same value.
+OBR-30 Note: in ORM message only,TRANSPORTATION MODE,RAD/NUC MED ORDERS (#75.1),(#19) MODE OF TRANSPORT
+OBR-31,REASON FOR STUDY,RAD/NUC MED ORDERS (#75.1),REASON FOR STUDY (#1.1)
+OBR-32,PRINCIPAL RESULT INTERPRETER,EXAMINATIONS EXAMS subfile (70.03),PRIMARY INTERPRETING STAFF (#15) Note: Integration Agreement 3065 breaks the REQUESTING PHYSICIAN name into the HL7 name component.
+OBR-32.1,NAME,,
+OBR-33,ASSISTANT RESULT INTERPRETER,EXAMINATIONS EXAMS subfile (70.03),PRIMARY INTERPRETING RESIDENT (#12) PRIMARY INTERPRETING STAFF (#15) Note: The first resident is the Primary Resident; subsequent residents associated with the report are Secondary Residents. All ASSISTANT RESULT INTERPRETER members classified as ‘staff’ will be deemed as secondary staff in the VistA Rad/Nuc Med application. Also: Integration Agreement 3065 breaks the REQUESTING PHYSICIAN name into the HL7 name component.
+OBR-33.1,NAME,,
+OBR-35,TRANSCRIPTIONIST,RAD/NUC MED REPORTS (#74),(#11) TRANSCRIPTIONIST Note: Integration Agreement 3065 breaks the REQUESTING PHYSICIAN name into the HL7 name component.
+OBR-35.1,NAME,,

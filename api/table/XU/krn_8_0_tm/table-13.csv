@@ -1,0 +1,478 @@
+Routine,Entry Point,ICR #,Description
+MXMLDOM,$$ATTRIB,3561,XML—Get Attribute Name
+,$$CHILD,3561,XML—Get Child Node
+,$$CMNT,3561,XML—Extract Comment Text (True/False)
+,CMNT,3561,XML—Extract Comment Text (True/False)
+,DELETE,3561,XML—Delete Document Instance
+,$$EN,3561,"XML—Initial Processing, Build In-memory Image"
+,$$NAME,3561,XML—Get Element Name
+,$$PARENT,3561,XML—Get Parent Node
+,$$SIBLING,3561,XML—Get Sibling Node
+,$$TEXT,3561,XML—Get Text (True/False)
+,TEXT,3561,XML—Get Text (True/False)
+,$$VALUE,3561,XML—Get Attribute Value
+MXMLPRSE,EN,4149,XML—Event Driven API
+MXMLUTL,$$SYMENC,4153,XML—Encoded Strings in Messages
+,$$XMLHDR,4153,XML—Message Headers
+XGF,CHGA,3173,Screen Change Attributes
+,CLEAN,3173,Screen/Keyboard Exit and Cleanup
+,CLEAR,3173,Screen Clear Region
+,FRAME,3173,Screen Frame
+,INITKB,3173,Keyboard Setup Only
+,IOXY,3173,Screen Cursor Placement
+,PREP,3173,Screen/Keyboard Setup
+,$$READ,3173,Read Using Escape Processing
+,RESETKB,3173,Exit XGF Keyboard
+,RESTORE,3173,Screen Restore
+,SAVE,3173,Screen Save
+,SAY,3173,Screen String
+,SAYU,3173,Screen String with Attributes
+,SETA,3173,Screen Video Attributes
+,WIN,3173,Screen Text Window
+XIPUTIL,CCODE,3618,FIPS Code Data
+$$FIPS,3618,FIPS Code for ZIP Code,
+$$FIPSCHK,3618,Check for FIPS Code,
+POSTAL,3618,ZIP Code Information,
+POSTALB,3618,Active ZIP Codes,
+XLFCRC,$$CRC16,3156,Cyclic Redundancy Code 16
+$$CRC32,3156,Cyclic Redundancy Code 32,
+XLFDT,$$%H,10103,Convert Seconds to $H
+,$$DOW,10103,Day of Week
+,$$DT,10103,Current Date (FM Date Format)
+,$$FMADD,10103,VA FileMan Date Add
+,$$FMDIFF,10103,VA FileMan Date Difference
+,$$FMTE,10103,Convert FM Date to External Format
+,$$FMTH,10103,Convert FM Date to $H
+,$$FMTHL7,10103,Convert FM Date to HL7 Date
+,$$HADD,10103,$H Add
+,$$HDIFF,10103,$H Difference
+,$$HL7TFM,10103,Convert HL7 Date to FM Date
+,$$HTE,10103,Convert $H to External Format
+,$$HTFM,10103,Convert $H to FM Date Format
+,$$NOW,10103,Current Date & Time (FM Format)
+,$$SCH,10103,Next Scheduled Runtime
+,$$SEC,10103,Convert $H/FM date to Seconds
+,$$TZ,10103,Time Zone Offset (GMT)
+,$$WITHIN,NONE,Checks Dates/Times Within Schedule
+XLFHYPER,$$ACOSH,10144,Hyperbolic Arc-cosine
+,$$ACOTH,10144,Hyperbolic Arc-cotangent
+,$$ACSCH,10144,Hyperbolic Arc-cosecant
+,$$ASECH,10144,Hyperbolic Arc-secant
+,$$ASINH,10144,Hyperbolic Arc-sine
+,$$ATANH,10144,Hyperbolic Arc-tangent
+,$$COSH,10144,Hyperbolic Cosine
+,$$COTH,10144,Hyperbolic Cotangent
+,$$CSCH,10144,Hyperbolic Cosecant
+,$$SECH,10144,Hyperbolic Secant
+,$$SINH,10144,Hyperbolic Sine
+,$$TANH,10144,Hyperbolic Tangent
+XLFIPV,SSCONVERT,5844,Convert any IP Address to Standardized IP Address
+,$$FORCEIP4,5844,Convert any IP Address to IPv4
+,$$FORCEIP6,5844,Convert any IP Address to IPv6
+,$$VALIDATE,5844,Validate IP Address Format
+,$$VERSION,5844,Show System Settings for IPv6
+XLFMSMT,$$BSA,3175 & 10143,Body Surface Area
+,$$LENGTH,3175 & 10143,Convert Length
+,$$TEMP,3175 & 10143,Convert Temperature
+,$$VOLUME,3175 & 10143,Convert Volume
+,$$WEIGHT,3175 & 10143,Convert Weight
+XLFMTH,$$ABS,10105,Absolute Value
+,$$ACOS,10105,Arc-cosine (Radians)
+,$$ACOSDEG,10105,Arc-cosine (Degrees)
+,$$ACOT,10105,Arc-cotangent (Radians)
+,$$ACOTDEG,10105,Arc-cotangent (Degrees)
+,$$ACSC,10105,Arc-cosecant (Radians)
+,$$ACSCDEG,10105,Arc-cosecant (Degrees)
+,$$ASEC,10105,Arc-secant (Radians)
+,$$ASECDEG,10105,Arc-secant (Degrees)
+,$$ASIN,10105,Arc-sine (Radians)
+,$$ASINDEG,10105,Arc-sine (Degrees)
+,$$ATAN,10105,Arc-tangent (Radians)
+,$$ATANDEG,10105,Arc-tangent (Degrees)
+,$$COS,10105,Cosine (Radians)
+,$$COSDEG,10105,Cosine (Degrees)
+,$$COT,10105,Cotangent (Radians)
+,$$COTDEG,10105,Cotangent (Degrees)
+,$$CSC,10105,Cosecant (Radians)
+,$$CSCDEG,10105,Cosecant (Degrees)
+,$$DECDMS,10105,Conv. Decimals to Degrees:Minutes:Seconds
+,$$DMSDEC,10105,Conv. Degrees:Minutes:Seconds to Decimal
+,$$DTR,10105,Convert Degrees to Radians
+,$$E,10105,e—Natural Logarithm
+,$$EXP,10105,e—Natural Logarithm to the Nth Power
+,$$LN,10105,Natural Log (Base e)
+,$$LOG,10105,Logarithm (Base 10)
+,$$MAX,10105,Maximum of 2 Numbers
+,$$MIN,10105,Minimum of 2 Numbers
+,$$PI,10105,PI
+,$$PWR,10105,X to the Y Power
+,$$RTD,10105,Convert Radians to Degrees
+,$$SD,10105,Standard Deviation
+,$$SEC,10105,Secant (Radians)
+,$$SECDEG,10105,Secant (Degrees)
+,$$SIN,10105,Sine (Radians)
+,$$SINDEG,10105,Sine (Degrees)
+,$$SQRT,10105,Square Root
+,$$TAN,10105,Tangent (Radians)
+,$$TANDEG,10105,Tangent (Degrees)
+XLFNAME,$$BLDNAME,3065,Build Name from Component Parts
+,$$CLEANC,3065,Name Component Std. Routine
+,$$FMNAME,3065,Convert HL7 Formatted Name to Name
+,$$HLNAME,3065,Convert Name to HL7 Formatted Name
+,NAMECOMP,3065,Component Parts from Standard Name
+,$$NAMEFMT,3065,Formatted Name from Name Components
+,STDNAME,3065,Name Standardization Routine
+XLFNAME2,DELCOMP,3066,Delete Name Components Entry (Controlled Subscription)
+,UPDCOMP,3066,Update Name Components Entry (Controlled Subscription)
+XLFNSLK,$$ADDRESS,3056,Conversion (Domain Name to IP Addresses)
+,MAIL,3056,Get IP Addresses for a Domain Name
+XLFSHAN,$$AND,6157,Bitwise Logical AND
+,$$CPUTIME,6157,Return System and User CPU Time
+,$$ETIMEMS,6157,Return Elapsed Time in Milliseconds
+,$$FILE,6157,Returns SHA Hash for Specified FileMan File or Subfile Entry
+,$$GLOBAL,6157,Returns SHA Hash for a Global
+,$$HOSTFILE,6157,Returns SHA Hash for Specified Host File
+,$$LSHAN,6157,Returns SHA Hash for a Long Message
+,$$OR,6157,Bitwise Logical OR
+,$$ROUTINE,6157,Returns SHA Hash for a VistA Routine
+,$$SHAN,6157,Returns SHA Hash for a Message
+,$$XOR,6157,Bitwise Logical XOR
+XLFSTR,$$CJ,10104,Center Justify String
+,$$INVERT,10104,Invert String
+,$$LJ,10104,Left Justify String
+,$$LOW,10104,Convert String to Lowercase
+,$$REPEAT,10104,Repeat String
+,$$REPLACE,10104,Replace Strings
+,$$RJ,10104,Right Justify String
+,$$SENTENCE,10104,Convert String to Sentence Case
+,$$STRIP,10104,Strip a String
+,$$TITLE,10104,Convert String to Title Case
+,$$TRIM,10104,Trim String
+,$$UP,10104,Convert String to Uppercase
+XLFUTL,$$BASE,2622,Convert Between Two Bases
+,$$CCD,2622,Append Check Digit
+,$$CNV,2622,Convert Base 10 to Another Base
+,$$DEC,2622,Convert Another Base to Base 10
+,$$VCD,2622,Verify Integrity
+^XPAR,ADD,2263,Add Parameter Value
+,CHG,2263,Change Parameter Value
+,DEL,2263,Delete Parameter Value
+,EN,2263,"Add, Change, Delete Parameters"
+,ENVAL,2263,Return All Parameter Instances
+,$$GET,2263,Return an Instance of a Parameter
+,GETLST,2263,Return All Instances of a Parameter
+,GETWP,2263,Return Word-Processing Text
+,NDEL,2263,Delete All Instances of a Parameter
+,PUT,2263,Add/Update Parameter Instance
+,REP,2263,Replace Instance Value
+XPAREDIT,BLDLST,2336,Return All Entities of a Parameter
+,EDIT,2336,Edit Instance and Value of a Parameter
+,EDITPAR,2336,Edit Single Parameter
+,EN,2336,Parameter Edit Prompt
+,GETENT,2336,Prompt for Entity Based on Parameter
+,GETPAR,2336,Select Parameter Definition File
+,TED,2336,Edit Template Parameters (No Dash Dividers)
+,TEDH,2336,Edit Template Parameters (with Dash Dividers)
+XPDID,EXIT,2172,"Progress Bar Emulator: Restore Screen, Clean Up Variables, and Display Text"
+,INIT,2172,Progress Bar Emulator: Initialize Device and Draw Box Borders
+,TITLE,2172,Progress Bar Emulator: Display Title Text
+,UPDATE,2172,Update KIDS Install Progress Bar
+XPDIJ,EN,2243,Task Off KIDS Install (Controlled Subscription)
+XPDIP,$$PKGPAT,2067,Update Patch History
+XPDKEY,DEL,1367,Delete Security Key
+,$$LKUP,1367,Look Up Security Key Value
+,$$RENAME,1367,Rename Security Key
+XPDMENU,$$ADD,1157,Add Option to Menu
+,DELETE,1157,Delete Menu Item
+,LKOPT,1157,Look Up Option IEN
+,LOCK,1157,Set LOCK Field in OPTION File
+,OUT,1157,Edit Option’s Out of Order Message
+,RENAME,1157,Rename Option
+,RLOCK,1157,Set REVERSE/NEGATIVE Field in OPTION File
+,$$TYPE,1157,Get Option Type
+XPDPROT,$$ADD,5567,Add Child Protocol to Parent Protocol
+,$$DELETE,5567,Delete Child Protocol from Parent Protocol
+,FIND,5567,Find All Parents for a Protocol
+,$$LKPROT,5567,Look Up Protocol IEN
+,OUT,5567,Edit Protocol’s Out of Order Message
+,RENAME,5567,Rename Protocol
+,$$TYPE,5567,Get Protocol Type
+XPDUTL,BMES,10141,Output Message with Blank Line
+,$$COMCP,10141,Complete Checkpoint
+,$$CURCP,10141,Get Current Checkpoint Name/IEN
+,$$INSTALDT,10141,Return All Install Dates/Times
+,$$LAST,10141,Last Software Patch
+,MES,10141,Output a Message
+,$$NEWCP,10141,Create a Checkpoint
+,$$OPTDE,10141,Disable/Enable an Option
+,$$PARCP,10141,Get Checkpoint Parameter
+,$$PATCH,10141,Verify Patch Installation
+,$$PKG,10141,Parse Software Name from Build Name
+,$$PRODE,10141,Disable/Enable a Protocol
+,$$RTNUP,10141,Update Routine Action
+,$$UPCP,10141,Update Checkpoint
+,$$VER,10141,Parse Version from Build Name
+,$$VERCP,10141,Verify Checkpoint
+,$$VERSION,10141,PACKAGE File Current Version
+XQ92,NEXT,10077,Restricted Times Check
+XQALBUTL,AHISTORY,2788,Get Alert Tracking File Information
+,ALERTDAT,2788,Get Alert Tracking File Information
+,DELSTAT,3197,Get User Information and Status for Recent Alert
+,NOTIPURG,3010,Purge Alerts Based on Code
+,$$PENDING,2788,Pending Alerts for a User
+,$$PKGPEND,2788,Pending Alerts for a User in Specified Software
+,PTPURG,3010,Purge Alerts Based on Patient
+,RECIPURG,3010,Purge User Alerts
+,USERDATA,2788,Get User Information for an Alert
+,USERLIST,2788,Get Recipient Information for an Alert
+XQALERT,ACTION,10081,Process an Alert
+,DELETE,10081,Clear Obsolete Alerts (Single)
+,DELETEA,10081,Clear Obsolete Alerts (All)
+,GETACT,10081,Return Alert Variables
+,PATIENT,10081,Get Alerts for a Patient
+,SETUP,10081,Send Alerts
+,$$SETUP1,10081,Send Alerts
+,USER,10081,Get Alerts for a User
+XQALFWD,FORWARD,3009,Forward Alerts
+XQALSURO,$$CURRSURO,2790,Get Current Surrogate for Alerts
+,$$GETSURO,3213,Get Current Surrogate Information
+,REMVSURO,2790,Remove Surrogates for Alerts
+,SETSURO1,3213,Establish a Surrogate for Alerts
+,SUROFOR,3213,Return a Surrogate’s List of Users
+,SUROLIST,3213,List Surrogates for a User
+XQCHK,$$ACCESS,10078,User Option Access Test
+,OP,10078,Current Option Check
+XQDATE,^XQDATE,10079,Convert $H to VA FileMan Format (Obsolete) (Use $$FMTE^XLFDT or $$HTFM^XLFDT)
+XQH,EN,10074,Display Help Frames (Clear Screen)
+,EN1,10074,Display Help Frames
+XQH4,ACTION,10080,Print Help Frame Tree
+XQOR,EN,10101,Navigating Protocols
+,EN1,10101,Navigating Protocols (Entry/Exit Actions Not Executed)
+,MSG,10101,Enable HL7 Messaging
+XQORM,EN,10140,Menu Item Display and Selection
+,XREF,10140,Force Menu Recompile
+XQORM1,DISP,10102,Display Menu Selections From Help Code
+XTHC10,$$GETURL,5553,Return URL Data Using HTTP
+XTHCURL,$$ENCODE,5554,Encodes a Query String
+,$$MAKEURL,5554,Creates a URL from Components
+,$$PARSEURL,5554,Parses a URL
+XTHCUTL,$$DECODE,5555,Decodes a String
+XTID,GETIREF,4631,Get IREF (Term/Concept)
+,$$GETMASTR,4631,Get Master VUID Flag (Term/Concept)
+,$$GETSTAT,4631,Get Status Information (Term/Concept)
+,$$GETVUID,4631,Get VUID (Term/Concept)
+,$$SCREEN,4631,Get Screening Condition (Term/Concept)
+,$$SETMASTR,4631,Set Master VUID Flag (Term/Concept)
+,$$SETSTAT,4631,Set Status Information (Term/Concept)
+,$$SETVUID,4631,Set VUID (Term/Concept)
+XTIDTRM,$$GETRPLC,5078,Get Immediate Replacement Term (Term/Concept)
+,$$RPLCLST,5078,"Get List of Replacement Terms, w/Optional Status Date and History (Term/Concept)"
+,$$RPLCMNT,5078,Get Final Replacement Term (Term/Concept)
+,$$RPLCTRL,5078,"Get Replacement Trail for Term, with Replaced “BY” and Replacement “FOR” Terms (Term/Concept)"
+,$$RPLCVALS,5078,Get Field Values of Final Replacement Term (Term/Concept)
+,$$SETRPLC,5078,Set Replacement Term (Term/Concept)
+XTKERM4,RFILE,2075,Add Entries to Kermit Holding File
+XTKERMIT,RECEIVE,10095,Load a File into the Host
+,SEND,10095,Send Data from Host
+XTLKKWL,XTLKKWL,10122,Perform Supported VA FileMan Calls on Files Configured for MTLU
+XTLKMGR,DK,10153,Delete Keywords from the Local Keyword File
+,DLL,10153,Delete an Entry from the Local Lookup File
+,DSH,10153,Delete Shortcuts from the Local Shortcut File
+,DSY,10153,Delete Synonyms from the Local Synonym File
+,K,10153,Add Keywords to the Local Keyword File
+,L,10153,Define a File in the Local Lookup File
+,LKUP,10153,General Lookup Facility for MTLU
+,SH,10153,Add Shortcuts to the Local Shortcut File
+,SY,10153,Add Terms and Synonyms to the Local Synonym File
+XUA4A71,$$EN,3178,Convert String to Soundex
+XUA4A72,$$CODE2TXT,1625,Get HCFA Text
+,$$GET,1625,Get Specialty and Subspecialty for a User
+,$$IEN2CODE,1625,Get VA Code
+XUAF4,$$ACTIVE,2171,Institution Active Facility (True/False)
+,CDSYS,2171,Coding System Name
+,CHILDREN,2171,List of Child Institutions for a Parent
+,$$CIRN,2171,Institution CIRN-enabled Field Value
+,F4,2171,Institution Data for a Station Number
+,$$ID,2171,Institution Identifier
+,$$IDX,2171,Institution IEN (Using Coding System & ID)
+,$$IEN,2171,IEN for Station Number
+,$$LEGACY,2171,Institution Realigned/Legacy (True/False)
+,$$LKUP,2171,Institution Lookup
+,LOOKUP,2171,Look Up Institution Identifier
+,$$MADD,2171,Institution Mailing Address
+,$$NAME,2171,Institution Official Name
+,$$NNT,2171,"Institution Station Name, Number, and Type"
+,$$NS,2171,Institution Name and Station Number
+,$$O99,2171,IEN of Merged Station Number
+,$$PADD,2171,Institution Physical Address
+,PARENT,2171,Parent Institution Lookup
+,$$PRNT,2171,Institution Parent Facility
+,$$RF,NONE,Realigned From Institution Information
+,$$RT,NONE,Realigned To Institution Information
+,SIBLING,2171,Sibling Institution Lookup
+,$$STA,2171,Station Number for IEN
+,$$TF,2171,Treating Facility (True/False)
+,$$WHAT,2171,Institution Single Field Information
+XUDHGUI,DEVICE,3771,GUI Device Lookup
+XUDHSET,$$RES,2232,Set Up Resource Device
+XUHUI,OPKG,3589,Monitor New Style Cross-referenced Fields
+XULMU,CLEANUP,5832,Lock Manager: Execute the Housecleaning Stack
+,SETCLEAN,5832,Lock Manager: Register a Cleanup Routine
+,UNCLEAN,5832,Lock Manager: Remove Entries from the Housecleaning Stack
+,ADDPAT,5832,Lock Manager: Add Patient Identifiers for a Computable File Reference
+,PAT,5832,Lock Manager: Get a Standard Set of Patient Identifiers
+XUMF,$$IEN,3795,"Institution IEN (Using IFN, Coding System, & ID)"
+XUMFI,MAIN,2171,HL7 Master File Message Builder (Controlled Subscription)
+XUMFP,MAIN,2171,Master File Parameters (Controlled Subscription)
+XUP,$$DTIME,4409,Reset DTIME for USER
+XUPARAM,$$GET,2542,Get Parameters
+,$$KSP,2541,Return Kernel Site Parameter
+,$$LKUP,2542,Look Up Parameters
+,SET,2542,Set Parameters
+XUPROD,PROD,4440,Production as opposed to Test Account
+XUPS,$$IEN,4574,Get IEN Using VPID in File #200
+,$$VPID,4574,Get VPID Using IEN in File #200
+XUPSQRY,EN1,4575,Query New Person File
+XUS,H,10044,Programmer Halt
+XUS1A,SET,3057,Output Message During Signon
+XUS2,AVHLPTXT,4057,Get Help Text (Controlled Subscription)
+XUSAP,$$CREATE,4677,Create Application Proxy User
+XUSCLEAN,KILL,10052,Clear all but Kernel Variables
+,TOUCH,10052,Notify Kernel of Tasks that Run 7 Days or Longer
+XUSER,$$ACTIVE,2343,Status Indicator
+,$$DEA,2343,Returns a provider’s active DEA Number. Modified with Kernel Patches XU*8.0*580 and XU*8.0*689 for ePCS.
+,$$DEAXDT,2343,Returns the expiration date of a specific DEA number. Modified with Kernel Patch XU*8.0*689.
+,DEASCH,2343,Returns the DEA schedules for a specific DEA number. Modified with Kernel Patch XU*8.0*689
+,$$DETOX,2343,Get Detox/Maintenance ID Number Added with Kernel Patch XU*8.0*580 for ePCS.
+,DIV4,2533,Get User Divisions (Controlled Subscription)
+,$$LOOKUP,2343,NEW PERSON File Lookup
+,$$NAME,2343,Get Name of User
+,$$PROVIDER,2343,Providers in NEW PERSON File
+,$$PRDEA,2343,"Returns a prescriber’s default DEA number, that is flagged as USE FOR INPATIENT ORDERS? Modified with Kernel Patch XU*8.0*689"
+,$$PRSCH,2343,Returns DEA schedule permissions for a prescriber’s active DEA number. Modified with Kernel Patch XU*8.0*689.
+,$$PRXDT,2343,"Returns the expiration date of a prescriber’s default DEA number, which is flagged as USE FOR INPATIENT ORDERS? Modified with Kernel Patch XU*8.0*689."
+,$$SDEA,2343,Check for Prescribing Privileges Added with Kernel Patch XU*8.0*580 for ePCS and modified with Kernel Patch XU*8.0*689.
+,$$VDEA,2343,Check if User Can Sign Controlled Substance Orders Added with Kernel Patch XU*8.0*580 for ePCS.
+XUSERNEW,$$ADD,10053,Add New User
+XUSESIG,^XUSESIG,936,Set Up Electronic Signature Code (Controlled Subscription)
+,SIG,10050,Verify Electronic Signature Code
+XUSESIG1,$$CHKSUM,1557,Build Checksum for Global Root
+,$$CMP,1557,Compare Checksum to $Name_Value
+,$$DE,1557,Decode String
+,$$EN,1557,Encode ESBLOCK
+,$$ESBLOCK,1557,Electronic Signature (E-Sig) Fields Required for Hash
+XUSHSH,$$AESDECR,6189,Returns Plaintext String Value for AES Encrypted Ciphertext Entry
+,$$AESENCR,6189,Returns AES Encrypted Ciphertext for String Entry
+,$$B64DECD,6189,Returns Decoded Value for a Base64 String Entry
+,$$B64ENCD,6189,Returns Base64 Encoded Value for a String Entry
+,$$RSADECR,6189,Returns Plaintext String Value for RSA Encrypted Ciphertext Entry
+,$$RSAENCR,6189,Returns RSA Encrypted Ciphertext for String Entry
+,$$SHAHASH,6189,Returns SHA Hash for a String Entry
+XUSHSHP,DE,10045,Decrypt Data String
+,EN,10045,Encrypt Data String
+,HASH,10045,Hash Electronic Signature Code
+XUSNPI,$$CHKDGT,4532,Validate NPI Format
+,$$NPI,4532,Get NPI from Files #200 or #4
+,$$QI,4532,Get Provider Entities
+XUSRB,$$CHECKAV,2882,Check Access/Verify Codes (Controlled Subscription)
+,CVC,4054,VistALink-Change User’s Verify Code (Controlled Subscription)
+,$$INHIBIT,3277,Check if Logons Inhibited
+,INTRO,4054,VistALink-Get Introductory Text (Controlled Subscription)
+,$$KCHK,2120,Check If User Holds Security Key (Controlled Subscription)
+,LOGOUT,4054,VistALink-Log Out User From M (Controlled Subscription)
+,OWNSKEY,3277,Verify Security Keys Assigned to a User
+,SETUP,4054,VistALink-Set Up User’s Partition in M (Controlled Subscription)
+,VALIDAV,4054,VistALink-Validate User Credentials (Controlled Subscription)
+XUSRB1,$$DECRYP,2241,Decrypt String
+,$$ENCRYP,2240,Encrypt String
+XUSRB2,DIVGET,4055,Get Divisions for Current User (Controlled Subscription)
+,DIVSET,4055,Set Division for Current User (Controlled Subscription)
+,USERINFO,4055,Get Demographics for Current User (Controlled Subscription)
+XUSRB4,$$HANDLE,4770,Return Unique Session ID String
+XUSTAX,$$TAXIND,4911,Get Taxonomy Code from File #200 (Controlled Subscription)
+,$$TAXORG,4911,Get Taxonomy Code from File #4 (Controlled Subscription)
+XUTMDEVQ,$$DEV,1519,Force Queueing—Ask for Device
+,EN,1519,Run a Task (Directly or Queued)
+,$$NODEV,1519,Run a Task (Force Queueing—No Device Selection)
+,$$QQ,1519,Double Queue—Direct Queuing in a Single Call
+,$$REQQ,1519,Schedule Second Part of a Task
+XUTMOPT,DISP,1472,Display Option Schedule
+,EDIT,1472,Edit an Option’s Scheduling
+,OPTSTAT,1472,Obtain Option Schedule
+,RESCH,1472,Set Up Option Schedule
+XUTMTP,EN,3521,Display HL7 Task Information (Controlled Subscription)
+XUVERIFY,^XUVERIFY,10051,Verify Access and Verify Codes
+,$$CHECKAV,10051,Check Access/Verify Codes
+,WITNESS,1513,Return IEN of Users with A/V Codes and Security Keys (Controlled Subscription)
+XUWORKDY,^XUWORKDY,10046,Workday Calculation (Obsolete)
+,$$EN,10046,Number of Workdays Calculation
+,$$WORKDAY,10046,Workday Validation
+,$$WORKPLUS,10046,Workday Offset Calculation
+%ZIS,^%ZIS,10086,Standard Device Call
+,HLP1,10086,Display Brief Device Help
+,HLP2,10086,Display Device Help Frames
+,HOME,10086,Reset Home Device IO Variables
+,$$REWIND,10086,Rewind Devices
+%ZISC,^%ZISC,10089,Close Device
+%ZISH,CLOSE,2320,Close Host File
+,$$DEFDIR,2320,Get Default Host File Directory
+,$$DEL,2320,Delete Host File
+,$$FTG,2320,Load Host File into Global
+,$$GATF,2320,Copy Global to Host File (Append Existing global Nodes)
+,$$GTF,2320,Copy Global to Host File
+,$$LIST,2320,List Directory
+,$$MV,2320,Rename Host File
+,OPEN,2320,Open Host File
+,$$PWD,2320,Get Current Directory
+,$$STATUS,2320,Return End-of-File (EOF) Status
+%ZISP,PKILL,3172,Kill Special Printer Variables
+,PSET,3172,Set Up Special Printer Variables
+ZISPL,DSD,1092,Delete Spool Data File Entry (Controlled Subscription)
+,DSDOC,1092,Delete Spool Document File Entry (Controlled Subscription)
+%ZISS,ENDR,10088,Set Up Specific Screen Handling Variables
+,ENS,10088,Set Up Screen Handling Variables
+,GKILL,10088,KILL Graphic Variables
+,GSET,10088,Set Up Graphics Variables
+,KILL,10088,KILL Screen Handling Variables
+%ZISTCP,CALL,2118,Make TCP/IP Connection (Remote System)
+,CLOSE,2118,Close TCP/IP Connection (Remote System)
+%ZISUTL,CLOSE,2119,Close Device with Handle
+,OPEN,2119,Open Device with Handle
+,RMDEV,2119,Delete Data Given a Handle
+,SAVDEV,2119,Save Data Given a Handle
+,USE,2119,Use Device Given a Handle
+%ZOSF,^%ZOSF,NONE,Operating System-dependent Logic Global
+%ZOSV,$$ACTJ,10097,Number of Active Jobs
+,$$AVJ,10097,Number of Available Jobs
+,DOLRO,3883,Display Local Variables (Controlled Subscription)
+,$$EC,10097,Get Error Code
+,GETENV,10097,Current System Information
+,GETPEER,4056,VistALink-Get IP Address for Current Session (Controlled Subscription)
+,$$LGR,10097,Last Global Reference
+,LOGRSRC,10097,Record Resource Usage (RUM)
+,$$OS,10097,Get Operating System Information
+,SETENV,10097,Set VMS Process Name (Caché/OpenVMS Systems)
+,SETNM,10097,Set VMS Process Name: Parameter Passing (Caché/OpenVMS Systems)
+,T0 (Obsolete),10097,(Obsolete) Start RT Measure
+,T1 (Obsolete),10097,(Obsolete) Stop RT Measure
+,$$VERSION,10097,Get OS Version Number or Name
+%ZTER,^%ZTER,1621,Kernel Standard Error Recording Routine
+,APPERROR,1621,Set Application Error Name in Kernel Error Trap Log
+,$$NEWERR,1621,Verify Support of Standard Error Trapping (Obsolete)
+,UNWIND,1621,Quit Back to Calling Routine
+%ZTLOAD,^%ZTLOAD,10063,Queue a Task
+,$$ASKSTOP,10063,Stop TaskMan Task
+,DESC,10063,Find Tasks with a Description
+,DQ,10063,Unschedule a Task
+,ISQED,10063,Return Task Status
+,$$JOB,10063,Return a Job Number for a Task
+,KILL,10063,Delete a Task
+,OPTION,10063,Find Tasks for an Option
+,PCLEAR,10063,Clear Persistent Flag for a Task
+,$$PSET,10063,Set Task as Persistent
+,REQ,10063,Requeue a Task
+,RTN,10063,Find Tasks that Call a Routine
+,$$S,10063,Check for Task Stop Request
+,STAT,10063,Task Status
+,$$TM,10063,Check if TaskMan is Running
+,ZTSAVE,10063,Build ZTSAVE Array

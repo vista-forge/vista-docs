@@ -1,0 +1,10 @@
+**API Entry Point**,**Description**
+SETUP^DMSQ,Generate SQLI projection (non-interactive)
+ALLF^DMSQF,Generate SQLI projection (interactive)
+KW^DMSQD,Load keywords into the SQLI_KEY_WORD file (#1.52101)
+ALLS^DMSQS,Generate cardinality of all tables
+STATS^DMSQS,Generate cardinality of one table
+\$\$CN^DMSQU,Internal SQLI naming algorithm (column)
+\$\$FNB^DMSQU,Internal SQLI naming algorithm (table)
+\$\$SQLI^DMSQU,Internal SQLI naming algorithm (identifier)
+\$\$SQLK^DMSQU,Internal SQLI naming algorithm (identifier)

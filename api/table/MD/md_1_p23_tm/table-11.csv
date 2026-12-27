@@ -1,0 +1,11 @@
+Field Name,Field Number,Format,Description
+VIEW_ID,"704.1111,.01",POINTER TO OBS_VIEW FILE (#704.111),This field identifies an entry in the OBS VIEW File (#704.111); correlates this file entry with a view.
+TERM_ORDER,"704.1111,.02",NUMBER (1-999),This field indicates the order this term will display in that view identified by VIEW ID (field #.01).
+TERM_ID,"704.1111,.03",POINTER TO TERM FILE (#704.101),This field identifies an entry in the TERM File (#704.001); correlates this file entry with a term.
+DISPLAY_NAME,"704.1111,.04",FREE TEXT (1-50 char),"This name will display to the user when the Clinical Flowsheets application shows this term (TERM ID field #.03). A sample DISPLAY NAME could be ""IV - Platelets""."
+DISPLAY_WIDTH,"704.1111,.05",NUMBER (80- 9999),"This field is the number of pixels this term (TERM ID field #.03) will require to be displayed in the Clinical Flowsheets application. A sample could be ""120""."
+DISPLAY_TOTAL,"704.1111,.06",SET '0' FOR NO; '1' FOR YES;,This field indicates whether a summation of term (TERM ID field #.03) measurements will display at the bottom of a grid shown via the Clinical Flowsheets application.
+DISPLAY_COUNT,"704.1111,.07",SET '0' FOR NO; '1' FOR YES;,This field indicates whether or not a count of terms (TERM ID field#.03) related to the view (VIEW ID field #.01) will display at the bottom of the grid shown via the Clinical Flowsheets application.
+DISPLAY_AVERA GE,"704.1111,.08",SET '0' FOR NO; '1' FOR YES;,This field indicates whether an average of term (TERM ID field #.03) measurements will display at the bottom of the grid shown via the Clinical Flowsheets application.
+DISPLAY_ONLY,"704.1111,.09",SET '0' FOR NO; '1' FOR YES;,This indicates whether this term (TERM ID field#.03) in this view (VIEW ID field#.01) is only for display and reporting purposes and cannot be modified.
+DISPLAY_COLU MNS,"704.1111,.1",NUMBER (0-9),"When a ""picklist"" value is displayed for input in a radio group box this value is used to indicate how many columns this term-value will be displayed in."

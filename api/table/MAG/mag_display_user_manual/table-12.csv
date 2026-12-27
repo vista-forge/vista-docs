@@ -1,0 +1,10 @@
+Bitmap,Reason and Solution for Inability to View an Abstract
+,"If one of the abstracts is located on the Juke Box, 'Display Juke Box Images' must be selected in the View Preferences window to have the abstract displayed. Otherwise, this generic bitmap is displayed. Clicking this button causes the full resolution image to be displayed in the appropriate window."
+,"If the VistA Imaging application cannot connect to the VistA Imaging Network server to retrieve images, this Error bitmap is displayed. Call the IRM Service to report this problem."
+,"If an image from a PACS device has not been copied to the VistA Imaging server, this PACS bitmap is displayed. REDACTED"
+,"If an image group from a PACS device has not been copied to the VistA Imaging server, this PACS Group bitmap is displayed. REDACTED"
+,"If an Error occurs in displaying an abstract, this Error opening abstract bitmap is displayed. Call the IRM Service to report this problem."
+,"If the Abstract file is corrupt or cannot be opened by VistA Imaging, this Format Error bitmap is displayed. Call the IRM Service to report this problem."
+,"If the Image file is a motion video file, this Motion Video bitmap is displayed. Selecting this graphic causes the motion video to be displayed in the Video window."
+,"If the abstract does not exist on the Image Server, this Abstract Not Found bitmap is displayed. Selecting the graphic may display the full-resolution image in the appropriate window."
+,"If there is a possible database integrity problem with the Image File entry, this ID mismatch bitmap is displayed. This image may require corrections. Contact the site’s Imaging ADPAC and/or Coordinator."

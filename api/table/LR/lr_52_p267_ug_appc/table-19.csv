@@ -1,0 +1,12 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+4,The following is displayed:,"Enter “BBPATIENT,TWO” at the prompt, and then <CR> until you reach the INSPECTION prompt.",,
+,"Select Patient Name: BBPATIENT,TWO BBPATIENT , TWO 5-2-27 000000002 NSC VETERANBA PATIENT , TWO ID: 000-00-0002 Physician: BBPROVIDER , TWO",,,
+,"ABO group: B Rh type: POS AGE: 73 DATE OF BIRTH: MAY 2,1927 PATIENT LOCATION: 1 E// <CR> 1 EAST",,,
+,Unit assigned/xmatched: Exp date Location 1) 49LZ02273 AS-1 RED BLOOD CELL B POS 02/17/2001 Blood Bank,,,
+5,"The following is displayed: DATE/TIME UNIT RELOCATION: NOW// <CR> (JAN 19, 2001@13:35)",,,
+6,The following is displayed: INSPECTION: S SATISFACTORY,Enter “S” at the prompt.,,
+7,The following is displayed: LOCATION: 1 EAST Note: location is site specific.,Enter “1 E” at the prompt. note: location is site specific.,,
+8,The following is displayed: ISSUED TO/REC'D FROM: PMD 49LZ02273 relocated,Enter “PMD” at the prompt.,,
+9,"The following is displayed: Select Patient Name: BBPATIENT,TWO BBPATIENT , TWO 2-22-46 000000002 NO NSC VETERAN BBPATIENT ,TWO ID: 000-00-02 Physician: BBPROVIDER , ONE","Enter “BBPATIENT,TWO” at the prompt and then <CR> until you reach the INSPECTION prompt.",,
+,"ABO group: O Rh type: POS AGE: 54 DATE OF BIRTH: FEB 22,1946 PATIENT LOCATION: 1E// <CR> 1 EAST",,,
+,Unit assigned/xmatched: Exp date Location 1) 654321 CPDA-1 RED BLOOD CE O POS 02/17/2001 Blood Bank,,,

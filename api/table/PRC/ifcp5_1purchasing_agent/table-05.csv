@@ -1,0 +1,12 @@
+Manual Entry of Vendor's Quote,This option enables the Purchasing Agent to enter a manually submitted vendor's quote so IFCAP can rank it and include it in the award process.
+Line Item Abstract,"Use this option to create a report of quotes sorted by RFQ line item, and within line item from lowest to highest price."
+Aggregate Abstract,"Use this option to create a report of vendor quotes for an RFQ, sorted from lowest to highest price."
+View Single Vendor Quote,This option enables the Purchasing Agent to view the details of a quote.
+Quote Vendor Inquiry,"This option enables to user to view information about vendors on a selected RFQ. The information includes what is on file for ordering address, payment address, and socioeconomic factors."
+View RFQ,This option enables the user to view the request portion of a request for quotation (RFQ) entry.
+View 864 Text Messages for RFQ,This option enables the user to view a range of text messages for an RFQ.
+Complete Quote Evaluation & Award,This option enables the user to assign vendors to items on the RFQ in preparation for the award.
+Award an Evaluation Complete RFQ,"This option enables the user to award an RFQ, which has previously been set to Evaluation Complete."
+Vendor File Edit,"This function allows Supply Service to maintain a file of vendors. For each vendor, data is specified for the address, phone number, account number, method of business, contract number, type of ownership and special factors. This file is maintained by Supply Service."
+Item File Edit,"This function is used to create or edit Purchase Request Cards. For each item, data is specified for the item name, a description of the item, the unit of purchase, NSN, source code and vendor."
+Edit an Incomplete Purchase Order,Use this option to complete a purchase order that has not been signed by the contracting officer.

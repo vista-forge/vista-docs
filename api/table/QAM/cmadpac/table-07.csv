@@ -1,0 +1,16 @@
+Question:,"What does ""Allow 'Duplicate' Fall Outs"" mean?"
+,
+Answer:,"There are two types of duplicates: 1. The patient, monitor, and event date/time are identical. This type of duplicate will not be picked up by the Clinical Monitoring System. 2. The patient and monitor are identical and are within the same time frame. It may be the same date but different times. It may be different dates but within the same time frame. This type of duplicate will fall out when you answer YES to the prompt ""Allow 'Duplicate' Fall Outs""."
+,______________
+Question:,How do I stop a monitor from running?
+,
+Answer:,Use the Quick Monitor Edit option and turn the monitor's ON/OFF switch Off.
+,______________
+Question:,How do I know if CMS ran over a given date range?
+,
+Answer:,Use the Auto/Manual Enroll Monitors Run option.
+,______________
+Question:,"If I choose a monthly time frame, does this mean auto enroll will scan for the entire time frame all at one time?"
+,
+Answer:,No. It runs every night but the statistics will be aggregated by the time frame.
+,______________

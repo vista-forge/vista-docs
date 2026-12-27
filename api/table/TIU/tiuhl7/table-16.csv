@@ -1,0 +1,22 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,col_10,col_11,col_12,col_13
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Min**,**Max**,**Tbl**,**Predicate**,**Fixed Val**,**Ex Val**,**Reference**
+Primary Language,14,CE,250,NS,False,0,0,0296,,,,6.5.7.34
+Marital Status,15,CE,3,NS,False,0,0,0002,,,,15.4.6.17
+Religion,16,CE,3,NS,False,0,0,0006,,,,6.5.7.39
+Patient Account Number,17,CX,250,NS,False,0,0,,,,,3.4.2.18
+SSN Number - Patient,18,ST,16,NS,False,0,0,,,,,3.4.2.19
+Driver's License Number-Patient,19,DLN,25,NS,False,0,0,,,,,3.4.2.20
+Mother's Identifier,20,CX,250,NS,False,0,0,,,,,3.4.2.21
+Ethnic Group,21,CE,3,NS,False,0,0,0189,,,,15.4.6.28
+Birth Place,22,ST,250,NS,False,0,0,,,,,3.4.2.23
+Multiple Birth Indicator,23,ID,250,NS,False,0,0,0136,,,,3.4.2.24
+Birth Order,24,NM,2,NS,False,0,0,,,,,3.4.2.25
+Citizenship,25,CE,250,NS,False,0,0,0172,,,,6.5.7.33
+Veterans Military Status,26,CE,250,NS,False,0,0,0172,,,,3.4.2.27
+Nationality,27,CE,250,NS,False,0,0,0212,,,,6.5.7.41
+Patient Death Date and Time,28,TS,3,NS,False,0,0,,,,,3.4.2.29
+Patient Death Indicator,29,ID,3,NS,False,0,0,0136,,,,3.4.2.30
+Identity Unknown Indicator,30,ID,3,NS,False,0,0,0136,,,,3.4.2.31
+Identity Reliability Code,31,IS,3,NS,False,0,0,0445,,,,3.4.2.32
+Last Update Date/Time,32,TS,3,NS,False,0,0,,,,,3.4.2.33
+Last Update Facility,33,HD,3,NS,False,0,0,,,,,3.4.2.34

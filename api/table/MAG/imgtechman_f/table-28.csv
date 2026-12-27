@@ -1,0 +1,15 @@
+Message,Explanation,Action
+File of size zero created then deleted,MAKEABS - file of zero length was created by Mag_MakeAbs.exe. It was deleted.,"Follow your local, VISN, or regional procedures for problem resolution/escalation"
+File was not found,IMPORT - file does not exist on the image share,Resend image from import source
+filename Source file does not exist.,Could not find source file,Run Verifier to correct VistA pointers
+fileshare: Cannot connect to the Export Share.,EXPORT - Cannot map to the remote share,Check for network connectivity. Check permissions..
+ForceDirectories failed:,DELETE - could not create directory on jukebox share,Check permissions on jukebox share
+Image File type: filename.ext is an Unsupported Format,ABSTRACT - The Full file is not a supported Imaging file type. So the abstract cannot be created.,"Examine the ""foreign"" file and determine if the extension was misnamed."
+Invalid Imaging Network Username or Password.,"The BP processor operator does not have write permissions on Tier 1, Tier 2, the Network Log file share, or the IMPORT share.",Check permissions on the share the write share associated with this error.
+Jukebox is not available: filepath Volume label,Tier 2- the jukebox share is not available,Ping the jukebox server. Check the jukebox share permissions.
+Jukebox sourcefile unavailable,JBTOHD - There is no abstract file on the jukebox. The abstract pointer in VistA is not set.,None
+JUKEBOX: queue _pointer ^file_extension Not copied,JUKEBOX - Alternate file extension (i.e. .TXT) was not copied,Check file permissions
+Login Message^Pausing 3 minutes and will then retry,AUTOLOGIN - could not relog into the Broker,Check for network connectivity.
+Login Message^Silent Login attempt failed!,AUTOLOGIN - could not relog into the Broker,Check for network connectivity.
+Make AbstractError / abs is already present,ABSTRACT- file already exists at the Tier 1 location specified in VistA,None
+Make AbstractError / filename,MAKEABS- the Mag_MakeAbs.exe could not create the abstract file,"Follow your local, VISN, or regional procedures for problem resolution/escalation"

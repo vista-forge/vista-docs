@@ -1,0 +1,11 @@
+Shortcut,Option Name
+CLIN,Clinical Information (Enter/Edit)
+LAB,Laboratory Test Results (Enter/Edit)
+CATH,Enter Cardiac Catheterization & Angiographic Data
+OP,Operative Risk Summary Data (Enter/Edit)
+CARD,Cardiac Procedures Operative Data (Enter/Edit)
+IO,Intraoperative Occurrences (Enter/Edit)
+PO,Postoperative Occurrences (Enter/Edit)
+R,Resource Data
+U,Update Assessment Status to ‘COMPLETE’
+CODE,Alert Coder Regarding Coding Issues

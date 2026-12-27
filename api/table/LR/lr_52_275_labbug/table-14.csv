@@ -1,0 +1,11 @@
+STEP,ACTION,EXPECTED RESULT,OUTCOME,COMMENTS
+50,Enter “2” at the prompt,ANTIGEN: C CORRESPONDING ANTIBODY: ANTI C SNOMED CODE: 50730 IS THIS CORRECT? NO//,,
+51,Enter <CR> at the prompt,Select ANTIGEN or ANTIBODY:,,
+52,Enter “c” at the prompt,1 c ANTI c 52040 2 c 50750 CHOOSE 1-2:,,
+53,Enter “2” at the prompt,ANTIGEN: c CORRESPONDING ANTIBODY: ANTI c SNOMED CODE: 50750 IS THIS CORRECT? NO//,,
+54,Enter <CR> at the prompt,Select ANTIGEN or ANTIBODY:,,
+55,Enter “S” at the prompt,"1 S ANTI S 52310 2 S 51000 SHOCK, HEMORRHAGIC EM 70060 SMALL C c 50750 CHOOSE 1-4:",,
+56,Enter “2” at the prompt,ANTIGEN: S CORRESPONDING ANTIBODY: ANTI S SNOMED CODE: 51000 IS THIS CORRECT? NO//,,
+57,Enter “YES” at the prompt,CORRESPONDING ANTIGEN/ANTIBODY: ANTI S//,,
+58,Enter <CR> at the prompt,COMPATIBILITY FACTOR: Note: there may be a value displayed for the COMPATIBILITY FACTOR. Note: enter <CR> until the following is displayed. This option is case sensitive. Enter data using the EXACT case of the ANTIBODY or ANTIGEN. Select ANTIGEN or ANTIBODY:,,
+59,Enter “s” at the prompt,1 s ANTI s 52320 2 s 51010 CHOOSE 1-2:,,

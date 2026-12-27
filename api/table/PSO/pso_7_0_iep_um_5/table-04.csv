@@ -1,0 +1,17 @@
+Status Code,Description,Actionable Status in the Holding Queue
+N,N/New: Status of the eRx when it first arrives in the Holding Queue and has not been acted upon in any way.,Yes
+I,"I/In Process: Status of the eRx when a user has taken an action on the eRx in the Holding Queue, including via the automatic patient or provider validation process.",Yes
+W,"W/Wait: Status of the eRx when a user has completed all 3 validations (Accept Validation/AV), on Patient, Provider and Drug/SIG, and has not yet completed the Accept (AC) action to process the eRx into the Pending Queue.",Yes
+HPT,PATIENT NOT FOUND,Yes
+HPD,PROVIDER NOT FOUND,Yes
+HNF,NON-FORMULARY DRUG THAT NEEDS APPROVAL,Yes
+HSO,INSUFFICIENT STOCK,Yes
+HDI,DRUG-DRUG INTERACTION,Yes
+HAD,ADVERSE DRUG INTERACTION,Yes
+HBA,BAD ADDRESS,Yes
+HPC,PROVIDER CONTACTED,Yes
+HPA,PRIOR APPROVAL NEEDED,Yes
+HOR,OTHER REASON,Yes
+HPP,PATIENT CONTACTED,Yes
+HPR,HOLD DUE TO PATIENT REQUEST,Yes
+HQY,QUANTITY OR REFILL ISSUE,Yes

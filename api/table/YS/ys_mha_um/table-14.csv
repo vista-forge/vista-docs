@@ -1,0 +1,43 @@
+Alt-W,Link with consult
+Alt-A,Available Instruments and Batteries
+Alt-C,Instruments Chosen
+Alt-O,One Question at a Time
+Alt-Q,All Questions at Once
+Alt-P,Patient Entry
+Alt-S,Staff Entry
+ESC,Exit (returns to Main Menu)
+Instrument Results Review,
+Alt-F,File Menu
+S,Select Patient
+A,Save As sub-menu
+,R Report
+,T Table
+,G Graph
+P,Print sub-menu
+,R Report
+,T Table
+,G Graph
+X,Exit
+Alt-E,Edit Menu
+C,Copy sub-system
+,R Reports
+,T Table
+,G Graph
+Alt-V,View Menu
+R,Reports
+G,Graph and Table
+S,Special Results
+V,Show values on graph
+Alt-T,Tools Menu
+A,Append Comments
+D,Delete administration
+M,METRIC Instrument Reviews
+S,Special Results Wizard
+O,Options
+Alt-H,Help Menu
+O,Online Support
+A,About
+Alt-R,Reports
+Alt-G,Graph and Table
+Alt-S,Special Results
+ESC,Exit (returns to Main Menu)

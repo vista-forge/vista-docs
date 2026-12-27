@@ -1,0 +1,15 @@
+col_1,col_2
+**Term**,**Definition**
+AMIS,Automated Management Information System.
+Authorization,An estimated payment that will be applied to the 1358.
+Control Point,"The division of monies to a specified service, activity, or purpose from an appropriation. This is a financial element, existing only in IFCAP, which corresponds to the ACCS number in FMS."
+CPT Codes,Codes listed in the *Physicians Current Procedural Terminology Handbook.*
+Default,A normal or suggested response to a prompt that is provided by the system.
+FMS,"Financial Management System, which has replaced CALM as the primary accounting system for administration appropriations. FMS has a comprehensive database that provides for flexible on-line and/or batch processing, ad-hoc reporting, interactive query capability, and extensive security. FMS is concerned with budget execution, general ledger, funds control, accounts receivable, accounts payable, and cost accounting."
+Fund Control Point,CALM accounting element that is not used by FMS.
+Funds Distribution,A group of fiscal options that allow the budget analyst to distribute funds to control points and track budget distribution reports information.
+GIP,Generic Inventory package.
+Grouper Counter,"The grouper counter is used to associate multiple entries in file 660, Record of Appliance/Repair, to a single patient. A post-init routine initially sets the counter for you at 99999999, then counts backwards. Do not edit this number."
+ICD-9-CM,"*International Classification of Diseases, Ninth Edition, with Clinical Modifications*"
+IFCAP,"Integrated Funds Distribution, Control Point Activity, Accounting, and Procurement."
+HCPCS,HCFA Common Procedure Coding System.

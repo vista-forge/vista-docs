@@ -1,0 +1,22 @@
+col_1,col_2
+**Routine Names**,**Routine Descriptions**
+PSAUTL3,Upload and Process Prime Vendor Invoice Data Utility – CONT'D
+PSAUTL4,Verify Invoices Utility
+PSAVER,Verify Invoices
+PSAVER1,Verify Invoices - CONT'D
+PSAVER2,Verify Invoices - CONT'D
+PSAVER3,Verify Invoices - CONT'D
+PSAVER4,Verify Invoices - CONT'D
+PSAVER5,Verify Invoices - CONT'D
+PSAVER6,Verify Invoices - CONT'D
+PSAVER7,Verify Invoices - CONT'D
+PSAVER8,Multiple Division Selection
+PSAVERA,Change verified invoice data
+PSAVERA1,Edit previously verified invoices
+PSAVERA2,Edit previously verified invoices \#2
+PSAVERA3,Record Transaction & Update DRUG file
+PSAVIN,Report of Inventory items' link to DRUG file
+PSAVIN1,Physical Inventory Balance Review
+PSAVIN2,Compares Prices (DA/GIP)
+PSAVINC,Update Prices
+PSAWARD,Set Up/Edit a Pharmacy Location

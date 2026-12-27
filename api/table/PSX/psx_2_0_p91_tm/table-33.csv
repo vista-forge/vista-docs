@@ -1,0 +1,4 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,TBL,Description
+Drug Name,1,40,ST,R,N,,The free text drug name. (VA PRINT NAME).
+Suspense Date,2,26,TS,R,N,,The date the fill is suspended for processing.
+Rx Number,3,20,ST,R,N,,This is the prescription number as assigned by the originating pharmacy.

@@ -1,0 +1,17 @@
+Segment,Type of ID,Max # of IDs,(P)rint (T)ransmit (B)oth
+PRV:9,Billing Provider Primary ID,1,B
+PRV1:6,Pay-to Provider Primary ID,1,T
+CI1A:2-17,Billing Provider Secondary IDs,8,B
+OPR1,"Attending, Other Operating or Operating Physician Primary ID",1/Physician,B
+OPR1,Referring Provider Primary ID,1/Provider,B
+OPR7,Supervising Provider Primary ID,1/Provider,B
+OPR9,Rendering Provider Primary ID,1,B
+OPRB,Assistant Surgeon Primary ID,1,B
+OPR2,Attending Physician Secondary IDs,5,B
+OPRA,Rendering Provider Secondary ID,4,B
+OPR3,Operating Physician Secondary IDs,5,B
+OPR4,Other Physician Secondary IDs,5,B
+OPR5,Referring Provider Secondary IDs,5,B
+OPR8,Supervising Provider Secondary IDs,5,B
+SUB2,Laboratory or Facility Primary ID,1,B
+SUB2,Laboratory or Facility Secondary IDs,5,T

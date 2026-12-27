@@ -1,0 +1,118 @@
+AAC,Formerly the Austin Automation Center. Renamed to the Austin Information Technology Center (AITC)
+Access Code,A password used by the Kernel system to identify the user. It is used with the verify code.
+Adapter,Another term for resource adapter or connector.
+Administration Server,Each WebLogic server domain must have one server instance that acts as the administration server. This server is used to configure all other server instances in the domain.
+AITC,Austin Information Technology Center
+Alias,An alternative filename.
+Alpha/VMS,Alpha: Hewlett Packard computer system VMS: Virtual Memory System
+Anonymous Software Directories,M directories where VHA application and patch zip files are placed for distribution.
+API,Application Program Interface
+Application Proxy User,A Kernel user account designed for use by an application rather than an end-user.
+Application Server,"Software/hardware for handling complex interactions between users, business logic, and databases in transaction-based, multi-tier applications. Application servers, also known as app servers, provide increased availability and higher performance."
+ASTM,American Society for Testing and Materials
+Authentication,Verifying the identity of the end-user.
+Authorization,Granting or denying user access or permission to perform a function.
+Base Adapter,"Version 8.1 of WebLogic introduced a ""link-ref"" mechanism enabling the resources of a single ""base"" adapter to be shared by one or more ""linked"" adapters. The base adapter is a standalone adapter that is completely set up. Its resources (classes, jars, etc.) can be linked to and reused by other resource adapters (linked adapters). The deployer only needs to modify a subset of the linked adapters’ deployment descriptor settings."
+BEA WebLogic,"BEA WebLogic is a J2EE Platform application server. Oracle has acquired BEA Systems, Inc. From here forward it will be referred to as Oracle."
+Caché,"Caché is an M environment, a product of InterSystems Corp."
+Cache/VMS,Cache: InterSystems Caché object database that runs SQL VMS: Virtual Memory System
+CCI,Common Client Interface
+CCOW,"A standard defining the use of a technique called ""context management,"" providing the clinician with a unified view on information held in separate and disparate healthcare applications that refer to the same patient, encounter or user."
+Classpath,The path searched by the JVM for class definitions. The class path may be set by a command-line argument to the JVM or via an environment variable.
+Client,Can refer to both the client workstation and the client portion of the program running on the workstation.
+Connection Factory,A J2CA class for creating connections on request.
+Connection Pool,"A cached store of connection objects that can be available on demand and reused, increasing performance and scalability. VistALink 1.6 uses connection pooling."
+Connector,"A system-level driver that integrates J2EE application servers with Enterprise Information Systems (EIS). VistALink is a J2EE connector module designed to connect to Java applications with VistA/M systems. The term is used interchangeably with connector module, adapter, adapter module, and resource adapter."
+Connector Proxy User,"For security purposes, each instance of a J2EE connector must be granted access to the M server it connects to. This is done via a Kernel user account set up on the M system. This provides initial authentication for the app server and establishes a trusted connection. The M system manager must set up the connector user account and communicate the access code, verify code and listener IP address and port to the J2EE system manager."
+COTS,"Commercial, Off-The-Shelf"
+CSV,Comma-Separated Values format
+DBF,Database file format underlying many database applications (originally dBase)
+DCL,Digital Command Language. An interactive command and scripting language for VMS.
+Division,"VHA sites are also called institutions. Each institution has a station number associated with it. Occasionally a single institution is made up of multiple sites, known as divisions. To make a connection, VistALink needs a station number from the end-user’s New Person entry in the Kernel Site Parameters file. It looks first for a division station number and if it can’t find one, uses the station number associated with default institution."
+DSM,"Digital Standard MUMPS. An M environment, a product of InterSystems Corp."
+DUZ,A local variable holding a number that identifies the signed-on user. The number is the Internal Entry Number (IEN) of the user’s record in the NEW PERSON file (file #200)
+EAR file,Enterprise archive file. An enterprise application archive file that contains a J2EE application.
+EIS,Enterprise Information System
+EPHI,Electronic Protected Health Information
+FatKAAT,Fat-Client (i.e. Rich client) Kernel Authentication and Authorization
+FDA,FileMan Data Array
+File #18,"System file #18 was the precursor to the KERNEL SYSTEMS PARAMETERS file, and is now obsolete. It uses the same number space that is now assigned to VistALink. Therefore, file #18 must be deleted before VistALink can be installed."
+Global,A multi-dimensional data storage structure -- the mechanism for persistent data storage in a MUMPS database.
+HealtheVet-VistA,The VHA is converting its MUMPS-based VistA healthcare system to a new J2EE-based platform and application suite. The new system is known as HealtheVet-VistA.
+HIPAA,Health Insurance Portability and Accountability Act
+IDE,Integrated development environment. A suite of software tools to support writing software.
+Institution,"VHA sites are also called institutions. Each institution has a station number associated with it. Occasionally a single institution is made up of multiple sites, known as divisions. To make a connection, VistALink needs a station number from the end-user’s New Person entry in the KERNEL SYSTEM PARAMETERS file (#8989.3). It looks first for a division station number and if it can’t find one, uses the station number associated with default institution."
+Institution Mapping,"The VistALink 1.6 release includes a small utility that administrators can use to associate station numbers with JNDI names, and which allows runtime code to retrieve the a VistALink connection factory based on station number."
+ISO,Information Security Officer
+J2CA,"J2EE Connector Architecture. J2CA is a framework for integrating J2EE-compliant application servers with Enterprise Information Systems, such as the VHA’s VistA/M systems. It is the framework for J2EE connector modules that plug into J2EE application servers, such as the VistALink adapter."
+J2EE,"The Java 2 Platform, Enterprise Edition (J2EE) is an environment for developing and deploying enterprise applications. The J2EE platform consists of a set of services, APIs, and protocols that provide the functionality for developing multi-tiered, Web-based applications. A J2EE Connector Architecture specification for building adapters to connect J2EE systems to non-J2EE enterprise information systems."
+JAAS,"Java Authentication and Authorization Service. JAAS is a pluggable Java framework for user authentication and authorization, enabling services to authenticate and enforce access controls upon users."
+JAR file,"Java archive file. It is a file format based on the ZIP file format, used to aggregate many files into one."
+Java Library,A library of Java classes usually distributed in JAR format.
+Javadoc,Javadoc is a tool for generating API documentation in HTML format from doc comments in source code. Documentation produced with this tool is typically called Javadoc.
+JBoss,JBoss is a free software / open source Java EE-based application server.
+JCA CCI,J2EE Connector Architecture Common Client Interface
+JDK,Java Development Kit. A set of programming tools for developing Java applications.
+JMX,"Java Management eXtensions. A java specification for building manageability into java applications, including J2EE-based ones."
+JNDI,Java Naming and Directory Interface. A protocol to a set of APIs for multiple naming and directory services.
+JRE,"The Java Runtime Environment consists of the Java virtual machine, the Java platform core classes, and supporting files. JRE is bundled with the JDK but also available packaged separately."
+JSP,Java Server Pages. A language for building web interfaces for interacting with web applications.
+JVM,Java Virtual Machine. The JVM interprets compiled Java binary code (byte code) for specific computer hardware.
+KAAJEE,Kernel Authentication and Authorization for Java 2 Enterprise Edition
+Kernel,"Kernel functions as an intermediary between the host M operating system and VistA M applications. It consists of a standard user and program interface and a set of utilities for performing basic VA computer system tasks, e.g., Menu Manager, Task Manager, Device Handler, and security."
+KIDS,Kernel Installation and Distribution System. The VistA/M module for exporting new VistA software packages.
+LDAP,Acronym for Lightweight Directory Access Protocol. LDAP is an open protocol that permits applications running on various platforms to access information from directories hosted by any type of server.
+Linked Adapter,"Version 8.1 of WebLogic introduced a ""link-ref"" mechanism enabling the resources of a single ""base"" adapter to be shared by one or more ""linked"" adapters. The base adapter is a standalone adapter that is completely set up. Its resources (classes, jars, etc.) can be linked to and reused by other resource adapters (linked adapters). The deployer only needs to modify a subset of linked adapters’ deployment descriptor settings."
+Linux,An open-source operating system that runs on various types of hardware platforms. HealtheVet-VistA servers use both Linux and Windows operating systems.
+Listener,"A socket routine that runs continuously at a specified port to field incoming requests. It sends requests to a front controller for processing. The controller returns its response to the client through the same port. The listener creates a separate thread for each request, so it can accept and forward requests from multiple clients concurrently."
+log4J Utility,An open-source logging package distributed under the Apache Software license. Reviewing log files produced at runtime can be helpful in debugging and troubleshooting.
+logger,"In log4j, a logger is a named entry in a hierarchy of loggers. The names in the hierarchy typically follow Java package naming conventions. Application code can select a particular logger by name to write output to, and administrators can configure where a particular named logger’s output is sent."
+M (MUMPS),"Massachusetts General Hospital Utility Multi-programming System, abbreviated M. M is a high-level procedural programming computer language, especially helpful for manipulating textual data."
+Managed Server,"A server instance in a WebLogic domain that is not an administration server, i.e., not used to configure all other server instances in the domain."
+MBeans,"In the Java programming language, an MBean (managed bean) is a Java object that represents a manageable resource, such as an application, a service, a component, or a device. MBeans must be concrete Java classes."
+Messaging,"A framework for one application to asynchronously deliver data to another application, typically using a queuing mechanism."
+Multiple,A VA FileMan data type that allows more than one value for a single entry.
+Namespace,"A unique 2-4 character prefix for each VistA package. The DBA assigns this character string for developers to use in naming a package’s routines, options, and other elements. The namespace includes a number space, a pre-defined range of numbers that package files must stay within."
+New Person File,The New Person file contains information for all valid users on an M system.
+NIST,National Institute for Standards and Technology
+OI,Office of Information
+Oracle WebLogic,"Oracle WebLogic is a J2EE Platform application server. Oracle has acquired BEA Systems, Inc."
+OS,Operating System
+Patch,"An update to a VistA software package that contains an enhancement or bug fix. Patches can include code updates, documentation updates, and information updates. Patches are applied to the programs on M systems by IRM services."
+PHI,Protected Health Information
+Plug-in,A component that can interact with or be added to an application without recompiling the application.
+ra.xml,ra.xml is the standard J2EE deployment descriptor for J2CA connectors. It describes connector-related attributes and its deployment properties using a standard DTD (Document Type Definition) from Sun.
+Re-authentication,"When using a J2CA connector, the process of switching the security context of the connector from the original application connector ""user"" to the actual end-user. This is done by the calling application supplying a proper set of user credentials."
+Resource Adapter,J2EE resource adapter modules are system-level drivers that integrate J2EE application servers with Enterprise Information Systems (EIS). This term is used interchangeably with resource adapter and connector.
+RM,Requirements Management
+Routine,"A program or sequence of computer instructions that may have some general or frequent use. M routines are groups of program lines that are saved, loaded, and called as a single unit with a specific name."
+RPC,"Remote Procedure Call. A defined call to M code that runs on an M server. A client application, through the RPC Broker, can make a call to the M server and execute an RPC on the M server. Through this mechanism a client application can send data to an M server, execute code on an M server, or retrieve data from an M server"
+RPC Broker,The RPC Broker is a client/server system within VistA. It establishes a common and consistent framework for client-server applications to communicate and exchange data with VistA/M servers.
+RPC Security,"All RPCs are secured with an RPC context (a ""B""-type option). An end-user executing an RPC must have the ""B""-type option associated with the RPC in the user’s menu tree. Otherwise an exception is thrown."
+SAD,Software Architecture Document
+SE&I,Software Engineering & Integration
+Servlet,A Java program that resides on a server and executes requests from client web pages.
+Socket,An operating system object that connects application requests to network protocols.
+SPI,J2CA service provider interface Service-Level Contract
+SRS,Software Requirements Specification
+SSH,"1Secure Shell or SSH is a network protocol that allows data to be exchanged using a secure channel between two networked devices. Used primarily on Linux and Unix based systems to access shell accounts, SSH was designed as a replacement for Telnet and other insecure remote shells, which send information, notably passwords, in plaintext, leaving them open for interception. The encryption used by SSH provides confidentiality and integrity of data over an insecure network, such as the Internet."
+TCP/IP,Transmission Control Protocol (TCP) and the Internet Protocol (IP)
+Term,Definition
+TXT,Text file format
+UML,Unified Modeling Language is a standardized specification language for object modeling.
+VA,Department of Veterans Affairs
+VACO,Veterans Affairs Central Office
+Verify Code,A password used in tandem with the access code to provide secure user access. The Kernel’s Sign-on/Security system uses the verify code to validate the user's identity.
+VistA,Veterans Health Information Systems and Technology Architecture. The VHA’s portfolio of M-based application software used by all VA medical centers and associated facilities.
+VistALink Libraries,Classes written specifically for VistALink.
+VL,"VistaLink is a runtime and development tool providing connection and data conversion between Java and M applications in client-server and n-tier architectures, to which this document describes the architecture and design."
+VMS,"Virtual Memory System. An operating system, originally designed by DEC (now owned by Hewlett-Packard), that operates on the VAX and Alpha architectures."
+VPID,VA Person Identifier. A new enterprise-level identifier uniquely identifying VA ‘persons’ across the entire VA domain.
+WAR file,Web archive file. Contains the class files for servlets and JSPs.
+WebLogic,WebLogic is a J2EE Platform application server.
+WebLogic Server,A J2EE application server manufactured by Oracle Systems.
+WebSphere,WebSphere Application Server (WAS) is a J2EE application server manufactured by IBM Corp.
+XLS,Microsoft Office XL worksheet and workbook file format
+XML,Extensible Markup Language
+XmlBeans,XMLBeans is a Java-to-XML binding framework which is part of the Apache Software Foundation XML project.
+XOB Namespace,"The VistALink namespace. All VistALink programs and their elements begin with the characters ""XOB."""

@@ -1,0 +1,23 @@
+\#,Field Name,Value,Value Status,Description
+1,Segment ID,DOC,HC,Segment identifier
+2,Segment ID,SV1,HC,Segment identifier
+3,Trans code,SV,HC,SV indicates a Standard Voucher document
+4,Trans Number,11A,VAR,Station(3) + Fiscal Year(1) + K + Sequential(5) + 0
+5,Header XDivision,10,HC,Security 1 code
+6,Segment ID,SV2,HC,Segment identifier
+7,Record Year,2N,VAR,Calendar year of summary
+8,Record Month,2N,VAR,Calendar month of summary
+9,Record Day,2N,VAR,Calendar day of summary
+10,Fisc Month,null,HC,
+11,Fisc Year,null,HC,
+12,Document Action,E,HC,E is for original entry document
+13,HDR EXP REV GL IND,null,HC,
+14,Header Budget FY,null,HC,
+15,Header End Budget FY,null,HC,
+16,Header Fund,null,HC,
+17,Reversal Fisc Year,2N,VAR,Fiscal year of next month
+18,Reversal Fisc Month,2N,VAR,Fiscal month of next month
+19,Document Description,null,HC,
+20,Budget Override IND,null,HC,
+21,Document Total,15N,VAR,Accrual total
+22,Header Description,null,HC,

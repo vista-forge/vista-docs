@@ -1,0 +1,20 @@
+#,Standards Section Number,Nature of Exemption,Date Created,Description
+1,6D,FM compatibility,,"The ^XUTL global is exempted from VA FileMan compatibility. It is a non-translated, completely re-creatable global used in MenuMan."
+2,2D2,* and # READs,08/10/1989,The ZISL* and ^%Z editor can use * and #-readers.
+3,6D,FM compatibility,08/10/1989,The following globals are exempt from VA FileMan compatibility: ^%Z ^%ZTSK ^%ZTSCH ^%ZOSF ^%ZIS(“C”) and ^%ZIS(“H”)
+4,1,ANSI,05/14/1990,TaskMan routines can use extended global references.
+5,2B,Exclusive & Argumentless KILL,05/14/1990,The Submanager of TaskMan can use exclusive KILL commands in the portion of the Submanager that is responsible for recycling the partition.
+6,2A,H XUS,05/14/1990,The routine %ZTM can use the HALT command.
+7,2A,"OPEN, CLOSE device",05/14/1990,TaskMan routines can use direct OPEN and CLOSE commands.
+8,1,ANSI,06/18/1990,"Kernel can use operating-specific code, which uses many implementation-specific language features."
+9,3A,Namespacing,06/18/1990,"Kernel can export Z namespaced routines and XUCI*, DIDT*, and DIRCR to be renamed as % routines when installed."
+10,2B,Exclusive & Argumentless KILL,06/18/1990,The Kernel login (XUS) and the Error Trap restore variable routines (XTER*) can use exclusive KILL statements.
+11,4A,DUZ-array SET & KILL,06/18/1990,The following Kernel routines can SET or KILL the DUZ variable: ZTM* ZTEDIT3 XQSMD31 XQSRV XQ1 XQ12
+12,2A,"OPEN, CLOSE device",06/18/1990,The Device Handler and Kernel Operating-specific code can issue direct OPEN and CLOSE commands.
+13,2A,H XUS,06/18/1990,Kernel (Signon/Security) can issue a HALT command in the routines ZU* without using the ^XUSCLEAN entry point.
+14,9B,%ZOSF nodes,06/18/1990,Kernel Operating-specific code can make direct calls to operating system routines rather than using the ^%ZOSF global.
+15,2D2,* & # READs,11/29/1990,Kernel can use a #255 READ in the ZOSV* routines.
+16,2B,Exclusive & Argumentless KILL,02/07/1991,Kernel can use an exclusive KILL in the utility to clean up variables when exiting from an option.
+17,8A,"Queueing, $I",07/12/1993,Kernel is granted an exemption for the XUPR-RTN-TAPE-CMP option to be non-queueable.
+18,NA,NA,12/07/1994,Permanent exemption for Kernel 8.0 to use the following M language Features: Merge Command $Order with two arguments $Get with two arguments $Name Set $Extract Pattern match with alternation Sorts After operator Missing parameters in calling list Set $X and $Y 10k routine size $Qlength $Qsubscript $Principal All Structured System Variable Names (SSVNs) M standard Error Processing Global subscript length not to exceed 240 character (KIDS only) or 200 characters for the remainder of Kernel. Length is determined by algorithm in 1994 draft SAC.
+19,NA,NA,12/07/1994,Permanent exemption for Kernel Installation and Distribution System (KIDS) to Set DUZ and DUZ(0).

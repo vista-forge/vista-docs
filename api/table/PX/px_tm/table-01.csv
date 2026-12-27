@@ -1,0 +1,37 @@
+File Number,File Name,Global,Data,Journaling
+811.1,PCE Code Mapping,"^PXD(811.1,",YES,
+815,PCE Parameters,"^PX(815,",NO,
+818,COMPACT Act Episode of Care,"^PXCOMP(818,",YES,
+839.01,PXCA Device Interface Module Errors,"^PX(839.01,",NO,ON
+839.7,Data Source,"^PX(839.7,",YES,
+920,Vaccine Information Statement,^AUTTIVIS(,YES,
+920.05,Imm Default Responses,"^PXV(920.05,",NO,
+920.1,Immunization Info Source,"^PXV(920.1,",YES,
+920.2,Imm Administration Route,"^PXV(920.2,",YES,
+920.3,Imm Administration Site (Body),"^PXV(920.3,",YES,
+920.4,Imm Contraindications,"^PXV(920.4,",YES,
+920.5,Imm Refusals,"^PXV(920.5,",YES,
+920.6,Imm Routes To Sites,"^PXV(920.6,",YES,
+920.71,Imm External Agency,"^PXV(920.71,",NO,
+9000001,Patient/IHS,^AUPNPAT(,NO,ON
+9000010.06,V Provider,^AUPNVPRV(,NO,ON
+9000010.07,V POV,^AUPNVPOV(,NO,ON
+9000010.11,V Immunization,^AUPNVIMM(,NO,ON
+9000010.12,V Skin Test,^AUPNVSK(,NO,ON
+9000010.13,V Exam,^AUPNVXAM(,NO,ON
+9000010.15,V Treatment,^AUPNVTRT(,NO,ON
+9000010.16,V Patient Ed,^AUPNVPED(,NO,ON
+9000010.18,V CPT,^AUPNVCPT(,NO,ON
+9000010.23,V Health Factors,^AUPNVHF(,NO,ON
+9000010.707,V Imm Contra/Refusal Events,^AUPNVICR(,NO,
+9000080.11,V Immunization Deleted,^AUPDVIMM(,NO,
+9999999.04,Imm Manufacturer,^AUTTIMAN(,YES,
+9999999.06,Location,^AUTTLOC(,NO,
+9999999.09,Education Topics,^AUTTEDT(,YES,ON
+9999999.14,Immunization,^AUTTIMM(,YES,
+9999999.15,Exam,^AUTTEXAM(,YES,
+9999999.17,Treatment,^AUTTTRT(,YES,
+9999999.27,Provider Narrative,^AUTNPOV(,NO,ON
+9999999.28,Skin Test,^AUTTSK(,YES,
+9999999.41,Immunization Lot,^AUTTIML(,NO,
+9999999.64,Health Factors,^AUTTHF(,YES,ON

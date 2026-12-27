@@ -1,0 +1,12 @@
+Metric,Metric_1
+Application Acknowledgment Time,Commit Acknowledgement Time
+Event Count,Event Protocol
+Event Type,Header Type
+HLO Type,Logical Link
+Message Length,Message Type
+Priority,Queue
+Receiving Application,Receiving Site FQDN
+Receiving Site Number,Sending Site Application
+Sending Site FQDN,Sending site Number
+Subscriber Protocol,Synchronization Type
+Transmission Time,Transmission Type

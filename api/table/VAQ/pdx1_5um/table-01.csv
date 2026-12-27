@@ -1,0 +1,55 @@
+Step,At this Prompt...,If User Answers with...,Then Step
+1,Select Patient Name:,Patient from your PATIENT (#2) file.,3
+,,Patient not in your PATIENT (#2) file.,2
+,,<Enter> or Caret <^>,16
+,"If you select to request a PDX, you will be prompted for the patient’s name, social security number, and date of birth before proceeding.",,
+2,{Step 1 entry} not found in local patient file... Request PDX? YES//,<Enter> to accept default.,3
+,,NO,1
+,The PDX Status screen is displayed listing any PDX transactions on file for the patient.,,
+3,Select Action: Quit//,CR to create PDX request,4
+,,DP to display PDX (if one exists with results),13
+,,<Enter> to accept default,1
+,The PDX Request screen is displayed.,,
+4,Select Action: Quit//,AE to add/edit PDX request,5
+,,"TR to transmit PDX, if applicable",10
+,,"CO to copy PDX, if applicable",15
+,,CP to change to another patient,1
+,,<Enter> to accept default,1
+5,Enter Domain:,E-mail address of the facility or group from which you wish to request the PDX,6
+,,<Enter> (1st appearance of prompt),4
+,,<Enter> (subsequent appearance),9
+,,<??> For list of domain/group addresses,5
+,,<?> For list of choices you may enter at this prompt,5
+,The PDX*MIN data segment will automatically be included in any request.,,
+6,Enter Segment:,Data segment or segment group you wish to request from selected domain,7
+,,<Enter>,5
+,,<??> For list of data segments/groups,6
+,,<?> For list of choices you may enter at this prompt,6
+,Steps 7 and 8 may/may not appear depending on the data segment selected.,,
+7,Time Limit:,Time limit to use for selected data segment,8
+,,<Enter> to not specify a limit,8
+8,Occurrence Limit:,Occurrence limit to use for selected date segment,6
+,,<Enter> to not specify a limit,6
+,"The PDX Request screen is redisplayed showing your domain and segment choices. Time and occurrence limits will be displayed with the segments, if applicable.",,
+9,Select Action: Quit//,AE to add/edit PDX request,5
+,,TR to transmit PDX,10
+,,CO to copy PDX,15
+,,CP to change to another patient,1
+,,<Enter> to accept default,1
+,Your signature code must be previously established through the Toolbox utility.,,
+10,Enter your Signature Code:,Signature code,11
+,This prompt will be repeated until no further entries are made and you press the Enter key. These users will be notified when the PDX data is received from the remote site(s). You need to enter yourself at this prompt in order to receive the mail bulletin.,,
+11,User to notify:,Users at your site you wish notified of this PDX request,12
+,"After your entry at this step, you will be asked if you wish to exit the “Notify” functionality. If you answer NO, you will return to step 11.",,
+12,Include Data with Notification(s):? NO//,YES if you wish users specified at previous step to receive the actual data received,1
+,,<Enter> if you wish users specified at previous step to receive only notification of the PDX request and not the actual data,1
+,"The PDX Segments screen is displayed listing all segments for the selected PDX. If there is more than one entry to choose from and you enter DS, you will be asked to select the desired entry(s).",,
+13,Select Action: Quit//,DS to display a selected segment,14
+,,DA to display all listed segments,14
+,,<Enter> to accept default,1
+,"You will be prompted for a device. If you choose to print to the screen, the PDX Data Display screen is displayed showing the patient data for the selected segment (s). If the transaction did not contain information for a segment, that message will be displayed. You will proceed to step 13 or 3 depending on the number of segments selected for display.",,
+14,Select Action: Quit//,<Enter> to accept default,13 or 3
+,You may now add another domain(s) for this PDX request without going through all the steps of the request again. This prompt will be repeated until no further entries are made and you press the Enter key.,,
+15,Copy to Domain:,Domain or domain group name,9
+,,<Enter>,9
+16,Return to the menu.,,

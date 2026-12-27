@@ -1,0 +1,23 @@
+Elements,Attributes
+category,
+consultUid,
+dateTime,
+encounterUid,
+facilityCode,
+facilityName,
+hasImages,
+interpretation,
+kind,
+localId,
+locationName,
+locationUid,
+name,
+orderUid,
+providers,providerName
+,providerUid
+requested,
+results **\***,localTitle
+,nationalTitle
+,uid
+statusName,
+uid,

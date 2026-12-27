@@ -1,0 +1,24 @@
+SUBSCRIPT,DESCRIPTION,REQ/OPT,DATA FORMAT
+"”ENCOUNTER”,1,”ENC D/T”)","This is the encounter date/ time for primary encounters or the date for occasions of service. If the encounter is related to an appointment, this is the appointment date/time. If this is an occasion of service created by an ancillary package, this is the date/time of the instance of care. Imprecise dates are allowed for historical encounters. Encounter date/time may be added, but not edited. *Deletions of encounters can occur only when nothing is pointing to the encounter",R,FileManager Internal Format for date/time
+"“ENCOUNTER”,1,”PATIENT”)",This is the patient DFN. This cannot be edited or deleted,R,Pointer to IHS Patient file (9000001)
+"“ENCOUNTER”,1,”HOS LOC”)","This is the hospital location where the encounter took place for primary encounters, or this is the ordering location for ancillary encounters. Not required if the Service Category is “E”",R,Pointer to Hospital Location file (44)
+"“ENCOUNTER”,1,”SC”)",This encounter is related to a service connected condition,O,[ 1 | 0 | null ]
+"“ENCOUNTER”,1,”CV”)",This encounter is related to Combat Veteran,O,[ 1 | 0 | null ]
+"“ENCOUNTER”,1,”AO”)",This encounter is related to Agent Orange exposure,O,[ 1 | 0 | null ]
+"“ENCOUNTER”,1,”IR”)",This encounter is related to Ionizing Radiation exposure,O,[ 1 | 0 | null ]
+"“ENCOUNTER”,1,”EC”)",This encounter is related to SW Asia Conditions,O,[ 1 | 0 | null ]
+"“ENCOUNTER”,1,”SHAD”)",This encounter is related to Project 112/SHAD,O,[ 1 | 0 | null ]
+"“ENCOUNTER”,1,”MST”)",This encounter is related to Military Sexual Trauma,O,[ 1 | 0 | null ]
+"“ENCOUNTER”,1,”HNC”)",This encounter is related to Head and/or Neck Cancer via Nose and/or Throat Radium treatment,O,[ 1 | 0 | null ]
+"“ENCOUNTER”,1,”CHECKOUT D/T”)",This is the date/time when the encounter was checked out,O,FileManager Internal Format for date/time
+"“ENCOUNTER”,1,”ELIGIBILITY”)",This is the eligibility of the patient for this encounter,O,Pointer to Eligibility Code file (8)
+"“ENCOUNTER”,1,”SERVICE CATEGORY”)",This denotes the type of encounter,R,A::=Ambulatory Should be used for clinic encounters. “A” s are changed to “I”s by Visit Tracking if patient is an inpatient at the time of the encounter. H::=Hospitalization Should be used for an admission. I::=In Hospital C::=Chart Review T::=Telecommunications N::=Not Found S::=Day Surgery O::=Observation E::=Event (Historical) Documents encounters that occur outside of this facility. Not used for workload credit or 3rd party billing. R::=Nursing Home D::=Daily Hospitalization Data X::=Ancillary Package Daily Data “X” s are changed to “D”s by Visit Tracking if patient is an inpatient at the time of the encounter
+"“ENCOUNTER”,1,”DSS ID”)","*This is required for ancillary occasions of service such as laboratory and radiology or telephone encounters. If Hospital Location is specified, this will be set automatically, so in most cases it is not needed",*O,Pointer to Clinic Stop file (40.7)
+"“ENCOUNTER”,1,”APPT”)",This is the appointment type of the encounter. It is not stored in the Visit file but is included on the “ELAP” node of the data published by PXK VISIT DATA EVENT,O,Pointer to Appointment Type file (409.1)
+"“ENCOUNTER”,1,”OUTSIDE LOCATION”)","Free text location of service if outside the VA. If set, then the type of visit is set to “Other”",O,Free Text (1-50 characters)
+"“ENCOUNTER”,1,”INSTITUTION”)","Facility of service. If set, then the type of visit is set to “VA”",O,Pointer to the Location file (#9999999.06) This field points to the Institution file (#4) and has the same internal number as that file. The Location has the same name as the Institution file (#4). The location is also referred to as the Facility
+"“ENCOUNTER”,1,”ENCOUNTER TYPE”)","This identifies the type of encounter, e.g., primary encounter, ancillary encounter, etc. A “Primary” designation indicates that the encounter is associated with an appointment or is a standalone. Examples of ancillary encounters include Laboratory and Radiology instances of care",O,Set of Codes. P::=Primary O::=Occasion of Service S::=Stop Code A::=Ancillary Ancillary packages such a Laboratory and Radiology should pass an “A” C::=Credit Stop
+"“ENCOUNTER”,1,”PARENT”)","This is the parent encounter for which the ENCOUNTER is a supporting encounter. For example, this would be the primary encounter for which this occasion of service supports and should be associated",O,Pointer to Visit file (#9000010)
+"“ENCOUNTER”,1,”PXACCNT”)",This is the PFSS Account reference,O,Pointer to PFSS Account file (#375)
+"“ENCOUNTER”,1,”COMMENT”)",Comment,O,Free Text (1-245 characters)
+"“ENCOUNTER”,1,”DELETE”)",This is a flag that denotes deletion of the encounter entry. Encounter will not be deleted if other data is pointing to it,O,[ 1 | null ]

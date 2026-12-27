@@ -1,0 +1,12 @@
+col_1,A
+Term,Definition / Discussion
+Agent Cashier,The person in Fiscal Service (often physically located elsewhere) who makes or receives payments on debtor accounts and issues oﬃcial receipts.
+ALD Code,Appropriation Limitation Department. A set of Fiscal codes which identiﬁes the appropriation used for funding.
+Allowance table,"Reference table in FMS that provides ﬁnancial information at the level immediately above the AACS, or sub-allowance level."
+Amendment,A document which changes the information contained in a speciﬁed Purchase Order. Amendments are processed by the Purchasing & Contracting section of A&MM and obligated by Fiscal Service.
+AMIS,Automated Management Information System.
+Application Coordinator,"The individual responsible for the implementation, training and trouble-shooting of a software package within a service. IFCAP requires there be an Application Coordinator designated for Fiscal Service, A&MM Service."
+Approve Requests,"The use of an electronic signature by a Control Point Oﬃcial to approve a 2237, 1358 or other request form and transmit said request to A&MM/Fiscal."
+Approving Oﬃcial,A user that approves reconciliations to ensure that they are correct and complete.
+Authorization,Each authorization represents a deduction from the balance of a 1358 to cover an expense. Authorizations are useful when you have expenses from more than one vendor for a single 1358.
+Authorization Balance,The amount of money remaining that can be authorized against the 1358. The service balance minus total authorizations.

@@ -1,0 +1,107 @@
+Elements,Attributes,col_3,Content
+address,streetLine1,,string
+,streetLine2,,string
+,streetLine3,,string
+,city,,string
+,stateProvince,,STATE (#5) Name
+,postalCode,,string
+admitted **<sup>†</sup>**,id,,PATIENT MOVEMENT (#405) ien
+,date,,PATIENT MOVEMENT (#405) Date/Time
+alias **\***,fullName,,string
+,familyName,,string
+,givenNames,,string
+attending **<sup>†</sup>**,code,,NEW PERSON (#200) ien
+,name,,NEW PERSON (#200) Name
+bid,value,,String
+died,value,,VA FileMan date
+disability **\***,printName,,DISABILITY CONDITION (#31) Name
+,scPercent,,number
+,sc,,boolean (**1** or **0**)
+dob,value,,VA FileMan date
+eligibility **\***,name,,ELIGIBILITY (#8) Name
+,primary,,boolean (**1** or **0**)
+eligibilityStatus,value,,**PENDING \[RE\]VERIFICATION** or **VERIFIED**
+ethnicity **\***,value,,ETHNICITY (#10.2) HL7 Value
+exposure **\***,value,,"**AO**, **IR**, **PG**, **HNC**, **MST**, or **CV**"
+facility **\***,id,,INSTITUTION (#4) Station Number
+,name,,INSTITUTION (#4) Name
+,latestDate,,VA FileMan **date.time**
+,domain,,DOMAIN (#4.2) Name
+,homeSite,,boolean (**1** or **0**)
+familyName,value,,string
+flag **\***,name,,PRF NATIONAL FLAG (#26.15) or PRF LOCAL FLAG (#26.11) Name
+,text,,string
+fullName,value,,string
+gender,value,,"**M**, **F**, or **UN**"
+givenNames,value,,string
+Icn,value,,ICN number
+Id,value,,PATIENT (#2) ien
+inpatient,value,,boolean (**1** or **0**)
+language,code,,ISO 639 2-character language code
+,name,,string
+location **<sup>†</sup>**,code,,HOSPITAL LOCATION (#44) ien
+,name,,HOSPITAL LOCATION (#44) Name
+locSvc **<sup>†</sup>**,code,,"**M**, **S**, **P**, **NH**, **NE**, **I**, **R**, **SCI**, **D**, **B**, or **NC**"
+,name,,"**MEDICINE**, **SURGERY**, **PSYCHIATRY**, **NHCU**, **NEUROLOGY**, **INTERMEDIATE MED**, **REHAB MEDICINE**, **SPINAL CORD INJURY**, **DOMICILIARY**, **BLIND REHAB**, or **NON-COUNT**"
+lrdfn,value,,number
+maritalStatus,value,,"**D**, **M**, **W**, **S**, **N**, or **U**"
+meansTest,value,,MEANS TEST STATUS (#408.32) Name
+pcAssigned,value,,VA FileMan date
+pcProvider,code,,NEW PERSON (#200) ien
+,name,,NEW PERSON (#200) Name
+,officePhone,,NEW PERSON (#200) Office Phone
+,analogPager,,NEW PERSON (#200) Voice Pager
+,fax,,NEW PERSON (#200) Fax Number
+,email,,NEW PERSON (#200) Email Address
+,taxonomyCode,,PERSON CLASS (#8932.1) X12 Code
+,providerType,,PERSON CLASS (#8932.1) Provider Type
+,classification,,PERSON CLASS (#8932.1) Classification
+,specialization,,PERSON CLASS (#8932.1) Area of Specialization
+,service,,NEW PERSON (#200) Service/Section
+,address,streetLine1,string
+,,streetLine2,string
+,,streetLine3,string
+,,city,string
+,,stateProvince,STATE (#5) Name
+,,postalCode,string
+pcTeam,code,,TEAM (#404.51) ien
+,name,,TEAM (#404.51) Name
+pcTeamMember,code,,NEW PERSON (#200) ien
+,name,,NEW PERSON (#200) Name
+,officePhone,,NEW PERSON (#200) Office Phone
+,analogPager,,NEW PERSON (#200) Voice Pager
+,fax,,NEW PERSON (#200) Fax Number
+,email,,NEW PERSON (#200) Email Address
+,taxonomyCode,,PERSON CLASS (#8932.1) X12 Code
+,providerType,,PERSON CLASS (#8932.1) Provider Type
+,classification,,PERSON CLASS (#8932.1) Classification
+,specialization,,PERSON CLASS (#8932.1) Area of Specialization
+,service,,NEW PERSON (#200) Service/Section
+race **\***,value,,RACE (#10) HL7 Value
+religion,value,,RELIGIOUS PREFERENCE (#13) Name
+roomBed **<sup>†</sup>**,value,,string
+sc,value,,boolean (**1** or **0**)
+scPercent,value,,number
+sensitive,value,,boolean (**1** or **0**)
+servicePeriod,value,,PERIOD OF SERVICE (#21) Name
+site **<sup>†</sup>**,code,,INSTITUTION (#4) Station Number
+,name,,INSTITUTION (#4) Name
+specialty **<sup>†</sup>**,code,,FACILITY TREATING SPECIALTY (#45.7) ien
+,name,,FACILITY TREATING SPECIALTY (#45.7) Name
+ssn,value,,string
+support **\***,contactType,,**NOK** or **ECON**
+,name,,string
+,relationship,,string
+,address,streetLine1,string
+,,streetLine2,string
+,,streetLine3,string
+,,city,string
+,,stateProvince,STATE (#5) Name
+,,postalCode,string
+,telecom,usageType,"**H**, **MC**, or **WP**"
+,,value,string
+telecom,usageType,,"**H**, **MC**, or **WP**"
+,value,,string
+veteran,value,,boolean (**1** or **0**)
+ward **<sup>†</sup>**,code,,WARD LOCATION (#42) ien
+,name,,WARD LOCATION (#42) Name

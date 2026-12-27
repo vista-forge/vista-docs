@@ -1,0 +1,30 @@
+NAME,Menu Text,Type
+,Entry Action / Exit Action / Lock / Routine,
+DESCR:,Description,
+PRCH PA STATS DAILY,Purchasing Agent Statistics by Date,P
+ENTRY:,S DIPCRIT=1,EXIT:
+DESCR:,Prints detailed total line counts and total dollar values for purchasing agents for a given period. A single PA or a range of PAs can be specified.,
+PRCH PC AUDIT,Austin Audit Information,P
+DESCR:,"Used to link Oracle ID numbers to purchase card numbers, to be used with random sample audits performed by Austin.",
+PRCH PC DIRECT DELIVERY1,Purchasing Agent Statistics by Date,R
+ROUTINE:,EN5^PRCHE,
+ENTRY:,S PRCHPC=3,EXIT:
+DESCR:,Allows a direct delivery order to be created using a purchase card.,
+PRCH PC DIRECT DELIVERY2,Edit Direct Delivery Order for Purchase Card,R
+ROUTINE:,EN6^PRCHE,
+ENTRY:,S PRCHPC=3,EXIT:
+DESCR:,Used to edit a direct delivery order created using the purchase card method of processing.,
+PRCH PC DISPLAY/PRINT,Purchase Card Display/Print Menu,M
+DESCR:,Contains options for displaying purchase card and item history data.,
+PRCH PRINT UNREG. CC CHARGES,Print Unregistered Credit Card Charges,R
+ROUTINE:,EN2^PRCH2A,
+DESCR:,Prints all unregistered credit card charges.,
+PRCH PROCESS PC,Process Purchase Card Menu,M
+ENTRY:,"I '$D(^PRC(440.5,""C"",DUZ)) S XQUIT=1 W !!,""You are not authorized to use this menu."" Q",EXIT:
+DESCR:,"Contains options for entry/edit of simplified and detailed purchase card orders, receiving purchase card orders, amending purchase card orders, and converting or canceling purchase card orders.",
+PRCH PURCHASE CARD MENU,Purchase Card Menu,M
+ENTRY:,D EN^PRCH0A,EXIT:
+DESCR:,Used to log purchase card orders on the IFCAP system.,
+PRCH PURCHASE CARD EXCEPTIONS,Purchase Card exceptions/replacement,R
+ROUTINE:,PRCH4RPT,
+DESCR:,This option will report three types of old and new purchase card exception reports: 1 ALL Citibank cards with No US Bank replacement # 2 Active Citibank cards with No US Bank replacement # 3 Inactive Citibank cards with US Bank replacement #,

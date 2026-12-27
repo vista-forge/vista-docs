@@ -1,0 +1,11 @@
+Chapter,Title,Provides…
+1,PATS Overview,An introduction to the PATS.
+2,Creating a Report of Contact (ROC),Instructions for creating a new Report of Contact (ROC) and description of the automatic ROC creation through the IRIS-PAD interface.
+3,Editing a Saved ROC,"Instructions for finding an ROC, adding or changing information in an existing ROC, and closing an open ROC."
+4,Standard Reports,"Instructions for creating, viewing, printing, and saving standard reports."
+5,Ad Hoc Reports,"Instructions for creating a report query, limiting data by creating filters, and designing the report."
+6,Maintenance – Patient Advocates and VPACs (VISN Patient Advocate Coordinators),"Instructions for managing user access to the system and adding or changing Congressional contacts, hospital locations, comps, and facility services or sections."
+7,Maintenance – National Program Office (NPO),"Instructions for NPO users to change information used throughout the system: issue categories, issue codes, methods of contact, treatment statuses, contacting entities, and ROC expiration days."
+Appendix A,Informational and Action Request Notifications,Sample email for Advocates to send to recipients of notifications explaining how to view and respond to the notification.
+Appendix B,Ad Hoc Tutorial,"Tutorial from Ad Hoc UAT for creating a report query, creating filters, and designing the report."
+Appendix C,Ad Hoc Totals,Information on how to count Issues when creating Ad Hoc reports.

@@ -1,0 +1,13 @@
+SEQ,LEN,DT,OPT,VA R/O/C,RP/#,TBL#,ITEM \#,ELEMENT NAME
+1,493,ELD,B,R,Y,,00024,Error Code and Location
+2,18,ERL,O,X,Y,,01812,Error Location
+3,705,CWE,R,X,,0357,01813,HL7 Error Code
+4,2,ID,R,R,,0516,01814,Severity
+5,705,CWE,O,RE,,0533,01815,Application Error Code
+6,80,ST,O,X,Y/10,,01816,Application Error Parameter
+7,2048,TX,O,X,,,01817,Diagnostic Information
+8,250,TX,O,RE,,,01818,User Message
+9,20,IS,O,R,Y,0517,01819,Inform Person Indicator
+10,705,CWE,O,X,,0518,01820,Override Type
+11,705,CWE,O,X,Y,0519,01821,Override Reason Code
+12,652,XTN,O,X,Y,,01822,Help Desk Contact Point

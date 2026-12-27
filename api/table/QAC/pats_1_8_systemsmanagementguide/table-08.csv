@@ -1,0 +1,19 @@
+Description,Logger Name,Log Levels
+Package,Class,
+User Interface utility logging class,REDACTED.pats.common,Log
+Data access loggers,REDACTED.pats.dao,CompDAO
+CongressionalContactDAO,,
+ContactingEntityDAO,,
+EmployeeDAO,,
+FacilityServiceOrSectionDAO,,
+HospitalLocationDAO,,
+IssueCategoryDAO,,
+IssueCodeDAO,,
+MethodOfContactDAO,,
+NotificationDAO,,
+PatientDAO,,
+ResolutionTextBoilerplateDAO,,
+RocDAO,,
+TreatmentStatusDAO,,
+UserDAO,,
+Data access exception handler,REDACTED.pats.dao.exception,DaoExceptionRule

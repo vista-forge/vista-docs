@@ -1,0 +1,12 @@
+Column A,col_2,Column B
+Field # Field Name,Data Entry,Field # Field Name
+,,
+.04 COMPONENT,(any entry),
+AND,,
+"BLOOD PRODUCT file (#66), Pooled Product field (#.27)",=YES,
+AND,,
+"BLOOD INVENTORY file (#65,), Source field (#.02)",=SELF,9 MODIFIED TO/FROM (Subfile 65.091) .001 NUMBER MODIFIED TO/FROM UNIT ID FROM/TO
+,,
+4.1 DISPOSITION,(any entry),DISPOSITION DATE DISPOSITION ENTERING PERSON
+,,
+4.1 DISPOSITION,MO,9 MODIFIED TO/FROM (Subfile 65.091) .001 NUMBER MODIFIED TO/FROM UNIT ID FROM/TO

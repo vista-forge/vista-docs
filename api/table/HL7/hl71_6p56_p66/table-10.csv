@@ -1,0 +1,12 @@
+col_1,col_2
+**Field**,**Description**
+Receiving Application,(required) Select the entry representing the receiving application from the HL7 Application Parameter File. **Note:** You can directly add new applications.
+**Response Message Type**,"(optional) Enter the message type of the expected response, if as part of the transaction an acknowledgment and/or query response needs to be returned."
+**Event Type**,(required) Select the HL7 Event Type code for the application response message.
+**Sending Facility Required?**,(optional) Enter YES if the sending facility field is required in the message header segment.
+**Receiving Facility Required?**,(optional) Enter YES if the receiving facility field is required in the message header segment.
+**Security Required?**,(optional) Enter YES if the security field is required in the message header segment.
+**Date/Time of Message Required?**,(optional) No longer used. **V***IST***A** HL7 now automatically stuffs date and time (with time zone offset) into all outgoing message headers. It no longer checks whether incoming message headers contain date/time.
+**Logical Link**,"(optional) Select the link that describes the network path to the subscriber system. Use this type of addressing for point-to-point interfaces, such as to a local COTS application or another **V***IST***A** facility."
+**Processing Routine**,"(optional) Enter the M code to process the inbound message in this transaction. If an acknowledgment needs to be returned to the sending system, the code should call GENACK^HLMA1."
+**Routing Logic**,"(optional) Enter M code to interpret the message and route the message to those interested in the data when it meets run-time conditions. This field is executed only when a message is in an OUTBOUND state. For more information, please see the ""Dynamic Addressing"" section of the ""Advanced Interface Issues"" chapter."

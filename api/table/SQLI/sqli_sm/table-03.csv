@@ -1,0 +1,35 @@
+BASE VALUE,"The stored value of a column in SQL, not transformed in any way."
+CARDINALITY,The cardinality of a table is its number of rows; the cardinality of a domain is the number of possible values in the domain.
+COLUMN,"A set of values for a particular value sequence in a row, for each row in a table (akin to a VA FileMan field). All values in a column must be of the same data type or domain."
+DATA TYPE,A set of possible values. SQL has its own set of standard data types; SQL vendors often implement additional data types.
+DATA DICTIONARY,"A file that defines a file's structure, to include a file's fields and relationships to other files."
+DBA,"Database Administrator for an SQL system. The DBA has, by default, full privileges to every object in the database."
+DBS,"Database Server. DBS is a non-interactive VA FileMan API. It makes no writes to the screen. It provides client/server access to VA FileMan data. DBS calls of particular interest to M-to-SQL vendors using SQLI include \$\$GET1^DIQ, FIELD^DID, and \$\$EXTERNAL^DILFD."
+DCL,Data Control Language. The set of SQL statements through which access to the database is controlled.
+DDL,Data Definition Language. The set of SQL statements through which objects are created and modified in the database.
+DML,Data Manipulation Language. The set of SQL statements through which data is modified.
+DOMAIN,"A set of permissible values. A domain is based on a data type, but may contain further constraints on what values are valid for the domain."
+EXTRACT STORAGE,"When the storage location for a particular VA FileMan field is designated to be by position on a global node, instead of being character-delimited."
+FIELD TYPE,The type of VA FileMan field. There are nine FileMan field types. VA FileMan field types loosely correspond to the concept of *data type*.
+FOREIGN KEY,A foreign key acts as a ready-to-use join between two tables. It matches a set of columns in one table to the primary key in another table.
+HIERARCHICAL DATABASE,A database structure in which files can own or belong to each other. Often referred to as a parent-child structure.
+IEN,Internal entry number. This is the numeric subscript beneath a file's global root under which all of the data for a given VA FileMan file entry is stored.
+IEN COLUMN,A column SQLI projects to contain the IEN of a VA FileMan entry.
+JOIN,"In SQL, a join is when two or more tables are combined into a single table based on column values in an SQL SELECT statement."
+M-TO-SQL PRODUCT,Software that can view structured M globals as relational tables through SQL.
+MULTIPLE-VALUED FIELD,A VA FileMan filed that allows more than one value for a single entry. See also Subfile.
+ODBC,Open Database Connectivity. ODBC is Microsoft's solution to enable client access to heterogeneous databases.
+OUTER JOIN,"A join between two tables, where rows from one table are present in the joined table, even when there are no corresponding rows from the other table."
+OUTPUT FORMATS,Output formats are provided by SQLI to convert column base values into a format suitable for external use by end-users.
+PRIMARY KEY,A designated set of columns in a table whose values uniquely identify any row in the table.
+QUERY,An SQL command that extracts information from an SQL database.
+RELATIONAL DATABASE,"A database that is a collection of tables, and whose operations follow the relational model."
+ROW,"A sequence of values in a table, representing one logical record."
+SCHEMA,A schema defines a portion of an SQL database as being owned by a particular user.
+SQL,"Structured Query Language, the predominant language and set of facilities for working with relational data. The current ANSI (American National Standards Institute) standard for SQL is X3.135-1992."
+SQLI MAPPER,"Software written by an M-to-SQL vendor that maps the vendor's SQL data dictionaries directly to VA FileMan data, using the information projected by SQLI."
+SUBFILE,"The data structure of a multiple-valued field. In many respects, a subfile has the same characteristics as a file."
+TABLE,"A collection of rows, where each row is the equivalent of a record. A base table (one not derived from another table) is the SQL equivalent of a database file."
+TABLE ELEMENT,"a column, primary key, or foreign key that is part of a table."
+VIEW,"A user-defined subset of tables, based on a SELECT statement, containing only selected rows and columns."
+.01 FIELD,"A field that exists for every VA FileMan file, and that is used as the primary lookup value for a record."

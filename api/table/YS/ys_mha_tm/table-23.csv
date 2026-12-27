@@ -1,0 +1,23 @@
+TQ1 Field Name,Seq,DT,Len,Opt,Rep,Fixed Value,Code Tbl,Example Value,Implementation Notes
+Set ID - TQ1,1,SI,4,R,False,,,1,"This is consecutive numbers 1, 2, 3, etc. to indicate the order of repetitions"
+Quantity,2,CQ,500,R,False,,,,
+Quantity,1,NM,16,R,,,,100,This is drug dosage amount
+Units,2,CE,483,R,,,,,
+Identifier,1,ST,20,R,,,,MG,This is drug dosage units
+Text,2,ST,0,NS,,,,,
+Name of Coding System,3,ID,0,NS,,,,,
+Alternate Identifier,4,ST,0,NS,,,,,
+Alternate Text,5,ST,0,NS,,,,,
+Name of Alternate Coding System,6,ID,0,NS,,,,,
+Repeat Pattern,3,RPT,984,NS,,,,,
+Explicit Time,4,TM,20,NS,,,,,
+Relative Time and Units,5,CQ,500,NS,,,,,
+Service Duration,6,CQ,500,NS,,,,,
+Start date/time,7,TS,26,NS,,,,,
+End date/time,8,TS,26,NS,,,,,
+Priority,9,CWE,705,NS,,,,,
+Condition text,10,TX,250,NS,,,,,
+Text instruction,11,TX,250,NS,,,,,
+Conjunction,12,ID,10,NS,,,,,
+Occurrence duration,13,CQ,500,NS,,,,,
+Total occurrence's,14,NM,10,NS,,,,,

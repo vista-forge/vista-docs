@@ -1,0 +1,17 @@
+File 65 Field#,Field Name,File 6 5.5 Field of Data Origin,Data Copied/Entered
+.01,UNIT ID,"Subfile 65.54,4",Exact
+.02,SOURCE,NA,Assigns Self
+.03,INVOICE#,NA,Assigns 00
+.04,COMPONENT,"Subfile 65.66,.01",Exact
+.05,DATE/TIME RECEIVED,"Subfile 65.66,.02",Exact
+.06,EXPIRATION DATE/TIME,"Subfile 65.66,.04",Exact
+.07,ABO GROUP,"Subfile 65.54,10",Exact
+.08,RH TYPE,"Subfile 65.54,11",Exact
+.11,VOLUME (ml),"Subfile 65.66,.05",Exact
+.16,DIVISION,NA,Assigns based
+,,,
+8 RESTRICTED FOR,,Subfile,"65.54,1.2"
+8.1 POS/INCOMPLETE SCREENING,TESTS,NA,
+10 ABO INTERPRETATION,,Subfile,"65.54,10"
+10.2 TECH ENTERING-ABO INTERP,,Subfile,"65.54,10.2"
+10.4 ABO MOVED FROM DONOR FILE,,NA,

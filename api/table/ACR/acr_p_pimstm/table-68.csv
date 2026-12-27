@@ -1,0 +1,6 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,V*IST*A DESCRIPTION
+1,3,ID,R,,0003,Event Type Code,*Refer to Table 0003*
+2,26,TS,R,,,Date/Time of Event,Date/Time Event Occurred
+3,26,TS,,,,Date/Time Planned Event,Not used
+4,3,ID,,,0062,Event Reason Code,Not used
+5,60,CN,,,0188,Operator ID,Not used

@@ -1,0 +1,53 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,ITEM#,Element Name,VistA Description
+1,4,SI,O,,,131,Set ID - PV1,Not used.
+2,1,IS,R,,4,132,Patient Class,Not used.
+3,80,PL,O,,,133,Assigned Patient Location,Not used.
+4,2,IS,O,,7,134,Admission Type,Not used.
+5,250,CX,O,,,135,Preadmit Number,Not used.
+6,80,PL,O,,,136,Prior Patient Location,Not used.
+7,250,XCN,O,Y,10,137,Attending Doctor,Not used.
+8,250,XCN,O,Y,10,138,Referring Doctor,Not used.
+9,250,XCN,B,Y,10,139,Consulting Doctor,Not used.
+10,3,IS,O,,69,140,Hospital Service,Not used.
+11,80,PL,O,,,141,Temporary Location,Not used.
+12,2,IS,O,,87,142,Preadmit Test Indicator,Not used.
+13,2,IS,O,,92,143,Re-admission Indicator,Not used.
+14,6,IS,O,,23,144,Admit Source,Not used.
+15,2,IS,O,Y,9,145,Ambulatory Status,Not used.
+16,2,IS,O,,99,146,VIP Indicator,Not used.
+17,250,XCN,O,Y,10,147,Admitting Doctor,Not used.
+18,2,IS,O,,18,148,Patient Type,Not used.
+19,250,CX,O,,,149,Visit Number,VistA Consult Id.
+20,50,FC,O,Y,64,150,Financial Class,Not used.
+21,2,IS,O,,32,151,Charge Price Indicator,Not used.
+22,2,IS,O,,45,152,Courtesy Code,Not used.
+23,2,IS,O,,46,153,Credit Rating,Not used.
+24,2,IS,O,Y,44,154,Contract Code,Not used.
+25,8,DT,O,Y,,155,Contract Effective Date,Not used.
+26,12,NM,O,Y,,156,Contract Amount,Not used.
+27,3,NM,O,Y,,157,Contract Period,Not used.
+28,2,IS,O,,73,158,Interest Code,Not used.
+29,1,IS,O,,110,159,Transfer to Bad Debt Code,Not used.
+30,8,DT,O,,,160,Transfer to Bad Debt Date,Not used.
+31,10,IS,O,,21,161,Bad Debt Agency Code,Not used.
+32,12,NM,O,,,162,Bad Debt Transfer Amount,Not used.
+33,12,NM,O,,,163,Bad Debt Recovery Amount,Not used.
+34,1,IS,O,,111,164,Delete Account Indicator,Not used.
+35,8,DT,O,,,165,Delete Account Date,Not used.
+36,3,IS,O,,112,166,Discharge Disposition,Not used.
+37,25,CM,O,,113,167,Discharged to Location,Not used.
+38,250,CE,O,,114,168,Diet Type,Not used.
+39,2,IS,O,,115,169,Servicing Facility,Not used.
+40,1,IS,B,,116,170,Bed Status,Not used.
+41,2,IS,O,,117,171,Account Status,Not used.
+42,80,PL,O,,,172,Pending Location,Not used.
+43,80,PL,O,,,173,Prior Temporary Location,Not used.
+44,26,TS,O,,,174,Admit Date/Time,Appointment Date/Time.
+45,26,TS,O,Y,,175,Discharge Date/Time,Not used.
+46,12,NM,O,,,176,Current Patient Balance,Not used.
+47,12,NM,O,,,177,Total Charges,Not used.
+48,12,NM,O,,,178,Total Adjustments,Not used.
+49,12,NM,O,,,179,Total Payments,Not used.
+50,250,CX,O,,203,180,Alternate Visit ID,Not used.
+51,1,IS,O,,326,1226,Visit Indicator,Not used.
+52,250,XCN,B,Y,10,1274,Other Healthcare Provider,Not used.

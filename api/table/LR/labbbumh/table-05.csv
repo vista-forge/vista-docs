@@ -1,0 +1,13 @@
+SRS#,Functionality,Description
+D39,"Donor-Registration, Screening and Collection",Prevents entry of a collection completion date/time prior to the collection start date/time.
+D40,"Donor-Registration, Screening and Collection","Calculates collection volume based on the gross weight, the empty bag weight and the specific gravity of whole blood."
+D41,Donor-Component Preparation,"Limits access to the donor’s most recent donation, i.e., user cannot specify a unit ID that is from other than the most recent donation."
+D42,Donor-Component Preparation,Tracks the date/time stored for each specific component of a specific unit ID.
+D43,Donor-Component Preparation,"Evaluates the elapsed time between the collection time and the date/time stored for the specific component and prevents entry of data for a component for which the maximum allowable component preparation time has been exceeded based on the entry in the BLOOD PRODUCT file (#66), Collection/Prep field (#13)."
+D44,Donor-Component Preparation,Expiration date field accommodates the entry of time.
+D45,Donor-Component Preparation,"Evaluates the number of components being prepared against the bag type and prevents entry of more than the maximum that could be logically allowed (i.e., three components cannot be prepared from a double bag)."
+D46,Donor-Component Preparation,Ensures that no more than 1 RBC component is prepared by excluding selection of other components in the BLOOD PRODUCT file (#66) that has a ‘YES’ in the Contains Red Cells field (#19).
+D47,Donor-Component Preparation,"Excludes selection of components based on a comparison of the anticoagulant entered for the collection for the specific component based on the entry in the BLOOD PRODUCT file (#66), Anticoagulant/ Additive field (#12)."
+D48,Donor-Component Preparation,"Calculates the date portion of the expiration date based on the donation date and entry in the BLOOD PRODUCT file (#66), Maximum Storage Days field (#.135) for the specific component. If the entry in the Maximum Storage Days field (#.135) is a whole number, the calculation will be in the format of a date only. Whereas, if the entry is a decimal, the calculation will be in the format of a date and time."
+D49,Donor-Processing/TTD Marker Testing,Expedites data entry for donor IDs by incrementing the unit IDs and displaying that number as the default IF the next logical unit ID exists.
+D50,Donor-Processing/TTD Marker Testing,Checks current ABO/Rh results for the specific donor unit against the donor’s historical record.

@@ -1,0 +1,11 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION
+1,4,SI,,,,Requisition Line Number,Always set to “1”
+2,60,CE,C,,,Item Code – Internal,Not used
+3,60,CE,C,,,Item Code – External,NCMD Card ID (.01) field from VIC REQUEST (#39.6) file.
+4,60,CE,C,,,Hospital Item Code,Not used
+5,6,NM,,,,Requisition Quantity,Not used
+6,60,CE,,,,Requisition Unit of Measure,Not used
+7,30,IS,,,0319,Dept. Cost Center,Not used
+8,30,IS,,,0320,Item Natural Account Code,Not used
+9,60,CE,,,,Deliver to ID,Not used
+10,8,DT,,,,Date Needed,Not used

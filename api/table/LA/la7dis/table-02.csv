@@ -1,0 +1,16 @@
+Port n,col_2,Server: DSVnnn
+Character Size:,8,Input Speed:
+Flow Control:,XON,Output Speed:
+Parity:,None,Signal Control
+Stop Bits:,Dynamic,Signal Select:
+,,
+Access:,Remote,Local Switch:
+Backwards Switch:,None,Name:
+Break:,Remote,Session Limit
+Forwards Switch:,None,Type:
+Default Protocol:,LAT,
+,,
+Preferred Service: None,,
+Authorized Groups: 0 (Current) Groups: 0,,
+,,
+"Enabled Characteristics: Autoconnect, DTRwait",,

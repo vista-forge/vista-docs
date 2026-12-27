@@ -1,0 +1,11 @@
+**Directory Name**,**Description**
+crystalreportviewers10,contains the style sheets and images for viewing crystal reports
+help,"contains the help files for the SIT, SRCU and VU roles"
+javascript,contains common Javascript files used by the jsp pages
+jsp,root virtual directory for the core PATS application
+login,contains KAAJEE sub-component
+META-INF,Web Application descriptor per the J2EE specifications
+npohelp,NPO-user help files
+plu,PSL sub-component
+stylesheets,PSL stylesheets
+WEB-INF,contains web application configuration per the J2EE specifications

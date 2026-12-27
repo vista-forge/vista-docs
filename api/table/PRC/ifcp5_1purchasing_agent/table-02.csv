@@ -1,0 +1,14 @@
+Add Text Message,"This option enables the user to enter an 864 transaction Text Message, specify recipients, and transmit the message electronically to the recipients."
+Cancel RFQ,"This option sets the RFQ status to 'Cancelled', the Request Worksheet file's entry back to 'Sent to Purchasing & Contracting', and if the RFQ has been transmitted electronically, it sends an RFQ Cancellation 840 Transaction."
+Close RFQ to Further Quotes,"This option enables the Purchasing Agent to set the status of the RFQ to 'CLOSED'. If the RFQ has been transmitted electronically, this option also sends an 864 Message Text transaction informing vendors that the RFQ is now closed."
+Edit Incomplete RFQ,"This option enables the user to edit an existing, but still incomplete, RFQ."
+Edit Mode Preference,This option enables the user to specify whether editing should be done via FileMan Input Templates or ScreenMan Forms. The user can alternately select to be prompted for edit mode within the editing options.
+Manual Print of RFQ,This option is used to print a manual RFQ.
+New RFQ,This option imports information from a 2237 and supporting documents into a Request for Quotation entry and enables the Purchasing Agent to edit the information.
+Reopen Closed RFQ,This option enables the Contracting Officer/Purchasing Agent to reopen a closed Request for Quotation.
+Retransmit RFQ,This option enables the user to retransmit an RFQ in 'PENDING QUOTES' status in the event of a transmission error during an earlier attempt.
+RFQs Due Report,This option is used to create a report of your RFQs that are due on or before the current date.
+Transmit Unsent / Retransmit 864 Message,"This option enables the user to transmit an entered, but not sent, 864 Text Message or to retransmit an already sent 864 Text Message."
+Unawarded RFQs by Status Report,"This option is used to create a report of RFQs sorted by status, either among all RFQs or among RFQs associated with a specific purchasing agent."
+View 864 Text Messages for RFQ,This option enables the user to view a range of text messages for an RFQ.
+View RFQ,This option enables the user to view the request portion of a Request for Quotation (RFQ) entry.

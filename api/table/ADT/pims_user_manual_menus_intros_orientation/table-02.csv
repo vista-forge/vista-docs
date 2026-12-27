@@ -1,0 +1,22 @@
+OPTION,DESCRIPTION
+APPOINTMENT LIST,This option is used to generate appointment lists for one/many/all clinics for a specified date.
+APPOINTMENT MANAGEMENT REPORT,This option is used to print appointment lists that will help the site implement and manage the new appointment check in requirement.
+CANCELLED CLINIC REPORT,This option is used to generate a report to determine the number of cancelled clinic appointments for National Reporting purposes.
+CLINIC ASSIGNMENT LISTING,"This option is used to monitor the size and composition of clinics. Over time, the listings can reflect clinic growth, shrinkage, etc."
+CLINIC LIST (DAY OF WEEK),"This option is used to generate a listing of all active clinics showing which days they meet and, if applicable, the days they will meet in the future."
+CLINIC NEXT AVAILABLE APPT. MONITORING REPORT,This option provides an appointment monitoring tool which reflects the data collected for the access performance measure.
+CLINIC PROFILE,This option is used to produce a profile of one/many/all clinics.
+DISPLAY CLINIC AVAILABILITY REPORT,"This option is used to provide a display of the clinic patterns for the clinics and date range selected. For each selected clinic, the option will print its clinic appointment pattern as well as a listing by appointment date/time of those patients who are scheduled."
+ENROLLMENTS \> X DAYS,This option is used to produce a report showing all enrollments for a selected clinic which exceed a select number of days.
+FILE ROOM LIST,This option is used to generate a list of appointments for a specified day.
+FUTURE APPOINTMENTS FOR INPATIENTS,This option is used to produce a report that lists all patients admitted on a particular date that have pending appointments at the facility.
+INPATIENT APPOINTMENT LIST,This option is used to produce a list of inpatients that have appointments scheduled for the facility's clinics.
+MANAGEMENT REPORT FOR AMBULATORY PROCEDURES,This option is used to print a statistical report of ambulatory procedures captured through the CPT coding of outpatient visits for a specified date range.
+NO-SHOW REPORT,This option is used to generate a report of all no-shows entered into the system for specified clinics.
+PATIENT PROFILE MAS,"This option is used to generate a profile for a selected patient including demographic, clinic, eligibility and Means Test information."
+PRINT SCHEDULING LETTERS,"This option is used to print any one of the following types of scheduling letters for a selected date range: Appointment Cancelled, Clinic Cancelled, No-Show or Pre-Appointment."
+PROVIDER/DIAGNOSIS REPORT,"This option is used to print a report of outpatient encounters for a selected date range sorting by Division and Outpatient Encounter Date. You also may choose two of the following additional sorts: Provider, Diagnosis, Patient, Clinic, or Stop Code."
+RADIOLOGY PULL LIST,This option is used to generate a listing of all patients whose radiology reports/films are required for their scheduled appointments.
+ROUTING SLIPS,"This option is used to produce routing slips for one individual patient, all patients, or add-ons (patients scheduled for appointments since routing slips were last printed)."
+VISIT RPT BY TRANSMITTED OPT ENCOUNTER,This option is used to generate a report providing encounter and visit information for a specified date range.
+WORKLOAD REPORT,This option is used to generate a variety of reports showing clinic workload. These help in determining the kinds of activity within clinics during a specified date range.

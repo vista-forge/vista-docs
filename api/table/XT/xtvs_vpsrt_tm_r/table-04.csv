@@ -1,0 +1,26 @@
+Term,Definition
+API,Application Programming Interface.
+COMMON MENU,Options that are available to all users. Entering **two** question marks (**??**) at the menu’s select prompt will display any SECONDARY MENU OPTIONS available to the signed-on user along with the common options available to all users.
+DIBRG,"Deployment, Installation, Back-Out, and Rollback Guide"
+EPMO,Enterprise Program Management Office.
+FAQs,frequently asked questions.
+FILE ACCESS SECURITY SYSTEM,"Formerly known as **Part 3** of the Kernel Inits. If the File Access Security conversion has been run, file-level security for VA FileMan files is controlled by Kernel’s File Access Security system, *not* by File Manager Access codes (i.e., FILE MANAGER ACCESS CODE field)."
+HELP PROCESSOR,A Kernel module that provides a system for creating and displaying online documentation. It is integrated within the menu system so that help frames associated with options can be displayed with a standard query at the menu’s select prompt.
+HL7,Health Level Seven.
+HOST FILE SERVER (HFS),A procedure available on layered systems whereby a file on the host system can be identified to receive output. It is implemented by the Device Handler’s **HFS** device type.
+ICR,Integration Control Registration.
+ISO,Information Security Officer.
+ITSM,Information Technology Service Management (see SNOW).
+OIT,Office of Information and Technology (OIT).
+OITFO,Office of Information and Technology Field Office.
+PROTOCOL,An entry in the PROTOCOL (#101) file.
+PS,Product Support.
+RPC,Remote Procedure Call.
+SAC,Standards and Conventions.
+SACC,Standards and Conventions Committee.
+SECONDARY MENU OPTIONS,"Options assigned to individual users to tailor their menu choices. If a user needs a few options in addition to those available on the primary menu, the options can be assigned as secondary options. To facilitate menu jumping, secondary menus should be specific activities, *not* elaborate and deep menu trees."
+"<span id=""snow"" class=""anchor""></span>SNOW",ServiceNow.
+SYNONYM,"In VistA, a field in the OPTION (#19) file. Options can be selected by their menu text or synonym."
+VI,VistA Infrastructure.
+VISTA,Veterans Health Information Systems and Technology Architecture.
+VPSRT,VistA Package Size Reporting Tool.

@@ -1,0 +1,21 @@
+CONTROLLED SUBSTANCES STATISTICS DATA FIELD SPECIFICATIONS
+DATA ELEMENT
+Sender (facility number)
+Breakdown by Outpatient Division or Inpatient Site not possible indicator
+Dispense (transaction) date
+NAOU
+Patient SSN
+VA Product Name
+VA Drug Class
+Generic Drug Name
+Formulary/Non-Formulary Indicator
+National Formulary Indicator
+National Formulary Restriction
+NDC
+Breakdown Unit OR Dispense unit
+Package size (dispensing type =2 only)
+Unit Cost
+Total Qty Dispensed (NAOU) or Total Doses Dispensed (SSN)
+VISN Formulary Indicator
+DEA Special Handling
+Patient ICN

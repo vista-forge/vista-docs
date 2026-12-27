@@ -1,0 +1,23 @@
+VA Test Sites and Hardware Platform,Test Site Partner,Bi-directional or Unidirectional,Which direction?
+,,,
+Albuquerque VAMC VMS/DSM - VMS/Cache,Brooks AFB DoD,Unidirectional,VA↔︎DoD
+,,,
+Boston (HCS) VMS/DSM & - VMS/Cache,VAMCs,Bi-directional,VA↔︎VA
+,,,
+El Paso HCS - NT/Cache - VMS/Cache,WBAMC DoD,Unidirectional,VA→DoD
+,,,
+Hines VAMC (BETA test site) VMS/DSM - VMS/Cache,Naval Hospital Great Lakes,Unidirectional,DoD→VA VA←VA
+,,,
+Honolulu VAMC - NT/Cache,Tripler AMC DoD,Unidirectional,VA←DoD
+,,,
+Manchester VAMCVMS/Cache & NT/Cache,VAMCs,Bi-directional,VA↔︎VA
+,,,
+Milwaukee VAMC VMS/DSM,VAMCs,Bi-directional,VA↔︎VA
+,,,
+North Chicago VAMC (BETA test site) VMS/DSM,Naval Hospital Great Lakes,Bi-directional,VA←DoD
+,,,
+Salt Lake City VAMC VMS/DSM,None,None,None
+,,,
+San Diego VAMC (ALPHA test site) VMS/DSM - VMS/Cache,Naval Medical Center San Diego DoD,Bi-directional,VA↔︎DoD
+,,,
+Upstate New York HCS VMS/DSM and VMS/Cache,VAMCs,Bi-directional,VA↔︎VA

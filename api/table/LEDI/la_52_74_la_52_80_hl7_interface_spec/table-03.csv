@@ -1,0 +1,14 @@
+Seq,Len,DT,R/O/C,VA R/O/C,RP#,TBL#,Element Name
+1,1,ST,R,R,,,Field Separator
+2,4,ST,R,R,,,Encoding Characters
+3,15,ST,O,R,,,Sending Application
+4,20,ST,O,R,,,Sending Facility
+5,30,ST,O,R,,,Receiving Application
+6,30,ST,O,R,,,Receiving Facility
+7,26,TS,R,R,,,Date/Time of Message
+9,7,CM,R,R,,0076,Message Type
+10,20,ST,R,R,,,Message Control ID
+11,1,ID,R,R,,0103,Processing ID
+12,8,ID,R,R,,0104,Version ID
+15,2,ID,O,RE,,0155,Accept Acknowledgment Type
+16,2,ID,O,RE,,0155,Application Acknowledgment Type

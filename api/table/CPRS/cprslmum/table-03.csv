@@ -1,0 +1,24 @@
+col_1,+ A plus sign (+) in front of a Progress Note indicates that the note has addenda. A + in front of a lab order indicates that this lab test will be done multiple times according to a selected schedule.
+,">> These arrows (displayed in the center black bar) indicate that more information can be seen by scrolling to the left. If they are displayed beside an order, it means that a nurse or clerk needs to take action on the order."
+,"CPRS Computerized Patient Record System, the VISTA package (in both GUI and character-based formats) that provides access to most components of the patient chart."
+,"ASU Authorization/Subscription Utility, a VISTA application (initially released with TIU) that allows VAMCs to assign privileges such as who can do what in ordering, signing, releasing orders, etc."
+Chart Contents,"The various components of the Patient Record, equivalent to the major categories of a paper record; for example, Problem List, Progress Notes, Orders, Labs, Meds, Reports, etc. In CPRS, these components are listed at the bottom of the screen, to be selected individually for performing actions."
+,"Consults Consult/Request Tracking, a VISTA product that is also part of CPRS (it can function as part of CPRS, independently as a standalone package, or as part of TIU). It’s used to request and track consultations or procedures from one clinician to another clinician or service."
+,Cover Sheet A screen of the CPRS patient chart that displays an overview of the patient’s record.
+CWAD,"Crises, Warnings, Allergies/Adverse Reactions, and Directives. These are displayed on the Cover Sheet of a patient’s computerized record, and can be edited, displayed in greater detail, or added to. See Patient Postings."
+D/C Summary,Discharge Summary; see below.
+Discharge Summary,"A component of TIU that can function as part of CPRS, Discharge Summaries are recapitulations of a patient’s course of care while in the hospital."
+,"GUI Graphical User Interface—a Windows-like screen with pull-down menus, icons, pointer device, etc."
+,"Health Summary A VISTA product that can be viewed through CPRS, Health Summaries are components of patient information extracted from other VISTA applications."
+,"Imaging A VISTA product that is also a component of CPRS; it includes Radiology, X-rays, Nuclear Medicine, etc."
+Notifications,Alerts regarding specific patients that appear on the CPRS patient chart. They can be responded to through “VA View Alerts.”
+,"OE/RR Order Entry/Results Reporting, a VISTA product that evolved into the more comprehensive CPRS."
+,"Order Checking A component of CPRS that reviews orders as they are placed to see if they meet certain defined criteria that might cause the clinician placing the order to change or cancel the order (e.g., duplicate orders, drug-drug/diet/lab test interactions, etc.)."
+,"PCMM Patient Care Management Module, a VISTA product that manages patient/provider lists."
+Patient Postings,A component of CPRS that includes messages about patients; an expanded version of CWAD (see above).
+Progress Notes,A component of TIU that can function as part of CPRS.
+,"Quick Orders Quick Orders allow you to enter many kinds of orders without going through as many steps. They are types of orders that physicians have determined to be their most commonly ordered items and that have standard collection times, routes, and other conditions."
+,"Reports A component of CPRS that includes Health Summary, Action Profile, and other summarized reports of patient care."
+,"TIU Text Integration Utilities; a package for document handling, that includes Consults, Discharge Summary, and Progress Notes, and will later add other document types such as surgical pathology reports. TIU components can be accessed for individual patients through the CPRS, or for multiple patients through the TIU interface."
+,"VISN Veterans Information System Network, the regional organizations for managing computerization within a region."
+,"VISTA Veterans Information Systems Technology Architecture, the new name for DHCP."

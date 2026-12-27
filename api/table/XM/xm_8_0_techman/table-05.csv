@@ -1,0 +1,213 @@
+Routine,Entry,DBIA,Description
+XM,,10064,(Classic) Programmer entry point into MailMan.
+XM,CHECKIN,10064,Meant to be the entry action of any subordinate MailMan option.
+XM,CHECKOUT,10064,Meant to be the exit action of every MailMan option.
+XM,EN,10064,(Classic) Meant to be the entry action of the primary MailMan option. It sets up the user's MailMan environment and calls the HEADER^XM API to greet the user.
+XM,HEADER,10064,"Meant to be part of the entry action of the primary MailMan option, whether called by itself or as part of another call (e.g., EN^XM). It displays a greeting to the user."
+XM,KILL,10064,(Classic) KILLs any MailMan variables that may be left over from previous calls.
+XM,N1,10064,(Classic) Creates a mailbox for a user. REF: See also: CRE8MBOX^XMXAPIB.
+XM,NEW,10064,(Classic) Creates a mailbox for a user. REF: See also: CRE8MBOX^XMXAPIB.
+XM,$$NU,10064,"(Classic) Returns the number of new messages the user has, and it may display a message to the user telling how many. REF: See also: QMBOX^XMXAPIB, QBSKT^XMXAPIB, $$BNMSGCT^XMXUTIL, $$TNMSGCT^XMXUTIL, $$NEWS^XMXUTIL."
+XMA,REC,1284,(Classic) Interactive: Read/Manage messages. NOTE: Identical to the Read/Manage Messages option [XMREAD]. REF: See also: READ^XMXAPIU.
+XMA0,ENTPRT,1230,(Classic) Interactive: Print a message.
+XMA0,HDR,1230,(Classic) Headerless print a message.
+XMA0,PR2,1230,(Classic) Print a message. REF: See also: PRTMSG^XMXAPI.
+XMA03,$$REN,1150,"(Classic) Performs an integrity check on a user's basket, resequences messages in a user's basket, and returns a string. REF: See also: RSEQBSKT^XMXAPIB."
+XMA11,$$INFO,,"(Classic) Interactive: Allows the user to edit the message ""Information Only"" field."
+XMA11A,WRITE,1233,"(Classic) Interactive: Sends/Answers a message. NOTE: Identical to the Send a Message option (XMSEND). It is similar to ENT^XMD; however, it does not display the MailMan greeting."
+XMA1B,KL,10065,(Classic) Delete a message from a basket.
+XMA1B,KLQ,10065,"(Classic) Delete a message from a basket and put it in the ""WASTE"" basket. REF: See also: DELMSG^XMXAPI."
+XMA1B,S2,10065,(Classic) Put a message in a basket. REF: See also: MOVEMSG^XMXAPI.
+XMA1C,REMSBMSG,10072,(Classic) Delete a message from a Postmaster server basket. REF: See also: ZAPSERV^XMXAPI.
+XMA1C,SETSB,10072,(Classic) Put a message into a Postmaster server basket. REF: See also: PUTSERV^XMXAPI.
+XMA2,GET,10066,"(Classic) Creates a new message stub in the MESSAGE file (#3.9). Unlike XMZ^XMA2, however, if the stub creation fails, your process will halt. NOTE: Recommend you use XMZ^XMA2 or CRE8XMZ^XMXAPI."
+XMA2,XMZ,10066,(Classic) Creates a new message stub in the MESSAGE file (#3.9). REF: See also: CRE8XMZ^XMXAPI.
+XMA21,CHK,10067,(Classic) Checks to see if a user is a member of a mail group.
+XMA21,DES,10067,(Classic) Interactive: Addressing with the next default recipient set. REF: See also: TOWHOM^XMXAPI (interactive).
+XMA21,DEST,10067,(Classic) Interactive: Addressing with the first default recipient set. REF: See also: TOWHOM^XMXAPI (interactive).
+XMA21,INST,10067,(Classic) Non-interactive: Addressing. REF: See also: TOWHOM^XMXAPI.
+XMA21,WHO,10067,(Classic) Non-interactive: Addressing. REF: See also: TOWHOM^XMXAPI.
+XMA2R,$$ENT,1145,(Classic) Creates and sends a reply to a message and returns the message number of the reply. REF: See also: REPLYMSG^XMXAPI.
+XMA2R,$$ENTA,1145,(Classic) Creates and sends an answer to a message and returns the message number of the answer. REF: See also: ANSRMSG^XMXAPI.
+XMAD2,$$BSKT,1147,"(Classic) Given a basket name and a user's DUZ, look up the basket. If it does not exist, create it, and return its IEN. If it does exist, return its IEN. If there is an error, return an error message. REF: See also: CRE8BSKT^XMXAPIB, QBSKT^XMXAPIB."
+XMADGO,ZTSK,10068,(Classic) Starts tasks to deliver messages in local delivery queues.
+XMAH,ENT8,1040,(Classic) Interactive: Display a list of all responses to a message.
+XMAH1,,1232,(Classic) Interactive create and send a reply to a message.
+XMAH1,ENTA,1232,(Classic) Interactive create and send a reply to a message. NOTE: Identical to ^XMAH1.
+XMB,,10069,(Classic) Create and send a bulletin in the background. REF: See also: TASKBULL^XMXAPI.
+XMB,BULL,10069,(Classic) Interactive: Create and send a bulletin.
+XMB,EN,10069,(Classic) Create and send a bulletin in the foreground. REF: See also: SENDBULL^XMXAPI.
+XMBGRP,$$DM,1146,(Classic) Deletes local members from a mail group.
+XMBGRP,$$MG,1146,(Classic) Creates a new mail group or adds members to an existing mail group.
+XMCTLK,GO,1148,(Classic) Interactive use device.
+XMCU1,$$DECODEUP,1136,"(Classic) Takes a string, converts ~U~ to ^, and returns the result. REF: See also: $$DECODEUP^XMXUTIL1."
+XMCU1,$$ENCODEUP,1136,"(Classic) Takes a string, converts ^ to ~U~, and returns the result. REF: See also: $$ENCODEUP^XMXUTIL1."
+XMCU1,$$RTRAN,1136,(Classic) Undoes the conversion of a string previously converted by $$STRAN^XMCU1 and returns the result.
+XMCU1,$$STRAN,1136,"(Classic) Takes a string, converts any control characters to printable characters, and returns the result."
+XMD,,10070,(Classic) Creates and sends a message. REF: See also: SENDMSG^XMXAPI.
+XMD,EN1,10070,"(Classic) Adds text to a message, addresses it, and sends it."
+XMD,ENL,10070,(Classic) Adds text to a message.
+XMD,ENT,10070,(Classic) Interactive: Sends a message. NOTE: Identical to the Send a Message option (XMSEND). REF: See also: SEND^XMXAPIU.
+XMD,ENT1,10070,(Classic) Forwards a message. Addressing restrictions are waived. REF: See also: FWDMSG^XMXAPI.
+XMD,ENT2,10070,"(Classic) Forward a message. If '$D(ZTQUEUED), prompt for additional recipients, whether or not any are already defined."
+XMGAPI0,$$SUBCHK,1142,(Classic) Validates the message subject and returns the valid subject or an error message. REF: See also: VSUBJ^XMXAPI.
+XMGAPI0,$$SUBGET,1142,(Classic) Returns the subject of a message. REF: See also: $$SUBJ^XMXUTIL2.
+XMGAPI1,$$READ,1048,(Classic) Returns a line of text from a message.
+XMGAPI2,$$HDR,1144,"(Classic) Sets up an array of information about a message. REF: See also: INMSG^XMXUTIL2, INMSG1^XMXUTIL2, INMSG2^XMXUTIL2, INRESPS^XMXUTIL2."
+XML,GET,1283,"(Classic) Set up an executable variable, which, when executed, retrieves the next line of text from a message."
+XMPG,ENT,10071,(Classic) Creates and sends a PackMan message with globals in it.
+XMRENT,$$NET,1143,(Classic) Returns an ^-delimited string of information about a message.
+XMS1,$$SRVTIME,1151,(Classic) Sets the LAST READ DATE/TIME (#2) and STATUS (#5) fields of a (server) message recipient in the RECIPIENT Multiple field of a message in the MESSAGE file (#3.9).
+XMS1,$$STATUS,1151,(Classic) Returns the STATUS field (#5) of a (server) message recipient from the RECIPIENT Multiple field of a message in the MESSAGE file (#3.9).
+XMS3,REC,10073,(Classic) Get a line of text from a message.
+XMUT7,ENT,1132,(Classic) Sends a test message to a user's forwarding address and the Postmaster.
+XMVVITAE,INIT,2728,Sets up vital user information and should not be used for any other purpose.
+XMVVITAE,OTHER,2728,Change certain MailMan settings when the user becomes a surrogate.
+XMVVITAE,SELF,2728,"Restore certain MailMan settings when the user becomes himself or herself again, after having been a surrogate."
+XMXAPI,ADDRNSND,2729,Address and send a message (does not handle message body).
+XMXAPI,ANSRMSG,2729,"Answer a message (Send a new message, with a copy of the original message to the sender of the original message). REF: See also: $$ENTA^XMA2R."
+XMXAPI,CRE8XMZ,2729,"Create a new message stub in the MESSAGE file (#3.9). REF: See also: GET^XMA2, XMZ^XMA2."
+XMXAPI,DELMSG,2729,Delete messages from a basket. REF: See also: KLQ^XMA1B.
+XMXAPI,FLTRMSG,2729,Filter messages in a basket.
+XMXAPI,FWDMSG,2729,Forward messages from a basket. REF: See also: ENT1^XMD.
+XMXAPI,LATERMSG,2729,"""Later"" messages in a basket."
+XMXAPI,MOVEMSG,2729,Move messages (from one basket) to another basket. REF: See also: S2^XMA1B.
+XMXAPI,PRTMSG,2729,Print messages. REF: See also: PR2^XMA0.
+XMXAPI,PUTSERV,2729,Put a message in a server basket. REF: See also: SETSB^XMA1C.
+XMXAPI,REPLYMSG,2729,Reply to message (attach reply to original message). REF: See also: $$ENT^XMA2R.
+XMXAPI,SENDBULL,2729,Send a bulletin (returns XMZ). REF: See also: EN^XMB.
+XMXAPI,SENDMSG,2729,Send a message. REF: See also: ^XMD.
+XMXAPI,TASKBULL,2729,"Send a bulletin (quicker than SENDBULL, but does not return XMZ). REF: See also: ^XMB."
+XMXAPI,TERMMSG,2729,"Terminate messages, possibly from a basket."
+XMXAPI,TOWHOM,2729,"Check one message addressee. REF: See also: INST^XMA21, WHO^XMA21."
+XMXAPI,VAPORMSG,2729,Set vaporize date for a message.
+XMXAPI,VSUBJ,2729,Validate a subject. REF: See also: $$SUBCHK^XMGAPI0.
+XMXAPI,ZAPSERV,2729,Delete a message from a server basket. REF: See also: REMSBMSG^XMA1C.
+XMXAPIB,CRE8BSKT,2723,Create a basket. REF: See also: $$BSKT^XMAD2.
+XMXAPIB,CRE8MBOX,2723,"Create a mailbox for a user. REF: See also: N1^XM, NEW^XM."
+XMXAPIB,DELBSKT,2723,Delete a user's basket.
+XMXAPIB,FLTRBSKT,2723,Filter messages in a basket.
+XMXAPIB,FLTRMBOX,2723,Filter all messages in a user's mailbox.
+XMXAPIB,LISTBSKT,2723,Get a list of baskets in a mailbox.
+XMXAPIB,LISTMSGS,2723,Get a list of messages in one or all baskets in a mailbox; search criteria can be used.
+XMXAPIB,NAMEBSKT,2723,Change the name of a basket.
+XMXAPIB,QBSKT,2723,Get information on a basket.
+XMXAPIB,QMBOX,2723,"Query a mailbox for new messages. REF: See also: $$NU^XM, $$NU^XMGAPI4."
+XMXAPIB,RSEQBSKT,2723,Resequence messages in a basket. REF: See also: $$REN^XMA03.
+XMXAPIB,TERMMBOX,2723,Remove all traces of a user from MailMan globals.
+XMXAPIG,ADDMBRS,3006,"Add members to mail groups. Optionally, forward past mail group messages."
+XMXAPIG,DROP,3006,Enable user to drop from a mail group.
+XMXAPIG,$$GOTLOCAL,3006,Determine if a mail group has active local members.
+XMXAPIG,JOIN,3006,"Enable user to enroll in (join) a mail group. Optionally, forward past mail group messages."
+XMXAPIU,READ,2774,Read/Manage messages in your mailbox. REF: See also: REC^XMA.
+XMXAPIU,READNEW,2774,Read new messages in your mailbox.
+XMXAPIU,SEND,2774,Send a message. REF: See also: ENT^XMD.
+XMXAPIU,TOWHOM,2774,"Ask user for message addressees. REF: See also: DES^XMA21, DEST^XMA21."
+XMXEDIT,CLOSED,2730,"Toggle the message's ""closed"" flag."
+XMXEDIT,CONFID,2730,"Toggle the message's ""confidential"" flag."
+XMXEDIT,CONFIRM,2730,"Toggle the message's ""confirm receipt requested"" flag."
+XMXEDIT,DELIVER,2730,Set/Delete the message delivery basket for all users.
+XMXEDIT,INFO,2730,"Toggle the message's ""information only"" flag."
+XMXEDIT,PRIORITY,2730,"Toggle the message's ""priority"" flag."
+XMXEDIT,SUBJ,2730,Change the message subject.
+XMXEDIT,TEXT,2730,Replace the message text.
+XMXEDIT,VAPOR,2730,Set/Delete the message vaporize date.
+XMXSEC,$$ACCESS,2731,Returns a value that indicates if the user can access a message.
+XMXSEC,$$ANSWER,2731,Returns a value that indicates if the user can answer a message.
+XMXSEC,$$BCAST,2731,Returns a value that indicates if a message was broadcast.
+XMXSEC,$$CLOSED,2731,Returns a value that indicates if a message is closed.
+XMXSEC,$$CONFID,2731,Returns a value that indicates if a message is confidential.
+XMXSEC,$$CONFIRM,2731,Returns a value that indicates if a message is confirm receipt requested.
+XMXSEC,$$COPY,2731,Returns a value that indicates if the user can copy a message.
+XMXSEC,$$DELETE,2731,Returns a value that indicates if the user can delete or terminate a message.
+XMXSEC,$$FORWARD,2731,Returns a value that indicates if the user can forward a message.
+XMXSEC,$$INFO,2731,Returns a value that indicates if a message is information only.
+XMXSEC,$$LATER,2731,Returns a value that indicates if a user can later a message.
+XMXSEC,$$MOVE,2731,Returns a value that indicates if the user can save or filter a message.
+XMXSEC,$$ORIGIN8R,2731,Returns a value that indicates if the user (XMDUZ or DUZ) sent the message (sender or surrogate).
+XMXSEC,$$POSTPRIV,2731,"Returns a value that indicates if the user has Postmaster privileges, including if the user can perform group message actions in SHARED,MAIL."
+XMXSEC,$$PRIORITY,2731,Returns a value that indicates if a message is priority.
+XMXSEC,$$READ,2731,Returns a value that indicates if the user can read a message.
+XMXSEC,$$REPLY,2731,Returns a value that indicates if the user can reply to a message.
+XMXSEC,$$RPRIV,2731,Returns a value that indicates if the surrogate has READ privileges.
+XMXSEC,$$RWPRIV,2731,Returns a value that indicates if the surrogate has READ or WRITE privileges.
+XMXSEC,$$SEND,2731,Returns a value that indicates if the user can send a message.
+XMXSEC,$$SURRACC,2731,Returns a value that indicates if the surrogate can access a message.
+XMXSEC,$$SURRCONF,2731,"Returns a value that indicates if a message is confidential, and if it is, whether the surrogate can access it."
+XMXSEC,$$WPRIV,2731,Returns a value that indicates if the surrogate has WRITE privileges.
+XMXSEC,$$ZCLOSED,2731,Returns a value that indicates if a message is closed.
+XMXSEC,$$ZCONFID,2731,Returns a value that indicates if a message is confidential.
+XMXSEC,$$ZCONFIRM,2731,Returns a value that indicates if a message is confirm receipt requested.
+XMXSEC,$$ZINFO,2731,Returns a value that indicates if a message is information only.
+XMXSEC,$$ZORIGIN8,2731,Returns a value that indicates if the user (XMDUZ or DUZ) sent the message (sender or surrogate).
+XMXSEC,$$ZPOSTPRV,2731,"Returns a value that indicates if the user has Postmaster privileges, including whether the user can perform group message actions in SHARED,MAIL."
+XMXSEC,$$ZPRI,2731,Returns a value that indicates if a message is priority.
+XMXSEC1,CHKLINES,2732,Checks a value that indicates if the message is too long to be sent to a remote site.
+XMXSEC1,CHKMSG,2732,Checks if a message is located where the calling routine says it is and if the user can access it.
+XMXSEC1,$$COPYAMT,2732,"When copying a message, this function checks the total number of lines and responses to be copied."
+XMXSEC1,$$COPYLIMS,2732,"When copying a message, this function returns the sites message copy limits."
+XMXSEC1,$$COPYRECP,2732,"When copying a message, this function checks the total number of recipients on the message to see if it's ""OK"" to list them in the copy text and also send the copy to them."
+XMXSEC1,GETRESTR,2732,"Returns assorted restrictions, if any, on sending or forwarding the message."
+XMXSEC1,OPTGRP,2732,Determines what the user may do at the basket or message group level.
+XMXSEC1,$$PAKMAN,2732,Returns a value that indicates if a message is a PackMan message.
+XMXSEC1,$$SSPRIV,2732,"Returns a value that indicates if a user is authorized to conduct a Super Search. If not, it also sets XMERR and ^TMP(""XMERR"",$J)."
+XMXSEC1,$$ZSSPRIV,2732,"Returns a value that indicates if a user is authorized to conduct a Super Search. If not, it does not set XMERR and ^TMP(""XMERR"",$J)."
+XMXSEC2,$$EDIT,2733,Returns a value that indicates if the user can edit a message.
+XMXSEC2,OPTEDIT,2733,"If OPTMSG^XMXSEC2 determines that the user may edit the message, then this routine details what exactly the user may and may not edit."
+XMXSEC2,OPTMSG,2733,Determines what the user may do with the message.
+XMXUTIL,$$BMSGCT,2734,Returns the number of messages in a user's basket.
+XMXUTIL,$$BNMSGCT,2734,Returns the number of new messages in a user's basket.
+XMXUTIL,$$BPMSGCT,2734,Returns the number of new priority messages in a user's basket.
+XMXUTIL,$$BSKTNAME,2734,Returns the name of a user's basket.
+XMXUTIL,KVAPOR,2734,Sets/Removes a message vaporize date in a user's basket.
+XMXUTIL,LASTACC,2734,Records that the user has read the message.
+XMXUTIL,MAKENEW,2734,Makes a message new and updates the new message counts.
+XMXUTIL,$$NAME,2734,"Returns the name of the user by looking up XMDUZ in the NEW PERSON file (#200). Optionally, it may also return the user's title and/or institution."
+XMXUTIL,$$NETNAME,2734,"Returns the network name of a user, including the @site name."
+XMXUTIL,$$NEWS,2734,"Returns the information on new messages in a user's mailbox. REF: See also: $$NU^XMGAPI4, $$NU^XM."
+XMXUTIL,NONEW,2734,Makes a message not new and updates the new message counts.
+XMXUTIL,PAGE,2734,"Displays to the user: ""Enter RETURN to continue or '^' to exit:"" and waits until the user presses a key."
+XMXUTIL,$$TMSGCT,2734,Returns the total number of messages in a user's mailbox.
+XMXUTIL,$$TNMSGCT,2734,Returns the total number of new messages in a user's mailbox.
+XMXUTIL,$$TPMSGCT,2734,Returns the total number of new priority messages in a user's mailbox.
+XMXUTIL,WAIT,2734,"Displays to the user: ""Press RETURN to continue:"" and waits until the user presses a key."
+XMXUTIL1,$$CONVERT,2735,"Given the Internet date/time string, it returns the VA FileMan date/time."
+XMXUTIL1,$$CTRL,2735,Strips the control characters from a string.
+XMXUTIL1,$$DECODEUP,2735,Change all ~U~ to ^ in a string. REF: See also: $$DECODEUP^XMCU1.
+XMXUTIL1,$$ENCODEUP,2735,Change all ^ to ~U~ in a string. REF: See also: $$ENCODEUP^XMCU1.
+XMXUTIL1,$$GMTDIFF,2735,"Given the time zone, it returns +-hhmm difference from Greenwich Mean Time (GMT)."
+XMXUTIL1,$$INDT,2735,"Given the VA FileMan date/time, it returns the Internet date/time string: dd mm yyy hh:mm:ss +-hhmm (time zone)."
+XMXUTIL1,$$MAXBLANK,2735,Reduce all three or more consecutive spaces in a string to two.
+XMXUTIL1,$$MELD,2735,Combine a string and a number to form a new string of a given length.
+XMXUTIL1,$$MMDT,2735,"Given the VA FileMan date/time, it returns the string: dd mmm yy hh:mm."
+XMXUTIL1,$$SCRUB,2735,Strips the control characters and leading/trailing spaces from a string.
+XMXUTIL1,$$STRIP,2735,Strips the leading/trailing spaces from a string.
+XMXUTIL1,$$TIMEDIFF,2735,"Given the decimal time difference, it returns +-hhmm (e.g. -2.5 equates to –0230)."
+XMXUTIL1,$$TSTAMP,2735,Returns a timestamp ($H expressed in seconds).
+XMXUTIL1,ZONEDIFF,2735,"Given the time zone (or time difference +-hhmm from GMT), it returns the number of hours and minutes difference between that and the local time zone."
+XMXUTIL2,$$BSKT,2736,Returns in which basket a message is located for a user.
+XMXUTIL2,$$DATE,2736,Returns the message sent date in external format: DD MMM YY HHJ:MM.
+XMXUTIL2,$$FROM,2736,Returns the message from in external format.
+XMXUTIL2,INMSG,2736,"Message information. NOTE: Should only be called for messages, not for responses. REF: See also: $$HDR^XMGAPI2."
+XMXUTIL2,INMSG1,2736,"Message information, Part 1. NOTE: Should only be called for messages, not for responses. REF: See also: $$HDR^XMGAPI2."
+XMXUTIL2,INMSG2,2736,"Message information, Part 2. NOTE: Should only be called for messages, not for responses. REF: See also: $$HDR^XMGAPI2."
+XMXUTIL2,INRESP,2736,"Response information. NOTE: Should only be called for responses, not for messages. REF: See also: $$HDR^XMGAPI2."
+XMXUTIL2,INRESPS,2736,Get the message response count and responses read information. REF: See also: $$HDR^XMGAPI2.
+XMXUTIL2,$$KSEQN,2736,Returns the sequence number for a message in this user's basket.
+XMXUTIL2,$$LINE,2736,How many lines are in the message?
+XMXUTIL2,$$NEW,2736,Returns a value that indicates if the message is new for this user in this basket.
+XMXUTIL2,$$PRI,2736,Returns a value that indicates if the message is priority.
+XMXUTIL2,$$QRESP,2736,Returns a value that indicates if a message is a response.
+XMXUTIL2,$$RESP,2736,Returns the number of responses to a message.
+XMXUTIL2,$$SUBJ,2736,Returns the message subject in external format.
+XMXUTIL2,$$ZDATE,2736,Returns the message sent date in external format: DD MMM YY HHJ:MM.
+XMXUTIL2,$$ZFROM,2736,Returns the message from in external format.
+XMXUTIL2,$$ZNODE,2736,"Returns the message zero node: ^XMB(3.9,XMZ,0)."
+XMXUTIL2,$$ZPRI,2736,Returns a value that indicates if the message is priority.
+XMXUTIL2,$$ZREAD,2736,Returns the number of responses to a message this user has read.
+XMXUTIL2,$$ZSUBJ,2736,Returns the message subject in external format.
+XMXUTIL3,Q,2737,Lists/Finds message addressees.
+XMXUTIL3,QD,2737,Lists/Finds message recipients.
+XMXUTIL3,QL,2737,"Lists/Finds ""latered"" message addressees."
+XMXUTIL3,QN,2737,Get the network header records from a message that originated at a remote site.
+XMXUTIL3,QX,2737,"This API performs the following actions: Show all users who are current on a message (i.e., read all responses). Show all users who are not current on a message (i.e., have not read all responses). Show all users who have terminated from a message."

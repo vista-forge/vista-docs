@@ -1,0 +1,12 @@
+Parameter Definition Name,Purpose
+"<span id=""PRC153_D"" class=""anchor""></span>PRC CLRS ADDRESS",Stores IP address or DNS Server name of the Clinical Logistics Report Server (CLRS)
+PRC CLRS OUTLOOK MAILGROUP,Stores the name of the Microsoft Outlook mail group that should receive CLRS notifications
+PRCPLO EXTRACT DIRECTORY,Stores the destination directory for host files generated during the CLRS data extractions.
+PRC OLCS 1358 EXTRACT,This parameter holds the date/time that the job responsible for sending an initial extract of 1358 transactions to the Online Certification System (OLCS) finished running.
+PRCPLO GREATER THAN RANGE,Stores the number of days to be used regarding the Stock on Hand Report when that report evaluates stock levels retained greater than a certain given period.
+PRCPLO INACTIVITY RANGE,Stores the number of days to be used for the inactive range for the Stock Status Report
+PRCPLO PASSWORD,Stores the login password for the Clinical Logistics Report Server
+PRCPLO REGIONAL ACQ CENTER,Stores the Regional Acquisition Center to group Purchase Order Transactions in the CLRS Procurement extract
+PRCPLO REPORT RANGE,Stores the date range for the Day of Stock on Hand report
+PRCPLO USER NAME,Stores the user login name for the Clinical Logistics Report Server
+PRCV COTS INVENTORY,Identifies which COTS product is being utilized for the inventory management system at the site. Current values are ‘NONE’ and ‘DYNAMED’.

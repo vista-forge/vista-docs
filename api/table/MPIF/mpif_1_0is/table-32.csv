@@ -1,0 +1,8 @@
+SEQ,LEN,DT,OPT,RP,TBL,Item#,Element name,MPI Description
+1,1,ID,O,,,00027,Query Priority,I
+2,10,CQ,O,,,00031,Quantity Limited Request,when algorithm is VHA MPI 100 when algorithm is INITIATE
+3,250,CE,O,,,01440,Response Modality,R
+4,26,TS,C,,,01441,Execution and Delivery Time,No value will be passed
+5,1,ID,O,,,01443,Modify Indicator,N
+6,512,SRT,O,Y,,01624,Sort-by Field,Passed but not used for the VHA MPI or Initiate implementations
+7,256,ID,,Y,,01594,Segment group inclusion,Passed but not used for the VHA MPI or Initiate implementations

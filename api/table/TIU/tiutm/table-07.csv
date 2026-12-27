@@ -1,0 +1,13 @@
+**Field \#**,**Field Name**,**X-ref**,**Description**
+.01,STANDARD TITLE,B,This Regular FileMan cross-reference will facilitate look-up and sorting by VHA Enterprise Standard Title.
+,,KWIC,This Key Word In Context (KWIC) cross-reference will facilitate look-up by partial names.
+.04,SUBJECT MATTER DOMAIN,SMD,This REGULAR FileMan cross-reference by Subject Matter Domain is for look-up and sorting.
+.05,ROLE,ROLE,This REGULAR FileMan cross-reference by Role is for look-up and sorting.
+.06,SETTING,SET,This REGULAR FileMan cross-reference by Setting is for look-up and sorting.
+.07,SERVICE,SVC,This REGULAR FileMan cross-reference by Service is for look-up and sorting.
+.08,DOCUMENT TYPE,DTYP,This REGULAR FileMan cross-reference by Document Type is for look-up and sorting.
+99.98,MASTER ENTRY FOR VUID,AMASTERVUID,"If multiple entries have the same VUID in the file, this cross-reference can be used to identify the Master entry for a VUID associated with a Term/Concept."
+99.99,VUID,AVUID,This cross-reference is by VUID.
+,,AMASTERVUID,"If multiple entries have the same VUID in the file, this cross-reference can be used to identify the Master entry for a VUID associated with a Term/Concept."
+"99.991, .01",EFFECTIVE DATE/TIME,B,This cross-reference is by Effective Date/Time.
+2,CODING SYSTEM,B,This multiple stores the coding system(s) associated with the codes identifying this TIU VHA ENTERPRISE STANDARD TITLE.

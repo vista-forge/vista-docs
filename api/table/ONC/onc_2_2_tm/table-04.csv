@@ -1,0 +1,33 @@
+Abstract,"A summary of pertinent information about the patient, the cancer, the treatment, and outcome. To compile the essential data on a case."
+Accession Register,"An annual, sequential listing of all cases entered the registry."
+Accession number,"A number unique to the patient which identifies the patient by the year diagnosed and, in the order, he was identified by the registry."
+Accession Year,The year in which the patient was first seen at the reporting institution for the primary.
+ACoS,American College of Surgeons.
+ACoS number,A number assigned to facilities by the American College of Surgeons.
+ADPAC,Designated individual responsible for user-level management and maintenance of an application package such as Oncology.
+AJCC,American Joint Commission on Cancer.
+Analytic case,A case which was diagnosed at your facility or cases in which all or part of the first course of therapy was given at your facility after your reference date.
+Automatic case finding,The electronic capture of cases meeting the defined criteria.
+BRM,Biological Response Modifier. This is a generic term given to all chemical or biological agents which alter the immune system or the defense mechanism.
+Case finding,A systematic method of locating all eligible cases.
+Central Registry Number,The registry number assigned by the state central registry where applicable.
+Device,"As used in this document, a printer or computer screen to which a display/report is sent."
+DINUM,This input variable identifies the subscript at which the data is to be stored. This means DINUM must be a canonic number and that no data exists in the global at that subscript location.
+ERA,Estrogen Receptor Assay is a tumor marker for breast cancer.
+Gleason's Grade,"A system for assigning differentiation scores to prostate tissue specimens. The higher the pattern score, the worse the prognosis."
+ICD-O,International Classification of Diseases for Oncology.
+ICD-9 CM,"International Classification of Diseases, Clinical Modification, 9<sup>th</sup> Revision. Used to code death information."
+Institution ID Number,The registry number assigned by the American College of Surgeons. It is used to define the registry in the ACoS Call for Data.
+LTF,Lost to Follow-up. This condition occurs when no contact has been made in over 15 months.
+Non-Analytic case,A case involving a patient who was diagnosed elsewhere and treated elsewhere or was diagnosed and treated prior to the reference date at your facility. These patients are excluded from the survival statistics.
+PRA,Progesterone Receptor Assay is a tumor marker for breast cancer.
+Primary,Refers to a specific anatomical site with malignancy.
+PTF,Patient Treatment File.
+Reference date,Starting date after which all cases are entered into the registry. It is established as January 1 of a given year.
+SEER,"Surveillance, Epidemiology and End Results Program."
+Sequence number,A number which relates to the independent primary malignancies that occur in the same individual.
+State Hospital Number,The number assigned by the state to your medical center.
+Template,A computerized filter created to screen information and later print the information in a specific format.
+Tumor marker,Medical laboratory examinations of material that may be indicative of presence of malignancy.
+VA FileMan,"The VA file management program used to maintain, access, and manipulate data in a file."
+"Suspense, being in",Having a date in the Suspense Date field in the Oncology Patient file \#160. Cases remain in suspense until they are accessioned for abstracting or manually deleted.

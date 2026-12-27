@@ -1,0 +1,18 @@
+MSH Sequence,MSH Field Name,Required by Standard (2.3),Required by VISTA HL7
+01,Field Separator,Yes,Yes
+02,Encoding Characters,Yes,Yes
+03,Sending Application,Optional,Required
+04,Sending Facility,Optional,Optional
+05,Receiving Application,Optional,Required
+06,Receiving Facility,Optional,Optional
+07,Date/Time Of Message,Optional,Optional
+08,Security,Optional,Optional
+09,Message Type,Yes,Yes
+10,Message Control ID,Yes,Yes
+11,Processing ID,Yes,Yes
+12,Version ID,Yes,Yes
+13,Sequence Number,Optional,Optional
+14,Continuation Pointer,Optional,Optional
+15,Accept Acknowledgment Type,Optional,Optional
+16,Application Acknowledgment Type,Optional,Optional
+17,Country Code,Optional,Optional

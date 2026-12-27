@@ -1,0 +1,6 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+Record-Level Event Code,1,3,ID,R,,,0180,Record-Level Event Code. This will always be MUP.
+MFN Control ID,2,20,ST,C,,,,This field will be the station number and the transmission date/time.
+Effective Date/Time,3,26,TS,O,,,,Date/Time of Request
+Primary Key Value – MFE,4,200,NM,R,Y,,,Medical Center Station Number.
+Primary Key Value Type,5,3,ID,R,Y,,0355,The field will be CE for all segments.

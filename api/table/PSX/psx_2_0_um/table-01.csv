@@ -1,0 +1,50 @@
+Action to be Taken,Example
+1. Select the CMOP Drug/Item Management option.,Select CMOP Site Manager Menu Option: CMOP Drug/Item Management
+2. Next select the Drug Enter/Edit option.,Select CMOP Drug/Item Management Option: DRUG Enter/Edit
+3. Enter the old generic drug name. [The dispense unit is one box.],"Select DRUG GENERIC NAME: H3616 HOLLISTER #3616 5'S XA402 DRAINABLE POUCH/CONVEX BARRIER 1 1/2"""
+4. Mark the drug as an outpatient pharmacy item.,DO YOU WANT TO MARK THIS DRUG AS AN Outpatient Pharmacy ITEM? YES// Y (YES)
+"5. Edit the old drug name. [At this point, replace the first letter of the drug name with a lower case z plus the first letter of the drug name so it will not appear again unless requested.]",GENERIC NAME: HOLLISTER #3616 5'S// Replace H With zH Replace zHOLLISTER#3616 5'S
+6. Exit the option by entering an up-arrow (^) at the “MESSAGE” prompt. This will return you to the “Select DRUG GENERIC NAME” prompt.,"MESSAGE: DRAINABLE POUCH/CONVEX BARRIER 1 1/2"" Replace ^"
+7. Enter the new drug name. [Since this name will be overwritten with the VA Print name it can be named anything you prefer.],Select DRUG GENERIC NAME: HOL3616 ARE YOU ADDING 'HOL3616' AS A NEW DRUG (THE NTH)? Y (YES) DRUG NUMBER: 6528//<RET> DRUG VA CLASSIFICATION: <RET> DRUG FSN: <RET> DRUG NATIONAL DRUG CLASS:<RET> DRUG NON-FORMULARY:<RET> DRUG INACTIVE: <RET> DRUG MESSAGE: AVAILABLE AT CMOP. DRUG RESTRICTION: <RET>
+8. Again mark the new drug as an outpatient pharmacy item.,DO YOU WANT TO MARK THIS DRUG AS AN Outpatient Pharmacy ITEM? NO// Y (YES)
+9. Enter an up-arrow (^) to exit the option.,GENERIC NAME: HOL3616// ^ Select DRUG GENERIC NAME: ^
+NEXT. . .,
+"10. Enter VA FileMan. [If you do not have access to VA FileMan, give a list to your IRM contact displaying the name of the drug data is to be transferred from and the name of the drug you wish the data to be transferred to.]",Select CMOP Drug/Item Management Option: ^^FM VA FileMan VA FileMan Version 20.0
+11. Select the Transfer Entries option.,Select VA FileMan Option: TRANSFER ENTRIES
+12. Then select the Transfer File Entries option.,Select TRANSFER OPTION: TRANSFER FILE ENTRIES
+13. Enter DRUG into the “INPUT TO WHAT FILE “ prompt.,INPUT TO WHAT FILE: DRUG (4046) TRANSFER FROM FILE: DRUG// <RET>
+14. Enter the new drug in the “TRANSFER DATA INTO WHICH DRUG” prompt.,TRANSFER DATA INTO WHICH DRUG: HOL3616 [This is the new drug.]
+15. Enter the name of the old drug at the “TRANSFER FROM DRUG” prompt.,TRANSFER FROM DRUG: zHOLLISTER#3616 [This is the old drug.]
+16. Do not delete the old entry.,"WANT TO DELETE THIS ENTRY AFTER IT'S TRANSFERRED? NO// <RET> ...EXCUSE ME, THIS MAY TAKE A FEW MOMENTS..."
+"17. **IMPORTANT** Do not update the pointers. [This will edit all the prescriptions on file to the new drug, but will not edit the quantity.]","SINCE THE TRANSFERRED ENTRY MAY HAVE BEEN 'POINTED TO' BY ENTRIES IN THE 'DRUG' FILE,ETC., DO YOU WANT THOSE POINTERS UPDATED (WHICH COULD TAKE QUITE A WHILE)? NO// <RET>"
+NEXT. . .,
+18. Again select the CMOP Drug/Item Management option.,Select CMOP Site Manager Menu Option: CMOP Drug/Item Management
+19. Next select the Drug Enter/Edit option.,Select CMOP Drug/Item Management Option: DRUG Enter/Edit
+20. Enter the old drug name at the “Select DRUG GENERIC NAME” prompt.,Select DRUG GENERIC NAME: zHOLLISTER#3616 5'S
+21. Mark the drug as an outpatient pharmacy item.,DO YOU WANT TO MARK THIS DRUG AS AN Outpatient Pharmacy ITEM? NO// Y (YES)
+22. Press return (<RET>) at the “GENERIC NAME” prompt.,GENERIC NAME: zHOLLISTER#3616 5'S Replace <RET>
+"23. Enter a message. [This step is optional, but several medical centers have found it to be helpful for their Automated Data Processing Applications Coordinator (ADPAC.) When a drug is selected and this message appears, it should indicate to the user that the incorrect drug has been selected.]",MESSAGE:**INACTIVE**
+24. Enter ^SYNONYM to jump to the SYNONYM field.,"VA CLASSIFICATION: XA402// <RET> DEA,SPECIAL HDLG: S// ^SYNONYM"
+25. Enter the @ sign to delete all the synonyms from the old drug. [This is necessary to prevent calling up the old drug instead of the new one.],Select SYNONYM: H3616// @ SURE YOU WANT TO DELETE THE ENTIRE 'H3616'SYNONYM? Y (YES) SELECT SYNONYM: <RET> [This option has been abbreviated to save space.]
+"26. At the “INACTIVATE DATE” prompt, enter today’s date to inactivate the old drug.","INACTIVATE DATE: T (OCT 26, 1996)"
+27. Enter an up-arrow (^) at the “REORDER LEVEL” prompt to take you back to the “Select DRUG GENERIC NAME” prompt.,REORDER LEVEL: ^
+28. Select the new drug.,Select DRUG GENERIC NAME: HOL3616 XA402 Available at CMOP
+29. Accept the default of YES at the “DO YOU WANT TO MARK THE DRUG AS AN Outpatient Pharmacy ITEM” prompt.,DO YOU WANT TO MARK THIS DRUG AS AN Outpatient Pharmacy ITEM? YES// <RET>
+30. Continue to press return (<RET>) through the option.,GENERIC NAME: HOL3616// <RET> [This option has been abbreviated to save space.]
+31. Edit the DISPENSE UNIT and the DISPENSE UNITS PER ORDER UNIT to reflect the requirements of the VA Print Name,DISPENSE UNIT: BOX// EA DISPENSE UNITS PER ORDER UNIT: 1// 5
+32. Continue to press return (<RET>) to exit the option.,[This option has been abbreviated to save space.]
+"33. Select the CMOP Mark/Unmark (Single drug) option from the CMOP Drug/Item Management menu. The drug can now be marked for CMOP. It does not have to be matched to the NATIONAL DRUG file (#50.6) (NDF) if the old drug was matched. If it was not matched, you will have to match, verify, and merge the drug in NDF.","Select CMOP Drug/Item Management Option: CMOP Mark/Unmark (Single drug) This option allows you to choose entries from your drug file and helps you review your NDF matches and mark individual entries to send to CMOP. If you mark the entry to transmit to CMOP, it will replace your Dispense Unit with the VA Dispense Unit. In addition, you may overwrite the local drug name with the VA Print Name and the entry will remain uneditable."
+34. Enter the name of the new drug.,Select DRUG GENERIC NAME: HOL3616 XA402 Available at CMOP
+35. Information will display for the new drug.,"Local Drug Generic Name: HOL3616 ORDER UNIT: BX DISPENSE UNITS/ORDER UNITS: 5 DISPENSE UNIT: EA VA Print Name: POUCH,DRAINABLE,FIRST CHOICE H#3616 VA Dispense Unit: EA VA Drug Class: XA402"
+36. Enter YES to mark the drug to transmit to the CMOP.,Do you wish to mark this drug to transmit to CMOP? Enter Yes or No: YES
+37. Enter a quantity dispense message to assist the user inputting the prescription information.,QUANTITY DISPENSE MESSAGE: 5EA = 1 BOX = 30 DAY SUPPLY
+38. Enter YES to overwrite your local name.,Do you wish to overwrite your local name? Enter Yes or No: YES
+39. Press return (<RET>) to exit the CMOP Mark/Unmark (Single drug) option,Select DRUG GENERIC NAME:<RET>
+NEXT. . .,
+40. Select the CMOP Drug/Item Management option.,Select CMOP Site Manager Menu Option: CMOP Drug/Item Management
+41. Select the Drug Enter/Edit option.,Select CMOP Drug/Item Management Option: DRUG Enter/Edit
+42. Select the new drug generic name.,"Select DRUG GENERIC NAME: HOL3616 POUCH,DRAINABLE,FIRSTCHOICE H#3616"
+43. Mark the drug as an outpatient pharmacy item.,DO YOU WANT TO MARK THIS DRUG AS AN Outpatient Pharmacy ITEM? NO// Y (YES)
+44. Press return (<RET>) at the “GENERIC NAME” and “MESSAGE” prompts.,"GENERIC NAME: POUCH,DRAINABLE,FIRSTCHOICE H#3616 Replace <RET> MESSAGE: Available at CMOP// <RET>"
+45. Enter a quantity dispense message to assist the user inputting the prescription information.,QUANTITY DISPENSE MESSAGE: 5EA = 1 BOX = 30 DAY SUPPLY
+46. Exit the Drug Enter/Edit option.,"VA CLASSIFICATION:XA402// <RET> DEA, SPECIAL HDLG:S// ^"

@@ -1,0 +1,13 @@
+OPTION,NAME,MENU TEXT,# OF USERS,LAST USED,LAST BUILT
+EVE,,Systems Manager Menu,71,08/16/04,08/10/04
+XUCORE,,Core Applications,1,02/20/94,08/10/04
+LRMENU,,Laboratory DHCP Menu,1,09/30/95,08/10/04
+LR GET,,Phlebotomy menu,1,08/03/95,08/10/04
+LRWARDM,,Ward lab menu,1,06/21/93,08/10/04
+PSO MANAGER,,Outpatient Pharmacy Manager,1,02/26/98,08/10/04
+XMUSER,,MailMan Menu,4,,08/10/04
+RA OVERALL,,Rad/Nuc Med Total System ...,4,01/31/03,08/10/04
+SROMENU,,Surgery Menu,1,,08/10/04
+ORMGR,,CPRS Manager Menu,1,,08/10/04
+PSJU MGR,,Unit Dose Medications,1,07/15/93,08/10/04
+A4A0 TRNG COOR,MENU,ISC4 Trng Coordinator Menu,1,08/13/93,08/10/04

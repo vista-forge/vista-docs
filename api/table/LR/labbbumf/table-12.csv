@@ -1,0 +1,13 @@
+121,DONOR,CELLS+ANTI D(slide rgt),Field,Not,in,Use
+122,DONOR,CELLS+RH CTRL(slide rgt),Field,Not,in,Use
+123,DONOR,CELLS+ANTI D (37),Field,Not,in,Use
+124,DONOR,CELLS+RH CTRL (37),Field,Not,in,Use
+125,DONOR,CELLS+ANTI D (AHG),Field,Not,in,Use
+126,DONOR,CELLS+RH CTRL (AHG),Field,Not,in,Use
+127,DONOR,CELLS+ANTI D (AHG) CC,Field,Not,in,Use
+128,DONOR,CELLS+RH CTRL CC,Field,Not,in,Use
+141,DONOR,CELLS+ANTI A(slide),Field,Not,in,Use
+142,DONOR,CELLS+ANTI B(slide),Field,Not,in,Use
+143,DONOR,"CELLS+ANTI A,B(slide)",Field,Not,in,Use
+144,DONOR,PLASMA+A1 CELLS,Field,Not,in,Use
+145,DONOR,PLASMA+B CELLS,Field,Not,in,Use

@@ -1,0 +1,12 @@
+**Term**,**Definition**
+Assessment,"An instrument, measure, or other survey in the SCIDO application, such as the CHART-SF or the ASIA, after it has been completed and contains patient data"
+Audit Trail,A history of the changes made to a record including the name of the user who made the change
+Division,A subunit of the institution list.
+Institution,A hospital with or without subdivisions.
+Instrument,"A measurement form or questionnaire that is used to evaluate a patient’s impairments, medical complications, activities, participation, or satisfaction with life. The instrument does not contain data, but is used to capture data specifically related to one patient at a specified point in time"
+MH Assistant,Mental Health Assistant
+Outcomes,Documented results or changes in patient’s performance and conditions in relation to the interventions or services used
+Thin-client,"A simple client program, which relies on most of the function of the system being in the server, usually the Web browser in a Web domain"
+User,"An Administrator, a Clinician, or a Researcher who uses the application"
+VistA,Veterans Health Information System and Technology Architecture
+VistA MailMan,VistA’s electronic mail system

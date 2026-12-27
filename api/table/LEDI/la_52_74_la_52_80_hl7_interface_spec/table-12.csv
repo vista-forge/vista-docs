@@ -1,0 +1,21 @@
+Value,Description,VA Usage
+L,Below low normal,Used
+H,Above high normal,Used
+LL,Below lower panic limits,Used
+HH,Above upper panic limits,Used
+\<,Below absolute low-off instrument scale,Not Used
+\>,Above absolute high-off instrument scale,Not Used
+N,Normal (applies to non-numeric results),Not Used
+A,Abnormal (applies to non-numeric results),Used
+AA,"Very abnormal (applies to non-numeric results, analogous to panic limits for numeric results)",Not Used
+Null,"No range defined, or normal ranges do not apply",Used
+U,Significant change up,Not Used
+D,Significant change down,Not Used
+B,Better—use when direction not relevant,Not Used
+W,Worse—use when direction not relevant,Not Used
+For microbiology susceptibilities only,,
+S,Susceptible,Used
+R,Resistant,Used
+I,Intermediate,Used
+MS,Moderately susceptible,Used
+VS,Very susceptible,Used

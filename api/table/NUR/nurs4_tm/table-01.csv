@@ -1,0 +1,10 @@
+Menu,Menu Text,Staff Position
+NURS-SYS-MGR,Nursing System Manager's Menu,Nursing
+,,ADP Coordinator
+NURS-ADM,Administrator's Menu,Nursing
+,,Administration Staff
+NURS-ED,Nursing Educator's Menu,Nursing Education
+,,Staff
+NURS-QA,QA Coordinator's Menu,Q.A. Coordinator
+NURS-HN,Head Nurse's Menu,All Head Nurses
+NURS-RN,Staff Nurse Menu,All Staff Nurses

@@ -1,0 +1,16 @@
+Menu Text,Option Name,Description
+Manage orderable items,ORCM ORDERABLES MENU,This menu contains the options that facilitate entry and edit of orderable items for use in order dialogs and quick orders.
+Enter/edit prompts,ORCM PROMPTS,This option lets you create or change prompts for generic order dialogs.
+Enter/edit generic orders,ORCM ORDERS,This option lets you create or change generic text orders that may be placed on Add Orders menus; limited access to some clinical service ordering dialogs is also available through this option.
+Enter/edit quick orders,ORCM QUICK ORDERS,"This option lets you create or change quick orders. The dialog for creating a quick order is similar to a dialog for entering an order. The responses you enter will become the pre-defined responses for this quick order. End users will have the opportunity to edit these pre-defined responses, if desired."
+Edit personal quick orders by user,ORCM QUICK ORDERS BY USER,"This option lets you change all quick orders for a specific user. The dialog for creating a quick order is similar to a dialog for entering an order. The responses you enter will become the pre-defined responses for this quick order. End users will have the opportunity to edit these pre-defined responses, if desired."
+Enter/edit order sets,ORCM ORDER SETS,"This option lets you create or modify order sets, by combining a group of related quick orders into a single item."
+Enter/edit actions,ORCM ACTIONS,This option lets you create or change actions that may be placed on Add Orders menus.
+Enter/edit order menus,ORCM MENU,
+Assign Primary Order Menu,OR PARAM ADD MENU,This option is used to assign a primary order menu to users. A primary order menu must be assigned to each user in order to add orders using OE/RR. Examples of menus assigned to users are: ORZ ADD MENU CLINICIAN ORZ ADD MENU NURSE ORZ ADD MENU WARD CLERK
+Convert protocols,ORCM PROTOCOLS,"This option lets you convert any protocols that didn't get processed automatically or successfully by the CPRS order menu conversion, for use on Add Orders menus."
+Search/replace components,ORCM SEARCH/REPLACE,"This option lets you search for specific components on menus and replace or delete one or more instances of these components. Components include: quick orders, order sets, prompts, protocols, actions, etc."
+List Primary Order Menus,ORCM LIST ORDER MENUS,"This option lets you search for specific components on menus and replace or delete one or more instances of these components. Components include: quick orders, order sets, prompts, protocols, actions, etc."
+Disable/Enable order dialogs,ORCM DISABLE,This option lets you disable order dialogs so that execution will be prevented if selected; dialogs may also be re-enabled in this option.
+Update AP Order Dialogs,ORCM UPDATE AP DIALOGS,
+Quick Order report/conversion utilities,ORCM REPORT/CONV UTILITIES,This menu stores a list of Quick Orders reports and conversion utilities.

@@ -1,0 +1,18 @@
+Field Name,Type,Node; Piece,Description
+C_TBL_ELEMENT*,Pointer to SQLI_TABLE_ ELEMENT,0;1,Pointer to the table element entry that this column is associated with.
+C_FILE,Numeric,0;5,"Corresponding VA FileMan file number, if column was derived from a data dictionary field."
+C_WIDTH,Numeric,0;2,Maximum display width of column.
+C_SCALE,Numeric,0;3,"Default number of decimal points for NUMERIC data type only. If scale is specified as 0, the column is projected as INTEGER."
+C_FIELD,Numeric,0;6,"Corresponding VA FileMan field number, if column was derived from a data dictionary field."
+C_NOT_NULL,Set of codes,0;7,1 if column is required in VA FileMan; 0 if not.
+C_SECURE,Set of codes,0;8,Not yet implemented; for future use.
+C_VIRTUAL,Set of codes,0;9,"1 if column is derived from a computed field, 0 if not. If true, the corresponding field value must be retrieved using a DBS call (one is provided for this in the C_FM_EXEC field.)"
+C_PARENT,Pointer to SQLI_COLUMN(#1.5217),0;10,Populated if the global reference in the C_GLOBAL field is not a global root. Points to the column containing the next higher piece of the global reference (in C_GLOBAL) to which the current file level's key value and C_GLOBAL string should be appended to create the full global reference to the column's data. Null for computed field columns (no permanent storage). Null for IEN columns of top-level files (already at the highest level). Null for the first index subscript column of an index table.
+C_GLOBAL,Mumps,"Extract Storage node 1, 1-245","For columns with permanent storage, partial global reference for the node where the column's data is stored."
+C_PIECE,Numeric,0;11,For normally stored VA FileMan fields: The ^-delimited piece of the VA FileMan node field is stored in.
+C_EXTRACT_FROM,Numeric,0;12,For extract-storage type VA FileMan fields: The first character extract position of the VA FileMan node the field is stored in.
+C_EXTRACT_THRU,Numeric,0;13,For extract-storage type VA FileMan fields: The last character extract position of the VA FileMan node the field is stored in.
+C_COMPUTE_EXEC,Mumps,"Extract Storage node 2, 1-245",The internal M code VA FileMan uses to calculate a computed field's value. Warning: This code may depend on the existence of a full FileMan context; the code in C_FM_EXEC is a safer alternative.
+C_FM_EXEC,Mumps,"Extract Storage node 3, 1-245",M code to retrieve value of computed and pointer fields. Uses the DBS $$GET1^DIQ call to retrieve the field value.
+C_POINTER,Mumps,"Extract Storage node 4, 1-245","For columns derived from set of codes fields, this field contains the pairs of internal and external forms of each code separated by semicolons. The internal and external forms of a code are separated by colons. For example: y:YES;n:NO; For columns derived from pointer fields, this field contains the global root of the referenced file. For example: DIC(4,"
+C_OUTPUT_ FORMAT,Pointer to SQLI_OUTPUT_FORMAT,0;4,"Pointer to the output format to use for this column, if one is needed, if the external format of the data differs from the base format."

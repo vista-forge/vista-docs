@@ -1,0 +1,12 @@
+a\.,"The output order has been changed to print all the year summary pages,"
+,"then the equipment pages, then the detail pages sorted by project number,"
+,and finally the plan summary page.
+b\.,Network and VISN fields have been added to the ENG INIT
+,"PARAMETERS file. If these fields are populated using the ""ENG SITE"
+,"PARAMETERS Enter/Edit"" option, the information will be included in the"
+,header of the Five-Year Facility Plan report.
+c\.,The Year Summary page has been modified to include Lease projects.
+,Leases will be included in the year that corresponds to the FY RENT
+,STARTS. The ESTIMATED ANNUAL RENT will be shown in the cost
+,"column. Expedited leases will be printed, but will not be included in the"
+,count of leases.

@@ -1,0 +1,20 @@
+Emerging Pathogen update option Parameters Screens Prompts,Emerging Pathogen Parameter update option Screens Help Prompts
+Serology Lab Test (s),"Consider this synonymous with, chemistry, serology, hematology “blood/serum” tests. Results anticipated to be found here will have had a test done, under chemistry/hematology accession areas, even if physically performed in microbiology other areas. Select from the LABORATORY TEST file (#60)"
+Indicator,Select the code that will determine how to match lab results. ‘1’ FOR Use Reference Ranges ‘2’ FOR Contains ‘3’ FOR Greater Than ‘4’ FOR Less Than ‘5’ FOR Equal To
+Value,"Positive, etc. Answer must be 1-15 characters in length. This is a Free Text field."
+ICD-9,ICD-9 standardized code used nationwide in federal and non-federal/private health care facilities. Select from the ICDM-9 DIAGNOSIS file (#80).
+ICD Description,Title of ICD diagnosis
+ICD-10,ICD-10 standardized code used nationwide in federal and non-federal/private health care facilities. Select from the ICD DIAGNOSIS file (#80).
+Selected Etiology,"Consider synonymous with organism, final microbial diagnosis/isolate. Select from the ETIOLOGY FIELD file (61.2)."
+Antimicrobial Susceptibility,"Enter the Antimicrobial that will be used in screening out sensitive Etiologies (e.g., “Vancomycin” for Vancomycin Resistant Enterococcus). Select from the ANTIMICROBIAL SUSCEPTIBILITY file (#62.6)."
+NLT Code:,Displays the associated NLT code if linked. If no NLT Code is displayed use the Antimicrobial Link Update option.
+NLT Description,Displays the Description of the linked NLT code.
+Topography Selection,
+Include,"Selection of a Topography screens all others out except the ones selected. For ""ALL"" leave blank. Not to be used in conjunction with the exclude Topography selection. Select from the TOPOGRAPHY file (#61)."
+Exclude,Select the Topography to screen out. Not to be used in conjunction with the Include Topography selection. Select from the TOPOGRAPHY file (#61).
+Follow PTF:,Indicates if the PTF record will be followed until a discharge has been entered. Choose: ‘1’ FOR YES ‘0’ FOR NO
+Run Date:,Date that the last Auto Search/Extract processed.
+Run Cycle:,This field is currently not used. For future use.
+First Encounter:,Limits the output to the first encounter for the patient. Otherwise list all encounters. Choose: ‘1’ FOR YES ‘0’ FOR NO
+Protocol:,Defines the protocol used to define the output messages. Select from the EMERGING PATH PROTOCOL file (#69.4).
+General Description:,To review or edit the General Description use the <Enter> key instead of the<Tab> key.

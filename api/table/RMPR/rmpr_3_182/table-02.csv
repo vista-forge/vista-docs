@@ -1,0 +1,10 @@
+col_1,col_2
+Step,Action
+3,"At the **STATION: HINES, IL//** prompt, press **\<Enter\>** or change the station."
+4,"At the **VETERAN** prompt, press\<**Enter**\> if the correct veteran name is shown or enter the correct name."
+5,"At the **SUSPENSE FORM** prompt, press \<**Enter**\> to accept the default option."
+6,"At the **REQUESTOR** prompt, press \<**Enter**\> to accept the requestor shown or enter the correct requestor."
+7,"At the **DESCRIPTION OF ITEM/SERVICES:** prompt, press **\<Enter\>** to accept the description shown."
+8,"At the **Edit? NO//** prompt, type a **Y** for Yes to edit the description, and press **\<Enter.\>**"
+9,"In the text editor, revise the information as needed."
+10,"When complete, press the “**Num Lock”** key and then the “**E**” key to exit out of the text editor, save the data, and return to the Suspense Processing list."

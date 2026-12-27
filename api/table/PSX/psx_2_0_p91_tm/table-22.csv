@@ -1,0 +1,4 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,ITEM#,Description
+Acknowledgement Code,1,2,ID,R,,,0008,00018,Acknowledgement Code This will be CA.
+Message Control ID,2,20,ST,R,,,,,Message Control ID. This will be same as on the preceding MSH segment.
+Text Message,3,80,ST,O,,,,,This will be null.

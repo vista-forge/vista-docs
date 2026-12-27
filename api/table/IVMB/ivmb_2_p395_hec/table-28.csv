@@ -1,0 +1,4 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION
+1,10,ST,,,,Batch Message Count,Number of messages within the batch message
+2,80,ST,,,,Batch Comment,Not used at this time
+3,100,CM,,Y,,Batch Totals,Not used at this time

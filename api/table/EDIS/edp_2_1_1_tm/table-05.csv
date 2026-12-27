@@ -1,0 +1,10 @@
+Field Number,Field Name,Pointers,Cross References and Record Indices,Description
+.075,RESTORED BY DATE/TIME,,Triggered by ‘RESTORED BY’ field (.074),Date/Time: This holds the date/time when the patient was ‘restored’ to the board.
+.08,TIME IN,,,Time-and-date field: Contains the updated value of the patient’s arrival time (if updated)
+.09,TIME OUT,,,Time-and-date field: Contains the updated value of the patient’s departure time (if updated)
+.1,ARRIVAL MODE,Pointer to the Tracking Code file (#233.1),,"Pointer field: Points to the updated value of the source of the patient’s visit (a nursing home or hospital ward, for example—if updated)"
+.11,DISPOSITION,Pointer to the Tracking Code file (#233.1),,Pointer field: Points to the updated value of the patient’s disposition (if updated)
+.12,DELAY,Pointer to the Tracking Code file (#233.1),,Pointer field: Points to the updated reason that the patient’s stay exceeded the maximum stay limit (if updated)
+.14,CLINIC,Pointer to the Hospital Location file (#44),,Pointer field: Points to the updated value of the clinic location (if updated)
+2,COMPLAINT (LONG),,,Free-text field: Contains the updated value of the patient’s long complaint (if updated)
+3.2,STATUS,Pointer to the Tracking Code file (#233.1),,Pointer field: Points to the updated value of the patient’s status (if updated)

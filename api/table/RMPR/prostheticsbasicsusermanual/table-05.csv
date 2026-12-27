@@ -1,0 +1,17 @@
+Menu Option,Synonym,Option Name,Description
+Add/Edit Patient to Prosthetics,AP,RMPR ADD PATIENT,This option will add a new patient to the PROSTHETICS PATIENT file (#665). You may also edit existing patient data using this option.
+Enter Prosthetic Disability Code to 2319,DIS,RMPR DIS ENTRY,This will add or delete Disability Codes to be counted on AMIS.
+Delete Prosthetic Disability Code from 2319,REM,RMPR DEL CODE,Mark Disability Code from patient's VAF 10-2319 as deactivated.
+Enter/Edit Prosthetic Item Master,EN,RMPR ADD ITEM MASTER,"This option adds a new Item Record to File 661, PROS ITEM MASTER."
+IFCAP Utilities,IF,RMPR VEN/ITEM,Menu for IFCAP Vendor and Item Edit options.
+Purge Obsolete Data,PGE,RMPR PURGE MENU,Prosthetic Purging Options Placed ‘Out of Order’ per patch RMPR*3.0*216.
+Purged Aged Purchasing Transactions,PAG,RMPR PURGE AGED,Prosthetics Purge Aged Purchasing Transactions RMPR*3.0*216 moved the option to be under the Utilities Menu as a standalone option.
+Purge Closed Purchasing Transactions,PCL,RMPR PURGE CLOSED,Purges Prosthetics 1358 File (#664) closed transaction. RMPR*3.0*216 placed the option ‘Out of Order’.
+Purge Cancelled Transactions,PCX,RMPR PURGE CANCELLED,Purges cancelled transactions. RMPR*3.0*216 placed the option ‘Out of Order’.
+Purge Suspense Records,PSU,RMPR PURGE SUS,Purges suspense records. RMPR*3.0*216 placed the option ‘Out of Order’.
+Flag Item as Returned/Condemned,RC,RMPR RETURN,"This will place items as returned, condemned, turned-in, lost or broken. To review this data once entered, review the patient's VAF 10-2319 record on the third screen."
+Edit Returned/ Condemned Item,RE,RMPR RETURNED EDIT,This option will allow users to edit or delete items that have been flagged as returned or condemned.
+RMPR file cleansing for field lengths,FCLN,RMPR FILE CLEANSING,This option was created temporarily to be used by sites that the VistA data dictionary for FileMan.
+Enter/Edit Site Parameters,SP,RMPR SITE MENU,To enter/edit station Prosthetics site parameters.
+Display Prosthetic PO Information,WD,RMPR WH DISPLAY,This option will display purchase order information that does not contain patient name or sensitive information.
+Purge Aged Purchasing Transactions,PAG,RMPR PURGE AGED,"Purge Prosthetics 1358 File (#664) Orders, of aged transactions based on the same order purged from the Procurement & Accounting Transactions File (#442)."

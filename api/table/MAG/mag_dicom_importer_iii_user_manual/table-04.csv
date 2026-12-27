@@ -1,0 +1,20 @@
+**Term**,**Definition**
+cPACS,Commercial PACS (see the definition for PACS)
+CPRS,Computerized Patient Record System
+Data Sources,Database structures or files that contain required information.
+Decryption,A security tool used to decode protected information.
+DICOM,"Digital Imaging and Communications in Medicine – a protocol for sharing and viewing medical images. DICOM has traditionally been used for radiology images, and most recently used for images in other specialties such as cardiology, dental, gastrointestinal endoscopy, and ophthalmology."
+DICOM Correct,The name assigned to the software routine used to correct DICOM objects that fail processing on the DICOM Gateway.
+DICOM Gateway,Interface between VistA and external DICOM Application Entity
+DICOMDIR,A file that is a unique and mandatory DICOM Directory file that contains the Media Storage Directory SOP Class as described in DICOM PS 3.10 2008.
+Direct Import,"Copying DICOM objects from an external media bundle, matching it to the VA study, updating necessary data sources, and sending the objects to the HDIG for processing, bypassing Importer III Persistent Storage."
+DoD,Department of Defense
+DVD,Digital Versatile Disc
+EMR,Electronic Medical Record
+Encryption,The translation of data into a form that is unintelligible without a deciphering mechanism.
+GUI,Graphical User Interface
+HDIG,Hybrid DICOM Imaging Gateway – A gateway that runs both the legacy gateway and the VISA gateway.
+High Impact Systems,"An information system in which a least one security objective (that is, confidentiality, integrity, or availability) is assigned a FIPS 199 potential impact value of high."
+HIPAA,Health Insurance Portability and Accountability Act
+HIS,Hospital Information System
+IEN,Internal Entry Number

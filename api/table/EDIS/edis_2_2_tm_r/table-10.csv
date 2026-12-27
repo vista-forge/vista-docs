@@ -1,0 +1,27 @@
+Field Number,Field Name,Pointers,Cross References,Description
+.01,NAME,,232.72^B,Free-text field (required): Indicates the name of the worksheet component.
+.02,LABEL,,C (#892),Free-text field (required): This holds the label for the worksheet component.
+.03,DATA PROVIDER,,,Free-text Computed field: PACKAGE::CLASS
+.04,TYPE,,,Set of codes: ‘R’ – Reference ‘V’ - Visit
+.05,MONIKER,,,Free-text field: Unknown purpose
+.06,WIDGET NAME,Pointer to EDP Worksheet Component Type file #232.73,,Pointer
+.07,PACKAGE LINK,Pointer to Package file #9.4,,Pointer
+.08,VALUE,,,Free-text field
+.09,SUMMARY LABEL,,,Free-text field
+.1,SUMMARY ORDER,,,NUMBER
+.11,AVAILABLE,,,Set of codes: ‘1’ – True ‘0’ – False
+.12,VISIBILITY TRIGGER,,,Free-text field
+1.1,ASSOCIATED FILE,,,Free-text field
+1.2,ASSOCIATED FIELD,,,Free-text field
+1.3,LOAD EVENT,,,Free-text field
+2.1,LOAD API,,,Free-text field
+2.2,SAVE API,,,Free-text field
+3,ALTERNATE LOAD LOGIC,,,Free-text field
+3.1,PREVIEW TAG,,,Free-text field
+3.2,PREVIEW ROUTINE,,,Free-text field
+4,ALTERNATE SAVE LOGIC,,,Free-text field
+5,PARAMETERS,Multiple (#232.725),,Free-text field
+6,DEFAULT VALUE,,,Free-text field
+7,REQUIRED COMPONENTS,Multiple to #232.727,,
+8,ROLES,Pointer to #232.728,,
+9,VALIDATOR,Pointer to #232.729,,

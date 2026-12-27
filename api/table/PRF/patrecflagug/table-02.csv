@@ -1,0 +1,42 @@
+TERM,DEFINITION
+API,Application Program Interface
+ASU,Authorization/Subscription Utility
+BRD,Business Requirements Document
+COMPUTERIZED PATIENT RECORD SYSTEM (CPRS),"An integrated, comprehensive suite of clinical applications in VistA that work together to create a longitudinal view of the veteran’s Electronic Medical Record (EMR). CPRS capabilities include a Real Time Order Checking System, a Notification System to alert clinicians of clinically significant events, Consult/Request tracking and a Clinical Reminder System. CPRS provides access to most components of the patient chart."
+CPT,Current Procedural Terminology
+CR,Clinical Reminders
+DBIA,Database Integration Agreement
+DRG,Diagnostic Related Group
+GMTS,Health Summary namespace
+GUI,Graphic User Interface
+HL7,Health Level Seven
+ICR,Integration Control Reference
+IRT,Incomplete Records Tracking
+IVMH,Improve Veteran Mental Health
+MENTAL HEALTH TREATMENT COORDINATOR (MHTC),"The liaison between the patient and the mental health system at a VA site. There is only one Mental Health treatment coordinator per patient and they are the key coordinator for behavioral health services care. For more information about the MH treatment coordinator’s responsibilities, see VHA Handbook 1160.1, “Uniform Mental Health Services in VA Medical Centers for Clinics,” page 3-4. Note: In the handbook, the MHTC is called the Principal Mental Health Provider."
+MH,Mental Health
+MHA3,Mental Health Assistant 3 package
+MHTC,Mental Health Treatment Coordinator
+NO SHOW,A person who did not report for a scheduled clinic visit without prior notification to the medical center.
+NON-COUNT,A clinic whose visits do not affect AMIS statistics.
+NSR,New Service Request
+OE/RR,Order Entry/Results Reporting
+OPC,Outpatient Clinic
+OR,CPRS Order Entry/Results Reporting namespace
+PAI,Patient Assessment Instrument
+PCE,Patient Care Encounter
+PCMM,Primary Care Management Module
+PRF,Patient Record Flag
+PRINCIPAL MENTAL HEALTH PROVIDER (PMHP),See MH Treatment Coordinator (MHTC)
+PTF,Patient Treatment File
+PX,Patient Care Encounter namespace
+PXRM,Clinical Reminders package namespace
+ROUTING SLIP,"When printed for a specified date, it shows the current appointment time, clinic, location, and stop code. It also shows future appointments."
+RPC,Remote Procedure Calls
+RSD,Requirements Specification Document
+SBR,Suicide Behavior Report
+SME,Subject Matter Expert
+STOP CODE,A three-digit number corresponding to an additional stop/service a patient received in conjunction with a clinic visit. Stop code entries are used so that medical facilities may receive credit for the services rendered during a patient visit.
+TIU,Text Integration Utility
+TSR,Treating Specialty Report
+VHA,Veterans Health Administration

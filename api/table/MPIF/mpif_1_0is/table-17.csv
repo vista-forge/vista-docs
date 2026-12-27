@@ -1,0 +1,11 @@
+Value,Description
+MPI,"When originating from MPI and the message type is the response to the query via the Direct Connect. This is also used for the QBP~Q22 query to the MPI and the responding RSP~K22. When the HLO messages are sent from the MPI for the message types A24, A31 and A43 MPI is also sent."
+MPI_LOAD,When originating from facility and the message type is a query via the Direct Connect.
+MPIF CMOR CHNG,This will be used when communicating a CMOR change via an ADT-A31 message.
+MPIF CMOR RSLT,This will be used when communicating a CMOR Change via an ADT-A31 message.
+MPIF TRIGGER,"When originating from facility or the MPI and the message type is ADT-A24, ADT-A31 (MPI update message), ADT-A37, or ADT-A43."
+MPIF TRIGGER,When originating from facility and the message type is ADT-A24 or ADT-A28.
+MPI-STARTUP,For batch queries.
+RG ADT,"When originating from facility and the message type is ADT-A01, ADT-A03, ADT-A04, and ADT-A08 messages."
+RG CIRN,This will be used when sending a change of CMOR ADT-A31 message.
+VAFC TRIGGER,When originating from facility or MPI and the message type is MFN-M05 Treating Facility Master file update message

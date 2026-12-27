@@ -1,0 +1,11 @@
+col_1,"Adding students: It is suggested that all students in a discipline share the same HBPC provider number (e.g., all RN students should be 200). HBPC is only concerned with the amount of work done by students for a discipline, not the individual who did it. However, if your site wants individual names, then each student name must be entered into the HBHC Provider file through this option and given a provider number. Reusing provider numbers: It is not advisable to reuse non-student provider numbers even though the local system can distinguish between different provider names. Austin only uses provider numbers, not the names; so work done by two different providers with the same number will appear as if one person did the work."
+,
+Are you adding ...,"After entering the provider number, answer Yes to the ""Are you adding ..."" prompt."
+HBHC Provider Name,"Enter the name of the provider (LAST NAME,FIRST NAME). This is a required entry."
+1HBHC Provider HBHC Team,Enter the name of the team to which the provider is assigned. Every site should have at least one team. Enter ?? to see a list of teams for selection. This is a required entry. Teams are created using the option Team File Data Entry.
+"The provider name is repeated as a default answer. Press the <RET> or <Enter> key to accept the default. (e.g., PROVIDER NAME: HBPCPROVIDER,ONE// <RET>)",
+Degree,This is a free text field (1-15 characters) for entry of the provider's degree.
+Grade/Step,"Enter the grade and step of the provider. Format the entry as nn/nn or xxx/nn where n is a number and x is a number or alphabetic character (e.g., 11/4 for grade 11, step 4. SR/11 for Senior grade, step 11.)"
+FTEE on HBHC,Enter 0 through 1. Can be up to 2 decimal points but not greater than 1.
+"The HBHC Team selected above is shown as a default. Press the <RET> or <Enter> key to accept the default. (e.g., HBHC TEAM: HINES TEAM 2// <RET>)",
+2Inactive Provider Number,Providers should only have one active Provider Number. Use this field to distinguish between active and inactive numbers for a provider. Providers flagged as Inactive will not be selected when resolving provider numbers from PCE to the HBHC Visit file.

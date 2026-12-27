@@ -1,0 +1,14 @@
+IU#,Functionality,Description of Intended Uses
+D49,Donor-Processing/TTD Marker Testing,"Generation of worklists for any of the tests. These lists include any incomplete testing, i.e., unit IDs for which there are no test results or which were added back to the worklist pending completion of repeat and/or confirmatory testing."
+D50,Donor-Processing/TTD Marker Testing,"Automatic generation of a bulletin detailing the test result sent to all holders of a specific security key. If the results of the transfusion transmitted disease marker testing are entered as anything other than “negative” or “non-reactive” for units that have already been released to inventory on an emergency basis, regardless of the donation type."
+D51,Donor-Processing/TTD Marker Testing,Restriction on the level of security access required to edit result interpretations after components have been released to inventory.
+D52,Donor-Processing/TTD Marker Testing,Reports of donor testing results to allow data review before the actual labeling of the donor units if so desired.
+D53,Donor Phenotyping,"Use of a standardized coding system, i.e. SNOMED, for identifying both RBC and HLA antigens and antibodies"
+D54,Donor Phenotyping,Prevention of data entry which makes the same antigen both ‘present’ and ‘absent’.
+D55,Donor-Labeling/Release,No release of “duplicate” unit IDs to inventory.
+D56,Donor-Labeling/Release,Release of units to inventory prohibited if no current ABO/Rh results exist.
+D57,Donor-Labeling/Release,Transfer of selected data from the BLOOD DONOR file (#65.5) to the BLOOD INVENTORY file (#65) as detailed above.
+D58,Donor-Labeling/Release,Release of units to inventory prohibited if the check of the current ABO/Rh results for the specific donor unit against the donor’s historical record indicate a discrepancy and the ABO/RH recheck data is to be transferred to the BLOOD INVENTORY file (#65) when the unit is released.
+D59,Donor-Labeling/Release,"Automatic generation of a bulletin detailing the test result sent to all holders of a specific security key. If the check of the current ABO/Rh results for the specific donor unit against the donor’s historical record indicate a discrepancy, but the ABO/RH recheck data is NOT to be transferred to the BLOOD INVENTORY file (#65) when the unit is released."
+D60,Donor-Labeling/Release,"Detailed reports of donor’s historical ABO/RH, permanent deferral (if appropriate), test results and component information for review prior to labeling and/or for hard copy documentation."
+D61,Donor-Labeling/Release,"Evaluation of TTD marker testing results such that release of homologous, directed donor and therapeutic phlebotomy units with positive disease marker testing results is prevented."

@@ -1,0 +1,69 @@
+Elements,Attributes,col_3,Content
+currentProvider,code,,NEW PERSON (#200) ien
+,name,,NEW PERSON (#200) Name
+,officePhone,,NEW PERSON (#200) Office Phone
+,analogPager,,NEW PERSON (#200) Voice Pager
+,fax,,NEW PERSON (#200) Fax Number
+,email,,NEW PERSON (#200) Email Address
+,taxonomyCode,,PERSON CLASS (#8932.1) X12 Code
+,providerType,,PERSON CLASS (#8932.1) Provider Type
+,classification,,PERSON CLASS (#8932.1) Classification
+,specialization,,PERSON CLASS (#8932.1) Area of Specialization
+,service,,NEW PERSON (#200) Service/Section
+dose **\***,dose,,string
+,units,,string
+,unitsPerDose,,number
+,noun,,string
+,route,,MEDICATION ROUTES (#51.2) Abbreviation
+,schedule,,ADMINISTRATION SCHEDULE (#51.1) Name
+,duration,,string
+,conjunction,,"**A**, **T**, or **E**"
+,doseStart,,VA FileMan **date.time**
+,doseStop,,VA FileMan **date.time**
+,order,,ORDER (#100) ien
+facility,code,,INSTITUTION (#4) Station Number
+,name,,INSTITUTION (#4) Name
+form,value,,DOSAGE FORM (#50.606) Name
+id,value,,ORDER (#100) ien
+IMO,value,,boolean (**1** or **0**)
+indication,value,,string
+location,code,,HOSPITAL LOCATION (#44) ien
+,name,,HOSPITAL LOCATION (#44) Name
+medID,value,,"NON-VERIFIED ORDERS (#53.1) ien\_“P;I”, or UNIT DOSE ORDERS (#55.06) subfile ien\_“U;I”"
+name,value,,"PHARMACY ORDERABLE ITEM (#50.7) Name, Form"
+ordered,value,,VA FileMan **date.time**
+orderID,value,,ORDER (#100) ien
+orderingProvider,code,,NEW PERSON (#200) ien
+,name,,NEW PERSON (#200) Name
+,officePhone,,NEW PERSON (#200) Office Phone
+,analogPager,,NEW PERSON (#200) Voice Pager
+,fax,,NEW PERSON (#200) Fax Number
+,email,,NEW PERSON (#200) Email Address
+,taxonomyCode,,PERSON CLASS (#8932.1) X12 Code
+,providerType,,PERSON CLASS (#8932.1) Provider Type
+,classification,,PERSON CLASS (#8932.1) Classification
+,specialization,,PERSON CLASS (#8932.1) Area of Specialization
+,service,,NEW PERSON (#200) Service/Section
+parent,value,,ORDER (#100) ien
+pharmacist,code,,NEW PERSON (#200) ien
+,name,,NEW PERSON (#200) Name
+product **\***,code,,DRUG (#50) ien
+,name,,DRUG (#50) Generic Name
+,role,,**D**
+,concentration,,string
+,order,,ORDER (#100) ien
+,class,code,VA DRUG CLASS (#50.605) Code
+,,name,VA DRUG CLASS (#50.605) Classification
+,,vuid,VA DRUG CLASS (#50.605) VUID
+,vaGeneric,code,VA GENERIC (#50.6) ien
+,,name,VA GENERIC (#50.6) Name
+,,vuid,VA GENERIC (#50.6) VUID
+,vaProduct,code,VA PRODUCT (#50.68) ien
+,,name,VA PRODUCT (#50.68) Name
+,,vuid,VA PRODUCT (#50.68) VUID
+sig,value,,string
+start,value,,VA FileMan **date.time**
+status,value,,"**active**, **hold**, **historical**, or **not active**"
+stop,value,,VA FileMan **date.time**
+vaStatus,value,,ORDER STATUS (#100.01) Name
+vaType,value,,I

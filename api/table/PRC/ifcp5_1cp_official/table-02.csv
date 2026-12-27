@@ -1,0 +1,11 @@
+Domain Name,Purpose,Security Key,Mail group
+Redacted (not in use),CALM,N/A,CLM
+Redacted,Code Sheets,N/A,CLI
+Redacted,Receiving Reports,PRCFA TRANSMIT,CLM
+Redacted,DLA,PRCHPM CS TRANSMIT,DLA
+Redacted,Sends EDI orders to AAC,XMQ-EDP,EDP
+Redacted,ISMS,N/A,ISM
+Redacted,Log,PRCHPM CS TRANSMIT,LOG
+Redacted,Vendor,PRCFA TRANSMIT,MDY
+Redacted,ISMS,N/A,OGR
+Redacted,,N/A,PRC

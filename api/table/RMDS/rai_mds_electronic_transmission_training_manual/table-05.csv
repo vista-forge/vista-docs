@@ -1,0 +1,14 @@
+ERROR NUMBER,ERROR MESSAGE,ERROR DESCRIPTION
+-218,AB1 should be no more than 21 days earlier than ASMT_LCK date.,AB1 (Date of entry) should be no more than 21 days earlier than ASMT_LCK date (the date that all of Sections A through V except for the care planning items are completed).
+-219,AB1 should be no more 21 days earlier than VB4 date.,AB1 (date of entry should be no more than 21 days earlier than VB4 (RAP care plan signature date).
+-220,AB1 should be no more than 28 days earlier than CARE_LCK date.,AB1 (Date of entry) should be no more than 28 days earlier than CARE_LCK date (the date that all sections of the MDS record and care planning decisions are completed).
+-221,A3a should be no more than 14 days earlier than R2b date.,A3a (Last Day of MDS observation period) should be no more than 14 days earlier than R2b date (Date RN coordinator signed assessment as complete).
+-222,A3a should be no more than 14 days earlier than VB2 date.,A3a (Last Day of MDS observation period) should be no more than 14 days earlier than VB2 date (RAP assessment signature date).
+-223,A3a should be no more 21 days earlier than ASMT_LCK date.,A3a (Last Day of MDS observation period) should be no more than 21days earlier than ASMT_LCK date (the date that all of Sections A through V except for the care planning items are completed).
+-224,A3a should be no more 21 days earlier than VB4 date.,A3a (Last Day of MDS observation period) should be no more than 21 days earlier than VB4 date (RAP care plan signature date).
+-225,A3a should be no more than 28 days earlier than CARE_LCK date.,A3a (Last Day of MDS observation period) should be no more than 28 days earlier than CARE_LCK date (the date that all sections of the MDS record and care planning decisions are completed).
+-226,R2b should be no more than 14 days after A3a date.,R2b (Date the RN coordinator signed the assessment as complete) should be no more than 14 days after A3a date (Last Day of MDS observation period).
+-227,R2b should be no more than 21 days earlier than ASMT_LCK date.,R2b (Date the RN coordinator signed the assessment as complete) should be no more than 21 days earlier than the ASMT_LCK date (the date that all Sections A through V except for the care planning items are completed).
+-228,R2b should be no more than 21 days earlier than VB4 date.,R2b (Date the RN coordinator signed the assessment as complete) should be no more than 21 days earlier than VB4 date (RAP care plan signature date).
+-229,R2b should be no more than 28 days earlier than CARE_LCK date.,R2b (Date the RN coordinator signed the assessment as complete) should be no more than 28 days earlier than the CARE _LCK date (the date that all sections of the MDS record and care planning decisions are completed).
+-230,VB2 should be no more 14 days after A3a date.,VB2 (RAP assessment signature date) should be no more than 14 days after A3a date (Last Day of MDS observation period).

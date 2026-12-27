@@ -1,0 +1,11 @@
+STEP,EXPECTED RESULT,ACTION,OUTCOME,COMMENTS
+4,The following is displayed: Select BLOOD INVENTORY UNIT ID: 49LZ02273 BPOS AS-1 RED BLOOD CELLS AS-1 RED BLOOD CELLS POS B POS AS-1 RED BLOOD CELLS,Enter a valid CODABAR Unit ID “49LZ02273” at the prompt.,,
+5,The following is displayed: Select RBC ANTIGEN PRESENT: <CR> Select RBC ANTIGEN ABSENT: <CR>,Select <CR> at both ANTIGEN prompts.,,
+6,The following is displayed: CMV ANTIBODY: NEG NEG,Enter “NEG” at the prompt.,,
+7,The following is displayed: Select HLA ANTIGEN PRESENT: <CR> Select HLA ANTIGEN ABSENT: <CR>,Select <CR> at both ANTIGEN prompts.,,
+8,The following is displayed: Select BLOOD INVENTORY UNIT ID: 49LZ02275 BPOS AS-1 RED BLOOD CELLS AS-1 RED BLOOD CELLS POS B POS AS-1 RED BLOOD CELLS,Enter a valid CODABAR Unit ID “49LZ02275” at the prompt.,,
+9,The following is displayed: Select RBC ANTIGEN PRESENT: C,Enter “C” at the prompt. note: select “C” if presented with a list.,,
+10,The following is displayed: Select RBC ANTIGEN ABSENT: K,Enter “K” at the prompt. note: select “K” if presented with a list.,,
+11,The following is displayed: CMV ANTIBODY: POS POS,Enter “POS” at the prompt.,,
+12,The following is displayed: Select HLA ANTIGEN PRESENT: <CR> Select HLA ANTIGEN ABSENT: <CR>,Select <CR> at both ANTIGEN prompts.,,
+13,The following is displayed: Select BLOOD INVENTORY UNIT ID: <CR>,Select <CR> until you return to the Blood Bank menu.,,

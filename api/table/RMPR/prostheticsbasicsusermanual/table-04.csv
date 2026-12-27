@@ -1,0 +1,10 @@
+Menu Option,Synonym,Option Name,Description
+Edit 2319,ED2,RMPR EDIT 2319,This option will allow limited editing of purchasing and stock issue transactions recorded on a patient’s VAF 10-2319.
+"EDIT 2319 (Vendor, QTY, Cost)",ED2C,RMPR EDIT 2319 VENDOR/QTY/COST,"This option will allow users with the RMPRSUPERVISOR key to edit Vendor, Qty & cost."
+Edit Purchase Card Transaction,EDPC,RMPR4 EDPC,This option will edit the 2421PC form once it has been created.
+Add Historical Data,HI,RMPR HIS DATA,This option will allow posting an item to the patient’s VAF 10-2319 without counting on AMIS.
+Delete Historical Data,HID,RMPR HIS DEL,This option deletes historical data.
+List Open 1358 Prosthetic Transactions,LI,RMPR PRINT OPEN TRANS,This option lists VAF 1358 transactions that have not been closed out.
+List Open 1358 Transactions by Initiator,LII,RMPR PRINT OPEN TRANS INIT,"This option will print open 1358 transactions in the Prosthetics package, sorted by initiator."
+List Open Purchase Card Transactions,LPC,RMPR4 LIST OPN,"This menu will print all open Purchase Card Transactions. The Purchase Card Number will be encrypted, except for the creator and supervisor."
+List Open Purchase Card Transactions by Initiator,LPCI,RMPR4 LIST OPEN BY INIT,"This option will print the open Purchase Card Transactions by Initiator, sorted by transaction date."

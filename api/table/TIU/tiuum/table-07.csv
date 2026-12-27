@@ -1,0 +1,13 @@
+Type of Document,Caption,Use
+PROGRESS NOTES,SSN,Required by filing routine
+,VISIT/EVENT DATE,Required by filing routine. The patient record indicated by the SSN is checked for a matching visit or event.
+,TITLE,Required by filing routine
+,LOCATION,Required by filing routine
+,AUTHOR,Generates missing field error
+,DATE/TIME OF DICT,Generates missing field error
+DISCHARGE SUMMARY,PATIENT SSN,Required by filing routine
+,DATE OF ADMISSION,Required by filing routine. The patient record indicated by the SSN is checked for a matching admission date.
+,DICTATED BY,Generates missing field error
+,DICTATION DATE,Generates missing field error
+,ATTENDING PHYSICIAN,Generates missing field error
+,URGENCY,Generates missing field error

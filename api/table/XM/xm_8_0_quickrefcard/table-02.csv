@@ -1,0 +1,19 @@
+Action Code,Description
+?,Display a summary list of messages.
+??,Display a detailed list of messages.
+?string,Search for messages in this basket whose subject contains a certain keyword or phrase.
+n,"Read message ""n,"" where ""n"" is a sequence number in this basket or an internal message ID of any message on the system."
+C,"Change a mail basket's name (except for the ""IN"" and ""WASTE"" baskets)."
+D,Delete messages from this basket.
+F,Forward messages from this basket.
+FI,Filter messages in this basket.
+H,Print messages without a header.
+I,Ignore this message and go to the next one in this basket.
+L,"Make messages ""new"" at a later date and time."
+N,List all new messages in this basket.
+P,Print messages with a header.
+Q,Query (Search for) messages in this basket.
+R,"Resequence the order of messages in this basket (remove the ""gaps"")."
+S,Save messages to another basket.
+T,Terminate messages from this basket.
+X,Toggle the transmit priority in remote message queues (POSTMASTER only).

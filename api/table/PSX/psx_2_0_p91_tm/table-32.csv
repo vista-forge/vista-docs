@@ -1,0 +1,6 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,TBL,Description
+Drug Name,1,40,ST,R,N,,The free text drug name. (VA PRINT NAME).
+Number of Refills,2,3,NM,R,N,,Total number of remaining refills.
+Expiration Date,3,26,TS,R,N,,Prescription expiration date.
+Rx Number,4,20,ST,R,N,,This is the prescription number as assigned by the originating pharmacy.
+Barcode,5,20,ST,R,N,,This field is used by the VA pharmacy system to produce a barcode value that is recognized on the medical system. This barcode is used to enter the next refill.

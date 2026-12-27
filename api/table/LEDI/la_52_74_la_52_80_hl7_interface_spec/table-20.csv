@@ -1,0 +1,4 @@
+Seq,Len,DT,R/O/C,VA R/O/C,RP#,TBL#,Element Name
+1,4,SI,O,R,,,Set ID - Patient Visit
+2,1,IS,R,R,,0004,Patient Class
+3,80,PL,O,RE,,,Assigned Patient Location

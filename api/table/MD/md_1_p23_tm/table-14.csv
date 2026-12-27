@@ -1,0 +1,12 @@
+Field Name,Field Number,Format,Description
+OBS_ID,"704.117,.01",FREE TEXT (38 char),"This is a Globally Unique IDentifier (GUID) for this entry. This is maintained nationally so it is the same throughout the enterprise. A sample OBS ID could be ""{69DBD11E-9A8C- 4ECE-AFA4-73947218807D}""."
+PARENT_ID,"704.117,.02",POINTER TO OBS FILE (#704.117),This identifies the parent observation in the case of a complex observation.
+FACILITY_ID,"704.117,.03",POINTER TO DOMAIN FILE (#4.2),This identifies the domain (file #4.2) relevant to this observation (#.01).
+HOSPITAL_LOCA TION_ID,"704.117,.04",POINTER TO HOSPITAL LOCATION FILE (#44),This identifies the hospital location (file #44) relevant to this observation (#.01).
+OBSERVED_DAT E_TIME,"704.117,.05",DATE,This is the date/time this observation (#.01) took place.
+OBSERVED_BY_I D,"704.117,.06",POINTER TO NEW PERSON FILE (#200),This identifies the person (file #200) that made this observation.
+TERM_ID,"704.117,.07",POINTER TO TERM FILE (#704.101),"This identifies the type of observation. This ""type"" is an entry in the TERM File (#704.101). A sample TERM ID here could reference the term ""SYSTOLIC PRESSURE""."
+PATIENT_ID,"704.117,.08",POINTER TO PATIENT FILE (#2),This identifies the PATIENT (file #2) for whom this observation (#.01) was taken.
+STATUS,"704.117,.09",SET '0' FOR Unverified; '1' FOR Verified; '2' FOR Archived; '3' FOR Purged; '4' FOR Corrected; '5' FOR Removed;,This field indicates the current status of this observation (#.01).
+SVALUE,"704.117,.1",FREE TEXT (1 – 250 char),"This field represents the value of the observation (#.01). A sample SVALUE could be ""122/55""."
+SOURCE,"704.117,.21",FREE TEXT (1 – 50 char),"This field is the source of the SVALUE (#.1). A sample SOURCE could be ""instrument"" or ""CP Flowsheets""."

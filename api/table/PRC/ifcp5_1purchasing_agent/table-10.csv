@@ -1,0 +1,16 @@
+"Status of Request, Transaction, or Purchase Order",The request is pending action at node number
+Assigned to PPM Clerk,17
+Assigned to Purchasing Agent,19
+Awaiting Payment,"37 through 42, depending on order"
+Cancelled – 1358 Cancelled,"Rejected at 6. Start from scratch. Either the Control Point User cancelled the IFCAP 2237 request, or the Contracting Officer in eCMS cancelled the 2237 that was sent to eCMS for processing."
+Complete Order Received,35 or 36.
+Complete Order Received (Amended),"Same as above, just that the Purchasing Agent has amended the Purchase Order."
+Complete Order Received But Not Obligated,"Past 32 or 33, but 23 or 24 has been skipped. Talk to the Accounting Technician."
+Forward to Imprest Funds Agent,19
+Held for Review in Personal Prop.,17
+Held in P&C Pending Return of Quotations,19
+Issue Pending Delivery From Warehouse,"29, 46 or END."
+Issue Request Pending Fiscal Action,"This status is not used. Currently, Fiscal Service does not process issue book orders."
+Obligated - 1358,20
+Obligated - Awaiting Invoice,27
+Order Not Completely Prepared,19. The Purchasing Agent has assigned a Purchase Order number to it but has not transmitted it to the Accounting Technician yet.

@@ -1,0 +1,29 @@
+Segment,Piece,Description / Field Name,Data,Data Type
+MSH,1,Field Separator,|,String
+,2,Encoding Characters,^~\\,String
+,3,Sending Application,Sending Application Name,String
+,4,Sending Facility,,String
+,5,Receiving Application,PSO RECEIVE,String
+,6,Receiving Facility,,String
+,9,Message Type,ORM^O01,Coded Value
+,10,Message Control ID,,String
+,11,Processing ID,P,Coded Value
+,12,Version ID,2.3.1,Coded Value
+,15,Accept Acknowledgement,NE,Coded Value
+,16,Application Acknowledgement,AL,Coded Value
+,16,Country Code,USA,Coded Value
+,,,,
+PID,3,Patient (pointer to File \#2),VistA IEN of Patient from File \#2,Composite ID
+,5,Patient Name,,Person Name
+,,,,
+PVI,3,Clinic (pointer to File \#44),VistA IEN of Hospital Location from File \#44,Composite
+,,,,
+ORC,1,Order Control Code,‘CA’,Coded Value
+,2,Placer Order Number\*,External Placer Order Number,Composite
+,9,Date/Time of Transaction,Current Date/Time,Time Stamp
+,10,Entered By,VistA IEN of Provider from File \#200,Composite ID Number and Name
+,12,Ordering Provider,VistA IEN of Provider from File \#200,Composite ID Number and Name
+,15,Order Effective Date,Current Date/Time,Time Stamp
+,,,,
+ZRN,1,Non-VA,N,Coded Element (N=Non VA med)
+,2,Statement/Reason,Non-VA Medication not recommended by VA provider or Medication prescribed by non-VA provider,String

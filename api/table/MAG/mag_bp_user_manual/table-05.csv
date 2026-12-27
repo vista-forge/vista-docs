@@ -1,0 +1,16 @@
+Name,Description
+Network Location Name,Name of the entry in the NETWORK LOCATION file
+Storage Type,Types of storage: Tier 1 Tier 2 Group (GRP) Note: These types are also defined in the Network Location Properties dialog box.
+IEN,Internal Entry Number in the NETWORK LOCATION file for the Storage Type device
+Free Space,Disk free space available in megabytes
+Disk Size,Disk space capacity in megabytes
+Share Path,UNC path of the share
+RAID Group,RAID share group name
+(Queue Activity box),
+Queue,Name of the queue identifying the task being processed
+Active,Number of active files to be processed
+Failed,"Number of files that failed in processing. Failed queues should be checked. For details, see Chapter 8 Troubleshooting."
+BP Event Log - {log file location},
+Event Time,Date and time of the last run of the log
+Process: Queue IEN,"Queue type, queue number, and status check info"
+Process Status,"Source and destination of each file transfer, creation, or deletion"

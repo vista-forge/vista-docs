@@ -1,0 +1,15 @@
+"File, Field #",Field Name,X-Ref,Description
+,,,
+"743.1,.01",PATIENT,B AA1 AB1,Required. Used by several reports for sorting and auto enroll for duplicate checking.
+,,,
+"743.1,.02",MONITOR,AA2 AB2 C,Same as AA1. Same as AB1. Monitor look-up.
+,,,
+"743.1,.03",EVENT DATE,AA3 AB3,Same as AA1. Same as AB1.
+,,,
+"743.11,.01",DATA ELEMENT,AA3 AB3 AD1,Same as AA1. Same as AB1. Used by Ad Hoc reports for sorting.
+,,,
+"743.11,.02",ACTUAL DATA,B AD2,Required. Same as AD1
+,,,
+"743.1,.04",DATE RECORD CREATED,ADRC,Used by auto enroll to count manually entered fall outs.
+,,,
+"743.1,100",AUDIT,AUDIT,Audit file trigger.

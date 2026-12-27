@@ -1,0 +1,29 @@
+Control Code,Variable
+MLI,PSOHFONT – font for header lines
+ACI,PSOHFONT – font for header lines
+RMI,PSORYI – Y coordinate for return mail name
+,PSOHYI – Y coordinate for header line
+,PSOTFONT – font for trailer line
+,PSOTY – Y coordinate for trailer line
+SPI,PSOCX – X coordinate for date
+RPI,PSOBYI – Y increment for barcode
+,PSOTYI – Y increment for trailer information
+,PSOLX – X coordinate for left side of page
+,PSORX – X coordinate for right side of page
+,PSOSYI – Y increment for signature line
+,PSOXI – X increment
+BLB,PSOBX – X coordinate for barcode
+BLF,PSODY – Y coordinate for discard line
+,PSOCX – X coordinate for continued line
+,PSOQY – Y coordinate for quantity information
+,PSOTY – Y coordinate for trailer information
+,PSOQFONT – font for quantity
+,PSODFONT – font for discard line
+,PSOTFONT – font for trailer information
+PFDQ,PSOCX – X coordinate for continued line
+,PSOQFONT – font for quantity
+PFDT,PSOBYI – Y increment for barcode
+,PSOTFONT – font for trailer information
+,PSOBY – Y coordinate for barcode
+PFI,PSOHFONT – font for header
+,PSOBYI – Y increment for barcode

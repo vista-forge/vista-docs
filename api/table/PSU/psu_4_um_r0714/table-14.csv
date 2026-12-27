@@ -1,0 +1,12 @@
+VITALS/IMMUNIZATIONS INFORMATION STATISTICS DATA FIELD SPECIFICATIONS
+DATA ELEMENT
+Facility Station Number
+Date/Time Vital Taken - OR - Immunization Date/time (date of visit when immunization was given)
+Record type
+Patient SSN
+Patient ICN
+Immunization
+Vital Type
+Rate (a numeric value associated with this vital measurement)
+Unit associate with rate ( if applicable)
+Qualifier(s) 1 - 4

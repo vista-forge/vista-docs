@@ -1,0 +1,18 @@
+Option Name,Suggested Run Frequency,Device Required,Remarks
+DG G&L RECALCULATION AUTO,Nightly,NO,Recommended to run @ 9PM.
+DG PRE-REGISTER NIGHT JOB,Nightly,NO,Run during off hours. Set to NULL device for MSM sites.
+DG PTF BACKGROUND JOB,Nightly,NO,Run during off hours.
+DG EVENT NOTIFIER,15 minutes,NO,-
+DG RUG BACKGROUND JOB,Daily,YES,-
+DG RUG SEMI ANNUAL - TASKED,*,YES,*Queued in advance to run on 10/1 and 4/1.
+DG SENSITIVE RCDS RPT-TASK,Nightly,NO,Run after midnight.
+DGEN NEACL MGT RPT1BK,Daily,YES,-
+DGEN RD UPLOAD AUDIT PURGE,Daily or Weekly,NO,"Purges entries from the ENROLLMENT RATED DISABILITY, UPLOAD AUDIT (#390) file after 365 days."
+DGPF BACKGROUND PROCESSING,Daily,NO,Run during off hours.
+DGQE BACKGROUND PROCESSING,Nightly,NO,Run during off hours.
+"SCDX AMBCAR NIGHTLY XMIT This option has been placed out of order with patch SD*5.3*640, since ACRP transmission has been discontinued.",Nightly,NO,Collects workload information and sends it to NPCDB in Austin via HL7 messages.
+SCENI IEMM SUMMARY BULLETIN,Nightly,NO,Run after nightly transmission to Austin.
+SCRPW APM TASK JOB This option has been placed out of order with patch SD*5.3*640 since APM transmission has been discontinued.,Monthly,NO,Runs on the 15th of the current month after hours. Generates info rolled up to AITC (formerly AAC) Additional Performance Monitors (TIU).
+VAFC BATCH UPDATE,30 minutes,NO,Transmits changes to key patient demographical data.
+VAFH PIVOT PURGE,Weekly,NO,Purges entries greater than 1.5 years old from ADT/HL7 PIVOT (#391.71) file.
+DG VAS EXPORT,300 seconds,No,Looks at the ^DGAUDIT global for entries if there are entries it processes the entries to the VAS REST API via the DG VAS WEB SERVICE.

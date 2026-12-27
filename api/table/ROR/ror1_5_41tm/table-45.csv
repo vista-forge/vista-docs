@@ -1,0 +1,12 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7
+SEQ,DT,TBL#,,Component Name,,CCR
+1,CE,,,Specimen Source,,LOINC
+2,TX,,,Additives,,N/A
+3,TX,,,Free Text,,N/A
+4,CE,,,Body Site,,N/A
+5,CE,,,Site Modifier,,N/A
+6,CE,,,Collection Modifier,,N/A
+7,CE,,,Specimen Role,,N/A
+Definition:,,,This field is populated only in the following segment:,,,
+,,,Laboratory Data:,,Specimen Source,
+Example:,,,**UR&Urine&HL70070&UR&Urine&LN**,,,

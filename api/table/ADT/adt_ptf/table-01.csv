@@ -1,0 +1,34 @@
+FIELD NAME OR PROMPT,DESCRIPTION
+FACILITY,Facility number where patient was admitted
+SUFFIX,Suffix of admitting facility
+SOURCE OF ADMISSION,Source of this patient admission; from SOURCE OF ADMISSION file
+SOURCE OF PAYMENT,For patients treated at non-VA hospitals at VA expense; from set of codes
+TRANSFERRING FACILITY,VA facility from which the patient was transferred
+TRANSFERRING SUFFIX,Suffix of transferring facility
+CATEGORY OF BENEFICIARY,Code that indicates the patient's military status from CATEGORY OF BENEFICIARY file
+ENTER THE ELIGIBILITY FOR THIS ADMISSION,"For patients with dual eligibility, the eligibility associated with the admission"
+MARITAL STATUS,Patient's marital status
+RACE,Patient's race
+SEX,Patient's sex
+SPINAL CORD INJURY,"Code that indicates if this patient sustained a spinal cord injury and, if so, what type"
+DATE OF BIRTH,Patient's date of birth
+VIETNAM SERVICE INDICATED,YES/NO - Did patient serve in Viet Nam?
+AGENT ORANGE EXPOS. INDICATED,YES/NO/UNKNOWN - Was patient exposed to Agent Orange?
+RADIATION EXPOSURE INDICATED,YES/NO/UNKNOWN - Was patient exposed to radiation?
+MST INDICATED,YES/NO/UNKNOWN/DECLINED TO ANSWER Was the patient a victim of Military Sexual Trauma?
+COMBAT VETERAN,YES/NO/UNKNOWN Did the patient see combat service?
+PROJ 112/SHAD,YES/NO Was the patient exposed to Shipboard Hazard and Defense?
+NOSE/THROAT RADIUM,YES/NO/UNKNOWN - Does the patient claim he or she received nose/throat radium treatment while in the military?
+POW CONFINEMENT LOCATION,War in which patient was a prisoner of of war
+POW STATUS INDICATED,YES/NO - Was patient ever a prisoner of war?
+STATE,Patient's state of residence
+COUNTY,Patient's county of residence
+ZIP+4,"Patient's zip code, 5 or 9 digits"
+PLACE OF DISPOSITION,Where patient is going upon discharge from this hospital episode; from the PLACE OF DISPOSITION file
+OUTPATIENT TREATMENT,YES/NO - Will patient receive outpatient care after discharge?
+VA AUSPICES,YES/NO - Will VA pay for continued medical care for this patient after discharge?
+C&P STATUS,Code that indicates the Compensation and Pension status of patient; from set of codes.
+RECEIVING FACILITY,Facility number of VA medical care center to which patient is transferring for further medical care; from PTF TRANSFERRING FACILITY file
+RECEIVING SUFFIX,Suffix of receiving facility
+MEANS TEST,Means Test Indicator
+ASIH DAYS,"For nursing home or domiciliary patients, number of days patient was absent due to admission to a hospital"

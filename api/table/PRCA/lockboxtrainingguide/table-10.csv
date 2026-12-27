@@ -1,0 +1,16 @@
+"Link Payments To Accounts Jul 21, 1999 17:26:36 Page: 1 of 3"
+"Transactions for Unapplied Payments After JUL 12, 1999"
+Receipt Tran Unapplied Dep Stat Pay Date Type Chk/Crd# Amt Paid
+1 L99070700 22 L990707000022 CLOS 07/07/99 CHEC 1875
+AcctLU: 111111111XXXXX CRdoc: CR-111K9A0695 ACCEPT
+2 L99071300 20 L990713000020 CLOS 07/13/99 CHEC 8138
+AcctLU: 99999999999999 CRdoc: CR-111K9A1034 ACCEPT
+3 L99071300 21 L990713000021 CLOS 07/13/99 CHEC 2521260
+AcctLU: 99999999999999 CRdoc: CR-111K9A1034 ACCEPT
+4 L99071300 22 L990713000022 CLOS 07/13/99 CHEC 995011
+AcctLU: 99999999999999 CRdoc: CR-111K9A1034 ACCEPT
++ Enter ?? for more actions
+S1 Search Check CS Clear Suspense AP Account Profile
+S2 Search Credit Card SR Suspense Report RP Receipt Profile
+LP Link Payment SP Show Payment EA Exit Action
+Select Action: Next Screen//LP Link Payment

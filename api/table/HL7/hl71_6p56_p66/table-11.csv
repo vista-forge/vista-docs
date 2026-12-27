@@ -1,0 +1,13 @@
+Seq,Header Field,Derived From
+9,Message Type,"VISTA HL7 currently creates the two-component version of this field (compatible with HL7 V. 2.2 and 2.3), from the Transaction Message Type field and Event Type field of the event driver protocol. HL7 V. 2.3.1 introduces a third component (message structure), which VISTA HL7 does not support at this time."
+10,Message Control ID,"Generated and inserted automatically by VISTA HL7. Uses the institution number defined in the HL7 site parameter ""Current Institution"" as the prefix, concatenated with a unique number."
+11,Processing ID,"Comes from either: The event driver protocol's Processing ID field, if defined and set to Debug Otherwise, the VISTA HL7 site parameter ""Is This a Production or Test Account?"" Note: In most cases we recommend that you not override the site parameter with a protocol setting for Processing ID."
+12,Version ID,Event driver protocol's Version ID field.
+13,Sequence Number,null (not supported)
+14,Continuation Pointer,Parameters to the GENERATE^HLMA call.
+15,Accept AckType,Event driver protocol's Accept Ack Code field.
+16,Application Ack Type,Event driver protocol's Application Ack Type field.
+17,Country Code,Sending application's Country Code field in the HL7 Application Parameter file.
+18,Character Set,null (not supported)
+19,Principal Language of Message,null (not supported)
+20,Alternate Character Set Handling Scheme,null (not supported)

@@ -1,0 +1,3 @@
+Field Name,SEQ#,LEN,DT,R/O,REP,QTY,TBL,Description
+Set ID = 4,1,1,ST,R,N,,,Set id for the segment.
+Refill Instructions Text,2,100,FT,R,,,,"This is the standard free text copay instructions that will print for all prescriptions in the batch that have a copay charge. For backwards compatibility, this segment will always be present. If no data for the segment, the segment will be formatted with at least three spaces."

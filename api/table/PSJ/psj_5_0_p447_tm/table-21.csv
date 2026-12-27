@@ -1,0 +1,35 @@
+**Name**,**Seq**,**DT**,**Len**,**Opt**,**Rep**,**Tbl**,**Ex Val**
+Field Separator,**  1**,ST,1,R,False,,|
+Encoding Characters,**  2**,ST,4,R,False,,^~\\
+Sending Application,**  3**,HD,227,R,False,0361,
+namespace ID,1,IS,20,RE,,0300,
+Sending Facility,**4**,HD,227,R,False,0362,
+namespace ID,1,IS,20,RE,,0300,
+universal ID,2,ST,199,R,,,10.168.11.186:4000
+universal ID type,3,ID,6,R,,0301,DNS
+Receiving Application,**5**,HD,227,R,False,0361,
+namespace ID,1,IS,20,RE,,0300,
+Receiving Facility,**6**,HD,227,R,False,0362,
+namespace ID,1,IS,20,RE,,0300,
+universal ID,2,ST,199,R,,,FO-BIRM.MED.VA.GOV:6777
+universal ID type,3,ID,6,R,,0301,DNS
+Date/Time Of Message,**7**,TS,26,R,False,,
+time,1,DTM,24,R,,,20040328134623.1234+0300
+Security,8,ST,40,NS,False,,
+Message Type,9,MSG,15,R,False,,
+message code,1,ID,3,R,,0076,OMS
+trigger event,2,ID,3,R,,0003,O05
+message structure,3,ID,7,R,,0354,OMS_O05
+Message Control ID,10,ST,20,R,False,,123456
+Processing ID,11,PT,3,NS,False,,
+Version ID,12,VID,971,R,False,,
+version ID,1,ID,5,R,,0104,2.5
+Sequence Number,13,NM,15,NS,False,,
+Continuation Pointer,14,ST,180,NS,False,,
+Accept Acknowledgment Type,15,ID,2,R,False,0155,AL
+Application Acknowledgment Type,16,ID,2,R,False,0155,NE
+Country Code,17,ID,3,NS,False,0399,
+Character Set,18,ID,16,NS,False,0211,
+Principal Language Of Message,19,CE,483,NS,False,,
+Alternate Character Set Handling Scheme,20,ID,20,NS,False,0356,
+Message Profile Identifier,21,EI,427,NS,False,,

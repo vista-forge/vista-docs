@@ -1,0 +1,13 @@
+IU#,Functionality,Description of Intended Uses
+D62,Donor-Labeling/Release,"Automatic quarantine of components if an attempt is made to label/release a unit for which the results indicate that the unit is not suitable for release to inventory, i.e. are positive or reactive."
+D63,Donor-Labeling/Release,Requirement for a higher level of security access to make changes in the status of a component previously placed in ‘quarantine’.
+D64,Donor-Labeling/Release,Verification of the accuracy of labeling of ABO/Rh via bar code reader by comparing the scanned ABO/RH label to the ABO/RH results for that unit ID.
+D65,Donor-Labeling/Release,Comparison of the identity of the user attempting to release the unit with the entry in the TECH LABELING field for that specific unit in order to prevent the same tech doing both labeling & verifying if labeling/release is done manually.
+D66,Donor-Labeling/Release,Assignment of a final disposition of RELEASE to each component in the BLOOD DONOR file (#65.5) and automatic creation of a new entry in the BLOOD INVENTORY file (#65) with specific associated data elements for each component which is labeled/released.
+D67,Donor-Labeling/Release,Assignment of the division of the user who is labeling/ releasing the unit into inventory to the unit when the unit is assigned a final disposition in the BLOOD DONOR file (#65.5) and unit is entered into the BLOOD INVENTORY file (#65).
+D68,Donor-Labeling/Release,Tracking of both allogeneic (homologous) and autologous units which are released to inventory with incomplete transfusion transmitted disease marker testing such that those units are identified if subsequent attempts are made to modify the unit into another blood component or to ship the unit to another facility.
+D69,Donor-Labeling/Release,"For autologous units released to inventory with positive/ incomplete testing, release of the unit for use by other patients or modification of the unit into other non-autologous components is prevented."
+D70,Donor-Labeling/Release,Transfer of ABO/Rh confirmatory testing results to the BLOOD INVENTORY file (#65) if appropriate based on the site parameters.
+D71,Donor-Labeling/Release,Inclusion of the unit in the queue for the Inventory ABO/Rh worklist if the unit contains red cells and data for ABO/Rh confirmatory testing is not transferred to the Inventory based on the site parameters.
+D72,Donor-Labeling/Release,"For autologous and directed components, display of the name of the patient that the unit is ‘RESTRICTED FOR’ in an attempt to make sure that the unit is segregated appropriately."
+D73,Donor-Records,On-line storage of a unique cumulative donor history for look-back purposes.

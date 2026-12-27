@@ -1,0 +1,37 @@
+NAME,Menu Text,Type
+,Entry Action / Exit Action / Lock / Routine,
+DESCR:,Description,
+PRCPW ADJUST APPROVAL,Approve Adjustments,R
+ROUTINE:,PRCPAWAP,
+DESCR:,"Used to approve entire adjustments (all items) or single items on an adjustment. When an item adjustment is approved, the item adjustment will no longer appear on the 'Unapproved Adjustment Report.'",
+PRCPW ADJUST MENU,Adjust Inventory Quantity Menu,M
+DESCR:,"This menu provides options which will adjust inventory item quantities on-hand. It also contains the option to move item quantities to and from non-issuable status, and the report to track items which are in non-issuable. .",
+PRCPW ADJUST NONISSUE REPORT,Non-Issuable Stock Report,R
+ROUTINE:,PRCPRNON,
+DESCR:,"Produces the Non-Issuable Stock Report. The report lists the items and quantities which have been placed in non-issuable. An item can be placed in non-issuable using the option 'Adjust Inventory Quantity.' When an item is placed into non-issuable, it is subtracted from the quantity on-hand. When an item is placed back into issuable (from non-issuable), it is added back to the quantity on-hand.",
+PRCPW ADJUST QUANTITY,Adjust Inventory Quantity,R
+ROUTINE:,PRCPAWA0,
+DESCR:,"Used to adjust the warehouse quantity on-hand for selected items. The adjustments can be four types: an issue adjustment, a purchase order adjustment, to/from non-issuable, or an “other” type adjustment (actual count, etc.). After an adjustment is made, the correct code sheets are automatically created and transmitted.",
+PRCPW ADJUST UNAPPROVE REPORT,Unapproved Adjustment Report,R
+ROUTINE:,PRCPAWR0,
+DESCR:,Produces the PRCPAWR0. The report lists the adjustments and items which have not been approved. Adjustments can be approved using the option “Approve Adjustments” (see PRCPW ADJUST APPROVAL).,
+PRCPW INFORMATION REPORTS MENU,Informational Reports Menu,M
+DESCR:,This menu offers access to the reports that provide information on items stored in the inventory point.,
+PRCPW INVENTORY MENU,Inventory File Maintenance Menu,M
+ENTRY:,"K:$G(PRCP(""DPTYPE""))'=""W"" PRCP S PRCP(""DPTYPE"")=""W"" D DISPLAY^PRCPUSEL I '$G(PRCP(""I"")) S XQUIT=1 D NOMENU^PRCPUSEL",EXIT:
+DESCR:,This menu provides options for a Warehouse to maintain the items stored in the inventory point.,
+PRCPW MAIN MENU,Warehouse--General Inventory/Distribution Menu,M
+ENTRY:,"K PRC,PRCP S PRCP(""DPTYPE"")=""W"" D ^PRCPUSEL I '$G(PRCP(""I"")) S XQUIT=1 D NOMENU^PRCPUSEL",EXIT:
+DESCR:,This is the main menu for a Warehouse inventory point.,
+PRCPW MANAGER MENU,Manager For Supply Warehouse Inventory Point Menu,M
+ENTRY:,"K:$G(PRCP(""DPTYPE""))'=""W"" PRCP S PRCP(""DPTYPE"")=""W"" D DISPLAY^PRCPUSEL I '$G(PRCP(""I"")) S XQUIT=1 D NOMENU^PRCPUSEL",LOCK:
+DESCR:,"Contains options for editing Warehouse control parameters, calculating/updating due-ins and due-outs, reprinting an issue book picking ticket, and for creating/transmitting ISMS code sheets.",
+PRCPW PHYSICAL COUNT FORM,Physical Count Form,R
+ROUTINE:,PRCPRPHW,
+DESCR:,"Produces the Physical Count Form for the Warehouse. The report is sorted by main storage location, account code, and NSN.",
+PRCPW RECEIVING/DISTR MENU,Receiving and Distribution Menu,M
+ENTRY:,"K:$G(PRCP(""DPTYPE""))'=""W"" PRCP S PRCP(""DPTYPE"")=""W"" D DISPLAY^PRCPUSEL I '$G(PRCP(""I"")) S XQUIT=1 D NOMENU^PRCPUSEL",EXIT:
+DESCR:,Contains all the options to handle Warehouse receiving and distribution.,
+PRCPW REPORTS MENU,Reports Menu,M
+ENTRY:,"K:$G(PRCP(""DPTYPE""))'=""W"" PRCP S PRCP(""DPTYPE"")=""W"" D DISPLAY^PRCPUSEL I '$G(PRCP(""I"")) S XQUIT=1 D NOMENU^PRCPUSEL",EXIT:
+DESCR:,"This menu offers access to various reports that allow the user to manage his/her inventory, and to track distribution of expendable supplies.",

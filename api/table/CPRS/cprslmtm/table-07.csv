@@ -1,0 +1,10 @@
+Menu Text,Option Name,Description
+Immunization Note Title,OR VIMM IMM NOTE TITLE,This option is used to populate the parameter OR IMMUNIZATION DOCUMENT TITLE. This parameter is used to determine which note is created when completing an immunization documentation from the CPRS Coversheet.
+Immunization Reminder Definitions,OR VIMM IMM REM DEFINITIONS,This option is used to populate the parameter OR VIMM IMM REMINDERS. This parameter is used to set which Clinical Reminder Definitions will show in the Immunization Evaluation section of the Immunization form.
+Skin Test Reminder Definitions,OR VIMM SKIN TEST REM DEFS,This option is used to populate the parameter OR VIMM SKIN REMINDERS. This parameter is used to set which Clinical Reminder Definitions will show in the Skin Test Evaluation section of the Immunization form.
+Edit Sequence for Immunization Forms,PXV EDIT SEQUENCE,This option allows the user to edit the following parameters: - PXV INFO SOURCE SEQUENCE - PXV CONTRA SEQUENCE - PXV REFUSAL SEQUENCE
+Immunization Default Responses Enter/Edit,PXV EDIT DEFAULT RESPONSES,This option allows the user to enter or update information in the IMM DEFAULT RESPONSES file (#920.05).
+Immunization in a Reminder Dialog Only,OR VIMM REMINDER DIALOG ONLY,This option set the parameters controls which administration immunization entry can only be documented through a Reminder Dialog.
+Immunization inventory contact,OR IMM CONTACT INFO,This option allows editing parameter OR IMM CONTACT INFORMATION. This parameter allows a site to enter contact information that will display when selecting an immunization that does not have active Lot Numbers.
+Coversheet location primary diagnosis,OR IMM COVERSHEET DIAGNOSIS,This option let the sites marked which location should default a primary diagnosis from the Immunization form on the CPRS coversheet.
+Edit Skin Test Reading CPT Code,PXV SKIN TEST READING CPT,"This option is used to edit the CPT code that should be automatically filed when a skin test reading is recorded. If blank, a CPT code will not automatically be filed when a skin test reading entry is saved."

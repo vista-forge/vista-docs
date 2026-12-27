@@ -1,0 +1,12 @@
+KEYWORD,MEANING
+ALL,Search All sources (default)
+EN,Search All PCE encounter data (CPT & ICD9)
+ENPP,"Search PCE encounter data, principal procedure (CPT) only"
+ENPD,"Search PCE encounter data, principal diagnosis (ICD9) only"
+IN,Search All PTF inpatient data (ICD9 & ICD0)
+INDXLS,Search PTF inpatient DXLS diagnosis (ICD9) only
+INM,Search in PTF inpatient diagnosis (ICD9) movement only
+INPD,Search in PTF inpatient principal diagnosis (ICD9) only
+INPR,Search in PTF inpatient procedure (ICD0) only
+PL,Search Problem List (ICD9)
+RA,Search Radiology (CPT) only

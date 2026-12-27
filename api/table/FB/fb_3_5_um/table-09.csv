@@ -1,0 +1,11 @@
+STATUS,FEE PROGRAM,EXPLANATION OF STATUS
+OPEN,"Medical, Travel Pharmacy CH, CNH",The clerk opened a batch in order to process payments.
+CLERK CLOSED,"Medical, Travel Pharmacy CH, CNH",The clerk used the Close Batch option to signify that all payments within the batch are completed and ready for submission to Austin.
+SUPERVISOR CLOSED,"Medical, Travel Pharmacy CNH",The supervisor used the Release a Batch option after reviewing the batch and determining that all of the items were appropriate to forward to Austin.
+SUPERVISOR CLOSED,CH,The Pricer Batch Release option was used to signify that the batch is ready for transmission to the Austin Pricer System. The Pricer Batch Release option may now be accessed by any user (is no longer locked).
+FORWARDED TO PRICER,CH,The supervisor used the Queue Data for Transmission to send data to the pricer for processing.
+ASSIGNED PRICE,CH,The clerk used the Complete a Payment option to enter the amount paid for a contract hospital bill received from the Austin pricer. This is done only when all invoices in the batch have been completed.
+REVIEWED AFTER PRICER,CH,The supervisor used the Release a Batch option to indicate that the payment is ready to forward to Austin.
+TRANSMITTED,"Medical, Travel Pharmacy CH, CNH",The supervisor used the Queue Data for Transmission option to transmit FEE payments and MRAs to Austin.
+CENTRAL FEE ACCEPTED,"Medical, Travel Pharmacy CH, CNH",The Payment Batch Results message from Austin has been received. The batch contains at least one line item that was accepted by Austin
+VOUCHERED,"Medical, Travel Pharmacy CH, CNH",The batch was finalized by Fiscal Service.
