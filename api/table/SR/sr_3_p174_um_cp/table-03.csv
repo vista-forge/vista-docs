@@ -1,0 +1,22 @@
+Wound Occurrences A. Superficial Incisional SSI,Total 6,Urinary Occurrences A. Renal Insufficiency,Total 2
+B. Deep Incisional SSI,0,B. Acute Renal Failure,0
+C. Wound Disruption,0,C. Urinary Tract Infection,2
+D. Organ/Space SSI,0,D. Other,0
+E. Other,0,,
+,,Respiratory Occurrences,Total
+CNS Occurrences,Total,A. Pneumonia,7
+A. CVA/Stroke,0,B. Unplanned Intubation,3
+B. Coma >24 Hours,0,C. Pulmonary Embolism,0
+C. Peripheral Nerve Injury,1,D. On Ventilator >48 Hours,4
+D. Other,0,E. Tracheostomy,0
+,,F. Other,0
+Cardiac Occurrences,Total,,
+A. Cardiac Arrest Req. CPR,0,Other Occurrences,Total
+B. Myocardial Infarction,1,A. Bleeding/Transfusions,1
+C. Endocarditis,0,B. Graft/Prosthesis/Flap,
+D. Low Cardiac Output >6 Hrs.,0,Failure,0
+E. Mediastinitis,0,C. DVT/Thrombophlebitis,0
+F. Repeat Card Surg Proc,0,D. Systemic Sepsis,2
+G. New Mech Circulatory Sup,1,E. Reoperation for Bleeding,0
+H. Postop Atrial Fibrillation,0,F. C. difficile Colitis,2
+I. Other,1,G. Other,1

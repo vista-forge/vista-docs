@@ -1,0 +1,12 @@
+Acronym/Term,Definition
+Active,"When a medication has been finished and verified, it becomes “active,” and displays on the VDL under the related Medication Tab. A nurse can then administer the medication to the patient. Under the IV Medication Tab, this information is listed in the Status column."
+BCMA,Bar Code Medication Administration. A VistA software application used in VAMCs for validating patient information and medications against active medication orders before being administered to a patient.
+BCMA Clinical Reminders,"A marquee located in the lower, right-hand corner of the VDL that identifies PRN medication orders needing effectiveness documentation. The setting is based on the “PRN Documentation” site parameter, and applies to current admissions or the site parameter timeframe (whichever is greater). A mouse-over list displays when the pointer is placed over the PRN Effectiveness Activity, or a full list is available by double clicking on the Activity."
+CHUI,Character-based User Interface.
+Client,"An architecture in which one computer can get information from another. The Client is the computer that asks for access to data, software, or services."
+Clinician,"Nursing personnel who administer active medication orders to patients on a ward. In a VAMC, a number of teams may be assigned to take care of one ward, with specific rooms and beds assigned to each team."
+Continuous Order,"A medication given continuously to a patient for the life of the order, as defined by the order Start and Stop Date/Time."
+CPRS,"Computerized Patient Record System. A VistA software application that allows users to enter patient orders into different software packages from a single application. All pending orders that appear in the Unit Dose and IV packages are initially entered through the CPRS package. Clinicians, Managers, Quality Assurance Staff, and Researchers use this integrated record system."
+ESig,Electronic Signature Code.
+FileMan,The VistA database management system.
+Finish,"The process in which the Pharmacist adds the information necessary to make the order active. For example: dispense drug, and start/stop date."

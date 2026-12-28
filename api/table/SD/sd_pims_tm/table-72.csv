@@ -1,0 +1,16 @@
+Routine Name,EN^SDMHPRO1
+Enhancement Category,New
+Requirement Traceability Matrix,N/A
+Related Options,High Risk MH Proactive Nightly Report [SD MH PROACTIVE BGJ REPORT] option
+Related Routines,Routines “Called By”
+^SDMHPRO,C^%DTC $$SDAPI^SDAMA301 COUNT^SDMHPRO HEAD^SDMHPRO HEAD1^SDMHPRO TOTAL^SDMHPRO $$SETSTR^SDUL1 PID^VADPT6 $$FMTE^XLFDT
+Data Dictionary (DD) References,"^DG(40.8 ^DIC(40.7 ^DPT( ^DPT(""B"" ^SC( ^TMP( ^TMP(""SDMHP"" ^TMP(""SDPRO1"" ^TMP($J ^VA(200"
+Related Protocols,N/A
+Related Integration Control Registrations (ICRs),N/A
+Data Passing,Input
+Input Attribute Name and Definition,Name: None Definition:
+Output Attribute Name and Definition,Name: None Definition:
+Current Logic,
+None,
+Modified Logic (Changes are in bold),
+"The code loops through the ^TMP(“SDPRO1” global. A totals page prints out of the unique patients at the beginning of the report. A header prints for each division (alphabetical), which includes the following information: The second line designates how the report is sorted and printed. This example, sorts by clinic. The patient name , ID, date of appointment, clinic. PROACTIVE HIGH RISK REPORT PAGE 1 by CLINIC for Appointments 9/24/11-10/14/11 Run: 10/14/2011@12:39 PATIENT PT ID APPT D/T CLINIC ****************************************************************************** DIVISION: ANYSITE1 1 Schedulingpatient, One 0000 10/3/2011 9:00 am D-PSYCHXXXXXXXXXX PROACTIVE HIGH RISK REPORT PAGE 2 by CLINIC for Appointments 9/24/11-10/14/11 Run: 10/4/2011@12:39 PATIENT PT ID APPT D/T CLINIC ****************************************************************************** DIVISION: ANYSITE2 1 Schedulingpatient, One 0000 9/29/2011 11:00 am LIZ'S MENTAL HEALTH CLI 10/3/2011 3:00 pm LIZ'S MENTAL HEALTH CLI 2 Schedulingpatient, TWO 6666 10/4/2011 10:00 am LIZ'S MENTAL HEALTH CLI PROACTIVE HIGH RISK REPORT PAGE 3 by CLINIC for Appointments 9/24/11-10/14/11 Run: 10/4/2011@12:39 PATIENT PT ID APPT D/T CLINIC ****************************************************************************** DIVISION: ANYSITE3 1 Schedulingpatient, One 0000 9/30/2011 11:00 am MENTAL HEALTH 2 Schedulingpatient, TWO 6666 10/5/2011 10:00 am MENTAL HEALTH PROACTIVE HIGH RISK REPORT PAGE 4 by CLINIC for Appointments 9/24/11-10/14/11 Run: 10/4/2011@12:39 Totals Page ****************************************************************************** Division/Clinic Appointment Totals Division/CLinic Unique Patients ANYSITE1 1 ANYSITE2 2 ANYSITE3 2 If there are no patients, the heading prints with no records available. PROACTIVE HIGH RISK REPORT PAGE 3 by CLINIC for Appointments 9/24/11-10/14/11 Run: 10/4/2011@12:39 PATIENT PT ID APPT D/T CLINIC ****************************************************************************** >>>>>> NO RECORDS FOUND <<<<<<",

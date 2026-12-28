@@ -1,0 +1,13 @@
+**Abbrev**,**Action Name**,**Description**
+\#,Select Item,"To copy, edit or delete a component in this dialog."
+ADD,Add Element/Group,Allows a dialog element or dialog group to be added to the reminder dialog.
+CO,Copy Dialog,Copies this reminder dialog to a new name.
+DD,Detailed Display,Displays dialog element names and resolution detail for this reminder dialog.
+DP,Progress Note Text,Displays text that will be entered in the progress note.
+DS,Dialog Summary (default),Displays dialog element names.
+DO,Dialog Overview,Displays the top-level dialog groups/elements. This option will not display any nested dialog elements or group
+DT,Dialog Text,Displays the dialog text as it should appear in CPRS.
+TEST,Dialog Test,Displays how the dialog will appear in CPRS based on current patient data. This can help you see what happens with branching logic.
+CHCK,Dialog Checker,"This option checks a selected reminder dialog for invalid sub dialog items, invalid finding items, invalid TIU Objects, and/or invalid TIU Template Fields."
+ED,Edit/Delete Dialog,Edit or delete this reminder dialog. Allows addition and deletion of existing dialog elements from this reminder dialog. Allows the sequence numbers to be changed. Also enable/disable dialog.
+INQ,Inquiry/Print (for Reminder Dialogs only),Print details of this reminder dialog.

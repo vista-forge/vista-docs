@@ -1,0 +1,58 @@
+RPC Name,Description
+MAG BROKER SECURITY Routine: BSE^MAGS2BSE,Returns a BSE token from BSE XUS SET VISITOR.
+MAG DICOM GET HOSP LOCATION Routine: GETLOC^MAGDRPCB,Returns a list of matching hospital locations.
+MAG DICOM RADIOLOGY MODIFIERS Routine: MOD^MAGDRPCA,Returns a list of entries from the PROCEDURES MODIFIER file (#71.2) sorted by Radiology Imaging Type.
+MAG DICOM RADIOLOGY PROCEDURES Routine: PROC^MAGDRPCA,"This RPC returns a list of Radiology Procedures for ""no-credit"" Imaging locations within a given division. If the division does not have any ""no-credit"" Imaging locations defined, the results return an error message indicating the problem. Modified by MAG*3.0*118 to – optionally – filter out procedure types Broad and Parent."
+MAG DOD GET STUDIES IEN Routine: STUDY2^MAGDQR21,Returns study information based on the IMAGE file (#2005) Internal Entry Number (IEN) of the image group that is provided as a parameter.
+MAG DOD GET STUDIES UID Routine: STUDY1^MAGDQR21,Returns study information based on the Study Unique Identifier (UID) that is provided as a parameter.
+MAG EVENT AUDIT Routine: EVENT^MAGUAUD,The RPC is used to populate the data dictionaries (tables) introduced in this patch.
+MAG GET NETLOC Routine: SHARE^MAGGTU6,Returns a list of all entries in the NETWORK LOCATION file (#2005.2).
+MAG IMAGE CURRENT INFO Routine: INFO^MAGDQR04,Returns current values for the various DICOM tags that are to be included in the header of an image.
+MAG NEW SOP INSTANCE UID Routine: NEWUID^MAGDRPC9,Generates a new SOP Instance UID for an image and stores the value in the IMAGE file (#2005) if a SOP instance UID is not already present.
+MAG3 CPRS TIU NOTE Routine: IMAGES^MAGGNTI,Returns a list of all images for a Text Integration Utility (TIU) document.
+MAG4 GET IMAGE INFO Routine: GETINFO^MAGGTU3,Returns specific fields of an image entry for display in the Clinical Display Image Information window.
+MAG4 INDEX GET ORIGIN Routine: IGO^MAGSIXGT,This call returns an array of INDEX ORIGIN.
+MAG4 PAT GET IMAGES Routine: PGI^MAGSIXG1,Returns a list of image groups from the IMAGE file (#2005) based on filters provided.
+MAGG CPRS RAD EXAM Routine: IMAGEC^MAGGTRAI,Returns a list of images for the radiology exam.
+MAGG DEV FIELD VALUES Routine: GETS^MAGGTSYS,Returns a list of field values for an IEN in the IMAGE file (#2005).
+MAGG GROUP IMAGES Routine: GROUP^MAGGTIG,Returns array of images for a group entry in the IMAGE file (#2005). Included for backward compatibility only.
+MAGG INSTALL Routine: GPACHX^MAGQBUT4,Returns a list of all Imaging package installs on the host system.
+MAGG LOGOFF Routine: LOGOFF^MAGGTAU,Tracks the time of the Imaging session.
+MAGG OFFLINE IMAGE ACCESSED Routine: MAIL^MAGGTU3,Sends a message when there is an attempt to access an image from an offline jukebox platter.
+MAGG PAT FIND Routine: FIND^MAGGTPT1,Used for patient lookups.
+MAGG PAT INFO Routine: INFO^MAGGTPT1,Returns a string of '^' delimited pieces of patient information.
+MAGG PAT PHOTOS Routine: PHOTOS^MAGGTIG,Returns a list of patient photo IDs.
+MAGG SYS GLOBAL NODE Routine: MAG^MAGGTSY2,Returns the global node of an IMAGE file (#2005) entry.
+MAGG WRKS UPDATES Routine: UPD^MAGGTAU,Starts a new session for image access logging.
+MAGGACTION LOG Routine: LOGACT^MAGGTU6,Call to log an action performed on the image. Actions are logged the IMAGE ACCESS LOG file (#2006.95).
+MAGGRPT Routine: BRK^MAGGTRPT,Returns associated report for Image IEN.
+MAGGUSER2 Routine: USERINF2^MAGGTU3,Returns information about a Clinical Display user.
+MAGJ CACHELOCATION Routine: CACHEQ^MAGJUTL3,Obtains the locations for images that have been routed to remote sites/workstations.
+MAGJ CPTMATCH Routine: CPTGRP^MAGJUTL4,Finds related radiology procedures based on the matching tables in the MAG RAD CPT MATCHING file (#2006.67).
+MAGJ EXAM REPORT Routine: RADRPT^MAGJRPT,Retrieves a radiology report.
+MAGJ PT ALL EXAMS Routine: PTLSTALL^MAGJLST1,Retrieves a list of all radiology exams for a selected patient.
+MAGJ RADACTIVEEXAMS Routine: ACTIVE^MAGJLS2,"Retrieves lists of ""unread,"" ""recent,"" or ""all active"" radiology exams for ISI Rad."
+MAGJ RADCASEIMAGES Routine: OPENCASE^MAGJEX1,"Fetches IMAGE file (#2005) information for all the images for a selected case. If the case's images are on the archive (jukebox), then this RPC initiates a fetch of the image files from the archive."
+MAGJ RADORDERDISP Routine: ORD^MAGJRPT,Returns the Detailed Request Display (order) for the radiology exam.
+MAGJ STUDY DATA Routine RPCIN^MAGJEX3,Obtains various study and/or image data stored in XML format.
+MAGJ USER2 Routine: USERINF2^MAGJUTL3,Returns information about an ISI Rad user.
+MAGJ VIX LOG REMOTE IMG ACCESS Routine: LOGRIA^MAGJVAPI,Logs remote image accesses.
+MAGN CPRS IMAGE LIST Routine: IMAGEL^MAGNTRAI,Lists images for Rad Exams or TIU Notes by CPRS context.
+MAGV ADD WORK ITEM TAGS Routine: ADDTAG^MAGVIM01,Allows tags to be added to work items in the WORK ITEM (#2006.941) file. Tags consist of a tag name and a tag value. Tags and values can be used to look up entries in the WORK ITEM (#2006.941) file.
+MAGV CONFIRM RAD ORDER Routine: CONFIRM^MAGVIM06,Returns a RAD/NUC MED ORDERS file (#75.1) IEN for a set of DICOM Unique Identifiers.
+MAGV CREATE WORK ITEM Routine:CRTITEM^MAGVIM01,Creates work item entries in the WORK ITEM file (#2006.94) and the WORK ITEM HISTORY file (#2006.941).
+MAGV DELETE WORK ITEM Routine:DELWITEM^MAGVIM01,Deletes a single entry in the WORK ITEM file (#2006.941).
+MAGV FIND WORK ITEM Routine:,Returns an array of work items with values that match the parameters provided.
+MAGV GET NEXT WORK ITEM Routine:FIND^MAGVIM01,Returns the work item with the oldest LAST UPDATED date/time with the specified expected status and work item type.
+MAGV GET PAT ORDERS Routine:GETORD^MAGVIM02,Returns an array of consult or radiology orders for and input patient enterprise identifier.
+MAGV GET WORK ITEM Routine: GETITEM^MAGVIM01,Returns all of the data elements for a single entry in the WORK ITEM file (#2006.941).
+MAGV GET WORKLISTS Routine: GETLIST^MAGVIM01,Returns a list of all worklist entries in the WORKLIST file (#2006.942). The worklists name and active status are returned in an array.
+MAGV IMPORT MEDIA LOG STORE Routine: IMPMEDIA^MAGVIM03,Files data from an Importer III media import event to the MAGV IMPORT MEDIA LOG file (#2006.9422).
+MAGV IMPORT STATUS Routine: IMSTATUS^MAGVIM01,"Given a set of UIDS, a patient identifier, and an accession number, this remote procedure returns the import status of a matching item."
+MAGV IMPORT STUDY LOG REPORT Routine: IMPLOGEX^MAGVIM03,Exports data from the MAGV IMPORT STUDY LOG file (#2006.9421) as formatted reports.
+MAGV IMPORT STUDY LOG STORE Routine: IMPLOGIN^MAGVIM03,Collects study-level data for objects imported by the DICOM Importer III.
+MAGV RAD EXAM ORDER Routine: XMORDER^MAGVIM05,"Wraps a call to the RAMAG EXAM ORDER remote procedure, and re-formats the output for the DICOM Importer III application. Returns the IEN of the new order in the RAD/NUC MED ORDERS file (#75.1), or an array of error messages."
+MAGV RAD EXAM REGISTER Routine: XMREGSTR^MAGVIM05,"Wraps a call to the RAMAG EXAM REGISTER remote procedure, and re-formats the output for the DICOM Importer III application. Returns the IEN of the new case in the RAD/NUC MED PATIENT file (#70), or an array of error messages."
+MAGV RAD STAT COMPLETE Routine: XMCOMPLT^MAGVIM05,Wraps call to code underlying the remote procedure RAMAG EXAM COMPLETE.
+MAGV RAD STAT EXAMINED Routine: XMEXAMIN^MAGVIM05,Wraps calls to the remote procedure RAMAG EXAMINED and re-formats the output.
+MAGV UPDATE WORK ITEM Routine: UPDITEM^MAGVIM01,Updates a work item in the WORK ITEM file (#2006.94). It also creates an entry in the WORK ITEM HISTORY file (#2006.941).

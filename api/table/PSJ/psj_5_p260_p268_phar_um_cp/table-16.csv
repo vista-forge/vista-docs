@@ -1,0 +1,15 @@
+"EXPIRED UNIT DOSE (DONE) Mar 07, 2002@13:05:07",Page: 1 of 2
+"PSJPATIENT1,ONE Ward: 1 EAST PID: 000-00-0001 Room-Bed: B-12 DOB: 08/18/20 (81)",Ht(cm): ( ) Wt(kg): ( )
+"*(1)Orderable Item: ASPIRIN CAP,ORAL",<DIN>
+Instructions: 650MG,
+*(2)Dosage Ordered: 650MG,
+Duration:,*(3)Start: 03/07/02 12:57
+*(4),Med Route: ORAL (BY MOUTH)
+BCMA ORDER LAST ACTION: 03/07/02 12:59 Given,*(5) Stop: 03/07/02 12:57
+(6) Schedule Type: ONE TIME,
+*(8),Schedule: NOW
+(9) Admin Times:,
+*(10),"Provider: PSJPROVIDER,ONE [es]"
+(11) Special Instructions:,
+(12) Dispense Drug,U/D Inactive Date
+ASPIRIN BUFFERED 325MG TAB,1

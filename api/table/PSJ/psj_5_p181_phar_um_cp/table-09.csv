@@ -1,0 +1,15 @@
+"ACTIVE UNIT DOSE Mar 07, 2002@13:10:46",Page: 1,of 2
+"PSJPATIENT1,ONE Ward: 1 EAST PID: 000-00-0001 Room-Bed: B-12 Ht(cm): ( ) DOB: 08/18/20 (81) Wt(kg): ( )",,
+"*(1)Orderable Item: ASPIRIN CAP,ORAL",,
+Instructions:,,
+*(2)Dosage Ordered: 325MG,,
+Duration:,*(3)Start:,03/07/02
+*(4) Med Route: ORAL,,
+BCMA ORDER LAST ACTION: 03/07/02 13:09 Given*,*(5) Stop:,03/08/02
+(6) Schedule Type: CONTINUOUS,,
+*(8) Schedule: QID,,
+(9) Admin Times: 09-13-17-21,,
+"*(10) Provider: PSJPROVIDER,ONE [es]",,
+(11) Special Instructions:,,
+(12) Dispense Drug,U/D,Inactive
+ASPIRIN BUFFERED 325MG TAB,1,

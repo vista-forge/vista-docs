@@ -1,0 +1,16 @@
+Term,Description
+CIS,"Clinical Information System. An ICU Clinical Information System is any hardware/software system that works in concert to collect, store, display, and/or enable manipulation of potential, clinically relevant information. A CIS also acts as an HL7 Gateway. Vendors of monitors and other instruments used in an ICU provide the CIS. The primary distinguishing feature of this CIS is its ability to manually select a subset of all available data and send it to the EMR."
+Class,"Part of Document Definitions, Classes group documents. For example, “CLINICAL PROCEDURES” is a class with many kinds of Clinical Procedures notes under it. Classes may be subdivided into other Classes or Document Classes. Besides grouping documents, Classes also store behavior which is then inherited by lower level entries."
+Clinical Flowsheets,"A module of the Clinical Procedures package that allows the collection of discrete data from medical devices or a Clinical Information System. It is a complete HL7 standardized instrument interface developed and owned by the Department of Veterans Affairs. This module is comprised of three components: the CP Flowsheets application, the CP Console application, and the CliO Generic Interface."
+Clinical Reminders,A system which allows caregivers to track and improve preventive healthcare and disease treatment for patients and to ensure timely clinical interventions.
+CliO,Clinical Observations database.
+CM,Configuration Management.
+Consult,"Referral of a patient by the primary care physician to another hospital service/ specialty, to obtain a medical opinion based on patient evaluation and completion of any procedures, modalities, or treatments the consulting specialist deems necessary to render a medical opinion."
+Contingency Plan,A plan that assigns responsibility and defines procedures for use of the backup/restart/recovery and emergency preparedness procedures selected for the computer system based on risk analysis for that system.
+CP,Clinical Procedures.
+CP Console,An application used by Administrators to configure the CP Flowsheets application and its interface settings.
+CP Definition,CP Definitions are procedures within Clinical Procedures.
+CP Flowsheets,"A GUI component of the Clinical Flowsheets package. Its primary functions are to provide a means to display data collected from a medical device and to allow manual entry of data. Additional functionality is provided to display and print reports, verify incoming observational data, add comments, correct erroneous information, and submit TIU Progress Notes to CPRS."
+CP Gateway,The service application that prepares the data contents of HL7 messages for use in CP Hemodialysis. It requires no direct user interaction.
+CP Manager,The CP Manager application is no longer supported after the installation of MD*1.0*16; it has been superseded by. CP Console.
+CP Study,A CP study is a process created to link the procedure result from the medical device or/and to link the attachments browsed from a network share to the procedure order.

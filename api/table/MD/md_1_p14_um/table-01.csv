@@ -1,0 +1,13 @@
+CI,Check In,CD,Change Date Range,DX,Diagnosis Update
+UN,Unscheduled Visit,EP,Expand Entry,DL,Wait List Display
+MA,Make Appointment,AE,Add/Edit,DE,Delete Check Out
+CA,Cancel Appointment,RT,Record Tracking,WD,Wait List Disposition
+NS,No Show,PD,Patient Demographics,CP,Procedure Update
+DC,Discharge Clinic,CO,Check Out,PC,PCMM Assign or Unassign
+AL,Appointment Lists,EC,Edit Classification,TI,Display Team Information
+PT,Change Patient,PR,Provider Update,,
+CL,Change Clinic,WE,Wait List Entry,,
+Select Action: Quit//,,,,,
+"Appt Mgt Module Patient: TEST,NAJEE (8888)","Dec 17, 2007@15:15:37 MT: NOT REQ",Page:,1 of 1 Ward: 3AS,,
+Total Appointment Profile * - New GAF Required 11/17/07 thru 09/11/10,,,,,
+1,Clinic Shirl-2,Appt Date/Time 12/18/2007@11:00,Status Inpatient/Future,,

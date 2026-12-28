@@ -1,0 +1,12 @@
+Patient Status Filter,Appointment Status Filter,Valid/Invalid,Patient Status value in ^TMP (if requested)
+I or O,R,Valid,I for inpatient appointments. O for outpatient appointments.
+I or O,N,Invalid,N/A
+I or O,C,Invalid,N/A
+I or O,NT,Invalid,N/A
+I or O,"Any combination of R, N, C, and NT",Invalid,N/A
+I or O,NULL / Undefined,Invalid,N/A
+NULL / Undefined,R,Valid,I for inpatient appointments. O for outpatient appointments.
+NULL / Undefined,N,Valid,NULL
+NULL / Undefined,C,Valid,NULL
+NULL / Undefined,NT,Valid,NULL
+NULL / Undefined,"NULL / Undefined, or any combination of R, N, C, and NT",Valid,"I or O for scheduled/kept inpatient and outpatient appointments. NULL for Cancelled, No-Show, and No Action Taken appointments."

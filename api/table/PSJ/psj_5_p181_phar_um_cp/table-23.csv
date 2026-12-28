@@ -1,0 +1,14 @@
+"Inpatient Order Entry Sep 28, 2000 13:37:57 Page: 1 of 1"
+"PSJPATIENT1,ONE Ward: 1 EAST"
+PID: 000-00-0001 Room-Bed: B-12 Ht(cm): ( )
+DOB: 08/18/20 (80) Wt(kg): ( )
+Sex: MALE Admitted: 05/03/00
+Dx: TESTING Last transferred: ********
+- - - - - - - - - - - - - - - - - A C T I V E - - - - - - - - - - - - - - - - -
+1 MULTIVITAMINS 1 ML C 09/27 10/02 H
+in 0.9% NACL 500 ML QID
+- - - - - - - - - - - - - - - - P E N D I N G - - - - - - - - - - - - - - - -
+2 AMPICILLIN INJ ? ***** ***** P
+Give: 1000MG IVPB QID
+3 PROPRANOLOL TAB ? ***** ***** P
+Give: 10MG PO TID

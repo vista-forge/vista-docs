@@ -1,0 +1,12 @@
+Element Checked,Check Performed,Required For Install
+PCE V. 1.0,Installed,Yes
+HL7 V. 1.6,Installed,Yes
+XU\*8.0\*27,Installed,Yes
+HL\*1.6\*8,Installed,Yes
+IB\*2.0\*60,Installed,Yes
+REDACTED in DOMAIN (#4.2) file,Entry exists,Yes
+SD\*5.3\*41,Installed,No
+RA\*4.5\*4,Installed,No
+LR\*5.2\*127,Installed,No
+SOW\*3\*42,Installed,No
+OPC GENERATION MAIL GROUP (#216) field in the MAS PARAMETER (#43) file,Contains valid Mail Group,No

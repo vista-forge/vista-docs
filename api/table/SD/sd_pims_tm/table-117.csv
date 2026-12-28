@@ -1,0 +1,20 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,Element Name,VistA Description
+1,2,ID,R,,0119,Order Control,**REF:** See Table 0119—Order Control Codes.
+2,22,EI,C,,,Placer Order Number,Not used.
+3,22,EI,C,,,Filler Order Number,Not used.
+4,22,EI,,,,Placer Group Number,Not used.
+5,2,ID,,,0038,Order Status,Not used.
+6,1,ID,,,0121,Response Flag,Not used.
+7,200,TQ,,,,Quantity/timing,Not used.
+8,200,CM,,,,Parent,Not used.
+9,26,TS,,,,Date/Time of Transaction,Not used.
+10,120,XCN,,,,Entered By,Not used.
+11,120,XCN,,,,Verified By,Not used.
+12,120,XCN,,,,Ordering Provider,Not used.
+13,80,PL,,,,Enterer’s Location,Not used.
+14,40,XTN,,Y/2,,Call Back Phone Number,Not used.
+15,26,TS,,,,Order Effective Date/Time,Not used.
+16,200,CE,,,,Order Control Code Reason,Not used.
+17,60,CE,,,,Entering Organization,Not used.
+18,60,CE,,,,Entering Device,Not used.
+19,120,XCN,,,,Action By,Not used.

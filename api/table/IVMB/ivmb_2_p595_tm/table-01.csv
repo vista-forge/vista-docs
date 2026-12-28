@@ -1,0 +1,13 @@
+Acronym,**Description**
+HEC,Health Eligibility Center
+HL7,Health Level Seven
+IVMB,Package namespace used for HEC software development
+VA,Veterans Affairs
+VAMC,Veterans Affairs Medical Center
+VHA,Veterans Health Administration
+**V***IST***A**,Veterans Health Information Systems and Technology Architecture
+MST,Military Sexual Trauma
+Mill Bill,"Veterans Millennium Health Care and Benefits Act, Public Law 106-117, Section 115"
+PIMS,Patient Information Management System
+Z07,HL7 full data transmission
+Z11,HL7 transmission from the HEC to VAMC site which contains a veteran’s eligibility and enrollment information.

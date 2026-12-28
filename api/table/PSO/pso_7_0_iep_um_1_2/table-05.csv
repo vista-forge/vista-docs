@@ -1,0 +1,11 @@
+Field,Description
+#Failed Auto check,"Sum of eRxs that failed Patient, Provider, and Drug Auto checks"
+#MVI Patient Found,Number of eRxs in which the MVI Patient Found auto check passed
+#MVI Patient Not Found,"Number of eRxs in which the MVI Patient was Not Found, therefore auto check failed"
+#E&E Enrolled/Eligible,Number of eRxs in which E&E Enrolled/Eligible auto check passed
+#E&E Not Enrolled/Eligible,"Number of eRxs in which the Patient was Not E&E Enrolled/Eligible, therefore auto check failed"
+#Patient Not Enrolled at Site,"Number of eRxs in which the Patient was Not Enrolled at the Site, therefore auto check failed"
+#Drug Match Found,"Number of eRxs in which a Drug Match was Found, therefore auto check passed"
+#Drug Match Failed,"Number of eRxs in which the Drug Match Failed, therefore auto check failed"
+#Provider Match Found,"Number of eRxs in which a Provider Match was Found, therefore auto check passed"
+#Provider Match Failed,"Number of eRxs in which the Provider Match Failed, therefore auto check failed"

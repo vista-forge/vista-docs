@@ -1,0 +1,15 @@
+"Scheduled Operations for OR2 Case # 5 Patient: SURPATIENT,TWENTY"
+From: 07:00 To: 09:00 HARVEST SAPHENOUS VEIN
+"Requested Anesthesia Technique: GENERAL// <Enter> Principal Anesthetist: SURANESTHETIST,ONE OS Anesthesiologist Supervisor: SURANESTHETIST,TWO"
+"Press RETURN to continue, or '^' to quit <Enter>"
+""
+Scheduled Operations for OR2
+"Case # 14 Patient: SURPATIENT,THREE From: 13:00 To: 18:00 SHOULDER ARTHROPLASTY"
+"Requested Anesthesia Technique: GENERAL// <Enter> Principal Anesthetist: SURANESTHETIST,ONE// <Enter>"
+"Anesthesiologist Supervisor: SURANESTHETIST,TWO TS"
+"Press RETURN to continue, or '^' to quit <Enter>"
+Would you like to continue with another operating room ?
+Schedule Anesthesia Personnel for which Operating Room ?
+There are no cases scheduled for this operating room.
+Press RETURN to continue <Enter>
+Would you like to continue with another operating room ?

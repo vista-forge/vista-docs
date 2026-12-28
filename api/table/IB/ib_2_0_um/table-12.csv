@@ -1,0 +1,38 @@
+Data,Description
+AGENT CASHIER MAIL SYMBOL,Mailing symbol of agent cashier at the facility.
+AGENT CASHIER STREET ADDRESS,Mailing address of agent cashier at the facility.
+AGENT CASHIER CITY,
+AGENT CASHIER STATE,
+AGENT CASHIER ZIP CODE,
+AGENT CASHIER PHONE NUMBER,Telephone number of agent cashier at the facility.
+ASK HINQ IN MCCR,YES or NO: Allow billing clerk to enter a request in the HINQ Suspense file while entering a bill for a patient whose eligibility is not verified.
+BILL CANCELLATION MAIL GROUP,Specify the mail group to notify whenever a third-party bill is canceled.
+BILL DISAPPROVED MAIL GROUP,Specify the mail group to notify whenever a third-party bill is disapproved.
+BILLING SUPERVISOR NAME,Name of billing supervisor at the facility.
+BLUE CROSS/SHIELD PROVIDER \#,Main provider number (3 - 13 characters).
+CAN CLERK ENTER NON-PTF CODES,YES or NO - Can diagnosis and procedure codes not found in the PTF record be entered into the billing record.
+CAN INITIATOR AUTHORIZE,"YES or NO - Beginning with Version 1.5 of Integrated Billing, the review step of creating a bill has been eliminated. If this parameter is answered YES and the initiator holds the IB AUTHORIZE key, the initiator of the bill will be allowed to authorize the bill. If this field is answered NO, another user who holds the IB AUTHORIZE key must authorize the bill."
+CANCELLATION REMARK FOR FISCAL,"Remark (reason for cancellation, 3-75 characters) that will be sent to Fiscal Svc. every time a bill is canceled in MAS."
+CATEGORY C BILLING MAIL GROUP,"Members of this mail group will receive messages when Means Test / Category C billing processing errors have been encountered, and when movements and Means Tests for Category C patients have been edited or deleted."
+COPAY BACKGROUND ERROR GROUP,This is the mail group that will receive mail messages from the IBE filer when an unsuccessful attempt to file is detected.
+DEFAULT AMB SURG REV CODE,"When billing BASCs (Billable Ambulatory Surgical Codes), this will be the default revenue code stored in the bill. If this is not appropriate for any insurance company, the AMBULATORY SURG. REV. CODE field in the Insurance Company file may be used for that insurance company entry."
+DEFAULT DIVISION,This field will appear as the default answer to the division question when entering Billable Ambulatory Surgeries on a bill.
+DEFAULT FORM TYPE,Enter the form type most used at the facility. Choose from UB-82 or UB-92.
+DEFAULT RX REFILL CPT,"Enter a CPT procedure code that should be printed on every bill that contains RX refills. If entered, this procedure will automatically be added to every bill that has a prescription refill."
+DEFAULT RX REFILL DX,"Enter a diagnosis code that should be added to every RX refill bill. If entered, this diagnosis will automatically be added to every bill that has a prescription refill."
+DEFAULT RX REFILL REV CODE,Enter the revenue code that should be used for RX refills. This default will be overridden by the PRESCRIPTION REFILL REV. CODE for an insurance company if one exists. Only activated revenue codes can be selected.
+FEDERAL TAX NUMBER,Enter the federal tax number for the facility in NN-NNNNNNN format.
+HCFA 1500 ADDRESS COLUMN,This is the column the mailing address should begin printing on row 1 of the HCFA-1500 form.
+HOLD MT BILLS W/INS,"If this parameter is answered YES, the automated Category C bills will automatically be placed on hold for patients with active insurance. The bills may be released to Accounts Receivable after claim disposition from the insurance company."
+MAS SERVICE POINTER,Medical Administration Service as it is entered in the HOSPITAL SERVICE file.
+MEDICARE PROVIDER NUMBER,Provided by Medicare to the facility (1-8 characters). This number will print in Form Locator 7 on the UB-82 form.
+MULTIPLE FORM TYPES,"YES or NO - Set this field to YES if the facility uses more than one type of health insurance form. The UB forms and the HCFA-1500 are the form types currently available. If this parameter is set to NO or left blank, only UB forms will be allowed."
+NAME OF CLAIM FORM SIGNER,Name of person responsible for signing.
+PER DIEM START DATE,This is the date that the facility informed Category C patients of the new per diem charges and began per diem billing. Per diem billing will not occur if this field is left blank.
+PRINT '001' FOR TOTAL CHARGES,YES or NO - Print '001' (revenue code for total charges) next to total charges on third-party bill.
+REMARKS TO APPEAR ON EACH FORM,Facility specific remarks to print on every UB type bill.
+SUPPRESS MT INS BULLETIN,YES or NO - Set this parameter to YES to suppress the bulletin sent when any Means Test charge covered by the patient's health insurance is billed.
+TITLE OF CLAIM FORM SIGNER,Title of person responsible for signing.
+TRANSFER PROCEDURES TO SCHED,YES or NO - If this parameter is answered.
+UB-92 ADDRESS COLUMN,This is the column the mailing address should begin printing on the UB-92.
+USE OP CPT SCREEN,YES or NO - Allow Current Procedural Terminology Codes Screen to appear when editing procedure codes on Screen 5. The screen will list CPT codes for the dates associated with the bill.

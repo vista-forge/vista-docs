@@ -1,0 +1,16 @@
+Surgical Cases,315,col_3,100.0
+Major Procedures,203,,64.4
+ASA Class (1),10,,4.9
+ASA Class (2),70,,34.5
+ASA Class (3),120,,59.1
+ASA Class (4),3,,1.5
+ASA Class (5),0,,0.0
+ASA Class (6),0,,0.0
+Postoperative Deaths,2,,0.6
+Ambulatory: 0,,,
+Postoperative Occurrences,18,,5.7
+Ambulatory Procedures,201,,63.8
+Admitted Within 14 Days: 0 Invasive Diagnostic: 1,,,
+Inpatient Procedures,114,36.2,
+Emergency Procedures,14,4.4,
+Age>60 Years,141,44.8,

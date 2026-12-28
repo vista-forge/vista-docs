@@ -1,0 +1,24 @@
+Term,Description
+Security Key,A function which unlocks specific options and makes them accessible to an authorized user.
+Sensitive Information,Any information which requires a degree of protection and which should be made available only to authorized users.
+Service,A long-running executable designed to perform specific functions without user intervention. Windows services can be configured to restart automatically when the operating system is rebooted.
+SGML,Standard Generalized Markup Language.
+Shift,A period of time that can be defined in CP Flowsheets. This often corresponds to the time an individual an individual works.
+Site Configurable,A term used to refer to features in the system that can be modified to meet the needs of each site
+Software,"A generic term for a related set of computer programs, such as an operating system that enables user programs to run."
+SQA,Software Quality Assurance.
+SRS,Software Requirements Specification.
+SSN,Social Security Number.
+Status Symbols,Codes used in order entry and Consults displays to designate the status of the order.
+STS,Standards and Terminology Services. An initiative to create and maintain standardized terminology throughout the VA by assigning a code to every term.
+Supplemental page,"One of two special types of flowsheet views which provides a way to track a specific condition (e.g., a pressure wound) on its own flowsheet view. Multiple supplemental pages can be added to a single flowsheet in order to track numerous specific conditions. If a supplemental page is closed and then a new supplemental page is added, the new supplemental page is blank."
+Screen (move for alphabetical order),"One of the five primary GUI screens of the CP Flowsheets application: Flowsheet, Alarms, Reports, Log Files, and HL7 Monitor."
+Task Manager or TaskMan,A part of Kernel which allows programs or functions to begin at specified times or when devices become available. See Queuing.
+Term,"As used in Flowsheets, a term is any piece of relevant data. A term, like “Blood Pressure” will typically have one or more associated measures, modifiers, or qualifiers."
+Terminology,Standardization of words and terms used in Flowsheets.
+Title,Titles are definitions for documents. They store the behavior of the documents which use them.
+TIU,Text Integration Utilities.
+TMP,Trans Membrane Pressure.
+UFR,Ultrafiltration Rate.
+UI,User Interface.
+UNC,Universal Naming Convention.

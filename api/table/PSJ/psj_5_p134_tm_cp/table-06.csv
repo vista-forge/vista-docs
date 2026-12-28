@@ -1,0 +1,13 @@
+Action Request from OE/RR,Pharmacy accepts,Pharmacy rejects
+,,
+Protocol,OR EVSEND PS,PS EVSEND OR
+Order Control,NW (new order) XO (changed order),OK (accepted) XR (new order)
+HL7 Fields,"MSH: 1,2,3,4,5,6,7,9 PID: 3,5 PV1: 2,3 ORC: 1,2,7,9,10,12,15,16 RXO: 1,2 NTE: 1,2,3 RXC: 1,2,3,4 OBX: 1,2,3,5,14,16 ZRX: 1,2,3","MSH: 1,2,3,4,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3,5"
+,,
+Protocol,OR EVSEND PS,
+Order Control,ZV (verified),
+HL7 Fields,"MSH: 1,2,3,4,5,6,7,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3,11,15",There is no return event.
+,,
+Protocol,OR EVSEND PS,PS EVSEND OR
+Order Control,CA (cancel) DC (discontinue) HD (hold) RL (release) SS (send status),CR (canceled) DR (discontinued) HR (held) OR (released) SC (status update)
+HL7 Fields,"MSH: 1,2,3,4,5,6,7,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3,10,12,15,16","MSH: 1,2,3,4,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3,5"

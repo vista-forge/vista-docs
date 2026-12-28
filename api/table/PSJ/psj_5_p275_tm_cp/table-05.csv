@@ -1,0 +1,44 @@
+Protocol Name,Item Text
+PSJ PC IV REPRINT LABELS,Reprint IV label(s)
+PSJ PC RETURN IV LABELS ACTION,RETURN IV LABELS ACTIONS
+PSJ SELECT ALLERGY,Select Allergy
+PSJI LM ACTIVE MENU,IV Active Order Actions
+PSJI LM ACTIVITY LOG,View Activity Log
+PSJI LM ALIGNMENT,Align Labels (IV)
+PSJI LM DISCONTINUE,Discontinue
+PSJI LM EDIT,Edit
+PSJI LM FINISH,Finish
+PSJI LM LABEL LOG,View Label Log
+PSJI LM LBLI,Individual Labels (IV)
+PSJI LM LBLR,Reprint Scheduled Labels (IV)
+PSJI LM LBLS,Scheduled Labels (IV)
+PSJI LM LOG MENU,IV Profile Log Menu
+PSJI LM PAT PR,IV Medications Profile
+PSJI LM PENDING ACTION,IV Pending Order Actions
+PSJI LM RETURNS,Returns/Destroyed Entry (IV)
+PSJI OR PAT FLUID OE,IV Fluids
+PSJI OR PAT FLUID OE MENU,IV FLUIDS...
+PSJI OR PAT HYPERAL OE,IV Hyperal
+PSJI OR PAT PR,IV Medications Profile
+PSJI OR PR,IV Medications Profile
+PSJI PC HOLD,Hold
+PSJI PC ONCALL,On Call
+PSJI PC RENEWAL,Renew
+PSJU LM ACCEPT,Accept
+PSJU LM ACCEPT EDIT,Edit
+PSJU LM ACCEPT MENU,
+PSJU LM ACTIONS MENU,
+PSJU LM ACTIVITY LOG,Activity Logs
+PSJU LM AL,Align Labels (Unit Dose)
+PSJU LM COPY,Copy
+PSJU LM EDIT,Edit
+PSJU LM HIDDEN ACTIONS,UD Hidden Actions
+PSJU LM HIDDEN UD ACTIONS,Unit Dose Hidden Actions
+PSJU LM LABEL,Label Print/Reprint
+PSJU LM MARK INCOMPLETE,Mark Order As Incomplete
+PSJU LM MARK NOT GIVE,Mark Order Not To Be Given
+PSJU LM PAT PR,Unit Dose Medications Profile
+PSJU LM PL,Pick List
+PSJU LM PL MENU,Pick List Menu
+PSJU LM PLDP,Enter Units Dispensed
+PSJU LM PLEUD,Extra Units Dispensed

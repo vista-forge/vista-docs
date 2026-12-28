@@ -1,6 +1,0 @@
-Syn.,Name,col_3,col_4,Option Name,Description,col_7,col_8
-RS,,Reminder Resolution Statuses,PXRM RESOLUTION EDIT/INQ,,,This option lists the hierarchy of resolution status values used by CPRS.,
-HR,,Health Factor Resolutions,PXRM HEALTH FACTOR RESOLUTIONS,,,"For each health factor, one or more resolution statuses may be selected. When generating a reminder dialog for a reminder with a health factor finding, dialog items will only be generated for the resolution statuses selected.",
-FP,,General Finding Type Parameters,PXRM PARAMETER EDIT/INQUIRE,,,This option lists the finding parameters used by Create Dialog from Reminder Definition.,
-FI,,Finding Item Parameters,PXRM FINDING ITEM,,,"If a reminder finding item will always be resolved by the same sentence (dialog element) or set of sentences (dialog group), an entry should be made in the finding item parameter file linking the reminder finding item to the dialog element or group. When a reminder dialog is generated, it will include the sentences defined in this file instead of generating a dialog using the FINDING TYPE PARAMETERS file.",
-TD,,Taxonomy Dialog Parameters,PXRM DIALOG,,,The dialog for a taxonomy finding is created from the fields in this option each time the reminder dialog is passed to CPRS or viewed through the reminder dialog option.,

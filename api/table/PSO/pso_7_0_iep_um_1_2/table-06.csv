@@ -1,0 +1,13 @@
+Field,Description
+VISN,Pharmacy VISN number
+VA Station ID,VistA pharmacy identification number
+NCPDP ID,National Council for Prescription Drug Programs (NCPDP) identification number
+Pharmacy Name,VistA pharmacy name
+#New Rx,Number of New eRxs
+#Accepted by Pharmacy,Number of Inbound messages – (minus) number of failures and rejections – (minus) number filled
+#Rejected by Pharmacy,Number eRxs rejected by the pharmacy
+#Patient Not Eligible,Number of Patient Not Eligible rejections
+#Cannot Resolve Patient,Number of Cannot Resolve Patient rejections
+#Provider Not Eligible,Number of Provider Not Eligible rejections
+#Cannot Resolve Provider,Number of Cannot Resolve Provider rejections
+#Not Eligible for Refills,Number of Drug Not Eligible for Refills rejections

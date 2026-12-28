@@ -1,0 +1,12 @@
+Clinic Location *,MD/NP/PA CPT,RN CPT,SW CPT,CPT Comments
+HT ASSESS TX PLAN OFC,Face to Face,Face to Face,Face to Face,Records clinical activities with patient by licensed practitioner
+99201 – 99215,99211,99499,,
+HT ASSESS TX PLAN TC (PHONE),Telephone,Telephone,Telephone,CCHT is one of the programs under the Office of Patient Care Services that is exempt from the time elements as follows: The codes can be used when a call is initiated by a provider and the time elements will not apply - such as a visit within past seven (7) days - many of our programs require multiple calls within a seven (7) day period.
+99441 – 99443,"98966, 98967, 98968","98966, 98967, 98968",,
+99441: 5-10 mins. of medical discussion,98966: 5-10 mins. of medical discussion,98966: 5-10 mins. of medical discussion,,
+99442: 11 -20 mins. of medical discussion,98967: 11 -20 mins. of medical discussion,98967: 11 -20 mins. of medical discussion,,
+99443: 21 -30 mins. of medical discussion,98968: 21 -30 mins. of medical discussion,98968: 21 -30 mins. of medical discussion,,
+HT TECH EDUCATION,NO ENCOUNTER FORM ATTACHED TO NON-COUNT CLINIC.,,,
+HT INTERVENTION,Telephone,Telephone,Telephone,Records clinical activities with patient by licensed practitioner (See above)
+99441 – 99443,"98966, 98967, 98968","98966, 98967, 98968",,
+HT MONTHLY MONITOR,99091,99091,99091,"Analysis and interpretation of physiologic data by the physician or other qualified health care professional. The data (e.g., blood pressure) is stored digitally and may be transmitted by the patient and/or the caregiver to the physician."

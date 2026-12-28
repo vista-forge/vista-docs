@@ -1,0 +1,19 @@
+**Term**,**Description**
+**CPRS**,"Computerized Patient Record System. A comprehensive VistA program, which allows clinicians and others to enter and view orders, Progress Notes and Discharge Summaries (through a link with TIU), Problem List, view results, reports (including health summaries), etc."
+**Data Dictionary**,A description of file structure and data elements within a file.
+**DBIA**,Database Integration Agreement.
+**Delphi**,"A programming language, also known as Object Pascal."
+**Device**,"A hardware input/output component of a computer system (e.g., CRT, printer)."
+**Display Interval**,The amount of time that displays in each column of a flowsheet view. Display interval is configurable from 1 minute to 24 hours. Shorter interval settings can improve readability when a large amount of data is received over a short period of time. Longer interval settings allow you to view longer periods of time while reducing the amount of horizontal scrolling necessary to view all columns.
+**DLL**,Dynamically Linked Library. These files provide the benefit of shared libraries.
+**DOB**,Date of Birth.
+**Document Class**,"Document Classes are categories that group documents (Titles) with similar characteristics together. For example, Cardiology notes might be a Document Class, with Echo notes, ECG notes, etc. as Titles under it. Or maybe the Document Class would be Endoscopy Notes, with Colonoscopy notes, etc. under that Document Class."
+**Document Definition**,"Document Definition is a subset of TIU that provides the building blocks for TIU, by organizing the elements of documents into a hierarchy structure. This structure allows documents (Titles) to inherit characteristics (such as signature requirements and print characteristics) of the higher levels, Class and Document Class. It also allows the creation and use of boilerplate text and embedded objects."
+**DUZ**,Designated user. This is the internal FileMan number for a particular user.
+**Edit**,Used to change/modify data typically stored in a file.
+**EMR**,"Electronic Medical Record. Health*e*Vet, is the permanent medical record for a patient in VistA"
+**Field**,A data element in a file.
+**File**,The M construct in which data is stored for retrieval later. A computer record of related information.
+**File Manager or FileMan**,"Within this manual, FileManager or FileMan is a reference to VA FileMan. FileMan is a set of M routines used to enter, edit, print, and sort/search related data in a file, a database."
+**File Server**,A machine where shared software is stored.
+**Flowsheet**,"A flowsheet is a table, chart, spreadsheet, or other method of displaying data on two axes. One axis represents time intervals and the other axis represents the readings from an ICU monitor documented at the various time intervals."

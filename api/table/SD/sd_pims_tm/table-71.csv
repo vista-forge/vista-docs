@@ -1,0 +1,16 @@
+Routine Name,EN^SDMHPRO
+Enhancement Category,New
+Requirement Traceability Matrix,N/A
+Related Options,High Risk MH Proactive Nightly Report [SD MH PROACTIVE BGJ REPORT] option
+Related Routines,Routines “Called By”
+^SDAMQ,NOW^%DTC $$LINE^SDMHAP $$LINE1^SDMHAP START^SDMHAP RET^SDMHAP1 $$SETSTR^SDMHPRO1 SET1^SDMHPRO1 XMY^SDUTL2 $$FMTE^XLFDT ^XMD
+Data Dictionary (DD) References,"^TMP( ^TMP(""SDMHP"" ^XMB(3.8"
+Related Protocols,N/A
+Related Integration Control Registrations (ICRs),N/A
+Data Passing,Input
+Input Attribute Name and Definition,Name: None Definition:
+Output Attribute Name and Definition,Name: None Definition:
+Current Logic,
+None,
+Modified Logic (Changes are in bold),
+"The variable SDXFLG is set to 1; this flag is set to 1 when running from the background job. The date range is set to T from the date the SD nightly background job is run. The Division is set to ALL the divisions in the facility. The sort criteria is set All Clinics. Call is made to START^SDMHPRO. Check to see if the clinics are mental health clinics in the Reminder location file. Set ^TMP(“SDPRO”,$J with the valid choices. Find the patients in the date range that had an appointment for a mental health clinic. Loop through the ^TMP(“SDPRO”,$J global. Within that loop, check the Hospital Location “S” cross-reference to see if the patient has an appointment. In the date range ^SC(clinic,“S”,date. If there is a match, set up the ^TMP(“SDPRO1”, SORT ( clinic, reminder location or stop code) global. Call to ^SDMHPRO1 routine to set up the ^TMP(“SDMHP”,$J, LINE NUMBER,0) global that holds the data for sending an email message to all persons in the SD MH NO SHOW NOTIFICATION email group. Variables are set up to send the data in a mail message: SDGRP is set to the mail group number for SD MH NO SHOW NOTIFICATION. XMSUB the subject of the email is set to MN NO SHOW REPORT MESSAGE #. XMTEXT is set to the global containing the data ^TMP(“SDNS”,$J, LINE #,0). Call is made to set up and send the mail message D ^XMD the user can print out the email message to a printer for a hard copy through MailMan. The report is identical to the AD HOC report, except it has MailMan designation in the heading.",

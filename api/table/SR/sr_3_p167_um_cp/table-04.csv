@@ -1,0 +1,17 @@
+Term,Definition
+Aborted,"Case status indicating the case was cancelled after the patient entered the operating room. Cases with ABORTED status must contain entries in TIME PAT OUT OR field (#.205) and/or TIME PAT IN OR field (#.232), plus CANCEL DATE field (#17) and/or CANCEL REASON field (#18)."
+ASA Class,This is the American Society of Anesthesiologists classification relating to the patient’s physiologic status. Numbers followed by an 'E' indicate an emergency.
+Attending Code,Code that corresponds to the highest level of supervision provided by the attending staff surgeon during the procedure.
+Blockout Graph,Graph showing the availability of operating rooms.
+Cancelled Case,Case status indicating that an entry has been made in the CANCEL DATE field and/or the CANCEL REASON field without the patient entering the operating room.
+CCSHS,"VA Center for Cooperative Studies in Health Services located at Hines, Illinois."
+CICSP,Continuous Improvement in Cardiac Surgery Program.
+Completed Case,Case status indicating that an entry has been made in the TIME PAT OUT OR field.
+Concurrent Case,"A patient undergoing two operations by different surgical specialties at the same time, or back to back, in the same operating room."
+CPT Code,Also called Operation Code. CPT stands for Current Procedural Terminology.
+CRT,Cathode ray tube display. A display device that uses a cathode ray tube.
+Intraoperative Occurrence,Perioperative occurrence during the procedure.
+Major,"Any operation performed under general, spinal, or epidural anesthesia plus all inguinal herniorrhaphies and carotid endarterectomies regardless of anesthesia administered."
+Minor,All operations not designated as Major.
+New Surgical Case,A surgical case that has not been previously requested or scheduled such as an emergency case. A surgical case entered in the records without being booked through scheduling will not appear on the Schedule of Operations or as an operative request.
+Non-Operative Occurrence,Occurrence that develops before a surgical procedure is performed.

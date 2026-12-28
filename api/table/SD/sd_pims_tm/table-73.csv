@@ -1,0 +1,16 @@
+Routine Name,EN^SDMHAP
+Enhancement Category,New
+Requirement Traceability 3333Matrix,N/A
+Related Options,High Risk MH No-Show Adhoc Report [SD MH NO SHOW AD HOC REPORT] option
+Related Routines,Routines “Called By”
+,C^%DTC NOW^%DTC ^%ZIS ^%ZTLOAD $$GETINF^DGPFAPIH $$GETFLAG^DGPFAPIU CLOSE^DGUTQ WAIT^DICD D^DIR SWITCH^SDAMU ASK2^SDDIV ^SDMHAP1 HEAD^SDMHPRO ^SDMHPRO1 $$SETSTR^SDMHPRO1 SET1^SDMHPRO1 PID^VADPT6 $$FDATE^VALM1 FIRST^VAUTOMA $$FMTE^XLFDT
+Data Dictionary (DD) References,"^%ZOSF(""TEST"" ^DG(40.8 ^DIC(40.7 ^DPT( ^PXRMD(810.9 ^SC( ^SC(""AST"" ^TMP( ^TMP(""SDPRO"" ^TMP(""SDPRO1"""
+Related Protocols,N/A
+Related Integration Control Registrations (ICRs),N/A
+Data Passing,Input
+Input Attribute Name and Definition,Name: None Definition:
+Output Attribute Name and Definition,Name: None Definition:
+Current Logic,
+None,
+Modified Logic (Changes are in bold),
+"User is asked to choose the date range. User is asked to choose the Divisions in the facility ( one, many, `all). Report sorts by clinic. User are asked to list report by ALL clinics (mental health and not mental health) or Mental Health clinics only. If All clinics the user can choose all the clinics in the facility. If Mental Health clinics only, the user chooses only clinics that have stop codes located in the Reminder Location List VA-MH NO SHOW APPT CLINICS LL. Set ^TMP( “SDPRO”,$J with the valid choices. Find the patients in the date range with High Risk for Mental Health patient record flag that have an appointment. Loop through the ^TMP(“SDPRO”,$J global. Within that loop, check the Hospital Location “S” cross-reference to see if the patient has an appointment. In the date range ^SC(clinic,”S”,date. If there is a match, set up the ^TMP(“SDPRO1”, SORT by clinic global. Call ^SDMHAP1 routine to print the report.",

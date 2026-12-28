@@ -1,0 +1,12 @@
+col_1,col_2
+Package,Minimum Version Needed
+Inpatient Medications,5.0
+Kernel,8.0
+MailMan,8.0
+Nursing,4.0
+Order Entry/Results Reporting,3.0
+Pharmacy Data Management,1.0
+RPC Broker (32-bit),1.1
+Toolkit,7.3
+VA FileMan,22.0
+Vitals/Measurements,5.0

@@ -1,0 +1,11 @@
+NewRx Prescription Status in OP,CancelRx Request Status (Before ACK),CancelRx Response Status,Automated Approved CancelRx Response \> Note
+Active,CAO (CANCEL PROCESS COMPLETE),CNP (CANCELRX RESPONSE PROCESSED),"First Fill:6/12/18, Last Fill:6/12/18, Renewals Remaining:0 (Example only)"
+Pending,CAO,CNP,R<sub>X</sub> was never dispensed. Canceled at Pharmacy.
+Discontinued,CAO,CNP,Prescription is already discontinued at the Pharmacy.
+Refill,CAO,CNP,"First Fill:6/12/18, Last Fill:6/12/18, Renewals Remaining:0 (Example only)"
+Hold,CAO,CNP,"First Fill:6/12/18, Last Fill:6/12/18, Renewals Remaining:0 (Example only)"
+Suspended,CAO,CNP,"First Fill:6/12/18, Last Fill:6/12/18, Renewals Remaining:0 (Example only)"
+Expired,CAO,CNP,"First Fill:6/12/18, Last Fill:6/12/18, Renewals Remaining:0 (Example only)"
+Discontinued by Provider,CAO,CNP,"First Fill:6/12/18, Last Fill:6/12/18, Renewals Remaining:0 (Example only)"
+Discontinued (Edit),CAO,CNP,"First Fill:6/12/18, Last Fill:6/12/18, Renewals Remaining:0 (Example only)"
+Provider Hold,CAO,CNP,"First Fill:6/12/18, Last Fill:6/12/18, Renewals Remaining:0 (Example only)"

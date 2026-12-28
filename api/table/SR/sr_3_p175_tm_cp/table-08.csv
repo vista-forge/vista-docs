@@ -1,0 +1,10 @@
+Surgery Request Get Account Data Element,Attributes,Source File and Field
+Patient,IEN,From the 4th piece of the PID segment of the consult message received by Surgery. Pointer to the PATIENT file (#2).
+Account number reference,Hard coded “G”,
+HL7 Message Type,Hard Coded “A05”,
+Account number reference Location,Null,
+Patient Class,"""O"" = Outpatient","Always defaulted to ""O"" = Outpatient for the Surgery Request Consult."
+Patient Location,Pointer to the HOSPITAL LOCATION file (#44),From the 4th piece of the PV1 segment of the consult message received by Surgery. Pointer to the HOSPITAL LOCATION file (#44).
+Planned Date/Time of Operation,Free Text,From the free text consult string; use today’s date and time if date/time cannot be found.
+Surgeon,"IEN of the NEW PERSON file (#200), or null","Surgery will attempt to resolve the free text provider name against the NEW PERSON file (#200) to obtain the IEN. If the IEN cannot be found, Surgery will pass a null value in this field. IDX will add a generic provider in CBO when creating the visit in IDX."
+Attending Surgeon,"IEN of the NEW PERSON file (#200), or null","Surgery will attempt to resolve the free text provider name against the NEW PERSON file (#200) to obtain the IEN. If the IEN cannot be found, Surgery will pass a null value in this field. IDX will add a generic provider in CBO when creating the visit in IDX."

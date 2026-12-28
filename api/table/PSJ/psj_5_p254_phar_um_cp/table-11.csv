@@ -1,0 +1,13 @@
+DA Detailed Allergy/ADR List IN Intervention Menu VP View Profile Select Action: View Profile// View Profile,col_2
+"SHORT, LONG, or NO Profile? SHORT// SHORT",
+"Inpatient Order Entry Mar 17, 2011@10:40:12 Page: 1 of 2 BCMA,EIGHTEEN-PATIENT Ward: 7A GEN A PID: 666-33-0018 Room-Bed: Ht(cm): 175.26 (12/15/08) DOB: 04/07/35 (75) Wt(kg): 100.00 (12/15/08) Sex: FEMALE Admitted: 01/31/02 Dx: UPSET Last transferred: 06/04/10",
+"INDINAVIR CAP,ORAL C 03/16 03/17 A Give: 400MG PO QDAY SIMVASTATIN TAB C 03/16 03/18 A Give: 40MG PO QPM - - - - - - - - - - N O N - V E R I F I E D C O M P L E X - - - - - - - - - - LITHIUM TAB,SA C 10/13 10/15 N Give: 450MG PO QID LITHIUM TAB,SA C 10/13 10/15 N Give: 10000MG PO Q4H RILUZOLE TAB C 10/13 10/15 N Give: 50MG PO BID + Enter ?? for more actions PI Patient Information SO Select Order PU Patient Record Update NO New Order Entry Select Action: Next Screen// NO New Order",
+"Eligibility: SERVICE CONNECTED 50% to 100% SC%: 60 RX PATIENT STATUS: SC// DRUG: WARFAR Lookup: GENERIC NAME WARFARIN (C0UMADIN) 5MG INJ BL110 WARFARIN (C0UMADIN) NA 1MG TAB BL110 WARFARIN (C0UMADIN) NA 5MG TAB BL110 WARFARIN (C0UMADIN) NA 7.5MG TAB BREKSEN BL110 WARFARIN (COUMADIN) NA 10MG TAB BL110 Press <RETURN> to see more, '^' to exit this list, '^^' to exit all lists, OR CHOOSE 1-5: 1 WARFARIN (C0UMADIN) 5MG INJ BL110",
+Now doing allergy checks. Please wait...,
+Now Processing Enhanced Order Checks! Please wait...,
+"Order Checks could not be done for Drug: BACLOFEN 10MG TAB, please complete a manual check for Drug Interactions, Duplicate Therapy and appropriate Dosing.",
+Press Return to Continue:,
+***Critical*** Drug Interaction with Prospective Drug: WARFARIN (C0UMADIN) 5MG INJ and,
+Local RX#: 504196 Drug: AMIODARONE HCL (PACERONE) 200MG TAB (Active) SIG: TAKE THREE TABLETS BY MOUTH EVERY 3 HOURS Processing Status: Not released locally (Mail),
+Pending Order: AMIODARONE HCL (PACERONE) 200MG TAB SIG: TAKE THREE TABLETS BY MOUTH EVERY 3 HOURS,
+Non-VA Med: AMIODARONE HCL (PACERONE) 200MG TAB Dosage: 400MG Schedule: EVERY DAY,

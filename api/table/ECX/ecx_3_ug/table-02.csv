@@ -1,0 +1,15 @@
+Term,Definition
+Action to Send Code,"Indicates which code(s), if any, should be sent to the DSS commercial software (e.g., stop code and credit stop code, with or without CHAR4 code)."
+Credit Stop Code,"The Credit Stop Code (from the HOSPITAL LOCATION file [#44]) as determined by the Health Administration Service (HAS, formerly MAS)."
+DSS Credit Stop Code,The Credit Stop Code as determined by MCA.
+DSS Product Department,"A code associated with products or services which assists in the categorization and costing of those products. At this time, only medical center wards are being associated with a DSS Product Department in the DSS WARD file (#727.4). The DSS Product Department consists of a minimum of 4 characters as: ABBCxxx A = DSS CODE in NATIONAL SERVICE file (#730) BB = DSS PRODUCTION UNIT CODE in DSS PRODUCTION UNIT file (#729) C = DSS DIVISION IDENTIFIER in DSS DIVISION IDENTIFIER file (#727.3) xxx = A suffix of not more than three characters which must be numeric digits or uppercase alpha characters. The first character of the string may be ""-"", but that is not recommended."
+DSS Division Identifier,"A one-character code, either numeric (but not zero) or an uppercase alpha character. The character used in the DSS DIVISION IDENTIFIER file (#727.3) as a division identifier should exactly match the identifier associated with a medical center division in DSS/Austin."
+DSS Production Unit,A two-character code which may contain both numeric and uppercase alphabetic characters. These DSS-compatible codes are based on the FMS sub-cost center scheme to categorize production unit output. The DSS PRODUCTION UNIT file (#729) holds the production unit codes approved for use by DSS.
+DSS Stop Code,The Stop Code as determined by MCA.
+Extract,Management tool used to track and account for procedures and delivered services which are not handled in any existing VistA package.
+Extract Files,The files that hold the data that has been extracted via the DSS Extract software.
+Feeder Key,The product for workload extracted.
+Feeder Location,The site location of data extracted.
+Provider,"The actual provider of care performing the procedure. This provider can be a doctor, nurse, technician, or any designated team of medical professionals."
+Stop Code,"The Stop Code (from the HOSPITAL LOCATION file [#44]) as determined by the Health Administration Service (HAS, formerly MAS)."
+Volume,"Volume is associated with the number of procedures performed, or the length of time spent performing the procedures."

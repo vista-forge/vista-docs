@@ -1,0 +1,17 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,Element Name,VistA Description
+1,4,SI,R,,,Set ID - Procedure,Sequential Number.
+2,2,ID,R,,0089,Procedure Coding Method,Not used.
+3,80,CE,R,,0088,Procedure Code,Three Components: 1. Procedure Code. 2. Corresponding procedure description from CPT (#81) file. 3. Coding Method (this is always C4). REF: See Table 0088—Procedure Code (User Defined) for sample listing of possible procedure codes and descriptions.
+4,40,ST,,,,Procedure Description,Not used.
+5,26,TS,,,,Procedure Date/Time,Not used.
+6,2,ID,,,0090,Procedure Type,Not used.
+7,4,NM,,,,Procedure Minutes,Not used.
+8,60,CN,,,,Anesthesiologist,Not used.
+9,2,ID,,,0019,Anesthesia Code,Not used.
+10,4,NM,,,,Anesthesia Minutes,Not used.
+11,60,CN,,,,Surgeon,Not used.
+12,60,CM,,Y,,Procedure Practitioner,Not used.
+13,2,ID,,,0059,Consent Code,Not used.
+14,2,NM,,,,Procedure Priority,Not used.
+15,80,CD,,,,Associated Diagnosis Code,Not used.
+16,80,CE,,Y,0340,Procedure Code Modifier,Three Components: 1. Modifier Code. 2. Corresponding modifier description from CPT MODIFIER (#81.3) file. 3. Coding Method: C—CPT H—HCPCS

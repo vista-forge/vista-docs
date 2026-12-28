@@ -1,0 +1,18 @@
+NAME,DESCRIPTION
+NAME,This is the name of the taxonomy. It must be unique. Nationally distributed taxonomies start with “VA-“.
+DESCRIPTION,Use this word-processing field to give a complete description of the taxonomy. Topics to consider including are what the taxonomy represents and its intended usage.
+PATIENT DATA SOURCE,Specifies where to search in VistA for patient data. It is a string of comma-separated key words. The list of key words is given below.
+USE INACTIVE PROBLEMS,"Applies only to searches in Problem List. Normally inactive problems are not used. However when this field is set to YES, then both active and inactive problems are used. This field works just like the field with the same name that can be specified for a reminder definition finding or a reminder term finding. If this field is defined in the taxonomy, it will take precedence over the value of the corresponding field at the term or definition level."
+PRIORITY LIST,"This field applies only to Problem List searches. It can be used to limit the problems that are included to those with the listed priorities. The possible values are: A - acute C - chronic U - undefined Any combination of these letters can be used. For example, 'A' would limit the search to acute problems. 'CU' would include chronic problems and those whose priority is undefined. If this field is left blank then all priorities will be included."
+INACTIVE FLAG,"Enter ""1"" to inactivate the taxonomy."
+TERM/CODE (multiple),"Term/Code and a Coding System are passed to the Lexicon search utility, which returns a list of codes based on the users search criteria. Terms are descriptions for a concept and the code is a unique identifier assigned to that description. A concept can have one or more descriptions to express the concept. An example of this in SNOMED CT is the concept code 271807003 that has a fully specified name of ""Eruption of Skin"", a preferred name of ""Eruption"" and several synonyms ""Rash"", ""Skin Eruption"", ""Skin Rash"". For more information, see the Lexicon Utility User Manual."
+CLASS,This is the class of the entry. Entries whose class is National cannot be edited or created by sites. N - NATIONAL V - VISN L - LOCAL
+SPONSOR,This is the name of a group or organization that sponsors the taxonomy.
+MINIMUM VALUE,MINIMUM VALUE and MAXIMUM VALUE set the inclusive range for the magnitude.
+MAXIMUM VALUE,MINIMUM VALUE and MAXIMUM VALUE set the inclusive range for the magnitude.
+MAXIMUM DECIMALS,The maximum number of decimal digits that can be entered for the magnitude.
+UCUM CODE,"This is the unit for the measurement, it is selected from the Universal Code for Units of Measurement (UCUM) file #757.5."
+PROMPT CAPTION,This field stores the prompt that displays in CPRS Reminder Dialogs when the Taxonomy is used as a finding item.
+UCUM DISPLAY,"This field specifies how the unit is presented when a measurement is displayed in CPRS, Clinical Reminders, and Health Summary. When the value is C, the UCUM Code is displayed when the value is D, the Description is displayed. When the value is N, no units are displayed."
+REVIEW DATE,The review date is used to determine when the entry should be reviewed to verify that it is current with the latest standards and guidelines.
+CHANGE LOG,"If changes were made, the date and the name of the user making the changes will be inserted automatically. You can optionally type in a description of the changes made during the editing session."

@@ -1,0 +1,31 @@
+Date,Revised Pages,Patch Number,Description
+,94,,Added 5653 and 5654 Inpatient Medications Integration Agreements REDACTED
+04/2011,"i, v, vi,",PSJ*5*181,"Changes to Revision History, Table of Contents; added new field"
+,"vii, vii, 5-",,"to PHARMACY SYSTEM File (#59.7), added new field to the"
+,"8b,",,INPATIENT WARD PARAMETERS File (#59.6). Added
+,(changed,,information re: the Pharmacy Reengineering (PRE) API Manual
+,"flow) 22,",,"under “Callable Routines”; removed entire section 5.3, Routine"
+,"23, 24,",,"Mapping, and all its sub-sections; added Health Level Seven"
+,removed,,(HL7) data field under segment { RXC}. Added the following
+,"25-26,",,“Inpatient Medications Custodial Integration Agreements”:
+,changed,,"4074, 4264, 4580, 5001, 5057; 5058, 5306, 5385. Added two"
+,"53, 85, 86,",,"packages, HWSC and VistALink, to External Relationships,"
+,93-,,under Packages Needed to Run Inpatient Medications. Added the
+,"94;94a-b,",,"following call routines and their entry points: OROCAPI,"
+,121--130,,"PSSDSAPD, PSSDSAPI, PSSFDBRT, PSODDPR4,"
+,,,"PSODRDU2. Added the items DATUP, MOCHA, PECS, and"
+,,,"PEPS in Glossary, which shifted all subsequent glossary items."
+,,,Added routines PSJMISC2 &PSJOCVAR to the routines table
+,,,and removed Section 5.3
+,,,REDACTED
+,,,REDACTED
+02/11,"i, 53, 62, 64, 65",PSJ*5*226,"Added to RXC section Field 5, “Additive Frequency” in HL7 Ordering Fields; updated Front Door – IV Fluids table with Field 5; updated Back Door – IV Fluids table with Field 5; updated example."
+,,,REDACTED
+06/10,"i, 22-23",PSJ*5*113,Added routine PSGSICH1. REDACTED
+02/10,"i, 23",PSJ*5*214,Added PSJQUTIL to the routine list in Section 5.1 for Patients on Specific Drug(s) Multidivisional Enhancements Project. REDACTED
+12/09,22-23,PSJ*5*222,Added routine PSGOEF2. REDACTED
+08/08,"vi, 23, 51-",PSJ*5*134,Parameters for escaping special characters added. New HL7
+,"53, 57-58,",,messages added. New routines added. HL7 order fields table
+,"60-61, 63,",,contains an asterisk for each field that has special escaping characters.
+,"65, 65a- 65b",,REDACTED
+02/07,74-76,PSJ*5*178,MED ROUTE now appears in larger font on IV labels from the Zebra bar code printer. Med ROUTE now prints on the IV labels

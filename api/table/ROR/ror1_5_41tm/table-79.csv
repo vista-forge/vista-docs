@@ -1,8 +1,0 @@
-SEQ,LEN,DT,OPT,RP/#,TBL#,Field Name,CCR
-1,28,ST,R,,,Key,See Notes
-2,8,DT,O,,,Date of Treatment,See Notes
-3,2,NM,O,,,Fee Program Code,See Notes
-4,5,ST,R,,,Service Provided (CPT code),See Notes
-5,200,ST,O,,,Purpose of Visit,See Notes
-6,7,ST,O,,,Primary Diagnosis,See Notes
-7,60,ST,O,,,Place of Service,See Notes

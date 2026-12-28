@@ -1,0 +1,17 @@
+Synonym,Action,Description
+RPL,Reprint Pick List,Allows reprint of a pick list
+SND,Send Pick list to ATC,Allows a pick list to be sent to the ATC (Automated Tablet Counter)
+UP,Update Pick List,Allows an update to a pick list
+RET RR,Returns/Destroyed Menu Report Returns,Displays the Returns/Destroyed options Allows entry of units returned for a Unit
+RD,Returns/Destroyed Entry (IV),Dose order Allows entry of units returned or destroyed for an order
+PRO,Patient Profiles,Displays the Patient Profile Menu
+IP,Inpatient Medications Profile,Generates an Inpatient Profile for a patient
+IV,IV Medications Profile,Generates an IV Profile for a patient
+UD,Unit Dose Medications Profile,Generates a Unit Dose Profile for a patient
+OP,Outpatient Prescriptions,Generates an Outpatient Profile for a patient
+AP1,Action Profile #1,Generates an Action Profile #1
+AP2,Action Profile #2,Generates an Action Profile #2
+EX,Patient Profile (Extended,Generates an Extended Patient Profile
+CWAD,CWAD Information,"Displays the crises, warnings, allergies, and directives information on a patient"
+DA,Display Drug Allergies,Displays signs/symptoms of an allergy associated to a med order
+CK,Check Interaction,Allows a user to perform order checks against the patient’s active medication profile with or without a prospective drug.

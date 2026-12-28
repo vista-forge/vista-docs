@@ -1,0 +1,84 @@
+Site Parameter,Description
+NAME,This field contains the name of the site.
+MAILING FRANK STREET ADDRESS,This field is used for the address of the outpatient site.
+AREA CODE,This field is used for the area code of the outpatient site.
+PHONE NUMBER,This field is used for the telephone number of the outpatient site.
+MAILING FRANK ZIP+4 CODE,"This field is used for the zip code of the outpatient site. This field will allow zip+4 format (excluding the ""-"")"
+SITE NUMBER,This field is used to show the site/station number.
+NCPDP NUMBER,"This field is the site-specific National Council for Prescription Drug Programs number (NCPDP), formerly referred to as the National Association of Boards of Pharmacy Number (NABP)."
+MAILING FRANK CITY,This field is used for the city in which the outpatient site is located.
+MAILING FRANK STATE,This field is used to show the state in which the outpatient site resides.
+MAILING COMMENTS,"This field will be printed on the laser labels mailing address label. It can contain anything the site deems appropriate (i.e., whether mailing is ""Forwarding service requested"" or ""Address service requested"", etc.)"
+INACTIVE DATE,This date will indicate that the Outpatient Site is no longer active and cannot be selected through the Outpatient Pharmacy options.
+HOLD FUNCTION?,This site parameter is used to determine if the ‘Hold’ function will be used at the medical facility.
+SUSPENSE FUNCTION?,This site parameter will be used to determine if the ‘Suspense’ feature will be used at the medical facility.
+CANCEL DRUG IN SAME CLASS,Prescriptions with duplicate classes can only be discontinued if this site parameter is set to ‘Yes’ and if the Rx has not been put on hold through CPRS.
+REFILL INACTIVE DRUG RXS,This will be used to determine if inactive drugs will be used to refill active prescriptions.
+ASK METHOD OF PICKUP,This field will be used to determine if method of pickup will be asked for window prescriptions.
+PASS MEDS ON PROFILE,This field is used to determine if pass medication within specified date range will be listed on profiles.
+PROFILE `SORT BY’ DEFAULT,This field will be used to determine the sort order of medications on profiles.
+COPIES ON NEW,This field will be used to determine the number of copies for labels to print.
+DRUG CHECK FOR CLERK,This field is used to determine if the duplicate drug warnings should be shown for non-pharmacist.
+FEE BASIS SUPPORT,This field is used to determine if fee basis prescriptions are processed.
+MULTI RX REQUEST FORM,This field is used to determine if the multiple prescription request forms are printed with medication labels.
+BARCODES ON REQUEST FORMS,"This field is used to determine if barcodes are printed on profiles, labels, and multi request forms."
+BARCODES ON ACTION PROFILES,This field is used to indicate if barcodes are to print with the action profiles. The printer used must be set up or have barcode capabilities for the barcodes to print. Contact IRM to help determine which printers have barcode capabilities.
+VERIFICATION,This field is used to determine if prescriptions entered by a non-pharmacist are placed in a non-verified status.
+DISPLAY GROUP,This field is used to determine which bingo board display screen will be shown on the waiting room monitor.
+SCREEN PROFILES,This field is used to determine if profiles are displayed when refilling and renewing medications.
+EDIT PATIENT DATA,This field is used to determine if editing of patient data will be allowed.
+EDIT DRUG,This field will be used to determine if drugs can be changed during prescription edit.
+RENEWING RX'S ALLOWED,This field will be used to determine if renewing of medications will be allowed.
+PASS MEDS CANCEL,This field is used to determine if pass medications are to be cancelled.
+AUTO SUSPEND,This field is used to determine if medication that is refilled or renewed before the next possible fill date is to be placed in suspense automatically.
+SHALL COMPUTER ASSIGN RX #S,This field is used to determine if the computer will auto generate prescription numbers.
+PROFILE WITH NEW PRESCRIPTIONS,This field is used to determine if medication profiles are printed when new medication is ordered.
+SLAVED LABEL PRINTING,This field will be used to allow printing of RX labels without being able to queue to a printer. This parameter is primarily for slaved printing of RX labels. If 'yes' is the answer the prompt or action to be taken on the label will include the '/PRINT' action.
+METHADONE PROGRAM,This field will be used to determine if the site has a methadone program and if a drug should be prompted for.
+METHADONE DRUG,This field will be used to show what drug is being used if the site has a methadone program.
+DAYS TO PULL SUSP LOCAL NON-CS,This parameter defines the number of days to pull ahead (bundle) for prescriptions suspended for local dispensing of non-controlled substances. Enter the value in days between 0 and 15.
+DAYS TO PULL SUSP CMOP CS,This parameter defines the number of days to pull ahead (bundle) in addition to the CS DAYS TO TRANSMIT parameter for controlled substance prescriptions suspended for CMOP mail. Enter the value in days between 0 and 15.
+RECENTLY DC’D/EXPIRED DAYS,Allow local facilities to set a timeframe (7-45 days) for which a discontinued or expired outpatient medication order will be identified as ‘recently discontinued/expired’. Default value is 7 days.
+DAYS TO PULL SUSP LOCAL CS,This parameter defines the number of days to pull ahead (bundle) for prescriptions suspended for local dispensing of controlled substances. Enter the value in days between 0 and 15.
+DAYS TO PULL SUSP CMOP NON-CS,This parameter defines the number of days to pull ahead (bundle) in addition to the NON-CS DAYS TO TRANSMIT parameter for non-controlled substance prescriptions suspended for CMOP mail. Enter the value in days between 0 and 15.
+NEW LABEL STOCK,This field will be used to determine which medication label stock will be used.
+EXTERNAL INTERFACE,This field allows sites to alter the characteristics of the external interface. The Set of Codes field have the following values: 0 – the external interface is off 1 – send all drugs to the external interface; print labels locally 2 – send all drugs to the external interface; do not print labels locally 3 – send only marked drugs to the external interface; do not print labels locally 4 – send only marked drugs to external interface and print labels through VistA.
+DISPENSING SYSTEM PRINTER,"This field identifies the name of the printer(s) that, when selected, and the interface is in use, an HL7 message is generated to the dispensing system."
+BLANK LABEL BETWEEN PATIENTS,This field will determine if a blank label should print between patients on the label printers.
+VERIFYING PHARMACIST ON LABELS,This site parameter will determine if the name of the verifying pharmacist or the name of the person who made the order request will print on the Rx label. If the parameter is set to Yes the verifying pharmacist name will print.
+AUTOMATED DISPENSE,"This field will determine what version of the automated dispense machine this site is running. If the machine is older than HL7 V.2.4, enter letter O, if HL7 V.2.4 has been installed, enter 2.4."
+FILE RELEASE DATE/TIME,This field is used to indicate if the release date/time is to be filed for the prescription dispensed by an external interface.
+ENABLE MASTER FILE UPDATE,This field will determine if the automated dispense macxxxxx are ready to receive HL7 V.2.4 messages.
+DISPENSE DNS NAME,This is the DNS computer name of the automated dispensing machine that is used for this outpatient site division.
+DISPENSE DNS PORT,Enter the DNS port number associated with the automated dispense machine for this outpatient pharmacy site division.
+OPAI,"This multiple field will allow any one division to have more than one Automated Dispensing Device (ADD) communicating with VistA through the Outpatient Pharmacy Automated Interface (OPAI). It is linked to the DISPENSING SYSTEM PRINTER (#59.0200801) field. When a label printer is selected during Patient Prescription Processing, HL7 messages for orders will be routed based on the automated dispensing devices defined in this multiple."
+PROC TEL REFILLS ALL DIVISIONS,"This parameter is used as a site’s default response to the ""Process telephone refills for all divisions?"" prompt issued during the Process Telephone Refills option. If this field is not set, the prompt will have no default value and the end-user will be forced to enter a value or quit the option."
+CPRS ORDERING INSTITUTION,"The CPRS ORDERING INSTITUTION field in the OUTPATIENT SITE file allows multiple Institutions to be entered for the local site. If more than one Institution is entered for a site, the user can select the appropriate Institution when using the Complete Orders from OERR option and complete Pending Orders from clinics that are associated with the specific Institution selected. This field is used when completing orders from CPRS. If there is only one Institution entry, then when completing orders from CPRS under this Outpatient site, only those orders from that Institution will be shown. If there is more than one entry, then the Institution will be prompted for when completing orders from CPRS, and only those orders associated with that Institution selected will be shown."
+RELATED INSTITUTION,Institution associated with the site.
+LOGICAL LINK,"This is a pointer to the Logical Link file (#870). This link is used to transmit messages to an external (client) application. This field is not filled in when messages are exchanged between DHCP applications on the same system. This field will be used as the Logical Link for the prescription if there is a Clinic associated with the prescription, and the Institution derived from that Clinic has an entry in this CPRS ORDERING INSTITUTION multiple with an associated Logical Link."
+NPI INSTITUTION,"This is the institution or division that has the National Provider Identifier (NPI) value for this Outpatient Site. No two Outpatient Site entries in this file should point to the same INSTITUTION file entry. (Note that the RELATED INSTITUTION field differs from this field and is the parent institution, which may be the same for any or all the Outpatient Site entries.)"
+LABEL/PROFILE MONITOR MAX,"Maximum number of label/profiles to be stored in the Label/Profile Monitor list for each printer device. The default and minimum value for this number is 1000. Each time the printer is used an entry is made in the Label/Profile monitor and if the monitor holds more entries than specified by this parameter, the oldest entry is deleted."
+NARCOTICS NUMBERED DIFFERENTLY,This field is used to determine if narcotics will be numbered differently from other medications/supplies.
+NARCOTIC LOWER BOUND,This field is used to determine what prescription numbers narcotics are to start with if narcotics are numbered differently from other prescriptions/supplies.
+NARCOTIC UPPER BOUND,This field is used to determine the highest prescription number used for narcotics if this type of medication is numbered differently from other medications/supplies.
+LAST NARCOTIC NUMBER ISSUED,This field is used to indicate last number issued for narcotic medications.
+PRESCRIPTION # LOWER BOUND,This field is used to enter the lowest prescription number for this site.
+PRESCRIPTION # UPPER BOUND,This field is used to enter the highest prescription number for this site.
+LAST PRESCRIPTION # ISSUED,This field is used to store the last RX number used.
+IB SERVICE/SECTION,Select the appropriate entry in the Service/Section file (#49) that is to be used for the Pharmacy Copayment / Integrated Billing procedures.
+NARRATIVE FOR COPAY DOCUMENT,"This field contains information from the site regarding the copayment procedures for the patient to follow upon receipt of the copay document. For example, information may include a telephone number to call regarding billing inquiries, a payment mailing address, etc."
+NARRATIVE REFILLABLE RX,"This field contains information from the site regarding procedures for the patient to obtain a refill of his refillable medication. May include the address, phone number, etc. that will assist the patient."
+NARRATIVE NON-REFILLABLE RX,"This field contains information from the site regarding procedures for the patient to obtain a new prescription for his non-refillable medication. This field may contain address, phone number, etc., that will assist the patient."
+CHARGE LOCATION,"This field is a pointer to the Hospital Location File (#44). Multi-division sites should populate this field for each division. This data could be obtained from the Business Office of the Medical Center. The CHARGE LOCATION field is used to group charges in the COTS billing system according to the type of service. ***Important*** Entering and defining the Charge Locations is crucial to the success of this function. Initially, however, a unique Outpatient Pharmacy Location must be entered in the HOSPITAL LOCATION file by Registration or Scheduling. It is recommended that the Location be coordinated with the Medical Center’s business office. A Charge Location should be defined for every division currently in the OUTPATIENT SITE file, which means that there could be multiple hospital locations or one location for all divisions. If a Charge Location is not defined for a division, Outpatient Pharmacy will search all active divisions in the OUTPATIENT SITE file for a Charge Location entry and use the first one it finds. If the PFSS switch is ON and no Charge Locations are defined in any divisions, the information will not be passed on to IB or the COTS billing system and no charge takes place. Information in the CHARGE LOCATION field cannot be deleted, but it can be replaced with entry of another Charge Location."
+SCRIPTALK DEVICE,This field contains a pointer to the ScripTalk printer device in the device file.
+SCRIPTALK AUTO-PRINT SETTINGS,Set this to 'A' to have a ScripTalk label automatically print for ScripTalk-enrolled patients whenever their regular medication label prints. Set to 'M' if ScripTalk labels will be printed manually.
+DEFAULT OUTPATIENT SITE,The outpatient site (and parameters) which will be used for ward order entry. An entry in this field will bypass the site selection prompt when entering outpatient from OE/RR.
+ADMISSION CANCEL OF RXS,This field is used to determine if outpatient medication will be cancelled after 72 hours of an admission to the medical center.
+EXEMPT WARD FROM AUTOCANCEL,"For all the WARD LOCATIONS entered, prescriptions for patients on these wards will not be canceled by the Autocancel RX's on Admission Outpatient Pharmacy system job."
+DAYS PRINTED RX STAYS IN 52.5: 7,This field contains the number of days printed prescriptions are to remain in the RX SUSPENSE file when running the Delete From Suspense File option. The number of days to remain may be from 7 to 90.
+POLYPHARMACY W/ACTION PROFILE,This field is used to determine if a polypharmacy report prints with action profile across all divisions.
+INTERDIVISIONAL PROCESSING,This field is used to indicate if interdivisional processing is to occur.
+DIVISION PROMPT ASKED,This field is used to indicate if the 'Division' prompt is to be asked.
+REFILL/RENEW DIVISION,This field is used to indicate the refill/renew division for multi divisional sites.
+PROCESS AUTO REFILLS FOR INPAT,"This flag should be set to Yes, only if the site wants the scheduled AUTO REFILL [PSO AUTO REFILL] option to process refills for patients who are currently an inpatient. The AUTO REFILL job defaults to NO unless the site has this flagged as YES."
+PROCESS AUTO REFILLS FOR CNH,"This flag should be set to Yes, only if the site wants the scheduled AUTO REFILL [PSO AUTO REFILL] option to process refills for CNH patients. The AUTO REFILL job defaults to NO unless the site has this flagged as YES."

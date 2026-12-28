@@ -1,0 +1,30 @@
+Date,Revised Pages,Patch Number,Description
+,74,,New Example: Local Outpatient Order Display and New
+,Example: Remote Outpatient Order Display,,
+74a-74c,Duplicate Therapy,,
+74d-74f,Drug-Drug Interaction,,
+74f-74g,CPRS Order Checks,,
+105,Updated Example: Authorized Absence/Discharge,,
+,Summary (continued),,
+119-120,CPRS Order checks: How they work,,
+121-122,Error Messages,,
+123-136,Glossary - fix page numbering,,
+137-140,Index - new entries and fix page numbering,,
+,REDACTED,,
+06/2010,"i-vi, 22-",PSJ*5*113,Added new Order Validation Requirements.
+,"23, 23a- 23b, 24, 24a-24b,",,"Removed Duplicate Order Check Enhancement functionality, PSJ*5*175 (removed in a prior patch)."
+,"74a-74b,",,
+,"74e-74f,",,
+,"133, 136- 137",,Miscellaneous corrections.
+,"77, 100,",,
+,"103, 108-",,REDACTED
+,"110, 112,",,
+,114,,
+12/2009,"60a, 60b vi",PSJ*5*222,Added description of warning displayed when finishing a Complex Unit Dose Order with overlapping admin times. Corrected page numbers in Table of Contents. REDACTED
+07/2009,48,PSJ*5*215,"When Dispense Drug is edited for an active Unit Dose, an entry is added to the activity log. REDACTED"
+02/2009,125,PSJ*5*196,Update to IV Duration REDACTED
+08/2008,"19-37,",PSJ*5*134,"Inpatient Medication Route changes added, plus details on IV"
+,"58-59, 65,",,"type changes for infusion orders from CPRS, pending renewal"
+,134,,"functions, and expected first dose changes."
+,,,REDACTED
+10/2007,"iv, 74a- 74d 5, 12,",PSJ*5*175,"Modified outpatient header text for display of duplicate orders. Added new functionality to Duplicate Drug and Duplicate Class definitions. Modifications for remote allergies, to ensure all allergies are included when doing order checks using VA Drug Class;"

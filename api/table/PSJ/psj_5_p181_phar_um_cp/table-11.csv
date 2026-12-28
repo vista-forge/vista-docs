@@ -1,0 +1,15 @@
+"PENDING UNIT DOSE (ROUTINE) Sep 28, 2000 13:",33:17 Page: 1 of 2
+"PSJPATIENT1,ONE Ward: 1 EAST PID: 000-00-0001 Room-Bed: B-12 DOB: 08/18/20 (80) Sex: MALE Dx: TESTING Last",Ht(cm): ( ) Wt(kg): ( ) Admitted: 05/03/00 transferred: ********
+*(1)Orderable Item: AMPICILLIN CAP,
+Instructions:,
+*(2)Dosage Ordered: 500MG,
+Duration:,(3)Start: 09/27/00 15:00
+*(4),Med Route: ORAL
+,(5) Stop: 10/11/00 24:00
+(6) Schedule Type: CONTINUOUS,
+*(8),Schedule: QID
+(9),Admin Times: 01-09-15-20
+*(10),"Provider: PSJPROVIDER,ONE [w]"
+(11) Special Instructions:,
+(12) Dispense Drug,U/D Inactive Date
+AMPICILLIN 500MG CAP,1

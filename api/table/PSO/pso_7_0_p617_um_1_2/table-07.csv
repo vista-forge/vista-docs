@@ -1,0 +1,20 @@
+Field,Description
+VISN,Pharmacy VISN number
+VA Station ID,VistA pharmacy identification number
+NCPDP ID,National Council for Prescription Drug Programs (NCPDP) identification number
+Pharmacy Name,VistA pharmacy name
+Address,Pharmacy Address
+\#New Rx,Number of fillable prescriptions
+\#Passed Autocheck,Number of eR<sub>X</sub>es that passed auto check criteria
+\#Passed Autocheck CS,Number of Controlled Substance eR<sub>X</sub>es that passed auto check criteria
+\#Failed Autocheck,"Sum of eR<sub>X</sub>es that failed Patient, Provider, and Drug Auto checks"
+\#Failed Autocheck CS,"Sum of Controlled Substance eR<sub>X</sub>es that failed Patient, Provider, and Drug Auto checks"
+\#MPI Patient Found,Number of eR<sub>X</sub>es in which the MPI Patient Found auto check passed
+\#MPI Patient Not Found,"Number of eR<sub>X</sub>es in which the MPI Patient was Not Found, therefore auto check failed"
+\#E&E Enrolled/Eligible,Number of eR<sub>X</sub>es in which E&E Enrolled/Eligible auto check passed
+\#E&E Not Enrolled/Eligible,"Number of eR<sub>X</sub>es in which the Patient was Not E&E Enrolled/Eligible, therefore auto check failed"
+\#Patient Not Enrolled at Site,"Number of eR<sub>X</sub>es in which the Patient was Not Enrolled at the Site, therefore auto check failed"
+\#Drug Match Found,"Number of eR<sub>X</sub>es in which a Drug Match was Found, therefore auto check passed"
+\#Drug Match Failed,"Number of eR<sub>X</sub>es in which the Drug Match Failed, therefore auto check failed"
+\#Provider Match Found,"Number of eR<sub>X</sub>es in which a Provider Match was Found, therefore auto check passed"
+\#Provider Match Failed,"Number of eR<sub>X</sub>es in which the Provider Match Failed, therefore auto check failed"

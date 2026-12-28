@@ -1,0 +1,16 @@
+col_1,col_2,col_3
+Abbreviation,Full Name,Control Code
+ET,End Text,N/A
+ETF,End Text Field,N/A
+EB,End Barcode,N/A
+EBF,End Barcode Field,N/A
+EL,End Label,"W !,""^XZ"""
+FE,Format End,N/A
+FI,Format Initialization,N/A
+FI1,Format Initialization 1,N/A
+FI2,Format Initialization 2,N/A
+SB,Start Barcode,"S PSBTYPE=\$S(PSBSYM=""I25"":""B2N"",PSBSYM=""128"":""BCN"",1:""B3N"") S:PSBSYM="""" PSBBAR=""NO-CODE""  W !,""^BY2,3.0,80^FO20,100^""\_PSBTYPE\_"",N,80,Y,N^FR^FD""\_PSBBAR\_""^FS"""
+SBF,Start Barcode Field,N/A
+SL,Start Label,"W !,""^XA"",!,""^LH0,0^FS"""
+ST,Start Text,"W !,""^FO""\_PSBTYPE\_""^A0N,30,20^CI13^FR^FD""\_TEXT\_""^FS"""
+STF,Start Text Field,"S PSBTYPE=\$S(PSBTLE=""PSBDRUG"":""20,25"",PSBTLE=""PSBDOSE"":""20,60"", PSBTLE=""PSBNAME"":""350,60"",PSBTLE=""PSBWARD"":""350,90"", PSBTLE=""PSBLOT"":""350,120"", PSBTLE=""PSBEXP"":""350,150"", PSBTLE=""PSBMFG"":""500,150"", PSBTLE=""PSBFCB"":""350,180"",1:""0,0"")"

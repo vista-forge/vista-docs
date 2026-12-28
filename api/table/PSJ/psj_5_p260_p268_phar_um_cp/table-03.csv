@@ -1,0 +1,32 @@
+CRL,Change Report/Label Devices (IV),Maintenance Options
+CIR,Change to Another IV Room (IV),Maintenance Options
+,Drug Inquiry (IV),Inquiries Options
+IOE,Inpatient Order Entry,Order Options
+IPF,Inpatient Profile,Order Options
+,Check Drug Interaction,Order Options
+,Barcode ID – Return and Destroy (IV),Production Options
+,Label Menu (IV) ...,Output Options
+,Align Labels (IV),Output Options
+,Individual Labels (IV),Output Options
+,Scheduled Labels (IV),Output Options
+,Reprint Scheduled Labels (IV),Output Options
+,Test Control Codes (IV),Output Options
+,Manufacturing List (IV),Production Options
+,Order Entry (IV),Order Options
+,Profile (IV),Order Options
+,REPorts (IV) …,Output Options
+,Active Order List (IV),Output Options
+,Inpatient Stop Order Notices,Output Options
+,IV Drug Formulary Report (IV),Output Options
+,Patient Profile Report (IV),Output Options
+,Renewal List (IV),Output Options
+,RETurns and Destroyed Entry (IV),Production Options
+,SUSpense Functions (IV)…,Output Options
+,Delete Labels From Suspense (IV),Output Options
+,Individual Order Suspension (IV),Output Options
+,Labels from Suspense (IV),Output Options
+,Manufacturing Record for Suspense (IV),Output Options
+,Reprint Labels from Suspense (IV),Output Options
+,Suspense List (IV),Output Options
+,Update Daily Ward List (IV),Production Options
+,Ward List (IV),Production Options

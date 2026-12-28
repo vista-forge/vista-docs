@@ -1,0 +1,13 @@
+Menu/Option,Option Name,Assignment
+Reminder Computed Finding Management,PXRM CF MANAGEMENT,"CACs, Reminders managers"
+Reminder Definition Management,PXRM REMINDER MANAGEMENT,"CACs, Reminders managers"
+Reminder Sponsor Management,PXRM SPONSOR MANAGEMENT,"CACs, Reminders managers"
+Reminder Taxonomy Management,PXRM TAXONOMY MANAGEMENT,"CACs, Reminders managers"
+Reminder Location List Management,PXRM LOCATION LIST MANAGEMENT,"CACs, Reminders managers"
+Reminder Term Management,PXRM TERM MANAGEMENT,"CACs, Reminders managers"
+Reminder Exchange,PXRM REMINDER EXCHANGE,"CACs, Reminders managers"
+Reminder Test,PXRM REMINDER TEST,"CACs, Reminders managers"
+Other Supporting Menus,PXRM OTHER SUPPORTING MENUS,"CACs, Reminders managers"
+Reminder Information Only Menu,PXRM INFO ONLY,"Assign to users (e.g., clinicians) who need information about reminders but do not need the ability to make changes."
+Reminder Dialog Management,PXRM DIALOG MANAGEMENT,"CACs, Reminders managers"
+CPRS Reminder Configuration,PXRM CPRS CONFIGURA- TION,"CACs, Reminders managers"

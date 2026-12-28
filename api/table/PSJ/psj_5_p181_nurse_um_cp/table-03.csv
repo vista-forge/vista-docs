@@ -1,0 +1,18 @@
+Select Unit Dose Medications Option: Non-Verified/Pending Orders Display an Order Summary? NO// y YES,col_2
+Searching for Pending and Non-Verified orders................................... .......................................................,
+Pending/Non-Verified Order Totals by Ward Group/Clinic Location,
+Pending Non-Verified Ward Group/Clinic Location IV UD IV UD,
+Ward Groups,
+BCMA 56 75 10 30 GEN MED 5 5 0 0 TEST AGAIN 1 18 2 4 TST 1 GROUP 1 4 0 0 TST 2 GROUP 0 10 0 0 TST 3 0 2 0 0 ^OTHER 6 32 0 4,
+Clinics,
+45 CLINIC PATTERN 5 0 0 0 BARBARA'S CLINIC 1 0 0 0 BECKY'S CLINIC 1 0 0 0,
+Non-Verified Orders Pending Orders,
+Select Order Type(s) (1-2): 1,
+Unit Dose Orders IV Orders,
+Select Package(s) (1-2): 1,
+"Select by GROUP (G), WARD (W), CLINIC (C), or PATIENT (P): gROUP",
+Select by WARD GROUP (W) or CLINIC GROUP (C): wARD,
+"Select WARD GROUP: bcma PHARMACY ...a few moments, please......................................",
+ORDERS NOT VERIFIED BY A PHARMACIST - BCMA,
+No. TEAM PATIENT,
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,Not Found Not Found Not Found Not Found Not Found Not Found Not Found Not Found Not Found Not Found Not Found Not Found Not Found Not Found Not Found

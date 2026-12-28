@@ -1,0 +1,12 @@
+Indicators,Description
+CMOP Indicators,There are two separate indicators when the drug in an order is marked for Consolidated Mail Outpatient Pharmacy (CMOP) processing. This indicator is displayed after the Order Status if applicable. > Drug for the prescription is marked for CMOP T Displayed when the last fill is either in a Transmitted or Retransmitted CMOP state. (This indicator can overwrite the “>” indicator.
+Copay Indicator,A “$” displayed to the right of the prescription number indicates the prescription is copay eligible
+ePharmacy Indicator,An ‘e’ displayed to the right of the prescription number indicates that the prescription is electronic third party billable
+Inbound eRx Indicator,An ‘&’ displayed to the left of the prescription number indicates prescription electronically sent from outside provider (Inbound eRx)
+Mail Exemption Indicator,An ‘x’ displayed to the right of the prescription number indicates that a Mail Exemption exists for the prescription which overrides the patient level mail preference
+Maintenance Indicator,An ‘m’ displayed to the right of the prescription number indicates prescription marked as maintenance prescription
+Titration Indicator,A ‘t’ displayed to the right of the prescription number indicates the prescription was marked as Titration. The titration (t) is replaced with mntce rx (m) once renewed.
+Return to Stock Indicator,An “R” displayed to the right of the Last Fill Date indicates the last fill was returned to stock.
+Pending Orders,"Any orders entered through Computerized Patient Records System (CPRS), or another outside source, that have not been finished by Outpatient Pharmacy."
+Non-VA Meds Orders,"Any over the counter (OTC) medications, herbal supplements, medications prescribed by providers outside the VA, and medications prescribed by the VA, but purchased by the patient at an outside pharmacy are displayed here. Non-VA Meds orders cannot be placed or updated in Outpatient Pharmacy. The user can input information about a patient’s use of Non-VA Meds only through CPRS. However, the user can use either CPRS or Outpatient Pharmacy menu options to view Non-VA Meds data in a patient’s medical records."
+Third Party Rejects,Any prescriptions that are rejected by third party payers because of Refill Too Soon (code 79) or Drug Utilization Review (DUR – code 88 or code 943) are displayed in this section.

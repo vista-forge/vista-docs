@@ -1,0 +1,4 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,ITEM#,Element Name,VistA Description
+1,4,SI,R,,,1203,Set ID - RGS,1
+2,3,ID,C,,206,763,Segment Action Code,A—Add/Insert D—Delete U—Update
+3,250,CE,O,,,1204,Resource Group ID,Not used.

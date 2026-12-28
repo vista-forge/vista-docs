@@ -1,0 +1,19 @@
+SEG,SEQ,FIELD NAME,EXAMPLE,HL7 TYPE
+MSH,1,Field Separator,|,string
+,2,Encoding Characters*,^~\&,string
+,3,Sending Application,ORDER ENTRY,string
+,4,Sending Facility,660,string
+,5,Receiving Application,PHARMACY,string
+,6,Receiving Facility,660,string
+,7,D/T of Message,199409151010,timestamp
+,9,Message Type,ORM,ID
+,,,,
+PID,3,Patient ID,5340747,composite ID
+,5,Patient Name,"PSJPATIENT1,ONE",patient name
+,,,,
+PV1,2,Patient Class,I,table 4
+,3,Patient Location*,32^234-4,user table
+,45,Appointment Date/Time,200308040800-0600,timestamp
+,,,,
+{ ORC,1,Order Control,NW,table 119
+,2,Placer Order Number*,234123;1^OR,number^application

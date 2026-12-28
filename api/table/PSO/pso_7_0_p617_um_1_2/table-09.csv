@@ -1,0 +1,22 @@
+Field,Description
+VISN,Pharmacy VISN number
+VA Station ID,VistA pharmacy identification number
+NCPDP ID,National Council for Prescription Drug Programs (NCPDP) identification number
+Pharmacy Name,VistA pharmacy name
+Address,Pharmacy Address
+\#New Rx,Number of New eR<sub>X</sub>es
+CS \#New Rx,Number of New Controlled Substance eR<sub>X</sub>es
+\#RxRenewal Request,Number of renewal requests
+CS \#RxRenewal Request,Number of Controlled Substance renewal requests
+\#RxRenewal Response,Number of renewal responses
+CS \#RxRenewal Response,Number of Controlled Substance renewal responses
+\#RxChange Request,Number of changes requested
+CS \#RxChange Request,Number of Controlled Substance changes requested
+\#RxChange Response,Number of changed R<sub>X</sub> responses
+CS \#RxChange Response,Number of Controlled Substance changed R<sub>X</sub> responses
+\#CancelRx Request,Number of canceled R<sub>X</sub> requests
+CS \#CancelRx Request,Number of Controlled Substance canceled R<sub>X</sub> requests
+\#CancelRx Response,Number of canceled R<sub>X</sub> responses
+CS \#CancelRx Response,Number of Controlled Substance canceled R<sub>X</sub> responses
+\#RxFill,Number of RxFill messages received by the Processing Hub from VistA
+CS \#RxFill,Number of Controlled Substance RxFill messages received by the Processing Hub from VistA

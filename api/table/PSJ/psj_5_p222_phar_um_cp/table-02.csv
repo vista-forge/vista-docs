@@ -1,0 +1,15 @@
+"PENDING UNIT DOSE (ROUTINE) Feb 25, 2001@21:3",7:08 Page: 1 of 2
+"PSJPATIENT1,ONE Ward: 1 EAST PID: 000-00-0001 Room-Bed: B-12 DOB: 08/18/20 (80)",Ht(cm): ( ) Wt(kg): ( )
+*(1)Orderable Item: MULTIVITAMINS TAB,
+Instructions: 1 TABLET,
+*(2)Dosage Ordered: 1 TABLET,
+Duration:,(3)Start: 02/26/01 14:40
+*(4),Med Route: PO
+,(5) Stop: 02/28/01 24:00
+(6) Schedule Type: FILL on REQUEST,
+*(8),Schedule: QDAILY
+(9) Admin Times: 1440,
+*(10),"Provider: PSJPROVIDER,ONE [es]"
+(11) Special Instructions:,
+(12) Dispense Drug,U/D Inactive Date
+MULTIVITAMIN TABLETS,1

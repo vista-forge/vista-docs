@@ -1,0 +1,30 @@
+Date,Revised Pages,Patch Number,Description
+,76,,Updated: Example: Delete an Intervention
+77,Updated: Example: View an Intervention,,
+78,Updated: Example: Print an Intervention,,
+79,Updated: 4.2.3.5 View Profile,,
+80,Updated: Example: Patient Information,,
+81,Updated: 4.1.5.4 Hold,,
+83,Updated text,,
+98,"Updated: 4.2.7. Inpatient Profile, Discontinued Codes, &",,
+118,example,,
+120-120b,Updated: Example: Inpatient Profile,,
+,Updated: 4.3. Order Checks,,
+122,Added Note,,
+123-124v,Updated: Example: Extra Units Dispensed Report,,
+125,Updated: Example: Reporting Medication Returns,,
+136,Updated: Example: Patient Profile,,
+137,Updated: Example: Extended Patient Profile Report,,
+153,Updated: 8.1.5. Patients on Specific Drug(s),,
+190,Updated: Example: IV Individual Labels,,
+192a-192b,New: Example: IV Individual Labels (Print New Labels),,
+194-195,New: 10. CPRS Order Checks – How They Work,,
+196-196d,New: 11. Error Messages,,
+219-220,Updated: Glossary page numbering,,
+221-222,Updated: Index & page numbering,,
+223-238,REDACTED,,
+239-246,,,
+9/2010,"i-ii, 174",PSJ*5*232,Deleted paragraph referring to Start/Stop date prompts of Action Profile #1 option as this is not how the option works. REDACTED
+06/2010,"i-v, 33-34, 25a-25d, 124a- 124b, 124e- 124f, 239-241",PSJ*5*113,"Added new Order Validation Requirements. Removed Duplicate Order Check Enhancement functionality, (removed in a prior patch). REDACTED"
+02/2010,"i-ii, iv-v, 192a-b, 214a-b, 239-241",PSJ*5*214,Updated Table of Contents to include new sections. Added new sections 8.1.5 and 8.2.4 to reference Patients on Specific Drug(s) option that is now commonly used by pharmacists who may have been assigned this option directly and not as part of the Supervisor’s Menu. Added Patients on Specific Drug(s) option to the Index. REDACTED
+12/2009,"56, 56a, 56b",PSJ*5*222,Added description of warning displayed when finishing a Complex Unit Dose Order with overlapping admin times. Corrected page numbers in Table of Contents.

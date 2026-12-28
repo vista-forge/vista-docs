@@ -1,0 +1,15 @@
+"ACTIVE UNIT DOSE Nov 28, 2003@10:55:47",Page: 1 of 2
+"PSJPATIENT3,THREE Clinic: CLINIC (PAT) PID: 000-00-0003 Clinic Date: 10/31/03 08:00 DOB: 02/01/55 (48)",Ht(cm): ( ) Wt(kg): ( )
+*(1)Orderable Item: CAPTOPRIL TAB,<DIN>
+Instructions:,
+*(2)Dosage Ordered: 25MG,
+,*(3)Start: 10/31/03 08:00
+*(4) Med Route: ORAL (BY MOUTH),
+,*(5) Stop: 11/29/03 12:56
+(6) Schedule Type: CONTINUOUS,
+*(8) Schedule: BID,
+(9) Admin Times: 08-20,
+"*(10) Provider: PSJPROVIDER,ONE [s]",DURATION:
+(11) Special Instructions:,
+(12) Dispense Drug,U/D Inactive Date
+CAPTOPRIL 25MG TABS,1

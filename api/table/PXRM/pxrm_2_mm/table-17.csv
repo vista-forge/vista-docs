@@ -1,0 +1,14 @@
+To,Press
+Move to the next field (to right or below).,<Tab>
+Move to the previous field (to left or above).,<PF4>
+Move to the field above.,<ArrowUp>
+Move to the field below.,<ArrowDown>
+Move to the next field in the pre-defined edit sequence.,<Enter>
+Edit a WORD-PROCESSING field.,"At field, press <Enter>"
+Select a Subrecord in a Multiple.,"At field, press <Enter>"
+Move to the next block on current page.,<PF1><PF4>
+Jump to a specific field.,^ followed by Caption of field and <Enter>
+Jump to the Command Line.,^<Enter>
+Move to next page,<PF1><ArrowDown> or <PageDown>
+Move to previous page,<PF1><ArrowUp> or <PageUp>
+Move to a page you specify,<PF1>P

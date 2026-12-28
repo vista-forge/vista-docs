@@ -1,0 +1,11 @@
+Date,Revised Pages,Patch Number,Description
+08/2006,"6-7,",PSB*3*13,– Increased the total for the BCMA V. 3.0. routines to 68. (p.6)
+,"9, 13",,– Updated the “BCMA V. 3.0 Routines Installed onto VistA Server” example to include the following routine: PSBO XA. (p. 7)
+,,,– Updated Manager Menu [PSB MGR] options list to include Missing Dose Follow-up (correction) and Unknown Action Status Report (new with this patch). (p. 9)
+,,,– Added description of the “Unknown Actions” mail group parameter. (p. 13)
+,,,REDACTED
+08/2006,"iv, 6, C1-C10",PSB*3*2,Note: The functionality listed below will be activated with the release of PSB*3*2. Updated Table of Contents to include new Appendix C. (p. iv) Added reference to new Unit Dose label printing functionality and Appendix C. (p. 6) Added Appendix C: Interfacing with the Bar Code Label Printer. (p. C1-C10) REDACTED
+12/2005,6-7,PSB*3*16,"Increased the total for the BCMA V. 3.0. routines to 67. (p.6) Updated the “BCMA V. 3.0 Routines Installed onto VistA Server” example to include the following routines: PSBCSUTL, PSBCSUTX, PSBCSUTY. (p. 7) REDACTED"
+01/2005,"6-7, 14, 20-21",PSB*3*4,Increased the total for the BCMA V. 3.0. routines to 64. (p.6) Updated the “BCMA V. 3.0 Routines Installed on to VistA Server” example to include the PSBOPF routine. (p. 7). Added description for new PSB READ ONLY security key. (p.14) Added new Glossary entries for PSB READ ONLY and Read-Only BCMA. (p. 20-21) REDACTED
+10/2004,6-7,PSB*3*3,"Increased the total for the BCMA V. 3.0 routines to 63. (p. 6) Updated the “BCMA V. 3.0 Routines Installed on to VistA Server” example to reflect the inclusion of routines PSBML2, PSBML3, and PSBMLLKU to the VistA Server. (p. 7) REDACTED"
+02/2004,,,Original Released BCMA V. 3.0 Technical Manual/Security Guide REDACTED

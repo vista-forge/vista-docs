@@ -1,0 +1,15 @@
+"Inpatient Order Entry Mar 07, 2002@13:03:55 Page: 1 of 1"
+"PSJPATIENT1,ONE Ward: 1 EAST"
+PID: 000-00-0001 Room-Bed: B-12 Ht(cm): ( )
+DOB: 08/18/20 (81) Wt(kg): ( )
+Sex: MALE Admitted: 05/03/00
+Dx: TESTING Last transferred: ********
+CrCL: <Not Found> BSA (m2):
+- - - - - - - - - - - - - - - - - A C T I V E - - - - - - - - - - - - - - - -
+1 d->in 5% DEXTROSE 50 ML 125 ml/hr C 03/06 03/06 E
+2 CEPHAPIRIN 1 GM C 03/04 03/09 A
+in DEXTROSE 5% IN N. SALINE 1000 ML QID
+"3 d->ASPIRIN CAP,ORAL O 03/07 03/07 E"
+Give: 650MG PO NOW
+- - - - - - - - - - - - - - - - P E N D I N G - - - - - - - - - - - - - - -
+4 in DEXTROSE 10% 1000 ML 125 ml/hr ? ***** ***** P

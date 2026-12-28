@@ -1,0 +1,21 @@
+col_1,Align Labels (Unit Dose),Output Options
+Clinic Stop Dates,Maintenance Options,
+Discontinue All of a Patient's Orders,Order Options,
+EUP,Edit Inpatient User Parameters,Maintenance Options
+,Hold All of a Patient's Orders,Order Options
+IOE,Inpatient Order Entry,Order Options
+IPF,Inpatient Profile,Order Options
+,INQuiries Menu…,Inquiries Option
+,Dispense Drug Look-Up,Inquiries Option
+,Standard Schedules,Inquiries Option
+,Label Print/Reprint,Output Options
+,Non-Verified/Pending Orders,Order Options
+,Order Entry,Order Options
+,PAtient Profile (Unit Dose),Output Options
+,Reports Menu…,Output Options
+,24 Hour MAR,Output Options
+,7 Day MAR,Output Options
+,14 Day MAR,Output Options
+,Action Profile #1,Output Options
+,Action Profile #2,Output Options
+,AUthorized Absence/Discharge,Output Options

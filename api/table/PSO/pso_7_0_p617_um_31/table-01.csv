@@ -1,0 +1,12 @@
+Column Label,Description
+ERX PATIENT,Name of the patient sent on the New prescription
+DOB,eR<sub>X</sub> patient’s date of birth
+ED,The number of days elapsed since the oldest eR<sub>X</sub> that is still in an actionable status was received for that patient
+LOCKED BY,Name of the current user that applied lock on the patient record successfully
+NW,Number of NewRxes
+WT,"Number of eR<sub>X</sub>es in WAIT status. WAIT status displays if all validations have been performed, but the eR<sub>X</sub> has not been Accepted (AC) (Includes all fillable prescriptions)."
+IP,Number of eR<sub>X</sub>es In Process (includes all fillable prescriptions)
+HD,Number of eR<sub>X</sub>es on Hold (includes all fillable prescriptions)
+CCR,"CancelRx Request, RxChange Response, and RxRenewal Response records in actionable statuses; (also, includes RXF,RXE and CXE records)"
+OTH,Inbound Error related to RxRenewal/RxChange Request (Status – RRE/CRE)
+TOT,Total number of eR<sub>X</sub>es in actionable statuses

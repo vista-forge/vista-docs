@@ -1,0 +1,10 @@
+Synonym,Action,Description
+ADD,Add,Use this action to create a new taxonomy.
+EDIT,Edit,Use this action to edit an existing taxonomy.
+COPY,Copy,This action allows the user to copy an existing taxonomy into a new one. The new taxonomy must have a unique name.
+INQ,Inquire,"Use this action to obtain a detailed report about a taxonomy. It lists all the codes that have been selected, the code’s status, and shows if the code has been marked as Use In Dialog (UID)."
+CL,Change Log,Use this action to display a taxonomy’s change log (edit history).
+EH,Edit History,Use this action to display a taxonomy’s edit history.
+CS,Code Search,This action can be used to find all taxonomies that include a particular code.
+IMP,Import,Use this action to import codes from a CSV file.
+UIDR,UID Report,This action runs the UID report which displays all inactive codes marked as UID.

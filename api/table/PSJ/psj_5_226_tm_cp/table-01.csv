@@ -1,0 +1,27 @@
+SEG,SEQ,FIELD NAME,EXAMPLE,HL7 TYPE
+,,,,
+{ RXC },1,RX Component Type,B,table 166
+,2,Component Code*,^^^4132^D5 W NS^99PSD,coded element
+,3,Component Amount,1,numeric
+,4,Component Units*,^^^PSIV-1^ML^99OTH,coded element
+,5,Additive Frequency,"1, 3",string
+{ OBX },1,Set ID,1,set ID
+,2,Value Type,TX,table 125
+,3,Observation ID,^^^38^Critical Drug-Drug interaction^99OCX,coded element
+,5,Observation Value,Critical drug-drug interaction Aspirin- Warfarin,string
+,14,Date/time of Observation,199606130813,timestamp
+,16,Observer,10,composite ID
+,,,,
+NTE,1,Set ID,1,set ID
+,2,Source of Comment,P,table 105
+,3,Comment,Worth the risk,formatted text
+,,,,
+ZRX,1,Previous Order #,2355,numeric
+,2,Nature of Order,W,set of codes
+,3,Reason Order Created,N,set of codes
+,4,Routing,W,set of codes
+,5,Current User*,DUZ^NAME^99NP,composite ID
+,6,IV Identifier,IV,string
+,,,,
+ZSC,1,Service Connected,SC,coded element
+},,,,

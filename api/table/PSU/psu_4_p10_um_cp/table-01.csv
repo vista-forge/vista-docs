@@ -1,0 +1,10 @@
+ALLERGIES/ADVERSE EVENTS INFORMATION STATISTICS DATA FIELD SPECIFICATIONS
+DATA ELEMENT
+Patient SSN
+Patient ICN
+(Values in both fields are concatenated with a “V”.)
+Reactant
+Reactant File
+Allergy Type
+Origination Date/time
+Originator’s Service/Section

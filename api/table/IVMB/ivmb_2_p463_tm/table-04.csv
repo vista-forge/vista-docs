@@ -1,0 +1,16 @@
+**Acronym**,**Description**
+AE,Application Error
+CC,Consistency Check
+HEC,Health Eligibility Center
+HL7,Health Level Seven
+IEN,Internal Entry Number
+SDD,Software Design Description
+SRS,Software Requirements Specification
+SSN,Social Security Number
+VA,Veterans Affairs
+VAMC,Veterans Affairs Medical Center
+VHA,Veterans Health Administration
+**V***IST***A**,Veterans Health Information Systems and Technology Architecture
+VIVA,Veterans Identification & Verification Access
+Z10,HL7 transmission from the HEC to VAMC site which contains income test data.
+Z11,HL7 transmission from the HEC to VAMC site which contains a veteran’s eligibility and enrollment information.

@@ -1,0 +1,13 @@
+Error Level,Error Message,Reason,Why message is being displayed
+System,No Enhanced Order Checks can be performed.,Vendor Database cannot be reached.,The connectivity to the vendor database has gone down. A MailMan message is sent to the G. PSS ORDER CHECKS mail group when the link goes down and when it comes back up.
+System,No Enhanced Order Checks can be performed.,The connection to the vendor database has been disabled.,A user has executed the Enable/Disable Vendor Database Link [PSS ENABLE/DISABLE DB LINK] option and disabled the interface.
+System,No Enhanced Order Checks can be performed,Vendor database updates are being processed,The vendor database (custom and standard data) is being updated using the DATUP (Data Update) process.
+Drug,Enhanced Order Checks cannot be performed for Local or Local Outpatient Drug: <DRUG NAME>,Drug not matched to NDF,The local drug being ordered/ or on profile has not been matched to NDF. Matching the drug to a VA Product will eliminate this message.
+Drug,"Order Checks could not be done for Remote Drug: <DRUG NAME>, please complete a manual check for Drug Interactions and Duplicate Therapy.",,"If this error message is displayed, it means that the VA product that the local or remote drug being ordered/or on the local or remote profile does not have a GCNSEQNO or in rare cases, the GCNSEQNO assigned to the VA Product does not match up with a GCNSEQNO in the vendor database."
+,Remote order indicator.,,
+Drug,Enhanced Order,No active Dispense,Highly unlikely that this error would be
+,Checks cannot be,Drug found,seen. At the time the order check was
+,performed for,,being performed the orderable item did
+,Orderable Item: <OI,,not have an active dispense drug
+,NAME>,,associated.
+Drug,Enhanced Order Checks cannot be performed for Orderable Item: <OI NAME>,"No active, marked for IV Fluid Order Entry IV Additive/Solution found",The orderable item associate with an IV Fluid order did not have an active IV Additive/IV Solution marked for IV fluid order entry use at the time the order check was executed. This is another error the user will probably not see.

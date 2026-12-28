@@ -1,0 +1,26 @@
+Option,Description
+Patch SD*5.3*723,
+SDEC NO RES APPT AUTO FIX,This option automatically processes entries in the SDEC APPOINTMENT (#409.84) file that do not have a pointer to an SDEC RESOURCE (#409.831) and fixes the link in most cases.
+SDEC NO RES APPT FIX,This option allows the user to examine entries in the SDEC APPOINTMENT (#409.84) file that do not have a pointer to an SDEC RESOURCE (#409.831) and find the correct resource for the link.
+SDEC NULL RESOURCE,This option scans the SDEC APPOINTMENT (#409.84) file and identifies appointments that do not have the RESOURCE (#409.831) field populated. This condition occurs when an appointment is made in legacy VistA for a clinic (#44) that does not have a resource of the same name assigned to it.
+SDEC MISSING RESOURCE,This option lists all HOSPITAL LOCATIONS (#44) and the associated RESOURCES (#409.831). Locations are flagged if they do not have a resource of the same name.
+SDEC APPOINTMENT EDIT,Use this option to assign a resource to an appointment that does not have one.
+SDEC APPOINTMENT INQUIRY,Option performs VA FileMan inquiry in the APPOINTMENT (#409.84) file.
+SDEC ENCOUNTER INQUIRY,VA FileMan encounter inquiry for users without access to VA FileMan.
+SDEC RESOURCE CREATE,Use this option to create a resource and assign it to a hospital location.
+SDEC RESOURCE EDIT,Use this option to edit a resource to match with a clinic.
+SDEC RESOURCE INQUIRY,Performs VA FileMan inquiry into the RESOURCE (#409.831) file.
+Patch SD*5.3*731,
+SDEC NO RES APPT REPORT,Identifies appointments that do not have the RESOURCE (#409.831) field populated.
+Patch SD*5.3*737,
+SDEC APPT-ENC STATUS LIST,Lists all patient appointment-encounter-appointment file triples that match user selected status values for each file.
+Patch SD*5.3*686,
+SDEC NO RES APPT AUTO FIX,Compile audit report for a selected date.
+SDEC NO RES APPT FIX,Compile yesterday's audit report.
+SDEC NULL RESOURCE,Print VistA Scheduling Audit Report.
+SDEC MISSING RESOURCE,This option allows the user to release all appointment request locks held by a selected user.
+Patch SD*5.3*694,
+SDEC HELP PANE EDIT (LOCAL),Use this option to enter/edit hyperlinks displayed in the VS GUI help pane.
+SDEC SETTINGS REMOTE UPDATE,Used to process changes to the SDEC SETTINGS (#409.98) file.
+Patch SD*5.3*756,
+SDEC CANCEL COMMENTS - LOCAL,New option to enter/edit standard appointment cancellation comments used by VS GUI. Comments consist of hash tags (abbreviations) and their associated textual equivalent.

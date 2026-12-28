@@ -1,0 +1,12 @@
+Acronym/Term,Definition
+Given,"When a medication is administered to a patient, it is considered to be “Given” and marked as such (with a “G”) in the Status column of the VDL."
+GUI,Graphical User Interface.
+HRN,Health Record Number – 6 digit patient identifier in IHS/Tribal facilities
+IEN,Internal Entry Number. The internal entry drug number entered by Pharmacy personnel into the DRUG file (#50) to identify Unit Dose and IV medications.
+IHS,Indian Health Service
+Internal Entry Number,"Also called “IEN,” the internal entry drug number entered by Pharmacy personnel into the DRUG file (#50) to identify Unit Dose and IV medications."
+IV,"A medication given intravenously (within a vein) to a patient from an IV Bag. IV types include Admixture, Chemotherapy, Hyperal, Piggyback, and Syringe."
+LIMITED ACCESS BCMA,"A mode in which BCMA can be accessed that provides medication administering users the ability to access patient records for non- medication administration documentation, review and reporting purposes without being at the patient’s bedside."
+MAH,"Medication Administration History. A patient report that lists a clinician’s name and initials, and the exact time that an action was taken on an order (in a conventional MAR format). Each order is listed alphabetically by the orderable item. The Date column lists three asterisks (***) to indicate that a medication is not due. The report also lists information about when an order is placed “On Hold” and taken “Off Hold” by a provider, and the order Start and Stop Date/Time for the medication."
+MAR,"Medication Administration Record. The traditional, handwritten record used for noting when a patient received a medication. BCMA replaces this record with an MAH."
+Medication Administration History Report,"Medication Administration History. A patient report that lists a clinician’s name and initials, and the exact time that an action was taken on an order (in a conventional MAR format). Each order is listed alphabetically by the orderable item. The Date column lists three asterisks (***) to indicate that a medication is not due. The report also lists information about when an order is placed “On Hold” and taken “Off Hold” by a provider, and the order Start and Stop Date/Time for the medication."

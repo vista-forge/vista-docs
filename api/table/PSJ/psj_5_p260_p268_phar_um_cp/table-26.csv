@@ -1,0 +1,15 @@
+"ACTIVE IV Sep 28, 2000 13:36:31 Page: 1 of 2"
+"PSJPATIENT1,ONE Ward: 1 EAST PID: 000-00-0001 Room-Bed: B-12 Ht(cm): ( ) DOB: 08/18/20 (80) Wt(kg): ( )"
+*(1) Additives: Order number: 333 Type: PIGGYBACK <DIN>
+MULTIVITAMINS 1 ML
+(2) Solutions:
+0.9% NACL 500 ML
+Duration: *(4) Start: 09/27/00 13:00
+(3) Infusion Rate:
+*(5) Med Route: IVPB *(6) Stop: 10/02/00 16:54
+*(7) Schedule: QID Last Fill: ********
+(8) Admin Times: 09-13-17-21 Quantity: 0
+"*(9) Provider: PSJPROVIDER,ONE [es] Cum. Doses:"
+*(10)Orderable Item: MULTIVITAMINS INJ *N/F*
+Instructions: Doctor's order.
+(11) Other Print: THIS IS AN INPATIENT IV EXAMPLE.

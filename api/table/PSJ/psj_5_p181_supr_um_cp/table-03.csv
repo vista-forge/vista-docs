@@ -1,0 +1,12 @@
+Example: Provider (Cost per) Report,col_2
+Select MANagement Reports Menu Option: PRovider (Cost per),
+"Enter START DATE: T-9 (JAN 30, 2001)",
+"Enter STOP DATE: T (FEB 08, 2001)",
+Show ALL or SELECTED providers? ALL// <Enter> (ALL),
+Do you want to start a new page for each provider? No// <Enter>,(No)
+Select PRINT DEVICE: 0;80;999 NT/Cache virtual TELNET terminal,
+,
+02/08/01 22:30 UNIT DOSE COST PER PROVIDER REPORT FROM 01/30/01 TO 02/08/01,
+PROVIDER TOTAL UNITS,
+DRUG DISPENSED,
+"PSJPHARMACIST,ONE",

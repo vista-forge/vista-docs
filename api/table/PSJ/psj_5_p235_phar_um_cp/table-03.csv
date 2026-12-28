@@ -1,0 +1,15 @@
+"NON-VERIFIED UNIT DOSE Feb 25, 2001@21:38:29 Page: 1 of 2"
+"PSJPATIENT1,ONE Ward: 1 EAST PID: 000-00-0001 Room-Bed: B-12 Ht(cm): ( ) DOB: 08/18/20 (80) Wt(kg): ( )"
+*(1)Orderable Item: MULTIVITAMINS TAB
+Instructions: 1 TABLET
+*(2)Dosage Ordered: 1 TABLET
+Duration:
+*(4) Med Route: PO
+""
+(6) Schedule Type: FILL on REQUEST
+*(8) Schedule: QDAILY
+(9) Admin Times: 1440
+"*(10) Provider: PSJPROVIDER,ONE [es]"
+(11) Special Instructions:
+(12) Dispense Drug
+MULTIVITAMIN TABLETS

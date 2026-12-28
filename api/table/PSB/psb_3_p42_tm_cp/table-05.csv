@@ -1,0 +1,26 @@
+SEG,SEQ,Field Name,Example,HL7 Type
+,,,,
+PID,3,Patient Identifier List,748,composite ID
+,4,Alternate Patient ID,54~~~~AGE,extended composite ID
+,5,Patient Name,BCMAPATIENT~TWO,patient name
+,7,Date/Time of Birth,19490101,HL7 format timestamp (yyyymmdd)
+,8,Administrative Sex,M,user table
+,19,SSN Number (VA) or HRN Number (IHS)– Patient,000001000 (VA) or 123456 (IHS),string
+PV1,2,Patient Class,U,table 0004
+,3,Patient Location,7A GEN MED 724-A~~~500,user table
+,7,Attending Doctor,BCMAPROVIDER~ONE,composite ID
+ORC,1,Order Control,XX,table 119
+,2,Placer Order Number,1045~PSB~1045~IEN,entity identifier
+,3,Filler Order Number,13V,entity identifier
+,7,Quantity/Timing,~~~~~~~~~C,"dosage, scheduled administration time, schedule type"
+,8,Parent,~,composite
+,9,D/T of Transaction,20030530075514-0600,HL7 format timestamp (yyyymmddhhnnss-0600)
+,10,Entered by,BCMANURSE~ONE,extended composite name
+,15,Order Effective D/T,20030530075514-0600,HL7 format timestamp (yyyymmddhhnnss-0600)
+,19,Action By,BCMANURSE~ONE,extended composite name
+RXR,1,Route,IV,table 0162
+,2,Administration Site,3 INJECTION SITE,table 0163
+RXO,1,Requested Give Code,269~FLUOROURACIL,coded element
+,2,Requested Give Amount,,numeric
+,10,Requested Dispense Code,748V52,coded element
+,21,Requested Give Rate Amount,~250 ml/hr,string

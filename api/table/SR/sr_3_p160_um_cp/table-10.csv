@@ -1,0 +1,11 @@
+"SURPATIENT,EIGHT (000-37-0555)",Case,#264,col_4,col_5,PAGE:,2,OF,2_1,col_10
+"Surgeon: SURSURGEON,ONE",,,,,,,,,
+"JUN 7,2005 ARTHROSCOPY, LEFT KNEE",,,,,,,,,
+1. Patient in Room (PIR):,JUN,"07,",2005,07:00,,,,,
+2. Procedure/Surgery Start Time (PST):,JUN,"07,",2005,07:10,,,,,
+3. Procedure/Surgery Finish (PF):,JUN,"07,",2005,08:15,,,,,
+4. Patient Out of Room (POR):,JUN,"07,",2005,08:40,,,,,
+5. Anesthesia Start (AS):,JUN,"07,",2005,06:30,,,,,
+6. Anesthesia Finish (AF):,JUN,"07,",2005,09:00,,,,,
+7. Discharge from PACU (DPACU):,,,,,,,,,
+Select Operative Information to Edit:,,,,,,,,,

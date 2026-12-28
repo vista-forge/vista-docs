@@ -1,0 +1,16 @@
+Acronym,Description,Action
+PI,Change Plan Info,Allows entry / edit of group plan information. IB GROUP PLAN EDIT security is required to change plan information.
+UI,UR Info,Allows entry / edit of utilization review information. IB GROUP PLAN EDIT security key is required for editing.
+ED,Effective Dates,Allows the user to edit the effective date and expiration date of the insurance policy.
+SU,Subscriber Update,Allows the user to edit the subscriber (person who holds the insurance coverage) information.
+IP,Inactive Plan,Allows the user to inactivate an insurance plan or move subscribers from multiple insurance plans into one master plan. IB GROUP PLAN EDIT security key is required.
+GC,Group Plan Comments,"Allows the user to view, add, edit, or delete comments regarding the group plan. IB GROUP PLAN EDIT security key is required to edit comments."
+EM,Employer Info,Allows the user to edit the subscriber's employer information.
+PT,Pt Policy Comments,"Allows the user to view, add, edit, or delete comments regarding the patient's policy.[^1] For more detailed information on Patient Policy Comments, refer to the *Electronic Insurance Verification* (*eIV) User Guide.*"
+EA,Fast Edit All,A quick way to enter portions of the patient insurance information. IB GROUP PLAN EDIT security key is required for editing.
+CP,Change Policy Plan,Allows the user to change the plan a Veteran is subscribing.
+VC,Verify Coverage,"Allows the user to enter the system verification that the insurance coverage exists, and the information is correct."
+AB,Annual Benefits (accesses Annual Benefits Editor screen),Used to enter annual benefits data for the selected policy.
+CV,Add / Edit Coverage,"Allows the user to add, edit, or delete (unwanted) coverage limitations for a specific plan. IB GROUP PLAN EDIT security key is required for editing."
+BU,Benefits Used (accesses the Benefits Used by Date Editor screen),Used to enter policy benefits already used.
+EB,Expand Benefits,Displays detailed information on patient benefits.

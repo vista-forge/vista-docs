@@ -1,0 +1,13 @@
+"Inpatient Order Entry Mar 07, 2004@13:03:55 Page: 1 of 1"
+"PSJPATIENT1,ONE Ward: 1 EAST"
+PID: 000-00-0001 Room-Bed: B-12 Ht(cm): ( )
+DOB: 08/18/20 (81) Wt(kg): ( )
+Sex: MALE Admitted: 03/03/04
+Dx: TESTING Last transferred: ********
+- - - - - - - - - - - - N O N - V E R I F I E D C O M P L E X - - - - - - - - - - - -
+1 CAPTOPRIL TAB C 03/26 03/27 N
+Give: 25MG PO QDAILY
+CAPTOPRIL TAB C 03/28 03/29 N
+Give: 50MG PO BID
+CAPTOPRIL TAB C 03/30 03/31 N
+Give: 100MG PO TID

@@ -1,0 +1,30 @@
+SEGMENT,SEQ#,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,EXAMPLE
+,11,100,CE,O,,,Pharmacy Orderable Item,229~Bacitracin~L PSD50.7
+,12,100,CE,O,,,Dosage Form,"3~CAP,ORAL~L PSD50.606"
+,13,100,CE,O,,,Medication Route,15~IV PUSH~LPSD51.2
+,14,100,CE,O,,,Drug Name Identifiers,3643~ATROPIN E SO4 0.4MG TAB~LPSD50.68
+,15,100,CE,O,,,Dispense Flags,OP~OP Dispense~99OP
+,16,15,DT,O,,,Drug Expiration Date,20030830
+,17,100,CE,O,,,Lab Test Monitor,9~Rubella~LLAB 60
+,18,100,CE,O,,,Specimen Type,72~Hair of Scalp~LLAB61
+,19,10,CE,O,,,Monitor Routine,PSOCLO1
+,20,1,ID,O,,,Lab Monitor Mark,N
+,21,50,NM,O,,,Strength,100
+,22,250,CE,R,,,Unit,20~MG~LPSD50. 607
+,23,50,CP,R,,,Price Per Order Unit,4.28&USD~UP
+,24,50,CP,R,,,Price Per Dispense Unit,15.64&USD~UP
+,25,25,ST,O,,,Dispense Unit,TAB
+,26,50,NM,O,,,Dispense Units Per Order Unit,2
+,27,50,ST,O,,,Vendor,BLUE HOUSE VENDOR
+,28,12,ST,O,,,NDC Code,0010-0501-33
+,29,25,ST,O,,,Intended Use,TRADE NAME
+,,,,,,,,
+RXD,4,20,NM,R,,,Actual Dispense Amount,1
+,8,20,NM,R,,,Dispense Notes,1
+,12,10,CQ,O,,,Total Daily Dose,~P&200&LPSD5 0.0903
+,24,2,ID,R,,,Dispense Package Method,O
+,,,,,,,,
+OBR,4,250,CE,O,,,Universal Service Identifier,1102~ACETAZO LAMIDE~LLAB 60
+,15,300,CM,O,,,Specimen Source,70&NECK&LLA B61
+,24,3,ID,R,,,Diagnostic Serv Sect ID,WBC
+,27,200,TQ,O,,,Quantity/Timing,7

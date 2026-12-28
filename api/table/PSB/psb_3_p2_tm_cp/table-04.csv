@@ -1,0 +1,11 @@
+Abbreviation,Control Code ( Field Coordinates),Description
+EB,"FO20,150",“No – Code” statement
+SB,"FO20,100 """,Bar Code Graph
+STF,"PSBTLE=""PSBDRUG"":""20,25""",Drug Name
+,"PSBTLE=""PSBDOSE"":""20,60"",",Dosage
+,"PSBTLE=""PSBNAME"":""350,60""",Patient Name and Quality
+,"PSBTLE=""PSBWARD"":""350,90"",",Ward Location
+,"PSBTLE=""PSBLOT"":""350,120"",",Lot Number
+,"PSBTLE=""PSBEXP"":""350,150"",",Expiration Date
+,"PSBTLE=""PSBMFG"":""500,150"",",Manufacturer
+,"PSBTLE=""PSBFCB"":""350,180""",Filled By/Checked By

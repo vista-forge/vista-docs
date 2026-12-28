@@ -1,0 +1,21 @@
+SEG,SEQ,Field Name,Example,HL7 Type
+,,,,
+MSH,1,Field Separator,^,string
+,2,Encoding Characters,~|\&,string
+,3,Sending Application,PSB HL7 SRV,hierarchic designator
+,4,Sending Facility,,hierarchic designator
+,5,Receiving Application,PSB HL7 SUB,hierarchic designator
+,6,Receiving Facility,,hierarchic designator
+,7,D/T of Message,20030530075514-0600,HL7 format timestamp (yyyymmddhhnnss-0600)
+,8,Security,,string
+,9,Message Type,RAS~O17,composite
+,10,Message Control ID,5001457,string
+,11,Processing ID,P,processing type
+,12,Version ID,2.4,ID
+,13,Sequence Number,,numeric
+,14,Continuation Pointer,,string
+,15,Accept Acknowledgement Type,AL,ID
+,16,Application Acknowledgment Type,NE,ID
+,17,Country Code,USA,ID
+,18,Character Set,,ID
+,19,Principal Language of Message,,coded element

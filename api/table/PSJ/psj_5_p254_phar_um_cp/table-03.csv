@@ -1,0 +1,15 @@
+Date,Revised Pages,Patch Number,Description
+05/2007,25,PSJ*5*120,"Modified Inpatient Medications V. 5.0 to consider the duration the same way as all other stop date parameters, rather than as an override. REDACTED"
+12/2005,"1, 124-124b",PSJ*5*146,"Remote Data Interoperability (RDI) Project: Removed document revision dates in Section 1. Introduction. Updated Section 4.3. Order Checks to include new functionality for checking allergies, drug reactions, and interactions. REDACTED"
+03/2005,"iv-vii,",PSJ*5*112,Updated TOC to correct Index page number. (p. iv)
+,"114-116, 223,",,"In Unit Dose Menu Tree, changed Clinic Stop Dates to Clinic Definition. (p. v)"
+,236-241,,"In Section 1., Introduction, updated revision dates and added reference to Release Notes. (p. 1)"
+,,,"In Sections 4.2.5.1., 4.2.5.3., and 4.2.5.3., added a sentence that"
+,,,refers to the IMO parameter NUMBER OF DAYS UNTIL
+,,,STOP from the CLINIC DEFINITION file. (p.114-116)
+,,,Updated Glossary; added definition for CLINIC DEFINITION
+,,,File. (p. 223) Updated Index; added CLINIC DEFINITION file
+,,,and Inpatient Medication Orders for Outpatients page number
+,,,references; reflowed all following Index pages. (p. 236-241)
+,,,REDACTED
+01/2005,All,PSJ*5*111,Reissued entire document to include updates for Inpatient Medication Orders for Outpatients and Non-Standard Schedules. REDACTED

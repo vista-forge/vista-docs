@@ -1,0 +1,15 @@
+"ACTIVE UNIT DOSE Sep 13, 2000 15:20:42",Page: 1 of 2
+"PSJPATIENT1,ONE Ward: 1 EAST PID: 000-00-0001 Room-Bed: B-12 DOB: 08/18/20 (80)",Ht(cm): ( ) Wt(kg): ( )
+*(1)Orderable Item: AMPICILLIN CAP,
+Instructions:,
+*(2)Dosage Ordered: 500MG,
+Duration:,*(3)Start: 09/07/00 15:00
+*(4),Med Route: ORAL
+,*(5) Stop: 09/21/00 24:00
+(6) Schedule Type: CONTINUOUS,
+*(8),Schedule: QID
+(9),Admin Times: 01-09-15-20
+*(10),"Provider: PSJPROVIDER,ONE [es]"
+(11) Special Instructions:,
+(12) Dispense Drug,U/D Inactive Date
+AMPICILLIN 500MG CAP,1

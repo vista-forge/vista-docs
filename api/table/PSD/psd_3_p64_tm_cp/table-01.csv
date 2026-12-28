@@ -1,0 +1,13 @@
+Option Name,Routine,Menu Text / Description
+PSD NURSE SUPR MENU,,Nursing Supervisor Menu This is a menu with special options to support the signing out of CS. Menu Items: PSD NAOU BAL INITIAL Initialize NAOU Drug Balance
+,PSD NAOU ADJ Balance Adjustments - NAOU,
+,PSD PAT INQUIRY Patient/Location Inquiry,
+,PSD EMERGENCY ORDER REPORT Unscheduled Order Report,
+,PSD EXP REPORT Expiration Date Report,
+,PSD PAT ID LIST Patient ID List Print,
+,PSD NURSE DELAYED DISPENSE Delayed Sign Out Dose for Patient,
+PSD NURSE TRANS GS MENU,,Transfer Green Sheet Menu Use this menu to transfer and receive Green Sheets between NAOUs. Menu Items: PSD NURSE TRANSFER GS Transfer Green Sheet and Drug to another NAOU
+,PSD NURSE REC TRANSFER GS Receive Green Sheet & Drug from another NAOU,
+,PSD GS TRANS PCA/INF PATIENT Transfer GS for PCA/Infusion Signed Out to Patient,
+,PSD GS REC PCA/INF FOR PATIENT Receive GS for PCA/Infusion Signed Out to Patient,
+,PSD NURSE REPRINT 2321 Reprint Transfer Between NAOUs (VA FORM 10-,

@@ -1,0 +1,15 @@
+"NON-VERIFIED IV Feb 28, 2002@13:56:44 Page: 1",of,2
+"PSJPATIENT1,ONE Ward: 1 EAST PID: 000-00-0001 Room-Bed: B-12 Ht(cm): ( ) DOB: 08/18/20 (81) Wt(kg): ( ) Sex: MALE Admitted: 05/03/00 Dx: TESTING Last transferred: ********",,
+*(1) Additives:,,Type: PIGGYBACK
+MULTIVITAMINS 2 ML,,
+(2) Solutions:,,
+0.9% SODIUM CHLORIDE 100 ML,,
+Duration:,(4),Start: 02/28/02
+(3) Infusion Rate: INFUSE OVER 125 MIN.,,
+*(5) Med Route: IV,(6),Stop: 03/30/02
+*(7) Schedule: QID,,Last Fill: ********
+(8) Admin Times: 09-13-17-21,,Quantity: 0
+"*(9) Provider: PSJPROVIDER,ONE [w]",,Cum. Doses:
+*(10)Orderable Item: MULTIVITAMINS INJ,,
+Instructions:,,
+(11) Other Print:,,

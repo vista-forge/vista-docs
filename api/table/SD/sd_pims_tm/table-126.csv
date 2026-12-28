@@ -1,0 +1,28 @@
+SEQ,LEN,DT,R/O/C,RP/#,TBL#,ITEM#,Element Name,VistA Description
+1,75,EI,R,,,860,Placer Appointment ID,Not used.
+2,75,EI,C,,,861,Filler Appointment ID,Not used.
+3,5,NM,C,,,862,Occurrence Number,VistA consult ID.
+4,22,EI,O,,,218,Placer Group Number,Not used.
+5,250,CE,O,,,864,Schedule ID,Not used.
+6,250,CE,R,,,883,Event Reason,Scheduled or Canceled.
+7,250,CE,O,,,866,Appointment Reason,Not used.
+8,250,CE,O,,,867,Appointment Type,Not used.
+9,20,NM,,,,868,Appointment Duration,Appointment length.
+10,250,CE,O,,,869,Appointment Duration Units,Minutes or hours.
+11,200,TQ,R,Y,,884,Appointment Timing Quantity,^^^Appointment Start Date Time^Appointment. End Date Time.
+12,250,XCN,O,Y,,874,Placer Contact Person,^Provider Last. Name^Provider First Name.
+13,250,XTN,O,,,875,Placer Contact Phone Number,^^^Scheduler's VA exchange email.
+14,250,XAD,O,Y,,876,Placer Contact Address,Not used.
+15,80,PL,O,,,877,Placer Contact Location,Not used.
+16,250,XCN,R,Y,,885,Filler Contact Person,DUZ^name of person that scheduled the appointment.
+17,250,XTN,O,,,886,Filler Contact Phone Number,Not used.
+18,250,XAD,O,,,887,Filler Contact Address,Not used.
+19,80,PL,O,,,888,Filler Contact Location,Not used.
+20,250,XCN,R,Y,,878,Entered by Person,Free text scheduler name.
+21,250,XTN,O,Y,,879,Entered by Phone Number,Not Used.
+22,80,PL,O,,,880,Entered by Location,Not used.
+23,75,EI,O,,,881,Parent Placer Appointment ID,Not used.
+24,75,EI,O,,,882,Parent Filler Appointment ID,Not used.
+25,250,CE,R,,,889,Filler Status Code,Scheduled or Canceled.
+26,22,EI,C,Y,,216,PLACER ORDER NUMBER,Not Used.
+27,22,EI,C,Y,,217,FILLER ORDER NUMBER,Not Used.

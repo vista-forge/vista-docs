@@ -1,0 +1,10 @@
+Acronym/Term,Definition
+MAH,"Medication Administration History. A patient report that lists a clinician’s name and initials, and the exact time that an action was taken on an order (in a conventional MAR format). Each order is listed alphabetically by the orderable item. The date column lists three asterisks (***) if a medication was Discontinued."
+MAR,"Medication Administration Record. The traditional, handwritten record used for noting when a patient received a medication. BCMA V. 3.0 replaces this record with an MAH."
+NOW Order,"A medication order given ASAP to a patient, entered as a One-Time order by Providers and Pharmacists. This order type displays for a fixed length of time on the VDL, as defined by the order Start and Stop Date/Time."
+Patient Transfer Notification,"A message that displays when a patient’s record is opened or the Unit Dose or IVP/IVPB Medication Tab is viewed for the first time. This message indicates that the patient has had a movement type (usually a transfer) within the site-definable parameter, and the last action for the medication occurred before the movement, but still within the defined timeframe."
+PRN Order,The Latin abbreviation for Pro Re Nata. A medication dosage given to a patient on an “as needed” basis.
+PSB CPRS MED BUTTON,The name of the security “key” that must be assigned to nurses who document verbal- and phone-type STAT and NOW (One-Time) medication orders using the CPRS Med Order Button on the BCMA VDL.
+PSB INSTRUCTOR,"The name of the security “key” that must be assigned to nursing instructors, supervising nursing students, so they can access user options within BCMA V. 3.0."
+PSB MANAGER,The name of the security “key” that must be assigned to managers so they can access the PSB Manager options within BCMA V. 3.0.
+PSB READ ONLY,The name of the security “key” that must be assigned to users that can only access BCMA in Read-Only mode. Users who are assigned the PSB READ ONLY security key will never be able to administer medications or perform any actions against a patient’s medical record. The PSB READ ONLY security key overrides all other BCMA security keys.

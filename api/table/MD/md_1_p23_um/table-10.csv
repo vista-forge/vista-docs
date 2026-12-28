@@ -1,0 +1,22 @@
+Term,Description
+Flowsheet view,"A customizable subsection (or page) of a flowsheet. Flowsheet views are created by adding and arranging terms and choosing their default qualifiers. Flowsheet views can be set up to display observations, provide a way to manually enter observations, and display reports."
+Fluid off,Cumulative volume of fluid removed from patient.
+Gateway,The software that performs background processing for Clinical Procedures.
+Global,"An M term used when referring to a file stored on a storage medium, usually a magnetic disk."
+GUI,"Graphical User Interface. A Windows-like screen that uses pull-down menus, icons, pointer devices, and other metaphor-type elements that can make a computer program more understandable, easier to use, allow multi-processing (more than one window or process available at once), etc."
+HDR,Health Data Repository.
+HEP (CUM),Cumulative heparin infusion
+HFS,Host File System.
+HIPAA,Health Insurance Portability and Accountability Act.
+HL7,Health Level 7. A language which various healthcare systems use to interface with one another.
+HL7 Gateway,"Hardware or software provided by a vendor that is able to receive information in a vendor’s proprietary format from one or more ICU monitors and other instruments, to translate the data into standardized HL7 message format, and to pass the messages to other systems."
+HR,Heart Rate.
+HSD&D,"Office of Information (OI), Health Systems Design & Development."
+HSITES,"Health Systems Implementation, Training, Education, and Support."
+ICU,Intensive Care Unit.
+IEN,Internal Entry Number.
+IJ,Internal Jugular.
+Instrument,"An instrument is a device used to perform a medical function on a patient. In Clinical Flowsheets instrument refers to ICU monitors, which are electronic devices that collect and/or display information concerning the physical state of a patient. Usually, the monitor attaches to a patient and takes readings over time without requiring intervention for each reading."
+Interpreter,"Interpreter is a user role exported with USR*1*19 to support the Clinical Procedures Class. The role of the Interpreter is to interpret the results of a clinical procedure. Users who are authorized to interpret the results of a clinical procedure are sent a notification when an instrument report and/or images for a CP request are available for interpretation. Business rules are used to determine what actions an interpreter can perform on a document of a specified class, but the interpreter themselves are defined by the Consults application. These individuals are „clinical update users‟ for a given consult service."
+IRM,Information Resource Management.
+IRMS,Information Resource Management Service.

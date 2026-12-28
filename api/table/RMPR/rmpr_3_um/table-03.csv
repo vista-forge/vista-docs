@@ -1,0 +1,10 @@
+col_1,col_2
+Step,Action
+2,"At the **Requestor** prompt, type the physician name, and press **\<Enter.\>**"
+3,"At the **Edit? NO//** prompt, type **Y** for Yes to edit the note."
+4,Type a free-text note in the text editor.
+5,Press the “**PF1”** key and then the “**E**” keys simultaneously to exit the text editor.
+6,"Enter a list or range of number to complete the note, and press **\<Enter.\>**"
+7,"At the **Edit? NO//** prompt, type **Y** for Yes to edit the note."
+8,Type a note to complete the suspense record.
+9,Press the “**PF1”** key and then the “**E**” keys simultaneously to save the data and exit the text editor.

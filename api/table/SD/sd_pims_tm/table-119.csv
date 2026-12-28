@@ -1,0 +1,5 @@
+SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION
+1,4,SI,O,,,Set ID,Not used.
+2,8,ID,O,,105,Source of Comment,Not used.
+3,65536,FT,O,Y,,Comment,1st repetition: String “POW:” followed by single character Prisoner of War indicator calculated from the PATIENT ELIGIBILITIES (#361) field of the PATIENT (#2) file and the current enrollment status derived from the supported call $$STATUS^DGENA. Example: POW:Y 2nd repetition: String “PH:” followed by single character Purple Heart indicator calculated from CURRENT PH INDICATOR (#.531) and CURRENT PURPLE HEART STATUS (#.532) fields of the PATIENT (#2) file. Example: PH:N
+4,250,CE,O,,364,Comment Type,Not used.

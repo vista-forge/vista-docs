@@ -1,0 +1,40 @@
+Date,Revised Pages,Patch Number,Description
+,"17, 17a-17b,",,
+"25b-25d, 27,",,,
+"28, 28a-28b,",,,
+"29, 55, 64,",Updated Special Instructions/Other Print Info,,
+"64a-64b, 66,",,,
+"66a-66b, 71,",REDACTED,,
+"71a-71b, 119,",,,
+"119a-119b,",,,
+231,,,
+01/2012,"i, v-vii, 10,",PSJ*5*254,Updated Table of Contents Added Order Checks/Interventions (OCI) to “Hidden
+,,,Actions” section
+,21,,Defined OCI Indicator
+,25,,Updated Schedule Type text
+,29,,Updated text under Interventions Menu
+,"42a, 49, 56,",,"Updated Pharmacy Interventions for Edit, Renew, and Finish"
+,"56a, 75, 89,",,orders for Unit dose and IV
+,"99, 106-106b",,
+,124c,,
+,124f-124g,,Added note to Drug-Drug Interactions
+,124k-124l,,Added note to Drug-Allergy Interactions
+,124x,,Updated Allergy/ADR Example Order Checks
+,124y-124z,,Added “Display Pharmacist Intervention” section
+,"224, 228,",,Defined Historical Overrides/Interventions
+,"232, 233, 234 239-244",,Updated Glossary
+,,,Updated Index
+,,,REDACTED
+09/2011,58,PSJ*5*235,Updated ‘Note’ section regarding Expected First Dose REDACTED
+07/2011,"i, 16 246",PSJ*5*243,"Update Revision History Update Index Revised the existing display in the Non-Verified/Pending Orders [PSJU VBW] option from a pure alphabetic listing of patient names, to a categorized listing by priority. Added “priority” to Index. REDACTED"
+04/2011,i,PSJ*5*181,Updated Revision History
+,v-vii,,Updated Table of Contents
+,9,,New: Intervention Menu
+,15-15b,,New: Example: Ward Group Sort option ^OTHER for Patient
+,,,and Example: Ward Group Sort option ^OTHER for Order
+,17,,Updated: Example: Patient Information Screen
+,19,,Update: “Select DRUG”
+,20,,Note was updated
+,21,,Updated: Example: Dispense Drug with Possible Dosages and
+,,,Example: Dispense Drug with Local Possible Dosages
+,27-28,,Updated: Example: New Order Entry

@@ -1,8 +1,0 @@
-SEQ,LEN,DT,OPT,RP/#,TBL#,Field Name,CCR
-1,16,ST,R,,,Key,See Notes
-2,8,ST,O,,,Prescription Number,See Notes
-3,8,DT,O,,,Date Rx Filled,See Notes
-4,45,ST,R,,,Drug Name,See Notes
-5,40,ST,O,,,Generic Drug Name,See Notes
-6,20,ST,O,,,Drug Strength,See Notes
-7,15,ST,O,,,Drug Quantity,See Notes

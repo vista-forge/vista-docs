@@ -1,0 +1,35 @@
+Date,Revised Pages,Patch Number,Description
+,26-27,,New Example: New Order Entry
+33-34b,New Example: New Order Entry (Clinic Location),,
+35-39,New Examples of all the New Interventions,,
+40-40d,Updated the View Profile and New Example: Profile View,,
+46,New Medication Profile Discontinue Type Codes,,
+67,New Example: Flagged Order,,
+71,New Example: Inpatient Profile,,
+72-73,Updated Order Checks,,
+74,New Example: Local Outpatient Order Display and New,,
+,Example: Remote Outpatient Order Display,,
+74a-74c,Duplicate Therapy,,
+74d-74f,Drug-Drug Interaction,,
+74f-74g,CPRS Order Checks,,
+105,Updated Example: Authorized Absence/Discharge,,
+,Summary (continued),,
+119-120,CPRS Order checks: How they work,,
+121-122,Error Messages,,
+123-136,Glossary - fix page numbering,,
+137-140,Index - new entries and fix page numbering,,
+,REDACTED,,
+06/2010,"i-vi, 22-",PSJ*5*113,Added new Order Validation Requirements.
+,"23, 23a- 23b, 24, 24a-24b,",,"Removed Duplicate Order Check Enhancement functionality, PSJ*5*175 (removed in a prior patch)."
+,"74a-74b,",,
+,"74e-74f,",,
+,"133, 136- 137",,Miscellaneous corrections.
+,"77, 100,",,
+,"103, 108-",,REDACTED
+,"110, 112,",,
+,114,,
+12/2009,"60a, 60b vi",PSJ*5*222,Added description of warning displayed when finishing a Complex Unit Dose Order with overlapping admin times. Corrected page numbers in Table of Contents. REDACTED
+07/2009,48,PSJ*5*215,"When Dispense Drug is edited for an active Unit Dose, an entry is added to the activity log. REDACTED"
+02/2009,125,PSJ*5*196,Update to IV Duration REDACTED
+08/2008,"19-37,",PSJ*5*134,"Inpatient Medication Route changes added, plus details on IV"
+,"58-59, 65,",,"type changes for infusion orders from CPRS, pending renewal"

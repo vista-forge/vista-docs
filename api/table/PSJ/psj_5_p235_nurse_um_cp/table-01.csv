@@ -1,0 +1,34 @@
+Date,Revised Pages,Patch Number,Description
+,74f-74g,,Updated Example: Authorized Absence/Discharge
+105,Summary (continued),,
+,CPRS Order checks: How they work,,
+119-120,Error Messages,,
+121-122,Glossary - fix page numbering,,
+123-136,Index - new entries and fix page numbering,,
+137-140,REDACTED,,
+06/2010,"i-vi, 22-",PSJ*5*113,Added new Order Validation Requirements.
+,"23, 23a- 23b, 24, 24a-24b,",,"Removed Duplicate Order Check Enhancement functionality, PSJ*5*175 (removed in a prior patch)."
+,"74a-74b,",,
+,"74e-74f,",,
+,"133, 136-",,
+,137,,Miscellaneous corrections.
+,"77, 100,",,
+,"103, 108-",,REDACTED
+,"110, 112,",,
+,114,,
+12/2009,"60a, 60b vi",PSJ*5*222,Added description of warning displayed when finishing a Complex Unit Dose Order with overlapping admin times. Corrected page numbers in Table of Contents. REDACTED
+07/2009,48,PSJ*5*215,"When Dispense Drug is edited for an active Unit Dose, an entry is added to the activity log. REDACTED"
+02/2009,125,PSJ*5*196,Update to IV Duration REDACTED
+08/2008,"19-37,",PSJ*5*134,"Inpatient Medication Route changes added, plus details on IV"
+,"58-59, 65,",,"type changes for infusion orders from CPRS, pending renewal"
+,134,,"functions, and expected first dose changes."
+,,,REDACTED
+10/2007,"iv, 74a-",PSJ*5*175,Modified outpatient header text for display of duplicate orders.
+,74d,,Added new functionality to Duplicate Drug and Duplicate Class
+,,,definitions.
+,,,"Modifications for remote allergies, to ensure all allergies are"
+,"5, 12,",,included when doing order checks using VA Drug Class;
+,"16- 17, 26,",PSJ*5*160,Analgesic order checks match against specific class only; check
+,"34-38,",,for remote data interoperability performed when entering
+,"41-42,",,patient’s chart; and list of remote allergies added to Patient
+,72-73,,Information screen.

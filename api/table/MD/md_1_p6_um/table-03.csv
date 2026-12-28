@@ -1,0 +1,37 @@
+Parameter Name,Description
+Allow USER control Study Status,"TRUE or FALSE – If TRUE, a USER can change the status of a study (enabled/disabled) in the Active Patients list."
+Allow USER delete blank F/S record,"TRUE or FALSE – If TRUE, a USER can delete a blank flowsheet row that comes over from a machine. Note: An ADMIN user can delete a blank flowsheet record no matter how this option is set."
+Allow USER Reset Study Status,"TRUE or FALSE – If TRUE, a USER can change the study ERROR status to PENDING. Note: This preference is locked at the system level. To change it, do so at the user level."
+Application Web Page URL,Address of Clinical Procedures website
+Blanks Placeholder,"A group of characters to be displayed in reports whenever there is no data available for a given keyword. Examples include <No Data> and <N/A>. If left blank, the default is \Unknown."
+Broker Timeout (Sec),The number of seconds of inactivity before the RPC Broker connection to the VistA server shuts itself down. Range is 30-360. Default is 30.
+Color Disabled,"Background color for disabled fields. For example, on the Pre-Treatment tab, the Key and Initial fields in the Patient Education area are disabled until you select the Yes radio button. Note: To change the field color for any of the Color System Parameters, double click the Value column and click the desired color, or type the color number directly in Value column."
+Color Editable,"Indicates a value has already been entered for this field, and it can still be changed."
+Color of Background,Window background color for studies in Edit mode.
+Color of Toolbars,Color for background behind tool buttons. (Toolbars appear in different places depending on the current tab.)
+Color Read Only,Indicates the field is for display only and cannot be edited.
+Color Read/Write,The Patient Info bar displays this color for studies that are not Read Only.
+Color Required,Indicates the field must be filled in order for the Treatment Status Report to display the Green checkmark.
+Color Review,Window background color for studies in Review mode.
+Color Unknown,Field does not exist in the Data Dictionary (DD). Double-click the field to display the Data Field Editor and add the field to the DD.
+Falls Assessment as Separate TIU Note,"TRUE or FALSE – If TRUE, the Falls Assessment info is saved in its own TIU Note, and the Falls Risk Evaluation area does not display on the Post-Treatment tab. If FALSE, the Falls Assessment info displays at the end of the Summary Report, and an Edit button displays on the Post-Treatment tab to the right of the Falls Risk Evaluation label."
+Flowsheet Refresh Rate (min),Allowed range is 5-120 minutes.
+Ignore Unfinished Status,TRUE or FALSE – A warning popup displays each time you submit a study before an end-of-study message is received from the medical instrument. Enter TRUE in this field to suppress warning messages. Note: Some instruments cannot send an end-of-study message.
+Overwrite Manual Input,"TRUE or FALSE – If TRUE, instrument data replaces previously-entered manual data on the Pre- and Post-Treatment tabs. The default is TRUE."
+Pain assessment based on how patient tolerates pain,"TRUE or FALSE – If TRUE, the second two question areas (on Pre- and Post-Assessments) are disabled if the patient is able to tolerate the pain, no matter what pain level is indicated in the “Pain Level” parameter."
+Pain Level,The minimum pain level that requires answers to additional questions on Pre- and Post-Treatment tabs.
+Report keyword,"The Report keyword is a string which, if included in a TIU Note, identifies that TIU Note as the Result Report. Once the study has been submitted, the Result Report TIU Note displays a green icon on its tab in the Treatment History area of the Cover tab. The default value is ""TREATMENT REPORT."""
+Reverse Flowsheet Order,TRUE or FALSE – Display flowsheet data rows in reverse chronological order.
+Save Flowsheet Vitals,"TRUE or FALSE – If TRUE, send Flowsheet vital signs data to the Vitals package. The default is FALSE. Note: In order to send data to the Vitals package, the Vitals package must be installed at your site."
+Save Vitals,"TRUE or FALSE – If TRUE, send Pre- and Post-Treatment vital signs data to the Vitals package. The default is FALSE. Note: In order to send data to the Vitals package, the Vitals package must be installed at your site."
+Set the new study Cover to Read Only,TRUE or FALSE – Set the default of the Treatment Information checkbox to Read Only the first time a study is opened.
+Show Additional Reports,"TRUE or FALSE – If TRUE, display a list of all available summary reports on the Submit tab."
+Show Disabled Studies to Users,If FALSE (default) both ADMIN and USER level users will not see disabled studies in the Active patients list.
+Show Flowsheet Event Copies,"TRUE or FALSE – If TRUE, display additional information about patient treatment in flowsheet."
+Show Infectious Diseases information as Tree,"(Cover tab) TRUE or FALSE – If TRUE, Recent Postings & Infectious Diseases display in separate areas, with Infectious Diseases in a treeview. If FALSE, Recent Postings & Infectious Diseases display in the same area, as a list."
+Show report signature field,"(Submit tab) TRUE or FALSE – If TRUE, the electronic signature field displays at the bottom of the Submit tab, next to a submit button (and the Sign & Submit button is disabled). If FALSE, the Sign & Submit button is enabled and the electronic signature field and (lower) Submit button are hidden."
+Show TIU Note Templates,"TRUE or FALSE – If TRUE, a list of available TIU Note Templates displays on the TIU Note window. (Initially, the default is FALSE.)"
+Show Treatment Status Report,Display the Treatment Status Report on the Submit tab. (See “Treatment Status Report.”)
+Study List Refresh Rate (sec),Sets the Study List refresh rate when the AutoRefresh box has been checked. Range is 7-999. Default is 60.
+Study Load Limit,The maximum number of studies that will display in the Treatment History table on the Cover tab.
+Summary Report Name,The name of the report template to be used when a study is submitted. See the Report List for available templates. The default is Summary Report.

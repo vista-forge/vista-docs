@@ -1,0 +1,18 @@
+VistA Security Key,PSD RPH,PSO ERX ADV TECH,PSO ERX TECH,PSO ERX VIEW
+Validate Patient,X,X,X,
+Validate Provider,X,X,X,
+Validate Drug/SIG,X,X,X,
+Accept Validation,X,X,,
+Accept eRx,X,X,,
+Reject,X,X,X,
+Remove,X,X,X,
+Hold,X,X,X,
+Un Hold,X,X,X,
+Search/Sort,X,X,X,X
+Print,X,X,X,X
+Message View,X,X,X,X
+Ack – Refill Response,X,X,X,
+eRx Change Request,X,X,X,
+Refill Request (OP),X,X,X,
+Ack – Rx Cancel,X,X,,
+Ack – Inbound Refill Error,X,X,X,

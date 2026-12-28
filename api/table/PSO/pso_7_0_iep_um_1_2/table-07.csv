@@ -1,0 +1,13 @@
+**Field**,**Description**
+VISN,Pharmacy VISN number
+VA Station ID,VistA pharmacy identification number
+NCPDP ID,National Council for Prescription Drug Programs (NCPDP) identification number
+Pharmacy Name,VistA pharmacy name
+\#New Rx,Number of New eRxs
+\#Refill Request,Number of refill requests
+\#Refill Response,Number of refill responses
+\#Rx Change Request,Number of changed Rx requests
+\#Rx Change Response,Number of changed Rx responses
+\#Rx Cancel Request,Number of cancelled Rx requests
+\#Cancel Rx Response,Number of cancelled Rx responses
+\#RxFill,Number of RxFill messages received by the Processing Hub from VistA

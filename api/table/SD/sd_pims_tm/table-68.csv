@@ -1,0 +1,16 @@
+Routine Name,^SDMHNS
+Enhancement Category,New
+SRS Traceability,
+Related Options,N/A
+Related Routines,Routines “Called By”
+^SDAMQ,C^%DTC NOW^%DTC HOME^%ZIS XMY^DGMTUTL $$LINE^SDMHAD $$LINE1^SDMHAD START^SDMHAD $$SETSTR^SDMHNS1 SET1^SDMHNS1 ^VADATE ^XMD EN^XUTMDEVQ
+Data Dictionary References,"^TMP(""SDNS"" ^XMB(3.8 MAIL GROUP"
+Related Protocols,N/A
+Related Integration Agreements,N/A
+Data Passing,Input
+Input Attribute Name and Definition,Name: Definition:
+Output Attribute Name and Definition,Name: Definition:
+Current Logic,
+N/A,
+Modified Logic (Changes are in bold),
+"The variable SDXFLG is set to 1; this flag is set to 1 when running from the background job. The date range is set to T-1 from the date the SD nightly background job is run. The Division is set to ALL the divisions in the facility. The sort criteria is set All Clinics. Call is made to START^SDMHAD. Check to see if the division/clinic/stop have been selected and if the clinic and stop code are a valid mental health pair. Set ^TMP(“SDNSHOW”,$J with the valid choices Find the patients in the date range that had a no show appointment, no show auto rebook or no action taken for a mental health clinic Loop through the ^TMP(“SDNSHOW”,$J global. Within that loop, check the Hospital Location “S” cross-reference to see if the patient has an appointment. In the date range ^SC(clinic,”S”,date. If there is a match, set up the ^TMP(“SDNS”, SORT ( clinic, reminder location or stop code) global. Call to ^SDMHNS1 routine to set up the ^TMP(“SDNS”,$J, LINE NUMBER,0) global that hold the data for sending an email message to all persons in the SD MH NO SHOW NOTIFICATION email group. Variables are set up to send the data in a mail message: SDGRP is set to the mail group number for SD MH NO SHOW NOTIFICATION. XMSUB the subject of the email is set to MN NO SHOW REPORT MESSAGE. XMTEXT is set to the global containing the data ^TMP(“SDNS”,$J, LINE #,0). Call is made to set up and send the mail message D ^XMD the user can print out the email message to a printer for a hard copy through MailMan. The report is almost identical to the AD HOC report, except it has MailMan designation in the heading.",

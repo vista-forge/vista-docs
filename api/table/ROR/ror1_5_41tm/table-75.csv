@@ -1,9 +1,0 @@
-SEQ,LEN,DT,OPT,RP/#,TBL#,Field Name,CCR
-1,4,SI,R,,,Set ID – ZSP,See Notes
-2,1,ID,R,,VA001,Service Connected?,See Notes
-3,3,NM,O,,,Service Connected Percentage,See Notes
-4,2,IS,O,,VA011,Period of Service,See Notes
-5,1,ST,O,,,Vietnam Service Indicated,See Notes
-6,1,ID,O,,VA001,Permanent & Total Disability,See Notes
-7,1,ID,O,,VA001,Unemployable,See Notes
-8,26,TS,O,,,SC Award Date,See Notes

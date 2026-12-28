@@ -1,0 +1,23 @@
+Date,Revised Pages,Patch Number,Description
+,"53, 85, 86,",,"packages, HWSC and VistALink, to External Relationships,"
+93-,under Packages Needed to Run Inpatient Medications. Added the,,
+"94;94a-b,","following call routines and their entry points: OROCAPI,",,
+121--130,"PSSDSAPD, PSSDSAPI, PSSFDBRT, PSODDPR4,",,
+,"PSODRDU2. Added the items DATUP, MOCHA, PECS, and",,
+,"PEPS in Glossary, which shifted all subsequent glossary items.",,
+,Added routines PSJMISC2 &PSJOCVAR to the routines table,,
+,and removed Section 5.3,,
+,REDACTED,,
+,REDACTED,,
+02/11,"i, 53, 62, 64, 65",PSJ*5*226,"Added to RXC section Field 5, “Additive Frequency” in HL7 Ordering Fields; updated Front Door – IV Fluids table with Field 5; updated Back Door – IV Fluids table with Field 5; updated example."
+,,,REDACTED
+06/10,"i, 22-23",PSJ*5*113,Added routine PSGSICH1. REDACTED
+02/10,"i, 23",PSJ*5*214,Added PSJQUTIL to the routine list in Section 5.1 for Patients on Specific Drug(s) Multidivisional Enhancements Project. REDACTED
+12/09,22-23,PSJ*5*222,Added routine PSGOEF2. REDACTED
+08/08,"vi, 23, 51-",PSJ*5*134,Parameters for escaping special characters added. New HL7
+,"53, 57-58,",,messages added. New routines added. HL7 order fields table
+,"60-61, 63,",,contains an asterisk for each field that has special escaping characters.
+,"65, 65a- 65b",,REDACTED
+02/07,74-76,PSJ*5*178,"MED ROUTE now appears in larger font on IV labels from the Zebra bar code printer. Med ROUTE now prints on the IV labels for bar-code enabled printers, and it prints in larger font than surrounding text. REDACTED"
+09/06,"23, 94",PSJ*5*172,Encapsulation Cycle II project: Added PSJ53P1 to the Routine List in Section 5.1. Added DBIA 4537 to DBIA list. Changed the date on the Title Page to December 1997. REDACTED
+05/06,v-viii 8a-8b 66-68b,PSJ*5*154,"In Section 2.2.2 Added “PRIORITIES FOR NOTIFICATION” field. In Section 9.5, made correction to include the priority of ASAP in notifications. Added information regarding the three"

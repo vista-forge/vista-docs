@@ -1,0 +1,22 @@
+Wound Occurrences A. Superficial Infection,Total 6,Urinary Occurrences A. Renal Insufficiency,Total 2
+B. Deep Wound Infection,0,B. Acute Renal Failure,0
+C. Wound Disruption,0,C. Urinary Tract Infection,2
+D. Other,0,D. Other,0
+Respiratory Occurrences,Total,CNS Occurrences,Total
+A. Pneumonia,7,A. CVA/Stroke,0
+B. Unplanned Intubation,3,B. Coma >24 Hours,0
+C. Pulmonary Embolism,0,C. Peripheral Nerve Injury,1
+D. On Ventilator >48 Hours,4,D. Other,0
+E. Tracheostomy,0,,
+F. Repeat Vent w/in 30 Days,0,,
+G. Other,0,,
+,,Other Occurrences,Total
+Cardiac Occurrences,Total,A. Organ/Space SSI,0
+A. Cardiac Arrest Req. CPR,0,B. Bleeding/Transfusions,1
+B. Myocardial Infarction,1,C. Graft/Prosthesis/Flap,
+C. Endocarditis,0,Failure,0
+D. Low Cardiac Output >6 Hrs.,0,D. DVT/Thrombophlebitis,0
+E. Mediastinitis,0,E. Systemic Sepsis,2
+F. Repeat Card Surg Proc,0,F. Reoperation for Bleeding,0
+G. New Mech Circulatory Sup,1,G. C. difficile Colitis,2
+H. Other,0,H. Other,1

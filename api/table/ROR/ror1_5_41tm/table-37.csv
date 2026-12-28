@@ -1,8 +1,0 @@
-col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8
-SEQ,LEN,DT,OPT,RP/#,TBL#,Field Name,CCR
-1,2,ID,R,,0008,Acknowledgment Code,See Notes
-2,20,ST,R,,,Message Control ID,See Notes
-3,80,ST,O,,,Text Message,See Notes
-4,15,NM,O,,,Expected Sequence Number,N/A
-5,1,ID,B,,0102,Delayed Acknowledgment Type,N/A
-6,250,CE,O,,0357,Error Condition,N/A

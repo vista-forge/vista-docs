@@ -1,0 +1,8 @@
+"IV Profile Mar 20,",2001@16:51:28,col_3,Page:,1 of,1
+"PSJPATIENT1,ONE Ward: 1 EAST PID: 000-00-0001 Room-Bed: B-12 Ht(cm): ( ) DOB: 08/18/20 (80) Wt(kg): ( ) Sex: MALE Admitted: 05/03/00 Dx: TESTING Last transferred: ******** CrCL: <Not Found> BSA (m2):",,,,,
+# Additive,Last fill Type Start Stop Stat A c t i v e,,,,
+1 MVI 100 ML MAR 19 14:57 #2 P 03/19 03/20 A in 0.9% SODIUM CHLORIDE 1000 ML Q8H P e n d i n g,,,,,
+2,"FLUOROURACIL INJ,SOLN",**,N/P,**,#0
+,Give: 100MG/2ML PO QDAILY,,,,
+3,"TIMOLOL SOLN,OPH",**,N/P,**,#0
+,Give: IV Q12H,,,,

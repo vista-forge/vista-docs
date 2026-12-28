@@ -1,0 +1,13 @@
+"Patient: PSJPATIENT1,ONE Status: ACTIVE",col_2
+"*(1) Additives: Order number: 29 Type: PIGGYBACK MULTIVITAMINS 5 ML (2) Solutions: 0.9% SODIUM CHLORIDE 1000 ML Duration: *(4) Start: 02/28/02 13:56 (3) Infusion Rate: INFUSE OVER 8 HOURS. *(5) Med Route: IV *(6) Stop: 03/30/02 24:00 *(7) Schedule: QDAILY Last Fill: ******** (8) Admin Times: 09-13-17-21 Quantity: 0 *(9) Provider: PSJPROVIDER,ONE [w] Cum. Doses: *(10)Orderable Item: MULTIVITAMINS INJ Instructions: (11) Other Print:",
+"(12) Remarks : Entry By: PSJPROVIDER,ONE Entry Date: 02/28/02 13:56",
+"ACTIVITY LOG: # DATE TIME REASON USER =============================================================================== 1 FEB 28,2002 13:58:30 VERIFY PSJPHARMACIST,ONE Comment: ORDER VERIFIED BY PHARMACIST",
+"Patient: PSJPATIENT1,ONE Status: ACTIVE Orderable Item: BACLOFEN TAB Instructions: Dosage Ordered: 10MG Duration: Start: 02/20/02 15:20 Med Route: ORAL (PO) Stop: 03/06/02 24:00 Schedule Type: CONTINUOUS Schedule: QDAILY Admin Times: 1440 Provider: PSJPROVIDER,ONE [w] Special Instructions: PATIENT SPITS OUT MEDICINE Units Units Inactive Dispense Drugs U/D Disp'd Ret'd Date",
+BACLOFEN 10MG TABS 1 0 0,
+"Entry By: PSJPROVIDER,ONE Entry Date: 02/20/02 15:20",
+ACTIVITY LOG: # DATE TIME REASON USER ===============================================================================,
+(THE ORDERABLE ITEM IS CURRENTLY LISTED AS INACTIVE.),
+"Date: 02/20/02 15:20 User: PSJPHARMACIST,ONE Activity: ORDER ENTERED AS ACTIVE BY PHARMACIST",
+"Patient: PSJPATIENT1,ONE Status: ACTIVE Orderable Item: PREDNISONE TAB Instructions: Dosage Ordered: 5MG Duration: Start: 02/25/02 10:58 Med Route: ORAL (PO) Stop: 03/11/02 24:00 Schedule Type: CONTINUOUS Schedule: TU-TH-SA@09 Admin Times: 09 Provider: PSJPROVIDER,ONE [w] Units Units Inactive Dispense Drugs U/D Disp'd Ret'd Date",
+"PREDNISONE 5MG TAB 1 0 0 Self Med: NO Entry By: PSJPROVIDER,ONE Entry Date: 02/25/02 10:58",
+"ACTIVITY LOG: # DATE TIME REASON USER =============================================================================== Date: 02/25/02 10:58 User: PSJPHARMACIST,ONE Activity: ORDER VERIFIED BY PHARMACIST",

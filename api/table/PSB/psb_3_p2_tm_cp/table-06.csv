@@ -1,0 +1,11 @@
+Abbreviation,Control Code ( Field Coordinates),Description
+EB,"<STX>H8;o50,40;f3;c0;h1;w1;d0,80;<ETX>",“No – Code” statement
+FI1,"<STX>H7;o30,260;f3;c0;h1;w1;d0,80;<ETX>",Filled By/Checked By
+"<STX>H6;o50,440;f3;c0;h1;w1;d0,20;<ETX>""",Manufacturer,
+"<STX>H5;o50,260;f3;c0;h1;w1;d0,20;<ETX>",Expiration Date,
+"<STX>H4;o70,260;f3;c0;h1;w1;d0,35;<ETX>",Lot Number,
+FI2,"<STX>H3;o90,260;f3;c0;h1;w1;d0,35;<ETX>",Ward Location
+"<STX>H2;o110,260;f3;c0;h1;w1;d0,35;<ETX>",Patient Name and Quality,
+"<STX>H1;o110,40;f3;c0;h1;w1;d0,27;<ETX>",Dose,
+"<STX>H0;o130,40;f3;c0;h1;w1;d0,60;<ETX>",Drug Name,
+SBF,"<STX>B8;o85,40;f3;""_PSBTYPE_"";h50;wl;il;do;25;p@; <ETX><STX>I8;h1;w1;<ETX>""",Bar Code Graph

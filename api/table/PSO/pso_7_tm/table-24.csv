@@ -1,0 +1,15 @@
+Data Element,Name Description,Data Source,Data Source Notes,Requirement
+PHA – Pharmacy Header Segment,"Purpose: To identify the pharmacy or the dispensing prescriber. It is required that information be provided in at least one of the following fields: PHA01, PHA02, or PH03. Level: Header Requirement: Required",,,
+PHA01 - National Provider Identifier (NPI),Identifier assigned to the pharmacy by CMS. Used if required by the PDMP.,$$PHA01^PSOASAP(),NPI INSTITUTION field (#101) retrieved via the Kernel API $$NPI^XUSNPI (ICR# 4532) from OUTPATIENT SITE file (#59),Optional
+PHA02 - NCPDP/NABP Provider ID,Identifier assigned to pharmacy by the National Council for Prescription Drug Programs. Used if required by the PDMP.,$$PHA02^PSOASAP(),NCPDP NUMBER field (#1008) retrieved from OUTPATIENT SITE file (#59),Optional
+PHA03 - DEA Number,Identifier assigned to the pharmacy by the Drug Enforcement Administration. Used if required by the PDMP.,$$PHA03^PSOASAP(),"FACILITY DEA NUMBER (#4,52) retrieved via the Kernel API $$WHAT^XUAF4 (ICR# 2171) using the RELATED INSTITUTION field (#100) in the OUTPATIENT SITE file (#59)",Optional
+PHA04 - Pharmacy or Dispensing Prescriber Name,"Freeform name of the pharmacy. If a dispensing prescriber, the prescriber’s name and professional degree should be entered, such as John Doe MD.",$$PHA04^PSOASAP(),NAME field (#.01) retrieved from OUTPATIENT SITE file (#59),Optional
+PHA05 - Address Information - 1,Freeform text for address information.,$$PHA05^PSOASAP(),MAILING FRANK STREET ADDRESS field (#.02) retrieved from OUTPATIENT SITE file (#59),Optional
+PHA06 - Address Information - 2,Freeform text for additional address information.,$$PHA06^PSOASAP(),"VistA sends """" (null)",Optional
+PHA07 - City Address,Freeform text for city name.,$$PHA07^PSOASAP(),MAILING FRANK CITY field (#.07) retrieved from OUTPATIENT SITE file (#59),Optional
+PHA08 - State Address,U.S. Postal Service state code.,$$PHA08^PSOASAP(),ABBREVIATION field (#1) retrieved from the STATE file (#5) via pointer MAILING FRANK STATE field (#.08) in the OUTPATIENT SITE file (#59) Example: OK,Optional
+PHA09 - ZIP Code Address,U.S. Postal Service ZIP Code. Use if available.,$$PHA09^PSOASAP(),MAILING FRANK ZIP+4 CODE field (#.05) retrieved from OUTPATIENT SITE file (#59) hyphen excluded Example: 731045028,Optional
+PHA10 - Phone Number,Complete phone number including area code.,$$PHA10^PSOASAP(),AREA CODE (#.03) and PHONE NUMBER (#.04) fields retrieved from OUTPATIENT SITE file (#59) hyphens excluded Example: 4056948387,Optional
+PHA11 - Contact Name,Freeform name.,$$PHA11^PSOASAP(),"VistA sends """" (null)",Optional
+PHA12 - Chain Site ID,Store number assigned by the chain to the pharmacy location. Used when PDMP needs to identify the specific pharmacy from which information is required.,$$PHA12^PSOASAP(),"VistA sends """" (null)",Optional
+PHA13 - Pharmacy's Permit Number / License Number,Used to help identify the sending pharmacy,$$PHA13^PSOASAP(),"VistA sends """" (null)",Optional

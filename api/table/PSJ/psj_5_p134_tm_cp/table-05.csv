@@ -1,0 +1,13 @@
+Action Event from Pharmacy,OE/RR accepts,OE/RR rejects
+,,
+Protocol,PS EVSEND OR,OR EVSEND PS
+Order Control,SN (send number) ZC (conversion),NA (number assigned)
+HL7 Fields,"MSH: 1,2,3,4,9 PID: 3,5 PV1: 2,3 ORC: 1,3,5,9,10,12,15,16 RXO: 1 RXE: 1,2,25,26 NTE: 1,2,3 RXR: 1 ZRX: 1,2,3,5","MSH: 1,2,3,4,5,6,7,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3"
+,,
+Protocol,PS EVSEND OR,
+Order Control,SC (finished) RO (finished/replaced) XX (order changed),ORC-5 = CM (active)
+HL7 Fields,"MSH: 1,2,3,4,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3,5,9,10,12,15, 16 RXO: 1 RXE: 1,2,25,26 NTE: 1,2,3 RXR: 1 ZRX: 1,2,3,5",There is no return event. OE/RR must accept the instruction from Pharmacy.
+,,
+Protocol,PS EVSEND OR,
+Order Control,ZV (verified),
+HL7 Fields,"MSH: 1,2,3,4,9 PID: 3,5 PV1: 2,3 ORC: 1,2,3,11,15",There is no return event. OE/RR must accept the instruction from Pharmacy.

@@ -1,0 +1,21 @@
+Field,Description
+VISN,Pharmacy VISN number
+VA Station ID,VistA pharmacy identification number
+NCPDP ID,National Council for Prescription Drug Programs (NCPDP) identification number
+Pharmacy Name,VistA pharmacy name
+Address,Pharmacy Address
+\#New Rx,Number of fillable prescriptions
+CS \#New Rx,Number of fillable Controlled Substance prescriptions
+\#Pharmacy Disabled,Number of Pharmacy Disabled errors
+\#Rejected at Hub,Number of eR<sub>X</sub>es rejected at the Processing Hub
+CS \#Rejected at Hub,Number of Controlled Substance eR<sub>X</sub>es rejected at the Processing Hub
+\#Passed Auto check,Number of eR<sub>X</sub>es that passed auto check criteria
+CS \#Passed Auto check,Number of Controlled Substance eR<sub>X</sub>es that passed auto check criteria
+\#Failed Auto check,"Sum of eR<sub>X</sub>es that failed Patient, Provider, and Drug Auto checks"
+CS \#Failed Auto check,"Sum of Controlled Substance eR<sub>X</sub>es that failed Patient, Provider, and Drug Auto checks"
+\#Rejected by Pharmacy,Number of eR<sub>X</sub>es rejected by the pharmacy
+CS \#Rejected by Pharmacy,Number of Controlled Substance eR<sub>X</sub>es rejected by the pharmacy
+\#Rx Filled,Number of RxFill messages received by the Processing Hub from VistA
+CS \#Rx Filled,Number of Controlled Substance RxFill messages received by the Processing Hub from VistA
+\#Accepted by Pharmacy,Number of eR<sub>X</sub>es that have been accepted by the Pharmacy into VistA Pending/Outpatient
+CS \#Accepted by Pharmacy,Number of Controlled Substance eR<sub>X</sub>es that have been accepted by the Pharmacy into VistA Pending/Outpatient

@@ -1,0 +1,21 @@
+Field,Description
+eRx Reference #,"Unique, internal VA reference # assigned to all messages as a hyperlink"
+Message Type,Type of message
+Patient Name,First and last name of the patient
+Patient DOB,Date of birth for the patient
+Patient SSN,Social security number of the patient
+Drug Prescribed,Drug prescribed to the patient
+Message Id,Identification of the message
+Prescriber Name,First and last name of the prescriber
+Prescriber NPI,National Provider Identifier for the prescriber
+Prescriber DEA,Identifier assigned to prescriber by United States Drug Enforcement Administration
+VISN,VISN that the VA pharmacy is associated with
+Station ID,Station ID of the VA pharmacy
+Pharmacy Name,Internal VA pharmacy name
+Address,Address of VA pharmacy
+Relates to Message ID,Lists message related to a particular Message ID as a hyperlink
+Received Date,Date that the eRx was received by VA
+Patient AutoCheck Status,Results of system patient auto-validation check
+Provider AutoCheck Status,Results of system provider auto-validation check
+Drug AutoCheck Status,Results of system drug auto-validation check
+Message Status,Current status of the message

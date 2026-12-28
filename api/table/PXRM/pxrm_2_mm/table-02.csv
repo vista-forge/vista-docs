@@ -1,0 +1,12 @@
+**Option**,**Option Name**,**Syn**,**Description**
+Reminder Computed Finding Management,PXRM CF MANAGEMENT,CF,This option provides tools for viewing and editing reminder computed findings.
+Reminder Definition Management,PXRM REMINDER MANAGEMENT,RM,"This menu contains options for creating, copying, and editing reminder definitions, as well as the options for maintaining the parameters used by CPRS for reminder processing."
+Reminder Sponsor Management,PXRM SPONSOR MANAGEMENT,SM,"A Reminder Sponsor is the organization or group that sponsors a Reminder Definition, such as the Office of Quality and Performance. Options on this menu let you view, define, or edit Reminder Sponsors."
+Reminder Taxonomy Management,PXRM TAXONOMY MANAGEMENT,TXM,"This option provides all aspects of taxonomy management including creation, editing, and inquiry."
+Reminder Term Management,PXRM TERM MANAGEMENT,TRM,"This menu allows you to edit, map, and view reminder terms."
+Reminder Location List Management,PXRM LOCATION LIST MANAGEMENT,LM,Location Lists store locations as stop codes or hospital locations.This option provides tools for viewing and editing location lists.
+Reminder Exchange,PXRM REMINDER EXCHANGE,RX,"This option allows sites to exchange reminder definitions, dialogs, and other reminder components via MailMan messages and host files."
+Reminder Test,PXRM REMINDER TEST,RT,This utility helps you test and troubleshoot your reminders when you create them or when you have problems.
+Other Supporting Menus,PXRM OTHER SUPPORTING MENUS,OS,This option contains menus from related packages such as PCE and Health Summary.
+Reminder Information Only Men,PXRM INFO ONLY,INFO,This menu provides information-only options for users who need information about reminders but do not need the ability to make changes.
+Reminder Dialog Management,PXRM DIALOG MANAGEMENT,DM,This menu allows maintenance of the parameters used by CPRS for reminder dialog processing.

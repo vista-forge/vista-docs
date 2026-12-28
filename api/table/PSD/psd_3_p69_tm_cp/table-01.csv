@@ -1,0 +1,14 @@
+Option Name,Routine,Menu Text / Description
+PSD PHARM TECH (For holders of the PSD TECH ADV security key.),,"These Technician (CS Pharmacy) Menu options cannot be accessed by holders of the PSD TECH key. They are accessible by Pharmacy Technicians who are holders of the PSD TECH ADV security key. Included are options from the Receipts Into Pharmacy [PSD RECEIPTS MENU] menu, the Dispensing Menu [PSD DISPENSING MENU], and the Technician (CS Pharmacy) Menu [PSD PHARM TECH]."
+,Menu Items:,
+,Receipts Into Pharmacy [PSD RECEIPTS MENU] menu.,
+,PSD RECEIVING Receiving,
+,PSD PURCHASE ORDER REVIEW Purchase Order Review,
+,PSD CP TRANSACTION REVIEW Control Point Transaction Review,
+,PSD DRUG RECEIPT HISTORY Drug Receipt History,
+,PSD PV INVOICE REVIEW Invoice Review (Prime Vendor),
+,Dispensing Menu [PSD DISPENSING MENU],
+,PSD WORKSHEET PRINT Print CS Dispensing Worksheet,
+,PSD WORKSHEET DISPENSING Fill/Dispense CS Orders from Worksheet,
+,PSD PRINT 2321 Dispensing/Receiving Report (VA FORM 10- 2321),
+,PSD PRINT 2638,

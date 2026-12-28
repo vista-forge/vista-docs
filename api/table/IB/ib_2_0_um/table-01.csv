@@ -1,0 +1,20 @@
+Acronym,Description,Action
+BC,Bill Charges,Accesses the Bill Charges screen.
+DX,Bill Diagnoses,Accesses the Bill Diagnoses screen.
+PR,Bill Procedures,Accesses the Bill Procedures screen.
+CB,Change Bill,Accesses the Change Bill screen.
+ED,EDI Status,Accesses the EDI Status screen.
+RX,ECME Information,Accesses the EDI Information screen.
+AR,Account Profile,Accesses the Account Profile screen.
+CM,Comment History,Accesses the Comment History screen.
+IR,Insurance Reviews,Accesses the Insurance Reviews screen.
+HS,Health Summary,Displays a Health Summary report. The information displayed on the Health Summary is site specified through the MCCR Site Parameter Display/Edit option.
+AL,Go to Active List,"Returns the user to the Third-Party Active Bills screen if that screen was accessed upon entering this option; otherwise, this action returns the user to the menu."
+EP,ERA/835,Accesses the ERA / 835 screen.
+VI,Insurance Company,Accesses Insurance Company Screen.
+VP,Policy,Displays the same information and action options as when selecting the same action option from TPJI Main Screen and returns the user to the ERA / 835 screen.
+AB,Annual Benefits,Accesses the Annual Benefits screen.
+EL,Patient Eligibility,Displays the same information and action options as when the same action option is selected from the TPJI Main Screen and returns the user to the ERA / 835 screen.
+EB,Expand Benefits,Displays detailed information on patient benefits.
+EX,Exit,Exit the TPJI Claim Information screen.
+CI,Go to Claim Screen,Returns the user to the Claim Information screen from any of the common actions screens and is available on all screens that may be opened from the Claim Information screen.

@@ -1,0 +1,15 @@
+"ACTIVE UNIT DOSE Feb 25,",2004@21:25:50,Page: 1 of 2
+"PSJPATIENT1,ONE Ward: PID: 000-00-0001 Room-Bed: DOB: 08/18/20 (80)",1 EAST B-12,Ht(cm): ( ) Wt(kg): ( )
+*(1)Orderable Item: ASPIRIN TAB,<DIN>,
+Instructions:,,
+*(2)Dosage Ordered: 650MG,,
+Duration:,*(3)Start: 03/26/01 14:40,
+*(4),Med Route: ORAL,
+,*(5) Stop: 03/28/01 24:00,
+(6) Schedule Type: CONTINUOUS,,
+*(8),Schedule: QDAILY,
+(9) Admin Times: 1440,,
+*(10),"Provider: PSJPROVIDER,ONE",[es]
+(11) Special Instructions:,,
+(12) Dispense Drug,U/D Inactive Date,
+ASPIRIN BUFFERED 325MG TAB,2,

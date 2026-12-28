@@ -1,0 +1,23 @@
+Patient/Order Action Prompts (continued),RN,Renew
+,AL,Activity Logs
+,OC,On Call
+,NL,Print New IV Labels
+,RL,Reprint IV Labels
+,RC,Recycled IV
+,DT,Destroyed IV
+,CA,Cancelled IV
+Hidden Action Prompts,LBL,Label Patient/Report
+,JP,Jump to a Patient
+,OTH,Other Pharmacy Options
+,MAR,MAR Menu
+,DC,Speed Discontinue
+,RN,Speed Renew
+,SF,Speed Finish
+,SV,Speed Verify
+,CO,Copy
+,N,Mark Not to be Given
+,I,Mark Incomplete
+,DIN,Drug Restr/Guide
+,DA,Display Drug Allergies
+,OCI,Overrides/Interventions
+,CK,Check Drug Interaction

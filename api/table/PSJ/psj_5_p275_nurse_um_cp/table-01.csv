@@ -1,0 +1,39 @@
+Date,Revised Pages,Patch Number,Description
+,"16f,",,
+"24b-24d,",REDACTED,,
+"26-27,",,,
+"27a-27b,",,,
+"30, 30a-",,,
+"30b, 59,",,,
+59a-59b,,,
+131,,,
+01/2012,i-iv,PSJ*5*254,
+,v-vi,,Updated Table of Contents
+,10,,Added Order Checks/Interventions (OCI) to “Hidden Actions”
+,,,section
+,20,,Defined OCI Indicator
+,23,,Updated Schedule Type text
+,35,,Updated text under Interventions Menu
+,"47, 53, 60",,"Updated Pharmacy Interventions for Edit, Renew, and Finish"
+,,,orders
+,74d,,Added note to Drug-Drug Interactions
+,74f-74g,,Added note to Drug-Allergy Interactions
+,74k,,Added “Display Pharmacist Intervention” section
+,74l,,Defined Historical Overrides/Interventions
+,"124, 127,",,Updated Glossary
+,"131, 133,",,
+,134,,Updated Index
+,137-140,,REDACTED
+09/2011,65,PSJ*5*235,Updated ‘Note’ section regarding Expected First Dose REDACTED
+07/2011,"Cover Page i, 16 140",PSJ*5*243,"Removed the acronym PD on Cover page Update Revision History Update Index Revised the existing display in the Non-Verified/Pending Orders [PSJU VBW] option from a pure alphabetic listing of patient names, to a categorized listing by priority. Added “priority” to Index. REDACTED"
+04/2011,i,PSJ*5*181,Updated Revision History
+,v-vi,,Updated Table of Contents
+,12,,New Example: Patient Information Screen
+,13,,New Example: Non-Verified/Pending Orders
+,15-16d,,"Updated: Example: Short Profile, HOURS OF RECENTLY"
+,,,DC/EXPIRED field (#7) and INPATIENT WARD
+,,,"PARAMETERS file (#59.6) information, and Example:"
+,,,Profile.
+,18,,Updated “Select DRUG:”
+,20,,New Example: Dispense Drug with Possible Dosages and
+,,,New Example: Dispense Drug with Local Possible Dosages

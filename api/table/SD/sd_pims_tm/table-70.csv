@@ -1,0 +1,16 @@
+Routine Name,^SDAMQ
+Enhancement Category,New
+SRS Traceability,
+Related Options,Nightly job for PM data extract [SDOQM PM NIGHTLY JOB]
+Related Routines,Routines “Called By”
+,
+Data Dictionary References,N/A
+Related Protocols,N/A
+Related Integration Agreements,N/A
+Data Passing,Input
+Input Attribute Name and Definition,Name: Definition:
+Output Attribute Name and Definition,Name: Definition:
+Current Logic,
+"START ; G STARTQ:'$$SWITCH N SDSTART,SDFIN K ^TMP(""SDSTATS"",$J) S SDSTART=$$NOW^SDAMU D ADD^SDAMQ1 D EN^SDAMQ3(SDBEG,SDEND) ; appointments D EN^SDAMQ4(SDBEG,SDEND) ; add/edits D EN^SDAMQ5(SDBEG,SDEND) ; dispositions S SDFIN=$$NOW^SDAMU D UPD^SDAMQ1(SDBEG,SDEND,SDFIN,.05) D BULL^SDAMQ1 STARTQ K SDBEG,SDEND,SDAMETH,^TMP(""SDSTATS"",$J) Q",
+Modified Logic (Changes are in bold),
+"START ; G STARTQ:'$$SWITCH N SDSTART,SDFIN ;N SDMHNOSH ; set for no show report K ^TMP(""SDSTATS"",$J) S SDSTART=$$NOW^SDAMU D ADD^SDAMQ1 D EN^SDAMQ3(SDBEG,SDEND) ; appointments D EN^SDAMQ4(SDBEG,SDEND) ; add/edits D EN^SDAMQ5(SDBEG,SDEND) ; dispositions S SDFIN=$$NOW^SDAMU D UPD^SDAMQ1(SDBEG,SDEND,SDFIN,.05) D BULL^SDAMQ1 STARTQ K SDBEG,SDEND,SDAMETH,^TMP(""SDSTATS"",$J) Q ; AUTO ; -- nightly job entry point G:'$$SWITCH AUTOQ ; -- do yesterday's first S X1=DT,X2=-1 D C^%DTC S (SDOPCDT,SDBEG)=X,SDEND=X+.24,SDAMETH=1 D START D EN^SDMHNS D EN^SDMHPRO",

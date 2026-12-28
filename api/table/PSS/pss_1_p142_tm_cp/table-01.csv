@@ -1,0 +1,12 @@
+Date,Revised Pages,Patch Number,Description
+04/06,"i, 25",PSS*1*90,HIPAA NCPDP Global project. Added routines PSSDAWUT and PSSNDCUT to the Routine List. REDACTED
+04/06,"i, ii, 25",PSS*1*106,Pharmacy Re-Engineering (PRE) Encapsulation Cycle II project. Added routine PSS781 to the Routine List. REDACTED
+11/05,"i, ii, 25",PSS*1*101,Pharmacy Re-Engineering (PRE) Encapsulation Cycle II project. Added routines PSS55 and PSS59P7 to the Routine List. REDACTED
+03/05,"i, ii, 24a, 25, 29-31, 48",PSS*1*87,Laser Labels Phase II project. Added Warning Builder and Warning Mapping options descriptions and updated the menu options. Added four new routines to the routine list. Cleaned up misspelled words and such on many pages. REDACTED
+10/04,"i., 25, 33",PSS*1*85,Added routines and a reference to the Pharmacy Re- Engineering (PRE) Application Program Interface (API) Manual created for the Pharmacy Re-Engineering (PRE) project Encapsulation cycle 1.
+10/04,"i, 24a, 25, 29- 31, 32d-h, 48, 53",PSS*1*82,Updated the option description to include Send Entire Drug File to External Interface [PSS MASTER FILE ALL] option. Added new master file update information to the “HL7 Messaging with an External System” section. Updated routine list to include PSSMSTR. Updated the web address for the VistA Documentation Library (VDL).
+07/03,"i, 25, 31, 48",PSS*1*61,Updated routine list to four new add PKI routines. Added new Controlled Substances/PKI Reports [PSS/PKI REPORTS] menu and four associated report options to the Pharmacy Data Management [PSS MGR] menu.
+04/03,"i, 5, 8, 29, 35, 48",PSS*1*68,Updated patch references to include PSS*1*68. Added NON-VA MED field (#8) to the PHARMACY ORDERABLE ITEM file (#50.7).
+03/03,"i., 5, 8, 24a, 29, 31, 35, 48",PSS*1*47,Updated patch references to include PSS*1*47. Added new field OTHER LANGUAGE INSTRUCTIONS (#7.1) to the PHARMACY ORDERABLE ITEM file (#50.7) list and Other Language Translation Setup option description.
+11/02,"i, ii 5, (6) 23 - 25, (26) 29-30,(47), 48",PSS*1*55,Renumbered front matter starting from this Revision History page. Updated Patch number. Updated Option descriptions to include Drug Text File Report option. Added routine PSSDTR in the Routines section. Added the Drug Text File Report option to the current PDM Menu in the Exported Options section.
+10/02,"Title, i-iv, 32a-32d",PSS*1*57,"Updated Title Page, Revision Page and Table of Contents. A section was added for the new HL7 Messaging with an External System."

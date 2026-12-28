@@ -1,7 +1,0 @@
-col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8
-**File Number**,**Name**,**DD**,**RD**,**WR**,**DEL**,**LAYGO**,**AUDIT**
-File 142,Health Summary Type,@,,,,@,@
-File 142.1,Health Summary Components,@,,@,@,@,@
-File 142.5,Health Summary Objects,@,@,@,@,@,@
-File 142.98,Health Summary User Preferences,@,@,@,@,@,@
-File 142.99,Health Summary Parameters,@,@,@,@,@,@

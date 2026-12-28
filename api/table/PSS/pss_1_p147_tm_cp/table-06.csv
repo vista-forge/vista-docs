@@ -1,0 +1,32 @@
+SEGMENT,SEQ#,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,EXAMPLE
+MSH,1,1,ST,R,,,Field Separator,|
+,2,4,ST,R,,,Encoding Characters,~^\&
+,3,180,HD,R,,0361,Sending Application,PSS VISTA
+,4,180,HD,R,,0362,Sending Facility – station ID and station DNS name,521~FO- BIRM.MED.VA. GOV~DNS
+,5,180,HD,R,,0361,Receiving Application,PSS DISPENSE
+,6,180,HD,R,,0362,Receiving Facility – DNS name and port of dispensing machine,~DISPENSE.VH A.MED.VA.GOV :9300~DNS
+,7,26,TS,,,,Date/Time of Message,20040405152416
+,9,15,CM,R,0076,,Message Type,MFN_M01
+,10,20,ST,R,,,Message Control ID,10001
+,11,3,PT,R,0103,,Processing ID,P
+,12,3,VID,R,0104,,Version ID,2.4
+,15,2,ID,,,0155,Accept Ack. Type,AL
+,16,2,ID,,,0155,Application Ack Type,AL
+,,,,,,,,
+MFI,1,250,CE,R,,0175,Master File Identifier,50^DRUG^99PS D
+,3,3,ID,R,,0178,File-Level Event Code,UPD
+,6,2,ID,R,,0179,Response Level Code,NE
+,,,,,,,,
+MFE,1,3,ID,R,,0180,Record-Level Event Code,MUP
+,4,200,Varies,R,,,Primary Key Value – MFE,PROPANTHELI NE 15MG TAB
+,,,,,,,,
+ZPA,1,200,Varies,R,,,Primary Key Value – ZPA,PROPANTHELI NE 15MG TAB
+,2,1,ID,R,,0136,Is Synonym,N
+,3,200,CE,R,,,Formulary Listing,LFN~Local Non- Formulary~Pharm Formulary Listing
+,4,10,DT,O,,,Inactive Date,20031226
+,5,200,ST,O,,,Drug Message,Take with Food
+,6,30,ST,O,,,Drug Classification,DE200
+,7,10,ST,O,,,DEA-Schedule Code,6
+,8,1,ST,O,,,DEA-Drug Type,P
+,9,100,CE,R,,,Stock Number,50~6505-00-960- 8383~LPS50
+,10,100,CE,O,,,Warning Label,8~NO ALCOHOL~LPS 54

@@ -1,0 +1,22 @@
+SEQ,LEN,DT,OPT,RP/#,TBL#,ITEM#,Element Name
+1,2,IS,O,Y,0223,00755,Living Dependency
+2,2,IS,O,,0220,00742,Living Arrangement
+3,250,XON,O,Y,,00756,Patient Primary Facility
+4,250,XCN,B,Y,,00757,Patient Primary Care Provider Name & ID No.
+5,2,IS,O,,0231,00745,Student Indicator
+6,2,IS,O,,0295,00753,Handicap
+7,2,IS,O,,0315,00759,Living Will Code
+8,2,IS,O,,0316,00760,Organ Donor Code
+9,1,ID,O,,0136,00761,Separate Bill
+10,250,CX,O,Y,,00762,Duplicate Patient
+11,250,CE,O,,0215,00743,Publicity Code
+12,1,ID,O,,0136,00744,Protection Indicator
+13,8,DT,O,,,01566,Protection Indicator Effective Date
+14,250,XON,O,Y,,01567,Place of Worship
+15,250,CE,O,Y,0435,01568,Advance Directive Code
+16,1,IS,O,,0441,01569,Immunization Registry Status
+17,8,DT,O,,,01570,Immunization Registry Status Effective Date
+18,8,DT,O,,,01571,Publicity Code Effective Date
+19,5,IS,O,,0140,01572,Military Branch
+20,2,IS,O,,0141,00486,Military Rank/Grade
+21,3,IS,O,,0142,01573,Military Status

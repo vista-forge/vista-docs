@@ -1,0 +1,10 @@
+Option Name,Suggested Run Frequency,Device Required,Remarks
+"SCDX AMBCAR NIGHTLY XMIT This option has been placed out of order with patch SD*5.3*640, since ACRP transmission has been discontinued.",Nightly,NO,Collects workload information and sends it to NPCDB in Austin via HL7 messages.
+SCENI IEMM SUMMARY BULLETIN,Nightly,NO,Run after nightly transmission to Austin.
+SCRPW APM TASK JOB This option has been placed out of order with patch SD*5.3*640 since APM transmission has been discontinued.,Monthly,NO,Runs on the 15th of the current month after hours. Generates info rolled up to AITC (formerly AAC) Additional Performance Monitors (TIU).
+SDAM BACKGROUND JOB,Nightly,NO,-
+SDEC IDX REFRESH,Daily,NO,"This option prepares the ^XTMP(""SDEC"",""IDX"" global and should be scheduled to run daily @ 2 AM."
+"SDOQM PM NIGHTLY JOB This option has been placed out of order with patch SD*5.3*640, since APM transmission has been discontinued.",As directed,YES,Suggested run time @ 2 AM.
+VAFC BATCH UPDATE,30 minutes,NO,Transmits changes to key patient demographical data.
+VAFH PIVOT PURGE,Weekly,NO,Purges entries greater than 1.5 years old from ADT/HL7 PIVOT (#391.71) file.
+SDEC IDX REFRESH,Daily,No,"This option prepares the ^XTMP(""SDEC"",""IDX"" global and should be scheduled to run daily @ 2 AM."

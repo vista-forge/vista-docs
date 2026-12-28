@@ -1,0 +1,42 @@
+Protocol Name,Item Text
+PSJ LM NEW ORDER FROM PROFILE,New Order Entry
+PSJ LM NEW SELECT ALLERGY,
+PSJ LM NEW SELECT ORDER,
+PSJ LM OE MENU,ORDER ENTRY MENU
+PSJ LM ORDER VIEW HIDDEN ACTIONS,Order View Hidden Actions Menu
+PSJ LM OTHER PHARMACY OPTIONS,Other Pharmacy Options
+PSJ LM OVERRIDES,Overrides/Interventions
+PSJ LM PAT PR,Inpatient Medications Profile
+PSJ LM PATIENT DATA,Patient Record Update
+PSJ LM PATIENT INFO,Patient Information
+PSJ LM PENDING ACTION,Pending Order Actions
+PSJ LM PHARMACY INTERVENTION MENU,Pharmacy Intervention Menu
+PSJ LM PNV JUMP,Jump to a Patient
+PSJ LM PRINT OUTPATIENT PROFILE,Outpatient Prescriptions
+PSJ LM PROFILE HIDDEN ACTIONS,Profile Hidden Actions Menu
+PSJ LM PROFILE MENU,Patient Profiles
+PSJ LM RETURNS/DESTROYED MENU,Returns/Destroyed Menu
+PSJ LM SELECT ORDER,Select Order
+PSJ LM SHOW PROFILE,View Profile
+PSJ OR MENU,Inpatient Medications Ward Reports
+PSJ OR PAT ADT,Inpatient Medications Actions on Patient ADT
+PSJ OR PAT MENU,Inpatient Medications Patient Reports
+PSJ OR PAT OE,Inpatient Medications
+PSJ OR PAT OE MENU,Inpatient Medications
+PSJ OR PAT PR,Inpatient Medications Profile
+PSJ OR PAT PR MENU,Inpatient Medications Profiles
+PSJ OR PR,Inpatient Medications Profile
+PSJ PC IV AC/EDIT ACTION,IV ACCEPT EDIT ACTIONS
+PSJ PC IV ACCEPT,Accept
+PSJ PC IV CANCELLED,Cancelled
+PSJ PC IV DESTROYED,Destroyed
+PSJ PC IV LABELS ACTION,INDIVIDUAL IV LABEL ACTIONS
+PSJ PC IV LOG,Activity Logs
+PSJ PC IV NEW LABELS,PRINT NEW IV LABELS
+PSJ PC IV RECYCLED,Recycled
+PSJ PC IV REPRINT LABELS,Reprint IV label(s)
+PSJ PC RETURN IV LABELS ACTION,RETURN IV LABELS ACTIONS
+PSJ SELECT ALLERGY,Select Allergy
+PSJI LM ACTIVE MENU,IV Active Order Actions
+PSJI LM ACTIVITY LOG,View Activity Log
+PSJI LM ALIGNMENT,Align Labels (IV)

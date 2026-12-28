@@ -1,0 +1,12 @@
+**KEYWORD**,**MEANING**
+ALL,All sources (default)
+EN,"All PCE encounter data (CPT-4 & ICD diagnosis, SNOMED CT)"
+ENPP,"PCE encounter data, principal procedure (CPT-4) only"
+ENPD,"PCE encounter data, principal diagnosis (ICD) only"
+IN,All PTF inpatient data (ICD diagnosis and procedures)
+INDXLS,PTF inpatient DXLS diagnosis (ICD) only
+INM,PTF inpatient diagnosis (ICD) movement only
+INPD,PTF inpatient principal diagnosis (ICD) only
+INPR,PTF inpatient procedure (ICD) only
+PL,Problem List (ICD diagnosis and SNOMED-CT)
+RA,Radiology (CPT-4) only

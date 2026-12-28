@@ -1,0 +1,18 @@
+Package,Minimum Version Needed
+Adverse Reaction Tracking (ART),4.0
+Auto Replenishment/Ward Stock (AR/WS),2.3
+Controlled Substances (CS),3.0
+Drug Accountability,3.0
+HLO (Health Level 7 Optimized),1.6
+Inpatient Medications,5.0
+"Integrated Funds Control, Accounting and Procurement (IFCAP)",5.1
+Kernel,8.0
+Laboratory,5.2
+MailMan,8.0
+National Drug File (NDF),4.0
+Outpatient Pharmacy,7.0
+Patient Care Encounter (PCE),1.0
+Patient Information Management System (PIMS),5.3
+Pharmacy Data Management (PDM),1.0
+VA FileMan,22.0
+Visit Tracking,2.0

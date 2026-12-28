@@ -1,0 +1,13 @@
+Date,Revised Pages,Patch Number,Description
+02/11,"i, 33-34",PSS*1*142,Added functionality to denote the default med route for IV orders in the selection list in CPRS if all of the orderable items on the order have the same default med route defined. Released with CPRS version 28. REDACTED
+02/10,"i-iii, 5, 8, 24f, 25, 29-30, 31b- 32, 32a- 32h, 45-50",PSS*1*147,"Updated patch references to include PSS*1*147. Described files, fields, options and routines added/modified as part of this patch. REDACTED"
+10/09,"i-ii, 5, 8",PSS*1*141,Updated patch references to include PSS*1*141. Added ASSOCIATED IMMUNIZATION field (#9) to the PHARMACY ORDERABLE ITEM file (#50.7). REDACTED
+08/09,24f,PSS*1*140,Added new option Default Med Route OI Rpt [PSS DEF MED ROUTE OI RPT]. REDACTED
+02/09,"i-ii, 24b-f, 25, 29-31b, 48-52, 55-58",PSS*1*129,"Pharmacy Re-Engineering (PRE) V.0.5 Pre-Release. Restructured main PSS MGR menu and added new Enhanced Order Checks Setup Menu. Described files, fields, options and routines added/modified as part of this project. REDACTED"
+08/08,"iii, 25, 33-34",PSS*1*94,Added Medication Routes and Administration Scheduling sections. Added PSSSCHED routine. REDACTED
+10/06,"i, ii, 25",PSS*1*112,Pharmacy Re-Engineering (PRE) Encapsulation Cycle II project. Added routines PSS55MIS and PSS50TMP to the Routine List. REDACTED
+09/06,"i, ii, 25",PSS*1*108,Pharmacy Re-Engineering (PRE) Encapsulation Cycle II project. Added routine PSS551 to the Routine List. REDACTED
+04/06,"i, 25",PSS*1*90,HIPAA NCPDP Global project. Added routines PSSDAWUT and PSSNDCUT to the Routine List. REDACTED
+04/06,"i, ii, 25",PSS*1*106,Pharmacy Re-Engineering (PRE) Encapsulation Cycle II project. Added routine PSS781 to the Routine List. REDACTED
+11/05,"i, ii, 25",PSS*1*101,Pharmacy Re-Engineering (PRE) Encapsulation Cycle II project. Added routines PSS55 and PSS59P7 to the Routine List. REDACTED
+03/05,"i, ii, 24a, 25, 29-31, 48",PSS*1*87,Laser Labels Phase II project. Added Warning Builder and Warning Mapping options descriptions and updated the menu options. Added four new routines to the routine list. Cleaned up misspelled words and such on many pages. REDACTED

@@ -1,0 +1,32 @@
+SEG,SEQ,FIELD NAME,EXAMPLE,HL7 TYPE
+,2,Placer Order Number*,234123;1^OR,number^application
+,3,Filler Order Number*,870745^PS,number^application
+,5,Order Status,CM,table 38
+,7,Quantity/Timing*,325&MG&1&TABLET& 325MG&638^Q1D^D14^1 99409151010^^R^^325M G^,dose^schedule^duration^star t^^priority^^text^ conjunction
+,9,D/T of Transaction,199409151010,timestamp
+,10,Entered by,10,composite ID
+,11,Verified by,23,composite ID
+,12,Ordering Provider,97378,composite ID
+,15,Order Effective D/T,199409151010,timestamp
+,16,Order Control Reason*,E^ELECTRONICALLY ENTERED^99ORN^12^ Requesting Physician Cancelled^99ORR,coded element: NoO Code^NoO Name^99ORN ^#^Reason for Action^ 99ORR
+,,,,
+RXO,1,Requested Give Code*,^^^8^DIGOXIN TAB^99PSP,coded element
+,2,Requested Give Amt,125,numeric
+,10,Requested Dispense Code*,576.4^DIGOXIN 0.5MG TAB^99NDF^4213^DIGO XIN 0.5MG TAB^99PSD,coded element
+,11,Requested Disp Amt,30,numeric
+,13,Number of Refills,5,numeric
+,17,Requested Give Per,D30,string
+,,,,
+RXE,1,Quantity/Timing*,325&MG&1&TABLET^Q D^^ 199409150600^19940925 0600^^^325MG^,dose^schedule^duration^ start^stop^priority^^ text^conjunction
+,2,Give Code,576.4^^99NDF^21^^99PS D,coded element
+,10,Dispense Amount,100,numeric
+,12,Number of Refills,11,numeric
+,22,Give Per Time,D30,string
+,23,Give Rate Amount,125,string
+,24,Give Rate Units*,^^^^ml/hr99PSU,coded element
+,25,Give Strength,325,numeric
+,26,Give Strength Units*,^^^20^MG^99PSU,coded element
+,,,,
+{ NTE },1,Set ID,7,set ID
+,2,Source of Comment,P,table 105
+,3,Comment,take with food,formatted text

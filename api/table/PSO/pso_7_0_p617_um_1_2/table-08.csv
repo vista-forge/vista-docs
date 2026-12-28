@@ -1,0 +1,22 @@
+Field,Description
+VISN,Pharmacy VISN number
+VA Station ID,VistA pharmacy identification number
+NCPDP ID,National Council for Prescription Drug Programs (NCPDP) identification number
+Pharmacy Name,VistA pharmacy name
+\#New Rx,Number of fillable prescriptions
+\#Accepted by Pharmacy,Number of Inbound messages – (minus) number of failures and rejections – (minus) number filled
+\#Rejected by Pharmacy,Number eR<sub>X</sub>es rejected by the pharmacy
+\#Patient Not Eligible,Number of Patient Not Eligible rejections
+\#Cannot Resolve Patient,Number of Cannot Resolve Patient rejections
+\#Provider Not Eligible,Number of Provider Not Eligible rejections
+\#Cannot Resolve Provider,Number of Cannot Resolve Provider rejections
+\#Not Eligible for Refills,Number of Drug Not Eligible for Renewals rejections
+\#Non Formulary,Number of Non Formulary rejections
+\#Duplicate Rx,Number of rejections due to duplicate R<sub>X</sub>
+\#Invalid Qty,Number of rejections due to an Invalid Quantity entered
+\#Duplicate Therapy Class,Number of rejections due to Duplicate Therapy Class
+\#Contact Pharmacy (ERR01),"Multiple errors, please contact the pharmacy"
+\#Incorrect Pharmacy,Number of rejections due to Incorrect Pharmacy
+\#Contact Pharmacy (ERR03),Incorrect Pharmacy
+\#Missing/Bad CS DS,Missing or Invalid Controlled Substance Provider Digital Signature
+\#Prescriber’s CS Credential Invalid,Prescriber’s Controlled substance credentials are invalid

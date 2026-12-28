@@ -1,0 +1,14 @@
+Field,Description
+VISN,Pharmacy VISN number
+VA Station ID,VistA pharmacy identification number
+NCPDP ID,National Council for Prescription Drug Programs (NCPDP) identification number
+Pharmacy Name,VistA pharmacy name
+Address,Pharmacy Address
+#New Rx,Number of New eRxs
+#Pharmacy Disabled,Number of Pharmacy Disabled errors
+#Rejected at Hub,Number of eRxs rejected at the Processing Hub
+#Passed Auto check,Number of eRxs that passed auto check criteria
+#Failed Auto check,"Sum of eRxs that failed Patient, Provider, and Drug Auto checks"
+#Rejected by Pharmacy,Number of eRxs rejected by the pharmacy
+#Rx Filled,Number of RxFill messages received by the Processing Hub from VistA
+#Accepted by Pharmacy,Number of eRxs that have been accepted by the Pharmacy into VistA Pending/Outpatient

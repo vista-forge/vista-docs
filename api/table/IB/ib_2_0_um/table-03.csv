@@ -1,0 +1,11 @@
+Fields,Description
+Clock Date,Date the current billing clock began for this patient.
+Days of Inpatient Care within Clock,Number of days of inpatient or nursing home care within the current billing clock.
+Copayments made for Current 90 Days of Inpatient Care,Total amount of copayments made for the current 90 days of inpatient care for the current billing clock.
+Copayment Charges for (type of care),"Amount of the copayment charge for this proposed inpatient stay. The copayment charge differs depending on the type of inpatient care; however, it will not exceed the current Medicare deductible. Once the deductible is met, the patient is covered for 90 days of hospital care. For the second, third, and fourth 90 days of hospital care, the copayment charge is half of the current Medicaid deductible. For other than hospital care (i.e., NHCU), the full deductible applies for each 90 days of care."
+Billing Dates (from / to),"Date(s) the copayment occurred. If the proposed episode of care was for a total of five days (2/1/1992 – 2/5/1992), but the deductible was met the first day; the billing dates (from and to) would reflect the first day only (2/1/1992)."
+Inpatient Days (1<sup>st</sup> / Last),"On which days of the current 90 days of inpatient care this copayment occurred. If the patient previously had two days of inpatient care in the current 90 days and the deductible was met the first day of this proposed episode of care, the **inpatient days** would reflect day three as the days (1<sup>st</sup> and last) this copayment was incurred."
+Clock Days (1<sup>st</sup> / Last),"On which days of the current billing clock this copayment was incurred. If the current billing clock began on 2/1/1992 and the copayment for this proposed episode of care was incurred on 2/15/1992 and 2/16/1992, the **clock days** would reflect day 15 for the 1<sup>st</sup> and day 16 for the last."
+Charge,Amount of the copayment or per diem charge for this proposed episode of care.
+Per Diem Charges for (type of care),"A daily charge for the inpatient stay. No charge is incurred for the day of discharge (i.e., if the proposed inpatient stay is 2/1/1992 through 2/5/1992 and the per diem rate is \$10.00, the total per diem charge would be \$40.00)."
+Total Estimated Charges,Total of the copayment and the per diem charges for the proposed inpatient stay.

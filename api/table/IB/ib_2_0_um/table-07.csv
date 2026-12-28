@@ -1,0 +1,14 @@
+Acronym,Description,Action
+BP,Billing Parameters,Allows the user to add / edit the billing parameters for the selected MM Main Mailing Address - Allows the user to add / edit the company's main mailing address. The address entered here will automatically be entered for the other office addresses.
+IC,Inpt Claims Office,"Allows the user to add / edit the company's inpatient claims office name, address, phone, and fax numbers."
+OC,Opt Claims Office,"Allows the user to add / edit the company's outpatient claims office name, address, phone, and fax numbers."
+PC,Prescr Claims Of,"Allows the user to add / edit the company's prescription claims office name, address, phone, and fax numbers."
+AO,Appeals Office,"Allows the user to add / edit the company's appeals office name, address, phone, and fax numbers."
+IO,Inquiry Office,"Allows the user to add / edit the company's inquiry office name, address, phone, and fax numbers."
+RE,Remarks,Allows the user to enter comments concerning the selected insurance company.
+SY,Synonyms,Allows the user to add / edit any synonyms for the selected company.
+EA,Edit All,Lists editable fields line by line for quick data entry.
+AI,(In)Activate Company,"Allows the user to activate / inactivate the selected insurance company. This may be used to inactivate duplicate companies in the system. When an insurance company is no longer valid, it is important to inactivate the company rather than delete it from the system. The IB INSURANCE SUPERVISOR security key is required. Once a company has been inactivated, it may not be selected when entering billing information. The user may also obtain a report of patients insured by a given company through this action."
+CC,Change Insurance Co.,Allows the user to change to another company without returning to the beginning of the option.
+DC,Delete Company,"Allows the user to delete an entry from the Insurance Company (#36) file. If claims have been submitted to the company, another company must be selected in which to point all claims and receivables information."
+PL,Plans (accesses Insurance Plan List screen),Allows the user to display and change plan attributes associated with the insurance company.

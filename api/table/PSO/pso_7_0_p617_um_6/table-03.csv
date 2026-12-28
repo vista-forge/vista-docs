@@ -1,0 +1,28 @@
+Status Code,Description,Actionable Status in the Holding Queue
+N,N/New: Status of the eR<sub>X</sub> when it first arrives in the Holding Queue and has not been acted upon in any way.,Yes
+I,"I/In Process: Status of the eR<sub>X</sub> when a user has taken an action on the eR<sub>X</sub> in the Holding Queue, including via the automatic patient or provider validation process.",Yes
+W,"W/Wait: Status of the eR<sub>X</sub> when a user has completed all 3 validations (Accept Validation/AV), on Patient, Provider and Drug/SIG, and has not yet completed the Accept (AC) action to process the eR<sub>X</sub> into the Pending Queue.",Yes
+HPT,PATIENT NOT FOUND,Yes
+HPD,PROVIDER NOT FOUND,Yes
+HNF,NON-FORMULARY DRUG THAT NEEDS APPROVAL,Yes
+HSO,INSUFFICIENT STOCK,Yes
+HDI,DRUG-DRUG INTERACTION,Yes
+HAD,ADVERSE DRUG INTERACTION,Yes
+HBA,BAD ADDRESS,Yes
+HPC,PROVIDER CONTACTED,Yes
+HPA,PRIOR APPROVAL NEEDED,Yes
+HOR,OTHER REASON,Yes
+HPP,PATIENT CONTACTED,Yes
+HPR,HOLD DUE TO PATIENT REQUEST,Yes
+HQY,QUANTITY OR REFILL ISSUE,Yes
+HCR,PRESCRIBER’S CS CREDENTIAL IS NOT APPROPRIATE,Yes
+HWR,CS PRESCRIPTION WRITTEN/ISSUE DATE HAS PROBLEMS,Yes
+HIS,PROVIDER DEA# ISSUE,Yes
+HRX,HOLD FOR RX EDIT,Yes
+HDE,DRUG USE EVALUATION,Yes
+HTI,THERAPUTIC INTERCHANGE,Yes
+RJ,RJ/Rejected: Status of the eR<sub>X</sub> when it has been rejected by a user. A message is sent back to the external provider indicating the eR<sub>X</sub> was rejected and the reason for rejection. Refer to the various reject reasons below.,No
+RM,RM/Removed: Status of the eR<sub>X</sub> when it has been removed by a user. Note that a message is NOT sent back to the external provider when an eR<sub>X</sub> is removed. Refer to the various remove reasons below.,No
+CAN,Original eR<sub>X</sub> Canceled in Holding Queue,No
+HC,HOLD DUE TO CHANGE,Yes
+CXQ,CANCELED DUE TO CHANGE,No

@@ -1,0 +1,5 @@
+col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8
+File Number,File Name,DD,RD,WR,DEL,LAYGO,AUDIT
+742080,HEC ERROR PROCESSING LOG FILE,@,@,@,@,@,@
+742081,HEC ERROR PROCESSING GROUP FILE,@,@,@,@,@,@
+742082,HEC ERROR PROCESSING USER FILE,@,@,@,@,@,@

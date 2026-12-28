@@ -1,0 +1,21 @@
+Term,Description
+Untrusted device,A medical instrument which has not been mapped for use with the Clinical Flowsheets package. Data sent from an untrusted device will not display in a flowsheet view until someone reviews it (on the CP Flowsheets Log Files tab) and marks it as verified.
+URL,Uniform Resource Locator. A means of finding a resource (such as a web page or a device) on the Internet.
+URR,Urea Reduction Ratio. The reduction in urea as a result of dialysis.
+User,"A person who enters and/or retrieves data in a system, usually utilizing a CRT."
+User Class,User Classes are the basic components of the User Class hierarchy of ASU (Authorization/Subscription Utility) which allows sites to designate who is authorized to do what to documents or other clinical entities.
+User Role,"User Role (in a documentation context). The role of the user with respect to the document in question (e.g., Author/Dictator, Expected Signer, Expected Cosigner, Attending Physician, etc.)."
+User Role,User Role (in a Flowsheets setup context). The role of a Flowsheets user with respect to which Flowsheets functions the user will have permission to perform. Flowsheets User Role include the following. MD ADMINISTRATOR MD MANAGER MD HL7 MANAGER MD READ-ONLY MD TRAINEE
+Utility,An M program that assists in the development and/or maintenance of a computer system.
+UUEncoded format,"A form of binary to text encoding whose name derives from ""Unix-to-Unix encoding”."
+VA,Department of Veterans Affairs. Formerly the Veterans Administration.
+VAMC,Department of Veterans Affairs Medical Center.
+VDEF,VistA Data Extraction Framework.
+Verify Code,A unique security code which serves as a second level of security access. Use of this code is site specific. This term is sometimes used interchangeably the term password.
+VHA,Veteran Health Administration.
+VistA,Veterans Health Information Systems and Technology Architecture.
+VP,Venous Pressure.
+VUID,"Veterans Health Administration (VHA) Unique Identifier. A unique identifier that specifies individual data elements or observations. In Clinical Flowsheets, each term is assigned a VUID."
+Workstation,A personal computer running the Windows 9x or NT operating system.
+XML,Extensible Markup Language. A simplified subset of Standard Generalized Markup Language (SGML). Its primary purpose is to facilitate the sharing of data across different information systems.
+XMS,Extended Memory Specification. The specification describing the use of extended memory in real mode for storing data.

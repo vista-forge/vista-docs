@@ -1,0 +1,41 @@
+Protocol Name,Item Text
+PSJU LM PLRP,Reprint Pick List
+PSJU LM PLUP,Update Pick List
+PSJU LM RENEW,Renew
+PSJU LM RET,Report Returns (UD)
+PSJU LM SPEED DISCONTINUE,Speed Discontinue
+PSJU LM SPEED FINISH,Speed Finish
+PSJU LM SPEED RENEW,Speed Renew
+PSJU LM SPEED VERIFY,Speed Verify
+PSJU LM VERIFY,Verify
+PSJU OR 14D MAR,14 Day MAR (Unit Dose)
+PSJU OR 7D MAR,7 Day MAR (Unit Dose)
+PSJU OR AP-1,Action Profile #1
+PSJU OR AP-2,Action Profile #2
+PSJU OR DS,Authorized Absence/Discharge Summary (Unit Dose)
+PSJU OR PAT 14D MAR,14 Day MAR (Unit Dose)
+PSJU OR PAT 7D MAR,7 Day MAR (Unit Dose)
+PSJU OR PAT AP-1,Action Profile #1 (Unit Dose)
+PSJU OR PAT AP-2,Action Profile #2 (Unit Dose)
+PSJU OR PAT DS,Discharge Summary (Unit Dose)
+PSJU OR PAT PR,Unit Dose Medications Profile
+PSJU OR PAT VBW,Non-Verified Orders (Unit Dose)
+PSJU OR PR,Patient Profile (Unit Dose)
+PSJU OR VBW,Non-Verified Orders (Unit Dose)
+PSJU PLATCS,Send Pick List to ATC
+VALM DOWN A LINE,Down a Line
+VALM FIRST SCREEN,First Screen
+VALM GOTO PAGE,Go to Page
+VALM HIDDEN ACTIONS,Standard Hidden Actions
+VALM LAST SCREEN,Last Screen
+VALM LEFT,Shift View to Left
+VALM NEXT SCREEN,Next Screen
+VALM PREVIOUS SCREEN,Previous Screen
+VALM PRINT LIST,Print List
+VALM PRINT SCREEN,Print Screen
+VALM QUIT,Quit
+VALM REFRESH,Re-Display Screen
+VALM RIGHT,Shift View to Right
+VALM SEARCH LIST,Search List
+VALM TURN ON/OFF MENUS,Auto-Display (On/Off)
+VALM UP ONE LINE,Up a Line

@@ -1,0 +1,15 @@
+Extract Name,Bytes per Record (Estimated Mean Size)
+ADM - Admission Extract,350
+BCM – BCMA Extract,450
+CLI - Clinic Extract,485
+ECS - Event Capture Local Extract,472
+IVP - IV Detail Extract,552
+LAB - Laboratory Extract,272
+LBB - Blood Bank Extract,222
+MOV - Physical Movement Extract,247
+PRE - Prescription Extract,447
+PRO - Prosthetics Extract,422
+RAD - Radiology Extract,357
+SUR - Surgery Extract,447
+TRT - Treating Specialty Change Extract,297
+UDP - Unit Dose Local Extract,397

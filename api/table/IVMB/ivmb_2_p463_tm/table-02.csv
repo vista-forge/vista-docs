@@ -1,0 +1,11 @@
+Protocol Name,Associated Function,Description
+AYCBEP MENU,Menu,Set to Menu. Contains the following protocols: AYCBEP DATE RANGE AYCBEP SORT AYCBEP RETRANSMIT AYCBEP FIND PATIENT AYCBEP ASSIGN STAFF AYCBEP MAIL AYCBEP UPDATE STATUS AYCBEP VIEW ERROR AYCBEP ENTER/EDIT
+AYCBEP DATE RANGE,Change Date Range,Used to create a new list of errors within a user-supplied date range.
+AYCBEP SORT,Sort List,"Displays the existing list of errors in a different order according to a User selected sort order. The sort options are Assigned To, Date/Time, Patient Name, Error Text, Station Logging Error, and Error Status."
+AYCBEP RETRANSMIT,Retransmit Patient File,Flags the appropriate files which causes the chosen patient's file to be retransmitted to the site(s) that the patient has visited.
+AYCBEP FIND PATIENT,Check Errors,Used to view a new list composed of all of the errors associated with a selected patient.
+AYCBEP ASSIGN STAFF,Assign Staff,Used to assign errors to individual users or a group of users for repair of faulty data.
+AYCBEP MAIL,Mail Message,Invokes the VA MailMan messaging system.
+AYCBEP UPDATE STATUS,Update Error Status,Used to change the status of an error.
+AYCBEP VIEW ERROR,View Error Detail,"Displays a new list composed of the details associated with a single error. It will also have a Menu setting, and contain the following protocols: AYCBEP RETRANSMIT AYCBEP FIND PATIENT AYCBEP ASSIGN STAFF AYCBEP MAIL AYCBEP UPDATE STATUS AYCBEP VIEW ERROR AYCBEP ENTER/EDIT"
+AYCBEP ENTER/EDIT,Enter/Edit VIVA Data,"Entered only through the view error screen. Allows the user to modify VIVA data, then transmit the file to the appropriate site(s)."

@@ -1,0 +1,36 @@
+Protocol Name,Item Text
+PSJ DISPLAY DRUG ALLERGIES,Display Drug Allergies
+PSJ LM 14D MAR,14 Day MAR
+PSJ LM 24H MAR,24 Hour MAR
+PSJ LM 7D MAR,7 Day MAR
+PSJ LM AP1,Action Profile #1
+PSJ LM AP2,Action Profile #2
+PSJ LM BPI HIDDEN ACTIONS,Brief Patient Info Hidden Actions Menu
+PSJ LM BRIEF PATIENT INFO MENU,Brief Allergy Display
+PSJ LM BYPASS,Bypass
+PSJ LM CWAD,CWAD Information
+PSJ LM DC,Discontinue
+PSJ LM DETAILED ALLERGY,Detailed Allergy/ADR List
+PSJ LM DETAILED ALLERGY MENU,ALLERGY/ADR LIST MENU
+PSJ LM DIN,Drug Restriction/Guideline
+PSJ LM DRUG CHECK,Check Interactions
+PSJ LM ECO HIDDEN ACTIONS,Clinic Order Hidden Actions Menu
+PSJ LM ECO IM PR,Inpatient Medications Profile
+PSJ LM ECO MENU,Clinic Order Edit Start Date/Time
+PSJ LM ECO RANGE,Date Range
+PSJ LM ECO SELECT,Edit Start Date
+PSJ LM ECO START,Edit Start Date
+PSJ LM EDIT ALLERGY/ADR DATA,Enter/Edit Allergy/ADR Data
+PSJ LM EDIT NEW,
+PSJ LM EXTP,Patient Profile (Extended)
+PSJ LM FINISH,Finish
+PSJ LM FINISH MENU,
+PSJ LM FLAG,Flag
+PSJ LM HOLD,Hold
+PSJ LM INTERVENTION DELETE,Delete Pharmacy Intervention
+PSJ LM INTERVENTION EDIT,Edit Pharmacy Intervention
+PSJ LM INTERVENTION NEW ENTRY,Enter Pharmacy Intervention
+PSJ LM INTERVENTION PRINTOUT,Print Pharmacy Intervention
+PSJ LM INTERVENTION VIEW,View Pharmacy Intervention
+PSJ LM IV NEW SELECT ORDER,
+PSJ LM IV OE MENU,IV ORDER ENTRY MENU

@@ -1,0 +1,25 @@
+col_1,57-70 71-72,col_3,Glossary Index REDACTED
+02/10,"i-ii, 10- 11, 47-48",PSJ*5*214,Revised description of Patients on Specific Drug(s) option in Sections 3.4.3 and 4.4.5. REDACTED
+05/07,"1, 69-70",PSJ*5*120,Removed revised dates for Inpatient Medications manuals. Modified Glossary to revise definition of Stop Date/Time. REDACTED
+5/06,"25a-25b,",PSJ*5*154,"Added the INPATIENT WARD PARAMETER, PRIORITIES FOR"
+,27-28,,NOTIFICATION to section 3.8.3 description and example.
+,29-30 73-74,,"Added the PHARMACY SYSTEM PARAMETERS, PRIORITIES FOR PENDING NOTIFY, and PRIORITIES FOR ACTIVE"
+,,,NOTIFY to section 3.9.4 description and example.
+,,,REDACTED
+03/05,"iii,",PSJ*5*112,"Updated Table of Contents with new Section 3.2, Clinic Definition;"
+,"1,",,renumbered all following sections in Section 3. (p. iii)
+,"5a-5b,",,"In Section 1, Introduction, updated revision dates. (p. 1)"
+,"6, 8, 10, 12, 13, 15, 17,",,"Added new Section 3.2 for the Clinic Definition [PSJ CD] option; renumbered all following sections numbers in Section 3. (p. 5a-5b, 6, 8, 10, 12, 13, 15, 17, 20, 23, 27, 31-33)"
+,"20, 23,",,Added heading above and <Enter> symbols in Clinic Groups
+,"27, 31-33",,screen shot. (p. 6)
+,"29-30,",,"In Section 3.8, PARameters Edit Menu, changed Clinic Stop Dates"
+,"61-70,",,to Clinic Definition on screen shot. (p. 17)
+,71-74,,"In Section 3.8.4., removed AUTO-DC IMO ORDERS field from bulleted list and Systems Parameters Edit screen shot; added Note"
+,,,about the new location of field. (p.29-30)
+,,,"In Section 5, Glossary, added definition for CLINIC DEFINITION"
+,,,File and reflowed text to next page. (p. 61-70)
+,,,"Updated Index to include CLINIC DEFINITION File and Option,"
+,,,"Auto-Discontinue IMO Orders, and Inpatient Medications for"
+,,,Outpatients; reflowed text to remaining pages. (p. 71-74)
+,,,REDACTED
+01/05,All,PSJ*5*111,Reissued entire document to include updates for Inpatient Medication Orders for Outpatients and Non-Standard Schedules. REDACTED

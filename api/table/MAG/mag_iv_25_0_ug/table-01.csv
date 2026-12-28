@@ -1,0 +1,20 @@
+Button Icon,Button Name and Function,Description
+,"WW/WC (Window Width / Window Center, jointly referred to as Window Level)","Manually click and drag an image to make the Viewer alter the grayscale value of the image. For CT images, a preset dropdown menu displays with the following options: Default (the image as initially loaded and displayed), Abdomen, Bone, Brain, Head/Neck, Lung, and Customize."
+,Zoom,"Click and drag on an image to zoom. Preset dropdown menu options provide resizing the image to: 100%, or Fit to Window, or Fit Width to Window, or Fit Height to Window, or Customize the sizing."
+,Auto Window Level,Click and drag a rectangular area on an image to adjust the viewport to the rectangle's optimal window level. Right-click during the drag cancels the operation.
+,Invert,"Invert an image so that dark is light, and light is dark."
+,Pan,Click and drag an image to move its viewing area.
+,Rotate,Rotate an image 90 degrees clockwise.
+,Flip Horizontal,Flip an image horizontally.
+,Flip Vertical,Flip an image vertically.
+,View Image Info,Display an image's DICOM attributes and metadata according to Section 4.3.3.
+,Overlay,Toggle the annotations Overlay on and off. The Cross Reference Line option toggles the scout lines (if any). Hide Annotation/Measurement toggles the annotations and measurements (if present). The Show Mensurated Scale toggles the scale (if any). The 6000 Overlay option appears when the image contains a 6000 Overlay and toggles its display.
+,Settings,"Set the Electrocardiogram (ECG/EKG), Annotation, Cine, and Layout Preferences. For more information on the settings, see Sections 4.3.2.3 and 4.3.4."
+,Study Level Layout,"Set the layout for displaying the study's viewports to lxl, lx2, lx3, 2xl, 2x2, 2x3, 3xl, 3x2, or 3x3 tiles."
+,Measurements,"Measure the 2D Length, the Angle Tool, 2D Point, 2D Length Calibration, or Delete All according to Section 4.3.4."
+,RGB Tool,Access the Red Green Blue (RGB) Tool as described in Section 4.3.6.
+,Link,Select two image stacks and scroll.
+,Print,Access the Print Tool as described in Section 4.3.7.1.
+,Export,Access the Export Tool as described in Section 4.3.7.2
+,Refresh,Refresh the page to the original settings without reloading the images from the server.
+,Reload Study,"Delete the study from the cache, upload it again to the server, and load it again in the Viewer."

@@ -1,0 +1,14 @@
+Acronym,Description,Action
+AP,Add Policy,Allows the user to add an insurance policy for the selected patient.
+VP,Policy Edit / View (accesses Patient Policy Information screen),Allows the user to view and edit extensive insurance policy data.
+DP,Delete Policy,Allows the user to delete an insurance policy for the selected patient. IB INSURANCE SUPERVISOR security key is required.
+AB,Annual Benefits -(accesses Annual Benefits Editor screen),Used to enter annual benefits data for the selected policy. IB GROUP PLAN EDIT security key is required for editing.
+RX,RX COB Determination,Identifies the pharmacy coordination of benefits for the patient based off the day you enter at date of service prompt.
+EA,Fast Edit All,A quick way to enter portions of the patient insurance information. IB GROUP PLAN EDIT security key is required for editing.
+BU,Benefits Used (accesses the Benefits Used by Date Editor screen),Used to enter policy benefits already used.
+VC,Verify Coverage,"Allows the user to enter the system verification that the insurance coverage exists, and the information is correct."
+RI,Personal Riders,Displays current riders and allows the addition of new riders.
+EI,Request Elec Inquiry,Takes the user to the option Request Electronic Inquiry as if the user already selected the patient.
+CP,Change Patient,Allows the user to change to another patient without returning to the beginning of the option.
+WP,Worksheet Print,"Used to print the standard worksheet showing the data for the benefit year within the past 12 months. If no benefit year is on file, will print the standard form without the data. Must be printed at 132 column margin width."
+PC,Print Insurance Cov.,"Similar to a worksheet. Used when the bulk of the information is already in the computer. Will show the two most recent benefit years. If no benefit years are on file, will offer WP action (see above)."

@@ -1,0 +1,11 @@
+Acronym,Description,Action
+PI,Policy Information,Allows entry / edit of maximum out-of-pocket and ambulance coverage.
+IP,Inpatient,Allows entry / edit of inpatient benefits data.
+OP,Outpatient,Allows entry / edit of outpatient benefits data.
+MH,Mental Health,Allows entry / edit of mental health inpatient and outpatient benefits data.
+HH,Home Health,Allows entry / edit of home health care benefits data.
+HS,Hospice,Allows entry / edit of hospice benefits data.
+RH,Rehab,Allows entry / edit of rehabilitation benefits data.
+IV,IV Mgmt.,Allows entry / edit of intravenous management benefits data.
+EA,Edit All,Lists editable fields line by line for quick data entry.
+CY,Change Year,Allows the user to change to another benefit year.

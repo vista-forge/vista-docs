@@ -1,0 +1,55 @@
+Acronym,Description
+ADM,Admission Extract
+ADPAC,Automated Data Processing Application Coordinator
+ADT,Admission Discharge Transfer
+AITC,Austin Information Technology Center
+API,Application Programmer Interface
+BCM,BCMA Extract
+BCMA,Bar Code Medication Administration
+CBOC,Community Based Outpatient Clinic
+CLI,Clinic Extract
+CPRS,Computerized Patient Record System
+CPT,Current Procedural Terminology
+CRT,Cathode Ray Tube
+DBA,Database Administrator
+DBIA,Database Integration Agreement
+DD,Data Dictionary
+DSS,Decision Support System
+ECS,Event Capture Local Extract
+ECX,DSS Extracts Namespace
+HL7,Health Level 7
+ICD,International Classification of Diseases
+ICR,Integration Control Registration
+IEN,Internal Entry Number
+ISO,Information Security Officer
+IV,Intravenous
+IVP,IV Detail Extract
+LAB,Laboratory Extract
+LAYGO,Learn-As-You-Go
+LBB,Blood Bank Extract
+LOINC,"Logical Observation Identifiers, Names, and Codes"
+MCAO,Managerial Cost Accounting Office
+MOV,Physical Movement Extract
+N/A,Not Applicable
+NDC,National Drug Code
+NDF,National Drug File
+OE/RR,Order Entry/Results Reporting
+OIT,Office of Information and Technology
+PCE,Patient Care Encounter
+PDM,Pharmacy Data Management
+PRE,Prescription Extract
+PRO,Prosthetics Extract
+RAD,Radiology Extract
+RD,Read Access
+RISO,Regional Information Security Officer
+SAS,Statistical Analysis System
+SSH,Secure Shell
+SUR,Surgery Extract
+TRT,Treating Specialty Change Extract
+UCI,User Class Identifier
+UDP,Unit Dose Local Extract
+VA,Department of Veterans Affairs
+VBECS,VistA Blood Establishment Computer Software
+VDL,VA Software Document Library
+VHA,Veterans Health Administration
+VistA,Veterans Health Information Systems and Technology Architecture
