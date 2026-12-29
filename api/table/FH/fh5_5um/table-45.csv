@@ -1,0 +1,10 @@
+Prompt/User Entry,Discussion
+Select SERVICE POINT (OR ALL): ALL <RET>,
+,"If only one Service Point exists, this prompt will not appear."
+Tabulate By Menu Specific? N// <RET>,
+,"If Yes, to tabulate by recipes. If No, to tabulate by Food Preferences."
+"Select MEAL (B,N,E or ALL): N <RET>",
+,Select one meal at a time or ALL.
+Break Down By Production Diets? N// Y <RET> Select LIST Printer: HOME// <RET> PC ETHER NET RIGHT MARGIN: 80// <RET>,
+,Enter the proper printer designation OR <RET> as shown for report to show on screen.
+,

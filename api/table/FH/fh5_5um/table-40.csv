@@ -1,0 +1,18 @@
+Prompt/User Entry,Discussion,col_3
+Title of Analysis: MEAT,,
+,Enter free text of 3-60 characters.,
+Do you wish to use common units instead of grams? YES// <RET>,,
+,Y (yes) means all food quantities will be entered in the displayed common units. N (no) means all quantities will be entered in grams and cannot switch between the two types of units.,
+Select RDA Category: CHILDREN 7-10 YR.,,
+,Enter RDA code. Enter ?? <RET> to view RDA Categories. can bypass by pressing <RET>.,
+We will now build the food list; you can obtain an analysis of a single food item by merely selecting that one item.,,
+Select Food Item: ?? <RET>,,
+,Proceed as for option Input Menu Data (MD).,
+"1 MEAT 2 MEAT EXTENDER 3 MEATBALLS, DIET 4 MEATLOAF (STOUFFER) 5 MEATLOAF NO.1 (VACO) 6 MEATLOAF, TV DINNER, FRZ, UNHEAT, W/TOM SC, MASH POT, PEAS Select Food Item #, 'RETURN' to Quit => 6 <RET> MEATLOAF, TV DINNER, FRZ, UNHEAT, W/TOM SC, MASH POT, PEAS Amount (oz. at 28.3 gms) => 5 <RET> ... 141.5 grams Select Food Item: <RET> Here is your final food list: 1 MEATLOAF, TV DINNER, FRZ, UNHEAT, W/TOM SC, MASH POT, PEAS 5 oz. Do you wish to edit this list? NO// <RET> DEVICE: HOME// <RET> HYPER SPACE RIGHT MARGIN: 80// <RET>",,
+,Enter a printer device OR return for report to show on screen. The output is only obtainable once. The data will have to be re-entered to see the results a second time.,
+MEAT,,
+,,% RDA
+Calories (1) Protein (1) Carbohydrate (1) Fat (1) Sodium (1) Potassium (1) Calcium (1) Phosphorus (1) Iron (1) Zinc (0) Magnesium (0) Manganese (0) Copper (0) Selenium (0) Water (1),185 K 11.3 Gms 13.9 Gms 9.5 Gms 556.1 Mg 162.7 Mg 26.9 Mg 165.6 Mg 104.3 Ml,40 139 10 3 21 18 0 0 0 0 0
+,,
+Press RETURN to Continue Ash (1) 2.5 Gms Alcohol (0) Caffeine (0) Total Diet Fiber (0) Total Tocopherol (0) Capric Acid (0) Lauric Acid (0) Myristic Acid (0) Palmitic Acid (0) Palmitoleic Acid (0) Stearic Acid (0) Oleic Acid (1) 4.25 Gms Arachidonic Acid (0),Tryptophan (0) Threonine (0) Isoleucine (0) Leucine (0) Lysine (0) Methionine (0) Cystine (0) Phenylalanine (0) Tyrosine (0) Valine (0) Arginine (0) Histidine (0) Alanine (0) Aspartic Acid (0) Glutamic Acid (0) Glycine (0) Proline (0) Serine (0),
+Press RETURN to Continue Do you wish to analyze another menu? NO// ^,,

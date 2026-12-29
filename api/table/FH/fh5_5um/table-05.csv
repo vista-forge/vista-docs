@@ -1,0 +1,85 @@
+Prompt/User Entry:,Discussion:,col_3
+Select W=Worksheet or R=Report: W <RET>,,
+,Enter W or R for listing desired.,
+Enter Mth/Yr: 4/05// <RET>,,
+,Enter month and year for Worksheet or press <RET> key at the // prompt for default.,
+Select by F=FOOD GROUPS or S=STORAGE: F// <RET>,,
+,"Enter F to list data by food group, or S to list by storage area.",
+Select Food Group (or ALL): ALL <RET>,,
+,Enter the Food Group number (1 through 6) or All. Each group will print on a separate sheet.,
+DEVICE: HOME// <RET> PC ETHER NET RIGHT MARGIN: 80// <RET>,,
+OR,,
+Select Storage Location (or ALL): ?? <RET> CHOOSE FROM: BASEMENT FREEZER KITCHEN SHELF,,
+,Enter the Storage Location name or All. Each location will print on a separate sheet.,
+Select Storage Location (or ALL): SHELF <RET> DEVICE: HOME// <RET> PC ETHER NET RIGHT MARGIN: 80// <RET>,,
+,Enter printer name.,
+Select Administrative Menu Option: QW <RET> Display Ingredient Inventory List Select W=Worksheet or R=Report: R <RET>,,
+,If you select R at the first prompt:,
+Enter Mth/Yr: 4/05// <RET>,,
+,Enter month and year for Report or press <RET> key for default.,
+Select Food Group (or ALL): ?? <RET> Answer with a number 1 to 6 or ALL for all.,,
+,Enter Food Group number or ALL. Total cost will only appear if ALL is entered.,
+Select Food Group (or ALL): 3 <RET> DEVICE: HOME// <RET> PC ETHER NET RIGHT MARGIN: 80// <RET> Enter printer name. QW Display Ingredient Inventory List Select W=Worksheet or R=Report: W <RET> Enter Mth/Yr: 3/05// <RET> Select by F=FOOD GROUPS or S=STORAGE: F// <RET> Select Food Group (or ALL): ? <RET> Answer with a number 1 to 6 or ALL for all. Select Food Group (or ALL): 2 <RET> DEVICE: HOME// <RET> PC ETHER NET RIGHT MARGIN: 80// <RET> Enter printer name.,,
+8-Mar-05 11:26am,Page 1,
+I N V E N T O R Y W O R K S H E E T March 05 FOOD GROUP: MILK PRODUCTS,,
+ITEM# CURRENT,s,U/P
+3269,"CHEESE AND CRACKERS, IND",CS
+2693,"CHEESE, AMER/SWISS",LB
+1651,"CHEESE, AMERICAN",LB
+7294,"CHEESE, CHEDDAR AGED, HARD, BRICK",LB
+1810,"CHEESE, COTTAGE",CO
+1305,"CHEESE, PARMESAN, GRATED, BULK",CO
+1390,"CHEESE, PARMESAN, GRTED, IND",CS
+8271,"CHEESE, CHEDDAR, MODIFIED FAT & NA",LB
+3252,CHEESECAKE,CS
+1806,"CREAM, HALF & HALF, QUART",QT
+3621,"DESSERT CUP, BOSTOM CREAM",CS
+1815,"ICE CREAM, CHOCOLATE, IND",DZ
+1815,"ICE CREAM, STRAWBERRY, IND",DZ
+1818,"ICE CREAM, SUNDAE, CHOCOLATE, IND",DZ
+1818,"ICE CREAM, SUNDAE, STRAWBERRY, IND",DZ
+1814,"ICE CREAM, VANILLA, IND",DZ
+1802,"MILK, 2%, LOWFAT, BULK",CT
+1801,"MILK, 2% LOWFAT, IND",CT
+Select Ingredient Management Option: QW Display Ingredient Inventory List Select W=Worksheet or R=Report: R <RET> Enter Mth/Yr: 3/05// <RET> Select Food Group (or ALL): 2 <RET> DEVICE: HOME// HOME <RET> RIGHT MARGIN: 80// <RET>,,
+8-Mar-05 11:27am,Page 1,
+I N V E N T O R Y R E P O R T March 05 FOOD GROUP: MILK PRODUCTS,,
+ITEM#,NAME,U/P
+3269,"CHEESE AND CRACKERS, IND",CS
+2693,"CHEESE, AMER/SWISS",LB
+1651,"CHEESE, AMERICAN",LB
+7294,"CHEESE, CHEDDAR AGED, HARD, BRICK",LB
+1810,"CHEESE, COTTAGE",CO
+1305,"CHEESE, PARMESAN, GRATED, BULK",CS
+1390,"CHEESE, PARMESAN, GRATED, IND",CS
+8271,"CHEESE, CHEDDAR, MODIFIED FAT & NA",LB
+3252,CHEESECAKE,CS
+1806,"CREAM, HALF & HALF, QUART",QT
+3621,"DESSERT CUP, BOSTON CREAM",CS
+1815,"ICE CREAM, CHOCOLATE, IND",DZ
+1815,"ICE CREAM, STRAWBERRY, IND",DZ
+1818,"ICE CREAM, SUNDAE, CHOCOLATE, IND",DZ
+1818,"ICE CREAM, SUNDAE, STRAWBERRY, IND",DZ
+1814,"ICE CREAM, VANILLA, IND",DZ
+8-Mar-05 11:27am,Page 2,
+I N V E N T O R Y R E P O R T March 05 FOOD GROUP: MILK PRODUCTS,,
+ITEM#,NAME,U/P
+1802,"MILK, 2%, LOWFAT, BULK",CT
+1801,"MILK, 2%, LOWFAT, IND",CT
+1807,"MILK, BUTTERMILK, IND",CT
+1805,"MILK, CHOCOLATE, IND",CT
+1058,"MILK, DRY, NONFAT, 50LB",SA
+3130,"MILK, EVAPORATED, UNSW",CS
+1803,"MILK, SKIM, IND",CT
+1800,"MILK, WHOLE, IND",CT
+,"PUDDING, IND. 4 0Z, CHOCOLATE",CS
+,"PUDDING, IND. 4 OZ, VANILLA",CS
+1816,"SHERBERT, LEMON",DZ
+1816,"SHERBERT, LIME",DZ
+1816,"SHERBERT, ORANGE, IND",DZ
+1816,"SHERBERT, RASPBERRY, IND",DZ
+1809,"SOUR CREAM, FRESH, BULK",PT
+5778,STRAWBERRY CRÈME CUP,CS
+1811,"YOGURT, FRUIT, IND",CT
+1811,"YOGURT, PLAIN, NID",CT
+,,

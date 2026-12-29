@@ -1,0 +1,16 @@
+Prompt/User Entry,Discussion
+"Starting Date: 1/1/05 <RET> (JAN 01, 1905)",
+,Enter starting date of the reporting period.
+"Ending Date: 5/03/05 <RET> (FEB 03, 1905)",
+,Enter last date of reporting period.
+List Individual Patient Encounters? N// YES <RET>,
+,"No is the default for this prompt. If YES is entered, the encounters list will include the individual patient's identification and encounter type under each clinician's name."
+The report requires a 132-column printer.,
+,Enter printer instructions OR press return as shown to show report on screen.
+Print on Device: HOME// <RET> RIGHT MARGIN: 80// <RET>,
+N U T R I T I O N E N C O U N T E R S T A T I S T I C S Page 1 1-Jan-05 to 3-Feb-05 Number Inpatients Outpatients Others Total Pat Col Units Pat Col Units Persn Units Persn Units Screening STATUS/SCREENING 13 10 265.4 3 79.6 Subtotal 13 10 264.4 3 79.6 0 0.0 13 345.5 Assessment,
+NUTRITIONAL ASSESSMENT 59 2340.0 Subtotal 59 2340.0 Pat. Education INSTRUCTION – DIABETIC 4 125.5 INSTRUCTION – DIABETIC (F) 3 150.0 INSTRUCTION – NORMAL NUTR 1 35.5 INSERVICE INSTRUCTION 408 2450.0 CONTINUING EDUC PRGO ATTENDED 8 60.0 Subtotal 421 2670.0 T O T A L 405 3205.5,51 51 4 1 1 3 1 9 74
+"N U T R I T I O N E N C O U N T E R S T A T I S T I C S Page 2 1-Jan-05 to 31-Jan-05 Number Inpatients Outpatients Others Total Pat Col Units Pat Col Units Persn Units Persn Units CLINICIAN,NUTRITION Assessment",
+NUTRITIONAL ASSESSMENT 5 180.0,5
+"18- Jan-05 0000 PATIENT, NUTRITION. 19- Jan-05 0001 CASE, CLINICAL 24- Jan-05 0002 CONSULT, NEW 25- Jan-05 0003 TEST, PAT 25-Jan-05 0004 ADMIT, ONE",
+Subtotal 5 180.0,5

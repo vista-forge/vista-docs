@@ -1,0 +1,10 @@
+Prompt/User Entry,Discussion
+Select SERVICE POINT (or ALL): ALL <RET>,
+,"Enter ?? <RET> to get listing of Service Points, then select Service Point or ALL as shown."
+"Select Meal (B,N,E, or ALL): ALL <RET>",
+,"Enter B, N, E, or ALL."
+Consolidated List Only? Y// NO <RET> Answer YES or NO,
+,Only press <RET> if answer (default) is yes.
+"If using laser label sheets, what row do you want to begin printing at? 1// <RET> Select LIST Printer: HOME// <RET> PC ETHER NET RIGHT MARGIN: 80// <RET>",
+,Enter printer instructions OR press <RET> to see report on screen.
+1-May-07 1:03pm Page 1 S T A N D I N G O R D E R S L I S T CAFE 1-May-07 Break 5 APPLESAUCE 6 TEA **** PATIENTS = 2 **** 1-May-07 1:03pm Page 2 S T A N D I N G O R D E R S L I S T DR 1-May-07 Break **** PATIENTS = 0 **** 1-May-07 1:03pm Page 3 S T A N D I N G O R D E R S L I S T DRIVE 1-May-07 Break 8 TEA **** PATIENTS = 4 **** 1-May-07 1:03pm Page 4 S T A N D I N G O R D E R S L I S T RECAFE 1-May-07 Break 3 ICE CREAM 6 JELLO 8 JUICE 5 MIXED VEGETABLES 5 PARSLEY 46 TEA 2 TEST FOR SO **** PATIENTS = 23 **** 1-May-07 1:03pm Page 5,

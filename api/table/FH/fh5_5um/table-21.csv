@@ -1,0 +1,13 @@
+Prompt/User Entry:,Discussion:
+Select PRODUCTION FACILITY: MAIN KITCHEN <RET>,
+,Enter ?? <RET> to get listing of Production Facilities.
+"Starting Date: 1/1 <RET> (JAN 01, 2005) Ending Date: 1/31/05 <RET> (JAN 31, 2005)",
+,Enter beginning and ending dates of a menu cycle or weekly menu.
+Service Point: HOSPITAL TL Average Census: 220 <RET>,
+,"Enter an estimated census number that would ensure sufficient ordering projections, e.g., 220."
+Service Point: HOSPITAL CL Average Census: 320 <RET>,
+,"Enter an estimated census number that would ensure sufficient ordering projections, e.g., 320. Continue entering census numbers until you reach Sort by Vendor prompt."
+Sort by Vendor: Y// Y <RET>,
+,"Answer YES if vendors have been specified in Enter/Edit Ingredients (IE). If a vendor has not been specified, the items will be listed at the top in alphabetical order."
+Select LIST Printer: HOME// <RET> PC ETHER NET RIGHT MARGIN: 132// <RET>,
+,Enter printer device OR press <RET> as shown and enter 132 so that report will show on screen -- aligned.

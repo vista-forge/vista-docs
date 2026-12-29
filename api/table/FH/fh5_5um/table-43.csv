@@ -1,0 +1,12 @@
+Prompt/User Entry,Discussion
+"Select USER MENU NAME: NUTRITION,P <RET>",
+,Enter menu name.
+R -1800KCAL DIABETIC 05-05-05 Select DAY #: 1 <RET>,
+,"Enter a number, 1-7."
+Select MEAL #: 2 <RET>,
+,"Enter a number, 1-6."
+DEVICE: HOME// <RET> HYPER SPACE RIGHT MARGIN: 80// <RET>,
+,Enter printer instructions OR press <RET> to view menu on screen.
+"Menu: SMITH, R -1800KCAL DIABETIC Day: 1 Meal: 2 MILK, SKIM, PAST & RAW, FLUID PROTEIN FORTIFIED - 244 gms",
+VM View Meal,
+Select USER MENU NAME: ZZZ <RET> 09-24-93 Select DAY #: 1 <RET> Select MEAL #: 2 <RET> DEVICE: HOME// <RET> HYPER SPACE RIGHT MARGIN: 80// <RET> Menu: ZZZ Day: 1 Meal: 2 PUREED APRICOTS - 1 svg. BLAND CREAM OF PEA SOUP - 1 svg. SMOTHERED STEAK - 1 svg. WAISTLINE BARBECUED CHICKEN - 1 svg. LO SOD/LO PRO PORK CHOPS/SYRU - 1 svg. CHEESE DREAMS - 1 svg. CHICKEN ALA MARYLAND - 1 svg. BAKED WINTER SQUASH - 1 svg.,

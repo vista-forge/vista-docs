@@ -1,0 +1,50 @@
+Prompt/User Entry:,Discussion:
+"SERVED MEALS Date: 1/1 <RET> (JAN 01, 2005)",
+,Enter date. Date must be at least one day in the past. Recommend a delay of four to five days occurs to allow for corrections and adjustments of MAS files. Program calculates every time a date is entered.
+Calculating Census Values .... DOM PATIENTS: 150// 140 <RET>,
+,"Census number appears from MASADT files. It can be changed by entering a new number, as shown here. Domiciliary and NHCU prompts appear only if the facility has these units."
+DOM ABSENCES: 0// <RET>,
+,Calculated number of passes from the DOM appears. You can edit or press <RET> key at the // prompt for the default figure.
+NHCU PATIENTS: 225// 220 <RET> NHCU ABSENCES: 0// <RET> HOSP INPATIENTS: 804// <RET> HOSPITAL ABSENCES: 0// 100 <RET> OUTPATIENT BREAKFAST: 30 <RET>,
+,Enter or edit the number of meals for all of the following fields (see Column K from 10-2059-4).
+OUTPATIENT NOON: 215 <RET>,
+,"See column J, Code 301."
+OUTPATIENT EVENING: 20 <RET>,
+,See Column K.
+CONTRACT BREAK: 13 <RET>,
+,See Column K.
+CONTRACT NOON: 13 <RET>,
+,See Column L.
+CONTRACT EVENING: 3 <RET>,
+,See Column L.
+OTHER PAID BREAK: 10 <RET>,
+,See Column M.
+OTHER PAID NOON: 15 <RET>,
+,See Column M.
+OTHER PAID EVENING: 5 <RET>,
+,See Column M.
+OOD BREAK: 2 <RET>,
+,See Column N.
+OOD NOON: 5 <RET>,
+,See Column N.
+OOD EVENING: 2 <RET>,
+,See Column N.
+VOLUNTEER BREAK: 40 <RET>,
+,See Column O.
+VOLUNTEER NOON: 170 <RET>,
+,See Column O.
+VOLUNTEER EVENING: 45 <RET>,
+,See Column O.
+GRAT OTHER BREAK: 12 <RET>,
+,See Column P.
+GRAT OTHER NOON: 15 <RET>,
+,See Column P.
+GRAT OTHER EVENING: 6 <RET>,
+,See Column P.
+CAFETERIA MEALS: 309// <RET>,
+,Number of total Cafeteria meals for the day appears. It is calculated from an automatic 5:55 p.m. census multiplied by 3. Diet orders assigned as DR-C Cafeteria or (Dining Room- Cafeteria) will be counted. Edit if actual meal count is tallied or <RET>.
+NPO MEALS: 110// 60 <RET>,
+,Total NPO meals for this date appears. It is from the 5:55 p.m. automatic diet census and is multiplied by 3 to equal meals per day. It is a sum of NPO+ Tube Feedings w/o Diet Orders + No Orders.
+SERVED MEALS Date: <RET>,
+,This allows entry for another date.
+"Repeat above steps. Screen Demo: RE Enter/Edit Served Meals SERVED MEALS Date: T-80 (JAN 01, 2005) Calculating Census Values ... NHCU PATIENTS: 227// NHCU ABSENCES: 0// HOSP INPATIENTS: 472// HOSP ABSENCES: 27// OUTPATIENT BREAKFAST: 1// OUTPATIENT NOON: OUTPATIENT EVENING: CONTRACT BREAK: 1// CONTRACT NOON: CONTRACT EVENING: OTHER PAID BREAK: OTHER PAID NOON: OTHER PAID EVENING: OOD BREAK: 10// OOD NOON: OOD EVENING: VOLUNTEER BREAK: VOLUNTEER NOON: VOLUNTEER EVENING: GRAT OTHER BREAK: 39// GRAT OTHER NOON: GRAT OTHER EVENING: CAFETERIA MEALS: 39// NPO MEALS: 309// SERVED MEALS Date:",

@@ -1,0 +1,20 @@
+Prompt/User Entry,Discussion
+Select COMMUNICATION OFFICE (or ALL): ALL// <RET>,
+,Enter Communication Office.
+Do you want labels? N// <RET>,
+,N (no) will print the list format. Y (yes) will print labels.
+"Changes since Date/Time: 26-Jun-07 // T-40 (MAY 17, 2007)",
+,A <RET> will cause the printing of all changes occurring since the last run. Another Date/Time will be entered. Standard VistA Date/Time notation applies.
+Select LIST Printer: HOME// <RET> PC ETHER NET RIGHT MARGIN: 80// <RET>,
+,Enter printer device OR <RET> as shown and report will show on screen.
+D I E T A C T I V I T Y R E P O R T Page 1 17-May-07 - 26-Jun-07 9:04am ** INPATIENT **,
+Location SICU 2-A,"Patient NFSpatient, Eleven"
+"Allergies: PEANUTS, OKRA Diet: FAT TEST Old: REGULAR Msg: Allergy - TOMATOES Cancelled TF: 10 CANS OSMOLITE FP: Add 1 GRAPE JUICE (BNE) By: NFSclinician,Two FP: Del ALLERGY - TOMATO (BNE) (D) By: NFSclinician,Two FP: Add 1 ALLERGY - MILK (BNE) By: NFSclinician,Two D I E T A C T I V I T Y R E P O R T Page 2 17-May-07 - 26-Jun-07 9:04am ** INPATIENT **",
+Location,Patient
+,
+"FP: Add 1 NO BEEF (BNE) By: NFSclinician,Two SO: 1 C MILK WHOLE (B) SO: 1 T ICE CREAM (N) SO: 1 C MILK WHOLE (N) SO: 1 C MILK WHOLE (E) SO: 1 T ICE CREAM (E) SF: INDIVIDUALIZED",
+,
+"3 WEST 3A05-A NFSpatient,Twelve 4214 T Allergies: OATS, PEANUTS, CORN Diet: REGULAR",
+D I E T A C T I V I T Y R E P O R T Page 3 17-May-07 - 26-Jun-07 9:04am ** INPATIENT **,
+Location,Patient
+"Old: REGULAR FP: Add 1 NO STRAWBERRIES (BNE) Add 1 NO COCONUT (BNE) By: NFSclinician,Three FP: Add 1 DYSPHAGIA () (D) By: NFSclinician,Three FP: Del 1 DYSPHAGIA (BNE) (D) By: NFSclinician,Three TELEMETRY 2D23-A NFSpatient,Thirteen 3581 SO T Allergies: PEANUTS, STRAWBERRIES Diet: REGULAR Old: LOCHOL-LOFAT TF: 10 CANS JEVITY, Monitor tolerance..DC diet",

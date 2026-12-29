@@ -1,0 +1,22 @@
+Select OPTION NAME: DM Patient Data Log
+"Select Patient (Name or SSN): NFSpatient,Twelve"
+Correct? Y// <RET> ES
+NO ADMISSIONS ON FILE!
+This report will also display any existing outpatient meals data.
+Enter the Start Date and End Date for outpatient data.
+"Select Start Date: NOV 21, 2006// <RET> NOV 21, 2006"
+"Select End Date: DEC 21, 2006// <RET> DEC 21, 2006"
+DEVICE: HOME// <RET> TELNET Right Margin: 80// <RET>
+P A T I E N T D A T A L O G
+Date Range: 21-Nov-06 TO 21-Dec-06 21-Nov-06 1:46pm
+"666-33-8899 NFSpatient,Twelve Male Age 47 Page 1"
+Allergies: None on file
+Food Preferences Currently on file:
+Likes Dislikes
+All Meals NO CHEESE (D)
+NO SPINACH (D)
+*** O U T P A T I E N T M E A L
+R E C U R R I N G M E A L S
+"NAME: NFSpatient,Twelve 666-00-0000"
+Ordering Service
+"# Date/Time Location Point Meal Bag Diet Ordered Status =============== ========== ========== ==== === ============ ====== 1 Wed - Nov 22, 2006 RADIOLOGY REMOTE CA B OUTPATIENT R Standing Orders: TEA = 2, CHIPS = 5, MIXED VEGETABLES = 2 PARSLEY = 1, PARSLEY = 5, MIXED VEGETABLES = 5 TEA = 3, TEST FOR SO = 1, JUICE = 1 Supplemental Feeding: HUNGRY THING 10AM: PIE = 1 2PM: PIE = 2 COOKIES = 1 COFFEE = 1 8PM: FRUIT SALAD = 1 COFFEE = 1 PIE = 1 2 Fri - Nov 24, 2006 RADIOLOGY REMOTE CA B OUTPATIENT R Standing Orders: TEA = 2, CHIPS = 5, MIXED VEGETABLES = 2 PARSLEY = 1, PARSLEY = 5, MIXED VEGETABLES = 5 TEA = 3, TEST FOR SO = 1, JUICE = 1 Supplemental Feeding: HUNGRY THING 10AM: PIE = 1 2PM: PIE = 2 COOKIES = 1 COFFEE = 1 8PM: FRUIT SALAD = 1 COFFEE = 1 PIE = 1 S P E C I A L M E A L S # Date/Time Location Point Meal Bag Diet Ordered Status ==== =========== ========== ========== ==== === ============ ====== NO SPECIAL MEALS FOR THIS DATE RANGE G U E S T M E A L S # Date/Time Location Point Meal Bag Diet Ordered Status ==== =========== ========== ========== ==== === ============ ====== NO SPECIAL MEALS FOR THIS DATE RANGE"

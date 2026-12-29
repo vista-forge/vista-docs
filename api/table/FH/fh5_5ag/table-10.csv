@@ -1,0 +1,12 @@
+CR,Clinical Management Report… \[FHASNRR\]
+EC,Enter/Edit Nutrition Classifications \[FHASC1\]
+EP,Enter/Edit Nutrition Plans \[FHASC9\]
+ET,Enter/Edit Encounter Types \[FHASE1\]
+LC,List Nutrition Classifications \[FHASC2\]
+LP,List Nutrition Plans \[FHASC10\]
+LS,List Nutrition Statuses \[FHASC4\]
+LT,List Encounter Types \[FHASE2\]
+NM,Nutrition Patient Management… (See User Manual)
+XD,Display Selected Drug Classifications \[FHSYP2\]
+XL,Display Selected Lab Tests \[FHSYP1\]
+XP,Enter/Edit Clinical Site Parameters \[FHASC8\]

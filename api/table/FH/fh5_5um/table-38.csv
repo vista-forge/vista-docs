@@ -1,0 +1,10 @@
+Prompt/User Entry,Discussion
+Select by S=SUPPLEMENTAL FEEDING SITE or W=NUTRITION LOCATION: S <RET>,
+,Enter S or W as shown.
+Select SUPPLEMENTAL FEEDING SITE (or ALL): N200 <RET>,
+,Select one Supplemental Feeding Site or ALL. Enter ?? <RET> to get listing of Feeding Sites.
+Print Patients: (A=Alphabetically R=Room-Bed) R// <RET>,
+,Take default by pressing <RET> to print report by Room-Bed or A for alphabetical order of patients' names.
+Select LIST Printer: HOME// <RET> HYPER SPACE RIGHT MARGIN: 80// <RET>,
+,"Enter the proper printer designation. (If only <RET> is pressed as shown, the information will show only on the screen. A delay of 10-25 seconds is normal.)"
+"The total quantities of supplemental feedings can be printed for each Nutrition Location, including time, if the Site Parameter is set for printing ingredients on Nutrition Location lists. Any Supplemental Feeding (SF) menu that has been individualized by a clinician will have (I) following it to notify a user that this individualized SF menu cannot have changed when a diet order changed.",

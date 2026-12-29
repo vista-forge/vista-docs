@@ -1,0 +1,11 @@
+Prompt/User Entry:,Discussion:
+Select C=COMMUNICATION OFFICE or W=NUTRITION LOCATION: C <RET> Enter C or W for report area. Select COMMUNICATION OFFICE or ALL:ALL// ?? <RET>,
+,"Enter ?? to get names of Communication Offices, then select name or ALL."
+CHOOSE FROM: ALLENDALE COMMUNICATION OFFICE NORTH POLE SCOTTVILLE Select COMMUNICATION OFFICE or ALL:ALL// <RET> Consolidated Report Only? Y// <RET>,
+,"Press <RET> for YES, to get consolidated report of all Communication Offices, or enter No for separate lists for each."
+Select LIST Printer: HOME// <RET> PC ETHER NET RIGHT MARGIN: 80// <RET>,
+,Enter printer instructions. OR
+Select C=COMMUNICATION OFFICE or W=NUTRITION LOCATION: W <RET>,
+,Enter name of Nutrition Location (enter ?? to see list of Nutrition Locations) or ALL.
+Select NUTRITION LOCATION (or ALL): ALL <RET> Consolidated Report Only? Y// N <RET> Select LIST Printer: HOME// <RET> PC ETHER NET RIGHT MARGIN: 80// <RET>,
+,Enter printer instructions OR press <RET> for report to show on screen.

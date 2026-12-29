@@ -1,0 +1,20 @@
+Prompt/User Entry,Discussion:
+Select SERVICE POINT (OR ALL): ALL <RET>,
+,"If only one Service Point exists, this prompt will not appear."
+TTabulate By Menu Specific? N// <RET>,
+,"If Yes, to tabulate by recipes. If No, to tabulate by Food Preferences."
+"Select MEAL (B,N,E or ALL): N <RET>",
+,Select one meal at a time or ALL.
+Break Down By Production Diets? N// Y <RET> Select LIST Printer: HOME// <RET> PC ETHER NET RIGHT MARGIN: 80// <RET>,
+,Enter the proper printer designation OR <RET> as shown for report to show on screen.
+15-Mar-05 8:40am M E A L P R E F E R E N C E S Page 1 WEDNESDAY 15-Mar-05 Noon,
+Preference,HOSP T
+----------------------------------------------------------------------------,
+LIKES,
+Prod. Diet: CHOLESTEROL RESTRI WHOLE-WHEAT BREAD Prod. Diet: CLEAR LIQUID BEEF BURGER GELATIN SPAGHETTI TEA WHOLE-WHEAT BREAD Prod. Diet: LOW CHOLESTEROL BROCCOLI CHILI MAC ICE CREAM MILK POTATO CHIPS SKIM MILK Prod. Diet: MODERATE SODIUM (8 BEEF BURGER CHILI MAC ICE CREAM WHOLE-WHEAT BREAD Prod. Diet: REGULAR BEEF BURGER BROCCOLI CHILI MAC,1 1 3 1 1 1 1 1 2 2 1
+15-Mar-05 8:40am M E A L P R E F E R E N C E S Page 2 WEDNESDAY 15-Mar-05 Noon,
+Preference,HOSP T
+----------------------------------------------------------------------------,
+CHOC MILK GELATIN PANCAKE PIZZA PUFFS POTATO CHIPS RYE BREAD SKIM MILK SPAGHETTI TACO TANGERINE TEA WHITE BREAD WHOLE-WHEAT BREAD,2 1 1 1 2 1 1
+DISLIKES,
+Prod. Diet: CHOLESTEROL RESTRI NO CHICKEN WATER Prod. Diet: CLEAR LIQUID NO GREEN FOODS Prod. Diet: HIGH FIBER NO FISH Prod. Diet: LOW CHOLESTEROL NO BEEF NO CHICKEN NO CONDIMENT NO FISH NO HAM NO Jell-O NO PORK NO TACO NO TURKEY NO WHOLE WHEAT BREAD Prod. Diet: MODERATE SODIUM (8 NO BEEF NO SHRIMPS,1 1 1 1 1 1 1 1 1 1 1 1 1

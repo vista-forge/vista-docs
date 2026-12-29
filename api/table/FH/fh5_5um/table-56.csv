@@ -1,0 +1,17 @@
+Prompt/User Entry,Discussion
+Select by S=SUPPLEMENTAL FEEDING SITE or W=WARD: S <RET>,
+,Enter S or W as shown.
+Select SUPPLEMENTAL FEEDING SITE or W=WARD: S <RET>,
+,Select a Supplemental Feeding Site. Enter ?? <RET> to get a listing of feeding sites or to get help at any of the prompts.
+"Select Supplemental Feeding Time (10,2,8, ALL): ALL <RET> If using label sheets, what row Do you want Ingredient list only? N// <RET> If using laser label sheets, what row Do you want to begin printing? 1// <RET> *ALG appears on labels to indicate patient has a food allergy.",
+,"""No"" will print labels with ingredient list at the end. Labels can be printed on paper, instead of labels."
+Do you want Ingredient list only? N// <RET> Place Labels in Printer,
+,"Labels can be printed on paper, instead of labels."
+Select LIST Printer: HOME// <RET> HYPER SPACE RIGHT MARGIN: 80// <RET>,
+,Enter printer device OR press <RET> for labels to show on screen.
+Select by S=SUPPLEMENTAL FEEDING SITE or W=NUTRITION LOCATION: W <RET>,
+,OR if W is entered in the first prompt.
+"Select NUTRITION LOCATION: 2AS <RET> Select Supplemental Feeding Time (10,2,8,ALL): ALL <RET> If using laser label sheets, what row Do you want to begin printing? 1// <RET> Do you want Ingredient list only? N// Y <RET> Consolidated List only? Y// <RET>",
+,"""Y"" will print a consolidated list of ingredients, summed for the Nutrition Location. ""N"" will print a list for the selected time or three lists for all the times."
+Select LIST Printer: HOME// <RET> PC ETHER NET RIGHT MARGIN: 80// <RET>,
+,Enter the proper printer designation OR press <RET> and the labels will show only on the screen. A delay of 10-25 seconds is normal.

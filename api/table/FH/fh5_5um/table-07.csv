@@ -1,0 +1,17 @@
+Prompt/User Entry:,Discussion:
+Enter Month/Year of Cost of Meals Served: 1/05 <RET> (JAN 2005),
+,Enter month/year for data.
+Note: Displays same beginning inventory for each month of quarter.,
+BEG INV GRP 1: 2000// 1000 <RET>,
+,"Edit, as shown here, or <RET> for default total cost for Food Groups 1 through 6 in each of these fields."
+BEG INV GRP 2: 5000// <RET> BEG INV GRP 3: 4000// <RET> BEG INV GRP 4: 4500// <RET> BEG INV GRP 5: 7500// <RET> BEG INV GRP 6: 5500// <RET> ISSUE COST GRP 1: 800// <RET>,
+,Enter 0 to 9999999 or <RET> for the default value of Issue Cost of Food Groups 1 thru 6.
+ISSUE COST GRP 2: 700// <RET> ISSUE COST GRP 3: 900// <RET> ISSUE COST GRP 4: 1230// <RET> ISSUE COST GRP 5: 1140// <RET> ISSUE COST GRP 6: 1320// <RET>,
+Note: Closing inventory for the third month of the quarter will become beginning inventory for next quarter.,
+CLOS INV GRP 1: 2530// <RET>,
+,Enter 0 to 999999 or <RET> for the default value of Closing Inventory of Food Groups 1 thru 6.
+CLOS INV GRP 2: 5830// <RET> CLOS INV GRP 3: 4720// <RET> CLOS INV GRP 4: 4790// <RET> CLOS INV GRP 5: 8250// <RET> CLOS INV GRP 6: 6010// <RET> % COST GRP 1: 35// <RET>,
+,Enter 1 to 99 or <RET> for default of % Cost Recommended for Food Groups 1-6.
+% COST GRP 2: 12// <RET> % COST GRP 3: 22// <RET> % COST GRP 4: 6// <RET> % COST GRP 5: 12// <RET> % COST GRP 6: 13// <RET> Enter Month/Year of Cost of Meals Served: <RET>,
+,This allows entry of another month.
+Repeat above steps.,

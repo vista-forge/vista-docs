@@ -1,0 +1,12 @@
+Prompt/User Entry:,Discussion:
+"STAFFING DATA Date: 1/2 <ret> (JAN 02, 2005)",
+,Enter date that you are entering staffing data.
+DAILY FTEE: 375// 141.45 <RET>,
+,"You can change any of the following FTEEs by entering a number up to 3 decimals, as shown here, or press <RET> key at the // prompt for default of previous FTEEs."
+CLINICAL FTEE: 17.5// <RET> ADMINISTRATIVE FTEE: 70// 8.5 <RET> SUPPORT STAFF FTEE: 6 <RET> CFWS FTEE: ?? <RET>,
+,This field contains the FTEE of Supervisory Cooks and Supervisory Food Service Workers.
+CFWS FTEE: 9 <RET> DAYS OFF HOURS: 30// 205 <RET>,
+,"You can change any of the following hours by entering a number up to 2 decimals, as shown here, or press <RET> key at the // prompt for default of previous hours. Press <RET> key to advance to the next prompt if no hours are to be entered."
+LWOP & AWOL HOURS: 24 <RET> OVERTIME HOURS: <RET> UNSCHEDULED HOURS: 15 <RET> INTERMITTENT HOURS: <RET> COP HOURS: <RET> ANNUAL LEAVE HOURS: 19 <RET> SICK LEAVE HOURS: 18 <RET> OTHER LEAVE HOURS: 60 <RET> LOANED/UNION HOURS: <RET> COMP HOURS: <RET> TRAINEE HOURS: <RET> VOLUNTEER HOURS: <RET> BORROWED HOURS: <RET> STAFFING DATA Date: <RET>,
+,Enter another date to begin entry sequence again.
+"PE Enter/Edit Staffing Data STAFFING DATA Date: JAN 2 05 (JAN 02, 2005) DAILY FTEE: 141.45 CLINICAL FTEE: 17.5 ADMINISTRATIVE FTEE: 8.5 SUPPORT STAFF FTEE: 6 CFWS FTEE: 9 DAYS OFF HOURS: 205 LWOP & AWOL HOURS: 24 OVERTIME HOURS: UNSCHEDULED HOURS: 15 INTERMITTENT HOURS: COP HOURS: ANNUAL LEAVE HOURS: 19 SICK LEAVE HOURS: 18 OTHER LEAVE HOURS: 60 LOANED/UNION HOURS: COMP. HOURS: TRAINEE HOURS: VOLUNTEER HOURS: BORROWED HOURS: STAFFING DATA Date: <RET>",

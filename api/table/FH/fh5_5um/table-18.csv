@@ -1,0 +1,11 @@
+Prompt/User Entry:,Discussion:
+Select by S=SUPPLEMENTAL FEEDING SITE or W=WARD: W,
+,Enter S or W as shown.
+Select WARD:T 6K,
+,Select a Supplemental Feeding Site. Enter ?? <RET> to get a listing of feeding sites or to get help at any of the prompts.
+"Searching for a HOSPITAL LOCATION, (pointed-to by OUTPATIENT LOCATION) Searching for a WARD LOCATION, (pointed-to by OUTPATIENT LOCATION) Select Supplemental Feeding Time (10,2,8, ALL): ALL If using laser label sheets, what row do you want to begin printing at? 1// <RET> Do you want Ingredient list only? N// <RET>",
+,No will print labels with ingredient list at the end.
+Place Labels in Printer,
+,"Labels can be printed on paper, instead of labels"
+"Select LABEL Printer: HOME// VIRTUAL TERMINAL NFSpatient,Fifty T 6K/6K29-1T 1709 27-Jun-07 8PM 1 FRUIT,APLESCE/SP,4OZ 1 CHEESE,COTT/SP,4 OZ 1 ENSURE PLUS NFSpatient,Fiftyone T 6K/6K31-1T 1031 27-Jun-07 8PM 1 NUTREN RENAL NFSpatient,Fiftytwo T 6K/6K33-1T 1477 *ALG 27-Jun-07 8PM 1 CEREAL,NO WW FLAKES 1 JUICE,APPLE",
+,

@@ -1,0 +1,103 @@
+Access code,An individual's code used to gain entry to the computer system.
+ADP,Automated Data Processing or Automated Data Processing Service.
+ADTS,"MAS software: Admissions, Discharge, Transfer, Scheduling. Nutrition's software requires that ADTS run effectively."
+AMIS,Automated Management Information System – a VA wide centralized database.
+API,Application Programmer Interface.
+Applications Coordinator,A person selected in each medical center's services who has the responsibility for the implementation/coordination of the ADP activities.
+Backup copy,A copy of a file or information that is kept as a reference in case the original file is destroyed or unavailable.
+Backup procedures,Methods of accomplishing work if the computer is not functioning.
+Bit,The smallest unit of storage in the computer.
+Bits and Bytes,The Nutrition Service quarterly computer newsletter.
+Bug,An error in a program or a system.
+Byte,The smallest addressable unit of storage of data; eight bits.
+CAHG,Clinical Ad Hoc Group.
+Character,"A letter, digit, space, or other symbol that is used as part of the representation of data."
+Code,"A system of symbols and rules for use in representing information, or a series of letters used as part of a security code system, for gaining access to the computer system."
+Command,"A request entered on a terminal to have a function performed; e.g., a printer command."
+Computer,An electronic device for performing high speed arithmetic and logical operation.
+Computer system,"A system composed of a computer, peripheral equipment, such as disks, printers, and terminals, and the software necessary to make them operate together."
+Convention,Symbols or commands common to VA software.
+CPRS,Computerized Patient Record System.
+CPU,"Central Processing Unit; a major unit of the computer containing the arithmetic unit, main memory, and control unit."
+Crash,A hardware or software failure that leads to an abnormal cessation of processing.
+CRT,Cathode Ray Tube; refers to the terminal screen.
+Cursor,A highlighted mark appearing on the CRT. A bright square or underscore character which indicates where the next entry on the keyboard will be recorded on the CRT.
+Data,Characters arranged together in specific patterns to which meaning is assigned; information.
+Database,A large file of organized data which users can draw upon as a common pool of information.
+Data Dictionary,"A collection of information about the data in each file. It includes such information as data type, minimum and maximum length of the entry, and other files which are pointed to. Also called DD."
+DBIA,Database Integration Agreement.
+Default,"An answer or response that is entered automatically into the computer program if no response is provided; is usually shown before the slashes, e.g., Name: Gingerale//."
+Delete,To remove data from the system.
+Device,"In Nutrition Software programs, refers to the selection of the terminal display or the printer for receiving the output. Can refer to any hardware."
+Disk,"A platter, similar to a phonograph record, coated with a magnetic surface on which data can be stored."
+Diskette,A small disk.
+Documentation,A collection of descriptions or procedures that provides information about a program so that it can be used properly and maintained.
+Dump,To generate a printout of a file from main memory at a given point in time.
+Edit,"To correct, rearrange, and validate input data. To modify the form of output information by inserting blank spaces, special characters where needed, etc."
+Electronic mail,A general term to describe the transmission of messages by the use of computing systems and telecommunications facilities.
+Enter (key),Key on the keyboard used at the end of a data entry or command to indicate that the user has finished the entry. Same as the Return key on some terminals.
+Field,"In a record, a specific area used for a particular category of data."
+File,"A collection of related records, treated as a unit."
+File Manager,"A data base management system, developed by the Veterans Administration. Also referred to as VA FileMan."
+Flag,A variable used in a program to indicate whether a condition has or has not occurred.
+Global (Global Variable),Refers to variables which are permanently stored on disk.
+GUI,Graphical User Interface.
+Hard copy,Printed copy of data stored in the computer.
+Hardware,The physical equipment that makes up a computer system.
+Help,"Enter ?, ??, or ??? and an explanation or choices shows on the screen."
+Input,Data that is submitted to the computer for processing.
+Interface,"A shared boundary between two devices, systems, or programs."
+IRM,Information Resource Management.
+IRM contact person,A person in the Information Resource Management service who will help answer questions for you.
+Job,A collection of specific tasks constituting a unit of work for a computer.
+Jump,A departure from sequence in executing instructions in a computer.
+Kernel,"The set of utilities which performs the tasks of the VA computer system. Includes Menu Manager, Task Manager, Device Handler, the security system and specialized routines."
+Keyboard,A device with an arrangement of keys like those on a typewriter; often includes a second set of numbers similar to a calculator pad.
+K/Kilobyte,1024 bytes; refers to computer storage capacity.
+LAYGO,Learn as you go; allows all users to add to the existing files.
+Live account,Use of the programs with real persons as opposed to the test account.
+Local variable,A variable which exists only in memory and is lost when exiting he program.
+Log off/sign off,The process of exiting from the computer system.
+Log on/sign on,The process of entering the computer system.
+MailMan,"An electronic mail program that enables users to send memos, letters, messages, documents from one computer terminal to another."
+Mainframe,A large computer capable of supporting many peripheral devices and users.
+MAS,Medical Administration Service.
+MB/megabyte,One million bytes; or 1000 kilobytes.
+Memory,A device for storage of data.
+Menu,"A list of choices presented by the software, which represents a decision point in the running of the program."
+Modem Contraction,A device that transmits signals over a communications line.
+MUMPS (M),"Now called ""M"". Massachusetts General Hospital Utility Multi-Programming System; a high level (source) computer language especially convenient for manipulating textual data."
+Null,The absence of information.
+Nutrition User Manual,"The manual provided with the Nutrition and Food Service software, which explains the programs."
+Option,List/menu of choices of available programs; a single choice in the list.
+Output,Information that comes from the computer after processing.
+Password,A code used for gaining access to the computer system; can be referred to as access and verify codes.
+Patch,The modification of a program in an expedient way.
+Pointer,An address that specifies a storage location where data can be stored or retrieved.
+Port,"A connection between CPU and another device, by means of which data can enter or leave the computer."
+Printer,A device to produce permanent (hard copy) computer output.
+Prompt,A message on the display terminal requiring input from the user.
+Program,A logically arranged set of instructions defining the operations to be performed by the computer.
+Queue,Positioning behind other work; used in directing output work to a printer.
+Retrieve,The process of accessing information previously stored by the computer.
+Routine,Same as a program.
+Sign off,Process of exiting the computer system.
+Sign on,Process of entering the computer system.
+Site parameter,A setting in a program which is decided upon and then left for the use of the program.
+Sizing model,A formula developed to determine the equipment and CPU needs of a service.
+Software,A set of computer programs associated with the operation of a data processing system.
+Store,To retain data for future use.
+Terminal,A device used by a person to send data and to receive data from the computer.
+Test account,"An account in which the software is first run before it is used live; is used to set up files, train on and practice."
+Users,Persons who use the computer system.
+User manual,Same as Nutrition and Food Service User Manual if referring to Nutrition and Food Service programs.
+Utility,A program which performs many tasks of the computer system; Kernel in VistA. The utility provides data processing support for the software programs.
+VACO,"VA Central Office, Washington DC."
+VAMC,VA Medical Center.
+VDT,Video display terminal; same as terminal.
+Verify code,Series of letters; part of the security code used for accessing the computer.
+Version,"Various releases or editions of the Nutrition and Food Service software programs. Newer versions, those with a larger number, replace earlier ones."
+VHA,Veterans Health Administration.
+VISN,Veterans Integrated Service Networks.
+VistA,Veterans Health Information System and Technology Architecture.
+Word processing,"The use of computers to create, view, edit, store, retrieve, and print text material."

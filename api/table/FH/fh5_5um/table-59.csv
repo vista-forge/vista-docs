@@ -1,0 +1,15 @@
+Prompt/User Entry,Discussion
+Select SUPPLEMENTAL FEEDING SITE (or ALL): T Bldg 163 <RET>,
+,Select one Supplemental Feeding Site (enter ?? <RET> for listing) or ALL.
+Do you want Labels? N// <RET>,
+,"Only press <RET> if you do not want labels (default is No//), but enter Y for Yes if you want labels to be printed."
+Select LIST Printer: HOME// <RET> RIGHT MARGIN: 80// <RET>,
+,Enter printer device OR press <RET> as shown for report to show on screen.
+BULK NOURISHMENTS FOR: T BLDG 163 Page 1 27-Mar-07 7:25am,
+--- zzt cmicu ---,Cost
+"2 JUICE,ORANGE 2 JUICE,GRAPE 4 JUICE,APPLE 2 JUICE,CRAN Total for zzt cmicu",0.12 0.00 0.12 0.13
+"--- ONCOLOGY --- 23 FRUIT, ORANGE",Cost
+BULK NOURISHMENTS FOR: T BLDG 163 Page 1 27-Mar-07 7:25am,
+Total for ONCOLOGY,0.00
+***** T BLDG 163 TOTAL *****,
+"QTY Item 2 JUICE, CRAN 2 JUICE, GRAPE 2 JUICE, ORANGE 22 FRUIT, ORANGE 4 FRUIT, APPLE Grand Total",Cost 0.13 0.00 0.12 0.00 0.12

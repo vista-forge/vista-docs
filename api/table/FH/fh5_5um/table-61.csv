@@ -1,0 +1,13 @@
+Prompt/User Entry,Discussion
+Select SERVICE POINT (or ALL): ALL <RET>,
+,"Enter ?? <RET> to get listing of Service Points, then select Service Point or ALL as shown."
+"Select Meal (B,N,E, or ALL): ALL <RET>",
+,"Enter B, N, E, or ALL."
+Consolidated List Only? Y// NO <RET> Answer YES or NO,
+,Only press <RET> if answer (default) is yes.
+19-Oct-00 9:31pm S T A N D I N G O R D E R S Page 1 BREAKFAST,
+Quantity 5 5 5 7 17 10 6 82 2 1,Order APPLESAUCE CHIPS ICE CREAM JELLO JUICE MIXED VEGETABLES PARSLEY TEA TEST FOR SO YAMS
+19-Oct-00 9:31pm S T A N D I N G O R D E R S Page 1 NOON,
+Quantity 5 33 1 3 41 61 61,Order ICE CREAM JELLO JUICE MIXED VEGETABLES TEA TEST FOR SO YAMS
+19-Oct-00 9:31pm S T A N D I N G O R D E R S Page 1 EVENING,
+Quantity 2 221 4 10 63 181 31,Order ICE CREAM JELLO JUICE MIXED VEGETABLES TEA TEST FOR SO YAMS

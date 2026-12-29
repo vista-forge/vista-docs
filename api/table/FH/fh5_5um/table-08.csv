@@ -1,0 +1,21 @@
+Prompt/User Entry:,Discussion:
+"Starting Month/Year: 10/94 <RET> (OCT 01, 1994)",
+,Enter beginning month/year for report.
+"Ending Month/Year: 12/94 <RET> (DEC 31, 1994)",
+,Enter ending month/year for report.
+Print on Device: HOME// <RET> PC,
+,Enter printer instructions.
+ETHER NET RIGHT MARGIN: 80// <RET>,
+8-Mar-05 10:00am Oct 1994-Dec 1994,
+COST OF MEALS SERVED WORKSHEET,Page 1
+Costs,
+------------------------------------------,
+Food Group,Beg Inv A
+---------------------------------------------------------------------------- -,
+I,"26,669"
+II,"4,153"
+III,"13,832"
+IV,"6,635"
+V,"13,503"
+VI,"8,974"
+Total,"73,766"

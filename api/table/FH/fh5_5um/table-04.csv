@@ -1,0 +1,36 @@
+Prompt/User Entry:,Discussion:
+Want to enter Cost along with QOH (Y/N)? Y <RET> YES,
+,"Enter YES to update price while entering quantities. If you answered NO, you will not be prompted for price information."
+Enter Current QOH by INDIVIDUAL Ingredient (Y/N)? Y <RET> YES,
+,Answer YES if you wish to enter quantity by individual ingredient. Answer NO if you wish to enter quantity by looping through all ingredients sorted by food group or storage area.
+"Select INGREDIENT NAME: BEEF, BONELESS, FROZEN, TOP ROUND <RET>",
+,Enter ?? <RET> to get ingredient list. The ingredient name and the date that the quantity was last entered will be displayed.
+PRICE/UNIT OF PURCHASE: 8.34// <RET>,
+,"Enter the price per purchase unit with up to 3 decimals. As a default, the last price entered will display. Press <RET> if you wish the default price to remain. Note: This prompt will only appear if Y was selected at the first prompt."
+ON HAND (IN U/P): 4// <RET>,
+,"Enter the quantity on hand, with up to 2 decimals. As a default, the last QOH will display."
+Select INGREDIENT NAME: <RET> Do you want to re-cost recipes? (Y/N): N <RET>,
+,"Enter another ingredient name or press <RET> to continue. When you have entered all the ingredients, proceed to last prompt ""Do you want to re-cost recipes,” if you updated cost information. If you did not update cost information, the sequence to enter by ingredient is finished."
+Want to enter Cost along with QOH (Y/N)? N <RET> If no entered at second prompt: Enter Current QOH by INDIVIDUAL Ingredient (Y/N)? N <RET> NO Select by F=FOOD GROUPS or S=STORAGE: F// <RET>,
+,"Enter F to enter data sorted by Food Group, and S to enter data sorted by Storage Area, or press <RET> at // prompt for default to remain."
+Select Food Group (or ALL): 4 <RET>,
+,Enter the Food Group number (1 through 6) or ALL.
+"Ingredient: BEEF, BONELESS, FROZEN, TOP ROUND QOH LAST UPDATED ON 22-MAR-05 ON HAND (IN U/P): 4// ^ <RET>",
+OR,
+Select Administrative Menu Option: QE<RET> Enter/Edit Current Ingredient QOH Want to enter Cost along with QOH (Y/N)? YES <RET> Enter Current QOH by INDIVIDUAL Ingredient (Y/N)? NO <RET>,
+,"Enter ?? to get listing of Storage Locations, then enter Storage."
+Location name or ALL. Select by F=FOOD GROUPS or S=STORAGE: S <RET>,
+,"Ingredient names will be displayed in order as they appear on the Food Group or Storage Location list. If ALL is entered, each Food Group and Storage Area will appear separately but will follow consecutively."
+"Select Storage Location (or ALL): ?? <RET> CHOOSE FROM: BASEMENT FREEZER KITCHEN SHELF Select Storage Location (or ALL): FREEZER <RET> INGREDIENT: BEEF, BONELESS, FROZEN, TOP ROUND FRZ QOH LAST UPDATED ON 22-Mar-05",
+,The ingredient name and the date that the quantity was last entered will be displayed.
+PRICE/UNIT OF PURCHASE: 8.34// <RET> ON HAND (IN U/P): 4// ^ <RET>,
+,"Enter the price per purchase unit with up to 3 decimals. As a default, the last price entered will display. NOTE: This prompt will only appear if Y was selected at the first prompt."
+Select Administrative Menu Option: QE <RET> Enter/Edit Current Ingredient QOH Want to enter Cost along with QOH (Y/N)? Y <RET> YES Enter Current QOH by INDIVIDUAL Ingredient (Y/N)? Y <RET> YES,
+,"Enter the quantity on hand with up to 2 decimals. As a default, the last QOH will display."
+Select INGREDIENT NAME: <RET>,
+,"Ingredients will continue to display until the end of the Food Group or Storage Location is reached. If you do not wish to update information for that item, enter ^ <RET> at the Price/Unit prompt to continue. If you updated cost information, proceed to last prompt. If not, the sequence to enter by Food Group or Storage Area is finished."
+Do you want to re-cost recipes? (Y/N): YES <RET>,
+,"Enter Y if you wish to update recipe costs, and enter N if not."
+Beginning re-costing of all recipes ............................................,
+Note: This prompt will only appear if Y was selected at first prompt.,
+"Done ... QE Enter/Edit Current Ingredient QOH Want to enter Cost along with QOH (Y/N)? YES Enter Current QOH by INDIVIDUAL Ingredient (Y/N)? YES Select INGREDIENT NAME: BEEF 1 BEEF LIVER 2 BEEF PUREE, W/ BEEF BROTH, DIET, LO NA 3 BEEF STEW, CND, R-T-S 4 BEEF, BONELESS, FROZEN, TOP ROUND 5 BEEF, CORNED, FRZ TYPE '^' TO STOP, OR CHOOSE 1-5: 4 QOH LAST UPDATED ON 22-Mar-05 PRICE/UNIT OF PURCHASE: 8.34 ON HAND (IN U/P): 4 Select INGREDIENT NAME: Do you want to re-cost recipes? (Y/N): Y Beginning re-costing of all recipes ............................................ Done ... QE Enter/Edit Current Ingredient QOH Want to enter Cost along with QOH (Y/N)? NO Enter Current QOH by INDIVIDUAL Ingredient (Y/N)? NO Select by F=FOOD GROUPS or S=STORAGE: F// Select Food Group (or ALL): 2 Ingredient: CHEESE AND CRACKERS, IND QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 11// Ingredient: CHEESE, AMER/SWISS QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 15// Ingredient: CHEESE, AMERICAN QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 200// Ingredient: CHEESE, CHEDDAR AGED, HARD, BRICK ON HAND (IN U/P): 90// Ingredient: CHEESE, COTTAGE QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 5// Ingredient: CHEESE,CHEDDAR, MODIFIED FAT & NA QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 50// Ingredient: CHEESECAKE QOH LAST UPDATED ON 9-Dec-04 ON HAND (IN U/P): 0// Ingredient: CREAM, HALF & HALF, QUART QOH LAST UPDATED ON 2-Feb-05 ON HAND (IN U/P): 2// Ingredient: DESSERT CUP, BOSTON CREAM QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 6// Ingredient: ICE CREAM, CHOCOLATE, IND QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 140// Ingredient: ICE CREAM, STRAWBERRY, IND QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 180// Ingredient: ICE CREAM, SUNDAE, CHOCOLATE, IND QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 24// Ingredient: ICE CREAM, SUNDAE, STRAWBERRY, IND QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 0// Ingredient: ICE CREAM, VANILLA, IND QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 322// Ingredient: MILK, 2%, LOWFAT, BULK QOH LAST UPDATED ON 2-Feb-05 ON HAND (IN U/P): 1// Ingredient: MILK, 2%, LOWFAT, IND QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 2500// Ingredient: MILK, BUTTERMILK, IND QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 35// Ingredient: MILK, CHOCOLATE, IND QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 100// Ingredient: MILK, DRY, NONFAT, 50LB QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 1// Ingredient: MILK, EVAPORATED, UNSW QOH LAST UPDATED ON 21-Mar-05 ON HAND (IN U/P): 1.17//",

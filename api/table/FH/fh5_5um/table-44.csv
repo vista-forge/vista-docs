@@ -1,0 +1,12 @@
+Prompt/User Entry,Discussion
+"Select Patient (Name or SSN): Nutrition,P <RET> 09-18-26 000000000 COLLATERAL",
+,Enter name. (Current preferences will be displayed if any are on file.)
+"000-00-0000 Nutrition,P Male Age 69 2 CENTRAL",
+"All Meals Noon Noon, Even Even","Likes 1 CHILI MAC, 1 GELATIN 1 TEA 2 PIZZA BURGER, 2 TANGERINE 1 WHOLE-WHEAT BREAD Even 1 SKIM MILK"
+Select FOOD PREFERENCES: WHOLEWHEAT BREAD <RET> FOOD PREFERENCES: WHOLE-WHEAT BREAD// <RET>,
+,"Select one preference. Enter ?? <RET> to display the preference list. If preferences are already on file, the last entry will be displayed. To delete a preference, enter the @ sign after the preference name//. To add a new preference, enter the name after the // prompt even if a different preference is displayed."
+MEALS: B// <RET>,
+,"Enter a string of meals (e.g., B, BN or BNE) or A for all meals."
+Quantity: 1// <RET>,
+,Enter a number from 2-9 or take the default of 1 by pressing <RET>.
+"Upon subsequent admission, the preferences which are Dislikes will appear on the list format of Diet Activity Report/Labels (DA) and are preceded by ""Pref:"". Because Like preferences frequently change, they will not be shown.",

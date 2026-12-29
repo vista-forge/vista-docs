@@ -1,0 +1,12 @@
+Prompt/User Entry,Discussion
+Select PRODUCTION FACILITY: M <RET> MAIN KITCHEN,
+,"User will see this prompt if there is more than one Production Facility. Enter ?? <RET> to get listing of facilities, then select facility."
+"Effective Date/Time: T <RET> (MAR 08, 2005)",
+,"Enter T, N, or a future date (cannot be a day in the past)."
+Select LIST Printer: HOME// <RET> PC ETHER NET RIGHT MARGIN: 80// 132 <RET>,
+,"Enter printer device OR press<RET> and enter 132 as shown, so printout will wrap on screen -- aligned."
+This report prints one page for each service point and a consolidated census. The report displays production diets but does not include other gratuitous or paid meals. The modifications (previously known as minor modifications) are also shown.,
+8-Mar-05 10:41am A C T U A L D I E T C E N S U S MAIN KITCHEN Wednesday 8-Mar-05 P R O D U C T I O N D I E T S,
+,
+,B217
+"REGULAR HPHC HIGH FIBER MODERATE SODIUM (87-130) CHOLESTEROL RESTRICTED 87/CHOL 87/CHOL/MECH 111 CARDIAC(87NA,LOCHOL,HIFIBER) DIABETIC/LO CAL 87/DIAB CHOL/DIAB DIAB/MECH 87/DIAB/MECH 87/DIAB/HF 87/CHOL/DIAB DIAL/DIAB LOW PROTEIN DIALYSIS/LOW NA (43-22) ASPIRATION RISK REDUCTION GERIATRIC/ECC MECHANICAL/DYSPHAGIA 87/MECH-DYS MODIFIED BLAND 87/MOD BLAND GROUND MODIFIED BLAND PUREED FULL LIQUID CLEAR LIQUID SELECT-REGULAR SELECT-ECC SELECT-DIABETIC ECC-DIABETIC N P O 3 P A S S TF Only No Order TOTAL MEALS",15 4 2 10 1 1 16 9 2 5 1 1 2 1 2 2 8 34 15 1 7 22 1 25 38 16 2 3 24 1 264

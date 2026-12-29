@@ -1,0 +1,90 @@
+Prompt/User Entry:,Discussion:
+Select by S=SUPPLEMENTAL FEEDING SITE or W=WARD: S <RET>,
+,Enter S or W for report area. Upper case only.
+Select SUPPLEMENTAL FEEDING SITE (or ALL): ALL <RET>,
+,Enter name of Supplemental Feeding Site or ALL.
+SUMMARY only? Y// NO <RET>,
+,Enter YES for a single consolidated list of all supplemental feeding quantities and costs to print. Enter No for lists totaling each Supplemental Feeding Site or Nutrition Location will be printed separately without a grand total.
+Select LIST Printer: HOME// <RET> NET RIGHT MARGIN: 80// <RET>,
+,Enter printer instructions.
+1-May-07 12:52pm,
+S U P P L E M E N T A L F E E D I N G C O S T S Page 1,
+***INPATIENT*** REMOTE SUPP FEEDING,
+DIETARY THERAPEUTIC TOTAL,
+Supplemental Feeding,Cost
+CAPPACINO,0.030
+PIE,1.500
+,
+Total,
+Cost/Patient:,
+Cost/Recipient:,
+Recipient %:,
+1-May-07 12:52pm S U P P L E M E N T A L F E E D I N G C O S T S Page 2 ***INPATIENT*** REMOTE SUPP FEEDING,
+DIETARY THERAPEUTIC TOTAL,
+Supplemental Feeding,Cost
+APRICOT ORANGE JUICE,3.250
+CAPPACINO,0.030
+COFFEE,0.030
+COOKIES,2.300
+FRUIT SALAD,0.000
+PIE,1.500
+,
+1-May-07 12:52pm S U P P L E M E N T A L F E E D I N G C O S T S Page 3 ***INPATIENT*** REMOTE SUPP FEEDING DIETARY THERAPEUTIC TOTAL,
+Supplemental Feeding,Cost
+Total,
+Cost/Patient:,
+Cost/Recipient:,
+Recipient %:,
+1-May-07 12:52pm S U P P L E M E N T A L F E E D I N G C O S T S Page 4 ***INPATIENT*** REMOTE SUPP FEEDING DIETARY THERAPEUTIC TOTAL,
+Supplemental Feeding,Cost
+APRICOT ORANGE JUICE,3.250
+CAPPACINO,0.030
+COFFEE,0.030
+COOKIES,2.300
+FRUIT SALAD,0.000
+PIE,1.500
+,
+1-May-07 12:52pm S U P P L E M E N T A L F E E D I N G C O S T S Page 5 ***INPATIENT*** REMOTE SUPP FEEDING DIETARY THERAPEUTIC TOTAL,
+Supplemental Feeding,Cost
+Grand Total,
+Cost/Patient:,
+Cost/Recipient:,
+Recipient %:,
+1-May-07 12:52pm S U P P L E M E N T A L F E E D I N G C O S T S Page 6 ***INPATIENT*** REMOTE SUPP FEEDING DIETARY THERAPEUTIC TOTAL,
+Supplemental Feeding,Cost
+COFFEE,0.030
+COOKIES,2.030
+FRUIT SALAD,0.000
+PIE,1.500
+1-May-07 12:52pm S U P P L E M E N T A L F E E D I N G C O S T S Page 7 ***INPATIENT*** REMOTE SUPP FEEDING DIETARY THERAPEUTIC TOTAL,
+Supplemental Feeding,Cost
+Total,
+SF Cost/Patient Meal:,
+SF Cost/Recipient Meal:,
+Recipient Meal %:,
+1-May-07 12:52pm S U P P L E M E N T A L F E E D I N G C O S T S Page 8 ***INPATIENT*** REMOTE SUPP FEEDING DIETARY THERAPEUTIC TOTAL,
+Supplemental Feeding,Cost
+COFFEE,0.030
+COOKIES,2.300
+FRUIT SALAD,0.000
+PIE,1.500
+1-May-07 12:52pm S U P P L E M E N T A L F E E D I N G C O S T S Page 9 ***INPATIENT*** REMOTE SUPP FEEDING DIETARY THERAPEUTIC TOTAL,
+Supplemental Feeding,Cost
+Total,
+SF Cost/Patient Meal:,
+SF Cost/Recipient Meal:,
+Recipient Meal %:,
+1-May-07 12:52pm S U P P L E M E N T A L F E E D I N G C O S T S Page 10 ***INPATIENT*** REMOTE SUPP FEEDING DIETARY THERAPEUTIC TOTAL,
+Supplemental Feeding,Cost
+COFFEE,0.030
+COOKIES,2.300
+FRUIT SALAD,0.00
+PIE,1.500
+1-May-07 12:52pm S U P P L E M E N T A L F E E D I N G C O S T S Page 11 ***INPATIENT*** REMOTE SUPP FEEDING DIETARY THERAPEUTIC TOTAL,
+Supplemental Feeding,Cost
+Grand Total,
+,
+SF Cost/Patient Meal:,
+SF Cost/Recipient Meal:,
+,
+Recipient Meal %:,

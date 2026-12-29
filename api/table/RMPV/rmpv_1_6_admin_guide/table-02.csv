@@ -1,0 +1,11 @@
+Field,Value
+Are you submitting this request on behalf of someone else?,Yes / No
+Requested For,Full name of user the request will be submitted for
+Requested For Phone Number,The phone number using 10 or 11 digits
+Requested For Email Address,VA email address of the user the request will be submitted for
+Requested For Location,Select the location from the provided drop down
+Requested For Building Number,Building # if applicable; else N/A
+Requested For Room Number,Room # if applicable; else N/A
+Requested For Employee Type,Select the employee type
+Brief Description,Brief description of the task to be performed (Be sure to include “Establish New VistA Routing”)
+Detailed Description,Must include the following additional information: Name of the COR or other VA FTE representative Request assignment group VALIP.Integration.Triage Additional details of the task to be performed

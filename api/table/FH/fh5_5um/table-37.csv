@@ -1,0 +1,14 @@
+Prompt/User Entry,Discussion
+,Only press <RET> at the // prompts below if you wish to select the default; otherwise you can enter your selection. Enter ?? <RET> for help.
+"Select by C=COMMUNICATION OFFICE or W=NUTRITION LOCATION: C <RET> Select COMMUNICATION OFFICE (or ALL): ALL <RET> Sort Patients: (A=Alphabetically R=Room-Bed) R// <RET> Select Type of Service (T, C, D or ALL): ALL// ?? <RET> Select Type of Service (T, C, D or ALL): ALL// T <RET> Select LIST Printer: HOME// <RET> HYPER SPACE RIGHT MARGIN: 80// <RET> 3- Feb-05 9:53am NEW 5 CENTRAL DIET ORDERS Page 1 TRAY Service Only Room Patient ID# Admission Date Svc Ord Date 3-Feb-05 9:53am NEW 2 WEST DIET ORDERS Page 2 TRAY Service Only Room Patient ID# Admission Date Svc Ord Date NUTRITION, P 0000 24-FEB-04 12:10pm T Nut. Status: Moderately Compromised 22-Mar Allergies: STRAWBERRIES, CHOCOLATE Diet Order: NPO 25-Apr*",
+,
+LIKES,DISLIKES
+"All Meals Break Noon Noon, Even Even Stng. Order","1 GELATIN 1 ORANGE JUICE, 2 MILK 1 PIZZA PUFFS 1 WHOLE-WHEAT BREAD 1 POTATO CHIPS 1 WHITE BREAD 1 TANGERINE 2 TACO 1 CORN BEEF (I)"
+,
+"205-01 TEST,A 0001 4-Jun-93 11:16am T Nut. Status: Severely Compromised 10-Dec Diet Order: HI PRO 11-Jan Tubefeed.: 1 CAN PULMOCARE, 150 Kcal/Day 20-Oct",
+,
+"Likes All Meals 1 LIVER SANDWICH Break 2 MILK, 3 WHITE BREAD Noon 1 BEEF BURGER Noon,Even 1 GELATIN Stng. Order: All Meals 2 APPLE (I) Stng. Order: Noon 1 GRILLED CHEESE (I) Stng. Order: Even 2 GRILLED CHEESE (I) 10AM 1 CEREAL I/BOWL/SPOON; 1 MILK,2% 2PM 1 DESSERT OF THE DAY 8PM 1 DESSERT OF THE DAY","DisLikes NO SOUP, NO CHICKEN 15-Mar 15-Mar 15-Mar 20-Oct*"
+"207-02 TEST,P 0002 4-Jun-93 11:07am T Nut. Status: Mildly Compromised 18-Jun Diet Order: REGULAR 22-Mar",
+Likes No Food Preferences on file Stng. Order: Break Stng. Order: Break Stng. Order: Break Stng. Order: Break Stng. Order: Noon Stng. Order: Noon Stng. Order: Noon Stng. Order: Noon Stng. Order: Even 10AM 1 CEREAL I/BOWL/SPOON; 2PM 1 DESSERT OF THE DAY 8PM 1 DESSERT OF THE DAY,"DisLikes 1 APPLE 22-Mar 2 POTATO PANCAKE 22-Mar 3 PEANUTS 22-Mar 1 COKE 22-Mar 3 LEMON COOKIES (I) 31-Oct 1 APPLE 22-Mar 4 LADY FINGERS 22-Mar 2 LEMON COOKIES 22-Mar 1 LEMON COOKIES (I) 31-Oct 1 MILK,2% 20-Oct"
+"3-Feb-05 9:53am NEW 2 WEST DIET ORDERS Page 3 TRAY Service Only Room Patient ID# Admission Date Svc Ord Date 207-04 TEST,A 0000 11-Jun-93 1:09pm T Nut. Status: Severely Compromised 18-Jun Diet Order: 2000 CAL RED 13-Apr",
+Likes All Meals Break 2 ORANGE JUICE 1 RYE BREAD Even 3 WHOLE-WHEAT BREAD,"DisLikes NO BEEF, NO TURKEY"

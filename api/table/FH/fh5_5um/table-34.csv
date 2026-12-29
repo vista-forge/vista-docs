@@ -1,0 +1,11 @@
+Prompt/User Entry,Discussion
+Select COMMUNICATION OFFICE (or ALL): ALL// <RET>,
+,"Select a Communication Center or All. All sites have more than one Communication Office since every site has converted Historical Data as a communication office, as well as the “standard” entry COMMUNICATION OFFICE."
+"Select Date: T (JUL 16, 2007)",
+,"T, T+1, or any standard notation."
+"Select Meal (B,N,E, or ALL): B <RET>",
+,"B for Breakfast, N for Noon, E for Evening, or ALL"
+Do you want labels? N// <RET>,
+,Press <RET> (default is No) to produce a list format. Y (yes) will produce a label format.
+The list requires a 132-column printer. Select LIST Printer:: HOME// <RET> HYPER SPACE RIGHT MARGIN: 80// 132,
+"I N P A T I E N T E A R L Y / L A T E T R A Y S 26-Jun-07 9:14am Page 1 Consolidated 27-Jun-07 Ward/Room Patient ID# Iso Bag Current-Diet Breakfast 8:00A 403B/3301-1 NFSpatient,Fifty 6438 DYS-DICED, NCS Allergies: None on file Noon 11:00A 400A/4020-1 NFSpatient,Forty 0000 YES LO-DIABETIC Allergies: TOMATO PRODUCTS O U T P A T I E N T E A R L Y / L A T E T R A Y S 26-Jun-07 9:14am Page 2 Consolidated 27-Jun-07 Ward/Room Patient ID# Iso Bag Current-Diet Breakfast 8:00A LODGER/400/ NFSpatient,Sixty 0000 DYSPHAGIA-ADVANCED Allergies: None on file",
