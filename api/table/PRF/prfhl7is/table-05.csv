@@ -6,7 +6,7 @@ SEQ,LEN,DT,R/O,RP/#,TBL#,ELEMENT NAME,VistA DESCRIPTION
 5,2,ID,X,,,Priority,Not used
 6,26,TS,X,,,Requested Date/time,Not used
 7,26,TS,C,,,Observation Date/Time #,Date/Time field .02/file 26.14
-8,26,TS,,,,Observation End Date/Time #,Not used
+8,26,TS,C,,,Observation End Date/Time #,Review Date field .06/file 26.13
 9,20,CQ,,,,Collection Volume *,Not used
 10,60,XCN,,Y,,Collector Identifier *,Not used
 11,1,ID,,,0065,Specimen Action Code *,Not used

@@ -13,3 +13,76 @@ CBOC,"Community-based Outpatient Clinic – A CBOC is a VA-operated clinic (in a
 CD,Compact Disc
 Contracted Study,"A study ordered at the VA, but contracted to be performed at an outside facility. After the examination, the DICOM objects from the outside facility are delivered back to the VA for importing purposes."
 Contracted Study Reconciliation Administrator,CSRA – An individual assigned the rights to use MAG*3.0*118 reconciliation activities on Contracted studies.
+cPACS,Commercial PACS (see the definition for PACS)
+CPRS,Computerized Patient Record System
+Data Sources,Database structures or files that contain required information.
+Decryption,A security tool used to decode protected information.
+DICOM,"Digital Imaging and Communications in Medicine – a protocol for sharing and viewing medical images. DICOM has traditionally been used for radiology images, and most recently used for images in other specialties such as cardiology, dental, gastrointestinal endoscopy, and ophthalmology."
+DICOM Correct,The name assigned to the software routine used to correct DICOM objects that fail processing on the DICOM Gateway.
+DICOM Gateway,Interface between VistA and external DICOM Application Entity
+DICOMDIR,A file that is a unique and mandatory DICOM Directory file that contains the Media Storage Directory SOP Class as described in DICOM PS 3.10 2008.
+Direct Import,"Copying DICOM objects from an external media bundle, matching it to the VA study, updating necessary data sources, and sending the objects to the HDIG for processing, bypassing Importer III Persistent Storage."
+DoD,Department of Defense
+DVD,Digital Versatile Disc
+EMR,Electronic Medical Record
+Encryption,The translation of data into a form that is unintelligible without a deciphering mechanism.
+GUI,Graphical User Interface
+HDIG,Hybrid DICOM Imaging Gateway – A gateway that runs both the legacy gateway and the VISA gateway.
+High Impact Systems,"An information system in which a least one security objective (that is, confidentiality, integrity, or availability) is assigned a FIPS 199 potential impact value of high."
+HIPAA,Health Insurance Portability and Accountability Act
+HIS,Hospital Information System
+IEN,Internal Entry Number
+IHE,Integrating the Healthcare Enterprise
+Imaging Type,"A VistA Radiology Package entity that roughly designates a class of DICOM modalities. For example, General Radiology consists of CR, DX, and RF. CT, MRI, and Ultrasound are other examples of Imaging Types. The Imaging Type must be specified when placing a radiology order."
+Importer III client,Software that performs the automated DICOM import process from outside facilities.
+Importer III Persistent Storage,Storage area within Vista Imaging where DICOM objects awaiting reconciliation or DICOM Correction are stored.
+Importing,"Accepting study data from an authorized source, updating relevant data sources, and sending it to the HDIG for processing."
+IRA,Initial Requirements Analysis
+IRWF,Import Reconciliation Workflow
+ISO,"Information Security Officer – Individual responsible to the senior agency information security officer, authorizing official, or information system owner for ensuring that the appropriate operational security posture is maintained for an information system or program."
+Media Bundle,"Used to reference all data on an external data source being processed by the MAG*3.0*118 software,"
+Media Formats,"Media Formats and Physical Media for Data Interchange (such as a CD, DVD, flash drive, or external hard drive) are defined in DICOM PS 3.12 2008."
+Media Storage Application Profile,Defines a selection of choices at the various layers of the DICOM Media Storage Model which are applicable to a specific need or context in which the media interchange is intended to be performed as described in DICOM PS 3.11 2008.
+Modality Code,"A code defined by the DICOM Standard that identifies the type of exam being performed (for example, CR, CT, MR, US)."
+Modality Device,The type of DICOM device being used to generate or utilize DICOM objects.
+MUMPS,Massachusetts General Hospital Utility Multi-Programming System
+NSR,New Service Request
+Ordered Study,A study that is ordered at the VA and is performed at the VA or contracted to be performed at an outside facility.
+Ordering Location,"The VistA HIS location, which is recorded as the source of the order (for example, for a Polytrauma patient, it would be the Polytrauma ward)."
+Ordering Provider,"The VistA HIS provider who is recorded as the originator of the order (for example, for a Polytrauma patient, it may be the chief of the Polytrauma Service)."
+Outside Facility,"External to the local facility. It can be another VA facility, a DoD facility, or another institution."
+Outside Imaging Location,"A VistA HIS/Radiology Package location where the examination is recorded as being performed. For the Importer III client, this is designated as an outside, no credit imaging location. Each radiology Imaging Type must have a corresponding Imaging Location. The Imaging location must be specified when placing a radiology order."
+PACS,Picture Archive and Communications System
+PDI,Portable Data for Imaging
+PHI,"Protected Health Information – is individually identifiable health information transmitted by electronic media, maintained in electronic media, or transmitted or maintained in any other form or medium. PHI excludes education records covered by the Family Educational Rights and Privacy Act, as amended, 20 U.S.C. 1232g, records described at 20 U.S.C. 1232g(a)(4)(B)(iv), and employment records held by a covered entity in its role as employer."
+PII,Personally Identifiable Information (see definition for Sensitive Personal Information (SPI))
+Previously Imported Study,A study that already has some or all of its DICOM objects imported into the VA’s system.
+Queue,A storage location for imported artifacts
+Reconciliation Administrator,A user of MAG*3.0*118 software who has full rights to administer and perform all import and reconciliation activities.
+Report User,RU – A MAG*3.0*118 user who has the ability to generate reports that summarize the activities performed by the MAG*3.0*118 software.
+RIS,Radiology Information System
+RPC,Remote Procedure Call
+RSD,Requirements Specification Document
+SCP,Service Class Provider
+SCU,Service Class User
+SDD,Software Design Document
+SOP,Service Object Pair
+SOP Class,Unique Id assigned by the DICOM Standard to identify DICOM objects.
+SPI,"Sensitive Personal Information – The term, with respect to an individual, means any information about the individual maintained by an agency, including the following: (i) education, financial transactions, medical history, and criminal or employment history; (ii) Information that can be used to distinguish or trace the individual’s identity, including name, social security number, date and place of birth, mother’s maiden name, or biometric records."
+Staging,Copying study data from either media or an authorized network location into temporary persistent storage for later reconciliation. There are two types of staging (controlled by keys): Basic Staging – an authorized user copies all study data from an authorized source to Importer III Persistent Storage. Advanced Staging – an authorized user can view source data by study and copy data by study to Importer III Persistent Storage.
+Supported SOP Class,A DICOM Object that can be processed by the DICOM Gateway and delivered to other Vista Imaging applications for use within Vista Imaging.
+System Auditing,"System audit logs must record sufficient information to establish what events occurred, the sources, and the outcomes of the events. Additional details such as type, location, and subject are also required for moderate and high-risk systems."
+TCP/IP,Transmission Control Protocol/Internet Protocol
+UID,DICOM Unique Identifier
+UML,Unified Modeling Language
+Unordered Study,"An independently performed study from an outside facility and its DICOM objects, which are delivered to the VA for importing purposes."
+VA,Department of Veterans Affairs
+VA Sensitive Patients,"Patients tagged in VA systems as requiring additional measures to ensure their health information is protected. Typically, these are employees or VIPs receiving treatment through VA facilities."
+Validated,"The process of successfully matching an order, DICOM images, and an optional report of imported objects that allows the study to be processed by the DICOM Gateway."
+Verifying Provider,A VistA HIS provider who has permissions to verify radiology reports.
+VISA,VistA Imaging System Architecture
+VISN,Veterans Integrated Service Network
+VistA,Veterans Health Information Systems and Technology Architecture
+VistA HIS,"A system that has the ability to store multimedia objects as part of its electronic medical record (EMR). VistA includes the CPRS, which supports order entry, tracking, result entry, and result reporting functions. VistA also includes a complete RIS. VistA Imaging provides a full infrastructure to acquire, store, archive, display, and communicate DICOM and other types of multimedia objects, and is directly interfaced to both CPRS and the RIS. This combination provides PACS capabilities with the VistA HIS for both clinical specialties as well as radiology."
+VistA Imaging DICOM Gateway,"A suite of software used to transfer image files from an acquisition modality or a commercial PACS to VistA, or from VistA to a commercial PACS or workstations."
+VistA Study,"A VistA Radiology study as identified by a corresponding Order and Accession Number, CPRS Consult Request Tracking Consult, or a Procedure Request."

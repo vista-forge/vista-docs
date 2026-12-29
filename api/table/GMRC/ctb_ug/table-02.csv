@@ -148,8 +148,8 @@ CLA,"Admin Care Coordination Level: Urgent Basic service: Cervical cancer screen
 CLC,Clinical Care Coordination Level: Basic
 CLC,Clinical Care Coordination Level: Moderate
 CLC,Clinical Care Coordination Level: Complex/Chronic
-CLC,"Clinical Care Coordination Level: Urgent Veteran Comorbidities: No Veteran Comorbidities: Yes Psychosocial Factors: No Psychosocial Factors: Yes Activities of Daily Life support: No Activities of Daily Life support: Yes Scheduling Staff to alert: {name} CCM-Care Coordination Level manually set {reason multi-line text} ""CLC---------- /r/n"""
-COC,Category of Care: <Selected Category of Care>
+CLC,Clinical Care Coordination Level: Urgent
+COC,Category of Care:
 COM,Additional Comments: {multi-line text} COM----------
 COT,"CC appointment has occurred, waiting for records: Per Veteran"
 COT,"CC appointment has occurred, waiting for records: Per Provider"
@@ -163,7 +163,7 @@ CRC,Canceled CC consult: Unable to contact Veteran after mandated effort
 CRC,Canceled CC consult: Care is no longer required per VA
 CRC,Canceled CC consult: Care is no longer required per Veteran {explanation text}
 CRC,Canceled CC consult: Care requested covered on existing CC referral
-CRC,Canceled CC consult: Care was provided by OHI
+CRC,Canceled CC consult: Care was provided by Other Health Insurance (OHI) / Personal Funds
 CRC,Canceled CC consult: Care was provided by VA appointment
 CRC,Canceled CC consult: Duplicate request
 CRC,CRC-Canceled CC consult: Entered/requested in error
@@ -175,7 +175,7 @@ CRC,Canceled CC consult: Other {explanationText-600 char max}
 CRG,Canceled GEC consult: Care is no longer required per VA
 CRG,Canceled GEC consult: Care is no longer required per Veteran
 CRG,Canceled GEC consult: Care requested covered on existing CC referral
-CRG,Canceled GEC consult: Care was provided by OHI
+CRG,Canceled GEC consult: Care was provided by Other Health Insurance (OHI) / Personal Funds
 CRG,Canceled GEC consult: Care was provided by VA
 CRG,Canceled GEC consult: Duplicate request
 CRG,Canceled GEC consult: Entered/requested in error
@@ -232,12 +232,12 @@ DDU,Urgency: Routine - 2 Business days
 DLA,DOAMS List reviewed: Does not require clinical review
 DLC,DOAMS List reviewed: Clinical review required
 DLS,Date letter sent: {Date Sent}
-DOK,OK to leave appt. details with: Caregiver DOK ----------
-DOK,DOK-OK to leave appt. details with: Daughter DOK ----------
-DOK,DOK-OK to leave appt. details with: Family DOK ----------
-DOK,DOK-OK to leave appt. details with: Son DOK ----------
-DOK,DOK-OK to leave appt. details with: Spouse DOK ----------
-DOK,OK to leave appt. details with: Other-{explanation 600 char max} DOK ----------
+DOK,OK to leave appt. details with: Caregiver
+DOK,DOK-OK to leave appt. details with: Daughter
+DOK,DOK-OK to leave appt. details with: Family
+DOK,DOK-OK to leave appt. details with: Son
+DOK,DOK-OK to leave appt. details with: Spouse
+DOK,OK to leave appt. details with: Other-{explanation 600 char max}
 DOR,RFS supporting documentation reviewed
 DP,Scheduling plans discussed with ordering provider.
 DRS,Date community care records sent for scanning: {mm/dd/yyyy}
@@ -389,34 +389,34 @@ R3-,Third attempt to get records from community care.
 RAC,Refer to Clinical Care Coordinator.
 RCR,Refer to clinical reviewer for disposition after unsuccessful scheduling effort
 RCT,Referral Coordination Team Member
-RCV,Returned from CC Vendor: Appointed with Incorrect Provider / Type of Care RCV---------
-RCV,Returned from CC Vendor: Unable to contact Veteran in required time of approved referral receipt RCV---------
-RCV,Returned from CC Vendor: Veteran Elect to Self-Schedule - Contractor returns for no activity RCV---------
-RCV,Returned from CC Vendor: Veteran No Show RCV---------
-RCV,Returned from CC Vendor: Already Appointed RCV---------
-RCV,Returned from CC Vendor: CCN Provider Not Accepting Patients RCV---------
-RCV,Returned from CC Vendor: Contractor Unable to Schedule Within Timeliness Standard RCV---------
-RCV,Returned from CC Vendor: No CCN Provider Available RCV---------
-RCV,Returned from CC Vendor: No Provider Availability within CCN Network due to COVID-19 RCV---------
-RCV,Returned from CC Vendor: Veteran Requested Non-CCN Provider RCV---------
-RCV,Returned from CC Vendor: Veteran Requested Specific Provider Outside of Network RCV---------
-RCV,Returned from CC Vendor: Duplicate RCV---------
-RCV,Returned from CC Vendor: Excluded CCN Healthcare Service RCV---------
-RCV,Returned from CC Vendor: Missing VA Data RCV---------
-RCV,Returned from CC Vendor: SEOC on Referral does not provide services needed RCV---------
-RCV,Returned from CC Vendor: VA Requested Return of VA approved Referral: Care Already Scheduled RCV---------
-RCV,Returned from CC Vendor: VA Requested Return of VA approved Referral: Care not sched w/Contract RCV---------
-RCV,Returned from CC Vendor: Veteran Deceased or Incapacitated RCV---------
-RCV,Returned from CC Vendor: Care Scheduled - Veteran Cancelled RCV---------
-RCV,Returned from CC Vendor: Veteran Declined-CCN Provider meets appointment timeliness standards RCV---------
-RCV,Returned from CC Vendor: Veteran Declined-CCN Provider meets geographic accessibility standards RCV---------
-RCV,Returned from CC Vendor: Veteran Declined-Geographic accessibility outside of standards RCV---------
-RCV,Returned from CC Vendor: Veteran Declined-Timeliness Outside Contract Appt Timeliness Standards RCV---------
-RCV,Returned from CC Vendor: Veteran Declined Care-Does not want to utilize Community Care RCV---------
-RCV,Returned from CC Vendor: Veteran Declined Care-Veteran Experiencing Transportation Challenges RCV---------
-RCV,Returned from CC Vendor: Veteran Declined Care-Veteran has COVID-19 concerns RCV---------
-RCV,Returned from CC Vendor: Veteran Declined Care-Veteran was Unaware of the Consult/Referral RCV---------
-RCV,Returned from CC Vendor: Veteran Declines Use of CCN RCV---------
+RCV,Returned from CC Vendor: Appointed with Incorrect Provider / Type of Care
+RCV,Returned from CC Vendor: Unable to contact Veteran in required time of approved referral receipt
+RCV,Returned from CC Vendor: Veteran Elect to Self-Schedule - Contractor returns for no activity
+RCV,Returned from CC Vendor: Veteran No Show
+RCV,Returned from CC Vendor: Already Appointed
+RCV,Returned from CC Vendor: CCN Provider Not Accepting Patients
+RCV,Returned from CC Vendor: Contractor Unable to Schedule Within Timeliness Standard
+RCV,Returned from CC Vendor: No CCN Provider Available
+RCV,Returned from CC Vendor: No Provider Availability within CCN Network due to COVID-19
+RCV,Returned from CC Vendor: Veteran Requested Non-CCN Provider
+RCV,Returned from CC Vendor: Veteran Requested Specific Provider Outside of Network
+RCV,Returned from CC Vendor: Duplicate
+RCV,Returned from CC Vendor: Excluded CCN Healthcare Service
+RCV,Returned from CC Vendor: Missing VA Data
+RCV,Returned from CC Vendor: SEOC on Referral does not provide services needed
+RCV,Returned from CC Vendor: VA Requested Return of VA approved Referral: Care Already Scheduled
+RCV,Returned from CC Vendor: VA Requested Return of VA approved Referral: Care not sched w/Contract
+RCV,Returned from CC Vendor: Veteran Deceased or Incapacitated
+RCV,Returned from CC Vendor: Care Scheduled - Veteran Cancelled
+RCV,Returned from CC Vendor: Veteran Declined-CCN Provider meets appointment timeliness standards
+RCV,Returned from CC Vendor: Veteran Declined-CCN Provider meets geographic accessibility standards
+RCV,Returned from CC Vendor: Veteran Declined-Geographic accessibility outside of standards
+RCV,Returned from CC Vendor: Veteran Declined-Timeliness Outside Contract Appt Timeliness Standards
+RCV,Returned from CC Vendor: Veteran Declined Care-Does not want to utilize Community Care
+RCV,Returned from CC Vendor: Veteran Declined Care-Veteran Experiencing Transportation Challenges
+RCV,Returned from CC Vendor: Veteran Declined Care-Veteran has COVID-19 concerns
+RCV,Returned from CC Vendor: Veteran Declined Care-Veteran was Unaware of the Consult/Referral
+RCV,Returned from CC Vendor: Veteran Declines Use of CCN
 RDR,RFS Date Received: {mm/dd/yyyy}
 RDS,RFS sent for scanning: mm/dd/yyyy}
 RFA,CC Appt annotated on RFS: {mm/dd/yyyy}
@@ -431,13 +431,13 @@ RFP,CC referral not processed: Unable to contact Veteran
 RFP,CC referral not processed: VA requested return
 RFP,CC referral not processed: Veteran canceled or did not attend appt.
 RFP,CC referral not processed: Veteran deceased or incapacitated
-RFP,CC referral not processed: Other {explanation Text}
+RFP,CC referral not processed: Other
 RFS,Request for Service {RFS_ID}
 RNO,Referral Number: <Referral_Number>
 RPN,Previous RFS Progress Notes Reviewed
 RPR,"Consult is related to previous referral, UCID: {ucid}"
 RR-,Records from community care received
-RRD,RFS details of what was requested: <RRD text entered> RRD----------
+RRD,RFS details of what was requested:
 RRH,Records Received via: Paper Fax
 RRH,Records Received via: eFax
 RRH,Records Received via: VHIE
@@ -465,11 +465,11 @@ RSC,RFS submission Complete: Yes
 RSC,RFS submission Complete: No
 RSD,RFS Disapproved: Not a covered benefit
 RSD,RFS Disapproved: Missing signature
-RSD,RFS Disapproved: Missing or insufficient documentation <multi-line text up to 600 characters> RSD----------
+RSD,RFS Disapproved: Missing or insufficient documentation
 RSD,RFS Disapproved: Request is not clinically appropriate
-RSD,RFS Disapproved: Other {multi-line text} RSD----------
+RSD,RFS Disapproved: Other
 RSD,RFS Disapproved: Missing requesting CC provider signature
-RSD,RFS Disapproved: Request deemed not clinically appropriate by DOA <multi-line text up to 600 characters> RSD----------
+RSD,RFS Disapproved: Request deemed not clinically appropriate by DOA
 RSP,Records faxed/sent to Community Care Provider.
 RSS,RFS Date Submitted: <mm/dd/yyyy>
 SAL,Selected appointment location: Local VA Facility
@@ -489,9 +489,8 @@ SC3,Scheduling Priority 3: Schedule per local department policy
 SC4,Scheduling Priority 4: Schedule per local department policy
 SCS,Specific Clinical Service: {SCS text}
 SDR,RFS Sent for DOA Review: <mm/dd/yyyy>
-SEO,VHA Office of Community Care {multi-line text} SEO---------- /r/n
+SEO,VHA Office of Community Care
 SEV,CC Eligibility: Grandfathered
-SEV,CC Eligibility: Hardship
 SEV,CC Eligibility: No full-service VHA facility
 SEV,CC Eligibility: Drive time
 SEV,CC Eligibility: COMPACT
@@ -512,7 +511,7 @@ SEV,CC Eligibility: BMI-Unusual or excessive burden UEXB-Geographical or environ
 SEV,CC Eligibility: BMI-Unusual or excessive burden UEXB-Care or service availability
 SEV,CC Eligibility: BMI-Unusual or excessive burden UEXB-Compelling reason to receive non VA care
 SEV,CC Eligibility: Eligibility previously established
-SFD,Significant Finding Diagnosis associated with significant finding: {diagnosis} Follow up Actions required by referring provider: {multi-line text} Is there an associated RFS? No Is there an associated RFS? Yes Warm handoff and discussed with: {staff} Records received via: Paper FAX Records received via: eFAX Records received via: VHIE Records received via: Secure email Records received via: US Mail Records received via: EDI Claim Attachment Records received via: HSRM Records received via: Direct - Directly from Veteran Records received via: Other-{explanation Text} Date of Appt/Visit: {mm/dd/yyyy} Provider: {provider} Site/Facility: {site/facility name} Diagnosis: <ECD> Specialty: <ECS> Service: <ESR> Surgery/procedure complete? N/A | No | Yes SFD----------
+SFD,Significant Finding Diagnosis associated with significant finding: {diagnosis} Follow up Actions required by referring provider: {multi-line text} Is there an associated RFS? No Is there an associated RFS? Yes Warm handoff and discussed with: {staff} Records received via: Paper FAX Records received via: eFAX Records received via: VHIE Records received via: Secure email Records received via: US Mail Records received via: EDI Claim Attachment Records received via: HSRM Records received via: Direct - Directly from Veteran Records received via: Other-{explanation Text} Date of Appt/Visit: {mm/dd/yyyy} Provider: {provider} Site/Facility: {site/facility name} Diagnosis: <ECD> Specialty: <ECS> Service: <ESR> Surgery/procedure complete? N/A | No | Yes
 SLD,Scheduling location discussed with Veteran: Local VA Facility
 SLD,Scheduling location discussed with Veteran: DOD
 SLD,Scheduling location discussed with Veteran: Other
@@ -568,7 +567,7 @@ VCG,Veteran caregiver: Caregiver agency
 VCG,Veteran caregiver: Both individual and agency caregivers
 VCG,Veteran caregiver: Veteran does not rely on a caregiver
 VCG,Veteran caregiver: Unknown
-VCG,Veteran caregiver contact information: {Caregiver information} VCD----------
+VCG,Veteran caregiver contact information: {Caregiver information} VCD
 VCP,Community Provider: <Provider name>
 VDC,"Veteran contacted, declines CC consult"
 VDC,"Veteran contacted, declines CC consult"

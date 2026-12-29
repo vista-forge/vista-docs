@@ -1,94 +1,94 @@
 Acronym or Term,Definition / Explanation
-AC,Add Charges
-Admission Sheet,Worksheet commonly used in front of inpatient charts with a workspace available for concurrent reviews.
-ADPAC,Automated Data Processing Applications Coordinators
-AI,American Indian
-ALOS,Average Length of Stay.
-AMIS,Automated Management Information System
-AN,Alaska Native
-AR,Accounts Receivable
-Automated Biller,Utility that establishes third-party bills with no user intervention.
-AWP,Average Wholesale Pricelist
-Background Filer,A background job that accumulates charges and causes adjustment transactions to a bill.
-BASC,Billable Ambulatory Surgical Code.
-Billing Clock,"A 365-day period, usually beginning when a patient is Means Tested and is placed in Category C, through which a patient's Means Test charges are tracked. An inpatient's Medicare deductible copayment entitles the patient to 90 days of hospital / nursing home care. These 90 days must fall within the 365-day billing clock."
-Category C Patient,Those patients responsible for making copayments as a result of Means Test legislation.
-CC,Community Care
-CHAMPUS,Civilian Health and Medical Program of the Uniformed Services; former TRICARE
-CHAMPVA,Civilian Health and Medical Program of the Department of Veterans Affairs
-Check-off Sheet,"A site-configurable printed form containing CPT codes, descriptions, and dollar amounts (optional). Each check-off sheet may be assigned to an individual clinic or multiple clinics."
-CIDC,Clinical Indicators Data Capture
-Claims Tracking,"Module that allows for the tracking of an episode of care, from scheduling through final disposition of the bill."
-CMAC,CHAMPUS Maximum Allowable Charges
-Collateral Visit,A visit by a non-Veteran patient whose appointment is related to or associated with a patient's treatment.
-Continuous Patients,"Continuously hospitalized at the same level of care Patient since July 1, 1986."
-Converted Charges,"During the conversion, the BILLS/CLAIMS file (#399) is checked to ensure that each outpatient visit has been billed. For each visit without an established bill, one is established and given a status of CONVERTED."
-Copayment,"The charges, required by legislation, that a patient is billed for services or supplies."
-CPT,"Current Procedural Terminology - A coding method developed by the American Hospital Association to assign code numbers to procedures that are used for research, statistical, and reimbursement purposes."
-CSA,Claim Status Awaiting Resolution
-Diagnosis Code,"A numeric or alpha-numeric classification of the terms describing medical conditions, causes, or diseases."
-DOS,Date of Service.
-EDI,Electronic Data Interchange (EDI).
-eIV,Electronic Insurance Verification.
-Encounter Form,A paper form used to display data pertaining to an out-patient visit and used to collect additional data pertaining to that visit.
-ERA,Electronic Remittance Advice.
-FI,Fiscal Intermediary – the company with which a Tricare patient holds Tricare insurance coverage).
-Form Locator,A block on the UB-82 or UB-92 bill form.
-FR,Facility Revenue.
-HCFA,Health Care Finance Administration.
-HCFA-1500,AMA approved health insurance claim form used for outpatient third-party billings.
-HINQ,Hospital Inquiry.
-HPID,Health Plan Identifier.
-IB,Integrated Billing.
-ICD,International Classification of Disease.
-ICD-9,"International Classification of Diseases, Ninth Modification: A coding system designed by the World Health Organization to assign code numbers to diagnoses and procedures for statistical, research, and reimbursement purposes."
-ICD-10,"International Classification of Diseases, Tenth Modification A coding system designed by the World Health Organization to assign code numbers to diagnoses and procedures for statistical, research, and reimbursement purposes."
-IIU,Interfacility Insurance Update.
-Integrated Billing Action,The billing record of an event or an increase / decrease in the charges related to an event. An event is any billable goods or services provided by the VA.
-InterQual Criteria,A method of evaluating appropriateness of care.
-ISC,Information Systems Center.
-IVM,Income Verification Match.
-Locality Rate Modifier,The Geographic Wage Index that is used to account for wage differences in different localities when calculating the ambulatory surgery charge. It is multiplied by the wage component to get the final geographic wage component of the charge.
-LTC,Long-Term Care.
-MAS,Medical Administration Service.
-MCCF,Medical Care Collections Fund.
-MCCR,Medical Care Cost Recovery - The collection of monies by the Department of Veterans Affairs (VA).
-Means Test,A financial report used to determine if a patient may be required to make copayments for care.
-MISSION,Maintaining Internal Systems and Strengthening Integrated Outside Networks Act.
-MOH,Medal of Honor.
-MRW,Medicare Remittance Advice Worklist.
-NDC,National Drug Code.
-NHCU,Nursing Home Care Unit.
-OEID,Other Entity Identifier.
-OIT,Office of Information and Technology.
-OTH,Other Than Honorable.
-PDOD,Payer Date of Death Report.
-PI,Patient Insurance.
-Principal Diagnosis,"Condition, established after study, to be chiefly responsible for the patient's admission."
-Provider,"A person, facility, organization, or supplier that furnishes health care services."
-PTF,Patient Treatment File.
-QM,Quality Management.
-Reimbursable Insurance,Health insurance that will reimburse VA for the cost of medical care provided to its subscribers.
-Revenue Code,"A code on a third-party bill identifying a specific accommodation, ancillary service, or billing calculation."
-RSC,Revenue Source Codes
-ROI,Release of Information.
-SOUR,Source of Information Report
-SSN,Social Security Number.
-Stop Code,A three-digit number corresponding to an additional stop / service a patient received in conjunction with a clinic visit. Stop code entries are used so that medical facilities may receive credit for the services rendered during a patient visit.
-TAS,Transaction Applications Suite.
-TCP/IP,Transmission Control Protocol / Internet Protocol.
-Third-Party Billings,Instances where a party other than the patient is charged.
-TPJI,Third-Party Joint Inquiry.
-UB-82,AMA-approved health insurance claim form previously used for third-party billings.
-UB-92,AMA-approved health insurance claim form used for third-party billings.
-UC,Urgent Care - A visit to a local health care facility approved by VA for non-emergent health situations authorized under the MISSION Act of 2018 legislation.
-UR,Utilization Review - A review carried out by allied health personnel at predetermined times during the hospital stay to assess the appropriateness of care.
-VA,Department of Veterans Affairs.
-VACO,VA Central Office.
-VBA,Veterans Benefits Administration.
-VFA,Veterans Financial Assessment Project.
-VHA,Veterans Health Administration.
-VistA,Veterans Health Information System and Technology Architecture.
-VAMC,VA Medical Center.
-Wage Percentage,The percentage of the rate group unit charge that is the wage component to be used in calculating the HCFA charge for ambulatory surgical procedures.
-XPIR,Expire Group Plan.
+**AC**,Add Charges
+**Admission Sheet**,Worksheet commonly used in front of inpatient charts with a workspace available for concurrent reviews.
+**ADPAC**,Automated Data Processing Applications Coordinators
+**AI**,American Indian
+**ALOS**,Average Length of Stay.
+**AMIS**,Automated Management Information System
+**AN**,Alaska Native
+**AR**,Accounts Receivable
+**Automated Biller**,Utility that establishes third-party bills with no user intervention.
+**AWP**,Average Wholesale Pricelist
+**Background Filer**,A background job that accumulates charges and causes adjustment transactions to a bill.
+**BASC**,Billable Ambulatory Surgical Code.
+**Billing Clock**,"A 365-day period, usually beginning when a patient is Means Tested and is placed in Category C, through which a patient's Means Test charges are tracked. An inpatient's Medicare deductible copayment entitles the patient to 90 days of hospital / nursing home care. These 90 days must fall within the 365-day billing clock."
+**Category C Patient**,Those patients responsible for making copayments as a result of Means Test legislation.
+**CC**,Community Care
+**CHAMPUS**,Civilian Health and Medical Program of the Uniformed Services; former TRICARE
+**CHAMPVA**,Civilian Health and Medical Program of the Department of Veterans Affairs
+**Check-off Sheet**,"A site-configurable printed form containing CPT codes, descriptions, and dollar amounts (optional). Each check-off sheet may be assigned to an individual clinic or multiple clinics."
+**CIDC**,Clinical Indicators Data Capture
+**Claims Tracking**,"Module that allows for the tracking of an episode of care, from scheduling through final disposition of the bill."
+**CMAC**,CHAMPUS Maximum Allowable Charges
+**Collateral Visit**,A visit by a non-Veteran patient whose appointment is related to or associated with a patient's treatment.
+**Continuous Patients**,"Continuously hospitalized at the same level of care Patient since July 1, 1986."
+**Converted Charges**,"During the conversion, the BILLS/CLAIMS file (#399) is checked to ensure that each outpatient visit has been billed. For each visit without an established bill, one is established and given a status of CONVERTED."
+**Copayment**,"The charges, required by legislation, that a patient is billed for services or supplies."
+**CPT**,"Current Procedural Terminology - A coding method developed by the American Hospital Association to assign code numbers to procedures that are used for research, statistical, and reimbursement purposes."
+**CSA**,Claim Status Awaiting Resolution
+**Diagnosis Code**,"A numeric or alpha-numeric classification of the terms describing medical conditions, causes, or diseases."
+**DOS**,Date of Service.
+**EDI**,Electronic Data Interchange (EDI).
+**eIV**,Electronic Insurance Verification.
+**Encounter Form**,A paper form used to display data pertaining to an out-patient visit and used to collect additional data pertaining to that visit.
+**ERA**,Electronic Remittance Advice.
+**FI**,Fiscal Intermediary – the company with which a Tricare patient holds Tricare insurance coverage).
+**Form Locator**,A block on the UB-82 or UB-92 bill form.
+**FR**,Facility Revenue.
+**HCFA**,Health Care Finance Administration.
+**HCFA-1500**,AMA approved health insurance claim form used for outpatient third-party billings.
+**HINQ**,Hospital Inquiry.
+**HPID**,Health Plan Identifier.
+**IB**,Integrated Billing.
+**ICD**,International Classification of Disease.
+**ICD-9**,"International Classification of Diseases, Ninth Modification: A coding system designed by the World Health Organization to assign code numbers to diagnoses and procedures for statistical, research, and reimbursement purposes."
+**ICD-10**,"International Classification of Diseases, Tenth Modification A coding system designed by the World Health Organization to assign code numbers to diagnoses and procedures for statistical, research, and reimbursement purposes."
+**IIU**,Interfacility Insurance Update.
+**Integrated Billing Action**,The billing record of an event or an increase / decrease in the charges related to an event. An event is any billable goods or services provided by the VA.
+**InterQual Criteria**,A method of evaluating appropriateness of care.
+**ISC**,Information Systems Center.
+**IVM**,Income Verification Match.
+**Locality Rate Modifier**,The Geographic Wage Index that is used to account for wage differences in different localities when calculating the ambulatory surgery charge. It is multiplied by the wage component to get the final geographic wage component of the charge.
+**LTC**,Long-Term Care.
+**MAS**,Medical Administration Service.
+**MCCF**,Medical Care Collections Fund.
+**MCCR**,Medical Care Cost Recovery - The collection of monies by the Department of Veterans Affairs (VA).
+**Means Test**,A financial report used to determine if a patient may be required to make copayments for care.
+**MISSION**,Maintaining Internal Systems and Strengthening Integrated Outside Networks Act.
+**MOH**,Medal of Honor.
+**MRW**,Medicare Remittance Advice Worklist.
+**NDC**,National Drug Code.
+**NHCU**,Nursing Home Care Unit.
+**OEID**,Other Entity Identifier.
+**OIT**,Office of Information and Technology.
+**OTH**,Other Than Honorable.
+**PDOD**,Payer Date of Death Report.
+**PI**,Patient Insurance.
+**Principal Diagnosis**,"Condition, established after study, to be chiefly responsible for the patient's admission."
+**Provider**,"A person, facility, organization, or supplier that furnishes health care services."
+**PTF**,Patient Treatment File.
+**QM**,Quality Management.
+**Reimbursable Insurance**,Health insurance that will reimburse VA for the cost of medical care provided to its subscribers.
+**Revenue Code**,"A code on a third-party bill identifying a specific accommodation, ancillary service, or billing calculation."
+**RSC**,Revenue Source Codes
+**ROI**,Release of Information.
+**SOUR**,Source of Information Report
+**SSN**,Social Security Number.
+**Stop Code**,A three-digit number corresponding to an additional stop / service a patient received in conjunction with a clinic visit. Stop code entries are used so that medical facilities may receive credit for the services rendered during a patient visit.
+**TAS**,Transaction Applications Suite.
+**TCP/IP**,Transmission Control Protocol / Internet Protocol.
+**Third-Party Billings**,Instances where a party other than the patient is charged.
+**TPJI**,Third-Party Joint Inquiry.
+**UB-82**,AMA-approved health insurance claim form previously used for third-party billings.
+**UB-92**,AMA-approved health insurance claim form used for third-party billings.
+**UC**,Urgent Care - A visit to a local health care facility approved by VA for non-emergent health situations authorized under the MISSION Act of 2018 legislation.
+**UR**,Utilization Review - A review carried out by allied health personnel at predetermined times during the hospital stay to assess the appropriateness of care.
+**VA**,Department of Veterans Affairs.
+**VACO**,VA Central Office.
+**VBA**,Veterans Benefits Administration.
+**VFA**,Veterans Financial Assessment Project.
+**VHA**,Veterans Health Administration.
+**VistA**,Veterans Health Information System and Technology Architecture.
+**VAMC**,VA Medical Center.
+**Wage Percentage**,The percentage of the rate group unit charge that is the wage component to be used in calculating the HCFA charge for ambulatory surgical procedures.
+**XPIR**,Expire Group Plan.

@@ -1,4 +1,5 @@
 Date,Revision,Description,Author
+10/2022,3.7,"Updated IB*2*732 and DG*5.3*1080 Update Site Parameters (section 2 and 2.1) Update Payer Edit (section 3.3) Update Request a 270 Health Care + Benefits Inquiry (section 6.1) Update screen shots to include PROSTHETICS and VISION (section 7.1) Update Appendix B - eIV Error Message Descriptions Updated references of “eIV Nightly Process” to be “eInsurance Night Process”. The software was changed with IB*2.0*687, but we missed this in the documentation.",MCCF EDI TAS eInsurance
 08/2022,3.6,Updated IB*2*713 Update to IV Site Parameters screen,MCCF EDI TAS eInsurance
 05/2022,3.5,"Updated IB*2*702 Update to Request Electronic Insurance Inquiry Update to IV Site Parameters screen Update to eIV Reports screen, Update to eIV Response Report screen Update to eIV Ambiguous Policy Report Update to eIV Inactive Policy Report",MCCF EDI TAS eInsurance
 12/2021,3.4,Updated IB*2*687 Update to Site Parameters Update to eIV Statistical Report Update to Payer Edit Update to Link Insurance Company to Payers using Insurance Company Editor Removed eIV Payer Link Report which is now in the IB User Manual,MCCF EDI TAS eInsurance

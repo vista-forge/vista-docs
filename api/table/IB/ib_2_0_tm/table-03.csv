@@ -602,6 +602,8 @@ IBCNERPJ,HL7 Response Report
 IBCNERPK,HL7 Response Report
 IBCNERPL,HL7 Response Report
 IBCNERPM,IBCNE EIV PAYER DOD REPORT
+IBCNERPO,Patient Policy Autoload Report
+IBCNERPO1,Patient Policy Autoload Report (continued)
 IBCNERTC,Covered by Health Insurance
 IBCNERTQ,Real-time Insurance Verification
 IBCNERTU,eIV Processing Real-Time Inquiries
@@ -1055,7 +1057,7 @@ IBDFN12,ENCOUNTER FORM - SELECTORS
 IBDFN13,ENCOUNTER FORM (input transforms for AICS Data Types)
 IBDFN14,ENCOUNTER FORM - OUTPUTS
 IBDFN15,ENCOUNTER FORM - OUTPUTS
-IBDFN16,ENCOUNTER FORM (entry points for gaf project)
+IBDFN16,ENCOUNTER FORM - entry points for gaf project
 IBDFN7,ENCOUNTER FORM - validate logic for data
 IBDFN8,ENCOUNTER FORM - PCE GDI INPUT TRANSFORMS
 IBDFN9,ENCOUNTER FORM - output transforms for data
@@ -1111,6 +1113,12 @@ IBECEA37,Cancel / Edit / Add... Community Care (CC) Urgent Care Visit Tracking S
 IBECEA38,Cancel / Edit / Add... Community Care (CC) Urgent Care Visit Tracking Support
 IBECEA39,Multi-site maintains UC VISIT TRACKING FILE (#351.82) - PULL
 IBECEA4,Cancel / Edit / Add Charges - logic for the Cancel a Charge action.
+IBECEA40,Cerner Urgent Care Copay build the DFT-P03 message
+IBECEA41,Cerner Urgent Care Copay receive hl7 DFT-P03 message
+IBECEA42,Cerner Urgent Care Copay send QRY request
+IBECEA43,Cerner Urgent Care Copay HL7 receive QRY^R02 message trigger DSR^Q03
+IBECEA44,Cerner Urgent Care Copay send DSR-Q03 message
+IBECEA45,Cerner Urgent Care Copay receive DSR message
 "IBECEA5, IBECEA51","Cancel / Edit / Add Charges - logic for the Update Events action, and subsequent actions on the Update Events list."
 IBECEAMH,Cancel/ Edit / Add Charges – Mental Health Visit Tracking Utilities
 "IBECEAU, IBECEAU1, IBECEAU2, IBECEAU3, IBECEAU4",Cancel / Edit / Add Charges - utilities used by all actions.
@@ -1337,8 +1345,8 @@ IBNCPUT1,IB NCPDP UTILITIES
 IBNCPUT2,IB NCPDP UTILITIES
 IBNCPUT3,ePharmacy secondary billing
 IBNTEG*,IB integrity routines.
-IBOA31,List All Bills For a Patient Report. (Routine formerly named DGCRA31)
-IBOA32,Continuation of List All Bills For a Patient Report. Retrieves and displays Integrated Billing Actions. (Routine formerly named DGCRA32)
+IBOA31,List All Bills for a Patient Report. (Routine formerly named DGCRA31)
+IBOA32,Continuation of List All Bills for a Patient Report. Retrieves and displays Integrated Billing Actions. (Routine formerly named DGCRA32)
 IBOAMS,Revenue Code Totals by Rate Type Report. (Routine formerly named DGCRAMS1)
 "IBOBCC, IBOBCC1","Search, sort, and print the Unbilled BASC for Insured Patient Appointment Report."
 IBOBCR6,"Continuous Pt. Report - displays a listing of patients who have been continuously hospitalized since July 1, 1986."

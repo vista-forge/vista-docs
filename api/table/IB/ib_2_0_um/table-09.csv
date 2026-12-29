@@ -1,33 +1,33 @@
 Report,Description
-ABUF,Insurance Buffer Activity
-AR,eIV Ambiguous Policy Report
-AU,User Edit Report
-CV,Coverage Limitations Report
-DB,Daily Buffer Report
-EBUF,Insurance Buffer Employee
-EP,EDI Payer ID Report
-ID,Generate Insurance Company Listings
-IFIU,Interfacility Ins. Update Report
-IN,Patients with Unidentified Insurance
-IP,eIV Inactive Policy Report
-IR,Ins Company Link Report
-IU,eIV Auto Update Report
-LD,List Duplicate Group Plans by Insurance Company
-LP,List Plans by Insurance Company
-LR,Payer Link Report
-MC,Insurance Company Missing Data Report
-MD,Group Plans Missing Data Report
-NC,Verification of No Coverage Report
-NE,Active Policies with no Effective Date Report
-NV,List New not Verified Policies
-PC,Patient Missing Coverage Report
-PDOD,eIV Payer Date of Death Report
-PR,eIV Payer Report
-PT,Insurance Payment Trend Report
-RR,eIV Response Report
-SOUR,Source of Information Report
-SR,eIV Statistical Report
-UNKI,Inpatients w/Unknown or Expired Insurance
-UNKO,Outpatients w/Unknown or Expired Insurance
-WNR,Patients Without MEDICARE (WNR) Insurance
-WO,Patients with or without Insurance Report
+**ABUF**,Insurance Buffer Activity
+**AR**,eIV Ambiguous Policy Report
+**AU**,User Edit Report
+**CV**,Coverage Limitations Report
+**DB**,Daily Buffer Report
+**EBUF**,Insurance Buffer Employee
+**EP**,EDI Payer ID Report
+**ID**,Generate Insurance Company Listings
+**IFIU**,Interfacility Ins. Update Report
+**IN**,Patients with Unidentified Insurance
+**IP**,eIV Inactive Policy Report
+**IR**,Ins Company Link Report
+**IU**,eIV Auto Update Report
+**LD**,List Duplicate Group Plans by Insurance Company
+**LP**,List Plans by Insurance Company
+**LR**,Payer Link Report
+**MC**,Insurance Company Missing Data Report
+**MD**,Group Plans Missing Data Report
+**NC**,Verification of No Coverage Report
+**NE**,Active Policies with no Effective Date Report
+**NV**,List New not Verified Policies
+**PC**,Patient Missing Coverage Report
+**PDOD**,eIV Payer Date of Death Report
+**PR**,eIV Payer Report
+**PT**,Insurance Payment Trend Report
+**RR**,eIV Response Report
+**SOUR**,Source of Information Report
+**SR**,eIV Statistical Report
+**UNKI**,Inpatients w/Unknown or Expired Insurance
+**UNKO**,Outpatients w/Unknown or Expired Insurance
+**WNR**,Patients Without MEDICARE (WNR) Insurance
+**WO**,Patients with or without Insurance Report

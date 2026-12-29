@@ -9,4 +9,3 @@ IFC \#,The inter-facility consult number.
 Patient,The name of the patient.
 Last Image,The date the last image was captured for the study.
 \# Images,The number of images captured for this study.
-Completed Date,The date of completion.

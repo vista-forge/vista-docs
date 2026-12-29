@@ -40,7 +40,7 @@ Insurance Company ID,"ID associating each transaction with the payer; typically,
 Integration Agreement,Programming agreements made between two VistA packages enabling the sharing / management of data and or functions.
 List Manager Screen,"A graphical user interface program used by VistA to present data to the users. From the List Manager Screen, the user can select options programmed and set up for the data displayed."
 Mail Group,A VA MailMan structure that defines a subset of VA MailMan users. A Mail Group is used to communicate with a group of users. The Mail Group user subset can easily be modified without having to change software logic.
-MailMan Message,The messaging system used to communicate between the users of the VistA software. MailMan messages will be used to process automatic payments and to communicate between the Accounts Receivable software and the users.
+MailMan Message,The messaging system used to communicate between the users of the VistA software. MailMan messages will be used to communicate between the Accounts Receivable software and the users.
 Matched,"An ERA that has been associated with an EFT, a paper check, or a zero-dollar payment."
 MCCF,Medical Care Collection Fund
 MLB,This mail group receives all transmission messages relating to EDI Lockbox. These messages contain the detailed transmission data.

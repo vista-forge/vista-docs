@@ -37,3 +37,4 @@ BPS RPT VIEW ECME RX,View ePharmacy Rx
 BPS OPECC PRODUCTIVITY REPORT,OPECC Productivity Report
 BPS RPT DUPLICATE CLAIMS,Duplicate Claims Report
 BPS RPT ERRORS,ePharmacy Bills Created with Errors
+BPS EPHARM BILLING PARAMS,ePharmacy Billing Parameters

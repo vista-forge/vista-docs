@@ -25,6 +25,12 @@ File #,File Name,Description
 101.45,AP DIALOG CONFIG,"This file contains the information for the configuration of the AP Dialog for CPRS for AP ordering. There is one AP Dialog form which can be reused for any orderable item for AP. This configuration will allow for control over default values, the ability to find controls/prompts, and to build prompt assistance elements (builder blocks) that aid the user in populating the specimen description or word processing fields such as clinical history."
 101.52,ORDER DEA ARCHIVE INFO FILE,This file contains the Drug Enforcement Agency (DEA) required prescription information for outpatient controlled substances at the time of signature. This file must reflect the exact information at the time the provider signed the prescription. Sites MUST NOT edit this file manually or through FileMan because it is information that CPRS is required to maintain by the DEA.
 101.62,PDMP QUERY LOG,This file is used to log Prescription Drug Monitoring Program (PDMP) queries initiated from within CPRS/VistA.
+101.71,ORI PANEL INQUIRY,This file contains the information available for display of the panel UI.
+101.73,ORI PRINT COMPONENT,This file contains the information and editor components for the panel UI.
+101.74,ORE PRINT EDITOR,This file contains data entry editors.
+101.75,OR PRINT M PLUGIN,This files contains the M code plugin information for the panel UI.
+101.76,WEB CONTENT,This file contains the web content information for the HTML dialog editors.
+101.77,WEB CONTENT TYPE,This file contains the web content type information for the panel UI.
 860.1,ORDER CHECK PATIENT ACTIVE DATA FILE,This file temporarily holds patient data that is used to trigger rules. This file is only edited by the compiled inferencing routine.
 860.2,ORDER CHECK RULE,"This file holds the rules that determine the conditions necessary for a notification or some other action to be performed. Rules consist of a set of Conditional Elements and a set of Element relationship expressions. When an element is found to be TRUE for a patient, it is compared to the other TRUE elements for the patient by evaluating all the Element relation expressions that contain it. If an expression is found to be TRUE then all of the actions defined for that relation are performed."
 860.3,ORDER CHECK ELEMENT,This file holds the definitions for the rule elements. A rule element consists of a set of Boolean expressions. This takes the form of Data Field -> Comparison Operator -> 1 or 2 Comparison fields depending on the Operator.

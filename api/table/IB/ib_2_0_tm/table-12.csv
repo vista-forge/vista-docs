@@ -2,7 +2,7 @@ Options,Description
 IBACC ACC ENCOUNTER PURGE,This option allows the user to purge the ACC X12 Encounter File (#364.9).
 IBACC MONTHLY ENCOUNTER PURGE,This option is scheduled to run monthly on the 13th at 2:00 a.m. to purge ACC X12 ENCOUNTER file (#364.9).
 IBACC WL ACC CLAIMS WORKLIST,This option calls IBACCWLSEC which determines what LIST TEMPLATE will be called based on the security key the user has been assigned.
-IBACC WL PREVIOUS ACT. REVIEW,This option allows the user to review the PREVIOUS ACTIVITY of ACC Encounters in file #364.9 ACC X12 ENCOUNTERS not viewable from any the ACC Claims Worklist.
+IBACC WL PREVIOUS ACT. REVIEW,This option allows the user to review the PREVIOUS ACTIVITY of ACC Encounters in file #364.9 ACC X12 ENCOUNTERS not viewable from any of the ACC Claims Worklist.
 IBACC WORKLIST MENU,This is the menu for the Community Care Worklist.
 IB ACTIVATE REVENUE CODES,This option allows the user to activate the revenue codes which that site has chosen to use for its third-party billing.
 IB AUTHORIZE BILL GENERATION,This option allows the user to perform final review of information contained in a billing record. The user is then able to authorize the generation of the bill and the release of the information to Fiscal.
@@ -267,6 +267,7 @@ IBCNE IIV PAYER REPORT,Generate the eIV Payer Report based on eIV Responses rece
 IBCNE IIV RESPONSE REPORT,"Generate eIV Payer Report based on the eIV Responses for a given date range, Payer name range and Patient name range. All the response information is displayed for the selected responses."
 IBCNE IIV STATISTICAL REPORT,Generate eIV Statistical Report based on eIV Inquiries and Responses for a given date range and current Insurance Buffer data.
 IBCNE INS COMPANY LINK REPORT,This report shows the relationship between the insurance companies in file #36 and the payers in file #365.12.
+IBCNE PAT POL AUTOLOAD RPT,This report will identify Medicare policies that are automatically created or loaded.
 IBCNE PAYER EDIT,Option to allow users to update the Local Active flag for Payers and Payer applications.
 IBCNE PAYER LINK,This option allows the user to link payers to selected insurance companies.
 IBCNE PAYER LINK REPORT,This report shows the relationship between the insurance companies in the file #36 and the payers in file #365.12.

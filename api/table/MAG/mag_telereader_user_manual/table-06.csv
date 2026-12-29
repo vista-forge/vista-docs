@@ -1,0 +1,12 @@
+Title,Description
+Status,"The status of the study (Waiting, Unread, Locked, Read)."
+Urgency,The urgency of the study.
+Reader,The initials of the reader (or blank if study is not being read).
+Acq Site,The acquisition site 3 letter abbreviation.
+Reading Site,The reading site 3 letter abbreviation.
+Acq Con \#,The acquisition site's consult number.
+IFC \#,The inter-facility consult number.
+Patient,The name of the patient.
+Last Image,The date the last image was captured for the study.
+\# Images,The number of images captured for this study.
+Completed Date,The date of completion.

@@ -1,12 +1,10 @@
 Title,Description
-Status,Sort the selected list by the status.
-Urgency,Sort the selected list by the urgency.
-Reader,Sort the selected list by the reader.
-Acq Site,Sort the selected list by the acquisition site.
-Reading Site,Sort the selected list by the reading site.
-Acq Con#,Sort the selected list by the acquisition consult number.
-IFC \#,Sort the selected list by the inter-facility consult number.
-Patient,Sort the selected list by the patient.
-Last Image,Sort the selected list by the last image acquired date.
-\# Images,Sort the selected list by the number of images.
-Complete Date,Sort the selected list by the completed date (only available on the Read List).
+View All Studies,"When this option is checked, the TeleReader will display all studies available to the user. Not all studies may be able to be resulted by the user. If this option is not checked, then the TeleReader only displays the studies available for resulting by the user."
+Show Specialties Dialog at Startup,"When this option is checked, the TeleReader will display the Specialties dialog when the user first logs into VistA. If this option is unchecked, the Specialties dialog will not appear if the user has at least one procedure active in VistA. If no procedures are stored in VistA, the Specialties dialog will appear. This option is meant to allow users, who work with the same studies often, to not have to view the Specialties configuration dialog each time they login into TeleReader."
+Auto Launch Display\CPRS,"When this option is checked, the TeleReader will check to see if Display and CPRS are active. If either application is inactive, it will be launched and connected to the same database as the TeleReader. This option is checked by default."
+Read List Days,Allows the user to specify the number of days shown on the Read List. This value is not stored as a user preference and only remains in use if the TeleReader application remains open. (Read List Days will default to 7 days)
+Load Read List,"Users can check this option to load the “Read List”. The ""Read List” will not be loaded by default."
+Save Settings Now,This feature will save the current user preference settings to VistA.
+Save Settings on Exit,This feature will save user preference settings to VistA when TeleReader closes or is disconnected from the current VistA system.
+Fit Columns to Text,Adjusts the column widths on both the Read and Unread lists to ensure all text is visible.
+Fit Columns to Windows,Adjusts the column widths on both the Read and Unread lists to ensure all columns are visible in the window.

@@ -1,4 +1,4 @@
-Payer,Group ID (a.k.a. Group Number),"Subscriber ID (DO NOT CHANGE, see above)",Subscriber,"Patient ID (DO NOT CHANGE, see above)",Patient,Patient’s DoB,Patient’s Sex,What is Returned & Additional Instructions
+Payer,Group ID (a.k.a. Group Number),"Subscriber ID (DO NOT CHANGE, see above)",Subscriber,"Patient ID (DO NOT CHANGE, see above)",Patient,Patient’s DoB,Patient’s Sex,What is Returned and Additional Instructions
 "Aetna (with VA National ID ""VA1"")",GRP NUM 13805,111111AE,"IBSUB,ACTIVE",Same as subscriber ID,Same as subscriber,2/2/1922,M,FSC returns an Active response for a patient who is the subscriber. The response contains benefit information.
 "Cigna (with VA National ID ""VA10"")",GRP NUM 5442,222222CI,"IBSUB,ACTIVE",Same as subscriber ID,Same as subscriber,2/2/1922,M,FSC returns an Active response for a patient who is the subscriber. The response contains benefit information.
 "Aetna (with VA National ID ""VA1"")",GRP NUM 13188,111111FG,"IBSUB,INACTIVE",Same as subscriber ID,Same as subscriber,1/1/1948,F,FSC returns an Inactive response for a patient who is the subscriber.

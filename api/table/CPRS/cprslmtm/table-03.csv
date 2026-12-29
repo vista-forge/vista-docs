@@ -17,7 +17,7 @@ EX,Set Unsigned Orders View on Exit,OR PARAM UNSIGNED ORDERS VIEW
 NA,Search orders by Nature or Status,OR NATURE/STATUS ORDER SEARCH
 "<span id=""CPRS_Config_Menu_CSOA"" class=""anchor""></span>CS",Controlled Substance Order Anomalies,OR CS ORDER ANOMALIES
 "<span id=""CPRS_Config_Menu_ISTDEP"" class=""anchor""></span>IS",Immunization/Skin Test Data Entry parameters ...,OR VIMM MENU
-"<span id=""ovr"" class=""anchor""></span>OVR",Edit Override Reasons,ORCL
+OVR,Edit Override Reasons,ORCL
 "<span id=""CPRS_Config_Menu_WAM"" class=""anchor""></span>WA",CPRS Write Access Menu ...,OR CPRS WRITE ACCESS MENU
 "<span id=""CPRS_Config_Menu_CCIDD"" class=""anchor""></span>CI",Consults Clinically Indicated Date Default,ORW CLIN IND DATE DFLT
 "<span id=""CPRS_Config_Menu_DLA"" class=""anchor""></span>DL",Default Locations Administration,OR PCE DEFAULT LOC ADMIN

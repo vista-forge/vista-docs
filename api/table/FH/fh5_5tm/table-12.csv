@@ -1,15 +1,28 @@
-SPECIALIZED MEDICAL PR* PRIMARY DELIVERY SYSTEM DIETETIC EQUIPMENT ...,(N (N (N,C )-> C )-> C )->,| | |,117.4 DIETETIC *,| | |_1,col_7
-,,,,,,
-NUTRITION PERSON (#115.07) ADMIS:SUPPLEM:10AM FE*,(N,)->,| |,118 SUPPLEMENTA*,| |,
-ADMIS:SUPPLEM:10AM FE* ADMIS:SUPPLEM:10AM FE* ADMIS:SUPPLEM:10AM FE* ADMIS:SUPPLEM:2PM FEE* ADMIS:SUPPLEM:2PM FEE* ADMIS:SUPPLEM:2PM FEE* ADMIS:SUPPLEM:2PM FEE* ADMIS:SUPPLEM:8PM FEE* ADMIS:SUPPLEM:8PM FEE* ADMIS:SUPPLEM:8PM FEE* ADMIS:SUPPLEM:8PM FEE*,(N (N (N (N (N (N (N (N (N (N (N,)-> )-> )-> )-> )-> )-> )-> )-> )-> )-> )->,| | | | | | | | | | |,CORRESPONDING *,|-> | | | | | | | | | |,RECIPE
-SUPPLEMENTAL FEEDING (#118.1) 10AM FEEDING #1 (N,)->,| |,| |,,,
-10AM FEEDING #2 (N 10AM FEEDING #3 (N 10AM FEEDING #4 (N 2PM FEEDING #1 (N 2PM FEEDING #2 (N 2PM FEEDING #3 (N 2PM FEEDING #4 (N 8PM FEEDING #1 (N 8PM FEEDING #2 (N 8PM FEEDING #3 (N 8PM FEEDING #4 (N NUTRITION LOCATION (#119.61) BULK NOURISHMENTS (N,)-> )-> )-> )-> )-> )-> )-> )-> )-> )-> )-> )->,| | | | | | | | | | | | |,| | | | | | | | | | | | |,,,
-,,,,,,
-DIET PATTERNS (#111.1) ASSOCIATED SF MENU ... (N NUTRITION PERSON (#115.07) ADMIS:SUPPLEM:SF MENU* (N,)-> )->,| | | |,| 118.1 SUPPLEMEN* | | 10AM FEEDING #1 |->,SUPPLEMENTAL,FE*,
-,,| | | | | | | | | | |,10AM FEEDING #2 |-> 10AM FEEDING #3 |-> 10AM FEEDING #4 |-> 2PM FEEDING #1 |-> 2PM FEEDING #2 |-> 2PM FEEDING #3 |-> 2PM FEEDING #4 |-> 8PM FEEDING #1 |-> 8PM FEEDING #2 |-> 8PM FEEDING #3 |-> 8PM FEEDING #4 |->,SUPPLEMENTAL SUPPLEMENTAL SUPPLEMENTAL SUPPLEMENTAL SUPPLEMENTAL SUPPLEMENTAL SUPPLEMENTAL SUPPLEMENTAL SUPPLEMENTAL SUPPLEMENTAL SUPPLEMENTAL,FE* FE* FE* FE* FE* FE* FE* FE* FE* FE* FE*,
-,,,,,,
-NUTRITION PERSON (#115.1) ADMIS:TUBEFEE:TF PROD* (N,C )->,| |,| 118.2 TUBEFEEDI* |,,,
-RECURRING:TUBEFEEDING* (N,C )->,|,CORRESPONDING * |->,RECIPE,,
-,,,,,,
-DIET PATTERNS (#111.11) ASSOCIATED STANDING OR* (N,)->,| |,| 118.3 STANDING * |,,,
-ASSOCIATED STANDING OR* (N ASSOCIATED STANDING OR* (N NUTRITION PERSON (#115.08) ADMIS:STANDIN:ORDER* . (N,)-> )-> C )->,| | | |,| | | |,,,
+Acronym,Description
+API,Application Programmer Interface
+ARTS,Adverse Reaction Tracking
+CPRS,Computerized Patient Record System
+DFN,File Number—the local/facility patient record number (patient file internal entry number)
+DVA,Department of Veterans Affairs
+FDA,Food and Drug Administration
+GUI,Graphical User Interface
+HL7,Health Level 7
+HSD&D,Health System Design and Development
+ICN,"Integration Control Number, or national VA patient record number"
+IMG,Information Management Group
+IRM,Information Resource Management
+KIDS,Kernel Installation and Distribution System
+NNAB,National Nutrition Advisory Board
+ODD,Officer of the Day
+OINT,Office of Information National Training and Education Office
+PCE,Patient Care Encounter
+PIMS,Patient Information Management Systems
+PMO,Project Management Office
+PTF,Patient Treatment File
+SI,System Implementation
+VA,Department of Veteran Affairs
+VERA,Veterans Equitable Resource Allocation
+VHA,Veterans Health Administration
+VISN,Veterans Integrated Service Networks
+VistA,Veterans Health Information System and Technology Architecture
+WOC,Without Compensation

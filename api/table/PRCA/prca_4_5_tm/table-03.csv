@@ -175,7 +175,7 @@ RCBEREFU,Refund utilities
 RCBEUBI1,Utilities for bills (in file 430)
 RCBEUBIL,Utilities for bills (in file 430)
 RCBEUDEB,Utilities for debtors (in file 340)
-RCBEUTR1,"Add interest, admin charge, or increase, decrease principal"
+RCBEUTR1,"Add interest, admin charge or increase, decrease principal"
 RCBEUTR2,Create an exempt transaction
 RCBEUTRA,Utilities for transactions (in file 433)
 RCBMILL,Millennium bill report (generator)
@@ -544,6 +544,8 @@ RCRPU1,Repayment Plan Utilities
 RCRPU2,Repayment Plan Utilities
 RCSTATU,AR Metrics filing utilities
 RCTAS10I,MCCF Date Index Logic
+RCTASFH,FHIR 835 EFT
+RCTASFH1,FHIR 835 EFT
 RCTCS1,Stop / Reactivate Cross-Servicing
 RCTCSJR,Cross-Servicing Debt Referral Reject Report and TCS IAI Error Code List
 RCTCSJS,Processes Cross-Servicing Reject server messages from AITC

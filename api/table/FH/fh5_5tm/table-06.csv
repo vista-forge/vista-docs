@@ -1,10 +1,15 @@
-File Number,File Name,Global,Description
-115.6,ENCOUNTER TYPES,^FH(115.6,"This file contains a list of types of dietetic encounters, or events, which are used to account for many of the professional activities of dietetic personnel."
-115.7,DIETETIC ENCOUNTERS,^FHEN(,"This file contains the various dietetic encounters entered by dietetics personnel. It includes patient-related events, such as diet instructions, as well as non-patient-related events such as talks to the community."
-116,MENU CYCLE,^FH(116,"A menu cycle consists of some specified number of days each day of which is associated with a breakfast, noon, and evening meal. An effective date determines the start of the cycle and it will repeat until the effective date of another menu cycle begins."
-116.1,MEAL,^FH(116.1,"This file contains the various meals served by the institution. A meal consists of all recipes prepared for a breakfast, noon, or evening meal as well as the production diets associated with each recipe. In turn, the production diet entry may indicate the percentage of that recipe that is to be served in a cafeteria or by tray."
-116.2,PRODUCTION DIETT,^FH(116.2,This file contains a list of the production diets which are the basic diets actually prepared and from which the wide variety of clinical diet modifications are derived.
-116.3,HOLIDAY MEALS,^FH(116.3,"This file consists of a list of holiday dates for which special meals are prepared. It consists of the holiday date, name, and allows for entry of a breakfast, noon, and/or evening meal which, if present, will override the normal menu cycle meals on that date."
-117,MEALS SERVED,^FH(117,"This file consists of a list of holiday dates for which special meals are prepared. It consists of the holiday date, name, and allows for entry of a breakfast, noon, and/or evening meal which, if present, will override the normal menu cycle meals on that date."
-117.1,STAFFING DATA,^FH(117.1,This file contains the statistical data necessary to prepare the Staffing Data report. Data is saved for each date.
-117.2,DIETETIC COST OF MEALS,^FH(117.2,This file is used to store the monthly costs of the various food groups. Data is used to
+DIET PATTERNS (#111.1) DIET1 (N,)->,| |,111 DIETS,col_5,| |_1
+DIET2 (N DIET3 (N DIET4 (N DIET5 (N NUTRITION PERSON (#115.016) RECURRING MEALS:DIET . (N RECURRING MEALS:DIET1 (N RECURRING MEALS:DIET2 (N RECURRING MEALS:DIET3 (N RECURRING MEALS:DIET4 (N RECURRING MEALS:DIET5 (N SPECIAL MEALS:DIET (N GUEST MEALS:DIET (N ADMISSION:DIET:DIET1 . (N ADMISSION:DIET:DIET2 . (N ADMISSION:DIET:DIET3 . (N ADMISSION:DIET:DIET4 . (N ADMISSION:DIET:DIET5 . (N NUTRITION LOCATION (#119.6) DEFAULT ADMISSION DIET (N,)-> )-> )-> )-> )-> )-> )-> )-> )-> )-> )-> )-> )-> )-> )-> )-> )-> )->,| | | | | | | | | | | | | | | | | | | |,PRODUCTION,DIET,|-> PRODUCTION DIET | | | | | | | | | | | | | | | | | | |
+FH SITE PARAMETERS OUTPATIENT MEALS,(#119.9) DIET1 (N,)->,| |,,| |
+OUTPATIENT MEALS OUTPATIENT MEALS OUTPATIENT MEALS OUTPATIENT MEALS,DIET2 (N DIET3 (N DIET4 (N DIET5 (N,)-> )-> )-> )->,| | | |,,| | | |
+,,,,,
+,,,|,111.1 DIET PATT*,|
+,,,|,DIET1,|->
+,,,|,DIET2,|->
+,,,|,DIET3,|->
+,,,|,DIET4,|->
+,,,| |,DIET5 PRODUCTION DIET,|-> |->
+,| |,m,ASSOCIATED SF * ASSOCI:ASSOCI*,|-> |->,SUPPLEMENTAL FE* STANDING ORDERS
+,| | | | | |,m m m m m m,BREAKF:BREAKF* NOON M:NOON M* EVENIN:EVENIN* DIET R:DIET R* ASSOCI:ASSOCI* ASSOCI:ASSOCI*,|-> |-> |-> |-> |-> |->,RECIPE CATEGORY RECIPE CATEGORY RECIPE CATEGORY FOOD PREFERENCES STANDING ORDERS STANDING ORDERS
+,,,,,
+USER MENU (#112.63),|,,,|,

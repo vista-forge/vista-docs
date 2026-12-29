@@ -1,17 +1,17 @@
-Date,Rev,Notes
-"June 3, 2011",1,Document created for MAG*3.0*118. REDACTED
-"November 29, 2011",2,Document updated to reflect changes to the GUI for Beta testing. REDACTED
-"March 16, 2012",3,"Major edit – Verified and updated procedures, edited content, and updated formatting and styles. REDACTED"
-"April 9, 2012",4,Document updated to reflect changes from the Formal Review WPR. REDACTED
-"September 18, 2012",5,"Major edit – Added and updated procedures, and edited content. REDACTED"
-"October 29, 2012",6,Major content edits and update. REDACTED
-"January 22, 2013",7,Incorporated comments from VA Formal WPR – REDACTED l
-"February 25, 2013",8,Incorporated comments from VA eWPR – REDACTED
-"August 30, 2013",9,Updated in full for Patch 136. REDACTED
-"January 15, 2016",10,Added the Configuring Maximum Number of Items to Return section under Chapter 2’s Configuring the Importer III Client section in support of MAG*3.0*162. REDACTED
-"June 2, 2016",11,Edits in support of MAG*3.0*162.
-"May 22, 2017",12,Edits in support of MAG*3.0*179. Added to the Prerequisites list and added section on Window Registry (page 9). Also added new instructions for 2FA sign on with PIV (page 16).
-"March 20, 2018",13,Updated document with Patch 206 (Replacement of cancelled Patch 179); Same Functionality
-"April 11, 2018",14,Edits in support of MAG*3.0*206.
-"August 1, 2018",15,Remove Patch reference from the title page and footer.
-"March 18, 2019",16,"Edits in support of MAG*3.0*237. Updated .NET version .NET 4.6.2 Only p. 7, 8."
+**Date**,**Rev**,**Notes**
+"June 3, 2011",1,"Document created for MAG\*3.0\*118. M. Kaji, D. White"
+"November 29, 2011",2,Document updated to reflect changes to the GUI for Beta testing. Roy R. Seabolt
+"March 16, 2012",3,"Major edit – Verified and updated procedures, edited content, and updated formatting and styles. Mike Mitchell."
+"April 9, 2012",4,Document updated to reflect changes from the Formal Review WPR. Mike Mitchell
+"September 18, 2012",5,"Major edit – Added and updated procedures, and edited content. Mike Mitchell, Jon Louthian"
+"October 29, 2012",6,"Major content edit and update. Mike Mitchell, Jon Louthian"
+"January 22, 2013",7,"Incorporated comments from VA Formal WPR – P.Yeager, M.Mitchell"
+"February 25, 2013",8,"Incorporated comments from VA eWPR – P.Yeager, M.Mitchell"
+"August 30, 2013",9,"Updated in full for Patch 136. P. Yeager, L. Williams, C. Huth"
+"January 15, 2016",10,"Added the Configuring Maximum Number of Items to Return section under Chapter 2’s Configuring the Importer III Client section in support of MAG\*3.0\*162. Marner, Stacey"
+"June 2, 2016",11,Edits in support of MAG\*3.0\*162.
+"May 22, 2017",12,Edits in support of MAG\*3.0\*179. Added to the Prerequisites list and added section on Window Registry (page 9). Also added new instructions for 2FA sign on with PIV (page 16).
+"Oct 3, 2023",13,Edits in support of MAG\*3.0\*357. Added new features to the Import List and added new features for completed RA report detail. - VetsEZ
+"May 17, 2024",14,Edits and updated document with new screenshots and instructions for using the new importer features.
+"July 1, 2024",15,Update text and screenshots for “Get Text from SR” button.
+"July 17, 2024",16,Incorporate reviewer comments.

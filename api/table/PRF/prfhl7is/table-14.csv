@@ -1,4 +1,3 @@
-col_1,col_2
 VALUE,DESCRIPTION
 ADV,Advice/Diagnosis
 ANU,"Nursing unit lookup (returns patients in beds, excluding empty beds)"

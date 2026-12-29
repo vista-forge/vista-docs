@@ -1,15 +1,15 @@
 Acronym,Description,Action
-BC,Bill Charges,Accesses the Bill Charges screen.
-DX,Bill Diagnoses,Accesses the Bill Diagnoses screen.
-PR,Bill Procedures,Accesses the Bill Procedures screen.
-CI,Go to Claim Screen,Returns the user to the Claim Information screen. Available on all screens that may be opened from the Claim Information screen.
-AR,Account Profile,Accesses the AR Account Profile screen.
-CM,Comment History,Accesses the AR Comment History screen.
-IR,Insurance Reviews,Accesses the Insurance Reviews / Contacts screen.
-HS,Health Summary,Displays a Health Summary report. The information displayed on the Health Summary is site specified through the MCCR Site Parameter Display/Edit option.
-AL,Go to Active List,"Returns the user to the Third-Party Active Bills screen if that screen was accessed upon entering this option; otherwise, this action returns the user to the menu."
-VI,Insurance Company,Accesses the Insurance Company screen.
-VP,Policy,Accesses the Patient Policy Information screen.
-AB,Annual Benefits,Accesses the Annual Benefits screen.
-EL,Patient Eligibility,Accesses the Patient Eligibility screen.
-EX,Exit Action,Exits the option.
+**BC**,Bill Charges,Accesses the Bill Charges screen.
+**DX**,Bill Diagnoses,Accesses the Bill Diagnoses screen.
+**PR**,Bill Procedures,Accesses the Bill Procedures screen.
+**CI**,Go to Claim Screen,Returns the user to the Claim Information screen. Available on all screens that may be opened from the Claim Information screen.
+**AR**,Account Profile,Accesses the AR Account Profile screen.
+**CM**,Comment History,Accesses the AR Comment History screen.
+**IR**,Insurance Reviews,Accesses the Insurance Reviews / Contacts screen.
+**HS**,Health Summary,Displays a Health Summary report. The information displayed on the Health Summary is site specified through the MCCR Site Parameter Display/Edit option.
+**AL**,Go to Active List,"Returns the user to the Third-Party Active Bills screen if that screen was accessed upon entering this option; otherwise, this action returns the user to the menu."
+**VI**,Insurance Company,Accesses the Insurance Company screen.
+**VP**,Policy,Accesses the Patient Policy Information screen.
+**AB**,Annual Benefits,Accesses the Annual Benefits screen.
+**EL**,Patient Eligibility,Accesses the Patient Eligibility screen.
+**EX**,Exit Action,Exits the option.

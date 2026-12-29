@@ -1,4 +1,4 @@
-FIELD,DESCRIPTION
+**Field**,**Description**
 Record Flag Name,Locally assigned name of the flag.
 Status of the Flag,Active or Inactive
 Type of Flag,"Clinical, Research, etc. Entries are distributed with the software."

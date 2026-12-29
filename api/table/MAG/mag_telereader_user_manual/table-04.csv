@@ -1,11 +1,12 @@
 Title,Description
-Status,"The status of the study (Waiting, Unread, Locked, Read)."
-Urgency,The urgency of the study.
-Reader,The initials of the reader (or blank if study is not being read).
-Acq Site,The acquisition site 3 letter abbreviation.
-Reading Site,The reading site 3 letter abbreviation.
-Acq Con \#,The acquisition site's consult number.
-IFC \#,The inter-facility consult number.
-Patient,The name of the patient.
-Last Image,The date the last image was captured for the study.
-\# Images,The number of images captured for this study.
+Status,Sort the selected list by the status.
+Urgency,Sort the selected list by the urgency.
+Reader,Sort the selected list by the reader.
+Acq Site,Sort the selected list by the acquisition site.
+Reading Site,Sort the selected list by the reading site.
+Acq Con#,Sort the selected list by the acquisition consult number.
+IFC \#,Sort the selected list by the inter-facility consult number.
+Patient,Sort the selected list by the patient.
+Last Image,Sort the selected list by the last image acquired date.
+\# Images,Sort the selected list by the number of images.
+Complete Date,Sort the selected list by the completed date (only available on the Read List).
